@@ -17,6 +17,8 @@ questions. It contains no AI model and no caselaw.
 In our own test, models answered 290 everyday civil procedure questions twice:
 once with this server and once with live web search.
 
+<img src="docs/images/benchmark.png" width="700" alt="Bar charts comparing this server with live web search. Scores: Claude Sonnet 5.5 88.0% against 82.9%, Claude Opus 5.5 91.1% against 85.9%, GPT-6 Astra 89.5% against 89.4%. Tokens per question: 60K against 248K, 94K against 258K, 99K against 264K.">
+
 | Model | Score with this server | Score with web search | Tokens used |
 | --- | ---: | ---: | ---: |
 | Claude Sonnet 5.5 | 88.0% | 82.9% | 76% fewer |
