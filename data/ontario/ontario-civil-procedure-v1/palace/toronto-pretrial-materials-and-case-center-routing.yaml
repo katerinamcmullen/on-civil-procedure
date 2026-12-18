@@ -1,0 +1,84 @@
+issue_id: issue.toronto-pretrial-materials-and-case-center-routing
+name: Toronto pre-trial materials and Case Center routing
+scope: >-
+  Toronto pre-trial briefs, draft reports, simplified-procedure materials,
+  evidence presentation, and Case Center destination requirements.
+stages:
+  - preparing and delivering Toronto pre-trial materials
+postures:
+  - an ordinary or simplified-procedure action is scheduled for pre-trial
+  - an expert report should be available to the pre-trial presider
+  - the record is too voluminous to file in full
+factual_forks:
+  - Briefs and draft reports use a five-day minimum.
+  - Rule 76 materials use five clear days and carry adjournment or costs consequences.
+  - Expert reports may use a secure viewer link while voluminous records use summaries or charts.
+  - The directions remain discretionary.
+  - Briefs and reports go only to the Case Center pre-trial folder.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.toronto-pretrial-trial-management
+  - relation: affects
+    target_kind: issue
+    target_id: issue.pretrial-readiness-certificate-and-brief
+  - relation: affects
+    target_kind: issue
+    target_id: issue.pretrial-report-certification-and-lawyer-undertaking
+  - relation: affects
+    target_kind: issue
+    target_id: issue.pretrial-documents-and-costs
+  - relation: affects
+    target_kind: issue
+    target_id: issue.simplified-pretrial-materials-and-trial-planning
+  - relation: affects
+    target_kind: issue
+    target_id: issue.expert-reports-and-testimony
+  - relation: affects
+    target_kind: issue
+    target_id: issue.case-center-scope-uploads-and-deadlines
+  - relation: affects
+    target_kind: issue
+    target_id: issue.computation-and-extension-of-time
+  - relation: affects
+    target_kind: issue
+    target_id: issue.costs-discretion-and-factors
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-civil-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-civil-57-to-62-pretrial-materials
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-50.04
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-50.08
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-76.10
+completeness_items:
+  - Ordinary brief and draft-report five-day route.
+  - Rule 76 five-clear-day route and stated consequences.
+  - Secure expert-report links and summary treatment of voluminous records.
+  - Discretionary status and exclusive Case Center folder destination.
+limits:
+  - >-
+    This room does not calculate a deadline, determine Rule 76 application,
+    assess concision or evidence, or decide whether the guidelines should vary.
+  - >-
+    It does not prepare, serve, file, upload, link, summarize, adjourn, or award
+    costs, and it does not link an official form.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-toronto-region/#D4_Pre-Trial_Conferences_before_Judges_and_Associate_Judges

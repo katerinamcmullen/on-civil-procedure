@@ -1,0 +1,56 @@
+issue_id: issue.special-case-party-agreement-and-efficiency-gate
+name: Special-case party agreement and efficiency gate
+scope: >-
+  Party concurrence on a stated law question and the three efficiency results
+  that permit a judge to determine a special case under Rule 22.01.
+aliases:
+  - Rule 22 special case agreed question law
+  - dispose proceeding shorten hearing save costs
+  - party moves judge determine special case
+stages:
+  - selecting the special-case procedure
+postures:
+  - the parties agree on a question of law to state for the court
+entry_cues:
+  - concurrence on stated law question
+  - dispose all or part of proceeding
+  - substantially shorten hearing
+  - substantial costs saving
+governing_tests:
+  - Do the parties concur in stating the question of law as a special case?
+  - Could its determination produce any of the three stated efficiency results?
+  - Has a party moved before a judge to determine it?
+factual_forks:
+  - Any party may move once all parties concur on the stated question.
+  - Any one of the three efficiency results can satisfy the hearing gate.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.motions-and-applications
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.special-case-agreed-facts-documents-relief-and-signatures
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.special-case-factums-and-service-times
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.special-case-court-of-appeal-first-instance-leave
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-22.01
+completeness_items:
+  - Party concurrence, law question, special-case form, motion, judge, and opinion.
+  - Every efficiency result and the judge's hearing and determination power.
+limits:
+  - >-
+    This room does not obtain agreement, formulate or answer a law question,
+    predict efficiency, determine entitlement, or advise procedural strategy.
+  - >-
+    It does not prepare a special case, bring or decide a motion, dispose of a
+    proceeding, grant judgment, or make an order.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK186

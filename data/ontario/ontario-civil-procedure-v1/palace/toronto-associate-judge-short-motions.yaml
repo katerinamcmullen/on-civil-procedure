@@ -1,0 +1,69 @@
+issue_id: issue.toronto-associate-judge-short-motions
+name: Toronto associate-judge short motions
+scope: >-
+  Toronto express and opposed short-motion routes before an associate judge,
+  including scheduling, urgency, proposed mode, confirmation, and lawyer removal.
+stages:
+  - classifying and scheduling an associate-judge short motion
+  - preparing a lawyer-removal motion
+postures:
+  - an unopposed non-written motion requires no more than 15 minutes
+  - an opposed motion requires two hours or less for all parties
+  - the opposed motion is urgent
+  - the motion seeks removal of a lawyer from the record
+factual_forks:
+  - A qualifying 15-minute motion may use express court.
+  - An opposed short motion uses the consulted Calendly and portal route.
+  - An urgent request also alerts the scheduling address.
+  - The moving party proposes an in-person or remote hearing.
+  - A lawyer-removal motion is virtual and uses protected unredacted delivery.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.toronto-motion-confirmation-timing
+  - relation: affects
+    target_kind: issue
+    target_id: issue.motion-county-and-hearing-date
+  - relation: affects
+    target_kind: issue
+    target_id: issue.provincial-motion-and-application-hearing-modes
+  - relation: affects
+    target_kind: issue
+    target_id: issue.lawyer-removal-motion-notice-and-disability-prerequisite
+  - relation: affects
+    target_kind: issue
+    target_id: issue.lawyer-removal-confidential-materials-and-client-service
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-civil-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-civil-41-associate-judge-short-motions
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-associate-judge-motion-confirmation
+completeness_items:
+  - Express-court eligibility and strict 15-minute limit.
+  - Opposed two-hour classification and Calendly, consent, notice, and portal steps.
+  - Urgent alert, consultation effort, and proposed hearing mode.
+  - Existing associate-judge confirmation route.
+  - Lawyer-removal mode, access notice, and unredacted-record delivery.
+limits:
+  - >-
+    This room does not estimate time, determine opposition, assess urgency or
+    consultation, choose a mode, calculate confirmation, or decide confidentiality.
+  - >-
+    It does not request, schedule, notify, serve, file, upload, email, confirm,
+    remove a lawyer, hear, or decide a motion.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-toronto-region/#D3_Civil_Matters_before_an_Associate_Judge

@@ -1,0 +1,67 @@
+issue_id: issue.administration-reference-winding-up-and-funds
+name: Administration reference, winding up, and funds
+scope: >-
+  The mandatory reference, referee powers and winding up, interest on debts and
+  legacies, payment into court, and controlled distribution under Rule 65.02.
+aliases:
+  - Rule 65.02 administration reference
+  - estate or trust winding up on reference
+  - administration money paid into court
+stages:
+  - judgment and reference
+  - realization and winding up
+  - taking accounts and computing interest
+  - payment into and out of court
+postures:
+  - administration or trust-execution judgment has been granted
+  - the referee gives realization directions and winds up the estate or trust
+  - interest must be computed on debts or legacies
+  - realized money awaits payment or distribution
+entry_cues:
+  - judgment shall direct a reference
+  - realize property and finally wind up matters
+  - debt interest from judgment and legacy interest after one year
+  - realized funds paid into court and distributed only by order
+governing_tests:
+  - Did the administration or trust-execution judgment direct the required reference?
+  - Do special circumstances require an interim report or interlocutory order during winding up?
+  - Is interest being computed on a deceased's debt or a legacy, and does the will alter the payment time?
+  - Has all realized money been paid promptly into court?
+  - Is distribution or payment out supported by the required judge or referee order?
+factual_forks:
+  - The referee ordinarily winds up all connected matters without further directions, subject to special circumstances.
+  - Debt and legacy interest use different starting points, and the will may alter the legacy timing.
+  - A judge may order distribution generally; on the reference, the referee may do so.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.administration-proceeding-availability-and-accounts
+  - relation: affects
+    target_kind: issue
+    target_id: issue.directing-a-reference
+  - relation: affects
+    target_kind: issue
+    target_id: issue.reference-claims-and-accounts
+  - relation: affects
+    target_kind: issue
+    target_id: issue.reference-payments
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-65.02
+completeness_items:
+  - Mandatory reference, property-realization power, final winding up, and special-circumstances exception under subrule 65.02 (1).
+  - Interest starting points for deceased debts and legacies, including contrary will direction, under subrule 65.02 (2).
+  - Immediate payment into court and order-controlled distribution under subrule 65.02 (3).
+limits:
+  - >-
+    This room does not value or realize property, take an account, compute
+    interest, construe a will, or determine whether special circumstances
+    exist.
+  - >-
+    It does not direct or conduct the reference, make an interim or final
+    order, receive funds, or authorize payment out or distribution.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK642

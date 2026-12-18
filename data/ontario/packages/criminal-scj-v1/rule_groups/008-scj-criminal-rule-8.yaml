@@ -1,0 +1,29 @@
+rule_group_id: rule-group.scj-criminal-rules-8
+authority_id: authority.scj-criminal-rules
+number: '8'
+title: Communication with the Court
+order: 8
+status: in_force
+official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+provisions:
+- number: '8.01'
+  title: Communications Out of Court
+  order: 41
+  status: in_force
+  text: 8.01 Unless otherwise directed by the Court, there shall be no direct out-of-court communication
+    with a judge about a proceeding over which the judge is presiding.
+  text_sha256: 3c24b493caf1f723f4752fa312e550a03ea44250452063123581813e1fd0ab58
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+- number: '8.02'
+  title: Rule 8.02
+  order: 42
+  status: in_force
+  text: 8.02 Any indirect communication with a judge of the Court, for example, through the trial coordinator
+    for scheduling or administrative matters, must comply with all applicable procedural rules and any
+    orders made by the Court.
+  text_sha256: 51f1be92f137ddae71b3a01eca1fccffcbcab40b992cec2c04a12af1ce5a2523
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+as_of_date: &id001 2026-09-01
+verified_on: *id001
+verification_status: verified
+official_source: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf

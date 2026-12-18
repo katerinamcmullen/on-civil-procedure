@@ -1,0 +1,56 @@
+rule_group_id: rule-group.rules-66
+authority_id: authority.rules-of-civil-procedure
+number: '66'
+title: PARTITION PROCEEDINGS
+order: 75
+status: in_force
+official_locator: https://www.ontario.ca/laws/regulation/900194#BK643
+provisions:
+- number: '66.01'
+  title: Where Available
+  order: 567
+  status: in_force
+  text: |-
+    66.01 (1) A person who is entitled to compel partition of land may commence an action or application under the Partition Act. O. Reg. 770/92, s. 16.
+    (2) A proceeding for partition or sale by or on behalf of a minor shall be on notice to the Children’s Lawyer. R.R.O. 1990, Reg. 194, r. 66.01 (2); O. Reg. 69/95, s. 19.
+  text_sha256: 070e471b170d28c7740089004e6a470540741cd0922f1662c5e69816f662889d
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK644
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 66.01 (1)
+    text: 66.01 (1) A person who is entitled to compel partition of land may commence an action or application
+      under the Partition Act. O. Reg. 770/92, s. 16.
+    text_sha256: ea1a1b58453d67a43f5c2a433406320f74b08cc196804fd58bd278570d2ea43a
+    source_lines:
+    - 1
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 66.01 (2)
+    text: (2) A proceeding for partition or sale by or on behalf of a minor shall be on notice to the
+      Children’s Lawyer. R.R.O. 1990, Reg. 194, r. 66.01 (2); O. Reg. 69/95, s. 19.
+    text_sha256: 80e984a5f0d0b0fa0184d070eafa8adbe34f94fca0e12d375a64ff3fbea6da3c
+    source_lines:
+    - 2
+- number: '66.02'
+  title: Form of Judgment
+  order: 568
+  status: in_force
+  text: 66.02 A judgment for partition or sale shall be in Form 66A. R.R.O. 1990, Reg. 194, r. 66.02.
+  text_sha256: faaffa0fabed2d9a72079d6201823be873c52d796875238b72f8facf58f6c4be
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK645
+- number: '66.03'
+  title: Proceeds of Sale
+  order: 569
+  status: in_force
+  text: 66.03 All money realized in a partition proceeding from sale of land shall forthwith be paid into
+    court, unless the parties agree otherwise, and no money shall be distributed or paid out except by
+    order of a judge or, on a reference, by order of the referee. O. Reg. 396/91, s. 13.
+  text_sha256: 4da1658b0a21e1e91e0e5f9e4e087f3e1131433d7ff5a7e802cef40d785f9c1b
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK646
+as_of_date: 2026-09-01
+verified_on: 2026-09-03
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK643

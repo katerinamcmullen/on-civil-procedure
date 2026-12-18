@@ -1,0 +1,189 @@
+rule_group_id: rule-group.rules-33
+authority_id: authority.rules-of-civil-procedure
+number: '33'
+title: MEDICAL EXAMINATION OF PARTIES
+order: 42
+status: in_force
+official_locator: https://www.ontario.ca/laws/regulation/900194#BK323
+provisions:
+- number: '33.01'
+  title: Motion for Medical Examination
+  order: 282
+  status: in_force
+  text: 33.01 A motion by an adverse party for an order under section 105 of the Courts of Justice Act
+    for the physical or mental examination of a party whose physical or mental condition is in question
+    in a proceeding shall be made on notice to every other party. R.R.O. 1990, Reg. 194, r. 33.01.
+  text_sha256: 7457145c6908754768b918cf54c1446f25756cbaeb542709ce76fa02592751a4
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK324
+- number: '33.02'
+  title: Order for Examination
+  order: 283
+  status: in_force
+  text: |-
+    Contents of Order
+    33.02 (1) An order under section 105 of the Courts of Justice Act may specify the time, place and purpose of the examination and shall name the health practitioner or practitioners by whom it is to be conducted. R.R.O. 1990, Reg. 194, r. 33.02 (1).
+    Further Examinations
+    (2) The court may order a second examination or further examinations on such terms respecting costs and other matters as are just. R.R.O. 1990, Reg. 194, r. 33.02 (2).
+  text_sha256: bb52098790a2994563b0c4655c4ee11983cac60deedbc1463d093b208c22e844
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK325
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 33.02 (1)
+    heading: Contents of Order
+    heading_source_line: 1
+    text: 33.02 (1) An order under section 105 of the Courts of Justice Act may specify the time, place
+      and purpose of the examination and shall name the health practitioner or practitioners by whom it
+      is to be conducted. R.R.O. 1990, Reg. 194, r. 33.02 (1).
+    text_sha256: 6b907bf1ee5c5437ebcdb11369f916ad72beb0ca839ec08634a44a9cdaccd5f2
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 33.02 (2)
+    heading: Further Examinations
+    heading_source_line: 3
+    text: (2) The court may order a second examination or further examinations on such terms respecting
+      costs and other matters as are just. R.R.O. 1990, Reg. 194, r. 33.02 (2).
+    text_sha256: 8b4d5c54b7926d20d05944486ecf9e84225e84db01f4fabe73bd24c383098071
+    source_lines:
+    - 4
+- number: '33.03'
+  title: Dispute as to Scope of Examination
+  order: 284
+  status: in_force
+  text: 33.03 The court may on motion determine any dispute relating to the scope of an examination. R.R.O.
+    1990, Reg. 194, r. 33.03.
+  text_sha256: fa9b3d2c1265b17b2511aa450c8090f9890df2861b4f711101a183c1451fd136
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK326
+- number: '33.04'
+  title: Provision of Information to Party Obtaining Order
+  order: 285
+  status: in_force
+  text: |-
+    Interpretation
+    33.04 (1) Subrule 30.01 (1) (meaning of “document”, “power”) applies to subrule (2). R.R.O. 1990, Reg. 194, r. 33.04 (1).
+    Party to be Examined must Provide Information
+    (2) The party to be examined shall, unless the court orders otherwise, provide to the party obtaining the order, at least seven days before the examination, a copy of,
+    (a) any report made by a health practitioner who has treated or examined the party to be examined in respect of the mental or physical condition in question, other than a practitioner whose report was made in preparation for contemplated or pending litigation and for no other purpose, and whom the party to be examined undertakes not to call as a witness at the hearing; and
+    (b) any hospital record or other medical document relating to the mental or physical condition in question that is in the possession, control or power of the party other than a document made in preparation for contemplated or pending litigation and for no other purpose, and in respect of which the party to be examined undertakes not to call evidence at the hearing. R.R.O. 1990, Reg. 194, r. 33.04 (2).
+  text_sha256: feb3122c336953bb93b0d94172da56acedd1fbc01a14fab805697332cf277cc8
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK327
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 33.04 (1)
+    heading: Interpretation
+    heading_source_line: 1
+    text: 33.04 (1) Subrule 30.01 (1) (meaning of “document”, “power”) applies to subrule (2). R.R.O.
+      1990, Reg. 194, r. 33.04 (1).
+    text_sha256: 98bd7186a2b9e0d83fa61c527f2cac39e23ae065f1a0af6b38b00f90ac217473
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 33.04 (2)
+    heading: Party to be Examined must Provide Information
+    heading_source_line: 3
+    text: (2) The party to be examined shall, unless the court orders otherwise, provide to the party
+      obtaining the order, at least seven days before the examination, a copy of,
+    text_sha256: 1211613caebd310db359eebf104721fb0ac143c8522539cefa659ee55f6c3aa3
+    source_lines:
+    - 4
+  - key: subrule-2.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-2
+    pinpoint: rule 33.04 (2) (a)
+    text: (a) any report made by a health practitioner who has treated or examined the party to be examined
+      in respect of the mental or physical condition in question, other than a practitioner whose report
+      was made in preparation for contemplated or pending litigation and for no other purpose, and whom
+      the party to be examined undertakes not to call as a witness at the hearing; and
+    text_sha256: fb563d46b8478e6e161a2cfb12a72f9d6ccbe733d5ab13cafe913098544d8bb5
+    source_lines:
+    - 5
+  - key: subrule-2.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-2
+    pinpoint: rule 33.04 (2) (b)
+    text: (b) any hospital record or other medical document relating to the mental or physical condition
+      in question that is in the possession, control or power of the party other than a document made
+      in preparation for contemplated or pending litigation and for no other purpose, and in respect of
+      which the party to be examined undertakes not to call evidence at the hearing. R.R.O. 1990, Reg.
+      194, r. 33.04 (2).
+    text_sha256: ef07e6f2786b408a03b37da9599183bf99f32303abef6f4f32a581a9ef732e25
+    source_lines:
+    - 6
+- number: '33.05'
+  title: Who may Attend On Examination
+  order: 286
+  status: in_force
+  text: 33.05 No person other than the person being examined, the examining health practitioner and such
+    assistants as the practitioner requires for the purpose of the examination shall be present at the
+    examination, unless the court orders otherwise. R.R.O. 1990, Reg. 194, r. 33.05.
+  text_sha256: 071a85ead233d0f8a95f20c0771a911553093620d2956be61d656418a5dccff6
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK328
+- number: '33.06'
+  title: Medical Reports
+  order: 287
+  status: in_force
+  text: |-
+    Preparation of Report
+    33.06 (1) After conducting an examination, the examining health practitioner shall prepare a written report setting out his or her observations, the results of any tests made and his or her conclusions, diagnosis and prognosis and shall forthwith provide the report to the party who obtained the order. R.R.O. 1990, Reg. 194, r. 33.06 (1).
+    Service of Report
+    (2) The party who obtained the order shall forthwith serve the report on every other party. R.R.O. 1990, Reg. 194, r. 33.06 (2).
+  text_sha256: 156c36f71a370f52969070ea1ee4310d0ffbecaf1cb10dc9d0751872833a4384
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK329
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 33.06 (1)
+    heading: Preparation of Report
+    heading_source_line: 1
+    text: 33.06 (1) After conducting an examination, the examining health practitioner shall prepare a
+      written report setting out his or her observations, the results of any tests made and his or her
+      conclusions, diagnosis and prognosis and shall forthwith provide the report to the party who obtained
+      the order. R.R.O. 1990, Reg. 194, r. 33.06 (1).
+    text_sha256: e87be6385c95a235ba44cd179b7830cb7e5843f4b56c8af132adda73438c61e2
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 33.06 (2)
+    heading: Service of Report
+    heading_source_line: 3
+    text: (2) The party who obtained the order shall forthwith serve the report on every other party.
+      R.R.O. 1990, Reg. 194, r. 33.06 (2).
+    text_sha256: 64f2ca661be47e67fbb51b9b1ec21b161e932a94130e3b5c61341649762252aa
+    source_lines:
+    - 4
+- number: '33.07'
+  title: Penalty for Failure to Comply
+  order: 288
+  status: in_force
+  text: 33.07 A party who fails to comply with section 105 of the Courts of Justice Act or an order made
+    under that section or with rule 33.04 is liable, if a plaintiff or applicant, to have the proceeding
+    dismissed or, if a defendant or respondent, to have the statement of defence or affidavit in response
+    to the application struck out. R.R.O. 1990, Reg. 194, r. 33.07.
+  text_sha256: 5533f278783c7260ccf06e7f83fb4d0219cb596d176ba72f5cdd4c2dd9bc86e3
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK330
+- number: '33.08'
+  title: Examination by Consent
+  order: 289
+  status: in_force
+  text: 33.08 Rules 33.01 to 33.07 apply to a physical or mental examination conducted on the consent
+    in writing of the parties, except to the extent that they are waived by the consent. R.R.O. 1990,
+    Reg. 194, r. 33.08.
+  text_sha256: ae658aac5427f55c42fbee47d39da18b893dcf75e13f827141708c374db0faac
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK331
+as_of_date: 2026-09-01
+verified_on: 2026-09-03
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK323

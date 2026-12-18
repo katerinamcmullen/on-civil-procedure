@@ -1,0 +1,51 @@
+issue_id: issue.estate-no-longer-small-after-additional-assets
+name: Estate no longer small after additional assets
+scope: >-
+  Ordinary Rule 74 appointment route and automatic small-estate certificate
+  revocation when later assets take the estate outside the small-estate class
+  under Rule 74.1.06.
+aliases:
+  - estate ceases to be small
+  - additional assets exceed small estate route
+  - replace small estate certificate with Rule 74 appointment
+stages:
+  - after a small-estate certificate is issued
+  - transitioning to an ordinary estate certificate
+postures:
+  - later-discovered assets mean the estate is no longer small
+  - an ordinary Rule 74 appointment certificate has issued
+entry_cues:
+  - additional estate assets discovered
+  - application under Rule 74
+  - small estate certificate deemed revoked
+governing_tests:
+  - Were additional assets discovered after a small-estate certificate or amendment issued?
+  - Do those assets mean the estate is no longer a small estate?
+  - Has an ordinary Rule 74 appointment certificate issued for the estate?
+factual_forks:
+  - Once the estate ceases to be small, the named trustee may use the ordinary Rule 74 appointment route.
+  - The small-estate certificate is revoked automatically only when the ordinary appointment certificate issues.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.small-estate-definition-and-rule-choice
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.estate-trustee-appointment-application-material
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-74.1.06
+completeness_items:
+  - Ordinary Rule 74 application route after later assets take the estate outside the small-estate class under subrule 74.1.06 (1).
+  - Deemed revocation on ordinary appointment-certificate issuance under subrule 74.1.06 (2).
+limits:
+  - >-
+    This room does not discover or value assets, apply the statutory threshold,
+    or determine whether an ordinary appointment certificate should issue.
+  - >-
+    It does not apply for, issue, or revoke a certificate.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK696

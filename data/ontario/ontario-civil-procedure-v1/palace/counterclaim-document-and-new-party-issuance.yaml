@@ -1,0 +1,67 @@
+issue_id: issue.counterclaim-document-and-new-party-issuance
+name: Counterclaim document and new-party issuance
+scope: >-
+  The combined defence-and-counterclaim document and title, plus issuance,
+  timing or leave, and second-title requirements when a counterclaim adds a
+  nonparty under Rules 27.02 and 27.03.
+aliases:
+  - Rule 27 statement of defence and counterclaim same document
+  - counterclaim adds nonparty must be issued
+  - new counterclaim defendant issuance before default or with leave
+  - counterclaim second title of proceeding
+stages:
+  - preparing and issuing a counterclaim
+postures:
+  - a counterclaim is being included with a statement of defence
+  - a counterclaim names someone not already in the main action
+  - the ordinary defence period may have expired or default may have occurred
+entry_cues:
+  - combined statement of defence and counterclaim
+  - new nonparty counterclaim defendant
+  - issue within defence time or before noted default
+  - later issuance with court leave
+  - second plaintiff-by-counterclaim title
+governing_tests:
+  - Is the counterclaim included in and titled with the statement of defence?
+  - Is every counterclaim defendant already a main-action party?
+  - Is issuance within the Rule 18.01 period or before noting default?
+  - If later, has the court granted leave?
+  - Does the second title identify every plaintiff and defendant by counterclaim?
+factual_forks:
+  - A counterclaim and statement of defence form one titled document.
+  - An existing-party-only counterclaim begins by delivery without issuance.
+  - A counterclaim adding a nonparty must be issued.
+  - >-
+    Issuance occurs within the defence period or before noting default; later
+    issuance requires leave.
+  - The issued pleading carries a second counterclaim title.
+edges:
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.counterclaim-delivery-new-party-service-and-proof
+  - relation: affects
+    target_kind: issue
+    target_id: issue.originating-process-commencement-exceptions-and-later-facts
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-27.02
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-27.03
+completeness_items:
+  - Counterclaim, same document, statement of defence, and combined title.
+  - >-
+    Nonparty status, issuance, defence period, noted default, later timing,
+    court leave, and every second-title role.
+limits:
+  - >-
+    This room does not determine party status, calculate a period, establish
+    default, decide leave, or assess the contents or sufficiency of either title.
+  - >-
+    It does not draft, issue, deliver, serve, or file a pleading, add a party,
+    note default, bring a motion, grant leave, or update a proceeding.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK247

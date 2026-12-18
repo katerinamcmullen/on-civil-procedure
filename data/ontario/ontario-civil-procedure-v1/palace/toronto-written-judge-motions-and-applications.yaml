@@ -1,0 +1,55 @@
+issue_id: issue.toronto-written-judge-motions-and-applications
+name: Toronto written judge motions and applications
+scope: >-
+  Toronto's in-writing route for judge motions and applications made without
+  notice, on all-party consent, or on a confirmed unopposed basis.
+stages:
+  - selecting the hearing route for a judge motion or application
+postures:
+  - the matter is made without notice
+  - every party consents
+  - every responding party confirms the matter is unopposed
+factual_forks:
+  - Any of the three stated postures uses the written-hearing route.
+  - Searchable PDF filing is available through the Ontario Courts Public Portal.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.toronto-rule7-and-consent-written-matters
+  - relation: affects
+    target_kind: issue
+    target_id: issue.written-motion-routes-and-response
+  - relation: affects
+    target_kind: issue
+    target_id: issue.application-rule-scope-and-judge
+  - relation: affects
+    target_kind: issue
+    target_id: issue.provincial-motion-and-application-hearing-modes
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-civil-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-civil-25-written-judge-matters
+completeness_items:
+  - Without-notice, all-party-consent, and confirmed-unopposed routes.
+  - Written hearing and searchable portal filing.
+  - Shared Rule 37, Rule 38, and provincial hearing-mode context.
+limits:
+  - >-
+    This room does not determine notice, consent, opposition, admissibility,
+    PDF searchability, or whether a judge will order another mode.
+  - >-
+    It does not prepare, serve, file, upload, confirm, hear, or decide a matter.
+coverage: reviewed
+as_of_date: 2026-03-17
+verified_on: 2026-08-13
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-toronto-region/#D2_Civil_Matters_before_a_Judge

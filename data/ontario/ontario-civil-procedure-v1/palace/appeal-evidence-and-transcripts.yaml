@@ -1,0 +1,80 @@
+issue_id: issue.appeal-evidence-and-transcripts
+name: Appeal evidence and transcripts
+scope: >-
+  Appellant and respondent evidence certificates, an agreement respecting
+  evidence, transcript ordering and completion, and unnecessary-evidence costs
+  under Rule 61.05, together with Ontario's administrative route for arranging
+  a court transcript with an authorized transcriptionist.
+aliases:
+  - Rule 61.05 evidence certificate
+  - appeal transcript order proof
+  - agreement respecting appeal evidence
+stages:
+  - commencing and preparing an appeal
+  - defining the appellate record
+  - ordering and completing transcripts
+  - arranging a court transcript with an authorized transcriptionist
+postures:
+  - the appellant identifies evidence needed for the appeal
+  - the respondent confirms or changes the proposed evidence
+  - the parties agree on documents and transcripts instead
+  - a court transcript must be ordered from an authorized court transcriptionist
+entry_cues:
+  - appellant or respondent certificate respecting evidence
+  - fifteen-day respondent period
+  - thirty-day evidence agreement or transcript proof
+  - unnecessary transcript or exhibit costs
+governing_tests:
+  - Which portions of the evidence are required for the appeal?
+  - Did the respondent respond within 15 days or become deemed to confirm?
+  - Did the parties instead make the permitted evidence agreement?
+  - Was proof of ordering every remaining transcript filed within 30 days after the appeal notice filing?
+factual_forks:
+  - The parties may use certificates or the alternative agreement route.
+  - A missing respondent certificate is deemed confirmation.
+  - An appellate judge may vary the transcript requirements under Rule 61.09 (4).
+  - A previously ordered transcript must be conformed to the certificates or agreement.
+  - A requested court transcript may be subject to restrictions.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.appeals-and-review
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.appeal-records-and-appellant-factum
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-61.05
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.court-transcript-certified-record-and-use
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.court-transcript-authorized-ordering-route
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.court-transcript-restrictions-and-fee-source
+completeness_items:
+  - Appellant and respondent certificates under subrules 61.05 (1) to (3).
+  - Alternative evidence agreement under subrule 61.05 (4).
+  - Transcript ordering, modification, and completion notice under subrules 61.05 (5) to (7).
+  - Costs sanctions under subrule 61.05 (8).
+  - Authorized court-transcriptionist ordering route and direct arrangements.
+  - Restriction warning and regulated-fee source without fee amounts.
+limits:
+  - >-
+    This room does not decide what evidence is needed, whether an agreement is
+    sufficient, whether relief from the transcript requirements is in the
+    interest of justice, or whether a transcript or exhibit was unnecessary.
+  - >-
+    The Ontario ordering guidance covers court transcripts, not transcript
+    arrangements for a tribunal or board.
+  - >-
+    It does not calculate dates, decide a transcript restriction, state current
+    fee amounts, select a transcriptionist, order or modify a transcript,
+    prepare certificates, or assess costs.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK610

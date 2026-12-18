@@ -1,0 +1,54 @@
+issue_id: issue.facially-frivolous-vexatious-or-abusive-proceedings
+name: Facially frivolous, vexatious, or abusive proceedings
+scope: >-
+  Summary stay-or-dismissal screening, initiation, automatic stay, written
+  submissions, delivery, and order notice under Rule 2.1.01.
+aliases:
+  - proceeding frivolous vexatious abuse on its face
+  - court summary dismissal own initiative party request registrar notice
+  - automatic stay fifteen day ten page submission
+stages:
+  - screening a proceeding for facial abuse of process
+postures:
+  - the court acts on its own initiative
+  - a party makes the prescribed request
+  - the registrar alerts the court without a party request
+  - the plaintiff or applicant responds to screening notice
+entry_cues:
+  - stay or dismissal from face of proceeding
+  - notice automatically stays all other steps
+  - written response and reply sequence
+  - prompt copy of final screening order
+governing_tests:
+  - Does the proceeding appear on its face frivolous, vexatious, or abusive?
+  - Which court, party-request, or registrar-notification route initiated review?
+  - Has the registrar issued the court-directed notice and automatic stay?
+  - Were submissions filed within the applicable time and page limits?
+  - Were documents and the final order provided by the specified methods?
+factual_forks:
+  - Notice automatically stays the proceeding and limits steps unless the court orders otherwise.
+  - No compliant plaintiff or applicant submission permits decision without further notice.
+  - A compliant opening submission may be distributed for a responding submission.
+edges:
+  - relation: alternative_to
+    target_kind: issue
+    target_id: issue.facially-frivolous-vexatious-or-abusive-motions
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-2.1.01
+completeness_items:
+  - Screening power and three initiation routes under subrules 2.1.01 (1) to (6).
+  - Automatic stay and written-submission process under subrules 2.1.01 (7) and (8).
+  - Delivery, receipt, and final-order notice under subrules 2.1.01 (9) to (11).
+limits:
+  - >-
+    This room does not decide whether a proceeding is frivolous, vexatious, or
+    abusive, calculate a date, assess submissions, or predict an order.
+  - >-
+    It does not make a request, issue notice, stay, dismiss, serve, file, or act
+    in the proceeding.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK16

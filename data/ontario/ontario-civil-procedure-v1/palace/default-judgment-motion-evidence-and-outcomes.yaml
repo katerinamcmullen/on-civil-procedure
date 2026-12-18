@@ -1,0 +1,71 @@
+issue_id: issue.default-judgment-motion-evidence-and-outcomes
+name: Default-judgment motion, evidence, and outcomes
+scope: >-
+  A judge motion on an unsigned claim after noting default, the affidavit rule
+  for unliquidated damages, and the available motion and trial routes under
+  Rule 19.05.
+aliases:
+  - move before judge default judgment unsigned claim
+  - unliquidated damages affidavit evidence default
+  - grant judgment dismiss action proceed trial oral evidence
+  - default judgment motion at trial
+stages:
+  - seeking default judgment by motion
+  - deciding whether the claim proceeds to trial
+postures:
+  - a defendant has been noted in default
+  - default judgment has not been signed on the claim
+  - the claim seeks unliquidated damages
+  - the action is proceeding to trial
+entry_cues:
+  - judge motion for judgment on statement of claim
+  - affidavit evidence for unliquidated damages
+  - judgment dismissal or oral-evidence trial
+  - motion made at trial
+governing_tests:
+  - Has the defendant been noted in default and is the claim still unsigned?
+  - Does the claim seek unliquidated damages requiring affidavit evidence?
+  - Which judgment, dismissal, or trial outcome does the judge select?
+  - Is the motion being made at trial after the action was sent there?
+factual_forks:
+  - The motion reaches any claim not already resolved by signed default judgment.
+  - Unliquidated damages trigger the affidavit-evidence requirement.
+  - The judge may grant judgment, dismiss, or require trial with oral evidence.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.pleadings-and-default
+  - relation: alternative_to
+    target_kind: issue
+    target_id: issue.registrar-default-judgment-claim-categories
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.default-judgment-facts-must-support-entitlement
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.default-judgment-does-not-bar-other-relief
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.setting-aside-or-varying-default-judgment
+  - relation: affects
+    target_kind: issue
+    target_id: issue.motions-and-applications
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-19.05
+completeness_items:
+  - Motion availability under subrule 19.05 (1).
+  - The unliquidated-damages evidence requirement under subrule (2).
+  - Every outcome and the at-trial route under subrules (3) and (4).
+limits:
+  - >-
+    This room does not determine default status, whether judgment was signed,
+    damages classification, evidence sufficiency, entitlement, or outcome.
+  - >-
+    It does not prepare affidavit evidence, bring or decide a motion, dismiss
+    an action, conduct a trial, hear oral evidence, or grant judgment.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK166

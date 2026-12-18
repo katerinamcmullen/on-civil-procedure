@@ -1,0 +1,63 @@
+issue_id: issue.rule-authorized-application-relief-categories
+name: Rule-authorized application relief categories
+scope: >-
+  Every Rules-authorized basis for commencing by application, including the
+  listed estate, trust, interpretation, property, transaction, ancillary,
+  Charter, and no-material-fact-dispute categories under Rule 14.05 (3).
+aliases:
+  - application route estate trust advice direction representative removal
+  - interpret will contract statute declare land interest priority
+  - approve sale mortgage lease variation trust
+  - ancillary injunction declaration receiver Charter no disputed material facts
+stages:
+  - determining whether claimed relief supports an application
+postures:
+  - the Rules expressly authorize an application
+  - estate or trust administration relief is claimed
+  - interpretation, land, transaction, ancillary, or Charter relief is claimed
+  - material facts are unlikely to require trial
+entry_cues:
+  - opinion advice or direction on estate or trust rights
+  - order representative act abstain removal replacement compensation
+  - interpret instrument or enactment and determine land interests
+  - approve arrangement transaction or trust variation
+  - ancillary equitable relief, Charter remedy, or no material factual dispute
+governing_tests:
+  - Do the Rules expressly authorize commencement by application?
+  - Does the claim fit a listed estate or trust administration category?
+  - Does it seek interpretation, land-interest, priority, or transaction approval relief?
+  - Is the equitable or receiver relief ancillary to a properly commenced application?
+  - Is a Charter remedy sought?
+  - Is a trial unlikely to be required for disputed material facts?
+factual_forks:
+  - >-
+    Estate and trust categories include advice, directions, conduct orders,
+    replacement, and compensation.
+  - Other categories cover interpretation, land interests, priorities, and specified transactions.
+  - Injunctive, mandatory, declaratory, or receiver relief must be ancillary on this route.
+  - >-
+    A Charter remedy or likely absence of material factual dispute independently
+    supports application.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.application-originating-process-and-statutory-route
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-14.05
+completeness_items:
+  - >-
+    Express Rules authorization and every relief category in clauses 14.05 (3)
+    (a) to (h), including (g.1).
+limits:
+  - >-
+    This room does not interpret an instrument or enactment, determine rights,
+    facts, disputes, ancillary status, remedy entitlement, or procedural fitness.
+  - >-
+    It does not choose strategy, commence an application, grant relief, direct
+    a representative, adjudicate land, or make an order.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK122

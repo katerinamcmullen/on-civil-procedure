@@ -1,0 +1,61 @@
+issue_id: issue.application-trial-treatment-and-estate-exception
+name: Application trial treatment and estate exception
+scope: >-
+  The Rule 38.10 (2) to (4) treatment after a whole-application or issue trial
+  direction and the Rule 74, 74.1, and 75 estate exclusions, including the Rule
+  74.18 exception.
+aliases:
+  - Rule 38.10 application treated as action after trial direction
+  - whole application trial subject to order directions
+  - application issue trial adjourned to trial judge
+  - estate application trial exception Rule 74.18
+stages:
+  - implementing an application trial direction
+postures:
+  - the whole application was directed to trial
+  - an issue in the application was directed to trial
+  - the application is under Rule 74, 74.1, or 75
+entry_cues:
+  - proceeding thereafter treated as action
+  - issue may be treated as action
+  - application adjourned to trial judge
+  - Rule 74.18 remains eligible
+governing_tests:
+  - Was the whole application or only an issue directed to trial?
+  - What directions in the trial order control action treatment?
+  - For an issue trial, did the order elect action treatment for that issue?
+  - Was the application adjourned for disposition by the trial judge?
+  - Does the estate exclusion apply or is this a Rule 74.18 application?
+factual_forks:
+  - A whole-application trial automatically changes later treatment to an action.
+  - An issue-trial order may elect action treatment only for that issue.
+  - An issue-trial order must adjourn the application to the trial judge.
+  - Listed estate applications exclude trial direction except under Rule 74.18.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.motions-and-applications
+  - relation: affects
+    target_kind: issue
+    target_id: issue.motion-conversion-and-trial-of-issue
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-38.10
+completeness_items:
+  - Whole-application action treatment and order-direction qualification in subrule 38.10 (2).
+  - >-
+    Every issue-trial action-treatment, order-direction, adjournment, and
+    trial-judge branch in subrule 38.10 (3).
+  - Every Rule 74, 74.1, 75, and Rule 74.18 exception branch in subrule 38.10 (4).
+limits:
+  - >-
+    This room does not interpret the trial order, identify the issue, determine
+    action treatment, classify an estate route, or decide the Rule 74.18 exception.
+  - >-
+    It does not convert or adjourn a proceeding, direct or conduct a trial,
+    decide an application, or apply the remaining action or estate procedure.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK395

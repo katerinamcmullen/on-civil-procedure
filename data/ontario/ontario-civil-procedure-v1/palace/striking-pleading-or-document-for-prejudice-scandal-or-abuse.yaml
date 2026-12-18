@@ -1,0 +1,54 @@
+issue_id: issue.striking-pleading-or-document-for-prejudice-scandal-or-abuse
+name: Striking a pleading or document for prejudice, scandal, or abuse
+scope: >-
+  The court's power to strike or expunge all or part of a pleading or other
+  document, with or without leave to amend, on the three Rule 25.11 grounds.
+aliases:
+  - Rule 25 strike pleading or other document
+  - expunge all or part with leave to amend
+  - prejudice or delay fair trial
+  - scandalous frivolous or vexatious pleading
+  - abuse of court process document
+stages:
+  - seeking to strike or expunge filed material
+postures:
+  - all or part of a pleading or other document is challenged
+  - leave to amend may accompany the requested relief
+entry_cues:
+  - strike out or expunge
+  - fair-trial prejudice or delay
+  - scandalous frivolous vexatious
+  - abuse of court process
+  - with or without leave to amend
+governing_tests:
+  - Is the challenged material all or part of a pleading or another document?
+  - May it prejudice or delay the fair trial of the action?
+  - Is it scandalous, frivolous, or vexatious?
+  - Is it an abuse of the court's process?
+  - Should any striking or expungement include leave to amend?
+factual_forks:
+  - The power reaches all or part of a pleading or other document.
+  - Any one of the three listed grounds may engage the power.
+  - The court may act with or without leave to amend.
+edges:
+  - relation: remedy_for
+    target_kind: issue
+    target_id: issue.pleading-material-facts-law-alternatives-and-notice
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-25.11
+completeness_items:
+  - Court power, strike, expunge, all or part, pleading, and other document.
+  - Every ground, action, fair trial, court process, and amendment-leave branch.
+limits:
+  - >-
+    This room does not decide whether a ground exists, how discretion applies,
+    whether amendment can cure a defect, or the effect of striking material.
+  - >-
+    It does not prepare or decide a motion, strike or amend a document, dismiss
+    an action, make findings, or make an order.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK237

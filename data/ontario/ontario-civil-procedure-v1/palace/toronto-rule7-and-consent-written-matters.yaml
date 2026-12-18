@@ -1,0 +1,67 @@
+issue_id: issue.toronto-rule7-and-consent-written-matters
+name: Toronto Rule 7 and consent written matters
+scope: >-
+  Toronto portal filing, confidential-material routing, court-approval record,
+  and draft-judgment delivery for Rule 7 and other consent written matters.
+stages:
+  - preparing a Rule 7 or other all-party-consent written matter
+postures:
+  - a Rule 7 application or motion proceeds in writing
+  - another motion or application proceeds in writing on all-party consent
+  - sealing or redaction is requested
+  - court-approval material or a draft judgment is being delivered
+factual_forks:
+  - Written material is filed in searchable PDF through the portal.
+  - Redacted and unredacted material use different channels.
+  - Unredacted confidential material is not uploaded to Case Center.
+  - The Rule 7.08 record includes all required approval material.
+  - The draft judgment is separately uploaded in Word format.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.toronto-written-judge-motions-and-applications
+  - relation: affects
+    target_kind: issue
+    target_id: issue.disability-settlement-written-hearing-and-public-office-report
+  - relation: affects
+    target_kind: issue
+    target_id: issue.provincial-case-center-confidential-material-routing
+  - relation: affects
+    target_kind: issue
+    target_id: issue.case-center-format-compendium-and-file-distinction
+  - relation: affects
+    target_kind: issue
+    target_id: issue.draft-order-preparation-and-content
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-civil-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-civil-33-rule7-and-consent-writing
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-7.08
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-4.05.3
+completeness_items:
+  - Searchable portal filing for Rule 7 and all-party-consent written matters.
+  - Redacted portal and unredacted email routes.
+  - Case Center exclusion for unredacted confidential material.
+  - Rule 7.08 approval record and separately uploaded Word draft judgment.
+limits:
+  - >-
+    This room does not determine consent, disability, sealing, redaction,
+    confidentiality, record sufficiency, approval, or draft-judgment content.
+  - >-
+    It does not prepare, redact, email, file, upload, approve, settle, enter, or
+    decide a matter or judgment.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-toronto-region/#D2_Civil_Matters_before_a_Judge

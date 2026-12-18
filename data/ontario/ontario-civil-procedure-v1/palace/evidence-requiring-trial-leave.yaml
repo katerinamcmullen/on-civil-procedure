@@ -1,0 +1,54 @@
+issue_id: issue.evidence-requiring-trial-leave
+name: Evidence requiring trial leave
+scope: >-
+  The conjunctive leave test and its six listed procedural failures under Rule
+  53.08.
+aliases:
+  - Rule 53.08 Evidence Admissible only with Leave
+  - Rule 53.08 trial leave
+stages:
+  - trial preparation
+  - trial
+postures:
+  - evidence is admissible only with leave because of a listed failure
+  - a party offers a reasonable explanation for a listed failure
+  - prejudice, costs, an adjournment, or trial delay is in issue
+entry_cues:
+  - Rule 53.08 leave for evidence
+  - listed disclosure, discovery, expert-report, or witness-disclosure failure
+governing_tests:
+  - Is the failure governed by one of the six provisions listed in subrule 53.08 (2)?
+  - Has the responsible party provided a reasonable explanation for the failure?
+  - Could opposing-party prejudice be compensated by costs or an adjournment?
+  - Would granting leave cause undue delay in the conduct of the trial?
+factual_forks:
+  - The Rule 53.08 test applies only to the six listed procedural failures.
+  - A reasonable explanation is required together with both no-prejudice and no-delay conditions.
+  - Compensable prejudice is distinguished from prejudice that costs or an adjournment cannot address.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.trial-and-evidence
+  - relation: affects
+    target_kind: issue
+    target_id: issue.expert-reports-and-testimony
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-53.08
+completeness_items:
+  - The reasonable-explanation, prejudice, and delay conditions in subrule 53.08 (1).
+  - The six provisions listed in subrule 53.08 (2).
+limits:
+  - >-
+    This room does not decide whether an explanation is reasonable, whether
+    prejudice is compensable, whether delay is undue, or whether leave should
+    be granted.
+  - >-
+    It is not a general late-evidence regime and does not summarize every
+    underlying disclosure, discovery, expert-report, or witness-disclosure
+    obligation listed in subrule 53.08 (2).
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK516

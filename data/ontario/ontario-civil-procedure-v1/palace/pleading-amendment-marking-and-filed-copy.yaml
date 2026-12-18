@@ -1,0 +1,58 @@
+issue_id: issue.pleading-amendment-marking-and-filed-copy
+name: Pleading amendment marking and filed copy
+scope: >-
+  Face-of-copy and fresh-copy routes, underlining, registrar notation, and
+  marking repeated amendments under Rule 26.03.
+aliases:
+  - Rule 26 how pleading amendment made
+  - amendment on face of court office copy
+  - fresh amended pleading original date
+  - registrar notes amendment date and authority
+  - extra underline for repeated amendment
+stages:
+  - recording an authorized pleading amendment
+postures:
+  - an amendment is ready to be placed on the filed pleading
+  - the amendment may be too extensive for a readable marked copy
+  - the pleading has already been amended one or more times
+entry_cues:
+  - face of filed copy
+  - fresh copy marked amended
+  - original pleading date retained
+  - amended wording underlined
+  - registrar notation
+  - additional line per amendment occasion
+governing_tests:
+  - Can the amendment be read conveniently on the face of the filed copy?
+  - Does its extent require a fresh copy of the original pleading as amended?
+  - Does the fresh copy retain the original date and identify itself as amended?
+  - Is amended wording underlined and registrar notation complete?
+  - How many prior amendment occasions require additional underlining?
+factual_forks:
+  - The ordinary route marks the face of the copy filed in the court office.
+  - An extensive, difficult-to-read amendment requires a fresh amended copy.
+  - Each later amendment occasion adds another underline.
+edges:
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.amended-pleading-service-and-originating-process-branches
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-26.03
+completeness_items:
+  - >-
+    Filed copy, amendment extent, reading difficulty, fresh copy, original date,
+    title, and amended label.
+  - Underlining, original wording, registrar, date, authority, and every occasion.
+limits:
+  - >-
+    This room does not decide whether an amendment is extensive, readable, or
+    authorized, determine its date or authority, or count prior amendments.
+  - >-
+    It does not alter, title, underline, file, or accept a pleading, make a
+    registrar notation, or correct the court record.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK241

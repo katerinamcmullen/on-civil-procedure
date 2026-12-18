@@ -1,0 +1,1293 @@
+rule_group_id: rule-group.rules-34
+authority_id: authority.rules-of-civil-procedure
+number: '34'
+title: PROCEDURE ON ORAL EXAMINATIONS
+order: 43
+status: in_force
+official_locator: https://www.ontario.ca/laws/regulation/900194#BK333
+provisions:
+- number: '34.01'
+  title: Application of the Rule
+  order: 290
+  status: in_force
+  text: |-
+    34.01 Rules 34.02 to 34.19 apply to,
+    (a) an oral examination for discovery under Rule 31;
+    (b) the taking of evidence before trial under rule 36.01, subject to rule 36.02;
+    (c) a cross-examination on an affidavit for use on a motion or application under rule 39.02;
+    (d) the examination out of court of a witness before the hearing of a pending motion or application under rule 39.03; and
+    (e) an examination in aid of execution under rule 60.18. R.R.O. 1990, Reg. 194, r. 34.01.
+  text_sha256: f8e56765a2a68e8d5a474818aaa4981b74d080a5982f3e9183e6a101a7d787eb
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK334
+  root_source_lines:
+  - 1
+  passages:
+  - key: clause-a
+    kind: clause
+    label: (a)
+    pinpoint: rule 34.01 (a)
+    text: (a) an oral examination for discovery under Rule 31;
+    text_sha256: ee63dc6c551e4986fd0e78c11330c0552a6bae00a6505a29327f49432d7fa383
+    source_lines:
+    - 2
+  - key: clause-b
+    kind: clause
+    label: (b)
+    pinpoint: rule 34.01 (b)
+    text: (b) the taking of evidence before trial under rule 36.01, subject to rule 36.02;
+    text_sha256: a7ebb741da3ca26bfdbded86274ecf4c104e212dbe9f0a9d143ad6e85c0a4df2
+    source_lines:
+    - 3
+  - key: clause-c
+    kind: clause
+    label: (c)
+    pinpoint: rule 34.01 (c)
+    text: (c) a cross-examination on an affidavit for use on a motion or application under rule 39.02;
+    text_sha256: bfe154ec6b10f278171e2ff87e3013c0f003b2f878df10fa862db3e476b7fdd5
+    source_lines:
+    - 4
+  - key: clause-d
+    kind: clause
+    label: (d)
+    pinpoint: rule 34.01 (d)
+    text: (d) the examination out of court of a witness before the hearing of a pending motion or application
+      under rule 39.03; and
+    text_sha256: 393f6a947b314615b7b7f37a6624557fc2e78e0d6c7a2e634a530096a20a5f81
+    source_lines:
+    - 5
+  - key: clause-e
+    kind: clause
+    label: (e)
+    pinpoint: rule 34.01 (e)
+    text: (e) an examination in aid of execution under rule 60.18. R.R.O. 1990, Reg. 194, r. 34.01.
+    text_sha256: 749731f98b45c953ff939690fb45d4fda4e967dbf094fdb96755699dd3f34414
+    source_lines:
+    - 6
+- number: '34.02'
+  title: Before Whom to be Held
+  order: 291
+  status: in_force
+  text: |-
+    34.02 (1) An oral examination to be held in Ontario shall be held at a time and place set out in the notice of examination or summons to a witness, before a person assigned by,
+    (a) an official examiner;
+    (b) a reporting service agreed on by the parties; or
+    (c) a reporting service named by the examining party. O. Reg. 171/98, s. 8.
+    (2) A person who objects to being examined at the time or place set out in the notice of examination or before a person assigned under subrule (1) may make a motion to show that the time, place or person is unsuitable for the proper conduct of the examination. O. Reg. 171/98, s. 8.
+    (3) If a motion under subrule (2) is dismissed, the court shall fix the responding party’s costs on a substantial indemnity basis and order the moving party to pay them forthwith, unless the court is satisfied that the making of the motion, although unsuccessful, was nevertheless reasonable. O. Reg. 171/98, s. 8; O. Reg. 284/01, s. 8.
+  text_sha256: 9a304c5382220623198efe525af65641589b6ea18c8ff64d44c8adffa72b23ce
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK335
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 34.02 (1)
+    text: 34.02 (1) An oral examination to be held in Ontario shall be held at a time and place set out
+      in the notice of examination or summons to a witness, before a person assigned by,
+    text_sha256: c685be5987e98bd6d7a3e4649f79776da9a09fc19a53b86b3698f209a7109be0
+    source_lines:
+    - 1
+  - key: subrule-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1
+    pinpoint: rule 34.02 (1) (a)
+    text: (a) an official examiner;
+    text_sha256: 285104c2d51d5b6f42bf54a77310c0be48597fec743125b991b2cd26d5f71d37
+    source_lines:
+    - 2
+  - key: subrule-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1
+    pinpoint: rule 34.02 (1) (b)
+    text: (b) a reporting service agreed on by the parties; or
+    text_sha256: e0772be4d7e5f41c39dbcff7255cefe84dbc9b75aafbbc6cc9dfa2cfef2fbec4
+    source_lines:
+    - 3
+  - key: subrule-1.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-1
+    pinpoint: rule 34.02 (1) (c)
+    text: (c) a reporting service named by the examining party. O. Reg. 171/98, s. 8.
+    text_sha256: cdc169b4d28bef991b4126031c2a602fee4a54721bf060ea9c84fb83f39500a7
+    source_lines:
+    - 4
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 34.02 (2)
+    text: (2) A person who objects to being examined at the time or place set out in the notice of examination
+      or before a person assigned under subrule (1) may make a motion to show that the time, place or
+      person is unsuitable for the proper conduct of the examination. O. Reg. 171/98, s. 8.
+    text_sha256: 99d99d00bcb05b77556ca02f2fea55d5fdca4d3225fe71f2bd9efe8acf76604b
+    source_lines:
+    - 5
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 34.02 (3)
+    text: (3) If a motion under subrule (2) is dismissed, the court shall fix the responding party’s costs
+      on a substantial indemnity basis and order the moving party to pay them forthwith, unless the court
+      is satisfied that the making of the motion, although unsuccessful, was nevertheless reasonable.
+      O. Reg. 171/98, s. 8; O. Reg. 284/01, s. 8.
+    text_sha256: ae7c28d9422c1e7d0df30608b215c7edabc01447e04bdb549f47f2adec69ff96
+    source_lines:
+    - 6
+- number: '34.03'
+  title: Place of Examination
+  order: 292
+  status: in_force
+  text: 34.03 Where the person to be examined resides in Ontario, the examination shall take place in
+    the county in which the person resides, unless the court orders or the person to be examined and all
+    the parties agree otherwise. R.R.O. 1990, Reg. 194, r. 34.03.
+  text_sha256: 3715ce84d91cb45b46004560ada6df2cdeeb29b5af64395d202c3ad95705fb2b
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK336
+- number: '34.04'
+  title: How Attendance Required
+  order: 293
+  status: in_force
+  text: |-
+    Party
+    34.04 (1) Where the person to be examined is a party to the proceeding, a notice of examination (Form 34A) shall be served,
+    (a) on the party’s lawyer of record; or
+    (b) where the party acts in person, on the party, personally or by an alternative to personal service. R.R.O. 1990, Reg. 194, r. 34.04 (1); O. Reg. 739/94, s. 2 (1); O. Reg. 575/07, s. 20 (1).
+    Person Examined on Behalf or in Place of Party
+    (2) Where a person is to be examined for discovery or in aid of execution on behalf or in place of a party, a notice of examination shall be served,
+    (a) on the party’s lawyer of record; or
+    (b) on the person to be examined, personally and not by an alternative to personal service. R.R.O. 1990, Reg. 194, r. 34.04 (2); O. Reg. 575/07, s. 20 (2).
+    Deponent of Affidavit
+    (3) Where a person is to be cross-examined on an affidavit, a notice of examination shall be served,
+    (a) on the lawyer for the party who filed the affidavit; or
+    (b) where the party who filed the affidavit acts in person, on the person to be cross-examined, personally and not by an alternative to personal service. R.R.O. 1990, Reg. 194, r. 34.04 (3); O. Reg. 739/94, s. 2 (2); O. Reg. 575/07, s. 1.
+    Others
+    (4) Where the person to be examined,
+    (a) is neither a party nor a person referred to in subrule (2) or (3); and
+    (b) resides in Ontario,
+    the person shall be served with a summons to witness (Form 34B), personally and not by an alternative to personal service. R.R.O. 1990, Reg. 194, r. 34.04 (4).
+    Attendance Money
+    (5) When a summons to witness is served on a witness, attendance money calculated in accordance with Tariff A shall be paid or tendered to the witness at the same time. R.R.O. 1990, Reg. 194, r. 34.04 (5).
+    Summons may be Issued in Blank
+    (6) On the request of a party or a lawyer and on payment of the prescribed fee, a registrar shall sign, seal and issue a blank summons to witness and the party or lawyer may complete the summons and insert the names of any number of witnesses. R.R.O. 1990, Reg. 194, r. 34.04 (6); O. Reg. 575/07, s. 1.
+    Person Outside Ontario
+    (7) Rule 53.05 (summons to a witness outside Ontario) applies to the securing of the attendance for examination of a person outside Ontario and the attendance money paid or tendered to the person shall be calculated in accordance with the Interprovincial Summonses Act. R.R.O. 1990, Reg. 194, r. 34.04 (7).
+    Person in Custody
+    (8) Rule 53.06 (compelling attendance of witness in custody) applies to the securing of the attendance for examination of a person in custody. R.R.O. 1990, Reg. 194, r. 34.04 (8).
+  text_sha256: a6d70bfb29c8bcdbf46f0d5b3cffbda298ce5b627479a9c66994bb238e70cdab
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK337
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 34.04 (1)
+    heading: Party
+    heading_source_line: 1
+    text: 34.04 (1) Where the person to be examined is a party to the proceeding, a notice of examination
+      (Form 34A) shall be served,
+    text_sha256: 13aece98ec6eb9ffe4406372e18c6f0b970fd271d398b14f6bbfae9545b49a27
+    source_lines:
+    - 2
+  - key: subrule-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1
+    pinpoint: rule 34.04 (1) (a)
+    text: (a) on the party’s lawyer of record; or
+    text_sha256: 626b4838d8bca7221f8b0a8806fffcc5ca4ec0e6d98ebca274bf43ef6b191ebc
+    source_lines:
+    - 3
+  - key: subrule-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1
+    pinpoint: rule 34.04 (1) (b)
+    text: (b) where the party acts in person, on the party, personally or by an alternative to personal
+      service. R.R.O. 1990, Reg. 194, r. 34.04 (1); O. Reg. 739/94, s. 2 (1); O. Reg. 575/07, s. 20 (1).
+    text_sha256: a06c8bcccda45e2537edb5f89d2a1d43597eb20d90c0019a9c5fe19914d89626
+    source_lines:
+    - 4
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 34.04 (2)
+    heading: Person Examined on Behalf or in Place of Party
+    heading_source_line: 5
+    text: (2) Where a person is to be examined for discovery or in aid of execution on behalf or in place
+      of a party, a notice of examination shall be served,
+    text_sha256: f8dccb80f3161123a57f01a3727dd215f626eb58dcba3935c80bcf8fe986efaa
+    source_lines:
+    - 6
+  - key: subrule-2.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-2
+    pinpoint: rule 34.04 (2) (a)
+    text: (a) on the party’s lawyer of record; or
+    text_sha256: 626b4838d8bca7221f8b0a8806fffcc5ca4ec0e6d98ebca274bf43ef6b191ebc
+    source_lines:
+    - 7
+  - key: subrule-2.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-2
+    pinpoint: rule 34.04 (2) (b)
+    text: (b) on the person to be examined, personally and not by an alternative to personal service.
+      R.R.O. 1990, Reg. 194, r. 34.04 (2); O. Reg. 575/07, s. 20 (2).
+    text_sha256: c29d90c767421ce6c1d9d16b8d2111eb8163547cd5f5e2275a1a0bcc15f31f32
+    source_lines:
+    - 8
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 34.04 (3)
+    heading: Deponent of Affidavit
+    heading_source_line: 9
+    text: (3) Where a person is to be cross-examined on an affidavit, a notice of examination shall be
+      served,
+    text_sha256: f7a5399b487b91fed088368469bc28fab6b23c6958181b621d852a04b0187baf
+    source_lines:
+    - 10
+  - key: subrule-3.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-3
+    pinpoint: rule 34.04 (3) (a)
+    text: (a) on the lawyer for the party who filed the affidavit; or
+    text_sha256: 463bdc8830d4003fa74ce3feb6af60ad070c4fdc26238abc965a1f295e0164a4
+    source_lines:
+    - 11
+  - key: subrule-3.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-3
+    pinpoint: rule 34.04 (3) (b)
+    text: (b) where the party who filed the affidavit acts in person, on the person to be cross-examined,
+      personally and not by an alternative to personal service. R.R.O. 1990, Reg. 194, r. 34.04 (3); O.
+      Reg. 739/94, s. 2 (2); O. Reg. 575/07, s. 1.
+    text_sha256: 2e98f48eeb82f8ec9614432b33d981deaad8e2aab90cccb27be33399a15d3eeb
+    source_lines:
+    - 12
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 34.04 (4)
+    heading: Others
+    heading_source_line: 13
+    text: |-
+      (4) Where the person to be examined,
+      the person shall be served with a summons to witness (Form 34B), personally and not by an alternative to personal service. R.R.O. 1990, Reg. 194, r. 34.04 (4).
+    text_sha256: 9ef3ac2fc2b0b084aa9421fa6f3078881ffbe902dcc0811974029ba8f2ea73b6
+    source_lines:
+    - 14
+    - 17
+  - key: subrule-4.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-4
+    pinpoint: rule 34.04 (4) (a)
+    text: (a) is neither a party nor a person referred to in subrule (2) or (3); and
+    text_sha256: 30eec8da97b7281628d91b47f22e789035542a906cfd55324b2db6bd123a90a9
+    source_lines:
+    - 15
+  - key: subrule-4.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-4
+    pinpoint: rule 34.04 (4) (b)
+    text: (b) resides in Ontario,
+    text_sha256: 0b8e3debe9a4f44599d901e005483802a5d0ca11b907ea76905713f47cd5421a
+    source_lines:
+    - 16
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 34.04 (5)
+    heading: Attendance Money
+    heading_source_line: 18
+    text: (5) When a summons to witness is served on a witness, attendance money calculated in accordance
+      with Tariff A shall be paid or tendered to the witness at the same time. R.R.O. 1990, Reg. 194,
+      r. 34.04 (5).
+    text_sha256: 671d1bdc552d5a856e5a0934a3fa5f0e24f62182eef6a523e714e4afce3c7fb3
+    source_lines:
+    - 19
+  - key: subrule-6
+    kind: subrule
+    label: (6)
+    pinpoint: rule 34.04 (6)
+    heading: Summons may be Issued in Blank
+    heading_source_line: 20
+    text: (6) On the request of a party or a lawyer and on payment of the prescribed fee, a registrar
+      shall sign, seal and issue a blank summons to witness and the party or lawyer may complete the summons
+      and insert the names of any number of witnesses. R.R.O. 1990, Reg. 194, r. 34.04 (6); O. Reg. 575/07,
+      s. 1.
+    text_sha256: 880366cc07406b93c87b2ab5011e305a50832d12106c577ac3790c6468b2b80a
+    source_lines:
+    - 21
+  - key: subrule-7
+    kind: subrule
+    label: (7)
+    pinpoint: rule 34.04 (7)
+    heading: Person Outside Ontario
+    heading_source_line: 22
+    text: (7) Rule 53.05 (summons to a witness outside Ontario) applies to the securing of the attendance
+      for examination of a person outside Ontario and the attendance money paid or tendered to the person
+      shall be calculated in accordance with the Interprovincial Summonses Act. R.R.O. 1990, Reg. 194,
+      r. 34.04 (7).
+    text_sha256: 8ff57d53fbda89402033be21d166e994a3bd8244d00c6ac5128b62e6c918a55d
+    source_lines:
+    - 23
+  - key: subrule-8
+    kind: subrule
+    label: (8)
+    pinpoint: rule 34.04 (8)
+    heading: Person in Custody
+    heading_source_line: 24
+    text: (8) Rule 53.06 (compelling attendance of witness in custody) applies to the securing of the
+      attendance for examination of a person in custody. R.R.O. 1990, Reg. 194, r. 34.04 (8).
+    text_sha256: d76543fb670ff4a404f8c2d673b93d79d6aa47cff713b500a343d40db711bee2
+    source_lines:
+    - 25
+- number: 34.04.1
+  title: Revoked
+  order: 294
+  status: revoked
+  text: '34.04.1 Revoked: O. Reg. 171/98, s. 9.'
+  text_sha256: 658c040fcb9a552d17198a639a3e1e39be598f283954c285da1f08e1d5786900
+  official_locator: https://www.ontario.ca/laws/regulation/900194
+- number: '34.05'
+  title: Notice of Time and Place
+  order: 295
+  status: in_force
+  text: |-
+    Person to be Examined
+    34.05 (1) Where the person to be examined resides in Ontario, he or she shall be given not less than two days notice of the time and place of the examination, unless the court orders otherwise. R.R.O. 1990, Reg. 194, r. 34.05 (1).
+    Every Other Party
+    (2) Every party to the proceeding other than the examining party shall be given not less than two days notice of the time and place of the examination. R.R.O. 1990, Reg. 194, r. 34.05 (2).
+  text_sha256: 7e5298ce323ed03a935c43ebf4b509185bd6b8ab54cd6a80b234e56cad22a8b1
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK338
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 34.05 (1)
+    heading: Person to be Examined
+    heading_source_line: 1
+    text: 34.05 (1) Where the person to be examined resides in Ontario, he or she shall be given not less
+      than two days notice of the time and place of the examination, unless the court orders otherwise.
+      R.R.O. 1990, Reg. 194, r. 34.05 (1).
+    text_sha256: ddc2b4244e798b3d13699ff5f56f817f8d56d2d6dd7f2a9db88d59719c895f35
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 34.05 (2)
+    heading: Every Other Party
+    heading_source_line: 3
+    text: (2) Every party to the proceeding other than the examining party shall be given not less than
+      two days notice of the time and place of the examination. R.R.O. 1990, Reg. 194, r. 34.05 (2).
+    text_sha256: 6dd2e4e4c2802a47ada3162245f1bd76b090b5b43b09c62f6aacca81147db006
+    source_lines:
+    - 4
+- number: '34.06'
+  title: Examinations on Consent
+  order: 296
+  status: in_force
+  text: |-
+    34.06 A person to be examined and all the parties may consent to the time and place of the examination and,
+    (a) to the minimum notice period and the form of notice; or
+    (b) to dispense with notice. R.R.O. 1990, Reg. 194, r. 34.06.
+  text_sha256: 05bb50b61266e73bcab7517835c6f65d055e6e42080f36062138aa93dde7865c
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK339
+  root_source_lines:
+  - 1
+  passages:
+  - key: clause-a
+    kind: clause
+    label: (a)
+    pinpoint: rule 34.06 (a)
+    text: (a) to the minimum notice period and the form of notice; or
+    text_sha256: ff295dc00aa4632f703a49309cc9c89ab70f64a7732b6bd104693de583bf751a
+    source_lines:
+    - 2
+  - key: clause-b
+    kind: clause
+    label: (b)
+    pinpoint: rule 34.06 (b)
+    text: (b) to dispense with notice. R.R.O. 1990, Reg. 194, r. 34.06.
+    text_sha256: bb9d8f12bc8306a1aac620d3d2c4807cb1d21cf63a1e3ffd7a5bb917918f4c25
+    source_lines:
+    - 3
+- number: '34.07'
+  title: Where Person to be Examined Resides outside Ontario
+  order: 297
+  status: in_force
+  text: |-
+    Contents of Order for Examination
+    34.07 (1) Where the person to be examined resides outside Ontario, the court may determine,
+    (a) whether the examination is to take place in or outside Ontario;
+    (b) the time and place of the examination;
+    (c) the minimum notice period;
+    (d) the person before whom the examination is to be conducted;
+    (e) the amount of attendance money to be paid to the person to be examined; and
+    (f) any other matter respecting the holding of the examination. R.R.O. 1990, Reg. 194, r. 34.07 (1).
+    Commission and Letter of Request
+    (2) Where the person is to be examined outside Ontario, the order under subrule (1) shall be in Form 34E and shall, if the moving party requests it, provide for the issuing of,
+    (a) a commission (Form 34C) authorizing the taking of evidence before a named commissioner; and
+    (b) a letter of request (Form 34D) directed to the judicial authorities of the jurisdiction in which the person is to be found, requesting the issuing of such process as is necessary to compel the person to attend and be examined before the commissioner. R.R.O. 1990, Reg. 194, r. 34.07 (2).
+    (3) The commission and letter of request shall be prepared and issued by the registrar. R.R.O. 1990, Reg. 194, r. 34.07 (3).
+    Attendance Money
+    (4) Where the person to be examined resides outside Ontario and is not a party or a person to be examined on behalf or in place of a party, the examining party shall pay or tender to the person to be examined the amount of attendance money fixed by the order under subrule (1). R.R.O. 1990, Reg. 194, r. 34.07 (4).
+    Duties of Commissioner
+    (5) A commissioner shall, to the extent that it is possible to do so, conduct the examination in the form of oral questions and answers in accordance with these rules, the law of evidence of Ontario and the terms of the commission, unless some other form of examination is required by the order or the law of the place where the examination is conducted. R.R.O. 1990, Reg. 194, r. 34.07 (5).
+    (6) As soon as the transcript of the examination is prepared, the commissioner shall,
+    (a) return the commission, together with the original transcript and exhibits, to the registrar who issued it;
+    (b) keep a copy of the transcript and, where practicable, the exhibits; and
+    (c) notify the parties who appeared at the examination that the transcript is complete and has been returned to the registrar who issued the commission. R.R.O. 1990, Reg. 194, r. 34.07 (6).
+    Examining Party to Serve Transcript
+    (7) The registrar shall send the transcript to the lawyer for the examining party and the lawyer shall forthwith serve every other party with the transcript free of charge. R.R.O. 1990, Reg. 194, r. 34.07 (7); O. Reg. 575/07, s. 1.
+  text_sha256: f7b69766c5df7eecfd70efcf5e213a7e8329105c73ed5b131a2fbd7e7da5e8a9
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK340
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 34.07 (1)
+    heading: Contents of Order for Examination
+    heading_source_line: 1
+    text: 34.07 (1) Where the person to be examined resides outside Ontario, the court may determine,
+    text_sha256: 6794c608cddd5258b7f9819e0e3c80d6365a2ae64ae61084e75b269f0a0f4775
+    source_lines:
+    - 2
+  - key: subrule-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1
+    pinpoint: rule 34.07 (1) (a)
+    text: (a) whether the examination is to take place in or outside Ontario;
+    text_sha256: ec0a705f4682e7cf98ecdc1cc76ebcb694e8439d400d90637ee69acb84602473
+    source_lines:
+    - 3
+  - key: subrule-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1
+    pinpoint: rule 34.07 (1) (b)
+    text: (b) the time and place of the examination;
+    text_sha256: d427665c488b3cacdb3cc2cddc8e881549d71f7cf0922653bab13bf40b95099f
+    source_lines:
+    - 4
+  - key: subrule-1.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-1
+    pinpoint: rule 34.07 (1) (c)
+    text: (c) the minimum notice period;
+    text_sha256: 0d9bc6daed7dcf556f62f4e866a00d2012a99e93a7ba4aed61332f5761adc117
+    source_lines:
+    - 5
+  - key: subrule-1.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-1
+    pinpoint: rule 34.07 (1) (d)
+    text: (d) the person before whom the examination is to be conducted;
+    text_sha256: 0ec5886af0791d0d917c6b45688bdc65aa03afc9efddd8dd2e873fa6df02b359
+    source_lines:
+    - 6
+  - key: subrule-1.clause-e
+    kind: clause
+    label: (e)
+    parent_key: subrule-1
+    pinpoint: rule 34.07 (1) (e)
+    text: (e) the amount of attendance money to be paid to the person to be examined; and
+    text_sha256: c079f5952641ab7fbf19cc117c63b6e01bd007ef4e48efeb36c5c3aa251c7a0d
+    source_lines:
+    - 7
+  - key: subrule-1.clause-f
+    kind: clause
+    label: (f)
+    parent_key: subrule-1
+    pinpoint: rule 34.07 (1) (f)
+    text: (f) any other matter respecting the holding of the examination. R.R.O. 1990, Reg. 194, r. 34.07
+      (1).
+    text_sha256: 6ea2f78d2063a52e2ece845c65717c32c28ef9361d440e7631859cafe6585420
+    source_lines:
+    - 8
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 34.07 (2)
+    heading: Commission and Letter of Request
+    heading_source_line: 9
+    text: (2) Where the person is to be examined outside Ontario, the order under subrule (1) shall be
+      in Form 34E and shall, if the moving party requests it, provide for the issuing of,
+    text_sha256: 9d4d5332e72d73a6b809282228b7576b13d8d9569b69db26283137ea39931454
+    source_lines:
+    - 10
+  - key: subrule-2.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-2
+    pinpoint: rule 34.07 (2) (a)
+    text: (a) a commission (Form 34C) authorizing the taking of evidence before a named commissioner;
+      and
+    text_sha256: 6c61d45cf99b11891445956256afa4fe5ba5e5a5302e4232fbe6a7d2fb5c646c
+    source_lines:
+    - 11
+  - key: subrule-2.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-2
+    pinpoint: rule 34.07 (2) (b)
+    text: (b) a letter of request (Form 34D) directed to the judicial authorities of the jurisdiction
+      in which the person is to be found, requesting the issuing of such process as is necessary to compel
+      the person to attend and be examined before the commissioner. R.R.O. 1990, Reg. 194, r. 34.07 (2).
+    text_sha256: 67c23f9ba04c19696ac2447977a16a7e1bbf5216feabfee9d03dd7600a59d9ee
+    source_lines:
+    - 12
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 34.07 (3)
+    text: (3) The commission and letter of request shall be prepared and issued by the registrar. R.R.O.
+      1990, Reg. 194, r. 34.07 (3).
+    text_sha256: 3535005cec2e0602d8d7dfcd251c9ae34da2a215b7f58a15ecb5f103004aff4c
+    source_lines:
+    - 13
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 34.07 (4)
+    heading: Attendance Money
+    heading_source_line: 14
+    text: (4) Where the person to be examined resides outside Ontario and is not a party or a person to
+      be examined on behalf or in place of a party, the examining party shall pay or tender to the person
+      to be examined the amount of attendance money fixed by the order under subrule (1). R.R.O. 1990,
+      Reg. 194, r. 34.07 (4).
+    text_sha256: 894e65a3541cd3416012317b4104d5e1e4c08d77b9552c9b4c9443b2157a3527
+    source_lines:
+    - 15
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 34.07 (5)
+    heading: Duties of Commissioner
+    heading_source_line: 16
+    text: (5) A commissioner shall, to the extent that it is possible to do so, conduct the examination
+      in the form of oral questions and answers in accordance with these rules, the law of evidence of
+      Ontario and the terms of the commission, unless some other form of examination is required by the
+      order or the law of the place where the examination is conducted. R.R.O. 1990, Reg. 194, r. 34.07
+      (5).
+    text_sha256: 538cbf171ba3024a05ec042163bf3ddc799a290524508cc1bd7384658d3da902
+    source_lines:
+    - 17
+  - key: subrule-6
+    kind: subrule
+    label: (6)
+    pinpoint: rule 34.07 (6)
+    text: (6) As soon as the transcript of the examination is prepared, the commissioner shall,
+    text_sha256: ff0c9abbb07479d65f4caef14be717195a3350305887f2a89d4156e993b7afb2
+    source_lines:
+    - 18
+  - key: subrule-6.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-6
+    pinpoint: rule 34.07 (6) (a)
+    text: (a) return the commission, together with the original transcript and exhibits, to the registrar
+      who issued it;
+    text_sha256: d9a14a433561e8c12011509c9d4d2c6cfbd1e35e36c47bed4d6e97e786039657
+    source_lines:
+    - 19
+  - key: subrule-6.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-6
+    pinpoint: rule 34.07 (6) (b)
+    text: (b) keep a copy of the transcript and, where practicable, the exhibits; and
+    text_sha256: a3c26a41fa5b772123d5e62cea1057cece315c71041aea52cebe826edbb6946f
+    source_lines:
+    - 20
+  - key: subrule-6.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-6
+    pinpoint: rule 34.07 (6) (c)
+    text: (c) notify the parties who appeared at the examination that the transcript is complete and has
+      been returned to the registrar who issued the commission. R.R.O. 1990, Reg. 194, r. 34.07 (6).
+    text_sha256: 43a122026c50b31257fa4bfce30040b3ee9b12ff0648ad90de8a26707401814c
+    source_lines:
+    - 21
+  - key: subrule-7
+    kind: subrule
+    label: (7)
+    pinpoint: rule 34.07 (7)
+    heading: Examining Party to Serve Transcript
+    heading_source_line: 22
+    text: (7) The registrar shall send the transcript to the lawyer for the examining party and the lawyer
+      shall forthwith serve every other party with the transcript free of charge. R.R.O. 1990, Reg. 194,
+      r. 34.07 (7); O. Reg. 575/07, s. 1.
+    text_sha256: 5971e049603159c88bb5f761055ef19cc7d4161c163ef166da2cc8015ef8c8c6
+    source_lines:
+    - 23
+- number: '34.08'
+  title: Person to be Examined to be Sworn
+  order: 298
+  status: in_force
+  text: |-
+    34.08 (1) Before being examined, the person to be examined shall take an oath or make an affirmation and, where the examination is conducted in Ontario, the oath or affirmation shall be administered by an official examiner or by a person authorized to administer oaths in Ontario. R.R.O. 1990, Reg. 194, r. 34.08 (1).
+    (2) Where the examination is conducted outside Ontario, the oath or affirmation may be administered by the person before whom the examination is conducted, a person authorized to administer oaths in Ontario or a person authorized to take affidavits or administer oaths or affirmations in the jurisdiction where the examination is conducted. R.R.O. 1990, Reg. 194, r. 34.08 (2).
+  text_sha256: 133488730b9dfabc0ce0cf07dd3dfc4f4f9c1f560394478e10a9b16a79b66520
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK341
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 34.08 (1)
+    text: 34.08 (1) Before being examined, the person to be examined shall take an oath or make an affirmation
+      and, where the examination is conducted in Ontario, the oath or affirmation shall be administered
+      by an official examiner or by a person authorized to administer oaths in Ontario. R.R.O. 1990, Reg.
+      194, r. 34.08 (1).
+    text_sha256: 0772f5d67779fcdefcab1675d832b430208871c9918f2fa189890a14258ecb47
+    source_lines:
+    - 1
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 34.08 (2)
+    text: (2) Where the examination is conducted outside Ontario, the oath or affirmation may be administered
+      by the person before whom the examination is conducted, a person authorized to administer oaths
+      in Ontario or a person authorized to take affidavits or administer oaths or affirmations in the
+      jurisdiction where the examination is conducted. R.R.O. 1990, Reg. 194, r. 34.08 (2).
+    text_sha256: 0d52049edb5d40681323ad80b800f90fefd58269fa0fdad48f3f86c759afb53d
+    source_lines:
+    - 2
+- number: '34.09'
+  title: Interpreter
+  order: 299
+  status: in_force
+  text: |-
+    34.09 (1) Where the person to be examined does not understand the language or languages in which the examination is to be conducted or is deaf or mute, a competent and independent interpreter shall, before the person is examined, take an oath or make an affirmation to interpret accurately the administration of the oath or affirmation and the questions to and answers of the person being examined. R.R.O. 1990, Reg. 194, r. 34.09 (1).
+    (2) Where an interpreter is required by subrule (1) for the examination of,
+    (a) a party or a person on behalf or in place of a party, the party shall provide the interpreter;
+    (b) any other person, the examining party shall provide the interpreter,
+    unless the interpretation is from English to French or from French to English and an interpreter is provided by the Ministry of the Attorney General. R.R.O. 1990, Reg. 194, r. 34.09 (2).
+  text_sha256: cd345e552ab72467588c19af55adbd625828a2c1f284dfe7a50605d25aeb598e
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK342
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 34.09 (1)
+    text: 34.09 (1) Where the person to be examined does not understand the language or languages in which
+      the examination is to be conducted or is deaf or mute, a competent and independent interpreter shall,
+      before the person is examined, take an oath or make an affirmation to interpret accurately the administration
+      of the oath or affirmation and the questions to and answers of the person being examined. R.R.O.
+      1990, Reg. 194, r. 34.09 (1).
+    text_sha256: 1d625122f3efd5440b31f8e7460c3fc1b454a35fd5e2d737311648e772d11351
+    source_lines:
+    - 1
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 34.09 (2)
+    text: |-
+      (2) Where an interpreter is required by subrule (1) for the examination of,
+      unless the interpretation is from English to French or from French to English and an interpreter is provided by the Ministry of the Attorney General. R.R.O. 1990, Reg. 194, r. 34.09 (2).
+    text_sha256: e0271b0e3b250ccd0ea0b7266466fdc42998c930b482435d5056b1990d15e31c
+    source_lines:
+    - 2
+    - 5
+  - key: subrule-2.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-2
+    pinpoint: rule 34.09 (2) (a)
+    text: (a) a party or a person on behalf or in place of a party, the party shall provide the interpreter;
+    text_sha256: 0663add78ff0efbd0417eab3ac3668d23fe3ae9cbb16e0311f76cbee8719d132
+    source_lines:
+    - 3
+  - key: subrule-2.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-2
+    pinpoint: rule 34.09 (2) (b)
+    text: (b) any other person, the examining party shall provide the interpreter,
+    text_sha256: af18a4efef3374fc9bb9bbd3b6cccb509a28e12cbd18c80071aa501a0d4b9662
+    source_lines:
+    - 4
+- number: '34.10'
+  title: Production of Documents on Examination
+  order: 300
+  status: in_force
+  text: |-
+    Interpretation
+    34.10 (1) Subrule 30.01 (1) (meaning of “document”, “power”) applies to subrules (2), (3) and (4). R.R.O. 1990, Reg. 194, r. 34.10 (1).
+    Person to be Examined Must Produce Required Documents and Things
+    (2) The person to be examined shall produce for inspection at the examination,
+    (a) on an examination for discovery, all documents in his or her possession, control or power that are not privileged and that subrule 30.04 (4) requires the person to produce; and
+    (b) on any examination, including an examination for discovery, all documents and things in his or her possession, control or power that are not privileged and that the notice of examination or summons to witness requires the person to produce. O. Reg. 248/21, s. 6 (1).
+    Notice or Summons May Require Documents and Things
+    (3) Unless the court orders otherwise, the notice of examination or summons to witness may require the person to be examined to produce for inspection at the examination,
+    (a) all documents and things relevant to any matter in issue in the proceeding that are in his or her possession, control or power and are not privileged; or
+    (b) such documents or things described in clause (a) as are specified in the notice or summons. R.R.O. 1990, Reg. 194, r. 34.10 (3); O. Reg. 438/08, s. 31; O. Reg. 248/21, s. 6 (2).
+    Duty to Produce Other Documents
+    (4) Where a person admits, on an examination, that he or she has possession or control of or power over any other document that is relevant to a matter in issue in the proceeding and is not privileged, the person shall produce it for inspection by the examining party forthwith, if the person has the document at the examination, and if not, within two days thereafter, unless the court orders otherwise. R.R.O. 1990, Reg. 194, r. 34.10 (4); O. Reg. 453/09, s. 2.
+  text_sha256: 71d44a9cd4ec25c47363fe99599a1a6584ad2aa3f1cb9aa2887ab3976af8cba6
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK343
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 34.10 (1)
+    heading: Interpretation
+    heading_source_line: 1
+    text: 34.10 (1) Subrule 30.01 (1) (meaning of “document”, “power”) applies to subrules (2), (3) and
+      (4). R.R.O. 1990, Reg. 194, r. 34.10 (1).
+    text_sha256: 4e637c6f0dce468f6d306a52ba0f0f2b0ce7365e75a2c82b96b7368f47124ac7
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 34.10 (2)
+    heading: Person to be Examined Must Produce Required Documents and Things
+    heading_source_line: 3
+    text: (2) The person to be examined shall produce for inspection at the examination,
+    text_sha256: 78f75a84b092b4895801bc8fe9481907f015f882ccf208a2ebbaef8c3ead6640
+    source_lines:
+    - 4
+  - key: subrule-2.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-2
+    pinpoint: rule 34.10 (2) (a)
+    text: (a) on an examination for discovery, all documents in his or her possession, control or power
+      that are not privileged and that subrule 30.04 (4) requires the person to produce; and
+    text_sha256: 2ab0ba7e9940e21b476d6fdb42240a1ef43627a6e9f56618b576ac8e0e2f9595
+    source_lines:
+    - 5
+  - key: subrule-2.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-2
+    pinpoint: rule 34.10 (2) (b)
+    text: (b) on any examination, including an examination for discovery, all documents and things in
+      his or her possession, control or power that are not privileged and that the notice of examination
+      or summons to witness requires the person to produce. O. Reg. 248/21, s. 6 (1).
+    text_sha256: 8b74b1f177ce711edca20e7bb23e777974be075756b40c7d57255ea079ebacbb
+    source_lines:
+    - 6
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 34.10 (3)
+    heading: Notice or Summons May Require Documents and Things
+    heading_source_line: 7
+    text: (3) Unless the court orders otherwise, the notice of examination or summons to witness may require
+      the person to be examined to produce for inspection at the examination,
+    text_sha256: c1019df3155c5b18a3af5e0598b13fa82f2f97589f48ef814e02e490d5211a6e
+    source_lines:
+    - 8
+  - key: subrule-3.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-3
+    pinpoint: rule 34.10 (3) (a)
+    text: (a) all documents and things relevant to any matter in issue in the proceeding that are in his
+      or her possession, control or power and are not privileged; or
+    text_sha256: d741d0150205bfe43b86430d66dffa4e89db9e8bc0bb47301221365dfb540c04
+    source_lines:
+    - 9
+  - key: subrule-3.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-3
+    pinpoint: rule 34.10 (3) (b)
+    text: (b) such documents or things described in clause (a) as are specified in the notice or summons.
+      R.R.O. 1990, Reg. 194, r. 34.10 (3); O. Reg. 438/08, s. 31; O. Reg. 248/21, s. 6 (2).
+    text_sha256: 62053b336f9b75ec263176f97e5dbfc0a3db5100fba96501d35af8eee28e1977
+    source_lines:
+    - 10
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 34.10 (4)
+    heading: Duty to Produce Other Documents
+    heading_source_line: 11
+    text: (4) Where a person admits, on an examination, that he or she has possession or control of or
+      power over any other document that is relevant to a matter in issue in the proceeding and is not
+      privileged, the person shall produce it for inspection by the examining party forthwith, if the
+      person has the document at the examination, and if not, within two days thereafter, unless the court
+      orders otherwise. R.R.O. 1990, Reg. 194, r. 34.10 (4); O. Reg. 453/09, s. 2.
+    text_sha256: ce1afb1f5b3b2f44a68e94686a82a8e15b2f14997336a5cf412d6cad2073d473
+    source_lines:
+    - 12
+- number: '34.11'
+  title: Re-examination
+  order: 301
+  status: in_force
+  text: |-
+    On Examination for Discovery
+    34.11 (1) A person being examined for discovery may be re-examined by his or her own lawyer and by any party adverse in interest to the examining party. R.R.O. 1990, Reg. 194, r. 34.11 (1); O. Reg. 575/07, s. 3.
+    On Cross-Examination on Affidavit or Examination in Aid of Execution
+    (2) A person being cross-examined on an affidavit or examined in aid of execution may be re-examined by his or her own lawyer. R.R.O. 1990, Reg. 194, r. 34.11 (2); O. Reg. 575/07, s. 3.
+    Timing and Form
+    (3) The re-examination shall take place immediately after the examination or cross-examination and shall not take the form of a cross-examination. R.R.O. 1990, Reg. 194, r. 34.11 (3).
+    On Examination for Motion or Application
+    (4) Re-examination of a witness examined,
+    (a) before the hearing of a motion or application, is governed by subrule 39.03 (2); and
+    (b) at the hearing of a motion or application, is governed by subrule 39.03 (4). R.R.O. 1990, Reg. 194, r. 34.11 (4).
+    On Examination Before Trial
+    (5) Re-examination of a witness examined before trial under Rule 36 is governed by subrule 36.02 (2). R.R.O. 1990, Reg. 194, r. 34.11 (5).
+  text_sha256: 626c4c880705838b4f4e7c559ab18b2146205595044f1fd5d60d23a5109828bb
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK344
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 34.11 (1)
+    heading: On Examination for Discovery
+    heading_source_line: 1
+    text: 34.11 (1) A person being examined for discovery may be re-examined by his or her own lawyer
+      and by any party adverse in interest to the examining party. R.R.O. 1990, Reg. 194, r. 34.11 (1);
+      O. Reg. 575/07, s. 3.
+    text_sha256: 10956ade2034dcbc2d4b6ae2279d28cc1947678cff17a4dbcc16d0a2a2260c2b
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 34.11 (2)
+    heading: On Cross-Examination on Affidavit or Examination in Aid of Execution
+    heading_source_line: 3
+    text: (2) A person being cross-examined on an affidavit or examined in aid of execution may be re-examined
+      by his or her own lawyer. R.R.O. 1990, Reg. 194, r. 34.11 (2); O. Reg. 575/07, s. 3.
+    text_sha256: ee4488c6f14a941dc37bf519c5cbb034b7c826ec61933b29fd151518dc738536
+    source_lines:
+    - 4
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 34.11 (3)
+    heading: Timing and Form
+    heading_source_line: 5
+    text: (3) The re-examination shall take place immediately after the examination or cross-examination
+      and shall not take the form of a cross-examination. R.R.O. 1990, Reg. 194, r. 34.11 (3).
+    text_sha256: b0f7ba4c470008bc5d7c9b446ec603b83b81c40c3827907bb2a53982281d620f
+    source_lines:
+    - 6
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 34.11 (4)
+    heading: On Examination for Motion or Application
+    heading_source_line: 7
+    text: (4) Re-examination of a witness examined,
+    text_sha256: d1207e08427e72ef42b8347f3a34f8ac0dce809ddd6f561aff2f5afd46983128
+    source_lines:
+    - 8
+  - key: subrule-4.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-4
+    pinpoint: rule 34.11 (4) (a)
+    text: (a) before the hearing of a motion or application, is governed by subrule 39.03 (2); and
+    text_sha256: af3e9406d68cd47b29e87eac13f58fd6c0c9cc38eaa2ccfae88f5b7a332c5c66
+    source_lines:
+    - 9
+  - key: subrule-4.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-4
+    pinpoint: rule 34.11 (4) (b)
+    text: (b) at the hearing of a motion or application, is governed by subrule 39.03 (4). R.R.O. 1990,
+      Reg. 194, r. 34.11 (4).
+    text_sha256: cb7c6295274a1d82b863a8b26abe336d5238b1fc2c256c29d05adefeaa37ec2f
+    source_lines:
+    - 10
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 34.11 (5)
+    heading: On Examination Before Trial
+    heading_source_line: 11
+    text: (5) Re-examination of a witness examined before trial under Rule 36 is governed by subrule 36.02
+      (2). R.R.O. 1990, Reg. 194, r. 34.11 (5).
+    text_sha256: aad4e3e00a4834dd9de51ed97d442c58aa9a619c9049fb853d792fed82298672
+    source_lines:
+    - 12
+- number: '34.12'
+  title: Objections and Rulings
+  order: 302
+  status: in_force
+  text: |-
+    34.12 (1) Where a question is objected to, the objector shall state briefly the reason for the objection, and the question and the brief statement shall be recorded. R.R.O. 1990, Reg. 194, r. 34.12 (1).
+    (2) A question that is objected to may be answered with the objector’s consent, and where the question is answered, a ruling shall be obtained from the court before the evidence is used at a hearing. R.R.O. 1990, Reg. 194, r. 34.12 (2).
+    (3) A ruling on the propriety of a question that is objected to and not answered may be obtained on motion to the court. R.R.O. 1990, Reg. 194, r. 34.12 (3).
+  text_sha256: 5cbdc1ad7c0d7ef942df958f2e07380b412e66c4121deef37f2698535fbb94f3
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK345
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 34.12 (1)
+    text: 34.12 (1) Where a question is objected to, the objector shall state briefly the reason for the
+      objection, and the question and the brief statement shall be recorded. R.R.O. 1990, Reg. 194, r.
+      34.12 (1).
+    text_sha256: 7c92166ef0415bb1c064569a58f2e381503f5abac0fdf3ad32cc1d8963bb89ee
+    source_lines:
+    - 1
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 34.12 (2)
+    text: (2) A question that is objected to may be answered with the objector’s consent, and where the
+      question is answered, a ruling shall be obtained from the court before the evidence is used at a
+      hearing. R.R.O. 1990, Reg. 194, r. 34.12 (2).
+    text_sha256: 521b8dec35453bbb915f4713be49af52f4cae9c445301e39339288e039f8f039
+    source_lines:
+    - 2
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 34.12 (3)
+    text: (3) A ruling on the propriety of a question that is objected to and not answered may be obtained
+      on motion to the court. R.R.O. 1990, Reg. 194, r. 34.12 (3).
+    text_sha256: a1485786685a89fb63c5fbe226e5924b0b8e71d63c7ec2192ed285af5421c2dd
+    source_lines:
+    - 3
+- number: '34.13'
+  title: Revoked
+  order: 303
+  status: revoked
+  text: '34.13 Revoked: O. Reg. 171/98, s. 10.'
+  text_sha256: 243e833f552b75dc0c536942bd6e52154674aefa1740ad4082ea6e6139179e9b
+  official_locator: https://www.ontario.ca/laws/regulation/900194
+- number: '34.14'
+  title: Improper Conduct of Examination
+  order: 304
+  status: in_force
+  text: |-
+    Adjournment to Seek Directions
+    34.14 (1) An examination may be adjourned by the person being examined or by a party present or represented at the examination, for the purpose of moving for directions with respect to the continuation of the examination or for an order terminating the examination or limiting its scope, where,
+    (a) the right to examine is being abused by an excess of improper questions or interfered with by an excess of improper interruptions or objections;
+    (b) the examination is being conducted in bad faith, or in an unreasonable manner so as to annoy, embarrass or oppress the person being examined;
+    (c) many of the answers to the questions are evasive, unresponsive or unduly lengthy; or
+    (d) there has been a neglect or improper refusal to produce a relevant document on the examination. R.R.O. 1990, Reg. 194, r. 34.14 (1).
+    Sanctions for Improper Conduct or Adjournment
+    (2) Where the court finds that,
+    (a) a person’s improper conduct necessitated a motion under subrule (1); or
+    (b) a person improperly adjourned an examination under subrule (1),
+    the court may order the person to pay personally and forthwith the costs of the motion, any costs thrown away and the costs of any continuation of the examination and the court may fix the costs and make such other order as is just. R.R.O. 1990, Reg. 194, r. 34.14 (2).
+  text_sha256: f7af8ea72e26e39ecf15f24f31ddec46d49b9075b42aa4075a9a45397fc9a32f
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK346
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 34.14 (1)
+    heading: Adjournment to Seek Directions
+    heading_source_line: 1
+    text: 34.14 (1) An examination may be adjourned by the person being examined or by a party present
+      or represented at the examination, for the purpose of moving for directions with respect to the
+      continuation of the examination or for an order terminating the examination or limiting its scope,
+      where,
+    text_sha256: d08f11b8baa17019983e1cf1959b5bd7fa191af75fff0edafdca4cef01fc8662
+    source_lines:
+    - 2
+  - key: subrule-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1
+    pinpoint: rule 34.14 (1) (a)
+    text: (a) the right to examine is being abused by an excess of improper questions or interfered with
+      by an excess of improper interruptions or objections;
+    text_sha256: 07b5c521506d9dd6204f3a2f3881e6bd4507144e5132e8ba39e01ad138575596
+    source_lines:
+    - 3
+  - key: subrule-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1
+    pinpoint: rule 34.14 (1) (b)
+    text: (b) the examination is being conducted in bad faith, or in an unreasonable manner so as to annoy,
+      embarrass or oppress the person being examined;
+    text_sha256: 0b0192d7a10d0f869eb4999d5db688b05ac74d9719de5b254558c2df97d48839
+    source_lines:
+    - 4
+  - key: subrule-1.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-1
+    pinpoint: rule 34.14 (1) (c)
+    text: (c) many of the answers to the questions are evasive, unresponsive or unduly lengthy; or
+    text_sha256: 43649b9c146206fb6b42ff3ded99d860d736d451c09d4ec8f53ba85ec0f87076
+    source_lines:
+    - 5
+  - key: subrule-1.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-1
+    pinpoint: rule 34.14 (1) (d)
+    text: (d) there has been a neglect or improper refusal to produce a relevant document on the examination.
+      R.R.O. 1990, Reg. 194, r. 34.14 (1).
+    text_sha256: 8ea4f52594a919a7700ec19a68db99267dd49aa41263fd44f99230d6bfd1c918
+    source_lines:
+    - 6
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 34.14 (2)
+    heading: Sanctions for Improper Conduct or Adjournment
+    heading_source_line: 7
+    text: |-
+      (2) Where the court finds that,
+      the court may order the person to pay personally and forthwith the costs of the motion, any costs thrown away and the costs of any continuation of the examination and the court may fix the costs and make such other order as is just. R.R.O. 1990, Reg. 194, r. 34.14 (2).
+    text_sha256: 10725c7e5bd080103c43498a1e585c57d2b092316d82316cb345320543d2fb15
+    source_lines:
+    - 8
+    - 11
+  - key: subrule-2.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-2
+    pinpoint: rule 34.14 (2) (a)
+    text: (a) a person’s improper conduct necessitated a motion under subrule (1); or
+    text_sha256: 4e4c57e30a47c031d14ad0730c634148b9b78b0a5296e1f8d7e133151de2a9da
+    source_lines:
+    - 9
+  - key: subrule-2.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-2
+    pinpoint: rule 34.14 (2) (b)
+    text: (b) a person improperly adjourned an examination under subrule (1),
+    text_sha256: 91a5112c449644ae4aa337c64d10fe8d14a2e2b69e1fb51daaf6c12a6a470721
+    source_lines:
+    - 10
+- number: '34.15'
+  title: Sanctions for Default or Misconduct by Person to be Examined
+  order: 305
+  status: in_force
+  text: |-
+    34.15 (1) Where a person fails to attend at the time and place fixed for an examination in the notice of examination or summons to witness or at the time and place agreed on by the parties, or refuses to take an oath or make an affirmation, to answer any proper question, to produce a document or thing that he or she is required to produce or to comply with an order under rule 34.14, the court may,
+    (a) where an objection to a question is held to be improper, order or permit the person being examined to reattend at his or her own expense and answer the question, in which case the person shall also answer any proper questions arising from the answer;
+    (b) where the person is a party or, on an examination for discovery, a person examined on behalf or in place of a party, dismiss the party’s proceeding or strike out the party’s defence;
+    (c) strike out all or part of the person’s evidence, including any affidavit made by the person; and
+    (d) make such other order as is just. R.R.O. 1990, Reg. 194, r. 34.15 (1).
+    (2) Where a person does not comply with an order under rule 34.14 or subrule (1), a judge may make a contempt order against the person. R.R.O. 1990, Reg. 194, r. 34.15 (2).
+  text_sha256: 78b9e47c982aaf477c8b693cc2ae50b1111ec3e32b3f3d40841f0291138d50a9
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK347
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 34.15 (1)
+    text: 34.15 (1) Where a person fails to attend at the time and place fixed for an examination in the
+      notice of examination or summons to witness or at the time and place agreed on by the parties, or
+      refuses to take an oath or make an affirmation, to answer any proper question, to produce a document
+      or thing that he or she is required to produce or to comply with an order under rule 34.14, the
+      court may,
+    text_sha256: 527d3a63991d276d34391f1abf39d6ee5bfcbd55da6ca0a32f7d9402c4a9f480
+    source_lines:
+    - 1
+  - key: subrule-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1
+    pinpoint: rule 34.15 (1) (a)
+    text: (a) where an objection to a question is held to be improper, order or permit the person being
+      examined to reattend at his or her own expense and answer the question, in which case the person
+      shall also answer any proper questions arising from the answer;
+    text_sha256: 4e2c716f9a3726b66a789eec87c0006e2807f69e0cf865b5991a9716d2648c03
+    source_lines:
+    - 2
+  - key: subrule-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1
+    pinpoint: rule 34.15 (1) (b)
+    text: (b) where the person is a party or, on an examination for discovery, a person examined on behalf
+      or in place of a party, dismiss the party’s proceeding or strike out the party’s defence;
+    text_sha256: a1ac05b0ab906fff90e06377ff4db43444798b6241d970f6f30f630be1a5e621
+    source_lines:
+    - 3
+  - key: subrule-1.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-1
+    pinpoint: rule 34.15 (1) (c)
+    text: (c) strike out all or part of the person’s evidence, including any affidavit made by the person;
+      and
+    text_sha256: 8ad2a5561ceee72f79829117f6014a33257086e24180e569376fb12a2f671bc4
+    source_lines:
+    - 4
+  - key: subrule-1.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-1
+    pinpoint: rule 34.15 (1) (d)
+    text: (d) make such other order as is just. R.R.O. 1990, Reg. 194, r. 34.15 (1).
+    text_sha256: 1eeb415bf063fbe61eb9fa603e991f374fd743cae5f25c83811b56c20f8a527f
+    source_lines:
+    - 5
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 34.15 (2)
+    text: (2) Where a person does not comply with an order under rule 34.14 or subrule (1), a judge may
+      make a contempt order against the person. R.R.O. 1990, Reg. 194, r. 34.15 (2).
+    text_sha256: 55c82175feb5f66123e29cd4f6f502aade4f739f54066ad6c86cf09a6df1b86b
+    source_lines:
+    - 6
+- number: '34.16'
+  title: Examination to be Recorded
+  order: 306
+  status: in_force
+  text: 34.16 Every examination shall be recorded in its entirety in question and answer form in a manner
+    that permits the preparation of a typed transcript of the examination, unless the court orders or
+    the parties agree otherwise. R.R.O. 1990, Reg. 194, r. 34.16; O. Reg. 689/20, s. 20.
+  text_sha256: f30b14998706a68f37cf08906e37cefa6e8870f265a0fb17b129008202b79648
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK348
+- number: '34.17'
+  title: Typed Transcript
+  order: 307
+  status: in_force
+  text: |-
+    34.17 (1) The official examiner or person who recorded an examination shall, on the request of a party, have a typed transcript of the examination prepared and completed within four weeks after receipt of the request. O. Reg. 689/20, s. 21.
+    Certification
+    (2) The transcript shall be certified as correct by the person who recorded the examination, but need not be read to or signed by the person examined. O. Reg. 689/20, s. 21.
+    Copy to be Provided
+    (3) As soon as the transcript is prepared, the official examiner or person who recorded the examination shall send a copy of the transcript to the party who requested it. O. Reg. 689/20, s. 21.
+  text_sha256: 141d687e2861b5371e811507c9cad8bf14dc3fb83e3f311facdc81c00d2c913d
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK349
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 34.17 (1)
+    text: 34.17 (1) The official examiner or person who recorded an examination shall, on the request
+      of a party, have a typed transcript of the examination prepared and completed within four weeks
+      after receipt of the request. O. Reg. 689/20, s. 21.
+    text_sha256: d7e736e0734ee37c0a6664f9ab3f7ce4c383c6992995cbf6507faba5491e5e85
+    source_lines:
+    - 1
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 34.17 (2)
+    heading: Certification
+    heading_source_line: 2
+    text: (2) The transcript shall be certified as correct by the person who recorded the examination,
+      but need not be read to or signed by the person examined. O. Reg. 689/20, s. 21.
+    text_sha256: a839520caa411996e8f45258e588ccdddaf272bdc65f1a92bbf1ab64b7dae732
+    source_lines:
+    - 3
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 34.17 (3)
+    heading: Copy to be Provided
+    heading_source_line: 4
+    text: (3) As soon as the transcript is prepared, the official examiner or person who recorded the
+      examination shall send a copy of the transcript to the party who requested it. O. Reg. 689/20, s.
+      21.
+    text_sha256: 99f721b577ca6c5ca69f57ad84aa028bb2994fe20dc8617a9ab3661b0efa5f60
+    source_lines:
+    - 5
+- number: '34.18'
+  title: Filing of Transcript
+  order: 308
+  status: in_force
+  text: |-
+    Party to Have Transcript Available
+    34.18 (1) It is the responsibility of a party who intends to refer to evidence given on an examination to have a copy of the transcript of the examination available for filing with the court. R.R.O. 1990, Reg. 194, r. 34.18 (1).
+    Filing for Use on Motion or Application
+    (2) Where a party intends to refer to a transcript on the hearing of a motion or application, a copy of the transcript for the use of the court shall be filed in the court office where the motion or application is to be heard, at least four days before the hearing. R.R.O. 1990, Reg. 194, r. 34.18 (2); O. Reg. 171/98, s. 11; O. Reg. 394/09, s. 14.
+    (3) The party may file a copy of a portion of the transcript if the other parties consent. R.R.O. 1990, Reg. 194, r. 34.18 (3).
+    Filing for Use at Trial
+    (4) A copy of a transcript for the use of the court at trial shall not be filed until a party refers to it at trial, and the trial judge may read only the portions to which a party refers. R.R.O. 1990, Reg. 194, r. 34.18 (4).
+  text_sha256: 164207300f27b49c46132ef16cb48bdf1f9dc4c1062910b62c7827667ca11e8a
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK350
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 34.18 (1)
+    heading: Party to Have Transcript Available
+    heading_source_line: 1
+    text: 34.18 (1) It is the responsibility of a party who intends to refer to evidence given on an examination
+      to have a copy of the transcript of the examination available for filing with the court. R.R.O.
+      1990, Reg. 194, r. 34.18 (1).
+    text_sha256: 1991cd3cf1478a366e934d9cda64f93cd39c43cf3b25467b85dc75230cdf426f
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 34.18 (2)
+    heading: Filing for Use on Motion or Application
+    heading_source_line: 3
+    text: (2) Where a party intends to refer to a transcript on the hearing of a motion or application,
+      a copy of the transcript for the use of the court shall be filed in the court office where the motion
+      or application is to be heard, at least four days before the hearing. R.R.O. 1990, Reg. 194, r.
+      34.18 (2); O. Reg. 171/98, s. 11; O. Reg. 394/09, s. 14.
+    text_sha256: 301021fc9ab3bfdcb94eca1905ff9f3c090212b21d31125d745d76b21a2f4e6b
+    source_lines:
+    - 4
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 34.18 (3)
+    text: (3) The party may file a copy of a portion of the transcript if the other parties consent. R.R.O.
+      1990, Reg. 194, r. 34.18 (3).
+    text_sha256: fc3665decc3d557c61305d9275bbc3fe4ad07a42c7713dd58015df4fb8279dc4
+    source_lines:
+    - 5
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 34.18 (4)
+    heading: Filing for Use at Trial
+    heading_source_line: 6
+    text: (4) A copy of a transcript for the use of the court at trial shall not be filed until a party
+      refers to it at trial, and the trial judge may read only the portions to which a party refers. R.R.O.
+      1990, Reg. 194, r. 34.18 (4).
+    text_sha256: a763015a539c1502c0c317ffc68160936ebe41b3b5f67b89cd7298956a06b14c
+    source_lines:
+    - 7
+- number: '34.19'
+  title: Videotaping or other Recording of Examination
+  order: 309
+  status: in_force
+  text: |-
+    34.19 (1) On consent of the parties or by order of the court, an examination may be recorded by videotape or other similar means and the tape or other recording may be filed for the use of the court along with the transcript. R.R.O. 1990, Reg. 194, r. 34.19 (1).
+    (2) Rule 34.18 applies, with necessary modifications, to a tape or other recording made under subrule (1). R.R.O. 1990, Reg. 194, r. 34.19 (2).
+  text_sha256: 8ae0f8bfab1e7711754e77b92ea6effa0f229c8aae11caebeb4a5dcfaa9bbd39
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK351
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 34.19 (1)
+    text: 34.19 (1) On consent of the parties or by order of the court, an examination may be recorded
+      by videotape or other similar means and the tape or other recording may be filed for the use of
+      the court along with the transcript. R.R.O. 1990, Reg. 194, r. 34.19 (1).
+    text_sha256: 62a7da4bd0b219c6fc0317211e3ce168a03df9ecd9fb17c0d9837862f333f48f
+    source_lines:
+    - 1
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 34.19 (2)
+    text: (2) Rule 34.18 applies, with necessary modifications, to a tape or other recording made under
+      subrule (1). R.R.O. 1990, Reg. 194, r. 34.19 (2).
+    text_sha256: 2d5f1e8ecabd36e28fefa49adc94bdbd80cce7d4ed114973d29e6d6dbe19bb7a
+    source_lines:
+    - 2
+as_of_date: 2026-09-01
+verified_on: 2026-09-03
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK333

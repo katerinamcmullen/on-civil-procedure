@@ -1,0 +1,48 @@
+issue_id: issue.written-discovery-court-use
+name: Court use of written-discovery questions and answers
+scope: >-
+  The Rule 35.06 incorporation of Rule 34.18, with necessary modifications,
+  when written-discovery questions and answers are filed for court use.
+aliases:
+  - Rule 35.06 filing written questions and answers
+  - written discovery filed for court use
+  - modified Rule 34.18 transcript filing procedure
+stages:
+  - motion or application preparation
+  - trial
+postures:
+  - a party intends to file written-discovery questions and answers for court use
+entry_cues:
+  - written questions and answers filed for court use
+  - Rule 34.18 applied with necessary modifications
+governing_tests:
+  - Are written questions and answers being filed for court use?
+  - What necessary modifications adapt Rule 34.18 to the written material?
+factual_forks:
+  - Rule 35.06 incorporates rather than restates the Rule 34.18 filing procedure.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.discovery-and-documentary-production
+  - relation: affects
+    target_kind: issue
+    target_id: issue.oral-examination-transcript-and-recording-court-use
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-35.06
+completeness_items:
+  - The incorporation and necessary-modification qualification in Rule 35.06.
+limits:
+  - >-
+    This room does not determine what a necessary modification is, whether
+    material may be used, whether filing is timely or valid, or whether
+    another Rule 34.18 requirement is satisfied.
+  - >-
+    It does not file questions or answers, calculate a filing period, decide
+    admissibility, apply motion or trial procedure, or cover court platforms,
+    external law, or official forms.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK358

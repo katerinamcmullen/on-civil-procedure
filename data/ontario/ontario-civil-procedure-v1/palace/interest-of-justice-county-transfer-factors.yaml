@@ -1,0 +1,63 @@
+issue_id: issue.interest-of-justice-county-transfer-factors
+name: Interest-of-justice county-transfer factors
+scope: >-
+  The nine factors governing whether county transfer is desirable in the
+  interest of justice under clause 13.1.02 (2) (b), also used by the rational-
+  connection and court-initiated transfer routes.
+aliases:
+  - county transfer interest justice factors events damages subject matter
+  - local community interest convenience witnesses court
+  - counterclaims crossclaims third party claims venue
+  - expeditious inexpensive judges facilities other relevant matter
+stages:
+  - assessing rational connection or interest-of-justice transfer
+postures:
+  - a party seeks transfer in the interest of justice
+  - rational connection at commencement is assessed by the same factors
+  - a judge or associate judge considers court-initiated transfer
+entry_cues:
+  - location of events omissions damages or subject matter
+  - local community interest
+  - convenience of parties witnesses and court
+  - related claims, procedural efficiency, and court availability
+governing_tests:
+  - Where did a substantial part of the events or omissions occur?
+  - Where was a substantial part of the damage sustained?
+  - Where is or was the subject matter located, and what local community interest exists?
+  - What is convenient for the parties, witnesses, and court?
+  - Are there counterclaims, crossclaims, or third or later party claims?
+  - What place-related advantages affect a just, expeditious, and inexpensive merits determination?
+  - Are judges and court facilities available in the proposed county?
+  - What other relevant matter bears on the decision?
+factual_forks:
+  - The factors cover factual geography, community interest, convenience, and related claims.
+  - They also cover merits-process advantages, court capacity, and any other relevant matter.
+  - The same list informs three distinct Rule 13.1 routes.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.party-motion-to-transfer-county
+  - relation: affects
+    target_kind: issue
+    target_id: issue.place-of-commencement-and-mortgage-county
+  - relation: affects
+    target_kind: issue
+    target_id: issue.court-initiated-county-transfer-and-case-conference
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-13.1.02
+completeness_items:
+  - Every factor in subclauses 13.1.02 (2) (b) (i) to (ix).
+  - Use of the factors by the cross-referenced rational-connection and court-initiative routes.
+limits:
+  - >-
+    This room does not find facts, weigh a factor, assess rational connection,
+    determine justice, rank counties, or decide transfer.
+  - >-
+    It does not investigate locations, compare convenience or resources, move,
+    commence, transfer, convene a conference, or make an order.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK115

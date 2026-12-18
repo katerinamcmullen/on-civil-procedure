@@ -1,0 +1,69 @@
+issue_id: issue.toronto-estates-contested-directions
+name: Toronto Estates contested directions
+scope: >-
+  Competing drafts and the complete procedural subject list for general and
+  passing-of-accounts directions in a contested Toronto Estates List matter.
+stages:
+  - designing the procedural framework for final adjudication
+postures:
+  - the parties agree or disagree on a directions order
+  - the matter is a will dispute, another estate dispute, or contested passing of accounts
+factual_forks:
+  - Rule 75.06 supplies broad and flexible procedural authority.
+  - Without agreement, every party files its proposed order with the motion material.
+  - General directions cover twelve listed procedural categories.
+  - Passing-of-accounts directions use five tailored categories.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.toronto-estates-mandatory-mediation-directions
+  - relation: affects
+    target_kind: issue
+    target_id: issue.contentious-estate-directions
+  - relation: affects
+    target_kind: issue
+    target_id: issue.contested-passing-accounts-hearing-and-trial
+  - relation: affects
+    target_kind: issue
+    target_id: issue.estate-trustee-during-litigation-certificate
+  - relation: affects
+    target_kind: issue
+    target_id: issue.documentary-discovery-scope
+  - relation: affects
+    target_kind: issue
+    target_id: issue.summary-judgment-movants-timing-and-scope
+  - relation: affects
+    target_kind: issue
+    target_id: issue.expert-reports-and-testimony
+  - relation: affects
+    target_kind: issue
+    target_id: issue.pretrial-orders-timetable-and-binding-effect
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-estates-45-to-48-contested-directions
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-75.06
+completeness_items:
+  - Rule 75.06 purpose, flexibility, agreement fork, and party drafts.
+  - Every general directions category in paragraph 47.
+  - Every contested passing-of-accounts category in paragraph 48.
+limits:
+  - >-
+    This room does not select issues, parties, procedure, evidence, service,
+    security, mediation, disclosure, experts, timing, or an appropriate order.
+  - >-
+    It does not negotiate, prepare, file, grant, enforce, or vary directions or
+    perform any directed procedural step.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-toronto-region/#C_Orders_Giving_Directions_General

@@ -1,0 +1,68 @@
+issue_id: issue.medical-examination-information-and-attendance
+name: Medical-examination information and attendance
+scope: >-
+  The Rule 33.04 pre-examination duty to provide specified medical material and
+  its litigation-only exclusions, together with the Rule 33.05 restriction on
+  who may attend the examination.
+aliases:
+  - Rule 33.04 information before medical examination
+  - Rule 33.05 who may attend medical examination
+  - health practitioner reports and hospital records
+  - seven days before medical examination
+  - litigation-only medical material and no-call undertaking
+stages:
+  - before a medical examination
+  - medical examination
+postures:
+  - the examined party is preparing required medical material
+  - litigation-only material may be excluded from the duty
+  - someone other than the examined person practitioner or assistant seeks to attend
+entry_cues:
+  - incorporated document and power meanings
+  - treating or examining health-practitioner report
+  - hospital record or other medical document
+  - possession control or power
+  - seven-day provision period
+  - who may be present during the examination
+governing_tests:
+  - Which reports, records, and medical documents concern the condition in question?
+  - Are the documents in the examined party's possession, control, or power?
+  - Does the litigation-only purpose and no-call undertaking exclusion apply?
+  - Has the court ordered otherwise concerning provision or attendance?
+  - Is a proposed attendee the examined person, practitioner, or required assistant?
+factual_forks:
+  - Rule 33.04 incorporates both document and power meanings from Rule 30.01.
+  - The information duty ordinarily applies at least seven days before examination.
+  - Reports and other medical documents have parallel litigation-only exclusions.
+  - Attendance is restricted unless the court orders otherwise.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.discovery-and-documentary-production
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.medical-examination-report-service-and-noncompliance
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-33.04
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-33.05
+completeness_items:
+  - The incorporated definitions and pre-examination information duty in Rule 33.04.
+  - The two litigation-only, no-call exclusions in Rule 33.04.
+  - The ordinary attendance restriction and court-order route in Rule 33.05.
+limits:
+  - >-
+    This room does not decide whether material concerns the condition, is
+    within possession, control, or power, was made only for litigation, or is
+    subject to an effective undertaking.
+  - >-
+    It does not calculate the seven-day date, decide who a practitioner
+    requires, predict an order, determine privilege or admissibility, or cover
+    service mechanics, professional duties, or official forms.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK327

@@ -1,0 +1,60 @@
+issue_id: issue.permissive-party-joinder
+name: Permissive party joinder
+scope: >-
+  Alternative grounds for multiple plaintiffs or applicants represented by the
+  same lawyer and for multiple defendants or respondents under Rule 5.02.
+aliases:
+  - join multiple plaintiffs same lawyer
+  - join multiple defendants same transaction common question
+  - doubt who owes relief respective liability
+  - convenient administration of justice joinder
+stages:
+  - selecting multiple parties for one proceeding
+postures:
+  - proposed plaintiffs or applicants share a lawyer of record
+  - claims arise jointly severally or alternatively from related events
+  - a common question of law or fact may arise
+  - responsibility for one claimant's loss is uncertain among multiple people
+entry_cues:
+  - same transaction occurrence or series
+  - common legal or factual question
+  - doubt about the person from whom relief is available
+  - same claimant harmed by multiple people
+  - convenient administration of justice
+governing_tests:
+  - Are the proposed plaintiffs or applicants represented by the same lawyer of record?
+  - Does any listed plaintiff-side ground support joinder?
+  - Does any listed defendant-side ground support joinder?
+  - Is liability uncertain among multiple people who caused loss to the same claimant?
+  - Would joinder promote the convenient administration of justice?
+factual_forks:
+  - Plaintiff-side joinder requires the same lawyer and any one of three grounds.
+  - Defendant-side joinder uses any one of five grounds and has no same-lawyer condition.
+  - Same-claimant loss may support joinder despite no other factual connection between claims.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.parties-and-joinder
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.necessary-party-joinder
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.relief-from-complicated-or-prejudicial-joinder
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-5.02
+completeness_items:
+  - Same-lawyer condition and every plaintiff or applicant ground under subrule 5.02 (1).
+  - Every defendant or respondent ground under subrule 5.02 (2).
+limits:
+  - >-
+    This room does not determine whether events are related, a question is
+    common, responsibility is uncertain, or joinder promotes convenient justice.
+  - >-
+    It does not add parties, assess claims, allocate liability, or decide case strategy.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK58

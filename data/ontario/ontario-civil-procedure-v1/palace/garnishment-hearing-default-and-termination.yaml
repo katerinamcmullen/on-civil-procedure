@@ -1,0 +1,67 @@
+issue_id: issue.garnishment-hearing-default-and-termination
+name: Garnishment hearing, default, and termination
+scope: >-
+  The garnishment hearing and payment suspension, enforcement against a
+  defaulting garnishee, payment effects, and termination after satisfaction
+  under subrules 60.08 (16) to (20), apart from the co-owner deadline.
+aliases:
+  - Rule 60.08 garnishment hearing
+  - enforcement against garnishee
+  - termination of garnishment
+stages:
+  - after a garnishment dispute
+  - while sheriff payments are suspended
+  - garnishee default
+  - after payment or satisfaction
+postures:
+  - an interested person seeks a garnishment hearing
+  - a genuine fact or law issue is raised before an associate judge
+  - the garnishee neither pays nor serves and files a statement
+  - the garnishee paid someone other than the sheriff or paid the sheriff
+  - the enforced order is fully paid
+entry_cues:
+  - hearing rights, liabilities, periodic payments, and other matters
+  - sheriff service and payment suspension
+  - garnishee default order for lesser amount
+  - continuing liability, discharge, and termination notice
+governing_tests:
+  - Who brings the hearing motion and which of the court's stated powers is engaged?
+  - Was the sheriff served and are payments suspended pending disposition or abandonment?
+  - Did the garnishee fail both to pay and to serve and file a statement?
+  - Was payment made to the sheriff, elsewhere, or enough to satisfy the order?
+factual_forks:
+  - A genuine fact or law issue before an associate judge must be adjourned to a judge.
+  - Sheriff payment pauses on receipt of the hearing-motion notice.
+  - Default recovery is capped at the lesser of the debt the court finds payable and the notice amount.
+  - Payment elsewhere preserves liability; payment to the sheriff discharges the attached debt to its extent.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.enforcement
+  - relation: affects
+    target_kind: issue
+    target_id: issue.motions-and-applications
+  - relation: affects
+    target_kind: issue
+    target_id: issue.order-amendment-variation-and-satisfaction
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-60.08
+completeness_items:
+  - Hearing participants, powers, summary procedure, and judge referral under subrule 60.08 (16).
+  - Sheriff service and payment suspension under subrules 60.08 (16.1) and (16.1.1); the co-owner period is covered separately.
+  - Garnishee default and payment consequences under subrules 60.08 (17) to (19).
+  - Termination after satisfaction under subrule 60.08 (20).
+limits:
+  - >-
+    This room does not decide rights or liabilities, whether a genuine issue
+    exists, the amount payable, whether a motion was abandoned, or whether the
+    order has been satisfied.
+  - >-
+    It does not bring or serve a motion, suspend or distribute money, obtain a
+    default order, make payment, or serve a termination notice.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK591

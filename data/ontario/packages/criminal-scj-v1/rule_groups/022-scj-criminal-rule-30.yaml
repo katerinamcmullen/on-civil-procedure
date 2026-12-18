@@ -1,0 +1,333 @@
+rule_group_id: rule-group.scj-criminal-rules-30
+authority_id: authority.scj-criminal-rules
+number: '30'
+title: Applications to Admit Evidence
+order: 22
+status: in_force
+official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+provisions:
+- number: '30.01'
+  title: Application of the Rule
+  order: 129
+  status: in_force
+  text: |-
+    30.01 This rule applies where a party to a proceeding seeks to have evidence admitted that a common law rule or other rule of admissibility renders presumptively inadmissible, including but not limited to:
+    (a) evidence of disreputable conduct by an accused, other than the conduct charged in the indictment;
+    (b) evidence of similar acts, whether included as other counts or not;
+    (c) evidence of an alternate suspect;
+    (d) evidence of a witness whose competence is governed by section 4 of the Canada Evidence Act; and,
+    (e) evidence of a witness whose testimony, in whole or in part, is subject to a privilege.
+  text_sha256: 2d743665bb47c16da29a23af6d5af2a503a41ee008598e8f6d59bdf231f8a7de
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+  root_source_lines:
+  - 1
+  passages:
+  - key: clause-a
+    kind: clause
+    label: (a)
+    pinpoint: rule 30.01 (a)
+    text: (a) evidence of disreputable conduct by an accused, other than the conduct charged in the indictment;
+    text_sha256: a5b113185f156ff224247dfffc30749bbe740651fabcb383c43dfff51bdcdafc
+    source_lines:
+    - 2
+  - key: clause-b
+    kind: clause
+    label: (b)
+    pinpoint: rule 30.01 (b)
+    text: (b) evidence of similar acts, whether included as other counts or not;
+    text_sha256: dffaa3178bcd6f6cd1a9c986da604b69a65e29d46aa4be86a818b12dec5b694e
+    source_lines:
+    - 3
+  - key: clause-c
+    kind: clause
+    label: (c)
+    pinpoint: rule 30.01 (c)
+    text: (c) evidence of an alternate suspect;
+    text_sha256: 616688e15718d6f9d5b3d41d098ab94ec7776768c24cf0efb4ab8c6fcc84cb4d
+    source_lines:
+    - 4
+  - key: clause-d
+    kind: clause
+    label: (d)
+    pinpoint: rule 30.01 (d)
+    text: (d) evidence of a witness whose competence is governed by section 4 of the Canada Evidence Act;
+      and,
+    text_sha256: a60d6a5a9abdf8fc83f8e6b60b470777e2aef58d7101257903b944597043ffb6
+    source_lines:
+    - 5
+  - key: clause-e
+    kind: clause
+    label: (e)
+    pinpoint: rule 30.01 (e)
+    text: (e) evidence of a witness whose testimony, in whole or in part, is subject to a privilege.
+    text_sha256: f21ea0b1caca4e02dfa0958e0d28451e1dcdfc84fefab62e53cbab1d66ce9866
+    source_lines:
+    - 6
+- number: '30.02'
+  title: Requirement of Notice
+  order: 130
+  status: in_force
+  text: |-
+    Form of Notice
+    30.02 (1) Applications to admit evidence under this rule shall be commenced by a notice of application in Form 1.
+    Contents of Notice
+    (2) The notice of application in Form 1 shall state:
+    (a) the place and date of hearing as determined in accordance with these rules;
+    (b) a detailed description of the presumptively inadmissible evidence the applicant seeks to introduce in the proceedings;
+    (c) a precise, case-specific statement of the basis and grounds upon which the evidence is said to be admissible;
+    (d) a detailed summary of the evidence or other material upon which the party seeking admission relies, and a statement of the manner in which the applicant proposes to introduce the evidence;
+    (e) an estimate of the time required to introduce the evidence and other material to be relied upon in support of the application; and,
+    (f) whether any order is required abridging or extending any times established by the pre-trial conference or case management judge or required for service and filing by this rule.
+  text_sha256: 04830bcdcfffad9bcc39405b1abc019483e9164e6b08a9ab1f978a40489a2c5b
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 30.02 (1)
+    heading: Form of Notice
+    heading_source_line: 1
+    text: 30.02 (1) Applications to admit evidence under this rule shall be commenced by a notice of application
+      in Form 1.
+    text_sha256: 4debdb3fddbaad1c9c0702d78e7bac1c2da29cb37efed13c12a71ba3de947b25
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 30.02 (2)
+    heading: Contents of Notice
+    heading_source_line: 3
+    text: '(2) The notice of application in Form 1 shall state:'
+    text_sha256: ff88898c796269477faab58b3d94a8def168ba381e9df61ea249cd199eca88af
+    source_lines:
+    - 4
+  - key: subrule-2.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-2
+    pinpoint: rule 30.02 (2) (a)
+    text: (a) the place and date of hearing as determined in accordance with these rules;
+    text_sha256: 2d3f218161c4b6139a3cf4651ccb0130be8b141b459ada6934a2b64061f4e5ab
+    source_lines:
+    - 5
+  - key: subrule-2.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-2
+    pinpoint: rule 30.02 (2) (b)
+    text: (b) a detailed description of the presumptively inadmissible evidence the applicant seeks to
+      introduce in the proceedings;
+    text_sha256: 8017a3d1e9bf593dbde189c66e6b5ad1abf8019f32fa1ea6cae4bd08bbd3419b
+    source_lines:
+    - 6
+  - key: subrule-2.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-2
+    pinpoint: rule 30.02 (2) (c)
+    text: (c) a precise, case-specific statement of the basis and grounds upon which the evidence is said
+      to be admissible;
+    text_sha256: dcae1224d0db73ba8f7331f2de0224706047d04bf08b728d97930f99f11d3033
+    source_lines:
+    - 7
+  - key: subrule-2.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-2
+    pinpoint: rule 30.02 (2) (d)
+    text: (d) a detailed summary of the evidence or other material upon which the party seeking admission
+      relies, and a statement of the manner in which the applicant proposes to introduce the evidence;
+    text_sha256: 11f7c2d2f0133c0bc5869bc3ac5443a08ce6a826c510d1defbf1cbad53a12ba5
+    source_lines:
+    - 8
+  - key: subrule-2.clause-e
+    kind: clause
+    label: (e)
+    parent_key: subrule-2
+    pinpoint: rule 30.02 (2) (e)
+    text: (e) an estimate of the time required to introduce the evidence and other material to be relied
+      upon in support of the application; and,
+    text_sha256: 8a6ab240b2784e79747b251470b962375f886d7a7b6f42d1266de49433b6b892
+    source_lines:
+    - 9
+  - key: subrule-2.clause-f
+    kind: clause
+    label: (f)
+    parent_key: subrule-2
+    pinpoint: rule 30.02 (2) (f)
+    text: (f) whether any order is required abridging or extending any times established by the pre-trial
+      conference or case management judge or required for service and filing by this rule.
+    text_sha256: d1b6f63d4ed496f6f2b46c7a4765b5b6ef267c446c1414e936af98414e5a1e58
+    source_lines:
+    - 10
+- number: '30.03'
+  title: Filing and Service of Notice
+  order: 131
+  status: in_force
+  text: |-
+    General Rule
+    30.03 (1) Any party who seeks to have evidence admitted under this rule shall give the notice required by rule 30.02 not less than 30 days before the date fixed for the hearing of the pre-trial applications or trial, unless otherwise specified by the Criminal Code or directed by the Court.
+    Manner of Service
+    (2) Unless otherwise directed by the Court, the applicant shall serve the notice of application in Form 1 and any other supporting materials required by these rules in accordance with rule 5.
+    Filing of Proof of Service
+    (3) The notice of application in Form 1 and any other supporting materials required by these rules or directed by the Court, together with proof of service, shall be filed with the court office in the place where the application is to be heard, and uploaded, not later than 30 days before the date fixed for the hearing of the pre-trial applications or trial, unless otherwise directed by the Court.
+  text_sha256: bd238a7b244f15750ce1b79e1e773ef63615439d6c3fdfe5c90d7a81a0df181e
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 30.03 (1)
+    heading: General Rule
+    heading_source_line: 1
+    text: 30.03 (1) Any party who seeks to have evidence admitted under this rule shall give the notice
+      required by rule 30.02 not less than 30 days before the date fixed for the hearing of the pre-trial
+      applications or trial, unless otherwise specified by the Criminal Code or directed by the Court.
+    text_sha256: 88f329091f881b82386bfcee889a1162d3d34e11e099460856806993ab28faf7
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 30.03 (2)
+    heading: Manner of Service
+    heading_source_line: 3
+    text: (2) Unless otherwise directed by the Court, the applicant shall serve the notice of application
+      in Form 1 and any other supporting materials required by these rules in accordance with rule 5.
+    text_sha256: b7429d532e670a9d5cd686d07a2464590d125129af2d2424efc7fba2a33a5aff
+    source_lines:
+    - 4
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 30.03 (3)
+    heading: Filing of Proof of Service
+    heading_source_line: 5
+    text: (3) The notice of application in Form 1 and any other supporting materials required by these
+      rules or directed by the Court, together with proof of service, shall be filed with the court office
+      in the place where the application is to be heard, and uploaded, not later than 30 days before the
+      date fixed for the hearing of the pre-trial applications or trial, unless otherwise directed by
+      the Court.
+    text_sha256: 1730422874ce5a6c3b2ca1f8fa28d5b340e852c5919ea3cc445a2a662b2aebdc
+    source_lines:
+    - 6
+- number: '30.04'
+  title: Materials for Use on Application
+  order: 132
+  status: in_force
+  text: |-
+    Applicant’s Application Record
+    30.04 (1) In addition to any other materials that may be required by these rules or directed by the Court, an applicant under this rule shall include in an application record:
+    (a) the notice of application in Form 1;
+    (b) a copy of the indictment to which the application relates;
+    (c) materials relied upon in support of the application where it is proposed to argue the case for admissibility in whole or in part on a basis other than the testimony of witnesses;
+    (d) where it is proposed to argue the case for admissibility in whole or in part on the basis of testimony of witnesses, copies of prior statements or statements of anticipated evidence in sufficient detail to show the essential features of the evidence proposed for admission; and,
+    (e) any other materials that may assist the judge in identifying and determining the admissibility issues raised.
+    Respondent’s Application Record
+    (2) Where the respondent seeks to rely on material other than that filed by the applicant, the respondent shall file and upload a respondent’s application record and any other materials on which the respondent proposes to rely.
+    Books of Authorities
+    (3) Books of authorities shall be served, filed, and uploaded in accordance with rule 32, unless otherwise directed by the Court.
+    Factum Required
+    (4) Factums complying with rule 33 are required on applications under this rule unless otherwise directed by the Court.
+  text_sha256: 35f316e60fd781612aeda57000d08a0845151884b56dff9de9e0731b65eec49c
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 30.04 (1)
+    heading: Applicant’s Application Record
+    heading_source_line: 1
+    text: '30.04 (1) In addition to any other materials that may be required by these rules or directed
+      by the Court, an applicant under this rule shall include in an application record:'
+    text_sha256: 81f74c78300a8ce45e80e4ffe51e92c9a33733757ff07083ec2f2a50b1a85dd4
+    source_lines:
+    - 2
+  - key: subrule-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1
+    pinpoint: rule 30.04 (1) (a)
+    text: (a) the notice of application in Form 1;
+    text_sha256: f0b147e32a7877153121a4231a0e266cf0ed41bea682967361f09fc8242d7410
+    source_lines:
+    - 3
+  - key: subrule-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1
+    pinpoint: rule 30.04 (1) (b)
+    text: (b) a copy of the indictment to which the application relates;
+    text_sha256: bfeefc9c3b1a2007f66cc5e9fdb5c7f0180f664d941e091fad6ef5a9e106b77c
+    source_lines:
+    - 4
+  - key: subrule-1.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-1
+    pinpoint: rule 30.04 (1) (c)
+    text: (c) materials relied upon in support of the application where it is proposed to argue the case
+      for admissibility in whole or in part on a basis other than the testimony of witnesses;
+    text_sha256: 3c082321ad65d4de1b423c61e1859155a75e590790ccebf10f4fbf4d534af10a
+    source_lines:
+    - 5
+  - key: subrule-1.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-1
+    pinpoint: rule 30.04 (1) (d)
+    text: (d) where it is proposed to argue the case for admissibility in whole or in part on the basis
+      of testimony of witnesses, copies of prior statements or statements of anticipated evidence in sufficient
+      detail to show the essential features of the evidence proposed for admission; and,
+    text_sha256: 9c28ab0b2370ef79f8c161b3d9cae0069718dbbfd92111d98a699d24598b3841
+    source_lines:
+    - 6
+  - key: subrule-1.clause-e
+    kind: clause
+    label: (e)
+    parent_key: subrule-1
+    pinpoint: rule 30.04 (1) (e)
+    text: (e) any other materials that may assist the judge in identifying and determining the admissibility
+      issues raised.
+    text_sha256: fdd9a3ce1a476efc28167e7d31e2ca27cefe3f33a823674e57edbbc05b5631f7
+    source_lines:
+    - 7
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 30.04 (2)
+    heading: Respondent’s Application Record
+    heading_source_line: 8
+    text: (2) Where the respondent seeks to rely on material other than that filed by the applicant, the
+      respondent shall file and upload a respondent’s application record and any other materials on which
+      the respondent proposes to rely.
+    text_sha256: 5da0964a0aeac86dfc3e83087c83e8963028e3cffbe31a2d152e0ec29d55d663
+    source_lines:
+    - 9
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 30.04 (3)
+    heading: Books of Authorities
+    heading_source_line: 10
+    text: (3) Books of authorities shall be served, filed, and uploaded in accordance with rule 32, unless
+      otherwise directed by the Court.
+    text_sha256: 1fad7e9074641011d89b9b25f44ecac35acea9949f29c9505491eb38c4f5cc85
+    source_lines:
+    - 11
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 30.04 (4)
+    heading: Factum Required
+    heading_source_line: 12
+    text: (4) Factums complying with rule 33 are required on applications under this rule unless otherwise
+      directed by the Court.
+    text_sha256: 6c4c189cc7344df975abb0cb1a24d5733abefc89283371d41473dd70371484ec
+    source_lines:
+    - 13
+as_of_date: &id001 2026-09-01
+verified_on: *id001
+verification_status: verified
+official_source: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf

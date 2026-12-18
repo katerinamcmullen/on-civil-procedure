@@ -1,0 +1,54 @@
+issue_id: issue.summary-judgment-amount-law-and-accounting-routes
+name: Summary-judgment amount, law, and accounting routes
+scope: >-
+  Specialized disposition where the only genuine issue is amount or law, or
+  the plaintiff's only claim is an accounting, under Rule 20.04 (3) to (5).
+aliases:
+  - summary judgment only issue amount trial reference
+  - only question law decide judgment associate judge adjourn
+  - accounting claim preliminary issue reference accounts
+stages:
+  - selecting a specialized summary-judgment disposition
+postures:
+  - the only genuine issue is the amount due
+  - the only genuine issue is a question of law
+  - the moving plaintiff claims an accounting
+entry_cues:
+  - trial or reference to determine amount
+  - decide question of law and grant judgment
+  - associate judge adjourns to judge
+  - judgment with reference to take accounts
+governing_tests:
+  - Is amount the only genuine issue and which determination route is selected?
+  - Is law the only genuine issue and who is hearing the motion?
+  - On an accounting claim, has the defendant shown a preliminary trial issue?
+factual_forks:
+  - An amount-only issue may go to trial or to a post-judgment reference.
+  - A law-only issue may be decided, but an associate judge must adjourn it.
+  - An accounting claim may proceed to judgment and a reference.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.summary-judgment-genuine-issue-and-agreed-determination
+  - relation: affects
+    target_kind: issue
+    target_id: issue.reference-directions-and-participation
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-20.04
+completeness_items:
+  - Amount-only trial and judgment-with-reference alternatives.
+  - Law-only decision route and associate-judge adjournment requirement.
+  - Accounting, plaintiff-movant, preliminary-issue, judgment, and reference elements.
+limits:
+  - >-
+    This room does not determine whether an issue concerns amount or law,
+    quantify entitlement, answer law, decide a preliminary issue, or take accounts.
+  - >-
+    It does not order a trial or reference, adjourn or decide a motion, grant
+    judgment, conduct an accounting, or make an order.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK175

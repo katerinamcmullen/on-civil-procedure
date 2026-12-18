@@ -1,0 +1,59 @@
+issue_id: issue.central-east-trial-date-readiness-and-fixed-date-route
+name: Central East trial-date readiness and fixed-date route
+scope: >-
+  Trial-date fixing after a ready pre-trial, the further-pre-trial or Triage
+  Court route when the case is not ready, and the fixed-date request for a
+  trial expected to exceed four weeks.
+stages:
+  - fixing a Central East civil trial date after pre-trial
+postures:
+  - the pre-trial judge finds the case ready for trial
+  - the pre-trial judge finds the case not ready for trial
+  - the trial is expected to exceed four weeks
+factual_forks:
+  - A ready case may receive a blitz or other available trial date.
+  - A case not ready follows the pre-trial order before another scheduling request.
+  - A trial over four weeks uses the Regional Senior Justice fixed-date route.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.central-east-triage-court-scope-and-location
+  - relation: affects
+    target_kind: issue
+    target_id: issue.action-pretrial-conference-scheduling
+  - relation: affects
+    target_kind: issue
+    target_id: issue.central-east-consent-pretrial-scheduling
+  - relation: affects
+    target_kind: issue
+    target_id: issue.central-east-opposed-pretrial-scheduling
+  - relation: affects
+    target_kind: issue
+    target_id: issue.trial-list-placement-readiness-and-progression
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-east-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-east-pd-139-to-141
+completeness_items:
+  - Ready-case trial-date route and available sittings.
+  - Not-ready order-compliance, further-pre-trial, and Triage Court routes.
+  - Over-four-week fixed-date request to the Regional Senior Justice.
+  - Shared pre-trial scheduling and Rule 48 trial-list readiness context.
+limits:
+  - >-
+    This room does not determine trial readiness, expected duration, order
+    compliance, date availability, or whether a further pre-trial is needed.
+  - >-
+    It does not fix or request a date, comply with or make an order, schedule
+    a pre-trial or Triage Court attendance, or conduct a trial.
+coverage: reviewed
+as_of_date: 2026-07-07
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-for-the-central-east-region/#G_Fixing_Trial_Dates_and_TRIAGE_COURT_previously_Central_East_Trial_Scheduling_Court_CETSC

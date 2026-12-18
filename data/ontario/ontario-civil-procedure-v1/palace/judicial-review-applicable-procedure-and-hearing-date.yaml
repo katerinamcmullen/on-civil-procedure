@@ -1,0 +1,64 @@
+issue_id: issue.judicial-review-applicable-procedure-and-hearing-date
+name: Judicial review applicable procedure and hearing date
+scope: >-
+  The Rule 38 and Rule 68 procedural regimes for judicial review in Divisional
+  Court and Superior Court, and the registrar-fixed Divisional Court hearing
+  date and place under Rules 68.02 and 68.03.
+aliases:
+  - Rule 68.02 judicial review procedure
+  - Rule 68.03 hearing date
+  - registrar fixes Divisional Court judicial review date
+stages:
+  - after commencement
+  - identifying governing procedure
+  - stating the hearing arrangement
+postures:
+  - a Divisional Court judicial-review application is underway
+  - a Superior Court judicial-review application is underway
+  - the notice must describe when and where the application will be heard
+entry_cues:
+  - Rule 38 and Rules 68.03 to 68.07
+  - Superior Court Rule 38 procedure
+  - date fixed by registrar at place of hearing
+governing_tests:
+  - Is the application in Divisional Court or Superior Court?
+  - For Divisional Court, does the stated Rule 38 exception apply?
+  - For Superior Court, is the application under the referenced statutory subsection?
+  - Does the notice state the registrar-fixed-date formulation and place of hearing?
+factual_forks:
+  - Divisional Court uses Rule 38 subject to the stated exception plus Rules 68.03 to 68.07.
+  - The specified Superior Court applications use Rule 38.
+  - A Divisional Court notice does not state a chosen date; the registrar fixes it at the hearing place.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.appeals-and-review
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.judicial-review-applicant-record-and-factum
+  - relation: affects
+    target_kind: issue
+    target_id: issue.motions-and-applications
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-68.02
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-68.03
+completeness_items:
+  - Divisional Court procedural combination and Rule 38 exception under subrule 68.02 (1).
+  - Superior Court Rule 38 application under subrule 68.02 (2).
+  - Registrar-fixed date and stated place of hearing under Rule 68.03.
+limits:
+  - >-
+    This room does not interpret Rule 38 or the Judicial Review Procedure Act,
+    choose the proper court, resolve a procedural conflict, or schedule a
+    hearing.
+  - >-
+    It does not prepare or amend a notice, calculate timing, or apply regional
+    practice directions.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK653

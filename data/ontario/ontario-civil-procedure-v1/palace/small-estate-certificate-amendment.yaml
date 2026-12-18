@@ -1,0 +1,55 @@
+issue_id: issue.small-estate-certificate-amendment
+name: Small estate certificate amendment
+scope: >-
+  Additional-asset amendment material, reused notification and issuance rules,
+  revocation, and further-amendment limit under Rule 74.1.05.
+aliases:
+  - amend small estate certificate
+  - additional assets estate remains small
+  - further amended small estate certificate motion
+stages:
+  - after a small-estate certificate is issued
+  - adding later-discovered assets
+postures:
+  - additional assets are found but the estate remains small
+  - an amended certificate has already issued and another amendment is sought
+entry_cues:
+  - issued certificate and additional assets
+  - amended certificate lists original and new assets
+  - original certificate deemed revoked
+  - further amendment requires motion to judge
+governing_tests:
+  - Were additional assets discovered after issuance while the estate remains small?
+  - Does the amendment filing contain the issued certificate, combined asset list, security, and directed material?
+  - Were the initial notification and issuance rules applied with necessary modifications?
+  - Is this the first amendment or a further amendment requiring a motion to a judge?
+factual_forks:
+  - A first amendment uses the adapted filing, notification, and issuance route.
+  - Issuance of the amendment automatically revokes the original certificate.
+  - A further amendment is available only on motion to a judge.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.small-estate-definition-and-rule-choice
+  - relation: alternative_to
+    target_kind: issue
+    target_id: issue.estate-no-longer-small-after-additional-assets
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-74.1.05
+completeness_items:
+  - Amendment condition and filing material under subrule 74.1.05 (1).
+  - Adapted notification and issuance rules under subrules 74.1.05 (2) and (3).
+  - Original-certificate revocation and further-amendment limit under subrules 74.1.05 (4) and (5).
+limits:
+  - >-
+    This room does not value additional assets, decide whether the estate
+    remains small, assess security, or determine a further-amendment motion.
+  - >-
+    It does not amend or revoke a certificate, bring a motion, or create form
+    records.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK695

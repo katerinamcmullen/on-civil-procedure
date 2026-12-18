@@ -1,0 +1,83 @@
+issue_id: issue.provincial-motion-factum-requirement-and-page-cap
+name: Provincial motion-factum requirement and page cap
+scope: >-
+  Provincial routing to regional short- and long-motion times, the long-motion
+  factum requirement, encouragement for other motion factums, and the 20-page
+  cap and leave exception under paragraphs 40 and 41 of the Consolidated Civil
+  Provincial Practice Direction.
+aliases:
+  - long motion factum required all judicial regions
+  - other motion factum encouraged unless court orders
+  - motion factum maximum 20 pages court leave
+  - regional short and long motion times
+stages:
+  - determining whether to prepare a motion factum
+  - checking a motion factum before service and filing
+postures:
+  - a motion must be classified under the applicable regional direction
+  - a long-motion factum is being prepared
+  - another motion may use a factum
+  - a motion factum would exceed 20 pages
+entry_cues:
+  - short or long motion classification
+  - long motion factum required
+  - other motion factum encouraged
+  - 20-page maximum and court leave
+governing_tests:
+  - Which regional direction supplies the short- and long-motion times?
+  - Is the motion long, making a factum required?
+  - Did the court order otherwise for another motion?
+  - Does the factum exceed 20 pages?
+  - Has the court granted leave to exceed the cap?
+factual_forks:
+  - Regional practice directions, not paragraph 40 itself, supply motion times.
+  - A long motion requires a factum; other motion factums are encouraged.
+  - A court order may alter the encouragement for another motion.
+  - Twenty pages is within the cap; a longer factum requires court leave.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.motions-and-applications
+  - relation: affects
+    target_kind: issue
+    target_id: issue.motion-material-service-filing-and-deadlines
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.factum-argument-citations-and-electronic-format
+  - relation: affects
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-37.10
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-4.06.1
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-civil-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-civil-pd-40
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-civil-pd-41
+completeness_items:
+  - Regional short- and long-motion routing in paragraph 40.
+  - Long-motion requirement and other-motion encouragement in paragraph 41.
+  - Twenty-page cap and court-leave exception in paragraph 41.
+  - Rule 37.10 optional baseline and Rule 4.06.1 content route.
+  - Provincial civil scope excluding Divisional and Small Claims proceedings.
+limits:
+  - >-
+    This room does not classify a motion under a regional direction, count
+    pages, determine whether a court order applies, or decide leave.
+  - >-
+    It does not draft, shorten, serve, file, or upload a factum, select a region,
+    or provide current regional scheduling instructions.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/filing-procedures/provincial/consolidated-civil-provincial-practice-direction/#Part_D_Motions

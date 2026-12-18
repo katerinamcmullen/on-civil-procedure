@@ -1,0 +1,54 @@
+issue_id: issue.toronto-judge-case-conference-scheduling
+name: Toronto judge case-conference scheduling
+scope: >-
+  Toronto scheduling and notice for a Rule 50.13 case conference before a
+  judge, including the Construction Act boundary.
+stages:
+  - requesting a judge case conference
+postures:
+  - parties can agree on an appearance date
+  - best efforts do not produce consent to a date
+  - the action is governed by the Construction Act
+factual_forks:
+  - Parties make best efforts to agree before one requester uses Calendly.
+  - The requester forwards every scheduling message to the other parties.
+  - A date selected without consent is identified and disclosed as non-consent.
+  - The scheduling request is submitted through the portal.
+  - Rule 50 does not govern a Construction Act action.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: affects
+    target_kind: issue
+    target_id: issue.rule-50-case-conference-route-agenda-and-powers
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-civil-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-civil-26-case-conferences
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-50.13
+completeness_items:
+  - Consent effort, Calendly scheduling, and single-requester route.
+  - Shared scheduling communications and non-consent notice.
+  - Portal delivery of the Rule 50.13 scheduling request.
+  - Construction Act exclusion from Rule 50.
+limits:
+  - >-
+    This room does not determine consent, schedule availability, notice,
+    portal acceptance, or whether Rule 50 or the Construction Act applies.
+  - >-
+    It does not request, schedule, notify, file, attend, conduct, or decide a
+    case conference.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-toronto-region/#D2_Civil_Matters_before_a_Judge

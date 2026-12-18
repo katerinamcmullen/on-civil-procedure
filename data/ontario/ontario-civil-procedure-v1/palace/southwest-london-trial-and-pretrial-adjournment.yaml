@@ -1,0 +1,49 @@
+issue_id: issue.southwest-london-trial-and-pretrial-adjournment
+name: Southwest London trial and pre-trial adjournment
+scope: >-
+  London consent and contested advance adjournment routes for trials and
+  applicable pre-trials, and the residual route at the commencement of trial.
+stages:
+  - seeking to adjourn a London civil trial or applicable pre-trial
+postures:
+  - the requested advance adjournment is on consent
+  - the requested advance trial adjournment is contested
+  - the request does not fit an advance route
+factual_forks:
+  - A consent request before trial may proceed by written motion to the local administrative judge.
+  - The consent route also applies to a pre-trial where the direction makes it applicable.
+  - A contested advance trial-adjournment motion is scheduled with the trial coordinator.
+  - Any other adjournment request is heard when trial begins.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: affects
+    target_kind: issue
+    target_id: issue.trial-attendance-and-adjournment
+  - relation: affects
+    target_kind: issue
+    target_id: issue.action-pretrial-conference-scheduling
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-southwest-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-southwest-pd-27-to-29-civil-part-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-southwest-pd-42-and-44-london-trial-pretrial-adjournment
+completeness_items:
+  - Consent written-motion route before trial.
+  - Applicable pre-trial branch.
+  - Contested advance trial-adjournment scheduling.
+  - Residual request at trial commencement.
+limits:
+  - This room does not determine consent, applicability, advance timing, or entitlement to an adjournment.
+  - It does not prepare a motion, schedule, adjourn, or conduct a trial or pre-trial.
+coverage: reviewed
+as_of_date: 2026-05-01
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-for-the-southwest-region-2/#E_Trials

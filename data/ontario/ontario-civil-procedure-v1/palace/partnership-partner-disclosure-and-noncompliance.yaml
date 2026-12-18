@@ -1,0 +1,58 @@
+issue_id: issue.partnership-partner-disclosure-and-noncompliance
+name: Partnership partner disclosure and noncompliance
+scope: >-
+  Requiring names and addresses of partners, consequences of noncompliance, and
+  the service window after disclosure under Rule 8.05.
+aliases:
+  - require partnership disclose partner names addresses forthwith
+  - last known address partner
+  - dismiss claim stay proceeding strike defence disclosure failure
+  - serve disclosed partner within fifteen days
+stages:
+  - identifying partners in a firm-name proceeding
+postures:
+  - another party requires partner identities at a specified time
+  - a current address is unknown
+  - the partnership fails to disclose
+  - a disclosed partner was not previously served as an alleged partner
+entry_cues:
+  - written disclosure forthwith after notice
+  - names and addresses of every partner at specified time
+  - noncompliance sanctions
+  - fifteen-day service window after disclosure
+governing_tests:
+  - Was the proceeding commenced in the partnership's firm name?
+  - Did another party serve a notice specifying the relevant time?
+  - Were all partner names and current or last known addresses disclosed forthwith in writing?
+  - Did the partnership fail to comply, and which stated consequence is considered?
+  - Was a newly disclosed and previously unserved partner served within fifteen days?
+factual_forks:
+  - A last known address is disclosed when a partner's present address is unknown.
+  - Noncompliance may affect a partnership claim, proceeding, or defence.
+  - The fifteen-day route applies to a disclosed partner not already served under Rule 8.03.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.partnership-and-sole-proprietorship-business-name-proceedings
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.partnership-order-enforcement-routes
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-8.05
+completeness_items:
+  - Notice, disclosure contents, and unknown-address route under subrule 8.05 (1).
+  - Every stated noncompliance consequence under subrule 8.05 (2).
+  - Fifteen-day service route under subrule 8.05 (3).
+limits:
+  - >-
+    This room does not identify partners, determine the material time, validate
+    an address, assess compliance, select a sanction, or determine service.
+  - >-
+    It does not prepare or serve notice, disclose information, calculate a
+    deadline, dismiss, stay, strike, or serve an alleged partner.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK84

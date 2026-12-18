@@ -1,0 +1,61 @@
+issue_id: issue.mandatory-action-mediation-purpose-nature-and-definitions
+name: Mandatory action mediation purpose, nature, and definitions
+scope: >-
+  Rule 24.1's cost, delay, and early-resolution purpose, facilitative mediation
+  model, and operative defence and coordinator definitions under Rules
+  24.1.01 to 24.1.03.
+aliases:
+  - Rule 24.1 mandatory mediation purpose
+  - neutral facilitates communication mutually acceptable resolution
+  - defence notice intent statement responsive motion
+  - mediation coordinator designated person
+stages:
+  - identifying the mandatory action-mediation framework
+postures:
+  - a party asks what Rule 24.1 mediation does
+  - the first defence or mediation coordinator must be identified
+entry_cues:
+  - reduce litigation cost and delay
+  - early fair dispute resolution
+  - neutral third-party facilitation
+  - operative defence definition
+governing_tests:
+  - Is the proceeding an action potentially within Rule 24.1?
+  - Is the process facilitative rather than adjudicative?
+  - Which listed document is the first defence for this Rule?
+  - Is a responsive motion excluded because it challenges jurisdiction?
+  - Who is the designated mediation coordinator?
+factual_forks:
+  - The Rule pursues earlier, fairer resolution with less cost and delay.
+  - A neutral facilitates communication toward mutually acceptable resolution.
+  - >-
+    A notice of intent, defence, or qualifying responsive motion can be the
+    defence; a jurisdiction challenge cannot.
+edges:
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.mandatory-action-mediation-geographic-and-transfer-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-24.1.01
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-24.1.02
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-24.1.03
+completeness_items:
+  - Cost, delay, early resolution, fairness, neutral role, communication, and party agreement.
+  - Defence inclusions, jurisdiction-motion exclusion, and coordinator cross-reference.
+limits:
+  - >-
+    This room does not decide whether Rule 24.1 applies, identify the first
+    defence without the record, assess neutrality, or evaluate settlement.
+  - >-
+    It does not mediate, resolve a dispute, classify an unreviewed filing,
+    designate a coordinator, or take a procedural step.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK209

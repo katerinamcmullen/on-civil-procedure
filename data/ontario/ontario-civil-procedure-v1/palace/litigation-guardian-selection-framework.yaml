@@ -1,0 +1,63 @@
+issue_id: issue.litigation-guardian-selection-framework
+name: Litigation guardian selection framework
+scope: >-
+  Claimant-side and opposite-party routes for determining a litigation guardian,
+  plus legacy committees and the Public Guardian and Trustee under Rule 7.01.1.
+aliases:
+  - determine litigation guardian plaintiff defendant
+  - guardian without order or court appointment
+  - committee before April 3 1995 litigation guardian
+  - legacy Public Guardian and Trustee order
+stages:
+  - selecting the applicable litigation guardian route
+postures:
+  - a claimant-side party is under disability
+  - a defendant or respondent is under disability
+  - the without-order conditions may or may not be met
+  - a pre-April 3 1995 committee or specified legacy public guardian order exists
+entry_cues:
+  - Rule 7.02 claimant route
+  - Rule 7.03 defendant route
+  - court appointment if conditions fail
+  - committee treated as litigation guardian
+governing_tests:
+  - Is the party a plaintiff or applicant, or a defendant or respondent?
+  - Are the conditions for the applicable without-order route met?
+  - If not, is a court appointment required?
+  - Does a qualifying pre-April 3, 1995 committee or legacy order control?
+  - Does a reference to litigation guardian require the committee modification?
+factual_forks:
+  - Claimant-side and opposite-party without-order routes use different rules.
+  - Failure of the applicable route directs selection to court appointment.
+  - Qualifying legacy committees are treated as litigation guardians throughout Rule 7.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.parties-and-joinder
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.claimant-litigation-guardian-without-order
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.opposite-party-litigation-guardian-without-order
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.court-appointed-guardian-trigger-and-identification-request
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-7.01.1
+completeness_items:
+  - Claimant-side and opposite-party selection sequence under subrule 7.01.1 (1).
+  - Legacy committee and Public Guardian and Trustee treatment under subrules 7.01.1 (2) and (3).
+  - Committee references throughout Rule 7 under subrule 7.01.1 (4).
+limits:
+  - >-
+    This room does not determine disability, verify without-order conditions,
+    interpret legacy orders, identify a committee, or appoint a guardian.
+  - >-
+    It does not select, authorize, replace, or direct a litigation guardian.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK69

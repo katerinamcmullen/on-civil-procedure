@@ -1,0 +1,64 @@
+issue_id: issue.summary-judgment-genuine-issue-and-agreed-determination
+name: Summary-judgment genuine issue and agreed determination
+scope: >-
+  Mandatory summary judgment where no genuine issue requires trial, and the
+  agreed-determination route where the court finds judgment appropriate, under
+  Rule 20.04 (2).
+aliases:
+  - no genuine issue requiring trial summary judgment
+  - claim or defence summary disposition test
+  - parties agree summary determination appropriate
+  - court shall grant summary judgment
+stages:
+  - deciding the summary-judgment motion
+postures:
+  - a claim or defence is said to require no trial
+  - the parties agree to summary determination of all or part of the claim
+entry_cues:
+  - no genuine issue requiring trial
+  - agreed summary determination
+  - appropriateness of granting judgment
+governing_tests:
+  - Is there a genuine issue requiring a trial for the claim or defence?
+  - Did the parties agree to determination of all or part of the claim?
+  - On the agreed route, is summary judgment appropriate?
+factual_forks:
+  - Absence of a genuine trial issue makes judgment mandatory.
+  - Party agreement still requires the court's appropriateness finding.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.summary-judgment-movants-timing-and-scope
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.summary-judgment-evidence-weighing-credibility-and-mini-trial
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.summary-judgment-amount-law-and-accounting-routes
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.summary-judgment-trial-order-facts-and-expedited-route
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.summary-judgment-does-not-bar-other-relief
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.summary-judgment-enforcement-stay-pending-other-issues
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-20.04
+completeness_items:
+  - No-genuine-issue route for a claim or defence.
+  - Party agreement, claim scope, appropriateness, and mandatory consequence.
+limits:
+  - >-
+    This room does not assess facts, evidence, credibility, legal merit,
+    genuine issues, party agreement, appropriateness, or judgment terms.
+  - >-
+    It does not obtain agreement, decide a motion, grant judgment, dispose of
+    a claim or defence, or make an order.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK175

@@ -1,0 +1,61 @@
+issue_id: issue.reference-sales
+name: Sale conducted on a reference
+scope: >-
+  Sale methods, advertisement and conditions, directions, bidding, conduct,
+  deposit, reporting, objection, completion, possession, payment out, and
+  transfer approval under Rule 55.06.
+aliases:
+  - Rule 55.06 reference for conduct of sale
+  - court-ordered sale on a reference
+  - objection to or completion of reference sale
+stages:
+  - arranging the sale
+  - conducting the sale
+  - reporting or objecting to the sale
+  - completing the sale
+postures:
+  - a referee must select or combine sale methods
+  - an auction or tender advertisement and conditions are being settled
+  - a party or fiduciary wishes to bid
+  - a purchaser must sign, deposit, or complete
+  - a party objects or possession is withheld after the sale
+entry_cues:
+  - subrules 55.06 (1) to (4) sale method, advertisement, conditions, and directions
+  - subrules 55.06 (5) to (10) bidding, conduct, agreement, deposit, and sale result
+  - subrules 55.06 (11) to (15) objection, vesting, possession, payment out, and transfer
+governing_tests:
+  - Which permitted sale method or combination has the referee selected?
+  - Does the advertisement contain all eight required subjects and any modified conditions?
+  - Is a proposed bidder barred by carriage or a fiduciary relationship?
+  - Were the agreement, deposit, and sale result handled through the required routes?
+  - Has the report been confirmed and have the payment and transfer conditions been met?
+factual_forks:
+  - Auction and tender sales require an advertisement and prescribed conditions; private-contract sales do not use those specific provisions.
+  - A party with carriage who wishes to bid needs carriage transferred before bidding.
+  - The sale result is proved differently depending on whether an auctioneer was used.
+  - Objection, vesting, possession, payment out, and transfer approval are separate post-sale routes.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.judgment-orders-and-costs
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-55.06
+completeness_items:
+  - Sale methods, eight advertisement subjects, conditions, and seven directions under subrules 55.06 (1) to (4).
+  - Bidding limits, conduct, agreement, deposit, and result record under subrules 55.06 (5) to (10).
+  - Objection, vesting, possession, payment out, and transfer approval under subrules 55.06 (11) to (15).
+limits:
+  - >-
+    This room does not choose a sale method, draft an advertisement or
+    conditions, select an auctioneer, obtain an appraisal, fix a reserve bid,
+    or determine who stands in a fiduciary relationship.
+  - >-
+    It does not conduct, approve, set aside, or complete a sale; determine
+    whether possession is wrongfully withheld; issue a vesting or possession
+    order; or approve payment out or a transfer.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK537

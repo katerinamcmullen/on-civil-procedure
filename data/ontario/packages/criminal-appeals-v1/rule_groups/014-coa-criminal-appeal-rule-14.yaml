@@ -1,0 +1,147 @@
+rule_group_id: rule-group.coa-criminal-appeal-rules-14
+authority_id: authority.coa-criminal-appeal-rules
+number: '14'
+title: CHANGE IN REPRESENTATION
+order: 14
+status: in_force
+official_locator: https://www.ontariocourts.ca/coa/criminal-appeal-rules/#14_CHANGE_IN_REPRESENTATION
+provisions:
+- number: '14'
+  title: CHANGE IN REPRESENTATION
+  order: 14
+  status: in_force
+  text: |-
+    Obligations on Lawyers
+    (1) Unless deemed to be the lawyer of record pursuant to subrule 13(1), a lawyer who is appointed a lawyer of record for a party shall forthwith serve on all parties and the former lawyer of record, if applicable, and file a notice of change in representation in Form 9.
+    (2) A lawyer of record for a party whose retainer has been terminated shall forthwith serve on all parties, including the lawyer’s former client and the former’s client’s new lawyer of record, if applicable, and file a notice of change in representation in Form 9.
+    (3) A lawyer of record for a party who seeks to be removed from the record shall make a motion to a judge pursuant to rule 32, on notice to the client and all other parties, to be removed as lawyer of record.
+    Effect of Change in Representation on Classification of Appeal
+    (4) Except in appeals from orders made under Part XX.1 of the Code and unless otherwise directed or ordered by a judge:
+    (a) Where an appellant was previously acting in person and is now represented by a lawyer, their appeal shall be converted into a solicitor appeal;
+    (b) Where an appellant was previously represented by a lawyer but that lawyer’s retainer was terminated or that lawyer was removed from the record and the appellant is now represented by a new lawyer, their appeal shall remain a solicitor appeal;
+    (c) Where an appellant was previously represented by a lawyer but that lawyer’s retainer was terminated or that lawyer was removed from the record and the appellant is now proceeding without a lawyer:
+    (i) Where they are in custody at the time the lawyer’s retainer was terminated or that lawyer was removed from the record, their appeal shall be converted into an inmate appeal; and
+    (ii) Where they are not in custody at the time the lawyer’s retainer was terminated or that lawyer was removed from the record, their appeal shall be converted into an in-person appeal.
+    (d) If a respondent changes their representation, this does not affect the classification of the appeal.
+    (5) Appeals from orders made under Part XX.1 of the Code remain governed by Part VI of the rules irrespective of any change in representation.
+  text_sha256: 31b5cdeced34ad5162a47e93cb48e8bafaf06e329a825d90ba02cf624fa9ce2f
+  official_locator: https://www.ontariocourts.ca/coa/criminal-appeal-rules/#14_CHANGE_IN_REPRESENTATION
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 14 (1)
+    heading: Obligations on Lawyers
+    heading_source_line: 1
+    text: (1) Unless deemed to be the lawyer of record pursuant to subrule 13(1), a lawyer who is appointed
+      a lawyer of record for a party shall forthwith serve on all parties and the former lawyer of record,
+      if applicable, and file a notice of change in representation in Form 9.
+    text_sha256: 7a390c2e602929e1ec2f52e5eed6609ac183b925ef4807001ba91262e2ea160d
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 14 (2)
+    text: (2) A lawyer of record for a party whose retainer has been terminated shall forthwith serve
+      on all parties, including the lawyer’s former client and the former’s client’s new lawyer of record,
+      if applicable, and file a notice of change in representation in Form 9.
+    text_sha256: 07476cbdef630d4b47400d44530ada0078f8d4a03feb794162772d2abeac0e10
+    source_lines:
+    - 3
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 14 (3)
+    text: (3) A lawyer of record for a party who seeks to be removed from the record shall make a motion
+      to a judge pursuant to rule 32, on notice to the client and all other parties, to be removed as
+      lawyer of record.
+    text_sha256: c46d4f4d9550021e99f3eaf7748414a98b2ed6e16386324d5bbcf22f3158e014
+    source_lines:
+    - 4
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 14 (4)
+    heading: Effect of Change in Representation on Classification of Appeal
+    heading_source_line: 5
+    text: '(4) Except in appeals from orders made under Part XX.1 of the Code and unless otherwise directed
+      or ordered by a judge:'
+    text_sha256: b88ee0b4c14bf87c923af8de091f58b87c846f95308354de1e9673b4f0ca8915
+    source_lines:
+    - 6
+  - key: subrule-4.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-4
+    pinpoint: rule 14 (4) (a)
+    text: (a) Where an appellant was previously acting in person and is now represented by a lawyer, their
+      appeal shall be converted into a solicitor appeal;
+    text_sha256: 9ba99b98993801ce4a28cd79f79bfd9bd0c0010f779ade76cd1b6d307b223ec2
+    source_lines:
+    - 7
+  - key: subrule-4.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-4
+    pinpoint: rule 14 (4) (b)
+    text: (b) Where an appellant was previously represented by a lawyer but that lawyer’s retainer was
+      terminated or that lawyer was removed from the record and the appellant is now represented by a
+      new lawyer, their appeal shall remain a solicitor appeal;
+    text_sha256: c686626b20bb7e06bbdd477ca4ee82bd129048737fadbb9d46b47892a096f624
+    source_lines:
+    - 8
+  - key: subrule-4.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-4
+    pinpoint: rule 14 (4) (c)
+    text: '(c) Where an appellant was previously represented by a lawyer but that lawyer’s retainer was
+      terminated or that lawyer was removed from the record and the appellant is now proceeding without
+      a lawyer:'
+    text_sha256: c86bc1affe169e0387ca35147d7d32bceca4832aea4e44390d2a86d6cf1e0de3
+    source_lines:
+    - 9
+  - key: subrule-4.clause-c.subclause-i
+    kind: subclause
+    label: (i)
+    parent_key: subrule-4.clause-c
+    pinpoint: rule 14 (4) (c) (i)
+    text: (i) Where they are in custody at the time the lawyer’s retainer was terminated or that lawyer
+      was removed from the record, their appeal shall be converted into an inmate appeal; and
+    text_sha256: 163b8701aadb820264363d0328ab727864eba6def839ed05a7dbe32042301528
+    source_lines:
+    - 10
+  - key: subrule-4.clause-c.subclause-ii
+    kind: subclause
+    label: (ii)
+    parent_key: subrule-4.clause-c
+    pinpoint: rule 14 (4) (c) (ii)
+    text: (ii) Where they are not in custody at the time the lawyer’s retainer was terminated or that
+      lawyer was removed from the record, their appeal shall be converted into an in-person appeal.
+    text_sha256: 6efdc4711a2e11a20d627c68b33bb19e947c100b2d48262e8f4094462f80ea1b
+    source_lines:
+    - 11
+  - key: subrule-4.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-4
+    pinpoint: rule 14 (4) (d)
+    text: (d) If a respondent changes their representation, this does not affect the classification of
+      the appeal.
+    text_sha256: 347bbeb997f2019797a2bc5715c78362aa319e8b4b03eae0e02cc02e5e7ae2a7
+    source_lines:
+    - 12
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 14 (5)
+    text: (5) Appeals from orders made under Part XX.1 of the Code remain governed by Part VI of the rules
+      irrespective of any change in representation.
+    text_sha256: fa8e292d91f03488554bcae72d16a39de560763f9800b207b9eee30a34ebea4d
+    source_lines:
+    - 13
+as_of_date: &id001 2026-09-01
+verified_on: *id001
+verification_status: verified
+official_source: https://www.ontariocourts.ca/coa/criminal-appeal-rules/#14_CHANGE_IN_REPRESENTATION

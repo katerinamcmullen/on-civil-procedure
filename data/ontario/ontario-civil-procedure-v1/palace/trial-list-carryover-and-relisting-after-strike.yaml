@@ -1,0 +1,57 @@
+issue_id: issue.trial-list-carryover-and-relisting-after-strike
+name: Trial-list carryover and relisting after strike
+scope: >-
+  Rules 48.10 and 48.11 on next-list order for traversed or remaining actions
+  and the leave route for relisting an action struck from a trial list.
+aliases:
+  - Rules 48.10 and 48.11 trial list carryover
+  - traversed action same order next sitting
+  - action remaining at conclusion next trial list
+  - struck off trial list leave to relist
+stages:
+  - carrying a listed action to another sitting
+  - seeking relisting after strike-off
+postures:
+  - an action was traversed to the next sitting
+  - an action remained when a sitting concluded
+  - a judge struck the action from a trial list
+  - the action was struck from a list by another route
+entry_cues:
+  - same order on next appropriate trial list
+  - contrary judge order
+  - judge leave after judge strike-off
+  - court leave after other strike-off
+governing_tests:
+  - Was the action traversed or still listed at the sitting's conclusion?
+  - Has a judge ordered a different position or treatment?
+  - Was the action struck from the list by a judge or in another way?
+  - Is the required judge or court leave available before relisting?
+factual_forks:
+  - Traversed and remaining actions retain their order unless a judge orders otherwise.
+  - A judge's strike-off requires leave of a judge for relisting.
+  - Any other strike-off requires leave of the court for relisting.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.trial-and-evidence
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-48.10
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-48.11
+completeness_items:
+  - Both action classes, next-list placement, same-order rule, and judge exception.
+  - Both strike-off decision-maker branches and their corresponding leave routes.
+limits:
+  - >-
+    This room does not determine whether an action was traversed or struck,
+    interpret an order, decide leave, or identify the next appropriate list.
+  - >-
+    It does not carry over, strike, restore, list, or schedule an action, seek
+    leave, or apply regional listing directions.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK453

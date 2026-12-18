@@ -1,0 +1,230 @@
+rule_group_id: rule-group.scj-criminal-rules-25
+authority_id: authority.scj-criminal-rules
+number: '25'
+title: Applications for Removal as Counsel of Record
+order: 15
+status: in_force
+official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+provisions:
+- number: '25.01'
+  title: Application of the Rule
+  order: 84
+  status: in_force
+  text: |-
+    25.01 (1) This rule applies to applications by counsel of record for an accused to be removed as counsel of record, and to applications by the prosecutor to have counsel of record for an accused removed as counsel of record.
+    (2) Counsel of record for an accused shall act as and remain counsel for the accused until an order removing counsel from the record has been made by a judge under Rule 25.
+  text_sha256: dc28556d38c1b505a67c8b00bd989e9ea85cc7bf72d43cba80154ad375be8606
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 25.01 (1)
+    text: 25.01 (1) This rule applies to applications by counsel of record for an accused to be removed
+      as counsel of record, and to applications by the prosecutor to have counsel of record for an accused
+      removed as counsel of record.
+    text_sha256: 427428c315121089c15720d7afdc59f3ba26faeb956f82b7b7302ecfffafae12
+    source_lines:
+    - 1
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 25.01 (2)
+    text: (2) Counsel of record for an accused shall act as and remain counsel for the accused until an
+      order removing counsel from the record has been made by a judge under Rule 25.
+    text_sha256: 8f2df339af53ecc66527fdb9a3475dd6f4b69707d8eda7c866a8daa6c7806abd
+    source_lines:
+    - 2
+- number: '25.02'
+  title: To Whom Application Made
+  order: 85
+  status: in_force
+  text: 25.02 Applications under rule 25.01 shall be made to a judge of the Court in the place where the
+    proceedings are scheduled to take place, as soon as is reasonably practicable and sufficiently in
+    advance of the scheduled date of trial to ensure that no adjournment of the proceedings will be required
+    for such purpose, or, where the matter arises at trial, to the trial judge.
+  text_sha256: 6bf8dd96563a04e9dec08cc110ceb17662f1fc9a3ea4c97a2ff4360996d44e43
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+- number: '25.03'
+  title: Filing and Service of Notice
+  order: 86
+  status: in_force
+  text: |-
+    General Rule
+    25.03 (1) Service of the notice of application under rule 25.03 and the supporting materials required by rule 25.04 shall be made upon the prosecutor and the accused at least 30 days before the date fixed for the hearing of the application, unless otherwise directed by the Court, with the hearing date to be set by the Court.
+    Manner of Service
+    (2) Service of the notice of application and supporting materials shall be made in accordance with rule 5 and where the application is made by counsel of record for the accused, upon the accused by email, or any electronic means provided for by the Court. Where a party is unable to serve the notice electronically, the application shall be served personally.
+    Filing with Proof of Service
+    (3) The notice of application and supporting materials, together with proof of service thereof, shall be filed with the court office in the place where the application is to be heard, and uploaded, at least 10 days before the date fixed for the hearing of the application, unless otherwise directed by the Court.
+  text_sha256: f1a9b935cbd1bb29de17d16f07804b856423efc6294beb8657609c672130c9ce
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 25.03 (1)
+    heading: General Rule
+    heading_source_line: 1
+    text: 25.03 (1) Service of the notice of application under rule 25.03 and the supporting materials
+      required by rule 25.04 shall be made upon the prosecutor and the accused at least 30 days before
+      the date fixed for the hearing of the application, unless otherwise directed by the Court, with
+      the hearing date to be set by the Court.
+    text_sha256: 8482f78791cd030d635d70acadcc539f3b596875bed16d440cdd27f79efbb0f7
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 25.03 (2)
+    heading: Manner of Service
+    heading_source_line: 3
+    text: (2) Service of the notice of application and supporting materials shall be made in accordance
+      with rule 5 and where the application is made by counsel of record for the accused, upon the accused
+      by email, or any electronic means provided for by the Court. Where a party is unable to serve the
+      notice electronically, the application shall be served personally.
+    text_sha256: 01978f056439bc9608d50de13d7608181e9baa562b1a8e3d724d24a77660d13a
+    source_lines:
+    - 4
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 25.03 (3)
+    heading: Filing with Proof of Service
+    heading_source_line: 5
+    text: (3) The notice of application and supporting materials, together with proof of service thereof,
+      shall be filed with the court office in the place where the application is to be heard, and uploaded,
+      at least 10 days before the date fixed for the hearing of the application, unless otherwise directed
+      by the Court.
+    text_sha256: 07ba8624adda466d3e50681d0596d128081e10bfe97b5bb3e704bb2de0989086
+    source_lines:
+    - 6
+- number: '25.04'
+  title: Materials for Use on the Application
+  order: 87
+  status: in_force
+  text: |-
+    Materials to be Filed
+    25.04 (1) The notice of application in Form 1 under this rule shall be accompanied by an affidavit by or on behalf of the applicant, deposing to the matters described in subrule 25.04(2).
+    Affidavit by or on Behalf of the Applicant
+    (2) The affidavit by or on behalf of the applicant required by subrule 25.04(1) shall contain:
+    (a) particulars of the charge, including a statement of the date upon which trial proceedings are scheduled to commence and their anticipated length (if a date has been set);
+    (b) particulars of any prior applications, whether on behalf of the accused or the prosecutor, to have counsel of record for the accused removed as counsel of record, including, where available, transcripts of proceedings taken upon such applications;
+    (c) where the application is made by counsel of record for an accused or on behalf of an accused, a full statement of all facts material to a determination of the application, including without disclosing any solicitor-client communication in respect of which solicitor-client privilege has not been waived, a statement of the reasons why the order sought should be given;
+    (d) where the application is made by or on behalf of the prosecutor, a full statement of all facts material to a determination of the application, including a statement of the reasons why the order sought should be given;
+    (e) a statement whether an adjournment of trial proceedings is likely or will be required to enable the accused to retain and instruct a new counsel of record to proceed to trial and, if so, when it is proposed that trial proceedings shall commence; and,
+    (f) where applicable, a statement of the identity of the new counsel of record and their undertaking to proceed to trial or other disposition on the date specified under subrule 25.04(2)(e).
+    Factum May be Required
+    (3) A judge may require that factums complying with rule 33 be filed and uploaded on applications under this rule.
+  text_sha256: 24b71bdac3cef5febd3cc4509fe19168db85dea938f342c0be72497cd095e894
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 25.04 (1)
+    heading: Materials to be Filed
+    heading_source_line: 1
+    text: 25.04 (1) The notice of application in Form 1 under this rule shall be accompanied by an affidavit
+      by or on behalf of the applicant, deposing to the matters described in subrule 25.04(2).
+    text_sha256: faea29857c1be18302034821692ddf9814f91839630738b10ecaa9bbb5ecdad2
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 25.04 (2)
+    heading: Affidavit by or on Behalf of the Applicant
+    heading_source_line: 3
+    text: '(2) The affidavit by or on behalf of the applicant required by subrule 25.04(1) shall contain:'
+    text_sha256: 378ed71a99e834d367ae7d64f1cb554dc2a0cc724b0f8b986da4782421ac85d6
+    source_lines:
+    - 4
+  - key: subrule-2.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-2
+    pinpoint: rule 25.04 (2) (a)
+    text: (a) particulars of the charge, including a statement of the date upon which trial proceedings
+      are scheduled to commence and their anticipated length (if a date has been set);
+    text_sha256: 489862abbc3d1a65393c143c81db023c4e24105eb49db5b480093fcbc05305b4
+    source_lines:
+    - 5
+  - key: subrule-2.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-2
+    pinpoint: rule 25.04 (2) (b)
+    text: (b) particulars of any prior applications, whether on behalf of the accused or the prosecutor,
+      to have counsel of record for the accused removed as counsel of record, including, where available,
+      transcripts of proceedings taken upon such applications;
+    text_sha256: 918498a3c2e52d4ecdf0539c82f47a224d41f49d44325ff56af466be54ce5862
+    source_lines:
+    - 6
+  - key: subrule-2.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-2
+    pinpoint: rule 25.04 (2) (c)
+    text: (c) where the application is made by counsel of record for an accused or on behalf of an accused,
+      a full statement of all facts material to a determination of the application, including without
+      disclosing any solicitor-client communication in respect of which solicitor-client privilege has
+      not been waived, a statement of the reasons why the order sought should be given;
+    text_sha256: 95b9e8f1a5cbcd19d808e2a1d4c783ff68c3eb420f21296e71bc78605d20b37a
+    source_lines:
+    - 7
+  - key: subrule-2.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-2
+    pinpoint: rule 25.04 (2) (d)
+    text: (d) where the application is made by or on behalf of the prosecutor, a full statement of all
+      facts material to a determination of the application, including a statement of the reasons why the
+      order sought should be given;
+    text_sha256: 94ac763293fd312edb0ab5b2e222da868b05e59d206dffba4dc6a98cbb717e59
+    source_lines:
+    - 8
+  - key: subrule-2.clause-e
+    kind: clause
+    label: (e)
+    parent_key: subrule-2
+    pinpoint: rule 25.04 (2) (e)
+    text: (e) a statement whether an adjournment of trial proceedings is likely or will be required to
+      enable the accused to retain and instruct a new counsel of record to proceed to trial and, if so,
+      when it is proposed that trial proceedings shall commence; and,
+    text_sha256: 80280b8a910b7a9fe54ea310ccb46414889185a3b5a9f1f4ee3f7b5542bafb27
+    source_lines:
+    - 9
+  - key: subrule-2.clause-f
+    kind: clause
+    label: (f)
+    parent_key: subrule-2
+    pinpoint: rule 25.04 (2) (f)
+    text: (f) where applicable, a statement of the identity of the new counsel of record and their undertaking
+      to proceed to trial or other disposition on the date specified under subrule 25.04(2)(e).
+    text_sha256: fc1163ad7e92d1dae92411be19d152334498705ef46b66e67e2ab156bd21cb3c
+    source_lines:
+    - 10
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 25.04 (3)
+    heading: Factum May be Required
+    heading_source_line: 11
+    text: (3) A judge may require that factums complying with rule 33 be filed and uploaded on applications
+      under this rule.
+    text_sha256: d39ba092b891dd5e8cb116e39eb64b508b9706250e7a19ea7f1e518d1469408e
+    source_lines:
+    - 12
+- number: '25.05'
+  title: Consent in Writing
+  order: 88
+  status: in_force
+  text: 25.05 The parties and/or counsel of record may consent in writing to the order sought upon terms
+    included in a draft order, and a judge, if satisfied that the order sought by the parties and/or counsel
+    of record should be granted, may grant the order on such terms without the attendance of the parties.
+  text_sha256: 954c6d08d101b201c58612f230da6b1a042451bf3b1d8f9a3c78c8b5be8fc830
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+as_of_date: &id001 2026-09-01
+verified_on: *id001
+verification_status: verified
+official_source: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf

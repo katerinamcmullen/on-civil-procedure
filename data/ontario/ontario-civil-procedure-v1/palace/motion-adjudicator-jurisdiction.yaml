@@ -1,0 +1,62 @@
+issue_id: issue.motion-adjudicator-jurisdiction
+name: Motion adjudicator jurisdiction
+scope: >-
+  The Rules 37.02 and 37.04 allocation of motion jurisdiction among judges,
+  associate judges, registrars, and the court, including associate-judge
+  exclusions and the registrar's enumerated consent-order route.
+aliases:
+  - Rule 37.02 who may hear motion
+  - judge associate judge or registrar motion jurisdiction
+  - registrar consent motion order
+  - Rule 37.04 motion made to court or judge
+stages:
+  - planning a motion
+postures:
+  - the proper motion adjudicator must be identified
+  - associate-judge jurisdiction may be excluded
+  - all affected parties consent to enumerated relief
+entry_cues:
+  - judge jurisdiction over any motion
+  - seven associate-judge exclusions
+  - all consents filed and no affected party under disability
+  - enumerated amendment party default security examination or dismissal relief
+  - motion made to court or otherwise to judge
+governing_tests:
+  - Does a judge's general motion jurisdiction apply?
+  - Is the motion within one of the seven associate-judge exclusions?
+  - Are every registrar-consent condition and relief category satisfied?
+  - Is the motion made to the court or directly to a judge under Rule 37.04?
+factual_forks:
+  - A judge may hear any motion in a proceeding.
+  - Associate-judge jurisdiction is broad but subject to seven exclusions.
+  - Registrar jurisdiction requires consent, no affected disability, and listed relief.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.motions-and-applications
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.motion-county-and-hearing-date
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-37.02
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-37.04
+completeness_items:
+  - Judge and associate-judge jurisdiction and all seven exclusions in subrules 37.02 (1) and (2).
+  - Every registrar condition and all ten relief categories in subrule 37.02 (3).
+  - The court-or-judge routing rule in Rule 37.04.
+limits:
+  - >-
+    This room does not decide jurisdiction, interpret an exclusion, determine
+    disability or consent, or decide whether requested relief fits a category.
+  - >-
+    It does not select an adjudicator, grant or prepare an order, apply
+    external statutes, or cover motion evidence, scheduling, service,
+    appellate procedure, or official forms.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK367

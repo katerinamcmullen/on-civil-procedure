@@ -1,0 +1,49 @@
+issue_id: issue.revocation-of-estate-appointment-certificate
+name: Revocation of estate appointment certificate
+scope: >-
+  Financial-interest application and grounds for discretionary revocation of
+  an estate trustee appointment certificate under Rule 75.04.
+aliases:
+  - revoke estate trustee certificate
+  - probate certificate issued in error or fraud
+  - estate appointment no longer effective
+stages:
+  - after an appointment certificate has issued
+postures:
+  - a financially interested person seeks revocation
+entry_cues:
+  - certificate issued in error
+  - fraud on the court
+  - appointment no longer effective
+  - other reason for revocation
+governing_tests:
+  - Does the applicant appear to have a financial interest in the estate?
+  - Was the certificate issued in error or through fraud on the court?
+  - Is the appointment no longer effective?
+  - Is there another reason satisfying the court that revocation is appropriate?
+factual_forks:
+  - Revocation may rest on issuance error, fraud on the court, an ineffective appointment, or another reason accepted by the court.
+edges:
+  - relation: affects
+    target_kind: issue
+    target_id: issue.estate-certificate-issuance-refusal-and-referral
+  - relation: affects
+    target_kind: issue
+    target_id: issue.return-and-suspension-of-estate-certificate
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-75.04
+completeness_items:
+  - Applicant standing and revocation grounds under Rule 75.04.
+limits:
+  - >-
+    This room does not establish financial interest, error, fraud,
+    ineffectiveness, or another sufficient reason, and does not weigh the
+    court’s discretion.
+  - >-
+    It does not apply for or order revocation.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK701

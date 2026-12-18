@@ -1,0 +1,62 @@
+issue_id: issue.toronto-commercial-list-written-argument-and-authorities
+name: Toronto Commercial List written argument and authorities
+scope: >-
+  Factum and outline triggers, document and affidavit controls, hyperlinks,
+  page limits, reply restriction, authority treatment, neutral citations, and
+  visual synopses for Commercial List hearing material.
+stages:
+  - preparing Commercial List written argument and supporting authorities
+postures:
+  - a matter is contested, potentially contested, or uncontested
+  - a factum, reply, outline, aide-memoire, or authority source is being prepared
+  - a document approaches the page cap or multiple affidavits come from one person
+factual_forks:
+  - A contested or potentially contested matter includes a factum even if the Rules do not require one.
+  - An uncontested matter includes an outline or aide-memoire.
+  - Every document has a 500-page cap and cover identifiers.
+  - Factum, aide-memoire, and reply use distinct limits.
+  - Public, private-database, and recent Superior Court authorities receive distinct treatment.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.toronto-commercial-list-decision-draft-assistance
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.toronto-commercial-list-costs
+  - relation: affects
+    target_kind: issue
+    target_id: issue.factum-argument-citations-and-electronic-format
+  - relation: affects
+    target_kind: issue
+    target_id: issue.provincial-motion-factum-requirement-and-page-cap
+  - relation: affects
+    target_kind: issue
+    target_id: issue.provincial-authority-book-source-and-content
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-commercial-62-to-70-written-argument-and-authorities
+completeness_items:
+  - Contested, potentially contested, and uncontested written-roadmap routes.
+  - Document cap, dual cover information, and sequential affidavits.
+  - Index, authority, and footnote hyperlinks.
+  - Factum, aide-memoire, reply, leave, and new-matter limits.
+  - Non-CanLII passages, private-database excerpts, neutral citations, and visual aids.
+limits:
+  - >-
+    This room does not determine contest, usefulness, leave, newness, compliance,
+    source approval, passage relevance, citation correctness, or visual value.
+  - >-
+    It does not research, draft, number, hyperlink, cite, reproduce, file,
+    upload, argue, or decide written material.
+coverage: reviewed
+as_of_date: 2025-10-14
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-toronto-region/#G18_Materials_for_use_of_Court

@@ -1,0 +1,36 @@
+issue_id: issue.rules-of-civil-procedure-estate-forms
+name: Rules of Civil Procedure estate forms
+scope: >-
+  Navigation to the separately listed official estate forms under Rules 74,
+  74.1 and 75, including form text, version dates, effective dates, and
+  official downloads.
+aliases:
+  - estate court form
+  - probate form
+  - Rule 74 estate form
+stages:
+  - form identification and source retrieval
+postures:
+  - an official estate-procedure form or its contents must be located
+entry_cues:
+  - estate form number or title
+  - document required under Rule 74, 74.1 or 75
+  - current official estate form version
+edges:
+  - relation: governed_by
+    target_kind: authority
+    target_id: authority.rules-of-civil-procedure
+completeness_items:
+  - Every version row on the official estate forms catalogue.
+  - Official download, version, effective-date note, and source-hashed extracted text for each row.
+limits:
+  - >-
+    This room identifies and retrieves official source material; it does not
+    choose a form, determine whether a form is required, or give estate advice.
+  - >-
+    It does not complete, serve, file, or assess the legal sufficiency of a form.
+coverage: reviewed
+as_of_date: 2026-09-03
+verified_on: 2026-09-03
+verification_status: verified
+official_source: https://ontariocourtforms.on.ca/en/rules-of-civil-procedure-forms/pre-formatted-fillable-estates-forms/

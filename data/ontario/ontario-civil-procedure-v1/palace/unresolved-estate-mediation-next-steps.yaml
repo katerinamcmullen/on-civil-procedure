@@ -1,0 +1,49 @@
+issue_id: issue.unresolved-estate-mediation-next-steps
+name: Unresolved estate mediation next steps
+scope: >-
+  Existing directions and prompt directions motion after mediation does not
+  resolve every issue under Rules 75.1.12 (7), (8) and 75.2.09 (7), (8).
+aliases:
+  - estate mediation no agreement next steps
+  - unresolved mediation proceed under directions
+  - motion for directions after failed estate mediation
+stages:
+  - after mediation leaves issues unresolved
+postures:
+  - no agreement resolves every issue
+  - no directions have yet been given
+entry_cues:
+  - continue under passing-accounts or estate directions
+  - designated party moves as soon as possible
+  - contested passing accounts exception
+governing_tests:
+  - Did mediation fail to resolve every disputed issue?
+  - Have directions already been given under Rule 74.18 or Rule 75.06?
+  - If no directions exist, is the matter a contested passing of accounts or must a designated party move under Rule 75.06 as soon as possible?
+factual_forks:
+  - Existing directions govern the continued matter.
+  - Without directions, any designated party must move promptly under Rule 75.06 except in a contested passing of accounts.
+edges:
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.contentious-estate-directions
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-75.1.12
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-75.2.09
+completeness_items:
+  - Existing-directions continuation under subrules 75.1.12 (7) and 75.2.09 (7).
+  - Prompt directions motion and passing-accounts exception under subrules 75.1.12 (8) and 75.2.09 (8).
+limits:
+  - >-
+    This room does not decide whether every issue settled, interpret existing
+    directions, define as soon as possible, or determine motion merits.
+  - >-
+    It does not continue a proceeding or bring a directions motion.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK719

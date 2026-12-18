@@ -1,0 +1,61 @@
+issue_id: issue.class-proceeding-leave-motion-and-post-leave-procedure
+name: Class-proceeding leave motion and post-leave procedure
+scope: >-
+  Modified Rule 61.03.1 procedure for a Rule 12.06 leave motion and the
+  seven-day transition to a Rule 61 appeal after leave is granted.
+aliases:
+  - class appeal leave motion Rule 61.03.1 modifications
+  - class leave motion notice Form 37A
+  - leave granted notice appeal certificate evidence seven days
+  - Rule 61 applies after class leave
+stages:
+  - conducting a class-proceeding leave motion and commencing the permitted appeal
+postures:
+  - a Rule 12.06 leave motion is being prepared
+  - modified Rule 61.03.1 materials are filed
+  - leave has been granted
+  - the notice of appeal and evidence certificate must be delivered
+entry_cues:
+  - apply Rule 61.03.1 subrules 2 to 19 with necessary modifications
+  - use Form 37A for the notice of motion
+  - deliver appeal documents within seven days after leave
+governing_tests:
+  - Which subrules of Rule 61.03.1 apply with necessary modifications?
+  - Does the notice use Form 37A without creating a separate form record here?
+  - >-
+    If leave was granted, were the notice of appeal and evidence certificate
+    delivered within seven days?
+  - Does Rule 61 govern the appeal from that point?
+factual_forks:
+  - Rule 61.03.1 (2) to (19) supplies the procedure subject to stated and necessary modifications.
+  - Rule 12.06 expressly changes the notice to Form 37A.
+  - Granting leave starts a seven-day delivery period and then ordinary Rule 61 procedure.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.class-proceeding-divisional-court-leave-gate
+  - relation: affects
+    target_kind: issue
+    target_id: issue.divisional-court-leave-motion
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-12.06
+completeness_items:
+  - >-
+    Applied subrules, the express Form 37A exception, and necessary-modification rule
+    under subrule 12.06 (4).
+  - >-
+    Both required appeal documents, seven-day period, and Rule 61 transition
+    under subrule 12.06 (5).
+limits:
+  - >-
+    This room does not determine leave, document sufficiency, filing acceptance,
+    necessary modifications, service, deadline extension, or appeal jurisdiction.
+  - >-
+    It does not create a form record, prepare or file materials, calculate a
+    calendar date, deliver an appeal, or conduct the appeal.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK105

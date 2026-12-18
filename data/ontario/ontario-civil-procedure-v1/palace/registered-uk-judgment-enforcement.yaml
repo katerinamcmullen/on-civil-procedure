@@ -1,0 +1,52 @@
+issue_id: issue.registered-uk-judgment-enforcement
+name: Registered United Kingdom judgment enforcement
+scope: >-
+  The Ontario enforcement status of a United Kingdom judgment registered under
+  the defined Act under Rule 73.03.
+aliases:
+  - Rule 73.03 enforce registered UK judgment
+  - Ontario enforcement of registered United Kingdom judgment
+  - registered foreign judgment treated as court judgment
+stages:
+  - after registration
+  - selecting an enforcement route
+postures:
+  - a United Kingdom judgment has been registered under the defined Act
+  - an Ontario enforcement process is contemplated
+entry_cues:
+  - judgment registered under the Act
+  - enforced as if granted by the court
+governing_tests:
+  - Has the judgment been registered under the Act defined by Rule 73.01?
+  - Which ordinary court-judgment enforcement route is relevant to the registered judgment?
+factual_forks:
+  - Rule 73.03 depends on completed registration under the defined Act.
+  - Once registered, the judgment enters the ordinary court-judgment enforcement framework.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.enforcement
+  - relation: affects
+    target_kind: issue
+    target_id: issue.money-order-enforcement-routes
+  - relation: affects
+    target_kind: issue
+    target_id: issue.non-monetary-order-enforcement
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-73.03
+completeness_items:
+  - Enforcement equivalence for a judgment registered under the defined Act under Rule 73.03.
+limits:
+  - >-
+    This room does not prove registration, classify the relief, determine which
+    assets or enforcement process are available, or resolve recognition,
+    jurisdiction, limitation, currency, interest, or public-policy questions.
+  - >-
+    It does not issue enforcement process, direct a sheriff or third party,
+    calculate amounts, or add foreign-judgment legislation as an authority.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK668

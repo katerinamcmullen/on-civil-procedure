@@ -1,0 +1,50 @@
+issue_id: issue.central-south-long-motion-ready-list
+name: Central South long-motion ready list
+scope: >-
+  The designated return day, filed-material condition, Week of Ready List
+  selection, initial confirmation, and Thursday confirmation for a Central South
+  long motion or application.
+stages:
+  - placing a long matter on a Week of Ready List
+  - confirming readiness and availability for the assigned week
+postures:
+  - all material has been filed and the parties can identify available weeks
+  - an assigned week is approaching
+factual_forks:
+  - The matter is returnable on a designated motion day but assigned by week.
+  - Initial confirmation identifies an available Week of Ready List.
+  - The Thursday confirmation identifies issues, materials, and availability.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.central-south-short-and-long-motion-classification
+  - relation: affects
+    target_kind: issue
+    target_id: issue.central-south-civil-confirmation
+  - relation: affects
+    target_kind: issue
+    target_id: issue.computation-and-extension-of-time
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-south-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-south-pd-137-to-139
+completeness_items:
+  - Designated return day and all-material-filed condition.
+  - Available Week of Ready List and Trial Coordinator assignment.
+  - Initial five-day and further Thursday confirmation requirements.
+  - Issues, relied-on materials, and weekly availability content.
+limits:
+  - >-
+    This room does not determine readiness or availability, calculate a
+    deadline, choose a week, or assess confirmation content.
+  - >-
+    It does not prepare, send or file a confirmation, schedule a week, or hear
+    a motion or application.
+coverage: reviewed
+as_of_date: 2025-12-02
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-for-the-central-south-region/#Scheduling_Long_Civil_Motions_or_Applications

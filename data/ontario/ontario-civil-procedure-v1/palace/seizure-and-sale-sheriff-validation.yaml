@@ -1,0 +1,68 @@
+issue_id: issue.seizure-and-sale-sheriff-validation
+name: Sheriff validation of seizure-and-sale writ
+scope: >-
+  Sheriff uncertainty, validation, withdrawal or correction of an
+  electronically filed writ, protected receiver property, and a requested
+  personal-property inventory under subrules 60.07 (13.1) to (15).
+aliases:
+  - Rule 60.07 sheriff writ validation
+  - electronic writ withdrawal or correction
+  - receiver property and seizure inventory
+stages:
+  - after filing with the sheriff
+  - during enforcement
+  - after seizure of personal property
+postures:
+  - the sheriff doubts proper issuance or filing
+  - the sheriff requests the order supporting an electronic writ
+  - an electronic writ was improper, unsupported, erroneous, or inconsistent with the order
+  - targeted property is held by a court-appointed receiver
+  - the debtor requests an inventory of seized personal property
+entry_cues:
+  - sheriff declines and creditor seeks directions
+  - electronic-writ order confirmation
+  - withdrawal, correction, and notice
+  - receiver-property bar and seizure inventory
+governing_tests:
+  - Is the sheriff uncertain about issuance or filing, or validating an electronic writ?
+  - Did the creditor provide the supporting order as and when specified?
+  - Is withdrawal or correction available and was notice given to the listed contact?
+  - Is the property held by a court-appointed receiver or has an inventory been requested?
+factual_forks:
+  - Uncertainty permits the sheriff to decline and the creditor to seek directions.
+  - Improper issuance, filing, or non-compliance supports withdrawal; a proper but inconsistent writ supports correction.
+  - Court-appointed receiver property cannot be reached by the writ.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.enforcement
+  - relation: affects
+    target_kind: issue
+    target_id: issue.motions-and-applications
+  - relation: affects
+    target_kind: issue
+    target_id: issue.sheriff-enforcement-directions-motion
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.seizure-and-sale-sale-procedure
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-60.07
+completeness_items:
+  - Sheriff uncertainty and creditor directions motion under subrule 60.07 (13.1).
+  - Electronic-writ confirmation, withdrawal, correction, and notice under subrules 60.07 (13.2) to (13.6).
+  - Court-appointed receiver-property bar under subrule 60.07 (14).
+  - Requested personal-property inventory under subrule 60.07 (15).
+limits:
+  - >-
+    This room does not decide proper issuance or filing, whether a writ differs
+    from the order, whether property is held by a receiver, or what inventory
+    timing is reasonable.
+  - >-
+    It does not provide an order, seek directions, withdraw or correct a writ,
+    give notice, identify property, or prepare an inventory.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK589

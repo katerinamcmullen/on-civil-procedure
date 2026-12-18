@@ -1,0 +1,530 @@
+rule_group_id: rule-group.rules-75.2
+authority_id: authority.rules-of-civil-procedure
+number: '75.2'
+title: Court-Ordered Estates Mediation
+order: 87
+status: in_force
+official_locator: https://www.ontario.ca/laws/regulation/900194#BK721
+provisions:
+- number: 75.2.01
+  title: Application
+  order: 643
+  status: in_force
+  text: 75.2.01 This Rule applies to proceedings for which the court gives direction under clause 74.18
+    (13.2) (b) or 75.06 (3.1) (b) that a mediation session be conducted. O. Reg. 193/15, s. 22; O. Reg.
+    111/21, s. 11; O. Reg. 383/21, s. 13.
+  text_sha256: a10dcceff5351b257a83a4df26209308f61c018632653e46f984d532a0ce8120
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK722
+- number: 75.2.02
+  title: Definition
+  order: 644
+  status: in_force
+  text: |-
+    75.2.02 In this Rule,
+    “designated party” means a party whom an order under clause 74.18 (13.2) (b) or 75.06 (3.1) (b) or subrule 75.2.03 (4) requires to attend a mediation session. O. Reg. 193/15, s. 22; O. Reg. 526/21, s. 6.
+  text_sha256: d42d51d07afc4098e3a4f52412e25580a522280d7c98619d28cabeabf931f36a
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK723
+  root_source_lines:
+  - 1
+  passages:
+  - key: definition-designated-party
+    kind: definition
+    label: designated party
+    pinpoint: rule 75.2.02, definition “designated party”
+    text: “designated party” means a party whom an order under clause 74.18 (13.2) (b) or 75.06 (3.1)
+      (b) or subrule 75.2.03 (4) requires to attend a mediation session. O. Reg. 193/15, s. 22; O. Reg.
+      526/21, s. 6.
+    text_sha256: b72e28f3810d6f9cc1626855e848d45646ae38e9d21c7f1fec3101ce0836d1d1
+    source_lines:
+    - 2
+- number: 75.2.03
+  title: Directions for Conduct of Mediation
+  order: 645
+  status: in_force
+  text: |-
+    Motion for Directions
+    75.2.03 (1) The applicant shall make a motion, in the same way as under rule 75.06, seeking directions respecting the conduct of a mediation to which this Rule applies. O. Reg. 193/15, s. 22.
+    (2) The motion may be combined with a motion under rule 75.06. O. Reg. 193/15, s. 22.
+    Exception
+    (3) Subrule (1) does not apply if the court has already given directions for the conduct of the mediation under clause 74.18 (13.2) (b) or 75.06 (3.1) (b), unless the court orders otherwise. O. Reg. 193/15, s. 22.
+    Directions
+    (4) On the hearing of the motion under this rule, the court may give any direction that may be given under subrule 75.1.05 (4). O. Reg. 193/15, s. 22.
+  text_sha256: 709a533f36908bb125a876eaa54363e7974dc80cccacb9c0f33336a88c7cc119
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK724
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 75.2.03 (1)
+    heading: Motion for Directions
+    heading_source_line: 1
+    text: 75.2.03 (1) The applicant shall make a motion, in the same way as under rule 75.06, seeking
+      directions respecting the conduct of a mediation to which this Rule applies. O. Reg. 193/15, s.
+      22.
+    text_sha256: be3551619b94391c0258bf6ce0b58292f9b8fcc5ca87429300a5984292aa83d9
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 75.2.03 (2)
+    text: (2) The motion may be combined with a motion under rule 75.06. O. Reg. 193/15, s. 22.
+    text_sha256: 25a8dca454a4bb1c421b4f4973ea0fbd3cdfd3fc23b01830fd32489eb876f117
+    source_lines:
+    - 3
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 75.2.03 (3)
+    heading: Exception
+    heading_source_line: 4
+    text: (3) Subrule (1) does not apply if the court has already given directions for the conduct of
+      the mediation under clause 74.18 (13.2) (b) or 75.06 (3.1) (b), unless the court orders otherwise.
+      O. Reg. 193/15, s. 22.
+    text_sha256: be6d510cf315622186ae57c605f17576aba2144a4790ddbc4e70a832e68bcf70
+    source_lines:
+    - 5
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 75.2.03 (4)
+    heading: Directions
+    heading_source_line: 6
+    text: (4) On the hearing of the motion under this rule, the court may give any direction that may
+      be given under subrule 75.1.05 (4). O. Reg. 193/15, s. 22.
+    text_sha256: 8a4196df4ecd379f4622e0ce95fa65cc9a061e5b18425a5916cf6f36ade2463d
+    source_lines:
+    - 7
+- number: 75.2.04
+  title: Mediator
+  order: 646
+  status: in_force
+  text: |-
+    75.2.04 (1) A mediation under this Rule shall be conducted by a person agreed to by the designated parties, subject to subrule (2). O. Reg. 193/15, s. 22.
+    (2) If the designated parties have not chosen a mediator within 30 days after an order giving directions is made under clause 74.18 (13.2) (b) or 75.06 (3.1) (b) or subrule 75.2.03 (4), as the case may be, the court shall, on motion by a designated party, assign a mediator on such terms as may be agreed to by the designated parties or ordered by the court. O. Reg. 193/15, s. 22.
+    (3) A mediator shall not be assigned under subrule (2) without his or her prior consent. O. Reg. 193/15, s. 22.
+    (4) Every person who is chosen or assigned to conduct a mediation under this Rule is required to comply with this Rule. O. Reg. 193/15, s. 22.
+  text_sha256: 9252db162e6ac9f5650fd29f1167a7df08118eddf829dda84ede94ef23d3e53b
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK725
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 75.2.04 (1)
+    text: 75.2.04 (1) A mediation under this Rule shall be conducted by a person agreed to by the designated
+      parties, subject to subrule (2). O. Reg. 193/15, s. 22.
+    text_sha256: f9d333c0ecc69f4498d3ff953c6fcfe9c979da37f4c3f467d900666d71196efd
+    source_lines:
+    - 1
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 75.2.04 (2)
+    text: (2) If the designated parties have not chosen a mediator within 30 days after an order giving
+      directions is made under clause 74.18 (13.2) (b) or 75.06 (3.1) (b) or subrule 75.2.03 (4), as the
+      case may be, the court shall, on motion by a designated party, assign a mediator on such terms as
+      may be agreed to by the designated parties or ordered by the court. O. Reg. 193/15, s. 22.
+    text_sha256: 86c1726a2dcd06a189d1b582e1f3d227b236980ad43fc722368e38b19c1a6cac
+    source_lines:
+    - 2
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 75.2.04 (3)
+    text: (3) A mediator shall not be assigned under subrule (2) without his or her prior consent. O.
+      Reg. 193/15, s. 22.
+    text_sha256: e9e40f1698a4526438b4d2a93bed80c660ea8a2ebacf575fe47dcd0630c70ab0
+    source_lines:
+    - 3
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 75.2.04 (4)
+    text: (4) Every person who is chosen or assigned to conduct a mediation under this Rule is required
+      to comply with this Rule. O. Reg. 193/15, s. 22.
+    text_sha256: 1d43955e2268f2f3b1fb07649d9ff49715d1aa949615051bccce1f752fa9b9fe
+    source_lines:
+    - 4
+- number: 75.2.05
+  title: Procedure before Mediation Session
+  order: 647
+  status: in_force
+  text: |-
+    Statement of Issues
+    75.2.05 (1) At least seven days before the mediation session, every designated party shall prepare a statement in Form 75.1C and provide a copy to every other designated party and to the mediator. O. Reg. 193/15, s. 22.
+    (2) The statement shall identify the factual and legal issues in dispute and briefly set out the position and interests of the party making the statement. O. Reg. 193/15, s. 22.
+    (3) The party making the statement shall attach to it any documents that the party considers of central importance in the proceeding. O. Reg. 193/15, s. 22.
+    Non-Compliance
+    (4) If it is not practical to conduct a mediation session because a designated party fails to comply with subrule (1), the mediator shall cancel the session and immediately file with the court a certificate of non-compliance (Form 75.1D). O. Reg. 193/15, s. 22.
+  text_sha256: 77096f222992d83fb2affb1f189e53a0f6645de2a6dc74ad2fa72e555a2e9566
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK726
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 75.2.05 (1)
+    heading: Statement of Issues
+    heading_source_line: 1
+    text: 75.2.05 (1) At least seven days before the mediation session, every designated party shall prepare
+      a statement in Form 75.1C and provide a copy to every other designated party and to the mediator.
+      O. Reg. 193/15, s. 22.
+    text_sha256: c0144488f2f2f0996c63434d75e5988cf53f31ca718b8891d1604ec2cf80a2af
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 75.2.05 (2)
+    text: (2) The statement shall identify the factual and legal issues in dispute and briefly set out
+      the position and interests of the party making the statement. O. Reg. 193/15, s. 22.
+    text_sha256: 4c13558a09d9765ff7bc8f597375285a6aa2469f080ee4fb4bede48258c3432c
+    source_lines:
+    - 3
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 75.2.05 (3)
+    text: (3) The party making the statement shall attach to it any documents that the party considers
+      of central importance in the proceeding. O. Reg. 193/15, s. 22.
+    text_sha256: efec80712c6f3da9c238f9e1ef0a46369c47127e0065d70ce2905a020c12b29e
+    source_lines:
+    - 4
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 75.2.05 (4)
+    heading: Non-Compliance
+    heading_source_line: 5
+    text: (4) If it is not practical to conduct a mediation session because a designated party fails to
+      comply with subrule (1), the mediator shall cancel the session and immediately file with the court
+      a certificate of non-compliance (Form 75.1D). O. Reg. 193/15, s. 22.
+    text_sha256: e8a780f117100939f96035872b9b59a72b9f98d814e1000eb5458cd7498dc441
+    source_lines:
+    - 6
+- number: 75.2.06
+  title: Attendance at Mediation Session
+  order: 648
+  status: in_force
+  text: |-
+    Who is Required to Attend
+    75.2.06 (1) The designated parties, and their lawyers if the designated parties are represented, are required to attend the mediation session. O. Reg. 193/15, s. 22.
+    Authority to Settle
+    (2) A designated party who requires another person’s approval before agreeing to a settlement shall, before the mediation session, arrange to have ready telephone access to the other person throughout the session, whether it takes place during or after regular business hours. O. Reg. 193/15, s. 22.
+    Failure to Attend
+    (3) If it is not practical to conduct a scheduled mediation session because a designated party fails to attend within the first 30 minutes of the time appointed for the commencement of the session, the mediator shall cancel the session and immediately file with the court a certificate of non-compliance (Form 75.1D). O. Reg. 193/15, s. 22.
+  text_sha256: 4684d971e6fd16059039a25c1a893ea8d4ca6498fe0e87c71bb994dd9d148266
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK727
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 75.2.06 (1)
+    heading: Who is Required to Attend
+    heading_source_line: 1
+    text: 75.2.06 (1) The designated parties, and their lawyers if the designated parties are represented,
+      are required to attend the mediation session. O. Reg. 193/15, s. 22.
+    text_sha256: e9f26039571a959726e63efa716a29bf7acf19578f70bea49b8826d294cfc7dc
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 75.2.06 (2)
+    heading: Authority to Settle
+    heading_source_line: 3
+    text: (2) A designated party who requires another person’s approval before agreeing to a settlement
+      shall, before the mediation session, arrange to have ready telephone access to the other person
+      throughout the session, whether it takes place during or after regular business hours. O. Reg. 193/15,
+      s. 22.
+    text_sha256: 88da146bf202526cb2a2e74f4278422515395c6987d1fdf78fbf5222b915bced
+    source_lines:
+    - 4
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 75.2.06 (3)
+    heading: Failure to Attend
+    heading_source_line: 5
+    text: (3) If it is not practical to conduct a scheduled mediation session because a designated party
+      fails to attend within the first 30 minutes of the time appointed for the commencement of the session,
+      the mediator shall cancel the session and immediately file with the court a certificate of non-compliance
+      (Form 75.1D). O. Reg. 193/15, s. 22.
+    text_sha256: 1213f07ed90f16fccac9c9e24bf0f66611e51b9714ac8dfa1e91f33dba2e62d4
+    source_lines:
+    - 6
+- number: 75.2.07
+  title: Remedy for Non-Compliance
+  order: 649
+  status: in_force
+  text: |-
+    75.2.07 (1) If a certificate of non-compliance is filed, the applicant shall, within 15 days after the date fixed for the mediation session that was cancelled, bring a motion for further directions. O. Reg. 193/15, s. 22.
+    (2) If the applicant fails to bring the motion within that time, any other designated party may, within 30 days after the date fixed for the mediation session that was cancelled, bring the motion. O. Reg. 193/15, s. 22.
+    (3) The court hearing the motion may require the designated parties to appear before the court and may,
+    (a) establish a timetable for the proceeding;
+    (b) strike out any document filed by a designated party;
+    (c) order a designated party to pay costs; or
+    (d) make any other order that is just. O. Reg. 193/15, s. 22.
+  text_sha256: b7674fdc9e1a26de9607120ded8437bd5c5f712323447a39f54ab2178bb4f8a6
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK728
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 75.2.07 (1)
+    text: 75.2.07 (1) If a certificate of non-compliance is filed, the applicant shall, within 15 days
+      after the date fixed for the mediation session that was cancelled, bring a motion for further directions.
+      O. Reg. 193/15, s. 22.
+    text_sha256: fee51825a5fcbf66fa62529255db46ac879707c1774d47fbd6ac9f3d1bae7785
+    source_lines:
+    - 1
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 75.2.07 (2)
+    text: (2) If the applicant fails to bring the motion within that time, any other designated party
+      may, within 30 days after the date fixed for the mediation session that was cancelled, bring the
+      motion. O. Reg. 193/15, s. 22.
+    text_sha256: e0cf980b9f3b920bbaf84dce370a543c9e68b53d6df9efd60fadaa4034c461fe
+    source_lines:
+    - 2
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 75.2.07 (3)
+    text: (3) The court hearing the motion may require the designated parties to appear before the court
+      and may,
+    text_sha256: b3e20c5d9d81199a03d3b620015e23115907af0e5ddc24a02ca457053904a8bb
+    source_lines:
+    - 3
+  - key: subrule-3.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-3
+    pinpoint: rule 75.2.07 (3) (a)
+    text: (a) establish a timetable for the proceeding;
+    text_sha256: 753b75837489e8bc8edb7f723376125514be82adfd4718097d7df9192b34ee09
+    source_lines:
+    - 4
+  - key: subrule-3.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-3
+    pinpoint: rule 75.2.07 (3) (b)
+    text: (b) strike out any document filed by a designated party;
+    text_sha256: bc9cb80119e1cc23a1eadae1bca5ab1c57ec6e335398c689c7d0f4bc24ff629a
+    source_lines:
+    - 5
+  - key: subrule-3.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-3
+    pinpoint: rule 75.2.07 (3) (c)
+    text: (c) order a designated party to pay costs; or
+    text_sha256: 00e1192aa9f6a8bf6114a052fd366fb2f47ddd642fe93c95331bb3e24403d608
+    source_lines:
+    - 6
+  - key: subrule-3.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-3
+    pinpoint: rule 75.2.07 (3) (d)
+    text: (d) make any other order that is just. O. Reg. 193/15, s. 22.
+    text_sha256: 1c1345db4b5961d5d416917872a644aa2d09faec16122e7c5d5dea8665aea89f
+    source_lines:
+    - 7
+- number: 75.2.08
+  title: Confidentiality
+  order: 650
+  status: in_force
+  text: 75.2.08 All communications at a mediation session and the mediator’s notes and records shall be
+    deemed to be without prejudice settlement discussions. O. Reg. 193/15, s. 22.
+  text_sha256: 99ba71ae9ad3892ed7a4bda2e94e3c210710bf7fc3be82726bf3423f43fb3ba0
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK729
+- number: 75.2.09
+  title: Outcome of Mediation
+  order: 651
+  status: in_force
+  text: |-
+    Mediator’s Report
+    75.2.09 (1) The mediator shall give the designated parties a report on the mediation within 10 days after the mediation is concluded. O. Reg. 193/15, s. 22.
+    (2) The applicant shall file the report with the court within 10 days after receiving it from the mediator. O. Reg. 193/15, s. 22.
+    Agreement
+    (3) If there is an agreement resolving some or all of the issues in dispute, it shall be signed by the designated parties or their lawyers. O. Reg. 193/15, s. 22.
+    (4) If the agreement resolves all the issues in dispute, the applicant or another designated party agreed to by the designated parties shall file a notice to that effect with the court,
+    (a) in the case of an unconditional agreement, within 10 days after the agreement is signed;
+    (b) in the case of a conditional agreement, within 10 days after the condition is satisfied. O. Reg. 193/15, s. 22.
+    (5) Despite subrule (4), if rule 7.08 (person under disability, approval of settlement) also applies to the agreement, the notice shall be filed within 10 days after the event mentioned in clause (4) (a) or (b), or within 10 days after the agreement is approved, whichever is later. O. Reg. 193/15, s. 22.
+    Failure to Comply with Signed Agreement
+    (6) If a party to a signed agreement fails to comply with its terms, any other party to the agreement may,
+    (a) make a motion to a judge for judgment in the terms of the agreement, and the judge may grant judgment accordingly; or
+    (b) continue the proceeding as if there had been no agreement. O. Reg. 193/15, s. 22.
+    No Agreement
+    (7) If no agreement is reached that resolves all the issues in dispute, the matter shall proceed in accordance with any directions given under subrule 74.18 (13.1) or rule 75.06. O. Reg. 193/15, s. 22.
+    (8) Except in a contested passing of accounts under rule 74.18, if no directions have been given, a motion for directions under rule 75.06 shall be made as soon as possible by any of the designated parties. O. Reg. 193/15, s. 22.
+  text_sha256: 848258bc73942131e0406ba27c4d7c14fb3c52153050f700087d66c7a08d5d42
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK730
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 75.2.09 (1)
+    heading: Mediator’s Report
+    heading_source_line: 1
+    text: 75.2.09 (1) The mediator shall give the designated parties a report on the mediation within
+      10 days after the mediation is concluded. O. Reg. 193/15, s. 22.
+    text_sha256: dfc7851d8a8f38e8e960121013db11fc7c873fa5f332bac967c56c5e81160d24
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 75.2.09 (2)
+    text: (2) The applicant shall file the report with the court within 10 days after receiving it from
+      the mediator. O. Reg. 193/15, s. 22.
+    text_sha256: bbf576ed7f82c1e32c8265d187a8cc7b1e728d5bf0271e0b98684ce2897f2ee5
+    source_lines:
+    - 3
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 75.2.09 (3)
+    heading: Agreement
+    heading_source_line: 4
+    text: (3) If there is an agreement resolving some or all of the issues in dispute, it shall be signed
+      by the designated parties or their lawyers. O. Reg. 193/15, s. 22.
+    text_sha256: a21effaaef9afbcd2866ed5d2f32288e1d3800ceb70311a5b35fe849a05a6b06
+    source_lines:
+    - 5
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 75.2.09 (4)
+    text: (4) If the agreement resolves all the issues in dispute, the applicant or another designated
+      party agreed to by the designated parties shall file a notice to that effect with the court,
+    text_sha256: 872f6cac2c32a3e784c721a93958a52dbb29521185908f7148ddb944e5f7205e
+    source_lines:
+    - 6
+  - key: subrule-4.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-4
+    pinpoint: rule 75.2.09 (4) (a)
+    text: (a) in the case of an unconditional agreement, within 10 days after the agreement is signed;
+    text_sha256: 0776c14e24eb85a1736ed77df3ef4b568b916ffccf020996e4e3d76c77f1d7af
+    source_lines:
+    - 7
+  - key: subrule-4.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-4
+    pinpoint: rule 75.2.09 (4) (b)
+    text: (b) in the case of a conditional agreement, within 10 days after the condition is satisfied.
+      O. Reg. 193/15, s. 22.
+    text_sha256: 1a9a6a342d2eb0604341a47a4df9442ccdb155c39737799db1c30ba3534c079a
+    source_lines:
+    - 8
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 75.2.09 (5)
+    text: (5) Despite subrule (4), if rule 7.08 (person under disability, approval of settlement) also
+      applies to the agreement, the notice shall be filed within 10 days after the event mentioned in
+      clause (4) (a) or (b), or within 10 days after the agreement is approved, whichever is later. O.
+      Reg. 193/15, s. 22.
+    text_sha256: 1d57f932355c34395fa172a0742b11b20399ac00094aac91b67b6c7a305ece12
+    source_lines:
+    - 9
+  - key: subrule-6
+    kind: subrule
+    label: (6)
+    pinpoint: rule 75.2.09 (6)
+    heading: Failure to Comply with Signed Agreement
+    heading_source_line: 10
+    text: (6) If a party to a signed agreement fails to comply with its terms, any other party to the
+      agreement may,
+    text_sha256: 8ecc019f667eeded6fcb4d3ac218813d03b05182ab1f9065bc2be0656f89ade3
+    source_lines:
+    - 11
+  - key: subrule-6.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-6
+    pinpoint: rule 75.2.09 (6) (a)
+    text: (a) make a motion to a judge for judgment in the terms of the agreement, and the judge may grant
+      judgment accordingly; or
+    text_sha256: a5f198348859700f5c73ac17a2dea5bac55ae09aea21eaf41b4ba20cbcccbdc5
+    source_lines:
+    - 12
+  - key: subrule-6.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-6
+    pinpoint: rule 75.2.09 (6) (b)
+    text: (b) continue the proceeding as if there had been no agreement. O. Reg. 193/15, s. 22.
+    text_sha256: 220700ff85821c3bca07de9581c180982a78a0bd0e8a8d33ae28f469ef211ad0
+    source_lines:
+    - 13
+  - key: subrule-7
+    kind: subrule
+    label: (7)
+    pinpoint: rule 75.2.09 (7)
+    heading: No Agreement
+    heading_source_line: 14
+    text: (7) If no agreement is reached that resolves all the issues in dispute, the matter shall proceed
+      in accordance with any directions given under subrule 74.18 (13.1) or rule 75.06. O. Reg. 193/15,
+      s. 22.
+    text_sha256: 70a8471f5560da99f06ad3ef7051367b226d21b5d754396a40943ec01590cfc3
+    source_lines:
+    - 15
+  - key: subrule-8
+    kind: subrule
+    label: (8)
+    pinpoint: rule 75.2.09 (8)
+    text: (8) Except in a contested passing of accounts under rule 74.18, if no directions have been given,
+      a motion for directions under rule 75.06 shall be made as soon as possible by any of the designated
+      parties. O. Reg. 193/15, s. 22.
+    text_sha256: ff4f0affeaf8380e656aec91b1bea2993a786681f77e0483f66fe3c2db3aef8d
+    source_lines:
+    - 16
+- number: 75.2.10
+  title: Consent Order for Additional Mediation Session
+  order: 652
+  status: in_force
+  text: |-
+    75.2.10 (1) With the consent of the designated parties, the court may, at any stage in the proceeding, make an order requiring them to participate in an additional mediation session. O. Reg. 193/15, s. 22.
+    (2) The court may include any necessary directions in the order. O. Reg. 193/15, s. 22.
+    (3) Rules 75.2.04 to 75.2.09 apply in respect of the additional session, with necessary modifications. O. Reg. 193/15, s. 22.
+  text_sha256: 2e4ffb95b5981ec5e29fcb520510a36d0f07d47ec372383a3d39e77c8a608fa1
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK731
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 75.2.10 (1)
+    text: 75.2.10 (1) With the consent of the designated parties, the court may, at any stage in the proceeding,
+      make an order requiring them to participate in an additional mediation session. O. Reg. 193/15,
+      s. 22.
+    text_sha256: 3e9103c4fd550f5493f6f55355f80fbcc6a2ffd0d2c05f74d712bc805236d69d
+    source_lines:
+    - 1
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 75.2.10 (2)
+    text: (2) The court may include any necessary directions in the order. O. Reg. 193/15, s. 22.
+    text_sha256: 9145387cb3dd827b6349e3914f01169d5556994c1f3d49275f528e70c423b18e
+    source_lines:
+    - 2
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 75.2.10 (3)
+    text: (3) Rules 75.2.04 to 75.2.09 apply in respect of the additional session, with necessary modifications.
+      O. Reg. 193/15, s. 22.
+    text_sha256: 1eaa687c3f1af9674d90ce4f566160c36fd1fea272c12b119555a62bac5aedf6
+    source_lines:
+    - 3
+as_of_date: 2026-09-01
+verified_on: 2026-09-03
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK721

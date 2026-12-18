@@ -1,0 +1,56 @@
+issue_id: issue.central-west-urgent-motion-and-receivership-routing
+name: Central West urgent motion and receivership routing
+scope: >-
+  Urgent civil request content and judicial screening, without-notice
+  treatment, ordinary-route fallback, and urgent receivership routing.
+stages:
+  - requesting urgent treatment of a Central West civil motion or application
+  - routing an urgent receivership attendance
+postures:
+  - the proposed matter is on notice or without notice
+  - motion material is or is not ready
+  - the judge finds the request urgent or nonurgent
+  - an urgent receivership attendance is requested
+factual_forks:
+  - The request states urgency, relief, notice, readiness, time, and proposed order information.
+  - The request letter does not argue the merits.
+  - The judge may dismiss, schedule, or redirect the request.
+  - A nonurgent matter returns to Calendly or long-motion triage.
+  - A without-notice request explains why notice is unnecessary, inappropriate, or not reasonably possible.
+  - Urgent receiverships go to the Regional Senior Justice or designate.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: alternative_to
+    target_kind: issue
+    target_id: issue.central-west-short-motion-materials-and-scheduling
+  - relation: alternative_to
+    target_kind: issue
+    target_id: issue.central-west-long-motion-timetable-and-triage
+  - relation: affects
+    target_kind: issue
+    target_id: issue.motion-notice-service-and-without-notice-orders
+  - relation: affects
+    target_kind: issue
+    target_id: issue.draft-order-preparation-and-content
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-west-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-west-pd-100-to-107-civil-urgent-receivership
+completeness_items:
+  - Request content, copy, no-merits, and judicial-screening routes.
+  - Short and long ordinary fallback routes.
+  - Without-notice explanation and possible service direction.
+  - Receivership classification and urgent judicial route.
+limits:
+  - This room does not determine urgency, notice, readiness, merits, or relief.
+  - It does not draft, copy, submit, schedule, direct, serve, hear, or decide a request.
+coverage: reviewed
+as_of_date: 2026-06-01
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-for-the-central-west-region/#E_Urgent_Motions_or_Applications

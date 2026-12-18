@@ -1,0 +1,39 @@
+rule_group_id: rule-group.coa-criminal-appeal-rules-3
+authority_id: authority.coa-criminal-appeal-rules
+number: '3'
+title: FORMS
+order: 3
+status: in_force
+official_locator: https://www.ontariocourts.ca/coa/criminal-appeal-rules/#3_FORMS
+provisions:
+- number: '3'
+  title: FORMS
+  order: 3
+  status: in_force
+  text: |-
+    (1) The forms referred to in these rules are set out in the Appendix of Forms.
+    (2) The forms set out in the Appendix of Forms shall be used where indicated and with such variations as the circumstances require.
+  text_sha256: d87a40cfaa0a73a02572aaf203e2bd5eca106e98b46dee3bb096e8836de2ae02
+  official_locator: https://www.ontariocourts.ca/coa/criminal-appeal-rules/#3_FORMS
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 3 (1)
+    text: (1) The forms referred to in these rules are set out in the Appendix of Forms.
+    text_sha256: df0b5d2cd5a67bf670e8d2075a3a08776b985449f6bd3cc1f66240002b43e042
+    source_lines:
+    - 1
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 3 (2)
+    text: (2) The forms set out in the Appendix of Forms shall be used where indicated and with such variations
+      as the circumstances require.
+    text_sha256: beb5e503edac336b4f6831f4385451b9636ebbb23a1e364233111471bef57b6b
+    source_lines:
+    - 2
+as_of_date: &id001 2026-09-01
+verified_on: *id001
+verification_status: verified
+official_source: https://www.ontariocourts.ca/coa/criminal-appeal-rules/#3_FORMS

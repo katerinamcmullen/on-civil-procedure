@@ -1,0 +1,51 @@
+issue_id: issue.attacking-irregularity-and-dispensing-with-compliance
+name: Attacking irregularity and dispensing with compliance
+scope: >-
+  Leave restrictions on irregularity attacks and the interest-of-justice power
+  to dispense with Rules compliance under Rules 2.02 and 2.03.
+aliases:
+  - motion attacking irregularity reasonable time further step leave
+  - waiver by taking another procedural step
+  - court dispenses with rule compliance interest of justice
+stages:
+  - challenging or excusing procedural non-compliance
+postures:
+  - the moving party knew or should have known of an irregularity
+  - the moving party then took a further step
+  - dispensing with a Rule is proposed
+entry_cues:
+  - delay beyond reasonable time
+  - further step after knowledge
+  - leave to attack irregularity
+  - necessary in the interest of justice
+governing_tests:
+  - When did the moving party know or reasonably ought to have known?
+  - Was the motion brought within a reasonable time?
+  - Did the moving party take a further step after learning of the irregularity?
+  - Has leave been obtained if either restriction applies?
+  - Is dispensing with compliance necessary in the interest of justice?
+factual_forks:
+  - Unreasonable delay or a knowledgeable further step bars the attack without leave.
+  - The dispensing power exists at any time but only where and as justice requires.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.noncompliance-irregularity-and-relief
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-2.02
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-2.03
+completeness_items:
+  - Both leave triggers in Rule 2.02.
+  - Time and necessity limits on the Rule 2.03 dispensing power.
+limits:
+  - >-
+    This room does not calculate a reasonable time, determine knowledge or a
+    further step, grant leave, or decide what justice requires.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK13

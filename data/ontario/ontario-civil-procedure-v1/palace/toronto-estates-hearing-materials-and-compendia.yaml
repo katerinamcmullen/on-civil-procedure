@@ -1,0 +1,65 @@
+issue_id: issue.toronto-estates-hearing-materials-and-compendia
+name: Toronto Estates hearing materials and compendia
+scope: >-
+  Filing times, hyperlinks, current-record completeness, prior-hearing material,
+  compendium, and visual-summary requirements for an Estates List hearing.
+stages:
+  - assembling the record for an Estates List hearing
+postures:
+  - moving and responding material is being filed
+  - prior-hearing material is needed again
+  - a focused compendium or visual synopsis would assist
+factual_forks:
+  - Moving and responding parties use seven- and four-day filing limits.
+  - Every listed material type, index, and footnote is hyperlinked.
+  - Relied-on prior-hearing material is filed again for the current hearing.
+  - A compendium supplements the formal record and should be focused, pinpointed, and joint where possible.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: affects
+    target_kind: issue
+    target_id: issue.motion-record-contents-and-supplemental-materials
+  - relation: affects
+    target_kind: issue
+    target_id: issue.case-center-format-compendium-and-file-distinction
+  - relation: affects
+    target_kind: issue
+    target_id: issue.provincial-authority-book-source-and-content
+  - relation: affects
+    target_kind: issue
+    target_id: issue.toronto-estates-factums-and-aide-memoires
+  - relation: affects
+    target_kind: issue
+    target_id: issue.toronto-estates-confidential-materials-and-sealing
+  - relation: affects
+    target_kind: issue
+    target_id: issue.toronto-estates-trial-witness-statements
+  - relation: affects
+    target_kind: issue
+    target_id: issue.computation-and-extension-of-time
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-estates-59-to-64-hearing-materials
+completeness_items:
+  - Seven- and four-day filing routes and every hyperlinked material category.
+  - Confirmation reading directions and current-hearing completeness.
+  - Prior-hearing material and endorsement responsibility.
+  - Compendium status, contents, highlighting, index, joint preparation, and visual aids.
+limits:
+  - >-
+    This room does not calculate timing, select material, assess completeness,
+    decide reliance, or determine whether a compendium or synopsis is useful.
+  - >-
+    It does not prepare, file, hyperlink, highlight, index, upload, or present
+    hearing material, and it does not link an official form.
+coverage: reviewed
+as_of_date: 2025-10-14
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-toronto-region/#F7_Material_for_the_Courts_Use

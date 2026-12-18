@@ -1,0 +1,56 @@
+issue_id: issue.summary-judgment-trial-management-payment-and-security-directions
+name: Summary-judgment trial management, payment, and security directions
+scope: >-
+  Opening-summary, appearance, trial-setting, payment, security, and
+  noncompliance consequences under Rule 20.05 (2) (l) to (p), (6), and (7).
+aliases:
+  - concise opening summary appearance further directions
+  - set particular trial date list regional senior judge
+  - payment into court security costs summary judgment trial
+  - noncompliance dismiss strike defence deemed default
+stages:
+  - managing and securing an expedited trial
+  - responding to payment or security noncompliance
+postures:
+  - an action is ordered to proceed to trial
+  - payment into court or security for costs is contemplated or disobeyed
+entry_cues:
+  - concise written opening statement
+  - appearance by specified date
+  - particular trial date or trial list
+  - payment or security order
+  - dismissal, struck defence, or deemed default
+governing_tests:
+  - Which opening, appearance, or trial-setting direction is needed?
+  - Is payment into court or security for costs ordered?
+  - Has that order been breached and has the opposite party moved?
+  - Was the defence struck, triggering deemed default?
+factual_forks:
+  - Trial setting remains subject to the regional senior judge's direction.
+  - Payment and security are alternative financial directions.
+  - Breach permits dismissal, striking the defence, or another just order.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.summary-judgment-trial-order-facts-and-expedited-route
+  - relation: affects
+    target_kind: issue
+    target_id: issue.setting-aside-noting-default-and-consent-defence
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-20.05
+completeness_items:
+  - Every direction in clauses 20.05 (2) (l) to (p).
+  - Opposite-party motion, every remedy, and deemed-default consequence.
+limits:
+  - >-
+    This room does not draft openings, schedule trial, quantify payment or
+    security, determine compliance, choose a remedy, or assess just terms.
+  - >-
+    It does not file material, obtain security, pay funds, move, dismiss an
+    action, strike a defence, note default, or make an order.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK176

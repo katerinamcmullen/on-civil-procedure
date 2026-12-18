@@ -1,0 +1,65 @@
+issue_id: issue.fourth-and-subsequent-party-claim-availability
+name: Fourth and subsequent party claim availability
+scope: >-
+  Claims by third, fourth, and subsequent parties against persons outside the
+  immediately preceding claim, with the ordinary Rule 29 route applied by
+  necessary modifications under Rules 29.11 and 29.12.
+aliases:
+  - Rule 29 fourth party claim availability
+  - third party claims against new fourth party
+  - fourth or later party repeats third party claim route
+  - Rules 29.01 to 29.10 necessary modifications
+stages:
+  - extending a third party claim to a fourth or subsequent party
+postures:
+  - a third party seeks relief from someone outside the third party claim
+  - a fourth or later party seeks to continue the same claim sequence
+entry_cues:
+  - person not already party to third party claim
+  - proper subject of third party claim
+  - fourth party claim
+  - subsequent party claim
+  - ordinary Rule 29 route with modifications
+governing_tests:
+  - Is the proposed fourth party outside the existing third party claim?
+  - Is the proposed claim properly the subject of a third party claim?
+  - Is a fourth or subsequent party continuing the same claim route?
+  - What modifications are necessary when applying the ordinary Rule 29 provisions?
+factual_forks:
+  - A third party may commence a proper claim against a new fourth party.
+  - A fourth or subsequent party may continue the same claim sequence.
+  - Rules 29.01 through 29.10 apply to the fourth claim with modifications.
+  - The Rules governing third party claims extend to every later-party claim.
+edges:
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.third-party-claim-availability-and-scope
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.fourth-party-service-and-prior-pleading-exceptions
+  - relation: affects
+    target_kind: issue
+    target_id: issue.third-and-subsequent-party-claim-file-number
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-29.11
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-29.12
+completeness_items:
+  - >-
+    Third party, new person, existing third party claim, proper subject matter,
+    fourth party claim, and Rules 29.01 through 29.10.
+  - Fourth or subsequent party, like-manner route, and necessary modifications.
+limits:
+  - >-
+    This room does not determine party status, decide whether a claim is proper,
+    or specify every modification required by the ordinary Rule 29 route.
+  - >-
+    It does not draft, issue, deliver, or serve a claim, add a party, determine
+    liability, make an order, or update a proceeding.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK279

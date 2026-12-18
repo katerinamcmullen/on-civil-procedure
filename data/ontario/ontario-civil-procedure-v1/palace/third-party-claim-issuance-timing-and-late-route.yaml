@@ -1,0 +1,60 @@
+issue_id: issue.third-party-claim-issuance-timing-and-late-route
+name: Third party claim issuance timing and late route
+scope: >-
+  Issuance after the defendant's defence, before default, after the plaintiff's
+  reply, or later by consent or mandatory-leave subject to plaintiff prejudice
+  under Rule 29.02.
+aliases:
+  - Rule 29 issue third party claim ten days after defence
+  - issue before defendant noted in default
+  - ten days after plaintiff reply
+  - third party claim consent or leave unless prejudice
+stages:
+  - issuing a third party claim
+postures:
+  - the defendant delivered a defence
+  - the defendant has not yet been noted in default
+  - the plaintiff delivered a reply to that defence
+  - later issuance requires plaintiff consent or court leave
+entry_cues:
+  - ten days after defendant defence
+  - before defendant default
+  - ten days after plaintiff reply
+  - plaintiff consent
+  - court must grant leave unless plaintiff prejudice
+governing_tests:
+  - When did the defendant deliver the main-action defence?
+  - Has the defendant been noted in default?
+  - Did the plaintiff deliver a reply to that defence, and when?
+  - Has the plaintiff consented to issuance at another time?
+  - If leave is required, would issuance prejudice the plaintiff?
+factual_forks:
+  - Issuance may occur within ten days after the defendant's defence.
+  - Issuance may also occur before the defendant is noted in default.
+  - A plaintiff's reply starts a separate ten-day issuance route.
+  - >-
+    Issuance at any time is available by plaintiff consent or by leave, which
+    must be granted unless the plaintiff would be prejudiced.
+edges:
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.third-party-claim-service-and-prior-pleadings
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-29.02
+completeness_items:
+  - Defendant, defence delivery, ten days, and pre-default alternative.
+  - Plaintiff's reply and separate ten-day route.
+  - Plaintiff consent, leave, mandatory grant, and plaintiff-prejudice exception.
+limits:
+  - >-
+    This room does not establish delivery, default, reply, consent, or
+    prejudice, calculate a period, or decide whether leave is required.
+  - >-
+    It does not issue a claim, note default, obtain consent, bring a motion,
+    grant leave, make an order, or update a proceeding.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK270

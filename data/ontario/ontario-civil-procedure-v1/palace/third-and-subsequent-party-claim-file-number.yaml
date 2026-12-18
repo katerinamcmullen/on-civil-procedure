@@ -1,0 +1,41 @@
+issue_id: issue.third-and-subsequent-party-claim-file-number
+name: Third and subsequent party claim file number
+scope: >-
+  The main-action file-number and suffix-letter convention for third and
+  subsequent party claims under Rule 29.14.
+aliases:
+  - Rule 29 third party claim file number
+  - fourth or later party claim suffix letter
+  - same court file as main action
+stages:
+  - assigning a file number to a third or later party claim
+postures:
+  - a third, fourth, or subsequent party claim needs a court file number
+entry_cues:
+  - same main-action file number
+  - suffix letter
+  - third and subsequent party claim
+governing_tests:
+  - What is the main-action file number?
+  - Which suffix letter follows that number for the related party claim?
+factual_forks:
+  - The main-action file number is retained.
+  - A suffix letter distinguishes the third or subsequent party claim.
+edges:
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-29.14
+completeness_items:
+  - Third and subsequent party claims, main-action file number, and suffix letter.
+limits:
+  - >-
+    This room does not identify the governing court file, assign a suffix, or
+    validate a file number.
+  - >-
+    It does not create or file a claim, assign or change a file number, add a
+    party, or update a proceeding.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK282

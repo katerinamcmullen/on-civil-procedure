@@ -1,0 +1,65 @@
+issue_id: issue.party-motion-to-transfer-county
+name: Party motion to transfer county
+scope: >-
+  Transfer to a required county after commencement elsewhere, party-requested
+  transfer based on fair-hearing or interest-of-justice grounds, and a further
+  motion after an earlier party-requested transfer under Rule 13.1.02 (1) to (3).
+aliases:
+  - proceeding commenced wrong required county transfer
+  - party motion fair hearing cannot be held county
+  - transfer desirable interest justice
+  - further transfer motion necessary modifications
+stages:
+  - seeking transfer of a commenced proceeding to another county
+postures:
+  - a mandatory-place proceeding began in the wrong county
+  - a party says a fair hearing is unlikely in the existing county
+  - a party says transfer serves the interest of justice
+  - a prior party-requested transfer order has already been made
+entry_cues:
+  - court initiative or any party motion to correct mandatory place
+  - fair-hearing ground
+  - interest-of-justice ground using nine factors
+  - further motion after transfer
+governing_tests:
+  - Did a mandatory-place rule apply and was the proceeding commenced elsewhere?
+  - Is correction initiated by the court or requested by a party?
+  - If mandatory-place correction does not apply, is a fair hearing unlikely in the existing county?
+  - Alternatively, is transfer desirable in the interest of justice under the listed factors?
+  - Has a prior transfer under subrule 13.1.02 (2) already occurred?
+factual_forks:
+  - Wrong mandatory place permits transfer on the court's initiative or any party's motion.
+  - Otherwise a party must establish likely unfairness or interest-of-justice desirability.
+  - A further party motion uses the same test with necessary modifications.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.place-of-commencement-and-mortgage-county
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.interest-of-justice-county-transfer-factors
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.transfer-motion-location-and-in-person-hearing
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.transferred-court-file-and-future-filings
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-13.1.02
+completeness_items:
+  - Wrong mandatory-place trigger, initiators, and destination under subrule 13.1.02 (1).
+  - Both party-motion grounds and destination under subrule 13.1.02 (2).
+  - Further-motion route after an earlier subrule (2) order under subrule 13.1.02 (3).
+limits:
+  - >-
+    This room does not interpret a mandatory-place rule, predict hearing fairness,
+    weigh transfer factors, assess justice, define modifications, or grant transfer.
+  - >-
+    It does not move, initiate court action, transfer a proceeding or file,
+    select a county, or make an order.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK115

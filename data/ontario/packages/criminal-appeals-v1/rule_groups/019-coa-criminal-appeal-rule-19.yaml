@@ -1,0 +1,147 @@
+rule_group_id: rule-group.coa-criminal-appeal-rules-19
+authority_id: authority.coa-criminal-appeal-rules
+number: '19'
+title: REASONS FOR JUDGMENT AND FINAL ORDERS
+order: 19
+status: in_force
+official_locator: https://www.ontariocourts.ca/coa/criminal-appeal-rules/#19_REASONS_FOR_JUDGMENT_AND_FINAL_ORDERS
+provisions:
+- number: '19'
+  title: REASONS FOR JUDGMENT AND FINAL ORDERS
+  order: 19
+  status: in_force
+  text: |-
+    (1) In every appeal, the Registrar shall notify the judge or Review Board that made the decision or order under appeal of the result of the appeal.
+    (2) Where reasons are given in writing or given orally and later reduced to writing, the Registrar shall provide a copy of the reasons, by electronic or other means:
+    (a) To each of the parties or, where a party is represented by a lawyer, to their lawyer;
+    (b) To the lawyer for any person granted intervener status or to the intervener, where not represented by a lawyer;
+    (c) To the judge or Review Board that made the decision or order under appeal;
+    (d) In an appeal from the Superior Court of Justice sitting as a trial court, to the Chief Justice of the Superior Court of Justice;
+    (e) In an appeal from the Superior Court of Justice not sitting as a trial court, to the Chief Justice of the Superior Court of Justice as well as to any judge or justice whose decision or order was under appeal or review by the Superior Court of Justice;
+    (f) In an appeal from the Ontario Court of Justice, to the Chief Justice of the Ontario Court of Justice; and
+    (g) To any other judge designated by the Chief Justice of the court in which the decision or order under the appeal was issued.
+    (3) The court may release its reasons by electronic or other means to the public, subject to any publication bans or other concerns.
+    (4) Where the reasons have been published on the internet, the reasons may be provided to persons listed in paragraphs 19(2)(c) through (g) by advising those persons that the reasons have been published and providing them with information to locate the decision on the internet.
+    (5) Absent exceptional circumstances, as soon as practicable after the release of the reasons for judgment the court shall issue and enter the final order disposing of an appeal.
+  text_sha256: d34ec11aefd45785e94ac35e11ccc9e0197cc6c5b5eb2b360624a7760b6cf94a
+  official_locator: https://www.ontariocourts.ca/coa/criminal-appeal-rules/#19_REASONS_FOR_JUDGMENT_AND_FINAL_ORDERS
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 19 (1)
+    text: (1) In every appeal, the Registrar shall notify the judge or Review Board that made the decision
+      or order under appeal of the result of the appeal.
+    text_sha256: 47465e01d4c2a8d7c0be6a70c4f58cf348aba2357c1122eae6d6f75f972dc121
+    source_lines:
+    - 1
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 19 (2)
+    text: '(2) Where reasons are given in writing or given orally and later reduced to writing, the Registrar
+      shall provide a copy of the reasons, by electronic or other means:'
+    text_sha256: 7458f8279538fc807815a2930a6040314bb85a12a314bc1f83040c390d2fa970
+    source_lines:
+    - 2
+  - key: subrule-2.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-2
+    pinpoint: rule 19 (2) (a)
+    text: (a) To each of the parties or, where a party is represented by a lawyer, to their lawyer;
+    text_sha256: 8ac063e90de184a944a59a10d0d709fcd7e6976812a22839bfc42304d5a102c3
+    source_lines:
+    - 3
+  - key: subrule-2.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-2
+    pinpoint: rule 19 (2) (b)
+    text: (b) To the lawyer for any person granted intervener status or to the intervener, where not represented
+      by a lawyer;
+    text_sha256: 81e41cd1ae824918ea520756dce343161e2849b4bbeafbee2618154d0afef9db
+    source_lines:
+    - 4
+  - key: subrule-2.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-2
+    pinpoint: rule 19 (2) (c)
+    text: (c) To the judge or Review Board that made the decision or order under appeal;
+    text_sha256: fb256ba9641f46358247f077d86ee9a6facb1a0f8893ed06eee83481de1de2be
+    source_lines:
+    - 5
+  - key: subrule-2.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-2
+    pinpoint: rule 19 (2) (d)
+    text: (d) In an appeal from the Superior Court of Justice sitting as a trial court, to the Chief Justice
+      of the Superior Court of Justice;
+    text_sha256: 3bc718b6de9054648ac1b4a8f34b76664fab5e7a937c6620f01c675cd3d440d2
+    source_lines:
+    - 6
+  - key: subrule-2.clause-e
+    kind: clause
+    label: (e)
+    parent_key: subrule-2
+    pinpoint: rule 19 (2) (e)
+    text: (e) In an appeal from the Superior Court of Justice not sitting as a trial court, to the Chief
+      Justice of the Superior Court of Justice as well as to any judge or justice whose decision or order
+      was under appeal or review by the Superior Court of Justice;
+    text_sha256: 983357afe031d3dd33e4e414489c882222ca44053839099f9623d39319416784
+    source_lines:
+    - 7
+  - key: subrule-2.clause-f
+    kind: clause
+    label: (f)
+    parent_key: subrule-2
+    pinpoint: rule 19 (2) (f)
+    text: (f) In an appeal from the Ontario Court of Justice, to the Chief Justice of the Ontario Court
+      of Justice; and
+    text_sha256: d3c8dd36ab84a086b123bce205167b58884bed7bf5a7bdbd4e27f88f24b2719c
+    source_lines:
+    - 8
+  - key: subrule-2.clause-g
+    kind: clause
+    label: (g)
+    parent_key: subrule-2
+    pinpoint: rule 19 (2) (g)
+    text: (g) To any other judge designated by the Chief Justice of the court in which the decision or
+      order under the appeal was issued.
+    text_sha256: 784ee43de0e44ef4bfed3b2d013158f169c46923930d2420a1f6de8f226f0473
+    source_lines:
+    - 9
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 19 (3)
+    text: (3) The court may release its reasons by electronic or other means to the public, subject to
+      any publication bans or other concerns.
+    text_sha256: 191052864c9495630fc557cb2df693775de49df824850c4ef7209777347d2171
+    source_lines:
+    - 10
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 19 (4)
+    text: (4) Where the reasons have been published on the internet, the reasons may be provided to persons
+      listed in paragraphs 19(2)(c) through (g) by advising those persons that the reasons have been published
+      and providing them with information to locate the decision on the internet.
+    text_sha256: 5de5058564d1c1f2e232677c006ce7b524dbd2b78bb2cc554d3ac7a4cc0db6ce
+    source_lines:
+    - 11
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 19 (5)
+    text: (5) Absent exceptional circumstances, as soon as practicable after the release of the reasons
+      for judgment the court shall issue and enter the final order disposing of an appeal.
+    text_sha256: d931dcef5c35175028e2353107deb0fe5474129fecb319be5bc472868abe10b3
+    source_lines:
+    - 12
+as_of_date: &id001 2026-09-01
+verified_on: *id001
+verification_status: verified
+official_source: https://www.ontariocourts.ca/coa/criminal-appeal-rules/#19_REASONS_FOR_JUDGMENT_AND_FINAL_ORDERS

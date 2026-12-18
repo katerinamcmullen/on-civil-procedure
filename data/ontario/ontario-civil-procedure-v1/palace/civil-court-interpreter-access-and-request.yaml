@@ -1,0 +1,52 @@
+issue_id: issue.civil-court-interpreter-access-and-request
+name: Civil court interpreter access and request
+scope: >-
+  Ministry court-interpreter service categories relevant to Superior Court
+  civil proceedings and counsel's administrative route for requesting an
+  interpreter, including the absence of a numeric notice period.
+stages:
+  - preparing for a civil court appearance
+postures:
+  - a civil litigant or witness requires interpretation for court
+  - counsel is arranging court interpretation for a client or witness
+  - Ministry service depends on language, a fee waiver, or a court order
+factual_forks:
+  - French interpretation is Ministry-provided in all civil matters.
+  - Sign-language interpretation is Ministry-provided in all court matters.
+  - Another language is Ministry-provided in a civil matter if the litigant qualifies for a fee waiver or the court orders it.
+  - Counsel must use the court-office request route and provide as much notice as possible, without a fixed day count in this guidance.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: affects
+    target_kind: issue
+    target_id: issue.evidence-by-witnesses-and-affidavit
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.court-interpreter-civil-service-availability
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.court-interpreter-counsel-request-route
+completeness_items:
+  - Ministry-provided interpreter categories relevant to a civil court matter.
+  - Counsel's court-office request route for a client or witness.
+  - The source's qualitative notice direction and absence of a numeric lead time.
+  - The boundary between administrative interpreter access and Rule 53.01 witness-interpreter obligations.
+limits:
+  - >-
+    This room does not replace or resolve the separate Rule 53.01
+    witness-interpreter obligations.
+  - >-
+    It does not decide fee-waiver eligibility, whether the court will order an
+    interpreter, whether a request can be fulfilled, or whether an interpreter
+    is competent or independent.
+  - >-
+    It does not set a numeric notice period, contact court staff, arrange or pay
+    for private interpretation, handle complaints, or cover criminal, family,
+    Small Claims Court, or form procedures.
+coverage: reviewed
+as_of_date: 2024-02-28
+verified_on: 2026-08-12
+verification_status: verified
+official_source: https://www.ontario.ca/page/get-court-interpreter

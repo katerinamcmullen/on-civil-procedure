@@ -1,0 +1,69 @@
+issue_id: issue.motion-county-and-hearing-date
+name: Motion county and hearing date
+scope: >-
+  The Rules 37.03 and 37.05 requirements for the county where a motion is
+  brought and an in-person motion heard, and for scheduling ordinary, lengthy,
+  and urgent motions where no scheduling practice direction applies.
+aliases:
+  - Rule 37.03 county for motion
+  - motion heard where proceeding commenced or transferred
+  - Rule 37.05 motion hearing date
+  - lengthy motion over two hours registrar date
+  - urgent motion scheduled motion day
+stages:
+  - arranging a motion
+postures:
+  - the proper county for the motion is being determined
+  - no motion-scheduling practice direction is in effect
+  - counsel estimates a hearing longer than two hours
+  - a motion is urgent
+entry_cues:
+  - county of commencement or transfer
+  - in-person hearing in same county
+  - scheduled judge or associate-judge motion day
+  - date from registrar before notice is served
+  - urgent exception despite estimated length
+governing_tests:
+  - Has the proceeding been transferred and has the court ordered otherwise?
+  - Will the motion be heard in person?
+  - Does a scheduling practice direction apply?
+  - Does counsel estimate a hearing over two hours?
+  - Is the motion urgent?
+factual_forks:
+  - A court order may displace the ordinary county rule.
+  - Practice-direction scheduling falls outside Rule 37.05's default route.
+  - Lengthy motions ordinarily require a registrar date before notice.
+  - Urgency permits scheduled-day use despite the length estimate.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.motions-and-applications
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.motion-notice-and-required-content
+  - relation: affects
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-37.03
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-37.05
+completeness_items:
+  - The county, transfer, court-order, and in-person branches in Rule 37.03.
+  - The default scheduled-motion-day rule in subrule 37.05 (1).
+  - The lengthy-motion date requirement and urgent exception in subrules 37.05 (2) and (3).
+limits:
+  - >-
+    This room does not decide county, transfer, hearing mode, whether a
+    practice direction applies, expected length, urgency, or available dates.
+  - >-
+    It does not book a hearing, obtain a registrar date, apply current local
+    scheduling instructions, predict an order, or cover notice service,
+    external law, court rules, or official forms.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK368

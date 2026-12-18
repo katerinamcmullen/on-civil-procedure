@@ -1,0 +1,2325 @@
+# Synthetic development questions, not accounts of actual litigants or legal advice.
+# Wording frozen before source selection; provenance is in ordinary_civil_research.yaml.
+version: ordinary-civil-development-v5
+reviewed_on: 2026-09-04
+questions:
+- scenario_id: ordinary-01
+  family_id: identifying-court-papers
+  coverage_stratum: ontario_civil
+  challenge_kind: ambiguous
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    Someone handed me court papers saying I owe them money. I'm in Ontario. What do I do first?
+- scenario_id: ordinary-02
+  family_id: responding-to-small-claims
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    A neighbour is suing me in Small Claims Court in Ottawa and I disagree with what they wrote. Do I tell the judge my side now or wait for a court date?
+- scenario_id: ordinary-03
+  family_id: disclosing-unhelpful-documents
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I'm representing myself in an Ontario Superior Court lawsuit. I found some old texts that make my side look bad. Do I have to show them to the other side?
+- scenario_id: ordinary-04
+  family_id: contacting-the-judge
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    The other side in my Ontario Superior Court civil case has stopped answering my emails. Can I explain what's happening in a private email to the judge?
+- scenario_id: ordinary-05
+  family_id: unaffordable-court-fees
+  coverage_stratum: ontario_civil
+  challenge_kind: ambiguous
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I can't afford the court's filing fee. Does that mean I have to give up defending my case in Ontario?
+- scenario_id: ordinary-06
+  family_id: submission-versus-filing
+  coverage_stratum: ontario_civil
+  challenge_kind: mixed
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I got an email saying my civil case documents were submitted through the Toronto court portal. Can I assume they're filed now?
+- scenario_id: ordinary-07
+  family_id: uploading-versus-filing
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    My documents for an Ontario Superior Court civil hearing are in Case Center. Is there anything else I have to do to get them to the court?
+- scenario_id: ordinary-08
+  family_id: moving-a-trial-date
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I have a civil trial date in Ontario Superior Court but can't get time off work. Can I just ask court staff to move it?
+- scenario_id: ordinary-09
+  family_id: collecting-a-judgment
+  coverage_stratum: ontario_civil
+  challenge_kind: "false"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I won money in Ontario Small Claims Court. The court will collect it and send it to me, right?
+- scenario_id: ordinary-10
+  family_id: making-a-defendants-claim
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    The person suing me in Ontario Small Claims Court also owes me money. Can I just subtract that amount when I fill out my response?
+- scenario_id: ordinary-11
+  family_id: ending-a-settled-action
+  coverage_stratum: ontario_civil
+  challenge_kind: mixed
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    The plaintiff and I agreed to settle our Ontario Superior Court lawsuit. Is the court case automatically closed now?
+- scenario_id: ordinary-12
+  family_id: residential-tenancy-notice
+  coverage_stratum: ontario_civil
+  challenge_kind: out_of_scope
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I'm renting an apartment in Ontario and my landlord sent me an N4. What should I file to fight it?
+- scenario_id: ordinary-13
+  family_id: choosing-court-by-claim-amount
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I want to sue a contractor in Ontario for $42,000 that I paid for work they never did. Is that too much for Small Claims Court?
+- scenario_id: ordinary-14
+  family_id: moving-an-existing-court-file
+  coverage_stratum: ontario_civil
+  challenge_kind: mixed
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I started a Small Claims case in Ottawa, but I've since moved to Windsor. Can I move the case to the courthouse near my new home?
+- scenario_id: ordinary-15
+  family_id: emailing-an-initial-claim
+  coverage_stratum: ontario_civil
+  challenge_kind: "false"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    The Ontario Small Claims Court has stamped my claim. The person I'm suing and I always used email. Can I just email them the claim and be done with serving it?
+- scenario_id: ordinary-16
+  family_id: serving-someone-who-cannot-be-found
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I'm suing someone in Ontario Small Claims Court, but they've moved and I can't find their new address. I can still see their social media account. How can I get the court papers to them?
+- scenario_id: ordinary-17
+  family_id: proving-a-friends-service
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    My friend handed my Ontario Small Claims claim to the defendant at work. What do I give the court to show that happened? Can I sign it myself?
+- scenario_id: ordinary-18
+  family_id: responding-after-the-defence-period
+  coverage_stratum: ontario_civil
+  challenge_kind: ambiguous
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I put an Ontario Small Claims claim aside and missed the time to reply. I want to dispute it now. Is it too late to send in my defence?
+- scenario_id: ordinary-19
+  family_id: getting-time-to-prepare-a-defence
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I was handed an Ontario Superior Court statement of claim in Toronto a week ago. I'm trying to find a lawyer. Is there a way to get a bit more time to prepare my defence?
+- scenario_id: ordinary-20
+  family_id: correcting-an-existing-pleading
+  coverage_stratum: ontario_civil
+  challenge_kind: ambiguous
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I made a mistake in the statement of claim I filed in Ontario Superior Court. Can I send in a corrected version, or do I have to start the lawsuit over?
+- scenario_id: ordinary-21
+  family_id: preparing-for-a-settlement-conference
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I've received a date for a settlement conference in my Ontario Small Claims case. Do I just show up and explain what happened, or is there something I need to send in beforehand?
+- scenario_id: ordinary-22
+  family_id: using-settlement-discussions-at-trial
+  coverage_stratum: ontario_civil
+  challenge_kind: "false"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    At our Ontario Small Claims settlement conference, the other side offered to pay part of my claim. They later backed away. Can I tell the trial judge about the offer to show they knew they owed me?
+- scenario_id: ordinary-23
+  family_id: proposing-payments-for-an-admitted-debt
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I agree I owe the money in an Ontario Small Claims claim, but I can only pay a little each month. What should I put in my response?
+- scenario_id: ordinary-24
+  family_id: securing-a-witnesss-attendance
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    A witness saw what happened in my Ontario Small Claims case, but says coming to court is too much trouble. Is there a way to require them to attend the trial?
+- scenario_id: ordinary-25
+  family_id: bringing-undisclosed-evidence-to-trial
+  coverage_stratum: ontario_civil
+  challenge_kind: mixed
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    My Ontario Small Claims trial is next week. I just found receipts that support my case and haven't sent them to anyone. Can I bring them along and show the judge?
+- scenario_id: ordinary-26
+  family_id: representing-an-incorporated-business
+  coverage_stratum: ontario_civil
+  challenge_kind: "false"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    My incorporated business is being sued in Ontario Superior Court. I'm its only owner. Can I handle the case myself without hiring a lawyer?
+- scenario_id: ordinary-27
+  family_id: swearing-to-information-from-someone-else
+  coverage_stratum: ontario_civil
+  challenge_kind: mixed
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I'm writing an affidavit for a motion in my Ontario Superior Court case. Some of what I want to say is what my sister told me, rather than something I saw myself. Can I include it?
+- scenario_id: ordinary-28
+  family_id: counting-weekends-in-a-deadline
+  coverage_stratum: ontario_civil
+  challenge_kind: ambiguous
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    A notice in my Ontario civil case says I have seven days to respond. Do weekends count, or only working days?
+- scenario_id: ordinary-29
+  family_id: recording-a-hearing-to-share
+  coverage_stratum: ontario_civil
+  challenge_kind: "false"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    My mum can't come to my Ontario Superior Court civil hearing. Can I record it on my phone and send it to her afterwards?
+- scenario_id: ordinary-30
+  family_id: understanding-an-appeal-after-trial
+  coverage_stratum: ontario_civil
+  challenge_kind: ambiguous
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I lost at trial in Ontario Small Claims Court and think the judge got it wrong. If I appeal, do I get to tell the whole story again to a new judge?
+- scenario_id: ordinary-31
+  family_id: discovering-a-claim-years-after-events
+  coverage_stratum: ontario_civil
+  challenge_kind: "ambiguous"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    A contractor worked on my Ontario house four years ago. I only recently learned that hidden damage may have been caused by that work. Have I already missed the time to sue?
+- scenario_id: ordinary-32
+  family_id: bringing-a-childs-civil-claim
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    My 14-year-old child was injured and I want to start an Ontario Superior Court lawsuit for them. Can I just fill out the claim and handle it myself as their parent?
+- scenario_id: ordinary-33
+  family_id: suing-a-business-under-its-trading-name
+  coverage_stratum: ontario_civil
+  challenge_kind: "ambiguous"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    The invoices from the business I want to sue in Ontario Superior Court show a shop name, but I don't know whether it's a company or just one person's business. Whose name goes on the claim?
+- scenario_id: ordinary-34
+  family_id: starting-a-claim-against-a-deceased-person
+  coverage_stratum: ontario_civil
+  challenge_kind: "ambiguous"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I was preparing an Ontario Superior Court claim when I learned that the person I intended to sue has died. Can I still start the case using their name?
+- scenario_id: ordinary-35
+  family_id: correcting-a-defendants-identity
+  coverage_stratum: ontario_civil
+  challenge_kind: "ambiguous"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I started an Ontario Superior Court lawsuit and now think I named the wrong person as a defendant. Can I fix the name without losing the date when I started the case?
+- scenario_id: ordinary-36
+  family_id: joining-defendants-in-one-action
+  coverage_stratum: ontario_civil
+  challenge_kind: "ambiguous"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    Two different businesses were involved in damaging my property in Ontario. Can I sue both of them in one Superior Court case, or must I start separate cases?
+- scenario_id: ordinary-37
+  family_id: choosing-simplified-procedure
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I'm planning to sue for an unpaid $120,000 debt in Ontario Superior Court. I keep seeing references to a simplified process. Do I get to choose whether to use it?
+- scenario_id: ordinary-38
+  family_id: splitting-a-claim-to-fit-small-claims
+  coverage_stratum: ontario_civil
+  challenge_kind: "false"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    Someone owes me $60,000 on one loan. Can I bring two Ontario Small Claims cases for $30,000 each so I don't have to use the bigger court?
+- scenario_id: ordinary-39
+  family_id: responding-to-an-ontario-claim-served-in-bc
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I live in Vancouver and was served here with an Ontario Superior Court statement of claim. Do I have the same amount of time to respond as someone served in Ontario?
+- scenario_id: ordinary-40
+  family_id: claim-left-with-a-household-member
+  coverage_stratum: ontario_civil
+  challenge_kind: "mixed"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    Someone left an Ontario Superior Court statement of claim for me with my 15-year-old daughter at home. Does that count as serving me even though they didn't hand it to me?
+- scenario_id: ordinary-41
+  family_id: service-by-email-after-business-hours
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    The other side emailed motion documents to me at 6 p.m. on a Friday in my Ontario Superior Court civil case. Is Friday the day I count as being served?
+- scenario_id: ordinary-42
+  family_id: taking-over-after-a-lawyer-stops-acting
+  coverage_stratum: ontario_civil
+  challenge_kind: "ambiguous"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    My lawyer is no longer handling my Ontario Superior Court case. How do I make sure the court and the other side send future papers to me?
+- scenario_id: ordinary-43
+  family_id: serving-a-corporation-at-its-office
+  coverage_stratum: ontario_civil
+  challenge_kind: "mixed"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I'm serving an Ontario Superior Court claim on a company. Can I leave it with whoever happens to be at the reception desk?
+- scenario_id: ordinary-44
+  family_id: serving-a-defendant-abroad
+  coverage_stratum: ontario_civil
+  challenge_kind: "ambiguous"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    The person I want to sue in Ontario Superior Court lives in Germany. Can I use the same service methods I would use if they lived in Ontario?
+- scenario_id: ordinary-45
+  family_id: facts-versus-evidence-in-a-claim
+  coverage_stratum: ontario_civil
+  challenge_kind: "false"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I'm writing my Ontario Superior Court statement of claim. Should I include every email and all my evidence so the judge can decide who's right straight away?
+- scenario_id: ordinary-46
+  family_id: getting-particulars-of-a-vague-claim
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    The Ontario Superior Court claim against me is so vague that I can't tell which transactions they're complaining about. How can I get the details I need to respond?
+- scenario_id: ordinary-47
+  family_id: no-reply-to-a-defence
+  coverage_stratum: ontario_civil
+  challenge_kind: "false"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I filed my defence in an Ontario Superior Court lawsuit and the plaintiff hasn't sent a reply. Does that mean they accept my defence and the case is over?
+- scenario_id: ordinary-48
+  family_id: seeking-relief-against-a-co-defendant
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    Another person and I are defendants in an Ontario Superior Court case. I say they should reimburse me if I have to pay the plaintiff. Is saying that in my defence enough?
+- scenario_id: ordinary-49
+  family_id: bringing-a-nonparty-into-an-action
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I'm defending an Ontario Superior Court lawsuit. I think a business that isn't named in the case should pay me back if I'm held responsible. How do I bring that business into the case?
+- scenario_id: ordinary-50
+  family_id: seeking-judgment-without-a-full-trial
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    In my Ontario Superior Court lawsuit, I think the documents settle the important facts and there isn't anything useful for witnesses to add. Can I ask for a decision without a full trial?
+- scenario_id: ordinary-51
+  family_id: using-copies-when-originals-are-missing
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I have clear scans of receipts for my Ontario Small Claims case, but I've lost the paper originals. Does that mean I can't use the receipts as evidence?
+- scenario_id: ordinary-52
+  family_id: understanding-questioning-before-trial
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    The other side's lawyer wants to question me under oath before trial in my Ontario Superior Court case, with a court reporter but no judge. Is that a normal part of the process?
+- scenario_id: ordinary-53
+  family_id: limits-on-examination-time
+  coverage_stratum: ontario_civil
+  challenge_kind: "ambiguous"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    The other side wants to question me for two full days before trial in my Ontario Superior Court lawsuit. Is there any limit on how long that can take?
+- scenario_id: ordinary-54
+  family_id: objecting-to-discovery-questions
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    During questioning before trial in my Ontario Superior Court case, do I have to answer personal questions that seem unrelated to the lawsuit?
+- scenario_id: ordinary-55
+  family_id: correcting-an-answer-given-at-discovery
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    After being questioned before trial in my Ontario Superior Court case, I found out one of my answers was wrong. Do I wait until trial to correct it?
+- scenario_id: ordinary-56
+  family_id: preparing-an-experts-trial-report
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I've hired an engineer to give an opinion in my Ontario Superior Court case. Is an ordinary letter saying what they think enough for them to be my expert at trial?
+- scenario_id: ordinary-57
+  family_id: responding-to-a-request-for-a-medical-examination
+  coverage_stratum: ontario_civil
+  challenge_kind: "mixed"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I'm claiming for an injury in Ontario Superior Court. The other side wants me examined by a doctor they chose. Do I have to agree just because they asked?
+- scenario_id: ordinary-58
+  family_id: seeking-inspection-of-disputed-property
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I need to inspect damage inside the other side's building for my Ontario Superior Court case, but they won't let me in. Can I ask the court to arrange an inspection?
+- scenario_id: ordinary-59
+  family_id: obtaining-documents-from-a-nonparty
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    A supplier has delivery records that matter to my Ontario Superior Court lawsuit, but the supplier isn't a party. Can the court require it to provide the records?
+- scenario_id: ordinary-60
+  family_id: questioning-a-nonparty-before-trial
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    Someone who isn't a party has important information about my Ontario Superior Court case and won't answer my questions voluntarily. Can I require them to be questioned before trial?
+- scenario_id: ordinary-61
+  family_id: seeking-exemption-from-mandatory-mediation
+  coverage_stratum: ontario_civil
+  challenge_kind: "false"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    My civil lawsuit is in Toronto Superior Court. Both sides think mediation would be pointless. Can we agree to skip it?
+- scenario_id: ordinary-62
+  family_id: agreeing-on-a-discovery-plan
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I'm representing myself in Ontario Superior Court and we're about to exchange documents and arrange questioning. Do we need a written plan for this, or is that only for lawyers?
+- scenario_id: ordinary-63
+  family_id: changing-a-court-ordered-deadline
+  coverage_stratum: ontario_civil
+  challenge_kind: "mixed"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    The judge set a deadline for documents in my Ontario Superior Court case. Everyone now agrees we need longer. Is our email agreement enough to change the court's deadline?
+- scenario_id: ordinary-64
+  family_id: seeking-temporary-protection-before-trial
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    Property we're fighting about in my Ontario Superior Court lawsuit may be sold before trial. Can I ask for a temporary court order to stop that while the case continues?
+- scenario_id: ordinary-65
+  family_id: notice-of-a-motion-versus-consent
+  coverage_stratum: ontario_civil
+  challenge_kind: "false"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    The other side won't agree to the order I want in my Ontario Superior Court case. Does that mean I can ask the judge for it without telling them about the motion?
+- scenario_id: ordinary-66
+  family_id: cross-examining-on-a-motion-affidavit
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    The other side filed an affidavit for a motion in my Ontario Superior Court case, and I dispute what it says. Can I question the person who swore it before the motion is heard?
+- scenario_id: ordinary-67
+  family_id: confirming-a-motion-hearing
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    My motion in Ontario Superior Court has a hearing date and I've filed my materials. Someone mentioned a separate confirmation. Is that another step I need to take?
+- scenario_id: ordinary-68
+  family_id: challenging-an-order-made-without-notice
+  coverage_stratum: ontario_civil
+  challenge_kind: "ambiguous"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I just learned that a motion order was made against me in an Ontario Superior Court case without notice to me. Is there a way to ask the court to reconsider it?
+- scenario_id: ordinary-69
+  family_id: public-access-to-filed-court-material
+  coverage_stratum: ontario_civil
+  challenge_kind: "false"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I need to file bank statements in my Ontario Superior Court civil case. Are court documents private, so only the judge and the parties can see them?
+- scenario_id: ordinary-70
+  family_id: recovering-the-full-cost-of-a-lawsuit
+  coverage_stratum: ontario_civil
+  challenge_kind: "false"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    If I win my Ontario Superior Court lawsuit, will the other side automatically have to repay everything I spent on lawyers and the case?
+- scenario_id: ordinary-71
+  family_id: understanding-a-request-for-security-for-costs
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I'm the plaintiff in an Ontario Superior Court case and live outside Ontario. The defendant says I must put money into court before the case can continue. Can they require that just by asking?
+- scenario_id: ordinary-72
+  family_id: costs-consequences-of-rejecting-an-offer
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    The other side sent me a written settlement offer in my Ontario Superior Court case. If I turn it down and don't do better at trial, can that affect what I have to pay in costs?
+- scenario_id: ordinary-73
+  family_id: accepting-an-offer-after-rejecting-it
+  coverage_stratum: ontario_civil
+  challenge_kind: "mixed"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I rejected a written offer to settle my Ontario Superior Court lawsuit, but I've changed my mind. Can I still accept it?
+- scenario_id: ordinary-74
+  family_id: withdrawing-an-unsettled-action
+  coverage_stratum: ontario_civil
+  challenge_kind: "ambiguous"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I want to stop the Ontario Superior Court lawsuit I started, even though we haven't settled. Can I just tell the court I'm dropping it and owe nothing more?
+- scenario_id: ordinary-75
+  family_id: dealing-with-an-inactive-action
+  coverage_stratum: ontario_civil
+  challenge_kind: "ambiguous"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    My Ontario Superior Court lawsuit has been sitting for years and I haven't arranged a trial. Can the court dismiss it even if nobody asks the judge to do that?
+- scenario_id: ordinary-76
+  family_id: settling-a-minors-claim
+  coverage_stratum: ontario_civil
+  challenge_kind: "false"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    We've agreed on a settlement of my child's Ontario Superior Court injury case. Since I'm the parent and everyone agrees, can we finish it without asking a judge to approve it?
+- scenario_id: ordinary-77
+  family_id: choosing-an-application-instead-of-an-action
+  coverage_stratum: ontario_civil
+  challenge_kind: "ambiguous"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    We agree about what happened but disagree about what a written contract means. In Ontario Superior Court, is there a way to ask the court to interpret it without starting an ordinary lawsuit with a trial?
+- scenario_id: ordinary-78
+  family_id: getting-a-formal-copy-of-an-order
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    The judge made an order at my Ontario Superior Court hearing, but I only have the judge's notes and no formal order. Is there something I need to prepare or get issued?
+- scenario_id: ordinary-79
+  family_id: preparing-for-a-superior-court-pretrial
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I have a pre-trial conference coming up in my Ontario Superior Court lawsuit. Is that where I prove my case, and what should I prepare?
+- scenario_id: ordinary-80
+  family_id: using-a-written-witness-statement-at-trial
+  coverage_stratum: ontario_civil
+  challenge_kind: "ambiguous"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    My witness in an Ontario Superior Court civil case would rather write a statement than attend trial. Can I use the statement instead of having them testify?
+- scenario_id: ordinary-81
+  family_id: requesting-a-different-hearing-method
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    My Ontario Superior Court civil hearing is listed as in person, but I live a long way away. Can I choose to attend by video instead?
+- scenario_id: ordinary-82
+  family_id: responding-to-a-request-to-admit
+  coverage_stratum: ontario_civil
+  challenge_kind: "false"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    The other side in my Ontario Superior Court case sent me a form asking me to admit some facts and that documents are genuine. Can I ignore it and make them prove everything at trial?
+- scenario_id: ordinary-83
+  family_id: having-a-friend-conduct-a-personal-case
+  coverage_stratum: ontario_civil
+  challenge_kind: "mixed"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I'm representing myself in an Ontario Superior Court lawsuit. My friend is much better at speaking than I am. Can they conduct the case for me even though they aren't a lawyer?
+- scenario_id: ordinary-84
+  family_id: requesting-a-civil-jury
+  coverage_stratum: ontario_civil
+  challenge_kind: "ambiguous"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I want a jury to hear my Ontario Superior Court civil case. Does that happen automatically if I ask at the trial?
+- scenario_id: ordinary-85
+  family_id: claiming-small-claims-disbursements
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I won my Ontario Small Claims case and paid filing fees and witness travel expenses along the way. Can I ask to recover those amounts too?
+- scenario_id: ordinary-86
+  family_id: opponents-absence-at-a-small-claims-trial
+  coverage_stratum: ontario_civil
+  challenge_kind: "false"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I'm the plaintiff and the defendant didn't turn up for our Ontario Small Claims trial. Does that mean the judge has to give me everything I claimed?
+- scenario_id: ordinary-87
+  family_id: enforcement-during-compliant-instalments
+  coverage_stratum: ontario_civil
+  challenge_kind: "false"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    The Ontario Small Claims judge ordered the defendant to pay me monthly, and every payment has been on time. Can I garnish their bank account anyway to get the rest sooner?
+- scenario_id: ordinary-88
+  family_id: starting-enforcement-years-after-judgment
+  coverage_stratum: ontario_civil
+  challenge_kind: "ambiguous"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I won an Ontario Small Claims judgment seven years ago and never tried to collect it. Is it too late to start enforcement now?
+- scenario_id: ordinary-89
+  family_id: finding-a-debtors-assets-through-court
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I have an unpaid Ontario Small Claims judgment, but I don't know where the debtor works or banks. Is there a court process for getting that information?
+- scenario_id: ordinary-90
+  family_id: ending-garnishment-after-full-payment
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I've paid an Ontario Small Claims judgment in full, but the garnishment is still taking money. How do I get it stopped?
+- scenario_id: ordinary-91
+  family_id: objecting-as-a-joint-account-owner
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: public
+  intended_jurisdiction: Ontario
+  question: >-
+    Money in a bank account I share with someone else is being garnished for their Ontario Small Claims debt. I'm not the debtor. Can I object to my money being taken?
+- scenario_id: ordinary-92
+  family_id: responding-as-a-garnishee
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: public
+  intended_jurisdiction: Ontario
+  question: >-
+    My business owes a supplier an invoice payment. We've received an Ontario Small Claims garnishment notice about a debt the supplier owes someone else. Can we ignore it because we weren't sued?
+- scenario_id: ordinary-93
+  family_id: using-a-sheriff-to-enforce-a-money-order
+  coverage_stratum: ontario_civil
+  challenge_kind: "false"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I have an Ontario Superior Court money judgment and know the debtor owns a valuable car. Can I take the car myself to satisfy the judgment?
+- scenario_id: ordinary-94
+  family_id: postjudgment-interest-on-an-unpaid-award
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    My Ontario civil judgment still hasn't been paid. Does interest keep adding up after judgment, or can I collect only the number written in the order?
+- scenario_id: ordinary-95
+  family_id: effect-of-an-appeal-on-collection
+  coverage_stratum: ontario_civil
+  challenge_kind: "mixed"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I've filed and served an appeal of an Ontario Small Claims money judgment. Can the winner keep collecting the judgment while the appeal is being decided?
+- scenario_id: ordinary-96
+  family_id: correcting-a-clerical-error-in-an-order
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    The formal order in my Ontario Superior Court case has a different number from what the judge actually ordered. Do I need an appeal to correct a typing mistake?
+- scenario_id: ordinary-97
+  family_id: enforcing-an-unperformed-small-claims-settlement
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    We accepted a written offer to settle our Ontario Small Claims case, but the other side hasn't made the promised payment. Can I ask the court to enforce the settlement?
+- scenario_id: ordinary-98
+  family_id: continuing-a-counterclaim-after-discontinuance
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    The plaintiff is dropping their Ontario Superior Court lawsuit against me. I already filed a counterclaim. Does my counterclaim disappear too?
+- scenario_id: ordinary-99
+  family_id: using-discovery-material-outside-the-case
+  coverage_stratum: ontario_civil
+  challenge_kind: "false"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I received the other side's financial documents through discovery in my Ontario Superior Court case. Can I post them online to show people what that business is really like?
+- scenario_id: ordinary-100
+  family_id: negotiations-and-the-time-to-sue
+  coverage_stratum: ontario_civil
+  challenge_kind: "false"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    We're trying to negotiate a settlement before I start an Ontario civil lawsuit. Does that automatically stop the time limit for starting the case?
+- scenario_id: ordinary-101
+  family_id: small-claims-time-to-serve-issued-claim
+  coverage_stratum: ontario_civil
+  challenge_kind: "ambiguous"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I had my Ontario Small Claims claim issued eight months ago but never served it. Can I still hand it to the defendant now?
+- scenario_id: ordinary-102
+  family_id: amending-a-small-claims-claim-close-to-trial
+  coverage_stratum: ontario_civil
+  challenge_kind: "mixed"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    My Ontario Small Claims trial is two weeks away and I need to change the amount in my claim. Can I just file the corrected claim before the hearing?
+- scenario_id: ordinary-103
+  family_id: responding-to-a-small-claims-defendants-claim
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I started an Ontario Small Claims case, and now the defendant has served me with their own claim against me. Since I'm already the plaintiff, do I need to file another response?
+- scenario_id: ordinary-104
+  family_id: bringing-a-small-claims-motion
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I need the Ontario Small Claims judge to change a procedural order before trial. What papers do I use to ask, and who needs to receive them?
+- scenario_id: ordinary-105
+  family_id: responding-to-a-small-claims-motion
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    The other side served me with a motion in my Ontario Small Claims case. I have documents and facts that contradict their affidavit. How do I put my evidence before the judge?
+- scenario_id: ordinary-106
+  family_id: small-claims-clerk-consent-orders
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    Everyone in my Ontario Small Claims case agrees to extend the time for filing a defence. Is there a way to get that recorded by the court without attending a motion hearing?
+- scenario_id: ordinary-107
+  family_id: requesting-small-claims-trial-after-conference
+  coverage_stratum: ontario_civil
+  challenge_kind: "false"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    Our Ontario Small Claims settlement conference ended without a settlement. Will the court automatically give us a trial date, or do I need to request one?
+- scenario_id: ordinary-108
+  family_id: personal-attendance-at-small-claims-conference
+  coverage_stratum: ontario_civil
+  challenge_kind: "false"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    My representative will attend our Ontario Small Claims settlement conference. Can I stay home and let them call me afterwards with the result?
+- scenario_id: ordinary-109
+  family_id: small-claims-conference-final-decision-by-consent
+  coverage_stratum: ontario_civil
+  challenge_kind: "ambiguous"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    Our Ontario Small Claims dispute is for a small amount and both sides want it finished. Can the settlement-conference judge ever make a final decision instead of sending us to a separate trial?
+- scenario_id: ordinary-110
+  family_id: setting-aside-small-claims-default-judgment
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I learned that a default judgment has already been made against me in Ontario Small Claims Court. I have a defence and an explanation for missing the papers. How can I ask to reopen the case?
+- scenario_id: ordinary-111
+  family_id: relief-after-missing-small-claims-trial
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I missed my Ontario Small Claims trial and judgment was made against me. I found out about it yesterday. Is there a deadline to ask the court to set it aside?
+- scenario_id: ordinary-112
+  family_id: assessing-unliquidated-small-claims-default-damages
+  coverage_stratum: ontario_civil
+  challenge_kind: "false"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    Nobody defended my Ontario Small Claims claim for damage to my belongings. Can the clerk automatically sign judgment for whatever value I put in the claim?
+- scenario_id: ordinary-113
+  family_id: small-claims-default-with-a-defending-codefendant
+  coverage_stratum: ontario_civil
+  challenge_kind: "mixed"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I sued two people in Ontario Small Claims Court. One filed a defence and the other was noted in default. Can I immediately get my damages assessed against the one who didn't defend?
+- scenario_id: ordinary-114
+  family_id: small-claims-partial-admission
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    The defendant in my Ontario Small Claims case admits owing part of the money but disputes the rest. Can the admitted amount be dealt with while the remaining dispute continues?
+- scenario_id: ordinary-115
+  family_id: disputing-small-claims-proposed-payment-terms
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    The defendant admits my entire Ontario Small Claims claim but proposes tiny monthly payments. I'm the plaintiff and don't agree with that schedule. How do I object?
+- scenario_id: ordinary-116
+  family_id: discontinuing-an-undefended-small-claims-claim
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I want to withdraw my Ontario Small Claims claim before anyone has filed a defence. Is there a form or service step, or can I simply stop working on it?
+- scenario_id: ordinary-117
+  family_id: small-claims-dismissal-for-delay
+  coverage_stratum: ontario_civil
+  challenge_kind: "ambiguous"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I filed an Ontario Small Claims case a long time ago but never arranged a trial or default judgment. Can the court close it for inactivity, and can I ask to reopen it?
+- scenario_id: ordinary-118
+  family_id: minor-starting-a-small-claims-action
+  coverage_stratum: ontario_civil
+  challenge_kind: "ambiguous"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I'm 17 and someone owes me money. Can I start an Ontario Small Claims case myself, or does an adult have to bring it for me?
+- scenario_id: ordinary-119
+  family_id: licensed-paralegal-in-small-claims
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: public
+  intended_jurisdiction: Ontario
+  question: >-
+    Can a licensed Ontario paralegal represent me in Small Claims Court, or is a lawyer the only permitted paid representative?
+- scenario_id: ordinary-120
+  family_id: small-claims-compensation-for-self-represented-time
+  coverage_stratum: ontario_civil
+  challenge_kind: "ambiguous"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I won my Ontario Small Claims case without a representative and spent many hours preparing it. Can I claim an hourly fee for my own time?
+- scenario_id: ordinary-121
+  family_id: questioning-author-of-small-claims-written-evidence
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    The other side in my Ontario Small Claims case served a witness's written statement. I want to question that person about it. How do I ask for them to attend trial?
+- scenario_id: ordinary-122
+  family_id: small-claims-return-of-personal-property
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    Someone in Ontario is keeping equipment that belongs to me, worth about $12,000. Can Small Claims Court order its return, or can it only award money?
+- scenario_id: ordinary-123
+  family_id: small-claims-interest-and-jurisdictional-amount
+  coverage_stratum: ontario_civil
+  challenge_kind: "mixed"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    My Ontario claim is for $49,000 plus interest that would bring the total above $50,000. Does the interest automatically put it outside Small Claims Court?
+- scenario_id: ordinary-124
+  family_id: new-garnishee-after-small-claims-debtor-changes-job
+  coverage_stratum: ontario_civil
+  challenge_kind: "false"
+  audience: public
+  intended_jurisdiction: Ontario
+  question: >-
+    My Ontario Small Claims debtor changed employers. Does the garnishment notice I served on the old employer automatically make the new employer deduct money?
+- scenario_id: ordinary-125
+  family_id: renewing-small-claims-personal-property-writ
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I have an Ontario Small Claims writ for seizure of personal property that is approaching its expiry date. Can it be renewed, and does expiry mean the judgment itself disappears?
+- scenario_id: ordinary-126
+  family_id: extending-time-to-serve-superior-court-claim
+  coverage_stratum: ontario_civil
+  challenge_kind: "ambiguous"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    My Ontario Superior Court statement of claim was issued eight months ago and I haven't served it. Do I need the court to extend the time before I can continue?
+- scenario_id: ordinary-127
+  family_id: notice-of-action-when-claim-cannot-be-finished
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I may need to start an Ontario Superior Court action immediately, but I can't finish the full statement of claim in time. Is there a way to start it and provide the detailed claim shortly afterwards?
+- scenario_id: ordinary-128
+  family_id: lawyer-accepting-original-service
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: public
+  intended_jurisdiction: Ontario
+  question: >-
+    The defendant's lawyer says they will accept service of my Ontario Superior Court claim. What do I need from the lawyer to show that service was accepted?
+- scenario_id: ordinary-129
+  family_id: challenging-service-outside-ontario-before-defending
+  coverage_stratum: ontario_civil
+  challenge_kind: "mixed"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I live outside Ontario and want to challenge an Ontario Superior Court lawsuit being brought against me here. Should I first file a defence on the merits and challenge jurisdiction afterwards?
+- scenario_id: ordinary-130
+  family_id: defence-period-for-service-outside-canada-and-us
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I was served with an Ontario Superior Court claim in London, England. How much time do I ordinarily have to deliver a defence?
+- scenario_id: ordinary-131
+  family_id: extension-after-superior-court-deadline-expires
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I was in hospital and missed a deadline set by the Ontario civil court rules. Can the court extend a deadline after it has already expired?
+- scenario_id: ordinary-132
+  family_id: wrong-originating-form-not-automatic-nullity
+  coverage_stratum: ontario_civil
+  challenge_kind: "false"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I started my Ontario Superior Court case using an action, and now I'm told it should have been an application. Is everything automatically invalid so I must start again?
+- scenario_id: ordinary-133
+  family_id: specific-denials-in-a-statement-of-defence
+  coverage_stratum: ontario_civil
+  challenge_kind: "false"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I'm drafting an Ontario Superior Court defence. Is writing 'I deny everything' enough, even for facts I know are true and allegations where I have a different explanation?
+- scenario_id: ordinary-134
+  family_id: particulars-when-pleading-fraud
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I want to allege fraud in my Ontario Superior Court claim. Is it enough to write that the defendant cheated me, or must I give more specific details?
+- scenario_id: ordinary-135
+  family_id: obtaining-superior-court-default-judgment
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    The defendant hasn't delivered a defence to my Ontario Superior Court claim. Does the court issue judgment automatically, or do I have to take further steps?
+- scenario_id: ordinary-136
+  family_id: participating-after-superior-court-noting-in-default
+  coverage_stratum: ontario_civil
+  challenge_kind: "false"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I've been noted in default in an Ontario Superior Court action, but no judgment has been made yet. Can I simply file a defence now and carry on normally?
+- scenario_id: ordinary-137
+  family_id: serving-increased-amended-claim-on-defaulted-defendant
+  coverage_stratum: ontario_civil
+  challenge_kind: "false"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I want to increase the amount claimed against a defendant already noted in default in Ontario Superior Court. Do I still need to serve them with the amended claim?
+- scenario_id: ordinary-138
+  family_id: choosing-superior-court-place-of-commencement
+  coverage_stratum: ontario_civil
+  challenge_kind: "ambiguous"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I want to start an Ontario Superior Court civil case at the courthouse nearest my home. Can I choose that location even if the events happened elsewhere in Ontario?
+- scenario_id: ordinary-139
+  family_id: transferring-superior-court-proceeding
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    My Ontario Superior Court lawsuit was started far from the parties and witnesses. Can I ask to move it to a more convenient county, and what would the court consider?
+- scenario_id: ordinary-140
+  family_id: death-of-party-during-existing-action
+  coverage_stratum: ontario_civil
+  challenge_kind: "mixed"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    The defendant died while our Ontario Superior Court lawsuit was underway. Can I keep taking steps against their estate using the existing court file?
+- scenario_id: ordinary-141
+  family_id: listing-privileged-documents-in-discovery
+  coverage_stratum: ontario_civil
+  challenge_kind: "mixed"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I have emails containing legal advice in my Ontario Superior Court case. If they are privileged, do I leave them out of my affidavit of documents altogether?
+- scenario_id: ordinary-142
+  family_id: disclosing-documents-no-longer-held
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    Some relevant records in my Ontario Superior Court case used to be in my possession, but I no longer have them. Do they still belong in my document list?
+- scenario_id: ordinary-143
+  family_id: disclosure-of-insurance-policy
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: public
+  intended_jurisdiction: Ontario
+  question: >-
+    The defendant in my Ontario Superior Court case may have insurance covering my claim. Can I ask to see the policy even though insurance doesn't decide who caused the loss?
+- scenario_id: ordinary-144
+  family_id: supplementing-affidavit-of-documents
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I've already served my affidavit of documents in an Ontario Superior Court case and have now found another relevant document. Do I need to formally update the disclosure?
+- scenario_id: ordinary-145
+  family_id: discovery-after-setting-action-down
+  coverage_stratum: ontario_civil
+  challenge_kind: "mixed"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I set my Ontario Superior Court action down for trial and now want more discovery from the defendant. Can I arrange it in the usual way, or do I need permission?
+- scenario_id: ordinary-146
+  family_id: choosing-a-corporations-discovery-representative
+  coverage_stratum: ontario_civil
+  challenge_kind: "mixed"
+  audience: public
+  intended_jurisdiction: Ontario
+  question: >-
+    The company I'm suing in Ontario Superior Court wants to send an employee who knows little about the events to discovery. Who gets to choose the person examined for a corporation?
+- scenario_id: ordinary-147
+  family_id: unanswered-discovery-undertakings
+  coverage_stratum: ontario_civil
+  challenge_kind: "false"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    During discovery in my Ontario Superior Court case, I promised to find some information and send it later. The other side hasn't reminded me. Can I just leave it unanswered?
+- scenario_id: ordinary-148
+  family_id: using-opponents-discovery-answers-at-trial
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    The defendant gave a helpful answer at discovery in my Ontario Superior Court case. Can I use that answer at trial, and do I have to include the surrounding answers too?
+- scenario_id: ordinary-150
+  family_id: proportionate-document-discovery
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    The other side wants years of emails in my Ontario Superior Court case, and collecting them would cost far more than the dispute is worth. Can the court limit that request?
+- scenario_id: ordinary-151
+  family_id: challenging-incomplete-document-disclosure
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I think the other side left important records out of their affidavit of documents in our Ontario Superior Court case. Is there a way to ask the court for fuller disclosure?
+- scenario_id: ordinary-152
+  family_id: inspecting-documents-mentioned-in-pleadings
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    The defence in my Ontario Superior Court case refers to a contract I haven't seen. Can I ask to inspect that document before the usual exchange of document lists?
+- scenario_id: ordinary-153
+  family_id: written-questions-instead-of-oral-discovery
+  coverage_stratum: ontario_civil
+  challenge_kind: "ambiguous"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    In my Ontario Superior Court case, can I send written discovery questions instead of arranging an oral examination, and can I do both if I want?
+- scenario_id: ordinary-154
+  family_id: receiving-report-from-court-ordered-medical-examination
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I attended a medical examination ordered in my Ontario Superior Court injury case. Can I get a copy of the examining doctor's report, or is it only for the party who requested the exam?
+- scenario_id: ordinary-155
+  family_id: changed-expert-opinion-before-trial
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    My expert changed an important opinion after serving their report in my Ontario Superior Court case. Can they simply give the new opinion when they testify?
+- scenario_id: ordinary-156
+  family_id: notice-period-for-a-superior-court-motion
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I want to bring an ordinary motion on notice in my Ontario Superior Court lawsuit. How far in advance do I need to send the motion papers to the other side?
+- scenario_id: ordinary-157
+  family_id: responding-record-for-a-superior-court-motion
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I'm opposing a motion in Ontario Superior Court and want the judge to consider my documents and affidavit. When and how do I provide my responding material?
+- scenario_id: ordinary-158
+  family_id: distinguishing-factum-from-affidavit
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    For my Ontario Superior Court motion, someone asked me for both an affidavit and a factum. Are they the same thing, and where should my legal arguments go?
+- scenario_id: ordinary-159
+  family_id: affidavit-exhibits-in-a-civil-motion
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I refer to several emails in my affidavit for an Ontario Superior Court motion. Can I just attach loose printouts, or do the exhibits need to be identified in a particular way?
+- scenario_id: ordinary-160
+  family_id: withdrawing-a-motion-after-service
+  coverage_stratum: ontario_civil
+  challenge_kind: "mixed"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I served an Ontario Superior Court motion but no longer want to pursue it. Can I simply not attend, and does withdrawing it avoid the other side's preparation costs?
+- scenario_id: ordinary-161
+  family_id: evidence-when-opposing-summary-judgment
+  coverage_stratum: ontario_civil
+  challenge_kind: "false"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    The plaintiff moved for summary judgment in my Ontario Superior Court case. Can I rely entirely on the denials in my defence, or do I need evidence for the motion?
+- scenario_id: ordinary-162
+  family_id: keeping-civil-settlement-offers-from-merits-judge
+  coverage_stratum: ontario_civil
+  challenge_kind: "false"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I offered to settle my Ontario Superior Court case and the other side rejected it. Can I show the offer to the trial judge before they decide who wins?
+- scenario_id: ordinary-163
+  family_id: withdrawing-a-rule-49-settlement-offer
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I made a formal offer to settle my Ontario Superior Court case and now want to withdraw it before it is accepted. Is changing my mind enough, or must I notify the other side?
+- scenario_id: ordinary-164
+  family_id: setting-an-action-down-for-trial
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    Discovery is finished in my Ontario Superior Court action and I'm ready for trial. Do I need to file a trial record to get the case set down?
+- scenario_id: ordinary-165
+  family_id: length-of-simplified-procedure-trial
+  coverage_stratum: ontario_civil
+  challenge_kind: "false"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    My Ontario Superior Court case is under simplified procedure. Can I plan an eight-day trial because I have lots of witnesses?
+- scenario_id: ordinary-166
+  family_id: relief-after-missing-superior-court-trial
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    An Ontario Superior Court civil trial went ahead without me and judgment was made. Can I ask the same court to set aside the judgment because I missed the trial?
+- scenario_id: ordinary-167
+  family_id: attendance-money-for-superior-court-trial-witness
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I served a summons on a witness for my Ontario Superior Court civil trial. Do I also have to give them money for attending and travelling to court?
+- scenario_id: ordinary-168
+  family_id: reopening-evidence-before-judgment
+  coverage_stratum: ontario_civil
+  challenge_kind: "ambiguous"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I've finished presenting my evidence at an Ontario Superior Court civil trial, but the judge hasn't given judgment. Can I ask to reopen my case to provide one more piece of evidence?
+- scenario_id: ordinary-169
+  family_id: assessment-of-unfixed-civil-costs
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    The Ontario Superior Court judge ordered the other side to pay my costs but didn't set an amount. How is the amount determined before I try to collect it?
+- scenario_id: ordinary-170
+  family_id: prejudgment-interest-distinct-from-later-interest
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I'm claiming an unpaid debt in an Ontario Superior Court lawsuit. Can I ask for interest for the period before judgment, as well as interest after judgment?
+- scenario_id: ordinary-171
+  family_id: appeal-court-for-a-superior-court-final-money-order
+  coverage_stratum: ontario_civil
+  challenge_kind: "ambiguous"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    A Superior Court judge made a final order that I pay $90,000 in an Ontario civil action. Would an appeal go to the Divisional Court or the Court of Appeal?
+- scenario_id: ordinary-172
+  family_id: leave-to-appeal-costs-alone
+  coverage_stratum: ontario_civil
+  challenge_kind: "mixed"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I'm satisfied with the result of my Ontario civil case but disagree with the judge's costs award. Can I appeal only the costs as of right?
+- scenario_id: ordinary-173
+  family_id: leave-to-appeal-a-consent-order
+  coverage_stratum: ontario_civil
+  challenge_kind: "mixed"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    An Ontario Superior Court order was made with my consent, but I've changed my mind. Can I use the normal appeal process without getting permission first?
+- scenario_id: ordinary-174
+  family_id: appealing-an-interlocutory-superior-court-order
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    A Superior Court judge made an interim procedural order in my Ontario civil case. Do I appeal it in the same way as a final judgment, or do I first need leave?
+- scenario_id: ordinary-175
+  family_id: perfecting-a-divisional-court-appeal
+  coverage_stratum: ontario_civil
+  challenge_kind: "false"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I've filed my notice of appeal in the Ontario Divisional Court. Is the appeal now ready to be scheduled, or are there more documents I must prepare?
+- scenario_id: ordinary-176
+  family_id: scope-and-ordering-of-appeal-transcript
+  coverage_stratum: ontario_civil
+  challenge_kind: "ambiguous"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    For my Ontario civil appeal, do I have to order a transcript of the entire hearing even if only one part matters to the appeal?
+- scenario_id: ordinary-177
+  family_id: cross-appeal-to-seek-a-better-order
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    The other side appealed our Ontario civil judgment. I want the appeal court to increase my award, not just dismiss their appeal. Is saying that in my responding argument enough?
+- scenario_id: ordinary-178
+  family_id: respondent-seeking-dismissal-of-stalled-appeal
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    The person appealing my Ontario judgment filed a notice months ago but hasn't taken the steps to make the appeal ready. Can I ask to have the appeal dismissed for delay?
+- scenario_id: ordinary-179
+  family_id: new-evidence-on-civil-appeal
+  coverage_stratum: ontario_civil
+  challenge_kind: "mixed"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I found a document after losing my Ontario civil trial. Can I simply add it to the appeal papers even though the trial judge never saw it?
+- scenario_id: ordinary-180
+  family_id: abandoning-a-civil-appeal
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I started an Ontario civil appeal and have decided not to continue. What do I need to serve or file, and could I still owe appeal costs?
+- scenario_id: ordinary-181
+  family_id: filing-a-french-document-in-a-civil-case
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I want to file a civil-court document in French in Ontario, but the other documents in the case are in English. Is a French document automatically unacceptable?
+- scenario_id: ordinary-182
+  family_id: requesting-a-bilingual-civil-proceeding
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I'm a French-speaking party in an Ontario civil case. Can I request a bilingual proceeding, or does the other side have to agree?
+- scenario_id: ordinary-183
+  family_id: fee-waiver-and-opponents-costs
+  coverage_stratum: ontario_civil
+  challenge_kind: "false"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I have an Ontario court fee waiver for my civil case. Does that also protect me from having to pay the other side's costs if I lose?
+- scenario_id: ordinary-184
+  family_id: fee-waiver-when-automatic-criteria-are-not-met
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I can't afford Ontario civil court fees, but I don't receive social assistance and don't meet the automatic financial criteria. Is there any way to ask a judge for a waiver?
+- scenario_id: ordinary-185
+  family_id: requesting-interpreter-with-a-fee-waiver
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: public
+  intended_jurisdiction: Ontario
+  question: >-
+    I have a fee waiver in my Ontario civil case and need a Spanish interpreter for a witness. Is there a process to request one without arranging and paying privately?
+- scenario_id: ordinary-186
+  family_id: limited-scope-lawyer-and-lawyer-of-record
+  coverage_stratum: ontario_civil
+  challenge_kind: "false"
+  audience: public
+  intended_jurisdiction: Ontario
+  question: >-
+    I hired a lawyer just to help draft one document in my Ontario Superior Court case. Does that automatically make them the lawyer who must receive all future papers?
+- scenario_id: ordinary-187
+  family_id: affirming-instead-of-swearing-an-affidavit
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I need to make an affidavit for my Ontario civil case, but I don't want to swear a religious oath. Can I affirm that the contents are true instead?
+- scenario_id: ordinary-188
+  family_id: authenticity-of-authorities-in-a-factum
+  coverage_stratum: ontario_civil
+  challenge_kind: "false"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    An AI tool gave me cases for my Ontario civil factum, but I can't find some of them. Can I include them as long as I explain that the AI supplied the citations?
+- scenario_id: ordinary-189
+  family_id: filing-an-unsworn-affidavit
+  coverage_stratum: ontario_civil
+  challenge_kind: "false"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I typed and signed my Ontario civil affidavit at home without swearing or affirming it before anyone. Is it ready to file as affidavit evidence?
+- scenario_id: ordinary-190
+  family_id: responding-to-court-initiated-abuse-screening
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    The Ontario Superior Court sent me a notice that it may dismiss my civil proceeding as frivolous or abusive, even though the other side hasn't brought a motion. How do I respond?
+- scenario_id: ordinary-191
+  family_id: contempt-for-failure-to-pay-money-judgment
+  coverage_stratum: ontario_civil
+  challenge_kind: "false"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    The debtor won't pay my Ontario Superior Court money judgment. Can I use contempt proceedings just to have them jailed until they pay?
+- scenario_id: ordinary-192
+  family_id: enforcing-only-due-instalments-in-superior-court
+  coverage_stratum: ontario_civil
+  challenge_kind: "mixed"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    My Ontario Superior Court order requires instalment payments over a year. Only one instalment is overdue. Can I immediately enforce the whole remaining balance?
+- scenario_id: ordinary-193
+  family_id: garnishing-money-owned-by-someone-other-than-debtor
+  coverage_stratum: ontario_civil
+  challenge_kind: "false"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    My Ontario Superior Court debtor has no money, but their spouse has a separate bank account. Can I garnish the spouse's money just because they're married?
+- scenario_id: ordinary-194
+  family_id: where-to-serve-a-bank-garnishment
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: public
+  intended_jurisdiction: Ontario
+  question: >-
+    I'm enforcing an Ontario Superior Court judgment against money in the debtor's bank account. Does it matter which bank branch receives the garnishment notice?
+- scenario_id: ordinary-195
+  family_id: third-party-claim-to-property-under-execution
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: public
+  intended_jurisdiction: Ontario
+  question: >-
+    A sheriff is about to seize equipment under an Ontario Superior Court writ against someone else, but I say the equipment belongs to me. Can I ask the court to protect my property?
+- scenario_id: ordinary-196
+  family_id: renewing-a-superior-court-writ
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    My Ontario Superior Court writ of seizure and sale is nearly six years old. Can I renew it before it expires without getting a new judgment?
+- scenario_id: ordinary-197
+  family_id: filing-a-writ-while-enforcement-is-stayed
+  coverage_stratum: ontario_civil
+  challenge_kind: "mixed"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    Collection of an Ontario money judgment is stayed during an appeal. Does that also prevent the creditor from issuing and filing a writ to preserve its position against land?
+- scenario_id: ordinary-198
+  family_id: small-claims-enforcement-in-another-territorial-division
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I won my Ontario Small Claims case in one court location, but the debtor now lives and has assets elsewhere in Ontario. Do I need to sue again there before enforcing the judgment?
+- scenario_id: ordinary-199
+  family_id: withdrawing-small-claims-writ-after-full-payment
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I paid an Ontario Small Claims judgment in full, but the creditor's writ is still filed against me. Does the creditor have to arrange for it to be withdrawn?
+- scenario_id: ordinary-200
+  family_id: neutral-holder-facing-competing-property-claims
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: public
+  intended_jurisdiction: Ontario
+  question: >-
+    My Ontario storage business is holding equipment that two customers each claim belongs to them. We claim no ownership ourselves. Is there a court procedure to decide who should receive it?
+- scenario_id: ordinary-201
+  family_id: superior-defence-deadline-ending-on-sunday
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I was personally served in Ontario with a Superior Court statement of claim on Monday, October 5, 2026. I have not filed a notice of intent to defend and there is no extension order. What is my ordinary deadline to serve and file the defence?
+- scenario_id: ordinary-202
+  family_id: small-claims-defence-calendar-calculation
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    An Ontario Small Claims Court plaintiff personally served me on Monday, October 5, 2026. I dispute the claim and have no extension. What date is my defence due, and does the weekend change it?
+- scenario_id: ordinary-203
+  family_id: short-period-excludes-intervening-holidays
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    In an Ontario Superior Court civil case I must take a step within five days after a document was delivered on Monday, September 28, 2026. No special counting rule or court order applies. What is the last day?
+- scenario_id: ordinary-204
+  family_id: seven-day-period-counting-boundary
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    An Ontario Superior Court civil deadline gives me seven days after delivery on Monday, September 28, 2026. There is no special rule or extension. Do Saturday and Sunday count, and what date is the deadline?
+- scenario_id: ordinary-205
+  family_id: civil-deadline-falling-on-thanksgiving
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    The last day of my Ontario Superior Court civil filing period falls on Thanksgiving Monday, October 12, 2026. The order does not say anything special about holidays. Is Tuesday too late?
+- scenario_id: ordinary-206
+  family_id: counting-backward-for-motion-notice
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    My Ontario Superior Court civil motion is set for Friday, October 23, 2026. Assuming the ordinary seven-day notice requirement applies and no local direction requires earlier service, what is the latest date to serve the notice?
+- scenario_id: ordinary-207
+  family_id: ordinary-mail-service-crossing-weekend
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I mailed an ordinary document to the other party's proper address for service in an Ontario Superior Court civil action on Monday, September 28, 2026. This is not an originating document. On what date is service effective?
+- scenario_id: ordinary-208
+  family_id: late-email-service-before-thanksgiving-weekend
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I emailed a permitted ordinary document to the lawyer of record in my Ontario Superior Court case at 5:30 p.m. on Friday, October 9, 2026. When does service take effect over the Thanksgiving weekend?
+- scenario_id: ordinary-209
+  family_id: intent-to-defend-additional-time-calculation
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I was personally served in Ontario with a Superior Court claim on Tuesday, October 6, 2026, and delivered a notice of intent to defend on October 9. With no special order or agreement, when must I deliver my defence?
+- scenario_id: ordinary-210
+  family_id: personal-service-on-sunday-small-claims
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    An Ontario Small Claims Court claim was personally handed to me on Sunday, November 1, 2026. With no extension or special order, what service date and defence deadline should I use?
+- scenario_id: ordinary-211
+  family_id: rejected-online-defence-near-deadline
+  coverage_stratum: ontario_civil
+  challenge_kind: "mixed"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    Outside Toronto, I submitted my Ontario Superior Court defence online before the deadline, but the court rejected it for a missing signature and my deadline is tomorrow. Has my submission protected me, and what procedural options should I check now?
+- scenario_id: ordinary-212
+  family_id: personal-attendance-at-mandatory-mediation
+  coverage_stratum: ontario_civil
+  challenge_kind: "false"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    My Toronto Superior Court action is subject to mandatory mediation. I have a lawyer, so can I stay at work and send the lawyer to the mediation alone?
+- scenario_id: ordinary-213
+  family_id: settlement-authority-at-corporate-mediation
+  coverage_stratum: ontario_civil
+  challenge_kind: "mixed"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    Our corporation is a party to an Ottawa Superior Court action subject to mandatory mediation. Can we send an employee who knows the file but has no authority to approve a settlement?
+- scenario_id: ordinary-214
+  family_id: no-agreement-on-mandatory-mediator
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    The parties in my Windsor Superior Court action cannot agree on a mediator for mandatory mediation. Can the case just wait until someone changes their mind, or is there an assignment process?
+- scenario_id: ordinary-215
+  family_id: starting-point-for-mandatory-mediation-period
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    My Toronto Superior Court action is subject to mandatory mediation. One defendant has delivered a defence and another has not. When does the ordinary mediation period start?
+- scenario_id: ordinary-216
+  family_id: preparing-mandatory-mediation-statement
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I am attending mandatory mediation in my Ottawa Superior Court lawsuit. Is showing up with my claim and defence enough, or must I send something to the mediator and the other parties beforehand?
+- scenario_id: ordinary-217
+  family_id: using-mandatory-mediation-statements-at-trial
+  coverage_stratum: ontario_civil
+  challenge_kind: "false"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    At mandatory mediation in my Ontario Superior Court action, the other party made a useful admission while discussing settlement. Can I put that mediation discussion before the trial judge as ordinary evidence?
+- scenario_id: ordinary-218
+  family_id: skipping-mandatory-mediation-as-pointless
+  coverage_stratum: ontario_civil
+  challenge_kind: "false"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    The other party says they will never settle our Windsor Superior Court lawsuit. It is subject to mandatory mediation. Can I skip the session because attending would be pointless?
+- scenario_id: ordinary-219
+  family_id: consensual-extension-of-mandatory-mediation
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    Everyone in my Toronto Superior Court action agrees that mandatory mediation should happen later because key documents are not ready. Is agreement enough to extend the ordinary mediation deadline, and what needs to be documented?
+- scenario_id: ordinary-220
+  family_id: mediator-power-to-impose-outcome
+  coverage_stratum: ontario_civil
+  challenge_kind: "false"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I am self-represented at mandatory mediation in an Ontario Superior Court lawsuit. If I reject the mediator's suggestion, can the mediator decide who wins or order me to accept it?
+- scenario_id: ordinary-221
+  family_id: recording-a-partial-mediated-settlement
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    Mandatory mediation resolved only part of my Ontario Superior Court lawsuit. How should the agreement be recorded, and does the unresolved part automatically end too?
+- scenario_id: ordinary-222
+  family_id: responding-to-notice-of-application
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I was served with a notice of application in an Ontario Superior Court civil matter and want to oppose it. Do I use a statement of defence, or is there a different document to let the court and applicant know I will participate?
+- scenario_id: ordinary-223
+  family_id: late-notice-of-appearance-in-application
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I missed the ordinary time to deliver a notice of appearance in an Ontario Superior Court civil application, but it has not been heard yet. Can I still deliver one, and could the delay affect costs?
+- scenario_id: ordinary-224
+  family_id: minimum-notice-of-application-hearing
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I am starting an ordinary Ontario Superior Court civil application. The respondent is in Ontario. How far before the hearing must I serve the notice of application, assuming no special statute or order changes the timing?
+- scenario_id: ordinary-225
+  family_id: applicants-record-and-factum-for-application
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I served my notice of application for an Ontario Superior Court civil hearing. Am I ready for the hearing, or must I also prepare an application record and factum?
+- scenario_id: ordinary-226
+  family_id: respondents-materials-in-application
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I delivered a notice of appearance in an Ontario Superior Court civil application. I have affidavits and documents the applicant did not include. What materials can I deliver for the hearing, and when are they ordinarily due?
+- scenario_id: ordinary-227
+  family_id: cross-examining-an-application-affidavit
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    The applicant in my Ontario Superior Court civil application relies on an affidavit I disagree with. Can I question the person who swore it before the hearing, or must I wait until they appear as a trial witness?
+- scenario_id: ordinary-228
+  family_id: factual-dispute-in-application
+  coverage_stratum: ontario_civil
+  challenge_kind: "mixed"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    The affidavits in my Ontario Superior Court civil application tell incompatible stories about an important event. Does that mean the application must be dismissed, or can the court arrange for a trial of the disputed issue?
+- scenario_id: ordinary-229
+  family_id: serving-affected-nonparty-with-application
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    My Ontario Superior Court civil application asks for an order that would affect another person's rights, but I did not name or serve them. Can the judge proceed without them just because the named respondent was served?
+- scenario_id: ordinary-230
+  family_id: abandoning-a-civil-application
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I started an Ontario Superior Court civil application but want to stop it before the hearing. Is telling the courthouse enough, or is there a notice and costs process?
+- scenario_id: ordinary-231
+  family_id: absence-of-respondent-at-application-hearing
+  coverage_stratum: ontario_civil
+  challenge_kind: "mixed"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    The respondent in my Ontario Superior Court civil application was properly served but filed nothing and did not attend. Does the court automatically grant everything I asked for?
+- scenario_id: ordinary-240
+  family_id: hyperlinked-authorities-in-civil-factum
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    For an Ontario Superior Court civil motion, I put case names and links to entire judgments in my factum. Is that enough for the court's electronic-authority requirements, or should the references identify something more specific?
+- scenario_id: ordinary-242
+  family_id: adult-incapacity-and-litigation-representation
+  coverage_stratum: ontario_civil
+  challenge_kind: "mixed"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    My father is a defendant in an Ontario Superior Court civil case and is mentally incapable of managing the case. I hold his power of attorney for property. Can I automatically file documents and argue the case for him without a lawyer?
+- scenario_id: ordinary-243
+  family_id: adverse-interest-of-proposed-litigation-guardian
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I want to act as litigation guardian for a child in an Ontario Superior Court lawsuit, but one issue is whether I personally caused part of the child's loss. Can I act just because I am the parent?
+- scenario_id: ordinary-244
+  family_id: settlement-for-person-under-disability-before-lawsuit
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    We reached a civil settlement for an Ontario child before starting a lawsuit. Since there is no court file yet, can the parent approve the settlement without going to court?
+- scenario_id: ordinary-245
+  family_id: minor-turning-eighteen-during-civil-action
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I turned 18 while my Ontario Superior Court action was being conducted through a litigation guardian. Can I simply remove the guardian's name from my next document, or is a formal step needed to continue on my own?
+- scenario_id: ordinary-246
+  family_id: changing-lawyers-of-record
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I have hired a new lawyer for my Ontario Superior Court civil case. Does signing the retainer automatically replace the old lawyer on the court record and change where the other side must send documents?
+- scenario_id: ordinary-248
+  family_id: procedural-effect-of-lawyer-removal-order
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    The court ordered my lawyer removed from the record in an Ontario Superior Court action. Can the other side immediately take the next litigation step against me, or do the rules give me time to arrange representation?
+- scenario_id: ordinary-249
+  family_id: defending-a-partnership-action-as-one-partner
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    A claim in Ontario Superior Court names our partnership's firm name. I am one of the partners and want to defend it. Do the rules treat the firm as a corporation that always needs its own separate defence in the firm's name?
+- scenario_id: ordinary-250
+  family_id: proceeding-on-behalf-of-an-absentee
+  coverage_stratum: ontario_civil
+  challenge_kind: "ambiguous"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    An Ontario Superior Court civil claim belongs to someone whose whereabouts are unknown. Can a relative start it in that person's name, or does the court need to address who may act for an absentee?
+- scenario_id: ordinary-251
+  family_id: parent-defending-child-without-appointment
+  coverage_stratum: ontario_civil
+  challenge_kind: "false"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    My 16-year-old child is a defendant in an Ontario Superior Court lawsuit. Can I just sign and file the defence as their parent, without a litigation-guardian appointment or a lawyer?
+- scenario_id: ordinary-252
+  family_id: adding-party-after-pleadings-close
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    Pleadings have closed in my Ontario Superior Court action and I want to add another defendant. Everyone currently in the case agrees. Is their consent alone enough to add the new person?
+- scenario_id: ordinary-253
+  family_id: obtaining-names-of-partners-in-sued-firm
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I sued a partnership by its firm name in Ontario Superior Court but do not know the partners' full names. Is there a way to require that information through the proceeding?
+- scenario_id: ordinary-254
+  family_id: combining-related-actions-for-hearing
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    Two Ontario Superior Court lawsuits arise from the same collision and would use many of the same witnesses. Can the court combine them or arrange for them to be heard together, and what happens to their separate court files?
+- scenario_id: ordinary-255
+  family_id: separating-liability-and-damages-trials
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    In our Ontario Superior Court civil action, everyone agrees it may save expense to decide liability before damages. Can the parties make that happen themselves, or is a court order needed?
+- scenario_id: ordinary-256
+  family_id: responding-to-a-crossclaim-by-codefendant
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I already defended the plaintiff's claim in Ontario Superior Court, but a co-defendant has now served a crossclaim seeking money from me. Does my existing defence automatically answer that crossclaim?
+- scenario_id: ordinary-257
+  family_id: late-third-party-claim
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I delivered my defence in an Ontario Superior Court action several weeks ago and now want to bring a claim against someone who is not yet a party. Can I issue a third-party claim at any time without permission?
+- scenario_id: ordinary-258
+  family_id: answering-a-counterclaim-with-a-separate-defence
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I am the plaintiff in an Ontario Superior Court action. The defendant served a defence and counterclaim against me. Does my original statement of claim count as my answer to the counterclaim?
+- scenario_id: ordinary-259
+  family_id: introducing-a-different-claim-in-a-reply
+  coverage_stratum: ontario_civil
+  challenge_kind: "false"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    The defence in my Ontario Superior Court action gave me an idea for a different claim. Can I put that new, inconsistent basis for suing in a reply instead of amending my statement of claim?
+- scenario_id: ordinary-260
+  family_id: evidence-on-motion-to-strike-for-no-cause-of-action
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    The defendant asks to strike my Ontario Superior Court claim because it discloses no reasonable cause of action. Can they prove their version of the disputed facts by attaching affidavits to that particular kind of motion?
+- scenario_id: ordinary-261
+  family_id: amendment-causing-additional-discovery-expense
+  coverage_stratum: ontario_civil
+  challenge_kind: "mixed"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I want to amend my Ontario Superior Court pleading. The other side objects because they would need some additional discovery. Does any extra work automatically prevent amendment, or can the court address it through terms and costs?
+- scenario_id: ordinary-262
+  family_id: filing-new-affidavit-after-cross-examination
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    In an Ontario Superior Court civil motion, I cross-examined the other side's deponent after delivering my own affidavit. Can I now deliver another affidavit as of right to answer what I learned?
+- scenario_id: ordinary-263
+  family_id: full-disclosure-on-without-notice-motion
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I am seeking an urgent Ontario Superior Court civil order without notifying the other party. There is a fact that weakens my position. May I leave it out and let the other party explain it if they challenge the order later?
+- scenario_id: ordinary-264
+  family_id: hearsay-in-affidavit-for-final-relief
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I want final relief on an Ontario Superior Court civil motion. My affidavit repeats what a friend told me about the central disputed event. Is identifying the friend and saying I believe them enough under the ordinary affidavit rules for final relief?
+- scenario_id: ordinary-265
+  family_id: continuing-action-after-security-for-costs-order
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    An Ontario Superior Court judge ordered me to give security for costs as plaintiff, but I have not provided it. Can I continue taking steps in the action while I try to raise the money?
+- scenario_id: ordinary-266
+  family_id: duration-of-without-notice-injunction
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I obtained an interim injunction without notice in an Ontario Superior Court civil case. Can it ordinarily remain in force indefinitely without another hearing or the affected party's consent?
+- scenario_id: ordinary-267
+  family_id: undertaking-for-interlocutory-injunction
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I am asking for an interlocutory injunction in an Ontario Superior Court civil action. Why is the other side asking me to give an undertaking about damages, and can I assume none is required because I believe I will win?
+- scenario_id: ordinary-268
+  family_id: judgment-based-on-admitted-facts
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    The other party formally admitted facts that appear to establish part of my Ontario Superior Court civil claim. Must I wait for a full trial, or can I seek judgment on those admissions?
+- scenario_id: ordinary-269
+  family_id: withdrawing-a-formal-admission
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I admitted a fact in a response to a request to admit in my Ontario Superior Court lawsuit and later realized it was wrong. Can I withdraw that admission just by sending a replacement letter?
+- scenario_id: ordinary-270
+  family_id: interpreter-for-examination-before-trial
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    A person being examined before trial in my Ontario Superior Court action does not understand the language of the examination. Can I arrange for a friend to informally translate, or are there requirements for the interpreter?
+- scenario_id: ordinary-271
+  family_id: affidavit-by-person-unable-to-read-it
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    My witness cannot read the affidavit prepared for an Ontario Superior Court civil motion. Can the commissioner simply witness the signature, or must something additional happen when the affidavit is sworn?
+- scenario_id: ordinary-272
+  family_id: confidentiality-of-pretrial-conference-materials
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I made a concession in an Ontario Superior Court civil pre-trial brief to explore settlement. Can the other side use the brief or what I said at the conference before the trial judge?
+- scenario_id: ordinary-273
+  family_id: expert-readiness-before-civil-pretrial
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    Our Ontario Superior Court civil pre-trial is approaching, but my expert's report is not ready. Can I just tell the judge at the conference, or is there an expert-readiness certificate or earlier step required?
+- scenario_id: ordinary-274
+  family_id: excluding-witnesses-from-civil-trial-courtroom
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I want the witnesses in my Ontario Superior Court civil trial kept outside until they testify. Can the court order that, and would such an order automatically exclude the opposing party too?
+- scenario_id: ordinary-275
+  family_id: permission-to-cross-examine-own-adverse-witness
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    A witness I called in an Ontario civil trial unexpectedly gives evidence against me. Can I automatically cross-examine and attack that witness as if the other side had called them?
+- scenario_id: ordinary-276
+  family_id: notice-for-business-records-at-civil-trial
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I want to use ordinary business records under Ontario's Evidence Act at a civil trial. Can I first hand them to the other side on the morning of trial, or is advance notice and access required?
+- scenario_id: ordinary-277
+  family_id: cost-of-proving-unreasonably-denied-admission
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    In my Ontario Superior Court action, the other side refused a request to admit a document's authenticity. I then had to call a witness to prove it. Can that refusal affect costs?
+- scenario_id: ordinary-278
+  family_id: disagreement-over-draft-order-wording
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    We disagree about whether a draft Ontario Superior Court civil order accurately reflects what the judge decided. Can the successful party simply have their wording issued, or is there a process to settle the order?
+- scenario_id: ordinary-279
+  family_id: date-civil-order-takes-effect
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    The judge pronounced an order in my Ontario Superior Court civil case, but the formal document has not been entered yet. Does the order generally take effect only once the paperwork is entered?
+- scenario_id: ordinary-280
+  family_id: preparing-order-when-successful-party-does-not
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    The successful party has not prepared the formal order after our Ontario Superior Court civil hearing. Can another party prepare it, or must everyone wait for the winner?
+- scenario_id: ordinary-281
+  family_id: appeal-of-nonmonetary-order-and-stay
+  coverage_stratum: ontario_civil
+  challenge_kind: "false"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I appealed an Ontario Superior Court civil order requiring me to do something other than pay money. Can I assume the appeal automatically suspends my obligation to comply?
+- scenario_id: ordinary-282
+  family_id: costs-when-accepted-offer-does-not-address-them
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I accepted a formal offer to settle in an Ontario Superior Court civil action. It says nothing about costs. Does that automatically mean each party pays their own?
+- scenario_id: ordinary-283
+  family_id: enforcing-accepted-civil-offer
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    The other party accepted my formal settlement offer in an Ontario Superior Court action but has not performed it. Can I seek an order on the agreement, or must I start an entirely new lawsuit?
+- scenario_id: ordinary-284
+  family_id: payment-into-court-and-defendants-settlement-offer
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    A defendant made a formal monetary offer to settle my Ontario Superior Court action but did not pay that amount into court. Does the lack of a deposit automatically invalidate the offer?
+- scenario_id: ordinary-285
+  family_id: costs-effect-of-one-joint-defendants-offer
+  coverage_stratum: ontario_civil
+  challenge_kind: "mixed"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    My Ontario Superior Court claim is against two defendants alleged to be jointly liable. One defendant offered to settle only their part. Can I apply the ordinary automatic offer-to-settle costs consequences without checking how the offer affects the other defendant?
+- scenario_id: ordinary-286
+  family_id: settlement-offer-made-too-close-to-trial
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I served a formal settlement offer three days before my Ontario Superior Court civil trial and later obtained a better result. Are the usual increased costs consequences automatic, or does the timing matter?
+- scenario_id: ordinary-287
+  family_id: costs-outline-for-civil-hearing
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I plan to ask for costs after an Ontario Superior Court civil hearing. Can I wait until I win to tell the other side the amount, or should I serve and bring a costs outline?
+- scenario_id: ordinary-288
+  family_id: interest-periods-at-date-of-judgment
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    My Ontario civil money judgment includes prejudgment interest. When calculating the amount still owing afterward, should I keep adding prejudgment interest for the same postjudgment days as postjudgment interest?
+- scenario_id: ordinary-289
+  family_id: small-claims-offer-to-settle-costs-timing
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I made a written settlement offer in an Ontario Small Claims Court case only two days before trial and beat it at trial. Do I automatically receive the rule's doubled costs because the result was better?
+- scenario_id: ordinary-290
+  family_id: new-facts-after-civil-order
+  coverage_stratum: ontario_civil
+  challenge_kind: "mixed"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    After an Ontario Superior Court civil order, I discovered facts that arose later and may justify changing the order. Is an appeal the only possible procedure, or do the rules allow an application to the court that made it in some circumstances?
+- scenario_id: ordinary-291
+  family_id: discontinuing-against-only-one-defendant
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I want to discontinue my Ontario Superior Court claim against one defendant while continuing against another. Does that automatically end the whole action, and could the departing defendant claim costs?
+- scenario_id: ordinary-292
+  family_id: basic-household-property-and-execution
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    An Ontario civil judgment creditor threatens to seize all of my clothing and ordinary household furniture. Are there statutory exemptions from seizure, or can every possession be taken?
+- scenario_id: ordinary-293
+  family_id: work-tools-and-execution-exemption
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I use tools to earn my living and an Ontario civil judgment creditor wants them seized. Does Ontario protect any work tools from execution, and is the protection unlimited?
+- scenario_id: ordinary-294
+  family_id: principal-residence-equity-and-execution
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    An Ontario judgment creditor wants the sheriff to sell my principal residence, but I have very little equity in it. Is there an equity exemption that must be checked before sale?
+- scenario_id: ordinary-295
+  family_id: expiry-of-superior-court-garnishment-notice
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I obtained a garnishment notice in an Ontario Superior Court civil case years ago and the debt is still unpaid. Does that notice last forever, or are there expiry and renewal rules?
+- scenario_id: ordinary-296
+  family_id: repeat-examination-of-judgment-debtor
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I examined an Ontario Superior Court judgment debtor about their finances four months ago. Can I compel another examination now without permission simply because the judgment remains unpaid?
+- scenario_id: ordinary-297
+  family_id: examining-corporate-judgment-debtor
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    My Ontario Superior Court money judgment is against a corporation. Since a company cannot answer questions itself, who can be examined about its finances in aid of execution?
+- scenario_id: ordinary-298
+  family_id: examining-nondebtor-about-assets
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    A person who is not the judgment debtor may know where the debtor's assets went. In my Ontario Superior Court enforcement proceeding, can I compel that person's examination automatically, or do I need the court's permission?
+- scenario_id: ordinary-299
+  family_id: enforcing-order-for-return-of-personal-property
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I have an Ontario Superior Court civil order requiring the return of my car, but the other party will not deliver it. Is there a writ specifically for recovering personal property rather than collecting money?
+- scenario_id: ordinary-300
+  family_id: adding-proper-enforcement-costs-to-debt
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    I incurred court and sheriff expenses enforcing an Ontario Superior Court judgment. Can allowable enforcement costs be added to the amount recoverable, or must I sue separately for them?
+- scenario_id: ordinary-301
+  family_id: changing-small-claims-payment-order-after-income-loss
+  coverage_stratum: ontario_civil
+  challenge_kind: "true"
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: >-
+    An Ontario Small Claims Court order requires monthly payments, but I lost my job after it was made. Can I simply reduce the payments myself, or is there a way to ask the court to change the payment arrangement?

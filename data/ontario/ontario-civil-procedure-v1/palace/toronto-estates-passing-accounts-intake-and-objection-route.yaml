@@ -1,0 +1,75 @@
+issue_id: issue.toronto-estates-passing-accounts-intake-and-objection-route
+name: Toronto Estates passing-accounts intake and objection route
+scope: >-
+  Toronto filing, file-number, scheduling, service, response, unopposed-writing,
+  increased-cost, and contested-directions routes for passing accounts.
+stages:
+  - commencing and scheduling a passing-of-accounts application
+  - routing an unopposed or contested application
+postures:
+  - an estate-litigation file for the same estate may already exist
+  - an objection or increased-cost dispute is live or absent
+  - the parties agree or disagree on directions
+factual_forks:
+  - Existing-file use is limited and a probate or certificate number is never used.
+  - No live objection or costs dispute leads to vacation of the date and a written route.
+  - >-
+    An increased-cost request is served on every affected party, meaning each
+    person with a contingent or vested interest, even without an objection;
+    the chambers judge fixes the amount or may schedule a costs hearing.
+  - A live dispute branches by agreement on directions and may require a motion or conference.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.toronto-estates-contested-directions
+  - relation: affects
+    target_kind: issue
+    target_id: issue.passing-accounts-filing-service-and-representation
+  - relation: affects
+    target_kind: issue
+    target_id: issue.passing-accounts-responses-and-participation
+  - relation: affects
+    target_kind: issue
+    target_id: issue.passing-accounts-without-hearing-and-costs
+  - relation: affects
+    target_kind: issue
+    target_id: issue.contested-passing-accounts-hearing-and-trial
+  - relation: affects
+    target_kind: issue
+    target_id: issue.contentious-estate-directions
+  - relation: affects
+    target_kind: issue
+    target_id: issue.costs-discretion-and-factors
+  - relation: affects
+    target_kind: issue
+    target_id: issue.computation-and-extension-of-time
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-estates-15-to-23-passing-accounts-routing
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-74.18
+completeness_items:
+  - Filing channels, date placeholder, and every file-number branch.
+  - Post-issuance scheduling, service, hearing-date notice, and response filing.
+  - Every unopposed, increased-cost, and written-hearing branch.
+  - Agreed and contested directions, replacement date, motion, and conference routes.
+limits:
+  - >-
+    This room does not determine file identity, service, objection or costs
+    status, affected interests, agreement, or appropriate directions.
+  - >-
+    It does not file, issue, schedule, serve, vacate, assess costs, prepare an
+    order, or conduct a hearing, and it does not link an official form.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-toronto-region/#B_Passing_of_Accounts_Applications

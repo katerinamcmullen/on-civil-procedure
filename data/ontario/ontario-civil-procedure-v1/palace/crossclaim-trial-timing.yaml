@@ -1,0 +1,47 @@
+issue_id: issue.crossclaim-trial-timing
+name: Crossclaim trial timing
+scope: >-
+  The ordinary timing of a crossclaim trial at or immediately after the
+  main-action trial, subject to a contrary court order, under Rule 28.09.
+aliases:
+  - Rule 28 trial of crossclaim
+  - crossclaim tried at main-action trial
+  - crossclaim tried immediately after main action
+  - contrary court trial order
+stages:
+  - assigning the crossclaim trial sequence
+postures:
+  - a crossclaim and the main action are approaching trial
+  - a different trial sequence may be requested
+entry_cues:
+  - at main-action trial
+  - immediately after main-action trial
+  - unless court orders otherwise
+governing_tests:
+  - Is the crossclaim to be tried at or immediately after the main-action trial?
+  - Has the court ordered a different trial arrangement?
+factual_forks:
+  - The ordinary route is at or immediately after the main-action trial.
+  - A court order may establish another route.
+edges:
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.crossclaim-plaintiff-prejudice-or-delay-protection
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-28.09
+completeness_items:
+  - Crossclaim, main-action trial, at-trial and immediately-after alternatives.
+  - Contrary court order.
+limits:
+  - >-
+    This room does not determine trial readiness, scheduling, whether another
+    arrangement is justified, or what a contrary order should require.
+  - >-
+    It does not schedule or conduct a trial, make an order, decide a claim, or
+    update a proceeding.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK265

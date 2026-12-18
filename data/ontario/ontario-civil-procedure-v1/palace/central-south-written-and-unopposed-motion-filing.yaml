@@ -1,0 +1,53 @@
+issue_id: issue.central-south-written-and-unopposed-motion-filing
+name: Central South written and unopposed motion filing
+scope: >-
+  Court-office filing, separate editable draft order, chambers review, and
+  prohibited direct-delivery routes for Central South consent, without-notice,
+  unopposed, and written motions.
+stages:
+  - filing a Central South motion for chambers review
+postures:
+  - a motion is consent, without notice, unopposed, or in writing
+factual_forks:
+  - The draft order is provided separately from the motion record in Word format.
+  - Filing occurs through the court office with the applicable fee.
+  - Trial Coordinator or direct judicial delivery is not a filing route.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: affects
+    target_kind: issue
+    target_id: issue.written-motion-routes-and-response
+  - relation: affects
+    target_kind: issue
+    target_id: issue.draft-order-preparation-and-content
+  - relation: affects
+    target_kind: issue
+    target_id: issue.central-south-motion-document-navigation
+  - relation: affects
+    target_kind: issue
+    target_id: issue.provincial-civil-practice-direction-filing-boundary
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-south-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-south-pd-144
+completeness_items:
+  - Every listed motion posture.
+  - Separate editable draft order, motion record, court office, and fee.
+  - Ordinary chambers review and both prohibited direct-delivery routes.
+limits:
+  - >-
+    This room does not classify a motion, calculate a fee, assess a draft order,
+    or determine whether notice is required.
+  - >-
+    It does not prepare, file, transmit, place, review, or decide a motion or
+    draft order.
+coverage: reviewed
+as_of_date: 2025-12-02
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-for-the-central-south-region/#E_Consent_Without_Notice_Unopposed_Motions_and_Motions_in_Writing

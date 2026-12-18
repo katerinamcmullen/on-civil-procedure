@@ -1,0 +1,59 @@
+issue_id: issue.defence-period-after-service-outside-ontario
+name: Defence period after service outside Ontario
+scope: >-
+  The 40-day defence period after service elsewhere in Canada or in the United
+  States, the 60-day period after service elsewhere, and Rule 18.01's three
+  stated exceptions.
+aliases:
+  - defence due forty days service Canada United States
+  - defence due sixty days service elsewhere world
+  - statement claim served outside Ontario defence period
+  - Rule 18.01 notice intent late defence counterclaim exception
+stages:
+  - determining the defence period after service outside Ontario
+postures:
+  - the defendant was served elsewhere in Canada or in the United States
+  - the defendant was served outside Canada and the United States
+  - another stated defence route may displace the location period
+entry_cues:
+  - 40 days after service
+  - 60 days after service
+  - service location outside Ontario
+  - notice of intent, late defence, or counterclaim exception
+governing_tests:
+  - Where was the defendant served with the statement of claim?
+  - Does the 40-day Canada-or-United-States branch apply?
+  - Does the 60-day everywhere-else branch apply?
+  - Does one of the three cross-referenced defence routes displace the period?
+factual_forks:
+  - Service elsewhere in Canada or in the United States supplies a 40-day period.
+  - Service anywhere else supplies a 60-day period.
+  - Three stated procedural routes qualify all Rule 18.01 periods.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.statement-of-defence-after-service
+  - relation: affects
+    target_kind: issue
+    target_id: issue.service-outside-ontario-originating-process-scope
+  - relation: affects
+    target_kind: issue
+    target_id: issue.computation-and-extension-of-time
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-18.01
+completeness_items:
+  - Every location, service, 40-day, and 60-day branch under clauses 18.01 (b) and (c).
+  - Every cross-referenced exception in the Rule 18.01 opening words.
+limits:
+  - >-
+    This room does not determine effective service, classify a location,
+    calculate a calendar date, apply a cross-referenced Rule, or extend time.
+  - >-
+    It does not complete, serve, deliver, or file a form, calculate a deadline,
+    invoke an exception, or note default.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK158

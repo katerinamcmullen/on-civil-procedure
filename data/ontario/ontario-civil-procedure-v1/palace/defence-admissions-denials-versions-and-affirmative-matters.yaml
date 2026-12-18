@@ -1,0 +1,65 @@
+issue_id: issue.defence-admissions-denials-versions-and-affirmative-matters
+name: Defence admissions, denials, versions, and affirmative matters
+scope: >-
+  Admissions and deemed admissions, different factual versions, affirmative
+  defences, the effect of denying an agreement, and the damages exception under
+  Rule 25.07.
+aliases:
+  - Rule 25 defence admissions and denials
+  - allegation not denied deemed admitted
+  - defence says no knowledge
+  - plead own different version of facts
+  - affirmative defence surprise or new issue
+  - agreement denial meaning and damages exception
+stages:
+  - responding to allegations in a defence
+postures:
+  - a party admits, denies, or lacks knowledge of an alleged fact
+  - the defending party relies on a different factual version
+  - a defence relies on a matter absent from the opposite pleading
+  - an agreement or amount of damages is disputed
+entry_cues:
+  - undisputed allegation admitted
+  - allegation not denied
+  - no knowledge of fact
+  - different version needs own facts
+  - affirmative defence or surprise matter
+  - denial of agreement legality or sufficiency
+  - damages amount deemed in issue
+governing_tests:
+  - Which factual allegations are disputed, admitted, denied, or outside the party's knowledge?
+  - Does the defence propose a different factual version rather than merely deny the pleaded one?
+  - Could an unpleaded defence matter surprise the opposite party or raise a new issue?
+  - Is the denial directed to making the agreement or to its legality or legal sufficiency?
+  - Has the amount of damages been specifically admitted?
+factual_forks:
+  - Undisputed facts are admitted; silence ordinarily creates deemed admission.
+  - Pleaded lack of knowledge prevents the ordinary deemed-admission result.
+  - A different factual version requires the defending party's own version.
+  - Surprise or new-issue matters must be specifically pleaded in the defence.
+  - >-
+    Agreement denial reaches making or implied facts, not legality or legal
+    sufficiency; damages amounts follow a separate deemed-in-issue rule.
+edges:
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.reply-necessity-admissions-and-deemed-denial
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-25.07
+completeness_items:
+  - Every admission, denial, deemed admission, no-knowledge, and damages branch.
+  - Different version, own account, relied-on matter, surprise, and new issue.
+  - Agreement, making, implied facts, legality, and legal sufficiency.
+limits:
+  - >-
+    This room does not determine whether a fact is disputed, admitted, or known,
+    whether a matter surprises, whether an agreement exists, or damages amount.
+  - >-
+    It does not draft or deliver a defence, make an admission, prove a factual
+    version, interpret an agreement, value damages, or decide a claim.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK233

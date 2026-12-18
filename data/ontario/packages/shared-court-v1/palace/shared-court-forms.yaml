@@ -1,0 +1,27 @@
+issue_id: issue.ontario-shared-court-forms
+name: Shared Ontario court forms
+scope: >-
+  Current official forms and related documents used across Ontario court
+  proceedings for juries, transcript certification, bilingual proceedings,
+  Superior Court participation, and access to exhibits.
+aliases:
+- Ontario court-wide forms
+- jury transcript bilingual and exhibit-access forms
+stages:
+- form identification and source retrieval
+postures:
+- a court-wide official form or its contents must be located
+entry_cues:
+- form number or title
+- jury eligibility or summons
+- transcript certificate or bilingual proceeding requisition
+- Superior Court participation or exhibit-access request
+completeness_items:
+- Every selected row or linked form in the five official shared-court sources.
+limits:
+- This room retrieves official forms; it does not select, complete, serve, or file them.
+coverage: reviewed
+as_of_date: 2026-09-01
+verified_on: 2026-09-01
+verification_status: verified
+official_source: https://ontariocourtforms.on.ca/en/

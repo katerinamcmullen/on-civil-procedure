@@ -1,0 +1,65 @@
+issue_id: issue.southwest-pretrial-brief-and-readiness
+name: Southwest pre-trial brief and readiness
+scope: >-
+  The ordinary 20-page brief limit, separate medical material, electronically
+  supplied omitted information, Rule 50 content, witness-duration schedule, and
+  disclosure of outstanding readiness work.
+stages:
+  - preparing for a Southwest civil pre-trial conference
+postures:
+  - a pre-trial brief and supporting material are being assembled
+  - medical records or reports are likely to be used
+  - conference information was omitted from the filed material
+  - witness, expert, or other readiness work remains outstanding
+factual_forks:
+  - A civil pre-trial brief must not exceed 20 pages except in the rarest cases.
+  - Medical records and reports stay outside the brief; counsel anticipating reference may upload them separately.
+  - Needed omitted information is supplied electronically during the conference.
+  - The brief includes the information required by Rule 50.
+  - Each likely witness and evidence duration appears in an extractable schedule.
+  - Outstanding readiness steps and completion estimates are exposed.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: affects
+    target_kind: issue
+    target_id: issue.action-pretrial-conference-scheduling
+  - relation: affects
+    target_kind: issue
+    target_id: issue.pretrial-readiness-certificate-and-brief
+  - relation: affects
+    target_kind: issue
+    target_id: issue.pretrial-report-certification-and-lawyer-undertaking
+  - relation: affects
+    target_kind: issue
+    target_id: issue.pretrial-documents-and-costs
+  - relation: affects
+    target_kind: issue
+    target_id: issue.expert-reports-and-testimony
+  - relation: affects
+    target_kind: issue
+    target_id: issue.case-center-scope-uploads-and-deadlines
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-southwest-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-southwest-pd-27-to-29-civil-part-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-southwest-pd-41-pretrial-material-and-readiness
+completeness_items:
+  - Brief limit and separate medical-material route.
+  - Electronically supplied omitted conference information.
+  - Rule 50 content and extractable witness schedule.
+  - Outstanding expert and other readiness steps with completion estimates.
+limits:
+  - This room does not determine relevance, likely use, sufficiency, readiness, or duration.
+  - It does not prepare, file, upload, transmit, certify, schedule, or conduct a pre-trial.
+coverage: reviewed
+as_of_date: 2026-05-01
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-for-the-southwest-region-2/#D_Pre-Trials

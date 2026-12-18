@@ -1,0 +1,67 @@
+issue_id: issue.application-notice-service-directions-and-timing
+name: Application-notice service, directions, and timing
+scope: >-
+  The Rule 38.06 requirements for serving application parties, directions when
+  another recipient is uncertain, omitted-service responses, Ontario and
+  outside-Ontario notice periods, and filing proof of service.
+aliases:
+  - Rule 38.06 service notice of application
+  - serve all parties directions for uncertain recipient
+  - application ten days or outside Ontario twenty days
+  - proof of application service seven days before hearing
+  - omitted application notice dismiss adjourn or judgment service
+stages:
+  - serving and proving service of an application notice
+postures:
+  - all application parties must receive the notice
+  - it is uncertain whether another person should receive service
+  - someone who ought to have received service was omitted
+  - service occurs in or outside Ontario
+entry_cues:
+  - without-notice motion to judge for service directions
+  - dismiss adjourn or direct judgment service
+  - ten-day and twenty-day notice periods
+  - proof filed seven days before hearing
+governing_tests:
+  - Was every party served and is service on anyone else uncertain?
+  - Should omitted service produce dismissal, adjournment, or directed judgment service?
+  - Was the notice served in Ontario or outside Ontario?
+  - Was proof filed on time in the hearing court office?
+factual_forks:
+  - Uncertainty about another recipient permits a without-notice directions motion.
+  - Omitted service has three stated judicial responses.
+  - Outside-Ontario service has a longer minimum notice period.
+  - Proof has its own seven-day filing requirement.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.motions-and-applications
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.application-appearance-and-participation
+  - relation: affects
+    target_kind: issue
+    target_id: issue.service
+  - relation: affects
+    target_kind: issue
+    target_id: issue.computation-and-extension-of-time
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-38.06
+completeness_items:
+  - All-party service and uncertain-recipient directions route in subrule 38.06 (1).
+  - All three omitted-service responses in subrule 38.06 (2).
+  - Ontario and outside-Ontario minimum notice periods in subrule 38.06 (3).
+  - Proof, office, and seven-day filing requirements in subrule 38.06 (4).
+limits:
+  - >-
+    This room does not identify recipients, determine service validity or
+    location, calculate time, assess proof, or select an omitted-service response.
+  - >-
+    It does not serve or file material, seek directions, dismiss or adjourn an
+    application, direct judgment service, or apply current court filing rules.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK390

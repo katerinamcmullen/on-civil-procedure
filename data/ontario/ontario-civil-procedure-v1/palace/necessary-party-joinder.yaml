@@ -1,0 +1,63 @@
+issue_id: issue.necessary-party-joinder
+name: Necessary party joinder
+scope: >-
+  Necessary and jointly entitled parties, assignor joinder, court-added parties,
+  nonconsenting required claimants, and relief from joinder under Rule 5.03.
+aliases:
+  - necessary party effective complete adjudication
+  - jointly entitled claimant must join
+  - assignee debt chose in action join assignor
+  - required plaintiff refuses consent made defendant
+stages:
+  - identifying and adding required parties
+postures:
+  - a person's presence is necessary for effective and complete adjudication
+  - another person is jointly entitled to claimed relief
+  - an assignee sues on a debt or other chose in action
+  - a required claimant does not consent to join
+  - the court considers relieving against required joinder
+entry_cues:
+  - necessary presence for complete adjudication
+  - jointly entitled person
+  - absolute assignment written notice to liable person
+  - court adds omitted party
+  - nonconsenting person joined as opposite party
+governing_tests:
+  - Whose presence is necessary for effective and complete adjudication?
+  - Is anyone jointly entitled to the relief claimed?
+  - Must an assignor join, or are both assignment exceptions established?
+  - Should the court add a person who ought to have joined or is necessary?
+  - Did a required claimant consent, or must that person be an opposite party?
+  - Should the court relieve against the joinder requirement?
+factual_forks:
+  - Necessary presence and joint entitlement independently require joinder.
+  - An assignor is omitted only for an absolute non-charge assignment with written notice.
+  - A required person who will not consent as claimant is joined on the opposite side.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.parties-and-joinder
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.party-lineup-correction-and-consent
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-5.03
+completeness_items:
+  - Necessary and jointly entitled party requirements under subrules 5.03 (1) and (2).
+  - Assignor joinder and both exception conditions under subrule 5.03 (3).
+  - >-
+    Court addition and treatment of a nonconsenting required claimant under
+    subrules 5.03 (4) and (5).
+  - Court relief from the joinder requirement under subrule 5.03 (6).
+limits:
+  - >-
+    This room does not determine necessity, joint entitlement, assignment effect,
+    notice sufficiency, consent, party alignment, or whether relief should issue.
+  - >-
+    It does not add a party, give notice, file consent, assign a claim, or seek an order.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK59

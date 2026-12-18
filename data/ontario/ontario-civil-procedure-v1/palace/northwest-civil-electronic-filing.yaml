@@ -1,0 +1,48 @@
+issue_id: issue.northwest-civil-electronic-filing
+name: Northwest civil electronic filing
+scope: >-
+  Mandatory electronic filing, provincial naming and fee requirements,
+  document-standards acceptance, and the in-person feasibility exception.
+stages:
+  - filing a Northwest civil document
+postures:
+  - an ordinary electronic filing is being prepared
+  - a party cannot feasibly file electronically
+  - a document may not meet timing, format, or length standards
+factual_forks:
+  - Electronic filing is the expected civil route.
+  - Provincial naming, fee, timing, and document standards apply strictly.
+  - A noncompliant document is neither accepted nor uploaded.
+  - In-person filing requires an explanation of electronic infeasibility.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.northwest-case-center-document-navigation
+  - relation: affects
+    target_kind: issue
+    target_id: issue.civil-claims-online-portal
+  - relation: affects
+    target_kind: issue
+    target_id: issue.civil-submissions-online-portal
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-northwest-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-northwest-pd-7-to-8-civil-filing
+completeness_items:
+  - Ordinary electronic route and provincial filing requirements.
+  - Noncompliance acceptance and upload consequence.
+  - In-person infeasibility exception and explanation.
+limits:
+  - This room does not determine compliance, fees, feasibility, or filing channel eligibility.
+  - It does not name, file, pay for, accept, reject, or upload a document.
+coverage: reviewed
+as_of_date: 2025-09-29
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-for-the-northwest-region/#B_Filing_Court_Documents

@@ -1,0 +1,62 @@
+issue_id: issue.interim-personal-property-security-conditions-and-release
+name: Interim personal-property security conditions and release
+scope: >-
+  Rules 44.04 and 44.06 governing the return, damages, costs, duration, surety
+  approval, and written-consent or court-order release of interim recovery security.
+aliases:
+  - Rule 44.04 interim recovery security condition
+  - return property damages and costs security
+  - interim recovery bond remains until release
+  - Rule 44.06 release security consent or court order
+stages:
+  - furnishing and releasing interim recovery security
+postures:
+  - either party is ordered to give security
+  - security is provided by bond
+  - a person other than a licensed surety insurer proposes to give the bond
+  - the parties consent to release or a court order is sought
+entry_cues:
+  - return property without delay when ordered
+  - pay damages and costs caused by interim order
+  - bond remains until security release
+  - court approves non-insurer bond giver
+  - written consent filed or court orders release
+governing_tests:
+  - Does the security condition require prompt return plus damages and costs?
+  - If security is by bond, does it remain in force until release?
+  - Does the proposed bond giver require court approval?
+  - Was written party consent filed or did the court order release?
+factual_forks:
+  - Security protects return of property and loss caused by the interim order.
+  - Bond duration ends only through Rule 44.06 release.
+  - A non-licensed surety provider needs advance court approval.
+  - Release may follow filed written consent or a court order.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.interim-personal-property-motion-evidence-and-order
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-44.04
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-44.06
+completeness_items:
+  - >-
+    Property return, no-delay, opposite-party, damages, costs, causation, and
+    interim-order security conditions in subrule 44.04 (1).
+  - Bond duration through Rule 44.06 release in subrule 44.04 (2).
+  - The licensed-insurer exception and other-provider court approval in subrule 44.04 (3).
+  - Filed written party consent and court-order release routes in Rule 44.06.
+limits:
+  - >-
+    This room does not determine security sufficiency, return entitlement,
+    damages, costs, provider approval, consent validity, or release entitlement.
+  - >-
+    It does not draft or furnish a bond, identify a surety, return property,
+    assess loss, release security, make an order, or link forms.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK429

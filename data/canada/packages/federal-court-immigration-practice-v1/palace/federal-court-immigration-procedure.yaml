@@ -1,0 +1,70 @@
+issue_id: issue.canada-federal-court-immigration-procedure
+name: Federal Court citizenship, immigration, and refugee protection procedure
+scope: Current Federal Court and Federal Court of Appeal procedure for citizenship, immigration, and refugee protection matters.
+aliases:
+- immigration judicial review
+- citizenship judicial review
+- refugee protection judicial review
+- application for leave and for judicial review
+stages:
+- commencing and serving an application for leave and for judicial review
+- perfecting the leave application and responding to it
+- proceeding after leave, including urgent relief, the hearing, and any appeal
+postures:
+- a citizenship, immigration, or refugee protection procedural source, form, deadline, or filing requirement must be located
+edges:
+- relation: governed_by
+  target_kind: authority
+  target_id: authority.federal-courts-rules
+- relation: governed_by
+  target_kind: authority
+  target_id: authority.federal-courts-citizenship-immigration-refugee-protection-rules
+- relation: governed_by
+  target_kind: authority
+  target_id: authority.immigration-and-refugee-protection-act-federal-court-procedure
+- relation: governed_by
+  target_kind: authority
+  target_id: authority.irpr-removal-stay
+- relation: governed_by
+  target_kind: authority
+  target_id: authority.citizenship-act-federal-court-procedure
+- relation: governed_by
+  target_kind: authority
+  target_id: authority.federal-court-immigration-practice-guidelines
+- relation: governed_by
+  target_kind: authority
+  target_id: authority.federal-court-immigration-backlog-order
+- relation: governed_by
+  target_kind: provision
+  target_id: provision.federal-court-immigration-backlog-order.page-34-special-order-backlog-in-processing-applications-for-leave-and-judicial-review-order
+- relation: governed_by
+  target_kind: authority
+  target_id: authority.federal-court-immigration-family-application-order
+- relation: governed_by
+  target_kind: authority
+  target_id: authority.federal-court-immigration-reduced-memorandum-order
+- relation: governed_by
+  target_kind: authority
+  target_id: authority.federal-court-irpa-constitutional-challenge-order
+- relation: governed_by
+  target_kind: authority
+  target_id: authority.federal-court-immigration-application-guide
+- relation: governed_by
+  target_kind: authority
+  target_id: authority.federal-court-citizenship-application-guide
+- relation: governed_by
+  target_kind: authority
+  target_id: authority.federal-court-ir-1-online-guidance
+- relation: governed_by
+  target_kind: authority
+  target_id: authority.federal-court-immigration-representation-guidance
+completeness_items:
+- Current governing legislation, special Rules, prescribed IR forms, consolidated practice material, and Court filing guidance are included.
+limits:
+- This room retrieves official procedural material; it does not decide its application or the outcome of a proceeding.
+- It excludes caselaw and immigration merits guidance.
+coverage: reviewed
+as_of_date: 2026-09-02
+verified_on: 2026-09-02
+verification_status: verified
+official_source: https://www.fct-cf.ca/en/pages/law-and-practice/notices

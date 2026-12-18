@@ -1,0 +1,320 @@
+rule_group_id: rule-group.coa-criminal-appeal-rules-39
+authority_id: authority.coa-criminal-appeal-rules
+number: '39'
+title: APPEAL BOOKS
+order: 39
+status: in_force
+official_locator: https://www.ontariocourts.ca/coa/criminal-appeal-rules/#39_APPEAL_BOOKS
+provisions:
+- number: '39'
+  title: APPEAL BOOKS
+  order: 39
+  status: in_force
+  text: |-
+    Contents of Appellant’s Appeal Book
+    (1) The appellant shall serve and file an appeal book, which shall contain, in the following order:
+    (a) A table of contents describing each document by its nature and date, and in the case of an exhibit, by exhibit number or letter;
+    (b) A copy of the notice of appeal and any supplementary notices of appeal;
+    (c) A copy of the order granting leave to appeal, if any;
+    (d) A copy of the information or indictment, including all endorsements;
+    (e) A copy of the formal order or decision appealed from, if any, as signed and entered;
+    (f) A copy of the reasons for judgment and any other rulings relevant to an issue on the appeal, if not included in the transcript of the trial or hearing, together with a further typed or printed copy if the reasons and/or ruling(s) are/is handwritten;
+    (g) A copy of any order for release from custody pending appeal and any other order suspending the operation of the sentence;
+    (h) Copies of any exhibits capable of reproduction, whether in paper or electronic format, filed at the trial that are relevant to an issue on the appeal;
+    (i) A copy of any agreed statements of fact, if relevant to any issue on the appeal;
+    (j) Where there is an appeal as to sentence, copies of the pre-sentence report (if any), the criminal record of the person who has been sentenced (if any), and any exhibits capable of reproduction, whether in paper or electronic format, filed on the sentencing proceedings that are relevant to an issue on the appeal;
+    (k) Where the appeal is from the decision of a Superior Court of Justice judge not sitting as a trial judge, a copy of all material relevant to the application or appeal that was before the Superior Court of Justice, including the reasons for judgment from the Ontario Court of Justice that were reviewed by or appealed to the Superior Court of Justice (with a further typed or printed copy if the reasons are handwritten), the notice of appeal or application, the factums and the transcript of the proceedings in the Ontario Court of Justice as it was submitted on appeal or application to the Superior Court of Justice.
+    (l) Where the appeal is a summary conviction appeal and leave to appeal has not yet been obtained, a copy of any affidavit of the applicant that may be relied on to address matters relevant to the application for leave to appeal;
+    (m) A copy of any notice of constitutional question served in accordance with s. 109 of the Courts of Justice Act, R.S.O. 1990, c. C.43, and proof of service of the notice upon the Attorney General of Ontario and the Attorney General of Canada;
+    (n) A copy of any agreement made by the parties under subrule 38(9);
+    (o) A copy of the certificate of completeness in Form 17 signed by the appellant’s lawyer, on the lawyer’s behalf by someone specifically authorized to do so or by the appellant if they have no lawyer, stating that the contents of the appeal book are complete and legible.
+    Agreement of Parties
+    (2) To the extent possible, parties shall agree on the contents of the appeal book.
+    Respondent’s Appeal Book
+    (3) The respondent may serve and file a respondent’s appeal book, which may contain, in the following order:
+    (a) A table of contents describing each document by its nature and date, and in the case of an exhibit, by exhibit number or letter;
+    (b) Any material required by subrule 39(1) but omitted from the appeal book; and
+    (c) Copies of any exhibits capable of reproduction, whether in paper or electronic format, filed at the trial or on the sentencing proceedings not included in the appellant’s appeal book (or are included in the appellant’s appeal book in a different format) to which the respondent will refer in their factum or oral argument.
+    (4) If a respondent chooses to prepare an appeal book, it shall be served and filed at the same time as the respondent’s factum.
+    Format of Appeal Book
+    (5) The material in an appeal book shall be set out in consecutively numbered pages and organized within consecutively numbered or lettered tabs.
+    (6) When produced in paper format, the appellant’s appeal book shall be bound front and back in buff cover stock, and the respondent’s appeal book shall be bound front and back in grey cover stock.
+    (7) The Registrar may refuse to accept an appeal book that does not comply with these rules or is not legible, and in that case the appeal book shall not be filed without a direction from a judge.
+    Exception
+    (8) A judge may order that the appeal book be prepared in a different manner than as set out in this rule.
+  text_sha256: 4fd74d0ce86a1cf88ca4443ea21cc565c6718220cd7b23dff2397df851584bfa
+  official_locator: https://www.ontariocourts.ca/coa/criminal-appeal-rules/#39_APPEAL_BOOKS
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 39 (1)
+    heading: Contents of Appellant’s Appeal Book
+    heading_source_line: 1
+    text: '(1) The appellant shall serve and file an appeal book, which shall contain, in the following
+      order:'
+    text_sha256: 69c6dc68598f8b6edd633fafb54ecf43b719b26c73bfa04eecaf44b0d703e611
+    source_lines:
+    - 2
+  - key: subrule-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1
+    pinpoint: rule 39 (1) (a)
+    text: (a) A table of contents describing each document by its nature and date, and in the case of
+      an exhibit, by exhibit number or letter;
+    text_sha256: cbe7acf45da1fa2b6568dcf79b29954568bdb614b9b1827e961fedabf8423eac
+    source_lines:
+    - 3
+  - key: subrule-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1
+    pinpoint: rule 39 (1) (b)
+    text: (b) A copy of the notice of appeal and any supplementary notices of appeal;
+    text_sha256: 71ffe0241768df52dcfd8850656063091ff484f0b0e84e7eb100d9efe37d6e61
+    source_lines:
+    - 4
+  - key: subrule-1.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-1
+    pinpoint: rule 39 (1) (c)
+    text: (c) A copy of the order granting leave to appeal, if any;
+    text_sha256: dcd1a2e4aa5a53a802017bce8a50d8c26e796fbb13f02fab9f953324b0ae341e
+    source_lines:
+    - 5
+  - key: subrule-1.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-1
+    pinpoint: rule 39 (1) (d)
+    text: (d) A copy of the information or indictment, including all endorsements;
+    text_sha256: 0d1c97f1a911d667e49de89e108b1a7e966031c60cda3c3fe05b47858276d312
+    source_lines:
+    - 6
+  - key: subrule-1.clause-e
+    kind: clause
+    label: (e)
+    parent_key: subrule-1
+    pinpoint: rule 39 (1) (e)
+    text: (e) A copy of the formal order or decision appealed from, if any, as signed and entered;
+    text_sha256: 028ed31b48142fbb21fa48c8f66409d4d2f52c3f2b06f44e7c137db49c77f93d
+    source_lines:
+    - 7
+  - key: subrule-1.clause-f
+    kind: clause
+    label: (f)
+    parent_key: subrule-1
+    pinpoint: rule 39 (1) (f)
+    text: (f) A copy of the reasons for judgment and any other rulings relevant to an issue on the appeal,
+      if not included in the transcript of the trial or hearing, together with a further typed or printed
+      copy if the reasons and/or ruling(s) are/is handwritten;
+    text_sha256: f48e392c18da35a8821c9910dd6849eb05608d7a2b5951dc429c255dc7912f87
+    source_lines:
+    - 8
+  - key: subrule-1.clause-g
+    kind: clause
+    label: (g)
+    parent_key: subrule-1
+    pinpoint: rule 39 (1) (g)
+    text: (g) A copy of any order for release from custody pending appeal and any other order suspending
+      the operation of the sentence;
+    text_sha256: e4010a21f7560e4d21dff1b1507e4745c38d6047460f0646d2495b197a0ed13c
+    source_lines:
+    - 9
+  - key: subrule-1.clause-h
+    kind: clause
+    label: (h)
+    parent_key: subrule-1
+    pinpoint: rule 39 (1) (h)
+    text: (h) Copies of any exhibits capable of reproduction, whether in paper or electronic format, filed
+      at the trial that are relevant to an issue on the appeal;
+    text_sha256: 38c51b522e2fd889431cf79001814c8dddab4739b3613e2b51833b454a73d56a
+    source_lines:
+    - 10
+  - key: subrule-1.clause-i
+    kind: clause
+    label: (i)
+    parent_key: subrule-1
+    pinpoint: rule 39 (1) (i)
+    text: (i) A copy of any agreed statements of fact, if relevant to any issue on the appeal;
+    text_sha256: 8b35f47383dc63e7ae431ce60a547d4151e7a1b41646c5ac7d90f9b4ff45b671
+    source_lines:
+    - 11
+  - key: subrule-1.clause-j
+    kind: clause
+    label: (j)
+    parent_key: subrule-1
+    pinpoint: rule 39 (1) (j)
+    text: (j) Where there is an appeal as to sentence, copies of the pre-sentence report (if any), the
+      criminal record of the person who has been sentenced (if any), and any exhibits capable of reproduction,
+      whether in paper or electronic format, filed on the sentencing proceedings that are relevant to
+      an issue on the appeal;
+    text_sha256: 4922d0c3625818b9c3d194b19b856a6058557cc188cdd6bf559d9ce89e2f0121
+    source_lines:
+    - 12
+  - key: subrule-1.clause-k
+    kind: clause
+    label: (k)
+    parent_key: subrule-1
+    pinpoint: rule 39 (1) (k)
+    text: (k) Where the appeal is from the decision of a Superior Court of Justice judge not sitting as
+      a trial judge, a copy of all material relevant to the application or appeal that was before the
+      Superior Court of Justice, including the reasons for judgment from the Ontario Court of Justice
+      that were reviewed by or appealed to the Superior Court of Justice (with a further typed or printed
+      copy if the reasons are handwritten), the notice of appeal or application, the factums and the transcript
+      of the proceedings in the Ontario Court of Justice as it was submitted on appeal or application
+      to the Superior Court of Justice.
+    text_sha256: 47bfc0960a24a0d03552ef680d8995ecb0ffaa48f6a0bdc9869e78bc5b9f171f
+    source_lines:
+    - 13
+  - key: subrule-1.clause-l
+    kind: clause
+    label: (l)
+    parent_key: subrule-1
+    pinpoint: rule 39 (1) (l)
+    text: (l) Where the appeal is a summary conviction appeal and leave to appeal has not yet been obtained,
+      a copy of any affidavit of the applicant that may be relied on to address matters relevant to the
+      application for leave to appeal;
+    text_sha256: becf2df8807edf5d15c99b2c16dfb6f5873075d81ce43b401900d83cc43d76bb
+    source_lines:
+    - 14
+  - key: subrule-1.clause-m
+    kind: clause
+    label: (m)
+    parent_key: subrule-1
+    pinpoint: rule 39 (1) (m)
+    text: (m) A copy of any notice of constitutional question served in accordance with s. 109 of the
+      Courts of Justice Act, R.S.O. 1990, c. C.43, and proof of service of the notice upon the Attorney
+      General of Ontario and the Attorney General of Canada;
+    text_sha256: 609404c2c3de10983a367570e68bc9ef6ed5519cd63da3066e4b847fb33c8bf1
+    source_lines:
+    - 15
+  - key: subrule-1.clause-n
+    kind: clause
+    label: (n)
+    parent_key: subrule-1
+    pinpoint: rule 39 (1) (n)
+    text: (n) A copy of any agreement made by the parties under subrule 38(9);
+    text_sha256: 54b520f88a7bb11bd1fe1b138b649284de36b25b8f28b610c5ddf839fcb410b1
+    source_lines:
+    - 16
+  - key: subrule-1.clause-o
+    kind: clause
+    label: (o)
+    parent_key: subrule-1
+    pinpoint: rule 39 (1) (o)
+    text: (o) A copy of the certificate of completeness in Form 17 signed by the appellant’s lawyer, on
+      the lawyer’s behalf by someone specifically authorized to do so or by the appellant if they have
+      no lawyer, stating that the contents of the appeal book are complete and legible.
+    text_sha256: b307163c62ce0f5e4763d72b26b2abc00bd6df8be5144d68b757f0d4eb4af62b
+    source_lines:
+    - 17
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 39 (2)
+    heading: Agreement of Parties
+    heading_source_line: 18
+    text: (2) To the extent possible, parties shall agree on the contents of the appeal book.
+    text_sha256: 27ec6671c55825e1c28edccd01003e062f28d199d45d2225749779f66f2066e7
+    source_lines:
+    - 19
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 39 (3)
+    heading: Respondent’s Appeal Book
+    heading_source_line: 20
+    text: '(3) The respondent may serve and file a respondent’s appeal book, which may contain, in the
+      following order:'
+    text_sha256: 7ea0c5d611a74ff92591fe655c6a4a6b7a3266c53241c2c053c0f51c52525444
+    source_lines:
+    - 21
+  - key: subrule-3.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-3
+    pinpoint: rule 39 (3) (a)
+    text: (a) A table of contents describing each document by its nature and date, and in the case of
+      an exhibit, by exhibit number or letter;
+    text_sha256: cbe7acf45da1fa2b6568dcf79b29954568bdb614b9b1827e961fedabf8423eac
+    source_lines:
+    - 22
+  - key: subrule-3.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-3
+    pinpoint: rule 39 (3) (b)
+    text: (b) Any material required by subrule 39(1) but omitted from the appeal book; and
+    text_sha256: aaff59006fdcbd0e1efc9f9b156d3867b328b092dded904b92e5170c26f0fc84
+    source_lines:
+    - 23
+  - key: subrule-3.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-3
+    pinpoint: rule 39 (3) (c)
+    text: (c) Copies of any exhibits capable of reproduction, whether in paper or electronic format, filed
+      at the trial or on the sentencing proceedings not included in the appellant’s appeal book (or are
+      included in the appellant’s appeal book in a different format) to which the respondent will refer
+      in their factum or oral argument.
+    text_sha256: d0491ea660061484ff74cccdea0d369de62a680094b2767c07dbe0b770d7fce0
+    source_lines:
+    - 24
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 39 (4)
+    text: (4) If a respondent chooses to prepare an appeal book, it shall be served and filed at the same
+      time as the respondent’s factum.
+    text_sha256: 6e3b810fea93ae4ff9e4b0e25f210e985ac1132992b73580bde537fe11957e98
+    source_lines:
+    - 25
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 39 (5)
+    heading: Format of Appeal Book
+    heading_source_line: 26
+    text: (5) The material in an appeal book shall be set out in consecutively numbered pages and organized
+      within consecutively numbered or lettered tabs.
+    text_sha256: 4e8c974c4391d8602ef266efcb3d5e886a1261784aaba1a00d558df9e82ef7b1
+    source_lines:
+    - 27
+  - key: subrule-6
+    kind: subrule
+    label: (6)
+    pinpoint: rule 39 (6)
+    text: (6) When produced in paper format, the appellant’s appeal book shall be bound front and back
+      in buff cover stock, and the respondent’s appeal book shall be bound front and back in grey cover
+      stock.
+    text_sha256: 3489ac2023ae50d23eb73c12fc8757539aa0b6bb9d90834785c06a631fab76e8
+    source_lines:
+    - 28
+  - key: subrule-7
+    kind: subrule
+    label: (7)
+    pinpoint: rule 39 (7)
+    text: (7) The Registrar may refuse to accept an appeal book that does not comply with these rules
+      or is not legible, and in that case the appeal book shall not be filed without a direction from
+      a judge.
+    text_sha256: 9d0e865de9368303ad2c1c35b72d49fe3c28dfc5053c6030655bab14b394fc5b
+    source_lines:
+    - 29
+  - key: subrule-8
+    kind: subrule
+    label: (8)
+    pinpoint: rule 39 (8)
+    heading: Exception
+    heading_source_line: 30
+    text: (8) A judge may order that the appeal book be prepared in a different manner than as set out
+      in this rule.
+    text_sha256: 6d5a9c8f8cb1da3fe0bc11f518dd1077a3c7d4b2e6ddbf9f025fa68e3d6ebbbc
+    source_lines:
+    - 31
+as_of_date: &id001 2026-09-01
+verified_on: *id001
+verification_status: verified
+official_source: https://www.ontariocourts.ca/coa/criminal-appeal-rules/#39_APPEAL_BOOKS

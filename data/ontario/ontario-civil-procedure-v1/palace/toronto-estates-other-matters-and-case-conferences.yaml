@@ -1,0 +1,56 @@
+issue_id: issue.toronto-estates-other-matters-and-case-conferences
+name: Toronto Estates other matters and case conferences
+scope: >-
+  Duration-based routing for other Estates List applications and motions and
+  the notice, purpose, timing, and brief for a procedural case conference.
+stages:
+  - selecting a hearing or scheduling route for another Estates List matter
+  - requesting procedural assistance during a proceeding
+postures:
+  - a matter is contested or unopposed and estimated under or at least one hour
+  - a timetable or other trial-readiness assistance is needed
+factual_forks:
+  - An unopposed or uncontested matter under one hour may be scheduled directly.
+  - A contested or one-hour-plus matter uses a noticed scheduling appointment.
+  - A procedural case conference may address timetables and trial-readiness steps.
+  - The conference brief is two pages and filed at least two days before.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: affects
+    target_kind: issue
+    target_id: issue.application-rule-scope-and-judge
+  - relation: affects
+    target_kind: issue
+    target_id: issue.motion-county-and-hearing-date
+  - relation: affects
+    target_kind: issue
+    target_id: issue.case-management-conferences
+  - relation: affects
+    target_kind: issue
+    target_id: issue.computation-and-extension-of-time
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-estates-33-to-36-other-matters-and-conferences
+completeness_items:
+  - Under-one-hour direct route and its posture limits.
+  - Contested or one-hour-plus scheduling route, notice, consent effort, and explanation.
+  - Procedural case-conference purpose and portal route.
+  - Two-day, two-page brief and every stated subject.
+limits:
+  - >-
+    This room does not classify a matter, estimate duration, determine consent,
+    select issues or settlement terms, or decide procedural assistance.
+  - >-
+    It does not request, notify, prepare or file a brief, schedule, conference,
+    hear, or decide a matter, and it does not link an official form.
+coverage: reviewed
+as_of_date: 2025-10-14
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-toronto-region/#E_Any_Other_Type_of_Application_or_Motion

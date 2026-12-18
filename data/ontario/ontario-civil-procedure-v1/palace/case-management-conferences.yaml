@@ -1,0 +1,40 @@
+issue_id: issue.case-management-conferences
+name: Case management conferences
+scope: >-
+  Judicial or party-requested convening of a case conference under Rule 77.08.
+aliases:
+  - Rule 77 case conference
+  - judge convenes conference on own initiative
+  - party requests case management conference
+stages:
+  - managing an assigned proceeding
+postures:
+  - a judge or associate judge considers a case conference
+  - a party requests a case conference
+entry_cues:
+  - at any time
+  - own initiative or party request
+  - conference under rule 50.13
+governing_tests:
+  - Is the conference being convened judicially or at a party's request?
+  - Does rule 50.13 govern the proposed case conference?
+factual_forks:
+  - Either judicial initiative or a party request may engage the power at any time.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.civil-case-management-powers
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-77.08
+completeness_items:
+  - Both initiation routes and the rule 50.13 reference in Rule 77.08.
+limits:
+  - >-
+    This room does not decide whether a conference is warranted, apply rule
+    50.13, schedule a conference, or determine its agenda or outcome.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK756

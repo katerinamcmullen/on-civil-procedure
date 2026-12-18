@@ -1,0 +1,474 @@
+rule_group_id: rule-group.rules-29
+authority_id: authority.rules-of-civil-procedure
+number: '29'
+title: THIRD PARTY CLAIM
+order: 35
+status: in_force
+official_locator: https://www.ontario.ca/laws/regulation/900194#BK268
+provisions:
+- number: '29.01'
+  title: Where Available
+  order: 235
+  status: in_force
+  text: |-
+    29.01 A defendant may commence a third party claim against any person who is not a party to the action and who,
+    (a) is or may be liable to the defendant for all or part of the plaintiff’s claim;
+    (b) is or may be liable to the defendant for an independent claim for damages or other relief arising out of,
+    (i) a transaction or occurrence or series of transactions or occurrences involved in the main action, or
+    (ii) a related transaction or occurrence or series of transactions or occurrences; or
+    (c) should be bound by the determination of an issue arising between the plaintiff and the defendant. R.R.O. 1990, Reg. 194, r. 29.01.
+  text_sha256: 9a87bf5e336b32b0edf68a5499ecd2620124363fd63ce15b5bbdb9699e952da2
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK269
+  root_source_lines:
+  - 1
+  passages:
+  - key: clause-a
+    kind: clause
+    label: (a)
+    pinpoint: rule 29.01 (a)
+    text: (a) is or may be liable to the defendant for all or part of the plaintiff’s claim;
+    text_sha256: f7af93c242d900e3f6b809b63053517208e83f01b5ecd91c4ba656f9e733ef6b
+    source_lines:
+    - 2
+  - key: clause-b
+    kind: clause
+    label: (b)
+    pinpoint: rule 29.01 (b)
+    text: (b) is or may be liable to the defendant for an independent claim for damages or other relief
+      arising out of,
+    text_sha256: 96bf17645c608939530d21f748417c61c51cd4bffae141be8aafc8bca74b1184
+    source_lines:
+    - 3
+  - key: clause-b.subclause-i
+    kind: subclause
+    label: (i)
+    parent_key: clause-b
+    pinpoint: rule 29.01 (b) (i)
+    text: (i) a transaction or occurrence or series of transactions or occurrences involved in the main
+      action, or
+    text_sha256: d04603d3c8c21113da4d36463cbbac2d9fb79aeedd8622b87623b7008fe65b7d
+    source_lines:
+    - 4
+  - key: clause-b.subclause-ii
+    kind: subclause
+    label: (ii)
+    parent_key: clause-b
+    pinpoint: rule 29.01 (b) (ii)
+    text: (ii) a related transaction or occurrence or series of transactions or occurrences; or
+    text_sha256: dc39f41eb39e0ce64b42f1834dabffc8932622417b462926fc8c6194d8dc84cc
+    source_lines:
+    - 5
+  - key: clause-c
+    kind: clause
+    label: (c)
+    pinpoint: rule 29.01 (c)
+    text: (c) should be bound by the determination of an issue arising between the plaintiff and the defendant.
+      R.R.O. 1990, Reg. 194, r. 29.01.
+    text_sha256: 9aa970e9e9752cba3a49b38ca9c495f1caf619dc682f984ad942fcb795875abb
+    source_lines:
+    - 6
+- number: '29.02'
+  title: Time for Third Party Claim
+  order: 236
+  status: in_force
+  text: |-
+    Issuing
+    29.02 (1) A third party claim (Form 29A) shall be issued within 10 days after the defendant delivers a statement of defence, or at any time before the defendant is noted in default. O. Reg. 351/94, s. 2; O. Reg. 55/12, s. 2.
+    Exception, reply
+    (1.1) A third party claim may be issued within 10 days after the plaintiff delivers a reply in the main action to the defendant’s statement of defence. O. Reg. 351/94, s. 2.
+    Exceptions, consent and leave
+    (1.2) A third party claim may be issued at any time with the plaintiff’s consent or with leave, which the court shall grant unless the plaintiff would be prejudiced thereby. O. Reg. 351/94, s. 2.
+    Service
+    (2) A third party claim shall be served on the third party personally or by an alternative to personal service under rule 16.03, together with all the pleadings previously delivered in the main action or in any counterclaim, crossclaim or third or subsequent party claim in the main action, within thirty days after the third party claim is issued. R.R.O. 1990, Reg. 194, r. 29.02 (2).
+    (3) A third party claim shall also be served on every other party to the main action within the time for service on the third party, but personal service is not required. R.R.O. 1990, Reg. 194, r. 29.02 (3).
+  text_sha256: 906fa70b456a468d311e2a932dff47fd89b3f7c5baa9cc32ce09e67c0933e667
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK270
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 29.02 (1)
+    heading: Issuing
+    heading_source_line: 1
+    text: 29.02 (1) A third party claim (Form 29A) shall be issued within 10 days after the defendant
+      delivers a statement of defence, or at any time before the defendant is noted in default. O. Reg.
+      351/94, s. 2; O. Reg. 55/12, s. 2.
+    text_sha256: 226f6f9382fe12b6cd7d8e7ddb5ba27457c59cc186bf19ae3989db3490fd82b7
+    source_lines:
+    - 2
+  - key: subrule-1-1
+    kind: subrule
+    label: (1.1)
+    pinpoint: rule 29.02 (1.1)
+    heading: Exception, reply
+    heading_source_line: 3
+    text: (1.1) A third party claim may be issued within 10 days after the plaintiff delivers a reply
+      in the main action to the defendant’s statement of defence. O. Reg. 351/94, s. 2.
+    text_sha256: 85f5ff75eed5a70748bb2eedadb8c3ac86e74f492a75608fa86ab8b6ccd9bb1f
+    source_lines:
+    - 4
+  - key: subrule-1-2
+    kind: subrule
+    label: (1.2)
+    pinpoint: rule 29.02 (1.2)
+    heading: Exceptions, consent and leave
+    heading_source_line: 5
+    text: (1.2) A third party claim may be issued at any time with the plaintiff’s consent or with leave,
+      which the court shall grant unless the plaintiff would be prejudiced thereby. O. Reg. 351/94, s.
+      2.
+    text_sha256: 80ad5441dac175e0319fae9d5aeafe6193d6284fad9144458c9e7eae900a236f
+    source_lines:
+    - 6
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 29.02 (2)
+    heading: Service
+    heading_source_line: 7
+    text: (2) A third party claim shall be served on the third party personally or by an alternative to
+      personal service under rule 16.03, together with all the pleadings previously delivered in the main
+      action or in any counterclaim, crossclaim or third or subsequent party claim in the main action,
+      within thirty days after the third party claim is issued. R.R.O. 1990, Reg. 194, r. 29.02 (2).
+    text_sha256: e4c69789ef4ea74e1a66ffb671cf8348b5fd7f1d2ccb403a712a28ee6b9eb5b0
+    source_lines:
+    - 8
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 29.02 (3)
+    text: (3) A third party claim shall also be served on every other party to the main action within
+      the time for service on the third party, but personal service is not required. R.R.O. 1990, Reg.
+      194, r. 29.02 (3).
+    text_sha256: c9e4184e146a661d588ac98c8ac04c1dc54f36e9461e667cb585ef61174e4372
+    source_lines:
+    - 9
+- number: '29.03'
+  title: Third Party Defence
+  order: 237
+  status: in_force
+  text: |-
+    29.03 Except as provided in subrule 18.02 (3) (notice of intent to defend) or 19.01 (5) (late filing of defence), a third party may defend against the third party claim by delivering a third party defence (Form 29B),
+    (a) within twenty days after service of the third party claim, where the third party is served in Ontario;
+    (b) within forty days after service of the third party claim, where the defendant is served elsewhere in Canada or in the United States of America; or
+    (c) within sixty days after service of the third party claim, where the third party is served anywhere else. R.R.O. 1990, Reg. 194, r. 29.03.
+  text_sha256: 50183d4b849bd036311c59ae3be69dffbec2e94bfdc1119308150dd005b6745c
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK271
+  root_source_lines:
+  - 1
+  passages:
+  - key: clause-a
+    kind: clause
+    label: (a)
+    pinpoint: rule 29.03 (a)
+    text: (a) within twenty days after service of the third party claim, where the third party is served
+      in Ontario;
+    text_sha256: 61d1377f7bcfecf158b6bdc0dbb478eaedfcbba9ec5acf20518eeb724d9d191c
+    source_lines:
+    - 2
+  - key: clause-b
+    kind: clause
+    label: (b)
+    pinpoint: rule 29.03 (b)
+    text: (b) within forty days after service of the third party claim, where the defendant is served
+      elsewhere in Canada or in the United States of America; or
+    text_sha256: 04a42ee2319adf6a0d67f8197e49e8ce89c015538193c9334dac875d9728bd00
+    source_lines:
+    - 3
+  - key: clause-c
+    kind: clause
+    label: (c)
+    pinpoint: rule 29.03 (c)
+    text: (c) within sixty days after service of the third party claim, where the third party is served
+      anywhere else. R.R.O. 1990, Reg. 194, r. 29.03.
+    text_sha256: 0d867408a2b6f8891ead071f90c71304fcd7f3ead846d56e759ab21e2d7b2871
+    source_lines:
+    - 4
+- number: '29.04'
+  title: Reply to Third Party Defence
+  order: 238
+  status: in_force
+  text: 29.04 A reply to third party defence (Form 29C), if any, shall be delivered within ten days after
+    service of the third party defence. R.R.O. 1990, Reg. 194, r. 29.04.
+  text_sha256: af34390086af2403b5444a51f3947f400a8247e6928512c007e233086b404eb2
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK272
+- number: '29.05'
+  title: Defence of Main Action By Third Party
+  order: 239
+  status: in_force
+  text: |-
+    Third Party May Defend Main Action
+    29.05 (1) Where appropriate, the third party may defend against the plaintiff’s claim against the defendant by delivering a statement of defence in the main action, in which the third party may raise any defence open to the defendant. R.R.O. 1990, Reg. 194, r. 29.05 (1); O. Reg. 12/24, s. 5 (1).
+    Consequence of Defending Main Action
+    (2) A third party who delivers a statement of defence in the main action,
+    (a) has the same rights and obligations in the main action, including those in respect of discovery, trial and appeal, as a defendant in the main action; and
+    (b) is bound by any order or determination made in the main action between the plaintiff and the defendant who made the third party claim. R.R.O. 1990, Reg. 194, r. 29.05 (2); O. Reg. 12/24, s. 5 (2).
+    Time for Statement of Defence
+    (3) The third party shall deliver the statement of defence within the main action within the time prescribed by rule 29.03 for the delivery of the third party defence. O. Reg. 12/24, s. 5 (3).
+    Time for Reply
+    (4) The plaintiff shall deliver a reply, if any, to the third party’s statement of defence in the main action within 10 days after it is served on the plaintiff. O. Reg. 12/24, s. 5 (3).
+    Consequence of Not Defending Main Action
+    (5) A third party who does not deliver a statement of defence in the main action is bound by any order or determination made in the main action between the plaintiff and the defendant who made the third party claim. R.R.O. 1990, Reg. 194, r. 29.05 (5); O. Reg. 12/24, s. 5 (4).
+  text_sha256: ec886608e924a088f39b070e4dba398e93d1d9374976f84eb4807f391ad8f77a
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK273
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 29.05 (1)
+    heading: Third Party May Defend Main Action
+    heading_source_line: 1
+    text: 29.05 (1) Where appropriate, the third party may defend against the plaintiff’s claim against
+      the defendant by delivering a statement of defence in the main action, in which the third party
+      may raise any defence open to the defendant. R.R.O. 1990, Reg. 194, r. 29.05 (1); O. Reg. 12/24,
+      s. 5 (1).
+    text_sha256: 5972fde655cbf46e6e49e0eade4a2bb37a1e9c8b35d168df0cce23179beec134
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 29.05 (2)
+    heading: Consequence of Defending Main Action
+    heading_source_line: 3
+    text: (2) A third party who delivers a statement of defence in the main action,
+    text_sha256: c456d76a7fa6c90cfcc74396b1de880c888391cef24f7ca104803eee18aed226
+    source_lines:
+    - 4
+  - key: subrule-2.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-2
+    pinpoint: rule 29.05 (2) (a)
+    text: (a) has the same rights and obligations in the main action, including those in respect of discovery,
+      trial and appeal, as a defendant in the main action; and
+    text_sha256: 02fdd963e1f2c7dc0e8996f30ee6a55415c50e92b59f67b2311624153a6dc9d8
+    source_lines:
+    - 5
+  - key: subrule-2.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-2
+    pinpoint: rule 29.05 (2) (b)
+    text: (b) is bound by any order or determination made in the main action between the plaintiff and
+      the defendant who made the third party claim. R.R.O. 1990, Reg. 194, r. 29.05 (2); O. Reg. 12/24,
+      s. 5 (2).
+    text_sha256: d53779f0e55d8bc49f82cf2e8584b244f8d15e29b6ab501291ed8508198c9eb6
+    source_lines:
+    - 6
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 29.05 (3)
+    heading: Time for Statement of Defence
+    heading_source_line: 7
+    text: (3) The third party shall deliver the statement of defence within the main action within the
+      time prescribed by rule 29.03 for the delivery of the third party defence. O. Reg. 12/24, s. 5 (3).
+    text_sha256: 1932e04d503ccbb1d0f17f7a61e60361b29dc52ddeb8e056e4e60f34f5d28b77
+    source_lines:
+    - 8
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 29.05 (4)
+    heading: Time for Reply
+    heading_source_line: 9
+    text: (4) The plaintiff shall deliver a reply, if any, to the third party’s statement of defence in
+      the main action within 10 days after it is served on the plaintiff. O. Reg. 12/24, s. 5 (3).
+    text_sha256: acfd316a09d06099ce0284e12f7cda684206747f38ba3730fb90dbccfeabf5bb
+    source_lines:
+    - 10
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 29.05 (5)
+    heading: Consequence of Not Defending Main Action
+    heading_source_line: 11
+    text: (5) A third party who does not deliver a statement of defence in the main action is bound by
+      any order or determination made in the main action between the plaintiff and the defendant who made
+      the third party claim. R.R.O. 1990, Reg. 194, r. 29.05 (5); O. Reg. 12/24, s. 5 (4).
+    text_sha256: 9903daa9cf292db4da7942ac14c8f8f9786aa72c5c09b925295f899363ee6210
+    source_lines:
+    - 12
+- number: '29.06'
+  title: Effect of Third Party Defence
+  order: 240
+  status: in_force
+  text: |-
+    29.06 Where a third party has delivered a third party defence,
+    (a) the third party shall be served with all subsequent documents in the main action;
+    (b) judgment in the main action on consent or after the noting of the defendant in default may be obtained only on notice to the third party; and
+    (c) where the defendant making the third party claim has also made a crossclaim against a co-defendant, the co-defendant and the third party have the same rights to discovery from each other as if they were parties to the same action. R.R.O. 1990, Reg. 194, r. 29.06.
+  text_sha256: 6aa7a603f9f4cd19100f7a5ff91f3bc4770ffd533450efacdf37816ab07f3c48
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK274
+  root_source_lines:
+  - 1
+  passages:
+  - key: clause-a
+    kind: clause
+    label: (a)
+    pinpoint: rule 29.06 (a)
+    text: (a) the third party shall be served with all subsequent documents in the main action;
+    text_sha256: 5fca5efc4ca14a992da4747041c6a733bdb643d3d3793a7f540ddd3b8877c0c4
+    source_lines:
+    - 2
+  - key: clause-b
+    kind: clause
+    label: (b)
+    pinpoint: rule 29.06 (b)
+    text: (b) judgment in the main action on consent or after the noting of the defendant in default may
+      be obtained only on notice to the third party; and
+    text_sha256: 7742f2dd8a10818a7d23bae15480712044753b83dc43f67daead135e63fcfa35
+    source_lines:
+    - 3
+  - key: clause-c
+    kind: clause
+    label: (c)
+    pinpoint: rule 29.06 (c)
+    text: (c) where the defendant making the third party claim has also made a crossclaim against a co-defendant,
+      the co-defendant and the third party have the same rights to discovery from each other as if they
+      were parties to the same action. R.R.O. 1990, Reg. 194, r. 29.06.
+    text_sha256: 8e1d2bb87f5050d87b48d761ea18e19044ba463b6c84609f3310d414e8a1637a
+    source_lines:
+    - 4
+- number: '29.07'
+  title: Effect of Default of Third Party
+  order: 241
+  status: in_force
+  text: 29.07 Where a third party has been noted in default, the defendant may obtain judgment against
+    the third party only at the trial of the main action or on motion to a judge. R.R.O. 1990, Reg. 194,
+    r. 29.07.
+  text_sha256: 250e017e74bd689258e85ffe88bee0a20584303e29bb8114747d92138983a628
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK275
+- number: '29.08'
+  title: Trial of Third Party Claim
+  order: 242
+  status: in_force
+  text: |-
+    29.08 (1) After the close of pleadings in the third party claim it shall be listed for trial as an action as provided in Rule 48 without undue delay and placed on the trial list immediately after the main action. R.R.O. 1990, Reg. 194, r. 29.08 (1).
+    (2) The third party claim shall be tried at or immediately after the trial of the main action, unless the court orders otherwise. R.R.O. 1990, Reg. 194, r. 29.08 (2).
+  text_sha256: 2273ac41d6b0c4d1718a653cf235bf48cfbf0c5fdbeccdbef88d69ed15f47686
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK276
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 29.08 (1)
+    text: 29.08 (1) After the close of pleadings in the third party claim it shall be listed for trial
+      as an action as provided in Rule 48 without undue delay and placed on the trial list immediately
+      after the main action. R.R.O. 1990, Reg. 194, r. 29.08 (1).
+    text_sha256: f0406772717f850d2bf73851c27b9767f0b76a865dd14771d7f9273107e06987
+    source_lines:
+    - 1
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 29.08 (2)
+    text: (2) The third party claim shall be tried at or immediately after the trial of the main action,
+      unless the court orders otherwise. R.R.O. 1990, Reg. 194, r. 29.08 (2).
+    text_sha256: 197fa0979cdd8b5a237eebd1b2269a8d72fb36de071a593feba93dc5e5deadf1
+    source_lines:
+    - 2
+- number: '29.09'
+  title: Prejudice or Delay to Plaintiff
+  order: 243
+  status: in_force
+  text: 29.09 A plaintiff is not to be prejudiced or unnecessarily delayed by reason of a third party
+    claim, and on motion by the plaintiff the court may make such order or impose such terms, including
+    an order that the third party claim proceed as a separate action, as are necessary to prevent prejudice
+    or delay where that may be done without injustice to the defendant or the third party. R.R.O. 1990,
+    Reg. 194, r. 29.09.
+  text_sha256: 7ef3fbe912906bede7e05078e7781575d86d888d547c07ff882a38d44a86f806
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK277
+- number: '29.10'
+  title: Third Party Directions
+  order: 244
+  status: in_force
+  text: 29.10 Any party affected by a third party claim may move for directions in respect of any matter
+    of procedure not otherwise provided for in these rules. R.R.O. 1990, Reg. 194, r. 29.10.
+  text_sha256: d5df85bb9319811b66e1ab3e24ad54148aaa5a00a4e596aae4a3d0586d06e545
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK278
+- number: '29.11'
+  title: Fourth and Subsequent Party Claims
+  order: 245
+  status: in_force
+  text: |-
+    29.11 (1) A third party may, by commencing a fourth party claim, assert against any person not already a party to the third party claim any claim that is properly the subject matter of a third party claim, and rules 29.01 to 29.10 apply, with necessary modifications, to the fourth party claim. R.R.O. 1990, Reg. 194, r. 29.11 (1).
+    (2) A fourth party claim need not be served personally on a fourth party who is a party to the main action, unless the fourth party is a defendant in that action and has failed to deliver a notice of intent to defend or a statement of defence in the main action, in which case the fourth party shall be served personally or by an alternative to personal service under rule 16.03, whether or not the fourth party has been noted in default in the main action. R.R.O. 1990, Reg. 194, r. 29.11 (2).
+    (2.1) Despite subrule 29.02 (2), when a fourth party claim is served on a person who is already a party to the main action or to any counterclaim, crossclaim or third party claim in the main action, the pleadings previously delivered in the main action or in any counterclaim, crossclaim or third party claim in the main action need not be served. O. Reg. 770/92, s. 9.
+    (3) A fourth or subsequent party may assert any claim that is properly the subject matter of a third party claim in like manner as a third party claim. R.R.O. 1990, Reg. 194, r. 29.11 (3).
+  text_sha256: 8f15950a1ed217bed980296191520ae7c6942f20f44da0bc3b5dbd098ee50e59
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK279
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 29.11 (1)
+    text: 29.11 (1) A third party may, by commencing a fourth party claim, assert against any person not
+      already a party to the third party claim any claim that is properly the subject matter of a third
+      party claim, and rules 29.01 to 29.10 apply, with necessary modifications, to the fourth party claim.
+      R.R.O. 1990, Reg. 194, r. 29.11 (1).
+    text_sha256: 01d64f7103849802222b359e23d9155aa91cb5029fe4c8e1b10034f29a2c9250
+    source_lines:
+    - 1
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 29.11 (2)
+    text: (2) A fourth party claim need not be served personally on a fourth party who is a party to the
+      main action, unless the fourth party is a defendant in that action and has failed to deliver a notice
+      of intent to defend or a statement of defence in the main action, in which case the fourth party
+      shall be served personally or by an alternative to personal service under rule 16.03, whether or
+      not the fourth party has been noted in default in the main action. R.R.O. 1990, Reg. 194, r. 29.11
+      (2).
+    text_sha256: fe5ebc9b7e1979b7622e3532b9de8da66521c105eceaf3f52270138fa0b3f63e
+    source_lines:
+    - 2
+  - key: subrule-2-1
+    kind: subrule
+    label: (2.1)
+    pinpoint: rule 29.11 (2.1)
+    text: (2.1) Despite subrule 29.02 (2), when a fourth party claim is served on a person who is already
+      a party to the main action or to any counterclaim, crossclaim or third party claim in the main action,
+      the pleadings previously delivered in the main action or in any counterclaim, crossclaim or third
+      party claim in the main action need not be served. O. Reg. 770/92, s. 9.
+    text_sha256: 18fb60493cba4903b491b9259e23c30e1423596cb21188ee7a03152808479ece
+    source_lines:
+    - 3
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 29.11 (3)
+    text: (3) A fourth or subsequent party may assert any claim that is properly the subject matter of
+      a third party claim in like manner as a third party claim. R.R.O. 1990, Reg. 194, r. 29.11 (3).
+    text_sha256: bd2c2d39c424253f5327de8b1da0ab05bf6db259e0e0faa251c2b9f3b7c47d65
+    source_lines:
+    - 4
+- number: '29.12'
+  title: Application to Fourth and Subsequent Party Claims
+  order: 246
+  status: in_force
+  text: 29.12 The provisions of these rules that apply to third party claims apply, with necessary modifications,
+    to fourth and subsequent party claims. R.R.O. 1990, Reg. 194, r. 29.12.
+  text_sha256: d138f2db6fc0f7b117a67d641f1f823d599b742f673353ded688bf7b59f96e40
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK280
+- number: '29.13'
+  title: Application to Counterclaims and Crossclaims
+  order: 247
+  status: in_force
+  text: 29.13 Rules 29.01 to 29.12 apply, with necessary modifications, to the assertion of a third party
+    claim by a defendant to a counterclaim or by a defendant to a crossclaim. R.R.O. 1990, Reg. 194, r.
+    29.13.
+  text_sha256: 01e5af917493157683354dfbb6548c0f1008a1e06c42d9a6ba84b535a5ea2a67
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK281
+- number: '29.14'
+  title: File Number
+  order: 248
+  status: in_force
+  text: 29.14 Third and subsequent party claims shall be given the same file number as the main action,
+    followed by a suffix letter. O. Reg. 438/08, s. 24.
+  text_sha256: 8c8f7650ca34d1b9dfc7e853e3e30639481512ca27fac5712e6309b917251076
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK282
+as_of_date: 2026-09-01
+verified_on: 2026-09-03
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK268

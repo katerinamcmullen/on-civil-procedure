@@ -1,0 +1,55 @@
+issue_id: issue.appellate-security-for-costs
+name: Appellate security for costs
+scope: >-
+  Respondent motions, grounds, incorporated Rule 56 procedure, and dismissal
+  for noncompliance under Rule 61.06.
+aliases:
+  - Rule 61.06 appeal security for costs
+  - frivolous vexatious appeal insufficient Ontario assets
+  - dismiss appeal for security noncompliance
+stages:
+  - during an appeal
+  - after an appellate security order
+postures:
+  - a respondent seeks security for proceeding and appeal costs
+  - an appellant has not complied with a security order
+entry_cues:
+  - frivolous and vexatious appeal
+  - insufficient assets in Ontario
+  - Rule 56.01 or other good reason
+  - dismissal for failure to provide security
+governing_tests:
+  - Has the respondent brought the motion before an appellate judge?
+  - Does one of the three Rule 61.06 grounds appear?
+  - Has the appellant failed to comply with an order already made?
+factual_forks:
+  - The court may rely on the combined frivolous-vexatious and asset ground, a Rule 56.01 ground, or another good reason.
+  - A security order engages the listed Rule 56 provisions with necessary modifications.
+  - Noncompliance permits but does not compel dismissal on motion.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.appeals-and-review
+  - relation: affects
+    target_kind: issue
+    target_id: issue.security-for-costs-order-and-compliance
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-61.06
+completeness_items:
+  - Three grounds and just order under subrule 61.06 (1).
+  - Incorporated Rule 56 provisions under subrule 61.06 (1.1).
+  - Dismissal motion for noncompliance under subrule 61.06 (2).
+limits:
+  - >-
+    This room does not decide whether an appeal is frivolous or vexatious,
+    whether assets are sufficient, whether another good reason exists, or the
+    amount or terms of security.
+  - >-
+    It does not bring a motion, post security, or predict whether an appeal
+    will be dismissed.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK611

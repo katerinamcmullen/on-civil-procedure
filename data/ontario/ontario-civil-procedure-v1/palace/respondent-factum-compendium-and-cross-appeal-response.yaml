@@ -1,0 +1,58 @@
+issue_id: issue.respondent-factum-compendium-and-cross-appeal-response
+name: Respondent factum, compendium, and cross-appeal response
+scope: >-
+  Respondent delivery period and materials, factum and compendium contents,
+  cross-appeal factums, and special directions under Rule 61.12.
+aliases:
+  - Rule 61.12 respondent factum
+  - sixty-day respondent compendium
+  - ten-day cross-appeal response
+stages:
+  - after service of the appellant's perfection materials
+  - responding to an appeal or cross-appeal
+postures:
+  - a respondent prepares a factum and compendium
+  - a respondent is also an appellant by cross-appeal
+  - the original appellant responds to the cross-appeal
+entry_cues:
+  - sixty days after appellant materials
+  - respondent factum 9200 words and 40 pages
+  - respondent compendium cited material
+  - ten days after cross-appellant factum
+governing_tests:
+  - Were the respondent's factum and compendium delivered within 60 days after the complete appellant-material service trigger?
+  - Does the factum contain the required parts, certificate, schedules, references, and any Court of Appeal book of authorities within the applicable requirements and cap?
+  - Is there a cross-appeal requiring the two additional factum roles?
+  - Does the compendium contain only the prescribed table and cited materials?
+factual_forks:
+  - A cross-appellant may deliver its appellant factum separately or incorporate it in the respondent's factum.
+  - The original appellant has a separate 10-day cross-appeal response period.
+  - An appellate judge may vary the respondent-material rules in the interest of justice.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.appeals-and-review
+  - relation: affects
+    target_kind: issue
+    target_id: issue.appeal-delay-dismissal
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-61.12
+completeness_items:
+  - Respondent service, filing, and 60-day period under subrules 61.12 (1) and (2).
+  - Factum structure, all signature routes, certificate, references, cap, counting, and optional Court of Appeal book of authorities under subrules 61.12 (3) to (5.3).
+  - Cross-appeal factums under subrule 61.12 (6).
+  - Compendium contents, electronic hyperlinks, and special directions under subrules 61.12 (7) to (8).
+limits:
+  - >-
+    This room does not decide which facts are disputed, which additional
+    issues should be raised, what material is relevant, or whether special
+    directions are justified.
+  - >-
+    It does not calculate dates, draft or sign a factum, assemble a compendium,
+    serve or file materials, or supply form templates.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK618

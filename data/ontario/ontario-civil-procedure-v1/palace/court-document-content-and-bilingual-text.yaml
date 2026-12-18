@@ -1,0 +1,72 @@
+issue_id: issue.court-document-content-and-bilingual-text
+name: Court document content and bilingual text
+scope: >-
+  Heading, body, backsheet, short-title, estate exception, and permitted English
+  text accompanying a French document under Rules 4.02 and 4.02.1.
+aliases:
+  - court document heading body backsheet contents
+  - short title first parties and others
+  - French pleading includes English version
+stages:
+  - preparing the identifying content of a court document
+postures:
+  - a document needs an action or application heading
+  - a short title may be available
+  - the document is in French and may include English text
+entry_cues:
+  - court name file number and proceeding title
+  - document date lawyer or self-represented contact information
+  - registrar-issued court office address
+  - affidavit deponent and swearing date on backsheet
+governing_tests:
+  - Does the heading identify the court, file, and proper proceeding title?
+  - Is a short title permitted, or does the estate-proceeding exception apply?
+  - Does the body contain every applicable title, date, contact, and office item?
+  - Does the backsheet contain every applicable identity, contact, and service item?
+  - Is English text accompanying an otherwise permitted French document?
+factual_forks:
+  - Short-title availability depends on document type and party count.
+  - The proceeding-title clause does not apply to Rules 74, 74.1, and 75 documents.
+  - >-
+    Rule 4.02.1 permits English text but does not independently establish the
+    right to file in French.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.forms-and-filing
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.document-issuance-filing-channels-and-place
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.affidavit-form-content-and-exhibits
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.factum-argument-citations-and-electronic-format
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.paper-document-binding-and-cover-colours
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.transcript-layout-and-question-answer-format
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-4.02
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-4.02.1
+completeness_items:
+  - Heading, short title, and estate exception under subrules 4.02 (1) and (1.1).
+  - Every body and backsheet field under subrules 4.02 (2) and (3).
+  - Bilingual-text permission in Rule 4.02.1.
+limits:
+  - >-
+    This room does not complete a prescribed form, determine French-language
+    filing rights, verify contact information, or assess document sufficiency.
+  - >-
+    It does not draft, translate, serve, or file a document.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK36

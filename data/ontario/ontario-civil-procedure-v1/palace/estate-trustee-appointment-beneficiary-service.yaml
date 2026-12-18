@@ -1,0 +1,65 @@
+issue_id: issue.estate-trustee-appointment-beneficiary-service
+name: Estate trustee appointment beneficiary service
+scope: >-
+  Beneficiary material, minor, unborn, unascertained, and incapable-person
+  service, interest-value statements, and permitted service methods under Rule
+  74.04 (2) to (7).
+aliases:
+  - Rule 74.04 probate notice beneficiaries
+  - serve minor unborn or incapable estate beneficiary
+  - estate appointment personal email mail courier service
+stages:
+  - before filing proof of service
+  - serving distribution beneficiaries
+  - serving protective officials
+postures:
+  - a beneficiary is entitled to a specific gift or broader share
+  - a beneficiary is under eighteen
+  - unborn or unascertained beneficiaries may exist
+  - an adult beneficiary lacks capacity for an issue
+  - an interest value is absent from the application
+entry_cues:
+  - application and applicable will portions to beneficiaries
+  - parent guardian and Children’s Lawyer
+  - guardian attorney or Public Guardian and Trustee
+  - estimated interest value and three service methods
+governing_tests:
+  - Was every distribution beneficiary, including charities and contingent beneficiaries, served with the application?
+  - Which portion or full copy of the will and codicils must accompany service?
+  - Is the beneficiary a minor, unborn or unascertained, or an adult lacking capacity?
+  - Which parent, guardian, attorney, Children’s Lawyer, or Public Guardian and Trustee service route applies?
+  - Must an undisclosed estimated interest value also be served?
+  - Was service personal, by permitted email, or by mail or courier to the last known address?
+factual_forks:
+  - A specific-gift beneficiary may receive the applicable will portion, while other beneficiaries receive the full will and codicils.
+  - Minor beneficiaries are not personally served; a parent or guardian and the Children’s Lawyer receive the material.
+  - Incapacity service follows a guardian, then authorized attorney, then Public Guardian and Trustee hierarchy.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.estate-trustee-appointment-application-material
+  - relation: affects
+    target_kind: issue
+    target_id: issue.service
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-74.04
+completeness_items:
+  - Application and applicable will material for every distribution beneficiary under subrule 74.04 (2).
+  - Minor service substitution and unborn or unascertained service under subrules 74.04 (3) and (4).
+  - Incapable-person guardian, attorney, and Public Guardian and Trustee hierarchy under subrule 74.04 (5).
+  - Additional estimated-interest statement under subrule 74.04 (6).
+  - Personal, email, and mail-or-courier methods under subrule 74.04 (7).
+limits:
+  - >-
+    This room does not identify every beneficiary, classify gifts, determine
+    age or capacity, establish representative authority, value an interest, or
+    verify an address.
+  - >-
+    It does not serve documents, prove service, notify protective officials,
+    or interpret substitute-decision legislation.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK673

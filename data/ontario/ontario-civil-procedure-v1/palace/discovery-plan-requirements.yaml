@@ -1,0 +1,68 @@
+issue_id: issue.discovery-plan-requirements
+name: Discovery-plan requirements
+scope: >-
+  The Rule 29.1 application exclusion, evidence-rule triggers, and earlier-of
+  timing for agreeing to a discovery plan.
+aliases:
+  - Rule 29.1 discovery plan
+  - discovery plan trigger rules
+  - discovery plan before sixty days or obtaining evidence
+  - court-established plan displaces party-agreement rule
+stages:
+  - after close of pleadings
+  - before obtaining discovery evidence
+postures:
+  - a party intends to obtain evidence under a discovery rule
+  - the parties may already be subject to a court-established plan
+  - the sixty-day or agreed period is running
+  - a party is about to attempt to obtain evidence
+entry_cues:
+  - whether Rule 29.1 requires a discovery plan
+  - when the discovery plan must be agreed to
+  - Rules 30 31 32 33 and 35
+  - earlier of close-of-pleadings period and evidence attempt
+  - court-established discovery plan exclusion
+governing_tests:
+  - Does a party intend to obtain evidence under Rule 30, 31, 32, 33, or 35?
+  - Are the parties already subject to a court-established discovery plan?
+  - Which event in the earlier-of timing rule occurs first?
+factual_forks:
+  - Rule 34 is absent from the subrule 29.1.03 (1) trigger list.
+  - An attempt to obtain evidence may require agreement before the 60-day limb ends.
+  - >-
+    The parties may extend the 60-day limb, but the attempt-to-obtain-evidence
+    limb remains.
+  - A court-established plan displaces the party-agreement requirements of Rule 29.1.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.discovery-and-documentary-production
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.discovery-plan-written-contents-and-updates
+  - relation: affects
+    target_kind: issue
+    target_id: issue.discovery-document-definition
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-29.1.01
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-29.1.03
+completeness_items:
+  - The court-established-plan exclusion in Rule 29.1.01.
+  - The trigger rules and earlier-of timing in subrules 29.1.03 (1) and (2).
+limits:
+  - >-
+    This room does not decide whether an intention or attempt to obtain
+    evidence occurred, when pleadings closed, whether an agreement is valid,
+    or whether a court-established plan applies.
+  - >-
+    It does not calculate the 60-day limb, define the first attempt to obtain
+    evidence, create a plan, obtain evidence, or cover plan contents, updates,
+    noncompliance responses, individual evidence rules, or official forms.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK285

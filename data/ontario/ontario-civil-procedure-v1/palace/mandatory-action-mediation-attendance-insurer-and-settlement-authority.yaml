@@ -1,0 +1,64 @@
+issue_id: issue.mandatory-action-mediation-attendance-insurer-and-settlement-authority
+name: Mandatory action-mediation attendance, insurer, and settlement authority
+scope: >-
+  Party, lawyer, and insurer attendance branches and continuous access to
+  external settlement approval under Rule 24.1.11.
+aliases:
+  - Rule 24.1 parties lawyers attend mediation
+  - insurer representative attends insured party not required
+  - settlement approval ready telephone access
+stages:
+  - attending the mandatory mediation session
+postures:
+  - parties are represented by lawyers
+  - an insurer may satisfy, indemnify, or reimburse a judgment payment
+  - a party needs another person's settlement approval
+entry_cues:
+  - attendance unless court orders otherwise
+  - insurer-liability representative branch
+  - ready telephone access throughout session
+governing_tests:
+  - Has the court ordered otherwise on ordinary attendance?
+  - Are the parties and their lawyers attending under the ordinary branch?
+  - May an insurer satisfy a judgment or indemnify or reimburse an insured party?
+  - Under that branch, is the insurer representative attending and is the insured party excused?
+  - Has a party needing another person's approval arranged continuous telephone access?
+factual_forks:
+  - Parties and their lawyers ordinarily attend together.
+  - The insurer branch substitutes its representative for the insured party.
+  - A court order may alter either attendance branch.
+  - External settlement approval requires ready telephone access throughout.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.mandatory-action-mediation-statements-and-preparation
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.mandatory-action-mediation-failure-to-attend
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.mandatory-action-mediation-report-agreement-and-settlement-notice
+  - relation: affects
+    target_kind: issue
+    target_id: issue.mandatory-action-mediation-confidentiality
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-24.1.11
+completeness_items:
+  - Parties, represented status, lawyers, attendance, and court-order exception.
+  - >-
+    Insurer, every liability route, representative, insured party, substitution,
+    attendance, and court-order exception.
+  - Approval dependency, advance arrangement, readiness, telephone access, and duration.
+limits:
+  - >-
+    This room does not determine representation, insurance liability, who may
+    approve settlement, access adequacy, attendance, or court-order scope.
+  - >-
+    It does not arrange attendance or access, contact an approver or insurer,
+    negotiate or approve settlement, compel attendance, or make an order.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK219

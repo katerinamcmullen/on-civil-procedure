@@ -1,0 +1,54 @@
+issue_id: issue.without-notice-full-disclosure-and-order-relief
+name: Without-notice full disclosure and order relief
+scope: >-
+  The Rule 39.01 (6) full-and-fair disclosure duty on a motion or application
+  made without notice and the stated consequence of material nondisclosure.
+aliases:
+  - Rule 39.01 full and fair disclosure without notice
+  - without notice material facts
+  - nondisclosure ground to set aside order
+stages:
+  - preparing a request without notice
+  - challenging an order obtained without notice
+postures:
+  - a moving party or applicant proceeds without notice
+  - an affected person alleges material facts were not fairly disclosed
+entry_cues:
+  - full and fair disclosure of all material facts
+  - order obtained on motion or application without notice
+  - setting aside for nondisclosure
+governing_tests:
+  - Was the motion or application made without notice?
+  - Were all material facts fully and fairly disclosed?
+  - Was the challenged order obtained on that request?
+factual_forks:
+  - The disclosure duty applies to both motions and applications made without notice.
+  - Failure itself supplies a stated ground for setting aside the resulting order.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.proof-burdens-and-evidentiary-support
+  - relation: affects
+    target_kind: issue
+    target_id: issue.motion-order-challenge-eligibility-and-timing
+  - relation: affects
+    target_kind: issue
+    target_id: issue.application-judgment-challenge
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-39.01
+completeness_items:
+  - The moving-party and applicant disclosure duty in subrule 39.01 (6).
+  - The all-material-facts, full-and-fair, and setting-aside consequence branches.
+limits:
+  - >-
+    This room does not decide whether notice was required, a fact was material,
+    disclosure was full and fair, or an order should be set aside.
+  - >-
+    It does not gather facts, prepare evidence, challenge or set aside an order,
+    decide a motion or application, or predict relief.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK400

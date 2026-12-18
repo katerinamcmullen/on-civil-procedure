@@ -1,0 +1,1542 @@
+version: federal-courts-source-led-v6
+reviewed_on: 2026-09-02
+questions:
+- scenario_id: federal-jurisdiction-01
+  lane: jurisdiction_and_remedies
+  query_form: workflow
+  partition: development
+  question: >-
+    A claim seeks monetary and declaratory relief against the federal Crown. What jurisdiction does the Federal Court have, should the proceeding ordinarily be brought as an action, and which prescribed pleading starts it?
+  sources:
+  - act::section 17
+  - rules::rule 169
+  - form::171A
+- scenario_id: federal-jurisdiction-02
+  lane: jurisdiction_and_remedies
+  query_form: multi_part
+  partition: development
+  question: >-
+    Who may seek judicial review of a federal tribunal, what prerogative and declaratory remedies can the Federal Court grant, and what grounds and remedial choices govern the review?
+  sources:
+  - act::section 18
+  - act::section 18.1
+- scenario_id: federal-jurisdiction-03
+  lane: jurisdiction_and_remedies
+  query_form: workflow
+  partition: development
+  question: >-
+    A federal tribunal communicated its decision more than 30 days ago. What is the ordinary judicial-review deadline, who may extend it, and can the extension motion be brought after the deadline expired?
+  sources:
+  - act::section 18.1
+  - rules::rule 8
+- scenario_id: federal-jurisdiction-04
+  lane: jurisdiction_and_remedies
+  query_form: comparison
+  partition: development
+  question: >-
+    How do you determine whether judicial review of a federal decision belongs initially in the Federal Court or directly in the Federal Court of Appeal, and which application procedure applies in either court?
+  sources:
+  - act::section 18
+  - act::section 28
+  - rules::rule 300
+- scenario_id: federal-jurisdiction-05
+  lane: jurisdiction_and_remedies
+  query_form: comparison
+  partition: development
+  question: >-
+    When may a Federal Court proceeding be stayed because the claim is proceeding elsewhere or because justice requires it, and what related management orders are available when two federal proceedings overlap?
+  sources:
+  - act::section 50
+  - rules::rule 105
+- scenario_id: federal-jurisdiction-06
+  lane: jurisdiction_and_remedies
+  query_form: workflow
+  partition: development
+  question: >-
+    The Federal Courts Rules do not provide a procedure for a necessary step. What authority lets the Court fill that gap, and what interpretive principles should shape the solution?
+  sources:
+  - rules::rule 3
+  - rules::rule 4
+- scenario_id: federal-jurisdiction-07
+  lane: jurisdiction_and_remedies
+  query_form: multi_part
+  partition: holdout
+  question: >-
+    Which Federal Court decisions may be appealed to the Federal Court of Appeal, and what may the Court of Appeal do when disposing of the appeal?
+  sources:
+  - act::section 27
+  - act::section 52
+- scenario_id: federal-jurisdiction-08
+  lane: jurisdiction_and_remedies
+  query_form: comparison
+  partition: holdout
+  question: >-
+    How does the Federal Courts Act permit evidence to be taken or exceptionally admitted, and how do the Rules distinguish personal-knowledge affidavits from belief evidence on motions?
+  sources:
+  - act::section 53
+  - rules::rule 80
+  - rules::rule 81
+
+- scenario_id: federal-actions-01
+  lane: actions_and_pleadings
+  query_form: workflow
+  partition: development
+  question: >-
+    How is an ordinary Federal Court action commenced, which pleading is filed, what prescribed form is used, and what does the Court's procedural chart show as the next major step?
+  sources:
+  - rules::rule 169
+  - rules::rule 171
+  - form::171A
+  - action_chart::Action — PDF version
+- scenario_id: federal-actions-02
+  lane: actions_and_pleadings
+  query_form: workflow
+  partition: development
+  question: >-
+    A statement of claim has been served on a defendant. Which defence form is used, what are the deadlines inside and outside Canada and the United States, and how does that fit the Court's published action sequence?
+  sources:
+  - rules::rule 204
+  - form::171B
+  - action_chart::Action — PDF version
+- scenario_id: federal-actions-03
+  lane: actions_and_pleadings
+  query_form: multi_part
+  partition: development
+  question: >-
+    What facts, rather than evidence, must a Federal Court pleading state, and which allegations require particulars or may lead to an order for further and better particulars?
+  sources:
+  - rules::rule 174
+  - rules::rule 181
+- scenario_id: federal-actions-04
+  lane: actions_and_pleadings
+  query_form: comparison
+  partition: development
+  question: >-
+    Which prescribed pleadings are available for a counterclaim against an existing party and a counterclaim that adds a new party, and where do those forms fit within the permitted pleadings?
+  sources:
+  - rules::rule 171
+  - form::171D
+  - form::171E
+- scenario_id: federal-actions-05
+  lane: actions_and_pleadings
+  query_form: workflow
+  partition: development
+  question: >-
+    A defendant has not defended the Federal Court action on time. When may the plaintiff seek default judgment, what evidence is required, and when can the request proceed in writing and without notice?
+  sources:
+  - rules::rule 204
+  - rules::rule 210
+  - rules::rule 369
+- scenario_id: federal-actions-06
+  lane: actions_and_pleadings
+  query_form: multi_part
+  partition: development
+  question: >-
+    When may a party move for summary judgment or summary trial, what must the responding party actually put forward, and what dispositions are available if only damages or a question of law remains genuinely disputed?
+  sources:
+  - rules::rule 213
+  - rules::rule 214
+  - rules::rule 215
+- scenario_id: federal-actions-07
+  lane: actions_and_pleadings
+  query_form: multi_part
+  partition: holdout
+  question: >-
+    On what grounds may the Federal Court strike all or part of a pleading, and how does the rule against pleading evidence affect an argument that no reasonable cause of action is disclosed?
+  sources:
+  - rules::rule 174
+  - rules::rule 221
+- scenario_id: federal-actions-08
+  lane: actions_and_pleadings
+  query_form: workflow
+  partition: holdout
+  question: >-
+    When does an action qualify for the Federal Court's simplified procedure, what heading must every pleading carry, and what additional check does the Court's filing checklist identify?
+  sources:
+  - rules::rule 292
+  - rules::rule 294
+  - 'action_check::Action and simplified action — In addition, for a simplified action, have you:'
+  - simplified_chart::Simplified Action — Simplified Action PDF version — part 1
+- scenario_id: federal-evidence-01
+  lane: evidence_discovery_and_trial
+  query_form: workflow
+  partition: development
+  question: >-
+    What form and point of view must a Federal Court affidavit use, when may it contain information and belief, and what risk follows if a person with personal knowledge could have supplied the evidence?
+  sources:
+  - rules::rule 80
+  - rules::rule 81
+  - form::80A
+- scenario_id: federal-evidence-02
+  lane: evidence_discovery_and_trial
+  query_form: workflow
+  partition: development
+  question: >-
+    When are affidavits of documents due after pleadings close, what categories must they disclose, and which prescribed form is used?
+  sources:
+  - rules::rule 223
+  - form::223
+- scenario_id: federal-evidence-03
+  lane: evidence_discovery_and_trial
+  query_form: comparison
+  partition: development
+  question: >-
+    Who selects the discovery representative for a corporation or the Crown, and what additional showing and service are required to examine a knowledgeable non-party?
+  sources:
+  - rules::rule 237
+  - rules::rule 238
+- scenario_id: federal-evidence-04
+  lane: evidence_discovery_and_trial
+  query_form: workflow
+  partition: development
+  question: >-
+    What must an expert's affidavit or statement contain, which certificate must accompany it, and what conditions must be met before the expert's evidence is admissible at trial?
+  sources:
+  - rules::rule 52.2
+  - form::52.2
+  - rules::rule 279
+- scenario_id: federal-evidence-05
+  lane: evidence_discovery_and_trial
+  query_form: workflow
+  partition: development
+  question: >-
+    When may a party requisition a pre-trial conference, what must counsel certify, and which prescribed requisition and memorandum form is filed?
+  sources:
+  - rules::rule 258
+  - form::258
+- scenario_id: federal-evidence-06
+  lane: evidence_discovery_and_trial
+  query_form: multi_part
+  partition: development
+  question: >-
+    Who must serve and file the trial record, by when, and what documents must the record contain?
+  sources:
+  - rules::rule 268
+  - rules::rule 269
+- scenario_id: federal-evidence-07
+  lane: evidence_discovery_and_trial
+  query_form: comparison
+  partition: holdout
+  question: >-
+    What distinct orders are available to inspect, sample or test property and to preserve a witness's trial evidence through an out-of-court examination?
+  sources:
+  - rules::rule 249
+  - rules::rule 271
+- scenario_id: federal-evidence-08
+  lane: evidence_discovery_and_trial
+  query_form: multi_part
+  partition: holdout
+  question: >-
+    In a simplified action, when are the parties' affidavits due, how is expert evidence handled, and how does the Court's procedural chart describe the lead-up to trial?
+  sources:
+  - rules::rule 299
+  - simplified_chart::Simplified Action — Simplified Action PDF version — part 2
+
+- scenario_id: federal-filing-01
+  lane: filing_service_and_time
+  query_form: workflow
+  partition: development
+  question: >-
+    How is a Federal Court deadline calculated when the triggering event is known, including the treatment of the event day, periods shorter than seven days, weekends and holidays, and the last day?
+  sources:
+  - rules::rule 6
+  - interpretation::section 26
+  - interpretation::section 27
+  - deadline::Guideline — How to calculate the due date for service and filing of your documents — Deadlines - General
+  - deadline::Guideline — How to calculate the due date for service and filing of your documents — Holidays / Weekends
+- scenario_id: federal-filing-02
+  lane: filing_service_and_time
+  query_form: multi_part
+  partition: development
+  question: >-
+    Which deadlines exclude the December 21 to January 7 seasonal recess, which do not, and how is the July-August appeal rule different?
+  sources:
+  - rules::rule 6
+  - deadline::Guideline — How to calculate the due date for service and filing of your documents — Seasonal Recess (from December 21 to January 7)
+  - deadline::Guideline — How to calculate the due date for service and filing of your documents — Summer Recess (months of July and August)
+- scenario_id: federal-filing-03
+  lane: filing_service_and_time
+  query_form: comparison
+  partition: development
+  question: >-
+    When may all parties extend a Rules deadline by written consent, how long may that extension be, which deadlines are excluded, and when is a motion instead required?
+  sources:
+  - rules::rule 7
+  - rules::rule 8
+  - deadline::Guideline — How to calculate the due date for service and filing of your documents — Extension by consent (Rule 7)
+- scenario_id: federal-filing-04
+  lane: filing_service_and_time
+  query_form: workflow
+  partition: development
+  question: >-
+    A document has been uploaded through Federal Court E-Filing. When is it actually filed, what happens if it does not meet filing requirements, and why is the initial submission not enough?
+  sources:
+  - rules::rule 72
+  - efile::E-Filing — Filing deadlines
+  - efile::E-Filing — Overview of the Federal Court Electronic Filing System (E-Filing System)
+- scenario_id: federal-filing-05
+  lane: filing_service_and_time
+  query_form: workflow
+  partition: development
+  question: >-
+    After serving a Federal Court document electronically, how may service be proved, which affidavit or solicitor's certificate forms are available, and how should proof accompany an e-filed document?
+  sources:
+  - rules::rule 146
+  - form::146A
+  - form::146B
+  - 'efile::E-Filing — Serving documents and proof of service: 2 steps — Step 2 - Proof of service'
+- scenario_id: federal-filing-06
+  lane: filing_service_and_time
+  query_form: multi_part
+  partition: development
+  question: >-
+    How is an originating document personally served in an ordinary case and on the federal Crown, and what current Federal Court practice applies when the Registry issues the document electronically?
+  sources:
+  - rules::rule 127
+  - rules::rule 133
+  - general::31
+  - general::32
+- scenario_id: federal-filing-07
+  lane: filing_service_and_time
+  query_form: multi_part
+  partition: holdout
+  question: >-
+    How may a party consent to and later withdraw from electronic service under the Rules, and how does the Federal Court's current deemed-consent practice affect an email address placed on filed documents?
+  sources:
+  - rules::rule 141
+  - form::141A
+  - form::141B
+  - general::29
+  - general::30
+- scenario_id: federal-filing-08
+  lane: filing_service_and_time
+  query_form: workflow
+  partition: holdout
+  question: >-
+    Confidential material must be filed in a Federal Court matter. What must be separated and marked under the Rules, why must the ordinary E-Filing portal not be used, and what secure alternatives does the Court identify?
+  sources:
+  - rules::rule 152
+  - general::19 — (c)
+  - efile::E-Filing — Confidential documents – options
+
+- scenario_id: federal-applications-01
+  lane: applications_motions_and_management
+  query_form: workflow
+  partition: development
+  question: >-
+    How is an ordinary Federal Court judicial-review application commenced, what must its notice say, which prescribed form is used, and what should be checked before filing?
+  sources:
+  - rules::rule 300
+  - rules::rule 301
+  - form::301
+  - 'jr_check::Application for Judicial Review — Before filing your application for judicial review, have you:'
+- scenario_id: federal-applications-02
+  lane: applications_motions_and_management
+  query_form: multi_part
+  partition: development
+  question: >-
+    How many tribunal orders may an ordinary judicial-review application challenge, who must be named as respondents, and what does the Court's checklist require about identifying the decision and tribunal?
+  sources:
+  - rules::rule 302
+  - rules::rule 303
+  - 'jr_check::Application for Judicial Review — Before filing your application for judicial review, have you:'
+- scenario_id: federal-applications-03
+  lane: applications_motions_and_management
+  query_form: workflow
+  partition: development
+  question: >-
+    What are the successive deadlines for the applicant's and respondent's affidavits in an ordinary Federal Court application, and when are those materials deemed filed?
+  sources:
+  - rules::rule 306
+  - rules::rule 307
+- scenario_id: federal-applications-04
+  lane: applications_motions_and_management
+  query_form: workflow
+  partition: development
+  question: >-
+    After cross-examinations in an ordinary application, when are the applicant's record, respondent's record and requisition for hearing due, and which prescribed requisition is used?
+  sources:
+  - rules::rule 309
+  - rules::rule 310
+  - rules::rule 314
+  - form::314
+  - jr_chart::Application for Judicial Review — TYPICAL STEPS IN AN APPLICATION FOR JUDICIAL REVIEW OF A DECISION OF A FEDERAL BOARD, COMMISSION OR OTHER TRIBUNAL under section 18.1 of the Federal Courts Act
+- scenario_id: federal-applications-05
+  lane: applications_motions_and_management
+  query_form: workflow
+  partition: development
+  question: >-
+    A party needs relevant material held by the tribunal whose order is under review. How is the request made, may it be included in the notice of application, and what must the tribunal do or say within 20 days?
+  sources:
+  - rules::rule 317
+  - rules::rule 318
+- scenario_id: federal-applications-06
+  lane: applications_motions_and_management
+  query_form: workflow
+  partition: development
+  question: >-
+    How is a Federal Court motion with a hearing commenced, what notice and supporting evidence are required, when must it be served and filed, and what belongs in the moving record?
+  sources:
+  - rules::rule 359
+  - rules::rule 362
+  - rules::rule 363
+  - rules::rule 364
+  - form::359
+- scenario_id: federal-applications-07
+  lane: applications_motions_and_management
+  query_form: workflow
+  partition: holdout
+  question: >-
+    A party wants a Federal Court motion decided in writing. How is that request made, when is the respondent's record due, and how does the Court's motion chart distinguish this route from a motion with personal appearance?
+  sources:
+  - rules::rule 369
+  - motion_chart::Motion — TYPICAL STEPS IN A MOTION WITHOUT PERSONAL APPEARANCE (in writing)
+  - motion_chart::Motion — TYPICAL STEPS IN A MOTION WITH PERSONAL APPEARANCE AT A GENERAL SITTING
+- scenario_id: federal-applications-08
+  lane: applications_motions_and_management
+  query_form: workflow
+  partition: holdout
+  question: >-
+    When may interlocutory relief be requested informally by letter in Federal Court, what must the letter include, and when may the Court insist on a formal motion record or case-management conference?
+  sources:
+  - general::41
+  - general::42
+  - general::43
+- scenario_id: federal-access-01
+  lane: confidentiality_language_and_access
+  query_form: workflow
+  partition: development
+  question: >-
+    What must a party establish to obtain a Federal Court confidentiality order, how must confidential material be prepared, and what special filing route applies instead of ordinary E-Filing?
+  sources:
+  - rules::rule 151
+  - rules::rule 152
+  - general::19 — (c)
+  - efile::E-Filing — Confidential documents – options
+- scenario_id: federal-access-02
+  lane: confidentiality_language_and_access
+  query_form: multi_part
+  partition: development
+  question: >-
+    A filed Federal Court document includes AI-generated content. What declaration does current Court practice require, where must it appear, and does use of AI itself attract a negative inference?
+  sources:
+  - general::17
+  - 'efile::E-Filing — Notice to the Parties and the Profession: The use of artificial intelligence (AI)'
+- scenario_id: federal-access-03
+  lane: confidentiality_language_and_access
+  query_form: multi_part
+  partition: development
+  question: >-
+    What makes up the Federal Court's official court record, how can a person locate the case history, and how are non-confidential copies requested from the Registry?
+  sources:
+  - general::16
+  - general::37
+  - general::38
+- scenario_id: federal-access-04
+  lane: confidentiality_language_and_access
+  query_form: comparison
+  partition: development
+  question: >-
+    What procedural assistance may Federal Court Registry staff provide, and which choices or legal work must they refuse to make for a litigant?
+  sources:
+  - registry_services::Registry Services — The Registry — Registry staff can
+  - registry_services::Registry Services — The Registry — Registry staff cannot
+- scenario_id: federal-access-05
+  lane: confidentiality_language_and_access
+  query_form: workflow
+  partition: development
+  question: >-
+    May a person use either English or French in a federal court, what interpretation must the court make available on request, and how and when is a Federal Courts Rules interpreter request sent?
+  sources:
+  - languages::section 14
+  - languages::section 15
+  - rules::rule 31
+- scenario_id: federal-access-06
+  lane: confidentiality_language_and_access
+  query_form: workflow
+  partition: development
+  question: >-
+    How does a party, journalist or member of the public request a Federal Court of Appeal hearing recording, what redactions or restrictions may apply, and which request form is used?
+  sources:
+  - fca_direction::33
+  - fca_form::Audio recording request form
+- scenario_id: federal-access-07
+  lane: confidentiality_language_and_access
+  query_form: multi_part
+  partition: holdout
+  question: >-
+    When may a party ask that material be exempted from the Federal Court's online-access pilot, what must the request show, and does an exemption replace the need for a confidentiality or sealing order?
+  sources:
+  - general::22
+  - general::23
+  - general::25
+- scenario_id: federal-access-08
+  lane: confidentiality_language_and_access
+  query_form: comparison
+  partition: holdout
+  question: >-
+    How may the Federal Courts take evidence by commission, examination or affidavit, and what does current Federal Court guidance require when an affidavit is commissioned remotely?
+  sources:
+  - act::section 53
+  - general::36
+
+- scenario_id: federal-costs-01
+  lane: judgments_costs_and_enforcement
+  query_form: comparison
+  partition: development
+  question: >-
+    How does the Court's broad discretion over costs in an ordinary Federal Courts proceeding differ from the special-reasons rule for immigration, citizenship and refugee applications or appeals?
+  sources:
+  - rules::rule 400
+  - ir_rules::rule 22
+- scenario_id: federal-costs-02
+  lane: judgments_costs_and_enforcement
+  query_form: workflow
+  partition: development
+  question: >-
+    A party has an order entitling it to costs. Who assesses the costs, what must be filed to obtain an appointment, and what does the Court's guide add about that filing package?
+  sources:
+  - rules::rule 405
+  - rules::rule 406
+  - costs_guide::Filing a Bill of Costs — [2] Obtaining an appointment for an assessment
+- scenario_id: federal-costs-03
+  lane: judgments_costs_and_enforcement
+  query_form: multi_part
+  partition: development
+  question: >-
+    What information must a Federal Court bill of costs contain about services, columns, units and hours, and what entitlement documents accompany it when an assessment is requested?
+  sources:
+  - rules::rule 406
+  - rules::Tariff B, section 1 (2)
+  - costs_guide::Filing a Bill of Costs — [4] Preparing a Bill of Costs
+- scenario_id: federal-costs-04
+  lane: judgments_costs_and_enforcement
+  query_form: workflow
+  partition: development
+  question: >-
+    Unless the Court orders otherwise, which Tariff B column governs party-and-party costs, what is the currently published unit value, and where does the Court explain the applicable assessable services?
+  sources:
+  - rules::rule 407
+  - unit_value::Unit Value – Tariff B — Overview
+  - costs_guide::Filing a Bill of Costs — [6] Assessable Services
+- scenario_id: federal-costs-05
+  lane: judgments_costs_and_enforcement
+  query_form: workflow
+  partition: development
+  question: >-
+    A party disputes an assessment officer's costs assessment. What is the deadline and procedure for review, and how does the Court's bill-of-costs guide describe that step?
+  sources:
+  - rules::rule 414
+  - costs_guide::Filing a Bill of Costs — [8] Review of Assessment
+- scenario_id: federal-costs-06
+  lane: judgments_costs_and_enforcement
+  query_form: multi_part
+  partition: development
+  question: >-
+    What enforcement methods are available for a Federal Court money order, and which prescribed writ forms are used for seizure and sale or sequestration?
+  sources:
+  - rules::rule 425
+  - form::425A
+  - form::425B
+- scenario_id: federal-costs-07
+  lane: judgments_costs_and_enforcement
+  query_form: workflow
+  partition: holdout
+  question: >-
+    How does a Federal Court judgment creditor begin garnishment, which Canadian and foreign debts may be attached, and which notice and requisition forms are used?
+  sources:
+  - rules::rule 449
+  - form::449A
+  - form::449B
+- scenario_id: federal-costs-08
+  lane: judgments_costs_and_enforcement
+  query_form: comparison
+  partition: holdout
+  question: >-
+    How may a qualifying tribunal order be placed into the Federal Court enforcement process, and how does that differ from obtaining substitute performance when a person disobeys an order to do an act?
+  sources:
+  - rules::rule 424
+  - rules::rule 431
+- scenario_id: federal-costs-10
+  lane: judgments_costs_and_enforcement
+  query_form: multi_part
+  partition: development
+  question: >-
+    For production of each additional grouping of up to 1,000 documents under Tariff B, what is the maximum number of groupings, what unit ranges apply in columns 1, 2 and 3, and which column governs party-and-party costs unless the Court orders otherwise?
+  sources:
+  - rules::Tariff B, section 4 (3), Table 1, item 15
+  - rules::rule 407
+- scenario_id: federal-appeals-01
+  lane: appeals_and_fca
+  query_form: workflow
+  partition: development
+  question: >-
+    How is an appeal from the Federal Court to the Federal Court of Appeal commenced, what must the notice contain, which form is used, and what statutory appeal deadlines apply to final and interlocutory judgments?
+  sources:
+  - act::section 27
+  - rules::rule 337
+  - form::337
+- scenario_id: federal-appeals-02
+  lane: appeals_and_fca
+  query_form: workflow
+  partition: development
+  question: >-
+    After a notice of appeal is filed, when and how must the parties settle the appeal-book contents, what happens if they cannot agree, and what documents and certificate belong in the resulting appeal book?
+  sources:
+  - rules::rule 343
+  - rules::rule 344
+  - form::344
+- scenario_id: federal-appeals-03
+  lane: appeals_and_fca
+  query_form: workflow
+  partition: development
+  question: >-
+    What is the sequence and timing for filing the appeal book, the appellant's and respondent's memoranda, and the requisition for hearing in the Federal Court of Appeal?
+  sources:
+  - rules::rule 345
+  - rules::rule 346
+  - rules::rule 347
+  - form::347
+- scenario_id: federal-appeals-04
+  lane: appeals_and_fca
+  query_form: comparison
+  partition: development
+  question: >-
+    Within what time must a respondent appear in a Federal Court appeal, when is a cross-appeal required instead, and which prescribed forms distinguish the two choices?
+  sources:
+  - rules::rule 341
+  - form::341A
+  - form::341B
+- scenario_id: federal-appeals-05
+  lane: appeals_and_fca
+  query_form: workflow
+  partition: development
+  question: >-
+    What practical steps should counsel take to make an FCA electronic record searchable and navigable, including OCR and bookmarks, and what file-size limit does the e-filing guide identify?
+  sources:
+  - fca_efile::Federal Court of Appeal Electronic Filing System — E-Filing Guide — Formatting your documents for e-filing — Using OCR to make a document searchable
+  - fca_efile::Federal Court of Appeal Electronic Filing System — E-Filing Guide — Formatting your documents for e-filing — Adding bookmarks
+  - fca_efile::Federal Court of Appeal Electronic Filing System — E-Filing Guide — Formatting your documents for e-filing — Reducing your file size
+- scenario_id: federal-appeals-06
+  lane: appeals_and_fca
+  query_form: workflow
+  partition: development
+  question: >-
+    An FCA filing is both urgent and confidential. What does the e-filing guide say to do in each respect, and what security requirements apply if the Court permits confidential electronic delivery outside the portal?
+  sources:
+  - fca_efile::Federal Court of Appeal Electronic Filing System — E-Filing Guide — The e-filing process — Urgent matters
+  - fca_efile::Federal Court of Appeal Electronic Filing System — E-Filing Guide — The e-filing process — Confidential documents
+  - fca_direction::17
+  - fca_direction::18
+- scenario_id: federal-appeals-07
+  lane: appeals_and_fca
+  query_form: workflow
+  partition: holdout
+  question: >-
+    When may the Federal Court of Appeal consider an informal motion by letter, what must the request contain, and when may the Court still require a formal motion?
+  sources:
+  - fca_direction::33.1
+  - fca_direction::33.2
+  - fca_direction::33.3
+- scenario_id: federal-appeals-08
+  lane: appeals_and_fca
+  query_form: multi_part
+  partition: holdout
+  question: >-
+    What are the FCA's presumptive hearing modes for appeals, applications and motions, how strictly are adjournments treated after a date is fixed, and when can parties learn the panel composition?
+  sources:
+  - fca_direction::35
+  - fca_direction::41
+  - fca_direction::43
+- scenario_id: federal-specialized-01
+  lane: specialized_proceedings_and_court_policy
+  query_form: comparison
+  partition: development
+  question: >-
+    When do the Federal Court's complex-proceedings guidelines apply, and which guidance prevails if they conflict with the Consolidated General Practice Guidelines?
+  sources:
+  - complex::1
+  - complex::2
+- scenario_id: federal-specialized-02
+  lane: specialized_proceedings_and_court_policy
+  query_form: multi_part
+  partition: development
+  question: >-
+    In a complex proceeding expected to require a 12-day trial, what is the default maximum oral discovery for each party being examined, what follow-up is contemplated, and when and for how long may a refusal motion be brought?
+  sources:
+  - complex::7
+  - complex::10
+  - rules::rule 235
+- scenario_id: federal-specialized-03
+  lane: specialized_proceedings_and_court_policy
+  query_form: workflow
+  partition: holdout
+  question: >-
+    Before trial in a complex Federal Court proceeding, when should the trial-management conference occur, when should demonstrative evidence and objections be exchanged, and when are the proposed trial schedule, agreed facts, and joint book of documents due?
+  sources:
+  - complex::15
+  - complex::16
+  - complex::18
+  - complex::24
+- scenario_id: federal-specialized-04
+  lane: specialized_proceedings_and_court_policy
+  query_form: comparison
+  partition: development
+  question: >-
+    How do the complex-proceedings guidelines apply the Rules' limit on expert witnesses, and when and in what formats are expert reports in chief to be submitted before trial?
+  sources:
+  - evidence::section 7
+  - rules::rule 52.4
+  - complex::11
+  - complex::14
+- scenario_id: federal-specialized-05
+  lane: specialized_proceedings_and_court_policy
+  query_form: workflow
+  partition: development
+  question: >-
+    How is a PM(NOC) action started within the statutory period, what must accompany the statement of claim, when must the second person respond, and when must the first person requisition the initial case-management conference?
+  sources:
+  - pmnoc::section 6
+  - complex::30
+  - complex::31
+  - complex::32
+- scenario_id: federal-specialized-06
+  lane: specialized_proceedings_and_court_policy
+  query_form: multi_part
+  partition: development
+  question: >-
+    What target dates govern completion of discovery and service of expert reports in a PM(NOC) action, and by when should a motion for leave to file reply expert evidence be made?
+  sources:
+  - complex::35
+  - complex::36
+  - pmnoc_checklist::51
+- scenario_id: federal-specialized-07
+  lane: specialized_proceedings_and_court_policy
+  query_form: comparison
+  partition: holdout
+  question: >-
+    In a PM(NOC) action, how is confidential information exchanged with the statement of claim protected, when may the Court impose confidentiality terms, and what caution applies when using the Court's model orders?
+  sources:
+  - pmnoc::section 6.03
+  - pmnoc::section 6.06
+  - pmnoc_checklist::14
+  - model_orders::Model Orders — limitations
+- scenario_id: federal-specialized-08
+  lane: specialized_proceedings_and_court_policy
+  query_form: multi_part
+  partition: development
+  question: >-
+    How does the statutory restriction on issuing a notice of compliance interact with the Court's target for bringing a PM(NOC) action to trial, and what is the ordinary maximum trial length under the specialized guidelines?
+  sources:
+  - pmnoc::section 7
+  - pmnoc_checklist::3
+  - complex::43
+- scenario_id: federal-specialized-09
+  lane: specialized_proceedings_and_court_policy
+  query_form: workflow
+  partition: development
+  question: >-
+    When should a streamlined pre-trial conference occur in a PM(NOC) proceeding, who should participate, and what settlement purpose and procedural rules govern it?
+  sources:
+  - rules::rule 260
+  - complex::38
+  - pmnoc_checklist::25
+- scenario_id: federal-specialized-10
+  lane: specialized_proceedings_and_court_policy
+  query_form: workflow
+  partition: development
+  question: >-
+    What sequence and target intervals does the PM(NOC) timetable set for inter partes testing, expert reports in chief, responding reports, reply reports, and a motion for leave to file reply evidence?
+  sources:
+  - pmnoc_checklist::41
+  - pmnoc_checklist::43
+  - pmnoc_checklist::46
+  - pmnoc_checklist::49
+  - pmnoc_checklist::51
+- scenario_id: federal-specialized-11
+  lane: specialized_proceedings_and_court_policy
+  query_form: workflow
+  partition: holdout
+  question: >-
+    On an appeal from the Registrar of Trademarks under subsection 56(1), what must a party do if it seeks leave to file new evidence, who decides that request, and how is the schedule established after case management begins?
+  sources:
+  - rules::rule 300
+  - complex::45
+  - complex::46
+  - complex::47
+- scenario_id: federal-specialized-12
+  lane: specialized_proceedings_and_court_policy
+  query_form: workflow
+  partition: development
+  question: >-
+    What steps do the specialized guidelines require before a summary-judgment or summary-trial motion is brought, what should be addressed at the first case-management conference, and when should the procedural determination be made?
+  sources:
+  - complex::48
+  - complex::49
+  - complex::50
+  - complex::55
+- scenario_id: federal-specialized-13
+  lane: specialized_proceedings_and_court_policy
+  query_form: workflow
+  partition: development
+  question: >-
+    How may the Federal Court use an assessor as a neutral advisor on Indigenous law or traditions, and what consultation and party-submission process precedes an appointment?
+  sources:
+  - rules::rule 52
+  - indigenous::Practice Guidelines for Aboriginal Law Proceedings (4th Edition) — Flexible Procedures — Appointment of a Neutral Advisor Regarding Indigenous Law or Traditions — part 1
+  - indigenous::1
+  - indigenous::3
+  - indigenous::8
+- scenario_id: federal-specialized-14
+  lane: specialized_proceedings_and_court_policy
+  query_form: workflow
+  partition: holdout
+  question: >-
+    What should parties address in advance when planning Elder testimony and oral-history evidence, including disclosure, the choice of interpreter or translator, hearing location, Indigenous protocols, and objections?
+  sources:
+  - indigenous::14
+  - indigenous::34
+  - indigenous::40
+  - indigenous::66
+  - indigenous::97
+- scenario_id: federal-specialized-15
+  lane: specialized_proceedings_and_court_policy
+  query_form: comparison
+  partition: development
+  question: >-
+    In an Indigenous-law application for judicial review, what evidence is ordinarily reviewed, and how may a party obtain relevant material that was before the original decision-maker but is not in the party's possession?
+  sources:
+  - indigenous::Practice Guidelines for Aboriginal Law Proceedings (4th Edition) — Practice Guidelines — Applications for Judicial Review — Affidavit Evidence — part 1
+  - rules::rule 317
+  - rules::rule 318
+- scenario_id: federal-specialized-16
+  lane: specialized_proceedings_and_court_policy
+  query_form: multi_part
+  partition: development
+  question: >-
+    When does the Federal Court require a declaration that litigation material contains AI-generated content, which materials are excluded, where should the declaration appear, and what sample wording does the Court provide?
+  sources:
+  - ai::Notice on the Use of Artificial Intelligence in Court Proceedings — Overview
+  - ai::Notice on the Use of Artificial Intelligence in Court Proceedings — Declaration for AI-Generated Content
+  - ai::Notice on the Use of Artificial Intelligence in Court Proceedings — Declaration for AI-Generated Content — Sample Declaration
+- scenario_id: federal-specialized-17
+  lane: specialized_proceedings_and_court_policy
+  query_form: comparison
+  partition: holdout
+  question: >-
+    What does the Federal Court expect from counsel who takes over a file containing earlier material that may have used AI, and what verification responsibilities apply to AI-created content and cited authorities?
+  sources:
+  - general::17
+  - ai::Notice on the Use of Artificial Intelligence in Court Proceedings — Declaration for AI-Generated Content
+  - ai::Notice on the Use of Artificial Intelligence in Court Proceedings — Principles on the Use of AI
+- scenario_id: federal-specialized-18
+  lane: specialized_proceedings_and_court_policy
+  query_form: comparison
+  partition: development
+  question: >-
+    Which official Federal Court model documents address protective terms, confidentiality, and interim sealing, what Rule supports a confidentiality order, and why should the model language not be treated as presumptively required?
+  sources:
+  - rules::rule 151
+  - model_orders::Model Orders — limitations
+  - model_orders::Model Protective Order
+  - model_orders::Model Confidentiality Order
+  - model_orders::Model Interim Sealing Order
+- scenario_id: federal-specialized-19
+  lane: specialized_proceedings_and_court_policy
+  query_form: comparison
+  partition: development
+  question: >-
+    What changed for Income Tax Act motions in Montreal on July 1, 2024, and where may those motions now be made under the general-sittings regime?
+  sources:
+  - rules::rule 34
+  - ita::Days for Income Tax Act Motions at Montreal — Overview
+- scenario_id: federal-specialized-20
+  lane: specialized_proceedings_and_court_policy
+  query_form: multi_part
+  partition: development
+  question: >-
+    Under the Federal Court's Rule 23.1 retention schedule, how long may files be kept when they were not adjudicated on the merits versus adjudicated on the merits, which records remain permanently, and what advance notice precedes destruction?
+  sources:
+  - rules::rule 23.1
+  - retention::Document Retention Schedule — Retention Schedule — Files Not Adjudicated on the Merits
+  - retention::Document Retention Schedule — Retention Schedule — Files Adjudicated on the Merits
+  - retention::Document Retention Schedule — Retention Schedule — Advance Notice
+
+- scenario_id: federal-immigration-start-01
+  lane: immigration_commencement_and_records
+  query_form: workflow
+  partition: development
+  question: >-
+    An immigration or refugee decision made in Canada is being challenged in Federal Court. What is the deadline to commence, why is leave required, what must the application contain, and which prescribed form starts the case?
+  sources:
+  - irpa::section 72
+  - ir_rules::rule 5
+  - ir_form::IR-1
+  - 'immigration_guide::Application for leave and for judicial review (Form IR-1):'
+- scenario_id: federal-immigration-start-02
+  lane: immigration_commencement_and_records
+  query_form: workflow
+  partition: development
+  question: >-
+    The immigration matter arose outside Canada and the application is already late. What commencement period applies, where must the extension request be made, and when and on what materials will that request be decided?
+  sources:
+  - irpa::section 72
+  - ir_rules::rule 6
+  - ir_form::IR-1
+- scenario_id: federal-immigration-start-03
+  lane: immigration_commencement_and_records
+  query_form: comparison
+  partition: development
+  question: >-
+    How does commencement of a Federal Court citizenship judicial review differ from an immigration judicial review as to the governing statute and deadline, and which Rules and prescribed application form do they share?
+  sources:
+  - citizenship::section 22.1
+  - irpa::section 72
+  - ir_rules::rule 5
+  - ir_form::IR-1
+- scenario_id: federal-immigration-start-04
+  lane: immigration_commencement_and_records
+  query_form: multi_part
+  partition: development
+  question: >-
+    Before filing an immigration leave application, what decision, notice, relief, grounds and language information must be included, and what does the Court's current checklist add to the prescribed IR-1 requirements?
+  sources:
+  - ir_rules::rule 5
+  - ir_form::IR-1
+  - 'immigration_check::Before filing your application for leave and for judicial review, have you:'
+- scenario_id: federal-immigration-start-05
+  lane: immigration_commencement_and_records
+  query_form: workflow
+  partition: development
+  question: >-
+    How is an immigration leave application served, when must proof of service be filed, and what does the Court's filing guide say about proving service of the certified copy?
+  sources:
+  - irpa::section 72
+  - ir_rules::rule 7
+  - immigration_guide::Proof of Service of the application
+- scenario_id: federal-immigration-start-06
+  lane: immigration_commencement_and_records
+  query_form: workflow
+  partition: development
+  question: >-
+    A respondent intends to oppose an immigration leave application. What must be served on the applicant and tribunal, when must it be filed with proof of service, what happens if it is omitted, and which form is used?
+  sources:
+  - ir_rules::rule 8
+  - ir_form::IR-2
+  - immigration_guide::Notice of Appearance
+- scenario_id: federal-immigration-start-07
+  lane: immigration_commencement_and_records
+  query_form: workflow
+  partition: development
+  question: >-
+    The applicant has not received the tribunal's written reasons. What must the application say, which request does the Registry send, what must the tribunal then provide, and which prescribed form carries the request?
+  sources:
+  - ir_rules::rule 9
+  - ir_form::IR-3
+  - immigration_guide::Tribunal's Decision and Reasons
+- scenario_id: federal-immigration-start-08
+  lane: immigration_commencement_and_records
+  query_form: comparison
+  partition: development
+  question: >-
+    The immigration applicant already has the tribunal's reasons. What is the baseline applicant-record deadline under the Rules and guide, and what current special order changes the practical deadline?
+  sources:
+  - ir_rules::rule 10
+  - immigration_guide::Applicant’s Record
+  - backlog::1
+  - backlog::2
+- scenario_id: federal-immigration-start-09
+  lane: immigration_commencement_and_records
+  query_form: workflow
+  partition: development
+  question: >-
+    The immigration applicant did not have reasons when the case began and later receives them. From what event does the Rules deadline run, and how much additional time does the current backlog order grant?
+  sources:
+  - ir_rules::rule 10
+  - backlog::3
+  - immigration_guide::Applicant’s Record
+- scenario_id: federal-immigration-start-10
+  lane: immigration_commencement_and_records
+  query_form: multi_part
+  partition: holdout
+  question: >-
+    What documents must the perfected immigration applicant's record contain, in what order and format, and how does the official filing guide supplement the Rules?
+  sources:
+  - ir_rules::rule 10
+  - immigration_guide::Contents of the Applicant’s Record
+- scenario_id: federal-immigration-start-11
+  lane: immigration_commencement_and_records
+  query_form: workflow
+  partition: holdout
+  question: >-
+    After the applicant's record is served, what affidavits and memorandum must an opposing respondent serve and file, when are they due, and when may the applicant deliver a reply memorandum?
+  sources:
+  - ir_rules::rule 11
+  - ir_rules::rule 13
+  - immigration_guide::Respondent's Affidavits and Memorandum of Argument
+  - immigration_guide::Reply Memorandum
+- scenario_id: federal-immigration-start-12
+  lane: immigration_commencement_and_records
+  query_form: comparison
+  partition: holdout
+  question: >-
+    Before leave is granted, what evidence may an immigration affidavit contain, when is cross-examination permitted, and when may the judge determine leave on the materials already filed?
+  sources:
+  - ir_rules::rule 12
+  - ir_rules::rule 14
+- scenario_id: federal-immigration-post-leave-01
+  lane: immigration_post_leave_and_appeals
+  query_form: workflow
+  partition: development
+  question: >-
+    When may the Federal Court decide an immigration leave application without further notice, and what additional tribunal material may the judge request before deciding?
+  sources:
+  - ir_rules::rule 14
+  - immigration_guide::Disposition of Application for Leave
+- scenario_id: federal-immigration-post-leave-02
+  lane: immigration_post_leave_and_appeals
+  query_form: multi_part
+  partition: development
+  question: >-
+    If immigration leave is granted, what hearing details and post-leave deadlines must the order set, and when must the judicial-review hearing occur?
+  sources:
+  - ir_rules::rule 15
+  - irpa::section 74
+  - immigration_guide::If leave is granted
+- scenario_id: federal-immigration-post-leave-03
+  lane: immigration_post_leave_and_appeals
+  query_form: workflow
+  partition: development
+  question: >-
+    After an immigration leave order, what must the tribunal's certified record contain, how must it be organized, and to whom is it sent?
+  sources:
+  - ir_rules::rule 17
+  - immigration_guide::The Tribunal's Record
+- scenario_id: federal-immigration-post-leave-04
+  lane: immigration_post_leave_and_appeals
+  query_form: multi_part
+  partition: development
+  question: >-
+    What statutory window governs the immigration judicial-review hearing after leave, what does the hearing allow each party to do, and what timing information appears in the leave order?
+  sources:
+  - irpa::section 74
+  - ir_rules::rule 15
+  - immigration_guide::Judicial review hearing
+- scenario_id: federal-immigration-post-leave-05
+  lane: immigration_post_leave_and_appeals
+  query_form: workflow
+  partition: development
+  question: >-
+    Before judgment on an immigration or citizenship judicial review, how does a party ask the judge to certify a serious question of general importance, and why does certification matter to an appeal?
+  sources:
+  - ir_rules::rule 18
+  - irpa::section 74
+  - citizenship::section 22.2
+  - immigration_guide::Certified question and right to appeal
+- scenario_id: federal-immigration-post-leave-06
+  lane: immigration_post_leave_and_appeals
+  query_form: workflow
+  partition: development
+  question: >-
+    A certified immigration judgment is being appealed. When must the FCA notice of appeal be filed and served, which prescribed form is used, and what extension route is available?
+  sources:
+  - ir_rules::rule 20
+  - ir_form::IR-4
+  - irpa::section 74
+- scenario_id: federal-immigration-post-leave-07
+  lane: immigration_post_leave_and_appeals
+  query_form: comparison
+  partition: development
+  question: >-
+    What filing fee applies to an immigration leave application or notice of appeal, and how does the special costs rule differ from ordinary Federal Courts costs discretion?
+  sources:
+  - ir_rules::rule 23
+  - ir_rules::rule 22
+  - rules::rule 400
+  - immigration_guide::Filing fee
+- scenario_id: federal-immigration-post-leave-08
+  lane: immigration_post_leave_and_appeals
+  query_form: comparison
+  partition: development
+  question: >-
+    May parties vary an immigration Rules deadline by consent, and how does that special restriction differ from the ordinary Federal Courts Rules mechanisms for consent extensions and motions to extend time?
+  sources:
+  - ir_rules::rule 21
+  - rules::rule 7
+  - rules::rule 8
+- scenario_id: federal-immigration-post-leave-09
+  lane: immigration_post_leave_and_appeals
+  query_form: workflow
+  partition: development
+  question: >-
+    When may an immigration judicial review be determined entirely in writing, what joint request must represented parties file, and is the judge bound to decide without oral argument?
+  sources:
+  - ir_guidelines::69
+  - ir_guidelines::70
+  - ir_guidelines::71
+  - ir_guidelines::72
+- scenario_id: federal-immigration-post-leave-10
+  lane: immigration_post_leave_and_appeals
+  query_form: comparison
+  partition: holdout
+  question: >-
+    What is the usual maximum hearing time for an immigration or citizenship judicial review, how is the limit different for study permits, work permits and temporary resident visas, and how is extra time requested before or after leave?
+  sources:
+  - ir_guidelines::40
+  - ir_guidelines::64
+  - ir_guidelines::66 — (a)
+  - ir_guidelines::66 — (b)
+- scenario_id: federal-immigration-post-leave-11
+  lane: immigration_post_leave_and_appeals
+  query_form: workflow
+  partition: holdout
+  question: >-
+    An applicant wants the tribunal ordered to produce a transcript of its oral hearing. Where can the request and grounds be placed, and on what materials will the motion be decided?
+  sources:
+  - ir_guidelines::41
+  - ir_guidelines::42
+- scenario_id: federal-immigration-post-leave-12
+  lane: immigration_post_leave_and_appeals
+  query_form: comparison
+  partition: holdout
+  question: >-
+    How and when may parties identify non-availability before leave, how is a scheduling change requested within seven days after leave, and what is required outside those windows?
+  sources:
+  - ir_guidelines::9
+  - ir_guidelines::10
+  - ir_guidelines::11
+
+- scenario_id: federal-immigration-urgent-01
+  lane: immigration_urgent_and_settlement
+  query_form: workflow
+  partition: development
+  question: >-
+    What notice ordinarily applies to a motion to stay removal from Canada, how is the hearing date obtained, and what should be done if the motion cannot reasonably be brought at least three days before removal?
+  sources:
+  - rules::rule 362
+  - ir_guidelines::12
+  - ir_guidelines::16
+- scenario_id: federal-immigration-urgent-02
+  lane: immigration_urgent_and_settlement
+  query_form: multi_part
+  partition: development
+  question: >-
+    What must an immigration stay motion record contain about related decisions, the injunction test and cited evidence, and why must the record stand on its own rather than rely on the Registry to retrieve other files?
+  sources:
+  - ir_guidelines::13 — (b)
+  - ir_guidelines::13 — (c)
+  - ir_guidelines::13 — (f)
+  - ir_guidelines::13 — (h)
+- scenario_id: federal-immigration-urgent-03
+  lane: immigration_urgent_and_settlement
+  query_form: workflow
+  partition: development
+  question: >-
+    What information must the written alert for an urgent removal-stay motion give the Court about notice, removal timing, urgency, filing and hearing availability?
+  sources:
+  - ir_guidelines::15
+  - ir_guidelines::16
+  - ir_guidelines::16 — list 2 — (a)
+  - ir_guidelines::16 — list 2 — (b)
+  - ir_guidelines::16 — list 2 — (c)
+- scenario_id: federal-immigration-urgent-04
+  lane: immigration_urgent_and_settlement
+  query_form: multi_part
+  partition: development
+  question: >-
+    Why are removal-stay motions filed after 9 p.m. for removal the next morning strongly discouraged, and what should an applicant do when a timely CBSA deferral request remains unanswered?
+  sources:
+  - ir_guidelines::17
+  - ir_guidelines::18
+- scenario_id: federal-immigration-urgent-05
+  lane: immigration_urgent_and_settlement
+  query_form: workflow
+  partition: development
+  question: >-
+    The Minister seeks an urgent interim stay of an Immigration Division release order. Whom must counsel contact, what must the Rule 35(2) letter contain, and how does the unrepresented respondent communicate a position?
+  sources:
+  - ir_guidelines::19
+  - ir_guidelines::21
+  - ir_guidelines::22
+  - ir_guidelines::23
+- scenario_id: federal-immigration-urgent-06
+  lane: immigration_urgent_and_settlement
+  query_form: workflow
+  partition: development
+  question: >-
+    After an Immigration Division release order is challenged, when must the audio and transcript be provided, how will an opposed interim request usually be heard, and what follows if an interim stay is granted?
+  sources:
+  - ir_guidelines::24
+  - ir_guidelines::25
+  - ir_guidelines::26
+- scenario_id: federal-immigration-urgent-07
+  lane: immigration_urgent_and_settlement
+  query_form: workflow
+  partition: development
+  question: >-
+    A detainee seeks urgent expedited review of an Immigration Division detention order. Who must be alerted, what application and letter are filed, and what facts and proposed schedule must the letter address?
+  sources:
+  - ir_guidelines::29
+  - ir_guidelines::30
+  - ir_guidelines::31
+- scenario_id: federal-immigration-urgent-08
+  lane: immigration_urgent_and_settlement
+  query_form: multi_part
+  partition: development
+  question: >-
+    If expedited detention review is granted, what deadlines and production directions may the Court set, what must the Immigration Division provide within 24 hours and afterward, and how may materials be served and filed?
+  sources:
+  - ir_guidelines::34
+  - ir_guidelines::35
+  - ir_guidelines::36
+  - ir_guidelines::37
+- scenario_id: federal-immigration-urgent-09
+  lane: immigration_urgent_and_settlement
+  query_form: workflow
+  partition: development
+  question: >-
+    When are the Federal Court's immigration settlement procedures available, what notice is filed if the case does not settle, and what route ordinarily follows settlement of a ministerial decision?
+  sources:
+  - ir_guidelines::43
+  - ir_guidelines::44
+  - 'settlements::NOTICE #1: NOTICE OF NON-SETTLEMENT'
+- scenario_id: federal-immigration-urgent-10
+  lane: immigration_urgent_and_settlement
+  query_form: comparison
+  partition: holdout
+  question: >-
+    How do a consent discontinuance and a unilateral discontinuance differ in an immigration judicial review, and which settlement notice is used when no Court order is requested?
+  sources:
+  - ir_guidelines::44
+  - ir_guidelines::45
+  - 'settlements::NOTICE #2: NOTICE OF DISCONTINUANCE'
+- scenario_id: federal-immigration-urgent-11
+  lane: immigration_urgent_and_settlement
+  query_form: workflow
+  partition: holdout
+  question: >-
+    The parties settle review of an Immigration and Refugee Board decision and want a consent judgment. What must their informal request contain, which notice and draft judgment are used, and may the judge refuse to issue the consent order?
+  sources:
+  - ir_guidelines::46
+  - ir_guidelines::47
+  - 'settlements::NOTICE #3: NOTICE OF SETTLEMENT and REQUEST for JUDGMENT ON CONSENT'
+  - settlements::ANNEX B – JUDGMENT ON CONSENT
+- scenario_id: federal-immigration-urgent-12
+  lane: immigration_urgent_and_settlement
+  query_form: workflow
+  partition: holdout
+  question: >-
+    Before alleging former counsel's incompetence in an immigration judicial review, what investigation, notice and response steps must current counsel take, and how is silence from former counsel reported to the Court?
+  sources:
+  - ir_guidelines::50
+  - ir_guidelines::51
+  - ir_guidelines::54
+  - ir_guidelines::56
+
+- scenario_id: federal-immigration-current-01
+  lane: immigration_current_orders_and_operations
+  query_form: multi_part
+  partition: development
+  question: >-
+    Which earlier immigration backlog extension orders were rescinded in August 2026, and what is the current total time to perfect a leave application when the applicant already had the tribunal's reasons?
+  sources:
+  - backlog::1
+  - backlog::2
+  - ir_rules::rule 10
+  - ir_guidelines::4 — (a)
+- scenario_id: federal-immigration-current-02
+  lane: immigration_current_orders_and_operations
+  query_form: workflow
+  partition: development
+  question: >-
+    Under the current backlog order, when is the record due if the applicant began without written reasons, and how is that calculated from the baseline Rules deadline?
+  sources:
+  - backlog::3
+  - ir_rules::rule 9
+  - ir_rules::rule 10
+- scenario_id: federal-immigration-current-03
+  lane: immigration_current_orders_and_operations
+  query_form: comparison
+  partition: development
+  question: >-
+    Why is a mandamus leave application treated differently from a decision-review application, when is its record due under the current order, and what does the practice guideline say about requesting tribunal reasons?
+  sources:
+  - backlog::4
+  - ir_guidelines::58
+  - ir_guidelines::60
+  - ir_guidelines::61
+- scenario_id: federal-immigration-current-04
+  lane: immigration_current_orders_and_operations
+  query_form: workflow
+  partition: development
+  question: >-
+    What must an applicant show to obtain more time beyond the current 90-day backlog extension, and is a formal motion still required when the respondent consents?
+  sources:
+  - backlog::5
+  - ir_guidelines::4 — (b)
+  - ir_rules::rule 21
+- scenario_id: federal-immigration-current-05
+  lane: immigration_current_orders_and_operations
+  query_form: workflow
+  partition: development
+  question: >-
+    When may immediate family members challenge more than one immigration decision in one leave application, what relationships and common issues must be identified, and how may the respondent object?
+  sources:
+  - family_order::1
+  - family_order::2
+  - family_order::4
+  - ir_guidelines::7
+- scenario_id: federal-immigration-current-06
+  lane: immigration_current_orders_and_operations
+  query_form: comparison
+  partition: development
+  question: >-
+    What current page limit applies to memoranda in study-permit, work-permit and temporary-resident-visa reviews, and how does that special order relate to the guideline's reduced hearing time?
+  sources:
+  - reduced_order::Order
+  - ir_guidelines::64
+  - ir_guidelines::65
+- scenario_id: federal-immigration-current-07
+  lane: immigration_current_orders_and_operations
+  query_form: workflow
+  partition: development
+  question: >-
+    What cases fall within the August 2026 C-12 special-management order, who manages them, and what happens to the proceedings and all timelines pending a further direction?
+  sources:
+  - c12::1
+  - c12::2
+  - c12::3
+- scenario_id: federal-immigration-current-08
+  lane: immigration_current_orders_and_operations
+  query_form: workflow
+  partition: development
+  question: >-
+    How does an applicant in a C-12 constitutional challenge request anonymity, what provisional redaction follows filing, and what special 30-day requirement applies to cases already before the Court?
+  sources:
+  - c12::4
+  - c12::5
+  - c12::6
+  - ir_rules::rule 8.1
+  - ir_form::IR-5
+- scenario_id: federal-immigration-current-09
+  lane: immigration_current_orders_and_operations
+  query_form: comparison
+  partition: development
+  question: >-
+    Who may represent a person in a Federal Court immigration, refugee or citizenship matter, why is an immigration consultant generally insufficient, and what exceptional route exists for another non-lawyer?
+  sources:
+  - representation::Overview
+  - rules::rule 119
+- scenario_id: federal-immigration-current-10
+  lane: immigration_current_orders_and_operations
+  query_form: workflow
+  partition: holdout
+  question: >-
+    What does the Court's online IR-1 tool generate, what happens to the information entered, and what further step is still required because completing the tool does not file the application?
+  sources:
+  - ir1_online::Overview
+  - ir_form::IR-1
+- scenario_id: federal-fca-guidance-01
+  lane: appeals_and_fca
+  query_form: comparison
+  partition: development
+  question: >-
+    A client wants to challenge a federal decision in the Federal Court of Appeal. How do an appeal and an application for judicial review differ in jurisdiction, subject matter, originating document, governing procedure and the way evidence ordinarily reaches the Court?
+  sources:
+  - fca_comparison::Some key differences between appeals and applications for judicial review — Overview
+  - act::section 27
+  - act::section 28
+  - rules::rule 301
+- scenario_id: federal-immigration-current-12
+  lane: immigration_current_orders_and_operations
+  query_form: workflow
+  partition: holdout
+  question: >-
+    Which immigration judicial reviews are eligible for determination entirely in writing, how and when do the parties opt in, and what reply right must a leave order preserve?
+  sources:
+  - ir_guidelines::69
+  - ir_guidelines::70
+  - ir_guidelines::71
+  - ir_guidelines::72
+
+- scenario_id: federal-actions-09
+  lane: actions_and_pleadings
+  query_form: comparison
+  partition: development
+  question: >-
+    A proceeding is brought against the federal Crown. In whose name may it be taken, how do the statute and Rule 133 work together to serve the originating document, and what additional notice and leave are required before default judgment may be entered?
+  sources:
+  - crown::section 23
+  - rules::rule 133
+  - crown::section 25
+  - rules::rule 210
+- scenario_id: federal-applications-09
+  lane: applications_motions_and_management
+  query_form: comparison
+  partition: development
+  question: >-
+    What limited task may a party perform through the Federal Court's E-Motion service, what may be sent through E-Order, and which documents cannot be submitted through either service?
+  sources:
+  - emotion::E-Motion — Overview
+  - eorder::E-Order — Overview
+- scenario_id: federal-costs-09
+  lane: judgments_costs_and_enforcement
+  query_form: workflow
+  partition: development
+  question: >-
+    After a money judgment against the federal Crown becomes executable, why may the judgment creditor not use ordinary execution, when must the Administrator issue and transmit a certificate of judgment, and how is the award then paid?
+  sources:
+  - crown::section 29
+  - rules::rule 474
+  - crown::section 30
+- scenario_id: federal-appeals-09
+  lane: appeals_and_fca
+  query_form: multi_part
+  partition: development
+  question: >-
+    Is use of the Federal Court of Appeal's E-Filing system mandatory, what source agreements must a user make, when is a transmitted document actually filed, who bears deadline risk during an outage, and how long must original signed paper documents and affidavits be retained and produced?
+  sources:
+  - fca_efile_intro::Terms and Conditions — Overview
+  - fca_terms::Federal Court of Appeal Electronic Filing System — E-FILING SYSTEM TERMS OF USE — part 1
+  - fca_terms::Federal Court of Appeal Electronic Filing System — E-FILING SYSTEM TERMS OF USE — part 2
+  - rules::rule 72.3
+  - fca_direction::11
+- scenario_id: federal-immigration-start-13
+  lane: immigration_commencement_and_records
+  query_form: multi_part
+  partition: development
+  question: >-
+    A citizenship leave application will be filed after the 30-day deadline. Where must the extension request appear, what must Form IR-1 contain, and what filing fee, service copies and pre-filing checks does the Court's citizenship guidance identify?
+  sources:
+  - citizenship::section 22.1
+  - ir_rules::rule 6
+  - ir_form::IR-1
+  - 'citizenship_guide::Application for leave and for judicial review (Form IR-1):'
+  - 'citizenship_check::Application for leave and judicial review – Citizenship — Before filing your application for leave and for judicial review, have you:'
+- scenario_id: federal-immigration-start-14
+  lane: immigration_commencement_and_records
+  query_form: comparison
+  partition: development
+  question: >-
+    How do the Court's citizenship and immigration procedural charts differ on the initial filing deadline, and what later sequence and response deadlines do the two kinds of leave application share?
+  sources:
+  - citizenship_chart::Application for Leave and for Judicial review (Citizenship) — TYPICAL APPLICATION FOR LEAVE AND FOR JUDICIAL REVIEW – Section 22.1 of the Citizenship Act and Federal Courts Citizenship, Immigration and Refugee Protection Rules
+  - immigration_chart::Application for Leave and for Judicial review (Immigration) — Application for Leave and for Judicial review (Immigration) PDF version
+
+- scenario_id: federal-fca-guidance-02
+  lane: appeals_and_fca
+  query_form: workflow
+  partition: development
+  question: >-
+    Map the ordinary Federal Court of Appeal sequence from preparing and serving a notice of appeal through settling the appeal-book contents, filing the appeal book and memoranda, and requisitioning a hearing. What are the principal deadlines, and what happens if the parties cannot agree on the appeal book?
+  sources:
+  - fca_charts::Procedural Charts — Appeals — part 1
+  - fca_charts::Procedural Charts — Appeals — part 2
+  - rules::rule 343
+  - rules::rule 347
+  - fca_examples::Agreement on content of appeal book — Overview
+- scenario_id: federal-fca-guidance-03
+  lane: appeals_and_fca
+  query_form: workflow
+  partition: development
+  question: >-
+    Map an application for judicial review in the Federal Court of Appeal from the notice of application through appearances, tribunal-material requests, affidavits and cross-examinations, the parties' records, and the requisition for hearing. Who must do what, and when?
+  sources:
+  - fca_charts::Procedural Charts — Applications for judicial review — part 1
+  - fca_charts::Procedural Charts — Applications for judicial review — part 2
+  - rules::rule 317
+  - rules::rule 314
+- scenario_id: federal-fca-guidance-04
+  lane: appeals_and_fca
+  query_form: comparison
+  partition: development
+  question: >-
+    How does an ordinary written motion in the Federal Court of Appeal differ from a motion for leave to appeal in its initiating materials, response and reply deadlines, default mode of disposition, and route to an oral hearing?
+  sources:
+  - fca_charts::Procedural Charts — Motions - other than for leave to appeal
+  - fca_charts::Procedural Charts — Motions - for leave to appeal to the Federal Court of Appeal
+  - rules::rule 352
+  - rules::rule 369
+- scenario_id: federal-fca-guidance-05
+  lane: appeals_and_fca
+  query_form: multi_part
+  partition: development
+  question: >-
+    The Rules require an FCA memorandum or written representations but supply no matching prescribed form. Which document examples does the Court provide, are parties required to follow them, and what main sections and drafting approach do the examples suggest?
+  sources:
+  - fca_examples::Examples of court documents — Overview
+  - fca_examples::Memorandum of fact and law - Appeal — Overview — part 1
+  - fca_examples::Memorandum of fact and law - Application — Overview — part 1
+  - fca_examples::Written representations — Overview
+- scenario_id: federal-fca-guidance-06
+  lane: appeals_and_fca
+  query_form: workflow
+  partition: development
+  question: >-
+    Counsel is preparing a client for an FCA hearing. Who ordinarily hears the matter, can witnesses or new evidence be presented, what should be prepared and brought, in what order do the parties speak, and how should questions, timing and reply be handled?
+  sources:
+  - fca_hearing::What to expect at a hearing — Overview — part 1
+  - fca_hearing::What to expect at a hearing — Overview — part 2
+  - fca_hearing::What to expect at a hearing — Overview — part 3
+- scenario_id: federal-fca-guidance-07
+  lane: appeals_and_fca
+  query_form: multi_part
+  partition: development
+  question: >-
+    When should parties be ready to address costs in an FCA proceeding, what discretion does the Court have over amount and allocation, and what ordinarily follows if costs are awarded without a fixed amount?
+  sources:
+  - fca_costs::Costs — Overview
+  - rules::rule 400
+  - rules::rule 407
+- scenario_id: federal-fca-guidance-08
+  lane: appeals_and_fca
+  query_form: comparison
+  partition: development
+  question: >-
+    A party needs interpretation at an FCA hearing. What right applies to using English or French, what must a request for official-language interpretation contain, what cancellation risk applies, and how are other languages handled?
+  sources:
+  - languages::section 14
+  - fca_interpreter::How to request an interpreter — Overview
+- scenario_id: federal-fca-guidance-09
+  lane: appeals_and_fca
+  query_form: multi_part
+  partition: development
+  question: >-
+    What help may FCA Registry staff provide, what legal or strategic help must they refuse, how can a party check a file's status, and who remains responsible for choosing the procedure and calculating deadlines?
+  sources:
+  - fca_registry::What is the Registry? — Overview
+  - fca_faq::Frequently Asked Questions — About the Registry
+  - fca_faq::Frequently Asked Questions — Opening a file
+- scenario_id: federal-fca-guidance-10
+  lane: appeals_and_fca
+  query_form: workflow
+  partition: development
+  question: >-
+    After the FCA releases a final decision, how are parties notified, and what limited routes do the Court's guidance and Rules identify for correcting or reconsidering the decision or setting it aside?
+  sources:
+  - fca_faq::Frequently Asked Questions — After a hearing
+  - rules::rule 397
+  - rules::rule 399
+- scenario_id: federal-fca-guidance-11
+  lane: appeals_and_fca
+  query_form: multi_part
+  partition: development
+  question: >-
+    How does FCA e-filing distinguish successful transmission from acceptance for filing, which time zone governs, and how are after-midnight or weekend/holiday submissions treated?
+  sources:
+  - fca_efile_faq::Federal Court of Appeal Electronic Filing System — E-Filing F.A.Q. — How will I know that my document has been successfully uploaded to the e-filing system?
+  - fca_efile_faq::Federal Court of Appeal Electronic Filing System — E-Filing F.A.Q. — How will I know that my document has been accepted for filing?
+  - fca_efile_faq::Federal Court of Appeal Electronic Filing System — E-Filing F.A.Q. — What time zone does the electronic filing system use?
+  - fca_efile_faq::Federal Court of Appeal Electronic Filing System — E-Filing F.A.Q. — What happens if I submit a document on a weekend or a holiday?
+  - rules::rule 71.1
+- scenario_id: federal-fca-guidance-12
+  lane: appeals_and_fca
+  query_form: workflow
+  partition: development
+  question: >-
+    What e-filing help can the FCA Registry provide, what should a filer do after repeated technical difficulties, may proceeding-related correspondence be sent through the portal, and who remains responsible for meeting a deadline during an outage?
+  sources:
+  - fca_efile_faq::Federal Court of Appeal Electronic Filing System — E-Filing F.A.Q. — Can the Registry provide me with technical support?
+  - fca_efile_faq::Federal Court of Appeal Electronic Filing System — E-Filing F.A.Q. — What should I do if I experience repeated technical difficulties?
+  - fca_efile_faq::Federal Court of Appeal Electronic Filing System — E-Filing F.A.Q. — May I use the e-filing system to send correspondence to the Court?
+  - fca_terms::Federal Court of Appeal Electronic Filing System — E-FILING SYSTEM TERMS OF USE — part 2

@@ -1,0 +1,57 @@
+issue_id: issue.mandatory-estate-mediator-choice-assignment-and-notice
+name: Mandatory estate mediator choice, assignment, and notice
+scope: >-
+  Thirty-day choice period, assignment request and fallback, directions order,
+  session scheduling, and 20-day notice under Rule 75.1.07.
+aliases:
+  - choose estate mediator within thirty days
+  - request mediation coordinator assignment
+  - mandatory estate mediation session notice
+stages:
+  - selecting or assigning the mediator
+  - scheduling the mediation session
+postures:
+  - designated parties are within the mediator-choice period
+  - the choice period expired without agreement
+  - the mediator is scheduling and notifying participants
+entry_cues:
+  - 30 days after directions order
+  - party with carriage requests assignment
+  - another designated party may request
+  - session notice at least 20 days before
+governing_tests:
+  - Did the designated parties choose a mediator within 30 days after the directions order?
+  - Did the carriage party give the selected mediator the directions order?
+  - If no mediator was chosen, was an immediate assignment request filed with the order attached?
+  - If the carriage party failed to request assignment, did another designated party do so?
+  - Did the mediator promptly fix the session and give every designated party at least 20 days notice of place, date, time, attendance method, and obligatory attendance?
+factual_forks:
+  - Agreement within 30 days ends the assignment route.
+  - Failure to agree triggers a coordinator request, with a designated-party fallback if the carriage party does not act.
+  - Either a chosen or assigned mediator fixes the session and gives the required notice.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.mandatory-estate-mediation-directions
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.estate-mediation-statements-and-preparation
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-75.1.07
+completeness_items:
+  - Thirty-day choice and directions-order delivery under subrules 75.1.07 (1) and (2).
+  - Assignment request, attachment, coordinator action, and party fallback under subrules 75.1.07 (3) to (6).
+  - Session scheduling and notice under subrule 75.1.07 (7).
+limits:
+  - >-
+    This room does not calculate dates from incomplete facts, determine valid
+    choice or service, assign a mediator, or set a session.
+  - >-
+    It does not file requests, deliver orders, serve notices, or create form
+    records.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK714

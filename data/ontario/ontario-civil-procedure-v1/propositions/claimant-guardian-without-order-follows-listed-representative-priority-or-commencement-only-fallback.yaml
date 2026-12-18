@@ -1,0 +1,17 @@
+proposition_id: proposition.claimant-guardian-without-order-follows-listed-representative-priority-or-commencement-only-fallback
+statement: >-
+  Unless the court orders otherwise, the authorized guardian, authorized
+  attorney, absentee's committee, or specified legacy Public Guardian and
+  Trustee must act for the corresponding claimant; only if none is authorized
+  may another person not under disability act without an order, and then only
+  from commencement and subject to Rule 7.02 requirements.
+role: governing
+authority_refs:
+  - authority_id: authority.rules-of-civil-procedure
+    provision_id: provision.rules-7.02
+issue_ids:
+  - issue.claimant-litigation-guardian-without-order
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK70

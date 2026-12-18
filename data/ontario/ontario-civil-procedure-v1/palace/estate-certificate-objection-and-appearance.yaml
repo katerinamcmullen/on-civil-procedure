@@ -1,0 +1,60 @@
+issue_id: issue.estate-certificate-objection-and-appearance
+name: Estate certificate objection and appearance
+scope: >-
+  Pre-issuance objection, expiry or withdrawal, notice to the applicant,
+  objector appearance, and directions timing under Rule 75.03.
+aliases:
+  - object to estate trustee certificate
+  - estate caveat notice of objection
+  - notice to objector and appearance
+stages:
+  - before an estate appointment certificate issues
+  - activating or ending an objection
+  - moving toward directions
+postures:
+  - a financially interested person objects before issuance
+  - the certificate applicant receives notice of an objection
+  - an objector must appear to preserve the objection’s effect
+entry_cues:
+  - nature of financial interest and objection
+  - objection expires after three years
+  - notice to objector
+  - 20-day appearance and 30-day directions sequence
+governing_tests:
+  - Was the objection filed by an apparently financially interested person before certificate issuance?
+  - Does the notice state the nature of the interest and objection and bear the required signature?
+  - Has the objection expired, been withdrawn before the directions hearing, or been removed by court order?
+  - Did the applicant serve the prescribed notice to objector and file it with proof?
+  - Did the objector serve and file an appearance within 20 days?
+  - If the applicant did not move for directions within 30 days after appearance service, may the objector do so?
+factual_forks:
+  - An objection remains available for three years unless earlier withdrawn or removed.
+  - Failure to appear within 20 days lets the certificate application proceed as though no objection had been filed.
+  - After a timely appearance, the objector may seek directions if the applicant does not do so within 30 days.
+edges:
+  - relation: affects
+    target_kind: issue
+    target_id: issue.estate-proceeding-request-for-notice
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.contentious-estate-directions
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-75.03
+completeness_items:
+  - Objection eligibility and content under subrule 75.03 (1).
+  - Expiry, withdrawal, and removal under subrule 75.03 (2).
+  - Registrar notice and applicant service under subrules 75.03 (3) and (4).
+  - Appearance consequence and directions sequence under subrules 75.03 (5) and (6).
+limits:
+  - >-
+    This room does not determine financial interest, evaluate an objection,
+    prove service, calculate dates from incomplete facts, or decide removal.
+  - >-
+    It does not file or withdraw an objection, send notice, enter an appearance,
+    or move for directions.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK700

@@ -1,0 +1,59 @@
+issue_id: issue.central-south-short-motion-preparation
+name: Central South short-motion preparation
+scope: >-
+  Courthouse motion days, affidavit and exhibit limits, separate draft order,
+  confirmation timing, and Case Center timing for a Central South short motion.
+stages:
+  - selecting a short-motion day and preparing regional materials
+postures:
+  - a motion has been classified as one hour or less
+  - affidavit evidence, a draft order, and confirmation are being prepared
+factual_forks:
+  - The available weekday depends on the courthouse.
+  - Primary, third-party, and reply affidavits have different narrative limits.
+  - Exhibits are limited by necessity and relevance.
+  - Confirmation and upload share a five-day minimum.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.central-south-short-and-long-motion-classification
+  - relation: affects
+    target_kind: issue
+    target_id: issue.central-south-motion-document-navigation
+  - relation: affects
+    target_kind: issue
+    target_id: issue.motion-record-contents-and-supplemental-materials
+  - relation: affects
+    target_kind: issue
+    target_id: issue.draft-order-preparation-and-content
+  - relation: affects
+    target_kind: issue
+    target_id: issue.central-south-civil-confirmation
+  - relation: affects
+    target_kind: issue
+    target_id: issue.case-center-scope-uploads-and-deadlines
+  - relation: affects
+    target_kind: issue
+    target_id: issue.computation-and-extension-of-time
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-south-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-south-pd-130-to-134
+completeness_items:
+  - Every courthouse weekday and the 10:00 a.m. time.
+  - Primary, third-party, and reply affidavit limits and exhibit restriction.
+  - Separate draft order, confirmation, and Case Center requirements.
+limits:
+  - >-
+    This room does not select an available date, calculate a deadline, assess
+    evidence, or determine whether an affidavit exception applies.
+  - >-
+    It does not book, prepare, file, confirm, upload, or hear a motion.
+coverage: reviewed
+as_of_date: 2025-12-02
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-for-the-central-south-region/#Designated_days_for_Short_Civil_Motions

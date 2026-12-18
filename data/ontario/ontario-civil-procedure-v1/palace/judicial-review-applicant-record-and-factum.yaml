@@ -1,0 +1,62 @@
+issue_id: issue.judicial-review-applicant-record-and-factum
+name: Judicial review applicant record and factum
+scope: >-
+  Applicant delivery timing, ordered record contents, and factum structure,
+  signature, time estimate, authorities, and enactments under Rule 68.04 (1) to
+  (3).
+aliases:
+  - Rule 68.04 applicant materials
+  - judicial review application record
+  - judicial review applicant factum
+stages:
+  - assembling the review record
+  - preparing the applicant factum
+  - delivering applicant materials
+postures:
+  - the underlying court or tribunal record is or is not required
+  - the applicant compiles reasons, evidence, transcripts, and necessary court-file material
+  - the applicant frames facts, issues, law, relief, costs, and oral-argument time
+entry_cues:
+  - thirty days after record filed or application commenced
+  - consecutively numbered ordered application record
+  - four-part factum with two schedules
+  - lawyer, authorized, or self-represented signature and oral-argument time certificate
+governing_tests:
+  - Does the application require the underlying proceeding record?
+  - Which of the two thirty-day delivery triggers applies?
+  - Does the record contain the six required categories in the prescribed order?
+  - Does the factum comply with Rule 4.06.1, signature, parts, paragraph numbering, certificate, and schedules?
+factual_forks:
+  - The delivery clock runs from filing of the underlying record when required, otherwise from commencement.
+  - Relevant transcripts are listed in the record but are not necessarily included there.
+  - The factum separately addresses identity and result, facts, issues and law, relief and costs, authorities, and enactments.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.appeals-and-review
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.judicial-review-respondent-materials-and-transcripts
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.judicial-review-perfection-and-listing
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-68.04
+completeness_items:
+  - Both thirty-day delivery triggers under subrule 68.04 (1).
+  - Ordered and consecutively numbered record contents under subrule 68.04 (2).
+  - Rule 4.06.1 compliance, all signature routes, four parts, time certificate, two schedules, and paragraph numbering under subrules 68.04 (3) and (3.1).
+limits:
+  - >-
+    This room does not decide whether the underlying record is required, what
+    evidence or law is relevant, whether material is necessary, or what relief
+    or costs should be sought.
+  - >-
+    It does not calculate dates, assemble or file a record, write or sign a
+    factum, estimate argument time, or retrieve transcripts.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK655

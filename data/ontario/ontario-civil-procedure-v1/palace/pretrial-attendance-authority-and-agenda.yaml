@@ -1,0 +1,78 @@
+issue_id: issue.pretrial-attendance-authority-and-agenda
+name: Pre-trial attendance, authority, and agenda
+scope: >-
+  Rules 50.05 and 50.06 on lawyer appearance, party participation, settlement
+  approval access, lawyer preparation and authority, and every conference topic.
+aliases:
+  - Rules 50.05 and 50.06 pre-trial attendance
+  - lawyers appear parties participate unless ordered otherwise
+  - telephone access settlement approval person
+  - lawyer authority facts legal issues
+  - settlement admissions liability damages experts separate hearing reference
+stages:
+  - attending and conducting a pre-trial conference
+postures:
+  - lawyers and parties prepare to participate
+  - a party needs another person's approval to settle
+  - counsel must address the required agenda
+entry_cues:
+  - lawyer appearance and party participation
+  - approval person available by telephone throughout
+  - counsel fully acquainted and authorized
+  - eleven settlement and hearing-management subjects
+governing_tests:
+  - Will every party's lawyer appear, and has participation been ordered otherwise?
+  - Does a party require another person's settlement approval?
+  - Is that person reachable by telephone throughout the conference at any hour?
+  - Is each lawyer informed and authorized to address the Rule 50.06 matters?
+  - >-
+    Has each applicable settlement, issue, evidence, duration, expert, hearing,
+    or reference topic been considered?
+factual_forks:
+  - Lawyer appearance is mandatory; party participation is the default subject to order.
+  - External settlement approval requires continuous telephone access.
+  - Counsel needs both decision authority and command of facts and law.
+  - The agenda spans settlement, merits, evidence, scheduling, separate hearings, and reference.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.settlement-and-offers
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.pretrial-orders-timetable-and-binding-effect
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.pretrial-documents-and-costs
+  - relation: affects
+    target_kind: issue
+    target_id: issue.expert-reports-and-testimony
+  - relation: affects
+    target_kind: issue
+    target_id: issue.separate-issue-hearing
+  - relation: affects
+    target_kind: issue
+    target_id: issue.directing-a-reference
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-50.05
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-50.06
+completeness_items:
+  - Every lawyer, party, adjudicator, exception, approval-access, authority, and knowledge element.
+  - >-
+    Every listed settlement, merits, evidence, timing, expert, separate-hearing,
+    reference, and residual topic.
+limits:
+  - >-
+    This room does not determine appearance, participation, approval authority,
+    telephone access, preparedness, settlement, admissions, liability, damages,
+    evidence, duration, expert need, separate-hearing need, or reference need.
+  - >-
+    It does not arrange attendance or access, confer authority, prepare counsel,
+    conduct the conference, settle issues, obtain admissions, or make directions.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK480

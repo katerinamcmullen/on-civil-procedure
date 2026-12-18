@@ -1,0 +1,57 @@
+issue_id: issue.alternative-email-service-on-ontario-public-offices
+name: Alternative email service on Ontario public offices
+scope: >-
+  Email alternatives for service on the Ontario Crown, Attorney General,
+  Children's Lawyer, and Public Guardian and Trustee, including official
+  address and late-day deemed-service rules under Rule 16.03 (7) to (10).
+aliases:
+  - email serve Ontario Crown Attorney General Ministry website address
+  - email service Children's Lawyer Public Guardian Trustee
+  - public office email Rule 16.06.1
+  - email after four before midnight deemed next day
+stages:
+  - emailing an Ontario public-service recipient
+postures:
+  - the recipient is one of four specified Ontario public offices
+  - the Ministry website supplies its service address
+  - transmission occurs between 4 p.m. and midnight
+entry_cues:
+  - Crown or Attorney General email service
+  - Children's Lawyer email service
+  - Public Guardian and Trustee email service
+  - Ministry service address
+  - following-day deemed service
+governing_tests:
+  - Is the recipient one of the four specified public offices?
+  - Is email permitted as the relevant alternative?
+  - Was Rule 16.06.1 followed?
+  - Was the Ministry-specified service address used?
+  - Was transmission between 4 p.m. and midnight?
+factual_forks:
+  - All four public recipients use their Ministry-specified service address.
+  - Late-day email shifts deemed service to the following day.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.alternative-service-lawyer-acceptance-and-mail-acknowledgement
+  - relation: affects
+    target_kind: issue
+    target_id: issue.lawyer-removal-confidential-materials-and-client-service
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-16.03
+completeness_items:
+  - Every recipient, email rule, address source, and alternative under subrules 16.03 (7) to (9).
+  - Every referenced subrule, time boundary, and deemed date under subrule 16.03 (10).
+limits:
+  - >-
+    This room does not identify a current email address, classify the recipient,
+    validate Rule 16.06.1 compliance, transmission, or a deemed date.
+  - >-
+    It does not browse for or provide addresses, send email, serve a document,
+    calculate a deadline, confirm receipt, or contact a public office.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK141

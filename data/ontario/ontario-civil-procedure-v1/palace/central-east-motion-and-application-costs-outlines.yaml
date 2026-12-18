@@ -1,0 +1,52 @@
+issue_id: issue.central-east-motion-and-application-costs-outlines
+name: Central East motion and application costs outlines
+scope: >-
+  The Central East costs-outline attendance requirement and possible no-award
+  consequence for counsel appearing on civil motions and applications,
+  together with the shared Rule 57.01 outline and fixing-process routes.
+stages:
+  - preparing for a Central East motion or application hearing
+  - addressing costs at the hearing
+postures:
+  - counsel appears on a civil motion or application
+  - a party intends to seek costs for the step
+  - a costs outline is unavailable at the hearing
+factual_forks:
+  - Agreement on costs engages the existing Rule 57.01 outline exception.
+  - A party seeking costs has existing service, hearing, and page-limit duties.
+  - Missing the outline may cause the judge to decline an award for that party.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: affects
+    target_kind: issue
+    target_id: issue.costs-materials-and-assessment-directions
+  - relation: affects
+    target_kind: issue
+    target_id: issue.costs-discretion-and-factors
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-east-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-east-pd-100-to-103
+completeness_items:
+  - Local counsel attendance and costs-outline readiness requirement.
+  - Possible refusal of an award in favour of the defaulting party.
+  - Shared Rule 57.01 agreement exception, service, hearing, and page limit.
+  - Shared simplest, least expensive, and most expeditious fixing process.
+limits:
+  - >-
+    This room does not determine whether costs were agreed, whether an outline
+    is compliant, whether a party defaulted, or whether the judge should make
+    or decline an award.
+  - >-
+    It does not prepare, serve, file, or provide a costs outline, calculate or
+    fix costs, select a process, award costs, or reproduce a form.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-for-the-central-east-region/#o_Costs_in_Civil_Motions_and_Applications

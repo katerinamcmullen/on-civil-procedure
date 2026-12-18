@@ -1,0 +1,68 @@
+issue_id: issue.nonparty-examination-for-discovery-with-leave
+name: Non-party examination for discovery with leave
+scope: >-
+  The Rule 31.10 leave route to examine a non-party with information relevant
+  to a material issue, including the required findings, free-transcript duty,
+  examination-cost rule, and restriction on reading the evidence in at trial.
+aliases:
+  - Rule 31.10 discovery of non-parties with leave
+  - examine a non-party with material information
+  - non-party discovery leave test
+  - free transcript after oral non-party examination
+  - non-party discovery costs and trial read-in limit
+stages:
+  - examination for discovery
+  - before trial
+postures:
+  - material information is sought from a person who is not a party
+  - a party has tried to obtain the information elsewhere
+  - oral non-party discovery has occurred
+  - costs or trial use of the non-party evidence is considered
+entry_cues:
+  - reason to believe a non-party has material information
+  - litigation expert excluded from the leave route
+  - exhaustion unfairness delay expense and non-party fairness findings
+  - transcript for attending or represented parties
+  - recovery of examination costs
+  - adverse-party read-in at trial
+governing_tests:
+  - Is the proposed examinee a non-party with information relevant to a material issue?
+  - Is the proposed examinee an excluded litigation expert?
+  - Have all findings required by subrule 31.10 (2) been established?
+  - Was the non-party examined orally and who attended or was represented?
+  - Is cost recovery or a subrule 31.11 (1) trial read-in proposed?
+factual_forks:
+  - Leave may carry just terms respecting costs and other matters.
+  - The moving party must first be unable to obtain the information through listed sources.
+  - Delay, expense, and unfairness are separate limits on leave.
+  - Transcript service is free unless the court orders otherwise.
+  - Cost recovery requires an express order and the adverse-party read-in route is unavailable.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.discovery-and-documentary-production
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-31.10
+completeness_items:
+  - The eligible person, excluded expert, and just-terms leave power in subrule 31.10 (1).
+  - >-
+    The exhaustion, unfairness, delay, expense, and non-party fairness findings
+    in subrule 31.10 (2).
+  - The free-transcript duty after oral examination in subrule 31.10 (3).
+  - The express-order requirement for cost recovery in subrule 31.10 (4).
+  - The restriction on a subrule 31.11 (1) trial read-in in subrule 31.10 (5).
+limits:
+  - >-
+    This room does not decide whether information is relevant or material,
+    another source was exhausted, trial without examination would be unfair,
+    or delay, expense, or unfairness would result.
+  - >-
+    It does not predict leave, terms, or a costs order, identify transcript
+    recipients, determine other trial uses or admissibility, compel attendance,
+    or cover official forms.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK319

@@ -1,0 +1,52 @@
+issue_id: issue.central-south-filing-and-case-center-overlay
+name: Central South filing and Case Center overlay
+scope: >-
+  The regional deferral to provincial filing and Case Center requirements and
+  the Central South court-office addresses for permitted limited email filing.
+stages:
+  - filing or uploading a document in a Central South civil proceeding
+postures:
+  - a provincial filing or upload requirement applies in Central South
+  - a permitted limited email filing needs the correct local court-office address
+factual_forks:
+  - The regional direction adopts provincial requirements unless it says otherwise.
+  - Case Center upload requirements include timing and do-not-upload limits.
+  - Limited email filing uses the address for the applicable Central South court office.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: affects
+    target_kind: issue
+    target_id: issue.provincial-civil-practice-direction-filing-boundary
+  - relation: affects
+    target_kind: issue
+    target_id: issue.provincial-email-and-in-person-filing
+  - relation: affects
+    target_kind: issue
+    target_id: issue.case-center-scope-uploads-and-deadlines
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-south-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-south-pd-11-to-13
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-south-pd-122-to-123
+completeness_items:
+  - Provincial filing and electronic-document requirements adopted regionally.
+  - Provincial Case Center timing and excluded-material requirements.
+  - All seven listed Central South court-office addresses for limited email filing.
+limits:
+  - >-
+    This room does not decide whether limited email filing is permitted, select
+    a court location, calculate a deadline, or assess a document.
+  - >-
+    It does not prepare, file, email, accept, issue, or upload a document.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-for-the-central-south-region/#Part_3_Filing_Court_Documents

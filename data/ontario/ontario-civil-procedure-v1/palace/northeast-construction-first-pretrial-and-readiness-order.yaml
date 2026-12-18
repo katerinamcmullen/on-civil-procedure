@@ -1,0 +1,54 @@
+issue_id: issue.northeast-construction-first-pretrial-and-readiness-order
+name: Northeast construction first pre-trial and readiness order
+scope: >-
+  Preferred participants, settlement attempt, and the six readiness directions
+  ordered when the first construction-lien pre-trial does not resolve the action.
+stages:
+  - conducting the first Northeast construction-lien pre-trial
+postures:
+  - trial counsel and clients may attend
+  - the action settles or remains unresolved
+factual_forks:
+  - Trial counsel and client attendance is preferred.
+  - Settlement is explored first.
+  - An unresolved action receives documentary disclosure and examination dates.
+  - Refusal and other motions receive a date.
+  - Disputed facts and positions are organized in opposing schedules.
+  - The court fixes the next pre-trial and directs preparation of an order.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.northeast-construction-later-pretrial-and-trial-date
+  - relation: affects
+    target_kind: issue
+    target_id: issue.affidavit-of-documents-and-continuing-disclosure
+  - relation: affects
+    target_kind: issue
+    target_id: issue.discovery-initiation-and-examination-order
+  - relation: affects
+    target_kind: issue
+    target_id: issue.discovery-answer-follow-up
+  - relation: affects
+    target_kind: issue
+    target_id: issue.pretrial-orders-timetable-and-binding-effect
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-northeast-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-northeast-pd-18-construction-first-pretrial
+completeness_items:
+  - Preferred counsel and client attendance and settlement objective.
+  - Disclosure, examination, undertaking, motion, disputed-schedule, next-date, and order directions.
+limits:
+  - This room does not determine attendance, settlement, disputed facts, dates, or order terms.
+  - It does not disclose, examine, answer, schedule, draft, order, or conduct a pre-trial.
+coverage: reviewed
+as_of_date: 2026-05-01
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-for-the-northeast-region/#First_Judicial_Pre-Trial_Conference

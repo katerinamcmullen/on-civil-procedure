@@ -1,0 +1,63 @@
+issue_id: issue.personal-service-minor-and-mentally-incapable-person
+name: Personal service on minor and mentally incapable person
+scope: >-
+  Recipient hierarchies for personal service on a minor or mentally incapable
+  person, including guardian, attorney, household, estate or trust, and public
+  office branches under Rule 16.02 (1) (j) and (k).
+aliases:
+  - personal serve minor litigation guardian parent caregiver custody
+  - minor estate trust interest Children's Lawyer name address
+  - mentally incapable person guardian personal care attorney
+  - incapable person attorney Public Guardian Trustee additional copy
+stages:
+  - selecting a disability personal-service route
+postures:
+  - the recipient is a minor with or without a litigation guardian
+  - the minor's estate or trust interest is at issue
+  - the recipient is mentally incapable with an authorized decision-maker
+  - no authorized guardian or attorney acts
+entry_cues:
+  - appointed litigation guardian
+  - resident parent caregiver or lawful custodian
+  - Children's Lawyer estate or trust service
+  - guardian or attorney authority in proceeding
+  - Public Guardian and Trustee plus personal copy
+governing_tests:
+  - Is the recipient a minor or mentally incapable person?
+  - Has a litigation guardian been appointed for the minor?
+  - Does the minor reside with a parent, caregiver, or lawful custodian?
+  - Does the proceeding concern the minor's estate or trust interest?
+  - Which guardian or attorney has authority to act in the proceeding?
+  - Must the person and a public office each receive a copy?
+factual_forks:
+  - Minor service changes with guardian status, residence, and estate interest.
+  - Incapable-person service follows a three-level authorized-recipient hierarchy.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.originating-process-personal-alternative-and-deemed-service
+  - relation: affects
+    target_kind: issue
+    target_id: issue.litigation-guardian-representation-duties-and-title
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-16.02
+completeness_items:
+  - >-
+    Every guardian, household, estate or trust, office, copy, name, and address
+    branch under clause 16.02 (1) (j).
+  - >-
+    Every decision-maker hierarchy, dual-copy, office, name, and address branch
+    under clause 16.02 (1) (k).
+limits:
+  - >-
+    This room does not determine age, disability, residence, custody, estate
+    interest, guardian or attorney authority, office status, or valid service.
+  - >-
+    It does not appoint a guardian or attorney, locate recipients, serve a copy,
+    disclose personal details, decide capacity, or import substantive law.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK140

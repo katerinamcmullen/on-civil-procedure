@@ -1,0 +1,61 @@
+issue_id: issue.pleading-delivery-periods-and-close
+name: Pleading delivery periods and close of pleadings
+scope: >-
+  Rule routing for claim, defence, and related-claim delivery periods, the
+  reply periods, and both conditions for close of pleadings under Rules 25.04
+  and 25.05.
+aliases:
+  - Rule 25 reply ten days after defence
+  - reply and defence to counterclaim twenty days
+  - when pleadings close
+  - defaulting defendant noted before pleadings close
+stages:
+  - delivering pleadings
+  - determining whether pleadings have closed
+postures:
+  - a statement of defence or defence and counterclaim has been served
+  - a claim or related-claim delivery period must be located
+  - reply delivery is complete or its period may have expired
+  - a defendant has not delivered a defence
+entry_cues:
+  - claim or defence delivery time
+  - reply due after defence
+  - reply with defence to counterclaim
+  - reply period expired
+  - all defaulting defendants noted
+governing_tests:
+  - Which Rule supplies the delivery period for the pleading at issue?
+  - Was only a defence served, or a defence and counterclaim?
+  - Has the plaintiff delivered every reply or has each reply period expired?
+  - Has every defendant in defence default been noted in default?
+factual_forks:
+  - An ordinary reply has a ten-day period after service of the defence.
+  - >-
+    A reply and defence to counterclaim have a twenty-day period after service
+    of the defence and counterclaim.
+  - Close requires both completion or expiry of replies and noting every default.
+edges:
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.discovery-plan-requirements
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-25.04
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-25.05
+completeness_items:
+  - Every Rule 25.04 delivery-period route and both reply-period branches.
+  - Every reply, period expiry, defaulting defendant, and noting condition.
+limits:
+  - >-
+    This room does not establish service, calculate a date, extend or abridge a
+    period, decide whether a reply is required, or determine default status.
+  - >-
+    It does not prepare, serve, deliver, or file a pleading, note a defendant
+    in default, close pleadings, or update a proceeding.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK230

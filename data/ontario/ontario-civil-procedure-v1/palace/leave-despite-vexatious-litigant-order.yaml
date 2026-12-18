@@ -1,0 +1,42 @@
+issue_id: issue.leave-despite-vexatious-litigant-order
+name: Leave despite vexatious litigant order
+scope: >-
+  Rule 2.2.08 route for a person subject to an order to seek the cross-referenced
+  statutory leave using the subrule 38.01 (3) manner.
+aliases:
+  - seek leave despite vexatious litigant order
+  - institute or continue proceeding Rule 38.01 application manner
+  - Rule 2.2.08 leave route
+stages:
+  - seeking permission to institute or continue a proceeding
+postures:
+  - a person is subject to a vexatious litigant order
+entry_cues:
+  - statutory leave referenced by Rule 2.2.08
+  - manner provided by subrule 38.01 (3)
+governing_tests:
+  - Is the person subject to the relevant order?
+  - Is leave sought to institute or continue a proceeding?
+  - Does the request follow the subrule 38.01 (3) manner?
+factual_forks:
+  - Rule 2.2.08 supplies a procedural route but not the external leave standard.
+edges:
+  - relation: affects
+    target_kind: issue
+    target_id: issue.proceeding-without-vexatious-litigant-leave
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-2.2.08
+completeness_items:
+  - Subject, purpose, cross-referenced leave, and procedural manner in Rule 2.2.08.
+limits:
+  - >-
+    This room does not interpret the external leave provision, determine whether
+    leave is required or available, apply subrule 38.01 (3), or grant leave.
+  - >-
+    It does not institute or continue a proceeding.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK26

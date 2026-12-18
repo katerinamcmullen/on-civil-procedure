@@ -1,0 +1,62 @@
+issue_id: issue.mandatory-action-mediator-selection-filing-and-assignment
+name: Mandatory action-mediator selection, filing, and assignment
+scope: >-
+  Party choice, pre-trial-list coordinator filing, and the three immediate
+  coordinator-assignment branches under Rule 24.1.09 (4) to (6.2).
+aliases:
+  - parties choose Rule 24.1 mediator
+  - before set down trial file mediator notice or report
+  - coordinator immediately assigns mediator missing order consent notice report settlement
+  - transferred action assignment after set down
+stages:
+  - choosing or assigning the mandatory mediator
+  - satisfying the pre-trial-list filing condition
+postures:
+  - the parties must choose a mediator
+  - the coordinator has received no qualifying route or completion record
+  - the action is or is not yet set down for trial
+entry_cues:
+  - mediator choice under Rule 24.1.08
+  - prescribed notice naming mediator and session date
+  - concluded-mediation report
+  - immediate list assignment
+governing_tests:
+  - Have the parties chosen a mediator under Rule 24.1.08?
+  - Before setting down, did a party file the required notice or conclusion report?
+  - Which ordinary, adjusted-period, or no-order transfer assignment branch applies?
+  - >-
+    Did the coordinator receive any order, consent, notice, report, or
+    settlement notice that prevents assignment?
+  - Does the applicable branch require that the action already be set down?
+factual_forks:
+  - Party choice and the pre-set-down filing duty precede coordinator fallback.
+  - Ordinary 180-day non-receipt can trigger assignment before set-down.
+  - Adjusted-period or no-order transfer non-receipt triggers assignment after set-down.
+  - A contrary court order can prevent otherwise immediate assignment.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.mandatory-action-mediation-session-timing-and-adjustment
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.assigned-mandatory-action-mediator-session-notice-and-timing
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-24.1.09
+completeness_items:
+  - Choice duty, timing, filer, coordinator, both filing alternatives, and content.
+  - >-
+    Every ordinary, adjusted-period, and transferred-action assignment trigger,
+    every receipt alternative, set-down condition, immediacy, and court exception.
+limits:
+  - >-
+    This room does not determine valid choice or filing, whether a listed item
+    was received, set-down status, assignment entitlement, or court-order scope.
+  - >-
+    It does not choose or assign a mediator, prepare or file a notice or report,
+    set an action down, settle an action, update a proceeding, or make an order.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK217

@@ -1,0 +1,61 @@
+issue_id: issue.appeal-automatic-stay
+name: Appeal automatic stay
+scope: >-
+  Automatic money-payment and listed housing stays, the default-judgment
+  exception, and lifting by an appellate judge under Rule 63.01.
+aliases:
+  - Rule 63.01 automatic appeal stay
+  - money order stayed on notice of appeal
+  - default judgment and housing stay exceptions
+stages:
+  - after delivery of a notice of appeal
+  - before disposition of the appeal
+postures:
+  - an order includes a payment-of-money provision
+  - an appeal follows refusal to set aside a default judgment
+  - a listed tenancy, eviction, occupancy, or possession provision is appealed
+  - a party seeks to lift the automatic stay
+entry_cues:
+  - notice of appeal delivered
+  - money payment except support
+  - default judgment not automatically stayed
+  - appellate judge lifts stay on just terms
+governing_tests:
+  - Which operative provisions of the appealed order fall within subrule 63.01 (1), (3), or (4)?
+  - Does the support or default-judgment exception apply?
+  - Has an appellate judge ordered that an automatic stay does not apply?
+factual_forks:
+  - Money-payment provisions are stayed while non-money provisions are not covered by subrule (1).
+  - A refusal to set aside default judgment uses the ordered-stay route instead.
+  - The Rule separately identifies tenancy, eviction, co-operative occupancy, and possession provisions.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.appeals-and-review
+  - relation: alternative_to
+    target_kind: issue
+    target_id: issue.appeal-discretionary-stay
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.stay-effect-and-enforcement
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-63.01
+completeness_items:
+  - Money-payment stay and support exception under subrule 63.01 (1).
+  - Default-judgment exception and ordered-stay route under subrule 63.01 (2).
+  - Listed housing provisions under subrules 63.01 (3) and (4).
+  - Appellate-judge lifting power under subrule 63.01 (5).
+limits:
+  - >-
+    This room does not classify an order provision, decide whether a notice
+    was validly delivered, determine whether a stay has ended, or decide
+    whether lifting is just.
+  - >-
+    It does not interpret housing or support law, enter or lift a stay, or
+    advise on family- or tribunal-specific procedure.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK629

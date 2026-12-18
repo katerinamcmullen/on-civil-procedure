@@ -1,0 +1,60 @@
+issue_id: issue.estate-appointment-bond-form-and-security-basis
+name: Estate appointment bond form and security basis
+scope: >-
+  Permitted bond sources, personal-surety qualifications, one-surety threshold,
+  and asset-value bases for succeeding, resealed, and ancillary appointments
+  under Rule 74.11 (1).
+aliases:
+  - Rule 74.11 estate bond
+  - estate trustee personal surety
+  - succeeding resealed ancillary security value
+stages:
+  - determining appointment security
+  - selecting an insurer or personal surety bond
+postures:
+  - the Estates Act requires an appointment bond
+  - a personal surety is proposed
+  - the estate assets do not exceed the one-surety threshold
+  - a succeeding, resealed, or ancillary appointment is sought
+entry_cues:
+  - licensed surety insurer or personal sureties
+  - registrar and lawyer barred as personal surety
+  - Ontario adult residence and $100,000 threshold
+  - remaining assets or Ontario-jurisdiction assets
+governing_tests:
+  - Has the court ordered a departure from the Rule 74.11 defaults?
+  - Is the bond from a properly licensed insurer or qualifying personal surety?
+  - Is any proposed personal surety a non-minor Ontario resident and neither registrar nor lawyer?
+  - Does the estate value permit one personal surety?
+  - Which asset pool sets security for the appointment variant?
+factual_forks:
+  - The court may order otherwise from each stated default.
+  - One personal surety suffices at or below the stated estate-value threshold.
+  - Succeeding appointments use remaining assets, while resealed and ancillary appointments use assets over which Ontario jurisdiction is sought.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.estate-trustee-appointment-application-material
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.estate-appointment-bond-motions-and-consent-request
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-74.11
+completeness_items:
+  - Insurer or personal-surety bond and barred sureties under clauses 74.11 (1) (a) and (b).
+  - Residence, age, and one-surety value threshold under clauses 74.11 (1) (c) and (d).
+  - Remaining-estate and Ontario-jurisdiction security bases under clauses 74.11 (1) (e) and (f).
+limits:
+  - >-
+    This room does not determine whether a bond is required, insurer licensing,
+    residence, age, estate value, Ontario jurisdiction, or the appropriate
+    security amount.
+  - >-
+    It does not obtain or file a bond, act as surety, value assets, make an
+    order, or model bond forms or the referenced statutes.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK680

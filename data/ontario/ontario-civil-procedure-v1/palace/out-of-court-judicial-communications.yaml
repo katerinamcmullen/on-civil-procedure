@@ -1,0 +1,55 @@
+issue_id: issue.out-of-court-judicial-communications
+name: Out-of-court judicial communications
+scope: >-
+  Prohibition and two permitted routes for communicating about a pending
+  proceeding with a judge or associate judge outside court under Rule 1.09,
+  together with the provincial direction's regional court-office email route.
+aliases:
+  - ex parte communication with judge outside court
+  - contact associate judge about pending proceeding
+  - advance party consent or court direction communication
+  - regional filing or trial coordination office email
+stages:
+  - while a proceeding is pending
+postures:
+  - a party or lawyer proposes direct or indirect out-of-court communication
+entry_cues:
+  - communication about the proceeding
+  - all parties consent in advance
+  - court directs otherwise
+governing_tests:
+  - Is the proceeding pending?
+  - >-
+    Is a party or party's lawyer communicating directly or indirectly about it
+    with a judge or associate judge outside court?
+  - Did every party consent in advance or did the court direct otherwise?
+factual_forks:
+  - Without advance all-party consent or contrary court direction, the communication is prohibited.
+  - >-
+    The provincial direction supplies the ordinary court-office route without
+    displacing Rule 1.09's governing exceptions.
+edges:
+  - relation: affects
+    target_kind: issue
+    target_id: issue.provincial-court-staff-email-protocol
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-1.09
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-civil-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-civil-pd-17
+completeness_items:
+  - Prohibition, actors, direct and indirect communication, and both exceptions in Rule 1.09.
+  - Provincial court-office email route and regional contact dependency.
+limits:
+  - >-
+    This room does not decide whether conduct is a communication about a
+    proceeding, establish consent, obtain a direction, or contact the court.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK10

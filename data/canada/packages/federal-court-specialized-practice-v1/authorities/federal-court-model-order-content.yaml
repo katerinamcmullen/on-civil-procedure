@@ -1,0 +1,550 @@
+authority_id: authority.federal-court-model-order-content
+provision_id_prefix: provision.federal-court-model-order-content
+authority_kind: court_form_instructions
+title: Federal Court model-order templates
+citation: Federal Court, Model Orders
+official_url: https://www.fct-cf.ca/en/pages/law-and-practice/notices
+provisions:
+- provision_id: provision.federal-court-model-order-content.limitations
+  authority_id: authority.federal-court-model-order-content
+  pinpoint: Model Orders — limitations
+  text: |-
+    These model orders are intended to provide guidance to the parties and the Court and are not intended to create a presumption in favor of the provisions in the model order and against alternative language proposed by the parties. The Court may make the final decision on the terms of any order notwithstanding the agreement of the parties.
+    Any changes to a model order as necessary to the specific case must be reflected by redlining that indicates both deletions and additions to the model text. It is the responsibility of counsel to ensure that the proposed order meets the requirements of their case and to provide evidentiary support and judicial authority for the relief sought, whether contained in the model order or otherwise.
+  text_sha256: 276b708c70e5674c0a0ebc3c0d8c415ddbfc291b95f76cd5dd5707b007dcdc04
+  official_locator: https://www.fct-cf.ca/en/pages/law-and-practice/notices
+  as_of_date: 2026-09-02
+  verified_on: 2026-09-02
+  verification_status: verified
+  official_source: https://www.fct-cf.ca/en/pages/law-and-practice/notices
+- provision_id: provision.federal-court-model-order-content.model-bifurcation-order
+  authority_id: authority.federal-court-model-order-content
+  pinpoint: Model Bifurcation Order
+  heading: Model Bifurcation Order
+  text: 'Model Bifurcation Order. Official Microsoft Word template: https://www.fct-cf.ca/content/assets/docs/base/Draft%20Model%20Bifurcation%20Order(CF)_E.doc.
+    Source document SHA-256: 7880ae2474b8919e868347b8118091b0eb1ea2558d95e81bdb0731c4898fe704; included
+    text SHA-256: c822505f18765eaf7f3b31ccd8657d0cf96ba6cf248018c1c1d4e3d35d0d9898.'
+  text_sha256: 4fffeda72089eb301d796828d97075afb756436bf12b4b53bef8cb83e4412c83
+  official_locator: https://www.fct-cf.ca/content/assets/docs/base/Draft%20Model%20Bifurcation%20Order(CF)_E.doc
+  as_of_date: 2026-09-02
+  verified_on: 2026-09-02
+  verification_status: verified
+  official_source: https://www.fct-cf.ca/content/assets/docs/base/Draft%20Model%20Bifurcation%20Order(CF)_E.doc
+- provision_id: provision.federal-court-model-order-content.model-bifurcation-order.part-001
+  authority_id: authority.federal-court-model-order-content
+  parent_provision_id: provision.federal-court-model-order-content.model-bifurcation-order
+  pinpoint: Model Bifurcation Order — part 1
+  text: |-
+    Federal Court
+    Cour fédérale
+    Date: 201105xx
+    Docket: T-000-10
+    Ottawa, Ontario, May xx, 2011
+    PRESENT: The Honourable Mr. Justice Hughes
+    BETWEEN:
+    [INSERT NAME(S)]
+    Plaintiff
+    and
+    [INSERT NAME(S)]
+    Defendant
+    ORDER
+    UPON MOTION by [INSERT] for a bifurcation order, made [INSERT];
+    UPON READING [INSERT]; and
+    UPON HEARING [INSERT]:
+    THIS COURT ORDERS that:
+    In this Order:
+    “Patent” means Canadian Letters Patent No. [INSERT].
+    and/or
+    “Copyright” means Canadian copyright registration number [INSERT] [or other appropriate description of the work if the copyright is not registered].
+    and/or
+    “Trade-mark” means the trade-mark [INSERT] [which is the subject matter of Canadian trade-mark registration number [INSERT] or other appropriate description of the trade-mark if not registered].
+    “Liability Issues” means all of the issues in this action, other than the Quantification Issues. For greater certainty, the Liability Issues include:
+    the issue of whether the [Patent/Copyright and/or Trade-mark] has been infringed by the defendant;
+    the issue of the plaintiff’s entitlement, if any, to: declaratory relief; injunctive relief; and, delivery up; [DN: in each case, consider whether to include here or under “Quantification Issues”]
+    the issue of the plaintiff’s entitlement, if any, to an accounting of profits; [DN: in each case, consider whether to include here or under “Quantification Issues”]
+    the issue of whether the defendant’s conduct is such as would support an award of aggravated, punitive and exemplary damages; [DN: in each case, consider whether to include here or under “Quantification Issues”]
+    [any other issues that would be appropriate to specifically list]
+    “Liability Phase” means discovery and all other steps up to and including a trial or other determination of all of the Liability Issues, including any appeals.
+    “Quantification Issues” means:
+    the quantum of the plaintiff’s damages, if any, arising from any infringement by the defendant of the [Patent/Copyright and/or Trade-mark] [Note: In Patent infringement cases, consider whether to add: and/or the quantum of reasonable compensation, if any, to which the plaintiff is entitled];
+  text_sha256: 62e418fc152c5035faef2f5e82f1eb1384c2768a25a2cf9aa52768606103af3d
+  official_locator: https://www.fct-cf.ca/content/assets/docs/base/Draft%20Model%20Bifurcation%20Order(CF)_E.doc
+  as_of_date: 2026-09-02
+  verified_on: 2026-09-02
+  verification_status: verified
+  official_source: https://www.fct-cf.ca/content/assets/docs/base/Draft%20Model%20Bifurcation%20Order(CF)_E.doc
+- provision_id: provision.federal-court-model-order-content.model-bifurcation-order.part-002
+  authority_id: authority.federal-court-model-order-content
+  parent_provision_id: provision.federal-court-model-order-content.model-bifurcation-order
+  pinpoint: Model Bifurcation Order — part 2
+  text: |-
+    the quantum of the defendant’s profits, if any, arising from any infringement by the defendant of the [Patent/Copyright and/or Trade-mark];
+    whether aggravated, punitive and exemplary damages should be awarded, and the quantum thereof; [DN: in each case, consider whether to include here or under “Liability Issues”]
+    the extent of infringement, if any, of the [Patent/Copyright/Trade-mark]; [DN: in each case, consider whether to include here or under “Liability Issues”]
+    [any other issues that would be appropriate to specifically list]
+    The Quantification Issues in this action shall be determined separately from, and only after the Liability Phase, if necessary, depending upon the outcome of the Liability Phase. For greater certainty, during the Liability Phase there shall be no documentary or other discovery on matters solely relating to the Quantification Issues.
+    If it is necessary, depending upon the outcome of the Liability Phase, to proceed to a determination of the Quantification Issues, the procedure to be followed for the determination of the Quantification Issues, including whether such determination shall be by way of further trial or reference, shall be as directed by the Liability Phase trial judge, and either party may bring a motion for such directions after judgment following the trial in the Liability Phase. Such a motion for directions may be brought regardless of whether the judgment is being appealed.
+    There shall be no order as to costs.
+    Judge
+  text_sha256: f1c1d73041b64c72cb6d486cbcfd205cdd9d2ce1f03c2143a0fc515b69b88cd7
+  official_locator: https://www.fct-cf.ca/content/assets/docs/base/Draft%20Model%20Bifurcation%20Order(CF)_E.doc
+  as_of_date: 2026-09-02
+  verified_on: 2026-09-02
+  verification_status: verified
+  official_source: https://www.fct-cf.ca/content/assets/docs/base/Draft%20Model%20Bifurcation%20Order(CF)_E.doc
+- provision_id: provision.federal-court-model-order-content.model-jeopardy-order
+  authority_id: authority.federal-court-model-order-content
+  pinpoint: Model Jeopardy Order
+  heading: Model Jeopardy Order
+  text: 'Model Jeopardy Order. Official Microsoft Word template: https://www.fct-cf.ca/content/assets/docs/base/Draft%20Model%20Jeopardy%20Order%20(ENG).doc.
+    Source document SHA-256: f79e7d25da8c083ed2af9758f8c3d273e8c206f31ae4aef6c3316a1cc239c347; included
+    text SHA-256: 448f06872fd6fbbac6b10fc330ae7528c3de557c0c63493a12e3df78995f66bf.'
+  text_sha256: da6839ae2fe567b8290a04d29a9604e811c9a6e6786b554772a5810192a3f181
+  official_locator: https://www.fct-cf.ca/content/assets/docs/base/Draft%20Model%20Jeopardy%20Order%20(ENG).doc
+  as_of_date: 2026-09-02
+  verified_on: 2026-09-02
+  verification_status: verified
+  official_source: https://www.fct-cf.ca/content/assets/docs/base/Draft%20Model%20Jeopardy%20Order%20(ENG).doc
+- provision_id: provision.federal-court-model-order-content.model-jeopardy-order.part-001
+  authority_id: authority.federal-court-model-order-content
+  parent_provision_id: provision.federal-court-model-order-content.model-jeopardy-order
+  pinpoint: Model Jeopardy Order — part 1
+  text: |-
+    PRECEDENT JEOPARDY ORDER
+    ORDER
+    UPON the ex parte application of the Minister of National Revenue (the Minister) coming on for hearing on [insert date], at the courthouse located at [insert address, city and province];
+    AND UPON reviewing the materials filed by the Minister, including the affidavit of [insert name of affiant] sworn [insert date sworn], and hearing the submissions of counsel for the Minister;
+    AND UPON being satisfied that there are reasonable grounds to believe that the collection of an amount assessed for tax by the Minister against the respondent would be jeopardized by a delay in the collection thereof;
+    THIS COURT ORDERS:
+    1. That a Jeopardy Order issue under subsection 225.2(2) of the Income Tax Act authorizing the Minister to take forthwith the actions described in paragraphs 225.1(1)(a) to (g) [or insert subparagraphs ordered, as appropriate] with respect to the amounts assessed in respect of the respondent; and
+    2. That the Minister is authorized to effect service of the Jeopardy Order within 10 days of the date hereof on the respondent pursuant to Rule 128 of the Federal Court Rules and subsections 225.2(5) and (6) of the Income Tax Act by personally serving the respondent, if possible; or by sending a copy of the Order to the respondent by ordinary mail at: [insert address of respondent] (the Address), being the respondent’s last known address; [add the following only if known] and by sending a copy of the Order to the care of counsel for the respondent [insert name and address of counsel].
+    3. That together with the Jeopardy Order the Minister is to serve on the respondent a copy of a Notice to the Respondent in the form attached as Annex A to this Order.
+    Judge
+    Annex A
+    NOTICE TO THE RESPONDENT
+  text_sha256: 8dbcf75be2b4535d111f1ae755464469169b93fe5ed016eae18f7860898f3fc9
+  official_locator: https://www.fct-cf.ca/content/assets/docs/base/Draft%20Model%20Jeopardy%20Order%20(ENG).doc
+  as_of_date: 2026-09-02
+  verified_on: 2026-09-02
+  verification_status: verified
+  official_source: https://www.fct-cf.ca/content/assets/docs/base/Draft%20Model%20Jeopardy%20Order%20(ENG).doc
+- provision_id: provision.federal-court-model-order-content.model-jeopardy-order.part-002
+  authority_id: authority.federal-court-model-order-content
+  parent_provision_id: provision.federal-court-model-order-content.model-jeopardy-order
+  pinpoint: Model Jeopardy Order — part 2
+  text: |-
+    TAKE NOTICE that an ex parte application, filed under Court File No. [insert Court File No.], for a Jeopardy Order was commenced against you pursuant to subsection 225.2 of the Income Tax Act. The Jeopardy Order authorizes the Minister of National Revenue to take forthwith some or all of the actions described in paragraphs 225.1(1)(a) through (g) of the Income Tax Act with respect to your assessed tax debt. Some of the relevant provisions of subsections 252.1 and 252.2 of the Income Tax Act are attached hereto.
+    AND TAKE NOTICE that pursuant to subsection 225.2(8) of the Income Tax Act you may, upon six (6) clear days’ notice to the Deputy Attorney General of Canada, apply to a Judge of the Federal Court to review the Court Order.
+    AND TAKE NOTICE that pursuant to subsection 225.2(9) of the Income Tax Act your application must be brought within 30 days from the date that the Court Order was deemed to be served on you, or within such further time as a Judge may allow, provided that you can satisfy the Judge that your application was made as soon as practicable.
+    Copies of the Federal Courts Rules, information concerning the local office of the Court and other necessary information may be obtained on request to the Administrator of this Court at Ottawa (telephone 613-992-4238) or at any local office including the [insert location of local office] office (telephone [insert telephone number of local office]).
+  text_sha256: 304cc88c484ef489a73ee717fc228e3abafc9bb2264d4cc4c2f960030b5f8dbd
+  official_locator: https://www.fct-cf.ca/content/assets/docs/base/Draft%20Model%20Jeopardy%20Order%20(ENG).doc
+  as_of_date: 2026-09-02
+  verified_on: 2026-09-02
+  verification_status: verified
+  official_source: https://www.fct-cf.ca/content/assets/docs/base/Draft%20Model%20Jeopardy%20Order%20(ENG).doc
+- provision_id: provision.federal-court-model-order-content.model-protective-order
+  authority_id: authority.federal-court-model-order-content
+  pinpoint: Model Protective Order
+  heading: Model Protective Order
+  text: 'Model Protective Order. Official Microsoft Word template: https://www.fct-cf.ca/content/assets/docs/base/Model_Protective_Order-ENG.docx.
+    Source document SHA-256: 83a0dc181621d7430fe6d11536d4d39317941de59091808a03b04ed5e196fbc8; included
+    text SHA-256: 1256fcc4e735ef6a0a43de0a8f91de8057097c1ceb2448efdb3d2415b503fbd7.'
+  text_sha256: c4bf17d22bd5feae3e66a0bfe62f944fea47bf1485e6392e909448be4912bd6d
+  official_locator: https://www.fct-cf.ca/content/assets/docs/base/Model_Protective_Order-ENG.docx
+  as_of_date: 2026-09-02
+  verified_on: 2026-09-02
+  verification_status: verified
+  official_source: https://www.fct-cf.ca/content/assets/docs/base/Model_Protective_Order-ENG.docx
+- provision_id: provision.federal-court-model-order-content.model-protective-order.part-001
+  authority_id: authority.federal-court-model-order-content
+  parent_provision_id: provision.federal-court-model-order-content.model-protective-order
+  pinpoint: Model Protective Order — part 1
+  text: |-
+    December 12, 2019 version
+    Court File No. T-XXX-XX
+    FEDERAL COURT
+    City, Province, this ___ day of ______________, 20XX
+    PRESENT:
+    BETWEEN:
+    [INSERT NAME(S)]
+    Plaintiff(s)
+    AND:
+    [INSERT NAME(S)]
+    Defendant(s)
+    PROTECTIVE ORDER
+    UPON a proposed draft order, submitted by [insert party/parties] to the Court protecting and maintaining the confidentiality of certain documents, information and transcripts to be produced during the course of this proceeding;
+    AND UPON considering that this Order does not authorize any party to file material into the Court Record under seal without obtaining a specific confidentiality order;
+    AND UPON the parties consenting to the order sought, and reading the submissions filed by counsel for [insert party/parties];
+    THIS COURT ORDERS that:
+    I. DEFINITIONS
+    In this Order:
+    ”Proceeding” means this action and any appeals;
+    “Plaintiff(s)” means the [insert party/parties];
+    “Counsel for Plaintiff(s)” means:
+    the law firm of XXXX, solicitors of record for [insert party/parties] in this Proceeding, and their members and regular employees; and
+    the law firm of XXXX, outside US counsel for Plaintiff(s), and their members and regular employees;
+    “Defendant(s)” means [insert party/parties];
+    “Counsel for Defendant(s)” means:
+    the law firm of XXXX, solicitors of record for Defendant(s) in this Proceeding, and their members and regular employees;
+    the law firm of XXXX, outside US counsel for Defendant(s) and their members and regular employees;
+    “Confidential Information” means the Information referred to in paragraph 4(a) hereof;
+    “Court” means the Federal Court;
+    “Discovery Information” means any document that is referred to in any Party’s affidavit of documents or disclosed during this Proceeding, any transcript or exhibit from an examination for discovery in this Proceeding, any answer given or document produced in response to a discovery question or in response to the Court ordering a discovery question answered or document produced, and the contents of any such documents, transcripts, exhibits or answers;
+    “Document” shall have the same meaning as in the Federal Courts Rules including Rule 222(1) thereof;
+  text_sha256: 0a42608abab24a1d072891bbdc579341c1243ae99ff75cdc719233f17f8a8211
+  official_locator: https://www.fct-cf.ca/content/assets/docs/base/Model_Protective_Order-ENG.docx
+  as_of_date: 2026-09-02
+  verified_on: 2026-09-02
+  verification_status: verified
+  official_source: https://www.fct-cf.ca/content/assets/docs/base/Model_Protective_Order-ENG.docx
+- provision_id: provision.federal-court-model-order-content.model-protective-order.part-002
+  authority_id: authority.federal-court-model-order-content
+  parent_provision_id: provision.federal-court-model-order-content.model-protective-order
+  pinpoint: Model Protective Order — part 2
+  text: |-
+    “Examination” refers to an examination as defined in Rule 87 of the Federal Courts Rules;
+    “Information” shall mean the information, including Discovery Information, contained in any Document produced by any Party to this Proceeding or by a non-party, the information in any affidavit, transcript, answer, submission, testimony or reasons for decision, and the information disclosed by any test sample;
+    “Parties” shall mean [insert party/parties] and [insert party/parties], collectively;
+    “Party” shall mean each of [insert party] and [insert party];
+    “Producing Party” means a Party, or a person other than a Party, including non-party witnesses, which or who produces Confidential Information in testimony, documents or other tangible or intangible forms in relation to this Proceeding;
+    “Receiving Party” means a Party receiving or requesting production of Confidential Information in testimony, documents or other tangible or intangible forms in relation to this Proceeding; and
+    “Solicitor’s Eyes Only Information” means the Information referred to in sub-paragraph 4(b) hereof.
+    II. CONFIDENTIALITY DESIGNATIONS
+    This Order shall apply to any Confidential Information and Solicitor’s Eyes Only Information produced or disclosed by or on behalf of any Producing Party in relation to this Proceeding, which is designated as such by that Producing Party in accordance with the procedures described herein.
+  text_sha256: abe0fcf956ab0b1a0dbc3eae57db423ecf2f346b5fec50384c41668966da2e24
+  official_locator: https://www.fct-cf.ca/content/assets/docs/base/Model_Protective_Order-ENG.docx
+  as_of_date: 2026-09-02
+  verified_on: 2026-09-02
+  verification_status: verified
+  official_source: https://www.fct-cf.ca/content/assets/docs/base/Model_Protective_Order-ENG.docx
+- provision_id: provision.federal-court-model-order-content.model-protective-order.part-003
+  authority_id: authority.federal-court-model-order-content
+  parent_provision_id: provision.federal-court-model-order-content.model-protective-order
+  pinpoint: Model Protective Order — part 3
+  text: |-
+    A Producing Party, when it reasonably believes it will be disclosing or has disclosed Confidential Information or Solicitor’s Eyes Only Information, as referred to in paragraph 4 hereof, shall have the right, through its counsel, to designate such information as “Confidential Information” or “Solicitor’s Eyes Only Information” in accordance with the procedures set out herein. Confidential Information and Solicitor’s Eyes Only Information shall thereafter be governed by the terms of this Order, subject to the right of a Receiving Party to challenge the designation. However, the Parties shall make their best efforts to limit designations of information as Solicitor’s Eyes Only Information, and where any document or information is designated as Solicitor’s Eyes Only Information, the Producing Party shall also provide to the Receiving Party a copy of the document or information with appropriate redactions such that the redacted document or information may be treated as Confidential Information in accordance with this Order.
+    Information may be designated as:
+    (a) Confidential Information under this Order where the Producing Party in good faith believes that the Information is maintained by the Producing Party as confidential and that the Producing Party could be harmed if the Information were made available to the public, and the Information is or contains confidential technical, sales, marketing, financial, business strategy or other commercially sensitive information or proprietary information not otherwise known or available to the public, whether embodied in physical objects, documents, or the factual knowledge of persons; and
+  text_sha256: 80ebe3885620344a644c60e964bcf1261dc31d7a735f44193ceedf1ccd191f74
+  official_locator: https://www.fct-cf.ca/content/assets/docs/base/Model_Protective_Order-ENG.docx
+  as_of_date: 2026-09-02
+  verified_on: 2026-09-02
+  verification_status: verified
+  official_source: https://www.fct-cf.ca/content/assets/docs/base/Model_Protective_Order-ENG.docx
+- provision_id: provision.federal-court-model-order-content.model-protective-order.part-004
+  authority_id: authority.federal-court-model-order-content
+  parent_provision_id: provision.federal-court-model-order-content.model-protective-order
+  pinpoint: Model Protective Order — part 4
+  text: |-
+    (b) Solicitor’s Eyes Only Information under this Order where the Producing Party in good faith believes that the Information is maintained by the Producing Party as confidential and that the Producing Party could be harmed if the Information were made available to the Receiving Party or the information is of commercial value to the Receiving Party, and the Information is or contains technical, sales, marketing, financial, business strategy or other commercially sensitive information or proprietary information not otherwise known or available to the public, whether embodied in physical objects, documents, or the factual knowledge of persons.
+    If Information has more than one designation by the Producing Party, it shall be treated as Solicitor’s Eyes Only Information.
+    The designation of any Information as Confidential Information or Solicitor’s Eyes Only Information shall not be an admission by a Producing Party as to the relevance of such Information in this Proceeding.
+    A non-party producing Information or material voluntarily or pursuant to a subpoena or a Court Order may designate such material or Information in the same manner and shall receive the same level of protection under this Order as any Party to this lawsuit, provided that such non-party complies with the provisions of this Order. A non-party’s use of this Order to protect its Confidential Information or Solicitor’s Eyes Only Information does not entitle that non-party access to Confidential Information or Solicitor’s Eyes Only Information produced by any Party in this Proceeding.
+    III. MANNER OF MAKING CONFIDENTIALITY DESIGNATIONS
+    Information shall be designated as Confidential Information or Solicitor’s Eyes Only Information by marking the document, affidavit, exhibit, transcript or answer containing the Information as “Confidential Information” or “Solicitor’s Eyes Only Information”. The document, affidavit, exhibit, transcript or answer may be marked on each page or prominent visible surface thereof, before or promptly after the Information has been produced with the following legend or other suitable means of marking:
+    (a) in terms of Confidential Information:
+    “CONFIDENTIAL INFORMATION
+  text_sha256: 8fcb45fc3b48c80f5d35a91097a6b8f50b3c148f3559c450d4c6ab5b1ec3020f
+  official_locator: https://www.fct-cf.ca/content/assets/docs/base/Model_Protective_Order-ENG.docx
+  as_of_date: 2026-09-02
+  verified_on: 2026-09-02
+  verification_status: verified
+  official_source: https://www.fct-cf.ca/content/assets/docs/base/Model_Protective_Order-ENG.docx
+- provision_id: provision.federal-court-model-order-content.model-protective-order.part-005
+  authority_id: authority.federal-court-model-order-content
+  parent_provision_id: provision.federal-court-model-order-content.model-protective-order
+  pinpoint: Model Protective Order — part 5
+  text: |-
+    SUBJECT TO PROTECTIVE ORDER dated ____ ________,
+    IN COURT FILE T-XXX-XX”
+    (b) in terms of Solicitor’s Eyes Only Information:
+    “SOLICITOR’S EYES ONLY INFORMATION
+    SUBJECT TO PROTECTIVE ORDER dated ____ ________,
+    IN COURT FILE T-XXX-XX”
+    Any Receiving Party shall ensure that all copies made by the Receiving Party of received Confidential Information or Solicitor’s Eyes Only Information are marked in accordance with paragraph 7 hereof. Where it is not reasonably possible to so mark the Information, the Receiving Party will use other means to clearly indicate to recipients that the information is Confidential Information or Solicitor’s Eyes Only Information.
+    At or following any Examination and before a court reporter in this Proceeding, where evidence is given or documents are produced which are designated by a Producing Party to be Confidential Information or Solicitor’s Eyes Only Information:
+    a copy of this Order shall be presented to the court reporter, and the reporter shall omit such evidence and documents from the non-confidential transcript and transcribe them separately as a “Confidential Transcript – Confidential Information” or “Confidential Transcript – Solicitor’s Eyes Only Information”, as the case may be, and shall mark the transcripts in accordance with paragraph 7 hereof. The reporter shall in the normal course send copies of the “Confidential Transcript – Confidential Information” and “Confidential Transcript – Solicitor’s Eyes Only Information” only to Counsel for all Parties in this Proceeding, and such copies shall thereafter be treated as Confidential Information or Solicitor’s Eyes Only Information subject to this Order; and
+    the Producing Party may, within thirty (30) calendar days of receiving a copy of any transcript of any Examination or other Proceeding from a court reporter, designate all or any part of the transcript as Confidential Information or Solicitor’s Eyes Only Information, as the case may be, subject to this Order, by writing to counsel for any Receiving Party and advising which part of the transcript is to be treated as Confidential Information or Solicitor’s Eyes Only Information, as the case may be.
+  text_sha256: 5c6ab67601a2771d7e2595eb9631d8c9748c1b7ced2ee563356a8215adc5e27f
+  official_locator: https://www.fct-cf.ca/content/assets/docs/base/Model_Protective_Order-ENG.docx
+  as_of_date: 2026-09-02
+  verified_on: 2026-09-02
+  verification_status: verified
+  official_source: https://www.fct-cf.ca/content/assets/docs/base/Model_Protective_Order-ENG.docx
+- provision_id: provision.federal-court-model-order-content.model-protective-order.part-006
+  authority_id: authority.federal-court-model-order-content
+  parent_provision_id: provision.federal-court-model-order-content.model-protective-order
+  pinpoint: Model Protective Order — part 6
+  text: |-
+    Where a Producing Party permits a Receiving Party to inspect any document that has not yet been produced, whether by agreement, order or otherwise, and indicates that the document comprises or contains Confidential Information or Solicitor’s Eyes Only Information, the Receiving Party shall treat the document as such until a copy is produced under the procedures set forth in this Order to the Receiving Party for use in this Proceeding.
+    The inadvertent or unintentional disclosure by a Producing Party of Confidential Information or Solicitor’s Eyes Only Information, either by way of document production or otherwise, regardless of whether the Information was so designated at the time of disclosure, shall not be deemed a waiver in whole or in part of the Producing Party’s claim of confidentiality, either as to the specific Information disclosed, or as to other Information relating thereto, or on the same or related subject matter.
+    Any Producing Party who inadvertently fails to designate Confidential Information or Solicitor’s Eyes Only Information shall, upon discovery of the inadvertent failure, promptly notify in writing all Receiving Parties known to have received the Information in question, and provide them with appropriately marked substitute copies of the Information. Until a Receiving Party receives such notification, any good faith disclosure made by that Receiving Party of the Confidential Information or Solicitor’s Eyes Only Information to any person not permitted by this Order to have access to the Confidential Information or Solicitor’s Eyes Only Information shall not constitute a violation of this Order. Any Receiving Party receiving any such notification shall promptly request all persons to whom the Confidential Information or Solicitor’s Eyes Only Information was disclosed by the Receiving Party to return the Confidential Information or Solicitor’s Eyes Only Information to the Producing Party or to destroy it. The Receiving Party may provide all persons entitled to receive the Confidential Information or Solicitor’s Eyes Only Information with the substitute copies provided by the Producing Party.
+    IV. DISCLOSURE AND USE OF INFORMATION AND DOCUMENTS
+  text_sha256: c6e2887a19d427a18ed1331a07844b60b9692ce6cb5122aebb833834fe466470
+  official_locator: https://www.fct-cf.ca/content/assets/docs/base/Model_Protective_Order-ENG.docx
+  as_of_date: 2026-09-02
+  verified_on: 2026-09-02
+  verification_status: verified
+  official_source: https://www.fct-cf.ca/content/assets/docs/base/Model_Protective_Order-ENG.docx
+- provision_id: provision.federal-court-model-order-content.model-protective-order.part-007
+  authority_id: authority.federal-court-model-order-content
+  parent_provision_id: provision.federal-court-model-order-content.model-protective-order
+  pinpoint: Model Protective Order — part 7
+  text: |-
+    All Confidential Information or Solicitor’s Eyes Only Information shall be kept confidential, shall be used solely for the purposes of the Proceeding and shall not be disclosed to anyone except in accordance with the terms of this Order.
+    Subject to the limitations in paragraph 17 hereof, in the absence of prior written permission from the Producing Party who designated the Information as Confidential Information, Confidential Information shall not be disclosed to anyone except the following firms and individuals:
+    Counsel for the Plaintiff(s) and Counsel for the Defendant(s);
+    up to _____ in-house legal counsel, and _____ employees or corporate officers of the Receiving Party to whom disclosure is reasonably necessary for this Proceeding and who are disclosed in writing to the Producing Party prior to the disclosure of any Confidential Information to said persons;
+    any outside service contractor (e.g., court reporting, photocopying, videotaping, translating, preparing of exhibits, graphics, demonstratives or demonstrations, organizing, storing or retrieving data in any form or medium) retained by Counsel for the Plaintiff(s) or Counsel for the Defendant(s) to whom disclosure of the Confidential Information is reasonably necessary for the purpose of assisting with this Proceeding;
+    Independent consultants or experts and their necessary assistants and secretarial and clerical personnel retained by a Party for the purpose of assisting with this Proceeding;
+    any Judge, Prothonotary or personnel of the Court as may be necessary for the conduct of this Proceeding; and
+    such other persons as the Parties may agree in writing or as the Court may order.
+    Any Solicitor’s Eyes Only Information designated under this Order shall be treated the same as Confidential Information, except that Solicitor’s Eyes Only Information shall not be disclosed to anyone except stenographic and video reporters engaged in the within Proceeding and those persons specified in subparagraphs 14(a), (c), (d), (e) and (f) hereof.
+  text_sha256: b3683665482b77dfc6eb63621ccd7aa777b1136630624bd03c4334ca2a8a12bd
+  official_locator: https://www.fct-cf.ca/content/assets/docs/base/Model_Protective_Order-ENG.docx
+  as_of_date: 2026-09-02
+  verified_on: 2026-09-02
+  verification_status: verified
+  official_source: https://www.fct-cf.ca/content/assets/docs/base/Model_Protective_Order-ENG.docx
+- provision_id: provision.federal-court-model-order-content.model-protective-order.part-008
+  authority_id: authority.federal-court-model-order-content
+  parent_provision_id: provision.federal-court-model-order-content.model-protective-order
+  pinpoint: Model Protective Order — part 8
+  text: |-
+    Prior to the disclosure of designated Confidential Information or Solicitor’s Eyes Only Information to the persons listed in subparagraph 14 (b) as applicable, (c), (d) and (f) hereof, the solicitor responsible for making such disclosure shall furnish the intended recipient with a copy of this Order and shall obtain from the intended recipient an acknowledgment in writing in the form annexed hereto as Appendix I that the intended recipient has read this Order, understands it, agrees to be bound by it and consents to the jurisdiction of the Court in connection therewith. Outside counsel shall retain a copy of the written acknowledgment, but need not provide a copy of same to other outside counsel except upon order of this Court.
+    In the event that Confidential Information or Solicitor’s Eyes Only Information is disclosed to anyone other than in the manner authorized by this Order, the Receiving Party responsible for such disclosure shall immediately bring all pertinent facts relating to the disclosure to the attention of the Producing Party who designated the Information as Confidential Information or Solicitor’s Eyes Only Information and shall make every effort to prevent further disclosure of the Information.
+    The termination of this Proceeding shall not relieve any person to whom Confidential Information or Solicitor’s Eyes Only Information was disclosed pursuant to this Order from the obligation of maintaining the confidentiality of such Information in accordance with the provisions of this Order.
+    Upon final termination of this Proceeding (including appeals), all copies of designated Confidential Information and Solicitor’s Eyes Only Information in the possession of any Receiving Party shall be destroyed within 90 days, except:
+    any witness and any Party may retain a copy of any transcript of evidence of that witness or that Party given in any examination or any hearing; and
+    archive copies may be retained by each of Counsel for the Plaintiff(s) and Counsel for the Defendant(s).
+  text_sha256: b88770a6c85eb8666e50b0724c9f0d34beb51ae8815480d0f0248d260e8b4be4
+  official_locator: https://www.fct-cf.ca/content/assets/docs/base/Model_Protective_Order-ENG.docx
+  as_of_date: 2026-09-02
+  verified_on: 2026-09-02
+  verification_status: verified
+  official_source: https://www.fct-cf.ca/content/assets/docs/base/Model_Protective_Order-ENG.docx
+- provision_id: provision.federal-court-model-order-content.model-protective-order.part-009
+  authority_id: authority.federal-court-model-order-content
+  parent_provision_id: provision.federal-court-model-order-content.model-protective-order
+  pinpoint: Model Protective Order — part 9
+  text: |-
+    Any Party who inadvertently discloses Confidential Information or Solicitor’s Eyes Only Information shall, upon discovery of the disclosure, promptly notify in writing all inadvertent recipients of the Information in question. The recipients of the document shall then promptly request all persons to whom the Information was disclosed to refrain from reading or viewing the Information and return it and all copies thereof to the Party who disclosed it, or destroy the Information and all copies thereof. No such inadvertently disclosed document or information contained therein may be used or disclosed by the recipient(s) without leave of the Court.
+    V. EXCLUSIONS, LIMITATIONS AND CHALLENGE PROCEDURES
+    The restrictions set forward in this Order shall not apply to Information that:
+    (a) was lawfully and without legal restriction in the possession of an individual or Party other than through disclosure in this Proceeding pursuant to this Order;
+    (b) was or is derived independently of disclosure hereunder;
+    (c) any individual or a Party or its counsel lawfully and without legal restriction obtained from a person having the right to disclose such Information; or
+    (d) is or becomes part of the public domain not as a result of any unauthorized act or omission on the part of a recipient of Confidential Information pursuant to this Order.
+    Nothing in this Order shall foreclose or limit a Party:
+    from asserting that any designated Confidential Information is, in fact, not confidential or that any designated Solicitor’s Eyes Only Information is either not confidential or does not meet the criteria to be designated as Solicitor’s Eyes Only Information (“Challenged Information”);
+    from seeking an adjudication of the confidential character of the Challenged Information;
+    from opposing the production of any documents or the answering of any questions on any proper grounds whatsoever (including relevance and privilege); or
+    from use or disclosure of its own Confidential Information or Solicitor’s Eyes Only Information for any purpose.
+  text_sha256: c56c049694be8ea7323a7024969fb609b72444a6b5eb563979e5e3de3513b1e1
+  official_locator: https://www.fct-cf.ca/content/assets/docs/base/Model_Protective_Order-ENG.docx
+  as_of_date: 2026-09-02
+  verified_on: 2026-09-02
+  verification_status: verified
+  official_source: https://www.fct-cf.ca/content/assets/docs/base/Model_Protective_Order-ENG.docx
+- provision_id: provision.federal-court-model-order-content.model-protective-order.part-010
+  authority_id: authority.federal-court-model-order-content
+  parent_provision_id: provision.federal-court-model-order-content.model-protective-order
+  pinpoint: Model Protective Order — part 10
+  text: |-
+    In the event of a challenge to the confidentiality of designated Confidential Information or Solicitor’s Eyes Only Information, such a challenge shall be written, shall be served on counsel for the Producing Party and shall particularly identify the Information that the challenging Party contends should be designated differently. The Parties will engage in a good faith effort to try to resolve the dispute on an informal basis. If the Parties are unable to resolve such a dispute informally within fourteen (14) business days, the challenging Party may apply to the Court for relief at any time. Any such disputed items shall be treated as originally designated by the Producing Party and subject to the protections of this Order unless and until the Court determines otherwise. On any challenge before the Court, the Party or non-party asserting confidentiality shall have the burden on a balance of probabilities of establishing that the information is, in fact, Confidential Information or Solicitor’s Eyes Only Information, as the case may be. No Party shall be obligated to challenge the propriety of any designation, and failure to do so shall not constitute an admission that any item or Information is in fact confidential.
+    If any party challenges the designation of any information pursuant to this Order, such information shall nevertheless be treated as Confidential Information or Solicitor’s Eyes Only Information, as the case may be, in accordance with the provisions of this Protective Order until such designation is removed by order of the Court or by written consent of the Producing Party.
+    A Producing Party may waive in writing all or any part of its rights over its designated Confidential Information or Solicitor’s Eyes Only Information under this Order.
+  text_sha256: b06a9ae9511424855ae1bf4a9f1981d4bafe2c31c180b8087ca3021def2d8c48
+  official_locator: https://www.fct-cf.ca/content/assets/docs/base/Model_Protective_Order-ENG.docx
+  as_of_date: 2026-09-02
+  verified_on: 2026-09-02
+  verification_status: verified
+  official_source: https://www.fct-cf.ca/content/assets/docs/base/Model_Protective_Order-ENG.docx
+- provision_id: provision.federal-court-model-order-content.model-protective-order.part-011
+  authority_id: authority.federal-court-model-order-content
+  parent_provision_id: provision.federal-court-model-order-content.model-protective-order
+  pinpoint: Model Protective Order — part 11
+  text: |-
+    Nothing in this Order shall preclude or impede Counsel for the respective Parties’ ability to communicate with or advise their client of general or high-level conclusions based on their review and evaluation of Confidential Information or Solicitor’s Eyes Only Information produced by any Producing Party, provided that such communications or advice shall not disclose or reveal the specific contents of any Confidential Information or Solicitor’s Eyes Only Information in violation of this Order.
+    VII. MISCELLANEOUS PROVISIONS
+    This Order shall not aggregate or diminish any contractual, statutory or other legal obligation or right of any Party or person with respect to any Confidential Information or Solicitor’s Eyes Only Information.
+    This Order shall be without prejudice to the right of any Party to apply to the Court at any time to vary or terminate the effect of this Order or for a direction on any specific issue concerning production of a specific Document, including on the basis that the designation of information as Solicitor’s Eyes Only Information is unreasonably prejudicing the ability of a Receiving Party to assert any claim or defence in the Proceeding.
+    Unless otherwise specifically indicated, nothing in this Order is intended to vary or modify the implied undertaking rule.
+    There shall be no costs of this motion.
+    __________________________________
+    Case Management Judge
+    Appendix I to the Protective Order of Case Management Judge [insert name] dated __________, 20XX in Federal Court file No. T-XXX-XX
+    UNDERTAKING
+    I, the undersigned, __________________________ (name), domiciled and residing at ___________________________________________ (address), hereby affirm the following:
+    I am __________________________________________________ (specify occupation and relation to) ____________________ (indicate the Party)).
+    I acknowledge that I am about to receive Confidential Information and/or Solicitor’s Eyes Only Information as defined in the Protective Order dated _____________ (date).
+  text_sha256: 4b119c93505210a1a36a3300e7c4f96b9e9037d8b7976401bbcb497967044541
+  official_locator: https://www.fct-cf.ca/content/assets/docs/base/Model_Protective_Order-ENG.docx
+  as_of_date: 2026-09-02
+  verified_on: 2026-09-02
+  verification_status: verified
+  official_source: https://www.fct-cf.ca/content/assets/docs/base/Model_Protective_Order-ENG.docx
+- provision_id: provision.federal-court-model-order-content.model-protective-order.part-012
+  authority_id: authority.federal-court-model-order-content
+  parent_provision_id: provision.federal-court-model-order-content.model-protective-order
+  pinpoint: Model Protective Order — part 12
+  text: |-
+    I certify my understanding that this Confidential Information and/or Solicitor’s Eyes Only Information is being provided to me pursuant to the terms and restrictions of the Protective Order referred to above in this Proceeding, and that I have received a copy of that order and have read and understand my obligations under that order.
+    I hereby agree and undertake to be bound by the terms of the Protective Order. I clearly understand that the Confidential Information and/or Solicitor’s Eyes Only Information and my copies or notes relating thereto shall not be disclosed to anyone not similarly bound by the Protective Order.
+    On request from counsel for the Producing Party who provided me with the Confidential Information and/or Solicitor’s Eyes Only Information, I will destroy all materials containing the Confidential Information and/or Solicitor’s Eyes Only Information, copies thereof and notes that I have prepared relating thereto which are in my possession.
+    I hereby submit to the jurisdiction of the Federal Court for the purpose of enforcement of this Protective Order.
+    Date
+    Signature
+    Court File No. T-XXX-XX
+    FEDERAL COURT
+    BETWEEN:
+    [INSERT NAME(S)]
+    Plaintiff(s)
+    - and -
+    [INSERT NAME(S)]
+    Defendant(s)
+    PROTECTIVE ORDER
+    [INSERT FIRM AND COUNSEL INFORMATION]
+  text_sha256: 37c0df87c5d2a4b289c9d17205f1c809abc515e9427370fba390ffa0447d09d7
+  official_locator: https://www.fct-cf.ca/content/assets/docs/base/Model_Protective_Order-ENG.docx
+  as_of_date: 2026-09-02
+  verified_on: 2026-09-02
+  verification_status: verified
+  official_source: https://www.fct-cf.ca/content/assets/docs/base/Model_Protective_Order-ENG.docx
+- provision_id: provision.federal-court-model-order-content.model-confidentiality-order
+  authority_id: authority.federal-court-model-order-content
+  pinpoint: Model Confidentiality Order
+  heading: Model Confidentiality Order
+  text: 'Model Confidentiality Order. Official Microsoft Word template: https://www.fct-cf.ca/content/assets/docs/base/Draft%20Model%20Confidentiality%20Order.docx.
+    Source document SHA-256: 182c4be842247b7adb24d5d43f39fc8fbf3f1d6b4fd34e68fd3a561e7198a250; included
+    text SHA-256: 66bb9a24dd726570afb99102cfab318017258cfa42c1bc5b8b961ea652cb3a2c.'
+  text_sha256: ae060464edcd6b42b0f3ff7995d3112c21fc12a2e706aee56645bf2a061bfdf4
+  official_locator: https://www.fct-cf.ca/content/assets/docs/base/Draft%20Model%20Confidentiality%20Order.docx
+  as_of_date: 2026-09-02
+  verified_on: 2026-09-02
+  verification_status: verified
+  official_source: https://www.fct-cf.ca/content/assets/docs/base/Draft%20Model%20Confidentiality%20Order.docx
+- provision_id: provision.federal-court-model-order-content.model-confidentiality-order.part-001
+  authority_id: authority.federal-court-model-order-content
+  parent_provision_id: provision.federal-court-model-order-content.model-confidentiality-order
+  pinpoint: Model Confidentiality Order — part 1
+  text: |-
+    Court File No. <INSERT>
+    FEDERAL COURT
+    TORONTO, ONTARIO, <DATE>
+    PRESENT:
+    BETWEEN:
+    <insert>
+    Plaintiff
+    - and -
+    <INSERT>
+    Defendants
+    CONFIDENTIALITY ORDER
+    UPON MOTION made by the <INSERT> for an order pursuant to Rule 151 of the Federal Courts Rules that certain information relating to <INSERT>, be treated as confidential and be sealed in the court record;
+    AND UPON considering the evidence of the <INSERT> and the consent of the parties attached hereto;
+    THIS COURT ORDERS that:
+    For the purpose of this Order the following is designated as Confidential Information and may be filed and treated as confidential in accordance with this Order:
+    <insert>
+    Whenever a party seeks to file with the Court documents or portions thereof, including affidavits, exhibits, transcripts or motion materials which contain or discuss Confidential Information as defined in paragraph 1 of this Order, in a manner that would reveal its content, the Confidential Information shall be segregated from the other information and documentation being submitted for filing and shall be submitted to the Court in sealed envelopes identifying this proceeding and including the following legend:
+    <INSERT> v. <INSERT> - Federal Court File No. <INSERT>
+    CONFIDENTIAL INFORMATION PURSUANT
+    TO THE ORDER DATED <INSERT>
+    Confidential Information that exists in a form that cannot be marked in a visible fashion shall be specifically identified as such by the producing party when produced in correspondence. Confidential Information in the form of electronic documents shall have the confidentiality designation reflected in the file name.
+    Where it is not reasonably practical to segregate Confidential Information from non-confidential information, the parties may file an entire document or volume in a sealed envelope, provided that a public version of the document or volume from which the Confidential Information has been redacted is also filed on the public record.
+    The terms and conditions of use of Confidential Information and the maintenance of the confidentiality thereof during any hearing of this proceeding and any subsequent reasons for judgment thereon, shall be matters in the discretion of the Court seized of the matter.
+  text_sha256: ca6809718a603bca5386ee625d480d7530c050bfea788ea54cd7f7a008650d58
+  official_locator: https://www.fct-cf.ca/content/assets/docs/base/Draft%20Model%20Confidentiality%20Order.docx
+  as_of_date: 2026-09-02
+  verified_on: 2026-09-02
+  verification_status: verified
+  official_source: https://www.fct-cf.ca/content/assets/docs/base/Draft%20Model%20Confidentiality%20Order.docx
+- provision_id: provision.federal-court-model-order-content.model-confidentiality-order.part-002
+  authority_id: authority.federal-court-model-order-content
+  parent_provision_id: provision.federal-court-model-order-content.model-confidentiality-order
+  pinpoint: Model Confidentiality Order — part 2
+  text: |-
+    Where it appears to the Court or to a party that documents have been filed under seal pursuant to this Confidentiality Order which do not fall within the scope of this Confidentiality Order or that information designed by this Confidentiality Order as Confidential Information is available or has been obtained by the receiving party other than through disclosure in this proceeding, or has been made public and should no longer be treated as Confidential Information, the party may seek directions from the Court or the Court may unilaterally issue directions for the filing party to show cause why the documents should not be unsealed and placed on the public record.
+    Any Confidential Information filed with the Court in accordance with this Confidentiality Order shall be treated as confidential by the Registry of the Court and shall not be available to anyone other than the parties and appropriate Court personnel.
+    There shall be no costs of this motion.
+    _________________________________
+  text_sha256: 63edf26f1e2fa945466c3127ba7032fb64b9e922c31634d0b96879fdca65e821
+  official_locator: https://www.fct-cf.ca/content/assets/docs/base/Draft%20Model%20Confidentiality%20Order.docx
+  as_of_date: 2026-09-02
+  verified_on: 2026-09-02
+  verification_status: verified
+  official_source: https://www.fct-cf.ca/content/assets/docs/base/Draft%20Model%20Confidentiality%20Order.docx
+- provision_id: provision.federal-court-model-order-content.model-interim-sealing-order
+  authority_id: authority.federal-court-model-order-content
+  pinpoint: Model Interim Sealing Order
+  heading: Model Interim Sealing Order
+  text: 'Model Interim Sealing Order. Official Microsoft Word template: https://www.fct-cf.ca/content/assets/docs/base/Draft%20Model%20Interim%20Sealing%20Order.docx.
+    Source document SHA-256: 31712ee4f3a587acf12805608bb0c41e4e5b7f044a6ce2ae0d685b7acf8670b2; included
+    text SHA-256: 575fe621acc2d2bdac37c511fae72b1a14ffee726537b27feb2a1831e82a5faa.'
+  text_sha256: 63af7141119893c647cd4ccd954617692703824e2812e12e5ede6f8d788755a3
+  official_locator: https://www.fct-cf.ca/content/assets/docs/base/Draft%20Model%20Interim%20Sealing%20Order.docx
+  as_of_date: 2026-09-02
+  verified_on: 2026-09-02
+  verification_status: verified
+  official_source: https://www.fct-cf.ca/content/assets/docs/base/Draft%20Model%20Interim%20Sealing%20Order.docx
+- provision_id: provision.federal-court-model-order-content.model-interim-sealing-order.part-001
+  authority_id: authority.federal-court-model-order-content
+  parent_provision_id: provision.federal-court-model-order-content.model-interim-sealing-order
+  pinpoint: Model Interim Sealing Order — part 1
+  text: |-
+    Court File No. T-XXX-XX
+    FEDERAL COURT
+    Toronto, Ontario, this ___ day of ______________, 20XX
+    PRESENT:
+    BETWEEN:
+    [INSERT NAME(S)]
+    Plaintiff(s)
+    AND:
+    [INSERT NAME(S)]
+    Defendant(s)
+    INTERIM SEALING ORDER
+    UPON a proposed draft order submitted by [insert party/parties] to the Court for protecting and maintaining the confidentiality of certain documents, information and transcripts to be furnished to the Court for its consideration;
+    AND UPON the parties consenting to the order sought, and reading the submissions filed by counsel for [insert party/parties];
+    AND WHEREAS this Court issued a Protective Order in this matter on <<insert date>> that defined certain information as “Confidential Information” and “Solicitor’s Eyes Only Information” that is referred to in this Order as “Designated Confidential Information”;
+    THIS COURT ORDERS that:
+    Any Party who intends to file or otherwise tender to the Court Designated Confidential Information of another Party, shall so advise that other Party with at least 10 days’ notice before the material is filed or tendered, to allow the other Party to apply for a Confidentiality Order.
+    A motion record, transcript, or any other document that contains Designated Confidential Information that is to be filed with the Court in support of, or responding to, a motion:
+    to compel a further and better affidavit of documents;
+    to compel further or better answers to questions asked on discovery; or
+    pursuant to Rule 151 of the Federal Courts Rules for a Confidentiality Order;
+    may be filed in sealed envelopes as part of the motion materials and will be segregated from the public record, and the material shall be treated as confidential, in accordance with Rule 152 of the Federal Courts Rules, without the need for a motion or order pursuant to Rule 151, subject to determination of its confidentiality by this Court.
+    A public version of any motion record filed in a sealed envelope pursuant to above paragraph 2 shall be filed with the Designated Confidential Information redacted from it and indicated as such.
+  text_sha256: 700e5fa9236fd635500347ad03bd81e698e1ca2e4bee301d75010d638fd5091d
+  official_locator: https://www.fct-cf.ca/content/assets/docs/base/Draft%20Model%20Interim%20Sealing%20Order.docx
+  as_of_date: 2026-09-02
+  verified_on: 2026-09-02
+  verification_status: verified
+  official_source: https://www.fct-cf.ca/content/assets/docs/base/Draft%20Model%20Interim%20Sealing%20Order.docx
+- provision_id: provision.federal-court-model-order-content.model-interim-sealing-order.part-002
+  authority_id: authority.federal-court-model-order-content
+  parent_provision_id: provision.federal-court-model-order-content.model-interim-sealing-order
+  pinpoint: Model Interim Sealing Order — part 2
+  text: |-
+    Each sealed envelope and redacted motion record shall be accompanied by a solicitor’s certificate attesting that the solicitor has read this Order and confirms that the contents of the sealed envelope(s) and redactions comprise Designated Confidential Information and that such material is filed pursuant to this Interim Sealing Order.
+    The Court shall retain its discretion as to the terms and conditions of use of such Designated Confidential Information and the maintenance of the confidentiality thereof during the hearing of the motion(s) and in resulting Orders or Reasons for Order, subject to the Parties being given a reasonable opportunity to speak to and provide evidence supporting the need to maintain its confidentiality.
+    Case Management Judge
+    Court File No. T-XXX-XX
+    FEDERAL COURT
+    BETWEEN:
+    [INSERT NAME(S)]
+    Plaintiff(s)
+    - and -
+    [INSERT NAME(S)]
+    Defendant(s)
+    Interim SEALING ORDER
+    [INSERT FIRM AND COUNSEL INFORMATION]
+  text_sha256: 4e557d53ba6d131fae413950ed8fb7d324046b9427a3a3e82918e08a172af475
+  official_locator: https://www.fct-cf.ca/content/assets/docs/base/Draft%20Model%20Interim%20Sealing%20Order.docx
+  as_of_date: 2026-09-02
+  verified_on: 2026-09-02
+  verification_status: verified
+  official_source: https://www.fct-cf.ca/content/assets/docs/base/Draft%20Model%20Interim%20Sealing%20Order.docx
+as_of_date: 2026-09-02
+verified_on: 2026-09-02
+verification_status: verified
+official_source: https://www.fct-cf.ca/en/pages/law-and-practice/notices

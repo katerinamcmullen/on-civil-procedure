@@ -1,0 +1,60 @@
+issue_id: issue.estate-orders-for-assistance
+name: Estate orders for assistance
+scope: >-
+  Available assistance orders, notice, service, examination, and prescribed
+  order requirements under Rule 74.15.
+aliases:
+  - Rule 74.15 order for assistance
+  - compel estate trustee to pass accounts
+  - require acceptance refusal or consent to estate appointment
+stages:
+  - resolving an obstacle in estate administration
+  - obtaining information or participation
+  - compelling a passing of accounts
+postures:
+  - a financially interested person needs one of the listed assistance orders
+  - further particulars are sought after an estate asset statement
+  - an assistance order must be served or evidence is needed on the motion
+entry_cues:
+  - accept or refuse estate trustee appointment
+  - consent or object to proposed appointment
+  - statement of estate assets or further particulars
+  - beneficiary witness or former spouse participation
+  - order to pass accounts
+governing_tests:
+  - Does the moving person appear to have a financial interest in the estate?
+  - Which listed assistance order or other court-directed matter is sought?
+  - Is the motion for further particulars, requiring 10 days notice to the estate trustee?
+  - How must the resulting order be served?
+  - Does the court require an examination under oath to decide the motion?
+factual_forks:
+  - Most Rule 74.15 assistance motions may proceed without notice.
+  - A motion for further particulars after an asset statement requires 10 days notice to the estate trustee.
+  - The court may require an examination under oath before deciding the motion.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.estate-trustee-appointment-application-material
+  - relation: affects
+    target_kind: issue
+    target_id: issue.passing-accounts-applicability-and-accounting-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-74.15
+completeness_items:
+  - Listed assistance orders under clauses 74.15 (1) (a) to (i).
+  - Without-notice route and the further-particulars notice exception under subrule 74.15 (2).
+  - Service, examination, and prescribed order requirements under subrules 74.15 (3) to (5).
+limits:
+  - >-
+    This room does not determine financial interest, improper or undue
+    influence, former-spouse rights, asset values, or whether discretionary
+    assistance should be ordered.
+  - >-
+    It does not bring a motion, serve an order, conduct an examination, compel
+    participation, or create a prescribed form record.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK686

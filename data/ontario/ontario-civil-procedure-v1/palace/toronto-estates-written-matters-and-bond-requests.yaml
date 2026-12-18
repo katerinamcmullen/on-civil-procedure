@@ -1,0 +1,60 @@
+issue_id: issue.toronto-estates-written-matters-and-bond-requests
+name: Toronto Estates written matters and bond requests
+scope: >-
+  Complete-record, sworn-evidence, bond-dispensation, passing-of-accounts, and
+  draft-order-copy requirements for an ex parte written Estates List matter.
+stages:
+  - preparing an Estates List application or motion without a hearing
+postures:
+  - administration-bond dispensation or unopposed passing of accounts is sought
+  - another ex parte written matter is supported by a complete sworn record
+factual_forks:
+  - The record satisfies legislation, the Rules, and prior orders.
+  - Sworn evidence is clear and comprehensive.
+  - >-
+    A request to dispense with an administration bond follows the Rules and
+    the filing requirements identified in Re Henderson Estate, 2008 CanLII 69136 (ONSC).
+  - Two copies of the requested draft order accompany the material.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: affects
+    target_kind: issue
+    target_id: issue.written-motion-routes-and-response
+  - relation: affects
+    target_kind: issue
+    target_id: issue.passing-accounts-without-hearing-and-costs
+  - relation: affects
+    target_kind: issue
+    target_id: issue.estate-appointment-bond-form-and-security-basis
+  - relation: affects
+    target_kind: issue
+    target_id: issue.estate-appointment-bond-motions-and-consent-request
+  - relation: affects
+    target_kind: issue
+    target_id: issue.order-issuance-and-delivery
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-estates-71-to-73-written-matters-and-bonds
+completeness_items:
+  - Common written-matter categories.
+  - Legislation, Rules, and prior-order completeness.
+  - Clear and comprehensive sworn evidence.
+  - Bond-specific authority and two draft-order copies.
+limits:
+  - >-
+    This room does not determine ex parte entitlement, bond relief, passing-
+    accounts status, evidentiary completeness, compliance, or order terms.
+  - >-
+    It does not prepare, swear, file, dispense with a bond, pass accounts,
+    issue, enter, or decide an order, and it does not link an official form.
+coverage: reviewed
+as_of_date: 2025-10-14
+verified_on: 2026-08-13
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-toronto-region/#F8_Matters_Without_a_Hearing

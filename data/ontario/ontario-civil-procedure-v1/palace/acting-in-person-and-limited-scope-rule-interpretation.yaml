@@ -1,0 +1,65 @@
+issue_id: issue.acting-in-person-and-limited-scope-rule-interpretation
+name: Acting-in-person and limited-scope Rule interpretation
+scope: >-
+  Who performs lawyer- or party-directed acts when a party acts personally or
+  has limited-scope representation, stated exceptions, and the meaning of client
+  for a party under disability under Rule 15.01.1.
+aliases:
+  - self represented party does lawyer required acts
+  - limited scope party considered acting in person
+  - limited scope exception lawyer of record
+  - disabled client means party represented litigation guardian
+stages:
+  - applying procedural duties to representation status
+postures:
+  - an unrepresented party acts in person
+  - a party has a limited-scope lawyer who is not lawyer of record
+  - the limited-scope lawyer is lawyer of record
+  - a lawyer acts for a party under disability
+entry_cues:
+  - party performs act assigned to lawyer
+  - two stated provisions excepted
+  - references to acting in person include limited scope
+  - reference to lawyer's client in disability setting
+governing_tests:
+  - Is the party unrepresented and acting in person?
+  - Is the required act within one of the two stated exceptions?
+  - Does a limited-scope retainer apply without lawyer-of-record status?
+  - Who must perform an act assigned by the Rules to a party?
+  - Is the limited-scope lawyer the lawyer of record?
+  - Does context displace the stated meaning of client for a party under disability?
+factual_forks:
+  - An acting-in-person party ordinarily performs acts the Rules assign to a lawyer.
+  - Two expressly identified provisions are excluded from that interpretation.
+  - Limited-scope representation ordinarily leaves the party acting in person for Rule purposes.
+  - Lawyer-of-record status displaces the limited-scope interpretation.
+  - >-
+    For disability representation, client ordinarily means the party through
+    the litigation guardian.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.required-lawyer-self-representation-and-limited-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-15.01.1
+completeness_items:
+  - Acting-in-person interpretation under subrule 15.01.1 (1).
+  - Both excluded provisions under subrule 15.01.1 (1.1).
+  - Both limited-scope consequences under subrule 15.01.1 (2).
+  - Lawyer-of-record exception under subrule 15.01.1 (3).
+  - >-
+    Party-under-disability client interpretation and context qualification
+    under subrule 15.01.1 (4).
+limits:
+  - >-
+    This room does not interpret the cross-referenced provisions, determine
+    retainer or record status, establish capacity, or allocate professional duties.
+  - >-
+    It does not perform a procedural act, retain or instruct counsel, appoint a
+    guardian, communicate with a client, or make an order.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK130

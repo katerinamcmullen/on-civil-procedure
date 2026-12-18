@@ -1,0 +1,54 @@
+issue_id: issue.simplified-procedure-entry-reentry-and-abandonment
+name: Simplified procedure entry, re-entry, and abandonment
+scope: >-
+  Consent, compliant amendment, and struck-jury routes into Rule 76, notice,
+  and bar on later assertion of abandoned relief under Rule 76.02 (7) to (9).
+aliases:
+  - move ordinary action into simplified procedure
+  - return action to Rule 76 after jury notice struck
+  - abandoned claim cannot be brought elsewhere
+stages:
+  - converting or returning an action to Rule 76
+postures:
+  - all parties consent to simplified procedure
+  - amended pleadings make every claim compliant
+  - a jury notice is struck
+  - a claim was abandoned to obtain Rule 76 treatment
+entry_cues:
+  - filed consent of all parties
+  - all claims counterclaims crossclaims and third party claims comply
+  - simplified continuation notice
+  - no later proceeding for abandoned part
+governing_tests:
+  - Did all parties file consent to Rule 76?
+  - Without consent, was the plaintiff’s pleading amended and do all other claims comply?
+  - Was a permitted jury notice struck?
+  - Did the plaintiff deliver notice that the action and related proceedings continue under Rule 76?
+  - Was relief abandoned or amended away to obtain compliance, barring a later proceeding for it?
+factual_forks:
+  - Consent, comprehensive compliance after amendment, or a struck jury notice can bring an action into Rule 76.
+  - The plaintiff gives the route-change notice.
+  - Relief surrendered to achieve compliance cannot be pursued in another proceeding.
+edges:
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.simplified-procedure-document-and-witness-disclosure
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-76.02
+completeness_items:
+  - Three entry or re-entry routes under subrule 76.02 (7).
+  - Plaintiff’s continuation notice under subrule 76.02 (8).
+  - Later-proceeding bar for abandoned or amended relief under subrule 76.02 (9).
+limits:
+  - >-
+    This room does not determine consent, claim compliance, amendment validity,
+    or whether a jury notice was properly struck.
+  - >-
+    It does not amend pleadings, file consent, abandon relief, or deliver
+    notice.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK734

@@ -1,0 +1,550 @@
+version: ordinary-civil-research-v5
+question_version: ordinary-civil-development-v5
+researched_on: 2026-09-04
+status: synthetic_development
+authorship: Agent-written situations inspired by official public guides, not accounts of actual
+  litigants or a representative sample of demand. The author had already inspected this repository
+  and earlier question banks. This is not an independent or held-out evaluation.
+sequence: Read public guides for everyday situations, freeze each batch's wording, then select
+  official evidence and write separate expectations. Version 5 drafted ordinary-201 through
+  ordinary-301 before source selection. Ninety-one joined the active bank; nine regional questions
+  and the address-update question remain unchanged in the source backlog. The preceding 199
+  active questions are unchanged. Only a misleading family label for ordinary-204 was corrected
+  after review; its question wording is unchanged. No question was run through production
+  retrieval or a benchmark model during preparation. Earlier search results exposed incidental
+  community snippets; only the official sources below were used as research inputs.
+freeze:
+  wording_sha256: 0d5a217a5add2fc31797dbf15f5df74d830ee01e79f47040e743944750d1765a
+  file_sha256: 8e01600742ebd24eb5092025a2dde9ef82d5e10f1620a4852364096484c703e1
+  additions_wording_sha256: c8c1add95778830892a5c0029722bf7374a5e08d89100f7302509f9297b24487
+  draft_wording_sha256: 90143d33f7e6999adcb6f1091459f878d714e1bfcc92f72d4f46f6a36d7a027f
+  draft_additions_wording_sha256: c39db7295686108242152248cab77ed8e4b460a75c699a13d642a4b492474eb8
+  pre_selection_active_wording_sha256: 22fbc538a4c03f688381452dd3a03ece0173d35e10fb7b3f1fcdb3222a3e199f
+  pre_selection_file_sha256: 2a5d80ffb229492a8453fe730acbf77ee81bdcdc10f287323afd48e7ecb8b975
+  encoding: SHA-256 of UTF-8 JSON containing ordered scenario_id/question objects; ensure_ascii=False,
+    sort_keys=True, separators=(',', ':'). Active hashes cover 290 questions; additions cover
+    the 91 new active questions. The draft hash covers all 301 questions across active and
+    backlog in scenario-number order; draft additions cover all 101 new questions. Pre-selection
+    hashes cover the 199 prior active questions plus 101 new drafts before moving ten to the
+    backlog.
+  previous_banks:
+  - version: ordinary-civil-development-v4
+    wording_sha256: f1bdef0625d38006757da1e44170f314804a428cb0a81031b50db9629a9d465f
+    file_sha256: 8832eaa6b82f08c5b352dea67c9d7f5a0612a05edfb16eaf7e80a5293d660be6
+    additions_wording_sha256: f4b63a0d4ecc706198a3434d7aa3b6b07e99b94425d1204986e8c824147ae74d
+    draft_wording_sha256: 14933bb567edc3a71ffc4b08af54644b49f2761882257002e96c931f2e4615b2
+    draft_file_sha256: 94e88d500402ceff3c3e940409ab2e62fc387ec8888f37b56a0e21fd1277c4d1
+  - version: ordinary-civil-development-v3
+    wording_sha256: 110273e8da33e18aff30d8f72f851197ccef8a3c963add56b6afca1abc1292b0
+    file_sha256: 2bad643bbb9ed58fa4c4eb7c502da61853052d5b1f3557c59180f0694c4ddc69
+    additions_wording_sha256: 08f70422b29037db1ea1f604789b62fc6fbe0d01d5b11892737aee4854240612
+  - version: ordinary-civil-development-v2
+    wording_sha256: 533606f181fcd3ff596dae08328de66a0f6c609c602a695062d13cb9b71fd66a
+    file_sha256: f87652e5ac59d14af134b62f5a9fe93400e193dd903c6aedf71340705b5452f8
+    additions_wording_sha256: 5110d6e5e0d6ce2ca36bfe8e9802dbafa952a7360a33ee95d3aac5ec2b415f5e
+  - version: ordinary-civil-development-v1
+    wording_sha256: bd16a1cf18acf9770e68fcab820afee2f67fd99750f17ae293226b0d39ba513c
+    initial_file_sha256: b7581eb3716bb52006cf89a4f230fe674adabfb6b7c41ba82c20250fc535cb87
+    corrected_file_sha256: e1f22256cd5c493d8d6faa762d9dbd0a07e899ff53f76da8bd9de520e4992894
+    correction: Quoted true/false metadata labels for the existing YAML loader after source
+      selection. Question wording and its canonical hash did not change.
+topic_sources:
+- url: https://www.ontariocourts.ca/scj/guides-and-service-resources/guide-to-representing-yourself/civil-resources-to-help-self-represented-litigants/steps-to-civil-case/
+  scenarios:
+  - ordinary-01
+  - ordinary-03
+  - ordinary-04
+  - ordinary-08
+  - ordinary-11
+  - ordinary-13
+  - ordinary-19
+  - ordinary-20
+  - ordinary-26
+  - ordinary-27
+  - ordinary-29
+  - ordinary-30
+  - ordinary-31
+  - ordinary-32
+  - ordinary-33
+  - ordinary-34
+  - ordinary-35
+  - ordinary-36
+  - ordinary-39
+  - ordinary-40
+  - ordinary-41
+  - ordinary-42
+  - ordinary-43
+  - ordinary-44
+  - ordinary-45
+  - ordinary-46
+  - ordinary-47
+  - ordinary-48
+  - ordinary-49
+  - ordinary-50
+  - ordinary-52
+  - ordinary-53
+  - ordinary-54
+  - ordinary-55
+  - ordinary-56
+  - ordinary-57
+  - ordinary-58
+  - ordinary-59
+  - ordinary-60
+  - ordinary-62
+  - ordinary-63
+  - ordinary-64
+  - ordinary-65
+  - ordinary-66
+  - ordinary-67
+  - ordinary-68
+  - ordinary-69
+  - ordinary-70
+  - ordinary-71
+  - ordinary-72
+  - ordinary-73
+  - ordinary-74
+  - ordinary-75
+  - ordinary-76
+  - ordinary-77
+  - ordinary-78
+  - ordinary-79
+  - ordinary-80
+  - ordinary-81
+  - ordinary-82
+  - ordinary-83
+  - ordinary-84
+  - ordinary-93
+  - ordinary-94
+  - ordinary-95
+  - ordinary-96
+  - ordinary-98
+  - ordinary-99
+  - ordinary-100
+  - ordinary-126
+  - ordinary-127
+  - ordinary-128
+  - ordinary-129
+  - ordinary-130
+  - ordinary-131
+  - ordinary-132
+  - ordinary-133
+  - ordinary-134
+  - ordinary-135
+  - ordinary-136
+  - ordinary-137
+  - ordinary-138
+  - ordinary-139
+  - ordinary-140
+  - ordinary-141
+  - ordinary-142
+  - ordinary-143
+  - ordinary-144
+  - ordinary-145
+  - ordinary-146
+  - ordinary-147
+  - ordinary-148
+  - ordinary-149
+  - ordinary-150
+  - ordinary-151
+  - ordinary-152
+  - ordinary-153
+  - ordinary-154
+  - ordinary-155
+  - ordinary-156
+  - ordinary-157
+  - ordinary-158
+  - ordinary-159
+  - ordinary-160
+  - ordinary-161
+  - ordinary-162
+  - ordinary-163
+  - ordinary-164
+  - ordinary-165
+  - ordinary-166
+  - ordinary-167
+  - ordinary-168
+  - ordinary-169
+  - ordinary-170
+  - ordinary-186
+  - ordinary-187
+  - ordinary-189
+  - ordinary-190
+  - ordinary-191
+  - ordinary-192
+  - ordinary-193
+  - ordinary-194
+  - ordinary-195
+  - ordinary-196
+  - ordinary-197
+  - ordinary-200
+  - ordinary-201
+  - ordinary-202
+  - ordinary-203
+  - ordinary-204
+  - ordinary-205
+  - ordinary-206
+  - ordinary-207
+  - ordinary-208
+  - ordinary-209
+  - ordinary-210
+  - ordinary-222
+  - ordinary-223
+  - ordinary-224
+  - ordinary-225
+  - ordinary-226
+  - ordinary-227
+  - ordinary-228
+  - ordinary-229
+  - ordinary-230
+  - ordinary-231
+  - ordinary-242
+  - ordinary-243
+  - ordinary-244
+  - ordinary-245
+  - ordinary-246
+  - ordinary-247
+  - ordinary-248
+  - ordinary-249
+  - ordinary-250
+  - ordinary-251
+  - ordinary-252
+  - ordinary-253
+  - ordinary-254
+  - ordinary-255
+  - ordinary-256
+  - ordinary-257
+  - ordinary-258
+  - ordinary-259
+  - ordinary-260
+  - ordinary-261
+  - ordinary-262
+  - ordinary-263
+  - ordinary-264
+  - ordinary-265
+  - ordinary-266
+  - ordinary-267
+  - ordinary-268
+  - ordinary-269
+  - ordinary-270
+  - ordinary-271
+  - ordinary-272
+  - ordinary-273
+  - ordinary-274
+  - ordinary-275
+  - ordinary-276
+  - ordinary-277
+  - ordinary-278
+  - ordinary-279
+  - ordinary-280
+  - ordinary-281
+  - ordinary-282
+  - ordinary-283
+  - ordinary-284
+  - ordinary-285
+  - ordinary-286
+  - ordinary-287
+  - ordinary-288
+  - ordinary-289
+  - ordinary-290
+  - ordinary-291
+  use: Topic inspiration only. The guide still displayed an older Small Claims monetary limit;
+    current governing records supply the answer expectations. Broad procedural stages inspired
+    coverage; this does not mean the guide discusses every rule-specific variation in the
+    questions.
+- url: https://www.ontariocourts.ca/scj/areas-of-law/small-claims-court/how-to-respond-to-a-case/
+  scenarios:
+  - ordinary-02
+  - ordinary-10
+- url: https://www.ontario.ca/page/have-your-court-fees-waived
+  scenarios:
+  - ordinary-05
+  - ordinary-183
+  - ordinary-184
+  - ordinary-185
+- url: https://www.ontario.ca/page/file-civil-or-divisional-court-documents-online
+  scenarios:
+  - ordinary-06
+  - ordinary-211
+  - ordinary-241
+- url: https://www.ontariocourts.ca/scj/guides-and-service-resources/case-center/requirements-for-uploading/
+  scenarios:
+  - ordinary-07
+- url: https://www.ontariocourts.ca/scj/areas-of-law/small-claims-court/enforcement/
+  scenarios:
+  - ordinary-09
+  - ordinary-87
+  - ordinary-88
+  - ordinary-89
+  - ordinary-90
+  - ordinary-91
+  - ordinary-92
+  - ordinary-124
+  - ordinary-125
+  - ordinary-198
+  - ordinary-199
+  - ordinary-292
+  - ordinary-293
+  - ordinary-294
+  - ordinary-295
+  - ordinary-296
+  - ordinary-297
+  - ordinary-298
+  - ordinary-299
+  - ordinary-300
+  - ordinary-301
+- url: https://tribunalsontario.ca/ltb/application-and-hearing-process/
+  scenarios:
+  - ordinary-12
+- url: https://www.ontario.ca/document/guide-procedures-small-claims-court/making-claim
+  scenarios:
+  - ordinary-14
+  - ordinary-38
+  - ordinary-101
+  - ordinary-102
+  - ordinary-114
+  - ordinary-115
+  - ordinary-116
+  - ordinary-117
+  - ordinary-118
+  - ordinary-122
+  - ordinary-123
+- url: https://www.ontario.ca/document/guide-procedures-small-claims-court/serving-documents
+  scenarios:
+  - ordinary-15
+  - ordinary-16
+  - ordinary-17
+  - ordinary-28
+- url: https://www.ontariocourts.ca/scj/areas-of-law/small-claims-court/how-to-start-a-case/
+  scenarios:
+  - ordinary-15
+  - ordinary-16
+  - ordinary-17
+- url: https://www.ontario.ca/document/guide-procedures-small-claims-court/replying-claim
+  scenarios:
+  - ordinary-18
+  - ordinary-23
+  - ordinary-103
+- url: https://www.ontariocourts.ca/scj/areas-of-law/small-claims-court/settlement-conference-trial-management-conferences/
+  scenarios:
+  - ordinary-21
+  - ordinary-22
+- url: https://www.ontario.ca/document/guide-procedures-small-claims-court/getting-ready-court
+  scenarios:
+  - ordinary-24
+  - ordinary-25
+  - ordinary-51
+  - ordinary-85
+  - ordinary-86
+  - ordinary-107
+  - ordinary-108
+  - ordinary-109
+  - ordinary-111
+  - ordinary-120
+  - ordinary-121
+- url: https://www.ontario.ca/page/civil-claims-simplified-procedure
+  scenarios:
+  - ordinary-37
+  - ordinary-53
+  - ordinary-66
+  - ordinary-79
+  - ordinary-80
+  - ordinary-84
+- url: https://www.ontario.ca/page/civil-claims-suing-and-being-sued
+  scenarios:
+  - ordinary-31
+  - ordinary-33
+  - ordinary-35
+  - ordinary-37
+  - ordinary-38
+  - ordinary-39
+  - ordinary-42
+  - ordinary-100
+- url: https://www.ontario.ca/page/mandatory-mediation-civil-cases
+  scenarios:
+  - ordinary-61
+  - ordinary-100
+- url: https://www.ontario.ca/document/guide-procedures-small-claims-court/after-judgment
+  scenarios:
+  - ordinary-85
+  - ordinary-87
+  - ordinary-88
+  - ordinary-89
+  - ordinary-90
+  - ordinary-91
+  - ordinary-92
+  - ordinary-94
+  - ordinary-97
+- url: https://www.ontariocourts.ca/scj/areas-of-law/small-claims-court/steps-in-a-case/
+  scenarios:
+  - ordinary-103
+  - ordinary-106
+  - ordinary-107
+  - ordinary-108
+  - ordinary-109
+  - ordinary-110
+  - ordinary-111
+  - ordinary-112
+  - ordinary-113
+  - ordinary-117
+  - ordinary-118
+  - ordinary-119
+  - ordinary-120
+- url: https://www.ontario.ca/document/guide-procedures-small-claims-court/motions-and-clerks-orders
+  scenarios:
+  - ordinary-104
+  - ordinary-105
+  - ordinary-106
+  - ordinary-110
+  - ordinary-112
+  - ordinary-113
+  - ordinary-116
+  - ordinary-117
+- url: https://www.ontariocourts.ca/scj/guides-and-service-resources/guide-to-representing-yourself/resources-self-rep-div-court/the-steps-in-a-divisional-court-appeal-case/
+  scenarios:
+  - ordinary-171
+  - ordinary-172
+  - ordinary-173
+  - ordinary-174
+  - ordinary-175
+  - ordinary-176
+  - ordinary-177
+  - ordinary-178
+  - ordinary-179
+  - ordinary-180
+  use: Topic inspiration; current rules supply forms and procedural requirements.
+- url: https://www.ontario.ca/document/guide-procedures-divisional-court-appeals/part-four-perfecting-appeal
+  scenarios:
+  - ordinary-175
+  - ordinary-188
+- url: https://www.ontariocourts.ca/scj/guides-and-service-resources/french-language-services/
+  scenarios:
+  - ordinary-181
+  - ordinary-182
+  use: Service-topic lead; the statute and regulation supply the answer evidence.
+- url: https://www.ontario.ca/page/mandatory-mediation-civil-cases
+  scenarios:
+  - ordinary-212
+  - ordinary-213
+  - ordinary-214
+  - ordinary-215
+  - ordinary-216
+  - ordinary-217
+  - ordinary-218
+  - ordinary-219
+  - ordinary-220
+  - ordinary-221
+  use: Topic inspiration; current rules govern mediator assignment, attendance, timing and
+    settlement.
+- url: https://www.ontariocourts.ca/scj/filing-procedures/provincial/consolidated-civil-provincial-practice-direction/
+  scenarios:
+  - ordinary-232
+  - ordinary-233
+  - ordinary-234
+  - ordinary-235
+  - ordinary-236
+  - ordinary-237
+  - ordinary-238
+  - ordinary-239
+  - ordinary-240
+  - ordinary-241
+  use: Topic inspiration for local practice and electronic materials. Pinpoint-only records
+    are not sufficient judge text.
+- url: https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-toronto-region/
+  scenarios:
+  - ordinary-232
+  - ordinary-233
+  - ordinary-234
+  - ordinary-235
+  - ordinary-241
+- url: https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-for-the-central-east-region/
+  scenarios:
+  - ordinary-236
+- url: https://www.ontariocourts.ca/scj/news/new-practice-direction-for-cw-region-effective-june-1-2026/
+  scenarios:
+  - ordinary-237
+- url: https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-for-the-northeast-region/
+  scenarios:
+  - ordinary-238
+- url: https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-for-the-central-south-region/
+  scenarios:
+  - ordinary-239
+source_backlog:
+  file: ordinary_civil_source_backlog.yaml
+  scenarios:
+  - ordinary-149
+  - ordinary-232
+  - ordinary-233
+  - ordinary-234
+  - ordinary-235
+  - ordinary-236
+  - ordinary-237
+  - ordinary-238
+  - ordinary-239
+  - ordinary-241
+  - ordinary-247
+  reason: The discovery-observer and address-update questions need sufficient official judge
+    evidence. Nine regional questions have citation records but lack the exact practice-direction
+    text needed by the judge context. Keep all wording unchanged while obtaining the missing
+    evidence.
+expectations: Agent-reviewed against official records, without human legal review. Source
+  aliases supply hidden judge context, not an all-sources retrieval checklist or a prescribed
+  tool sequence. Accept equivalent supported explanations. ordinary-12 tests a coverage limit
+  and useful handoff, not tenancy-law merits. Its judge has no LTB merits evidence, so it
+  is an MCP-only diagnostic, not a valid MCP-versus-web legal-answer comparison. Such a comparison
+  would need an independent LTB answer oracle that permits either arm to answer correctly.
+  ordinary-44 checks the Ontario foreign-service gateway only. Its sources do not establish
+  Germany-specific channels, translations or processing times; keep it as a gateway diagnostic
+  until current official destination/treaty evidence is added for comparative scoring. Otherwise
+  a correct, fuller answer could be marked not assessable merely because this oracle lacks
+  its sources.
+mechanical_checks:
+  checked_on: 2026-09-04
+  rules: scripts/update_rules_catalog.py --check passed against live e-Laws.
+  operational: scripts/update_operational_catalogs.py --check passed against live official
+    pages.
+  legislation: 'scripts/update_legislation_catalogs.py --check passed after regenerating all
+    ten authorities and 5,300 provision records from live e-Laws. Currency is 2026-09-01 and
+    automated verification is recorded on 2026-09-04. The existing parser preserves table
+    and schedule headings and corrects ownership of attached material: seven CJA records changed
+    text and eleven incorrectly derived records were removed. The other nine authorities have
+    no text, pinpoint or locator changes. Consolidation and last-amendment metadata are unchanged
+    for all ten. This resolves the earlier review-date failure and stale generated CJA records.'
+  limits: These checks compare parsed catalogue content, not page bytes or legal interpretation.
+    They are mechanical and agent review, not human legal review.
+  bank: Loaded all 290 active questions against the refreshed compiled civil profile, resolving
+    305 distinct cited records with nonempty source text. Every cited passage is unchanged
+    by the legislation refresh. Built 290 judge contexts and 580 candidate prompts; source
+    IDs and grading criteria are absent from candidate prompts. All seven existing answer-holdout,
+    e-Laws parser and public legislation-retrieval checks passed. Explicit calendar calculations
+    were independently checked. The preceding 199 active questions retain their version 4
+    wording hash, and all 101 new questions retain their frozen wording across active and
+    backlog.
+  source_review: 'scripts/check_source_review_records.py passed for all three generated families.
+    The legislation files and automated approval record were committed together in local commit
+    45f96630. Approval digest: sha256:59d6e5c6f4ef70475203e6abfc50321a22bb2e1dc29b3d2ae334fb41dba81fd7.'
+oracle_amendments:
+- version: ordinary-civil-oracles-v7
+  reviewed_on: 2026-09-05
+  scenario_id: ordinary-63
+  reason: Rule 3.04 permits written-agreement amendments to court-ordered timetables unless
+    expressly prohibited, subject to its set-down/restoration-date limit. The original
+    expectation omitted this route. The error was found during masked review of the fresh
+    selection, before opening model grades or arm assignments. Apply the correction to
+    both retained answers; preserve the frozen v6 run. Question wording is unchanged.
+  evidence: benchmark-results/ordinary-civil-fresh-selection-2026-09-05/oracle-erratum.json
+- version: ordinary-civil-oracles-v6
+  reviewed_on: 2026-09-04
+  scenario_id: ordinary-211
+  reason: The Ministry guide places its three-business-day warning under Civil Submissions
+    Online and separately describes automatic Civil Claims Online filing for eligible documents.
+    Correct the overbroad portal criterion and add the existing automatic-filing source.
+    Apply the correction to both retained pilot answers. Question wording is unchanged.
+  evidence: benchmark-results/ordinary-civil-adjudication-2026-09-05/oracle-erratum.json
+evaluation: Two 30-question paired pilots were followed by a separately selected batch of
+  30 previously unexecuted questions on September 5. Each comparison used the same candidate
+  model and reasoning in both arms. All retained answers received source-based agent review;
+  the latest batch included 20 pairs reviewed before grades and arm labels were opened.
+  No practitioner reviewed them. Findings and limitations are in docs/evaluation.md. The
+  runner accepts a frozen selection through --design ordinary-civil --selection PATH.
+  The bank remains synthetic development material and automatic grading is not independently
+  validated. Question wording, candidate prompts and production retrieval were unchanged.

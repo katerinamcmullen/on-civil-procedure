@@ -1,0 +1,98 @@
+issue_id: issue.provincial-case-center-confidential-material-routing
+name: Provincial Case Center confidential-material routing
+scope: >-
+  Non-Toronto routing for unredacted sealing-order, lawyer-removal, and Rule
+  7.08 materials, the remote-hearing sealed-envelope step, and inappropriate
+  Case Center uploads under paragraphs 22, 35, and 36 of the Consolidated Civil
+  Provincial Practice Direction.
+aliases:
+  - Case Center unredacted sealing material trial coordination
+  - sealed envelope hardcopy after remote sealing order
+  - lawyer removal redacted Case Center material
+  - Rule 7.08 redacted Case Center material
+  - widely shared case note inappropriate upload
+stages:
+  - routing confidential material before a hearing
+  - completing a remote-hearing sealing route after the order
+  - identifying an inappropriate Case Center upload
+postures:
+  - an unredacted document is or may become subject to a sealing order
+  - a lawyer-removal motion contains protected unredacted material
+  - Rule 7.08 motion or application material requires redaction
+  - an opposing party uploaded a document that should not be in Case Center
+entry_cues:
+  - unredacted material excluded from Case Center
+  - trial coordination delivery with case and hearing identifiers
+  - sealed envelope hardcopy filed after a remote sealing-order hearing
+  - redacted version uploaded and regional delivery alternative
+  - widely shared Case Center case note
+governing_tests:
+  - Which confidential-material branch applies?
+  - Must the unredacted version stay out of Case Center?
+  - What information accompanies delivery through trial coordination?
+  - Was the sealing order granted after a telephone or videoconference hearing?
+  - Does a regional direction prescribe another delivery method?
+  - Is a widely shared case note required for an inappropriate upload?
+factual_forks:
+  - Toronto follows its regional direction instead of these Case Center directions.
+  - A filed sealing-motion notice and the proposed unredacted sealed document use different routes.
+  - A remote sealing-order hearing adds immediate sealed-envelope hardcopy filing after the order.
+  - Rules 15.04 and 7.08 each require a redacted Case Center copy and separate unredacted delivery.
+  - >-
+    A regional practice direction may replace trial-coordination delivery for
+    the two Rules branches.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.provincial-case-center-upload-controls
+  - relation: affects
+    target_kind: issue
+    target_id: issue.motion-public-access-and-private-hearing-routes
+  - relation: affects
+    target_kind: issue
+    target_id: issue.lawyer-removal-confidential-materials-and-client-service
+  - relation: affects
+    target_kind: issue
+    target_id: issue.disability-settlement-approval-materials-and-confidentiality
+  - relation: affects
+    target_kind: issue
+    target_id: issue.provincial-email-and-in-person-filing
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-7.08
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-15.04
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-civil-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-civil-pd-22
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-civil-pd-35
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-civil-pd-36-widely-shared-case-note
+completeness_items:
+  - Sealing-order upload exclusion and trial-coordination route in paragraph 35.
+  - Remote-hearing sealed-envelope hardcopy step after a sealing order.
+  - Rules 15.04 and 7.08 redacted and unredacted delivery branches.
+  - Regional delivery alternative for both Rules branches.
+  - Widely shared case-note route in paragraph 36.
+  - Provincial scope and Toronto Case Center boundary.
+limits:
+  - >-
+    This room does not decide whether information requires protection, whether
+    a sealing order should issue, or whether an upload was inappropriate.
+  - >-
+    It does not redact, email, upload, file, seal, create a case note, or select
+    a regional delivery address. The separate hearing-confirmation notation in
+    paragraph 36 remains deferred with forms.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/filing-procedures/provincial/consolidated-civil-provincial-practice-direction/#A_Uploading_Documents_to_Case_Center

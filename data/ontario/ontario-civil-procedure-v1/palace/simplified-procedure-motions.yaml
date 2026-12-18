@@ -1,0 +1,57 @@
+issue_id: issue.simplified-procedure-motions
+name: Simplified procedure motions
+scope: >-
+  Motion initiation, in-person location, flexible materials, registrar-granted
+  motions, recorded disposition, and formal-order exceptions under Rule 76.05.
+aliases:
+  - Rule 76 simplified motion form
+  - registrar grants unopposed simplified motion
+  - no formal order simplified procedure motion
+  - amend pleading add delete substitute party remove lawyer
+  - set aside default or default judgment simplified action
+  - discharge pending litigation security for costs dismiss proceeding
+stages:
+  - bringing and disposing of a motion in a Rule 76 action
+postures:
+  - a moving party prepares the simplified motion
+  - a listed consent or unopposed motion goes to the registrar
+  - a party considers whether a formal order is required
+entry_cues:
+  - serve and submit motion before hearing
+  - in-person county venue
+  - with or without supporting record
+  - consent no disability or no response no disability
+governing_tests:
+  - Was the motion served under Rule 37.07 and submitted before it was brought and heard?
+  - If heard in person, is it in the commencement or transfer county absent agreement or order?
+  - Do practical needs call for supporting material or a motion record?
+  - Is this one of the listed motions and are the consent or no-response and no-disability conditions met for registrar disposition?
+  - Was disposition recorded, and does a court direction or appeal require a formal order?
+factual_forks:
+  - Supporting material depends on practical requirements.
+  - The registrar grants only the listed relief when a specified consent or unopposed condition is met.
+  - Recording disposition ordinarily suffices unless ordered otherwise or an appeal is taken or sought.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.simplified-procedure-scope-and-other-rules
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-76.05
+completeness_items:
+  - Initiation, in-person place, and practical materials under subrules 76.05 (1) to (3).
+  - Registrar conditions and listed motions under subrules 76.05 (4) and (5).
+  - Recorded disposition and formal-order exceptions under subrules 76.05 (6) and (7).
+limits:
+  - >-
+    This room does not determine service, venue, evidentiary sufficiency,
+    consent, disability, response status, entitlement to relief, or appeal
+    rights.
+  - >-
+    It does not prepare, serve, submit, hear, grant, record, or appeal a motion
+    and creates no form record.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK738

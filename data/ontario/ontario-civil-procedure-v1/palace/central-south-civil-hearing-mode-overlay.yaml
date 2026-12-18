@@ -1,0 +1,56 @@
+issue_id: issue.central-south-civil-hearing-mode-overlay
+name: Central South civil hearing-mode overlay
+scope: >-
+  The Central South civil event table that routes conferences, motions,
+  applications, scheduling appearances, and trials into the shared provincial
+  hearing-mode standards.
+stages:
+  - identifying the presumptive mode for a Central South civil event
+postures:
+  - a civil conference, motion, application, scheduling appearance, or trial is scheduled
+factual_forks:
+  - Long matters and trials are presumptively in person.
+  - Conferences, short motions, and trial-scheduling appearances are virtual.
+  - Consent, unopposed, and ex parte motions are in writing.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.central-south-hearing-mode-change-request
+  - relation: affects
+    target_kind: issue
+    target_id: issue.provincial-civil-hearing-mode-framework
+  - relation: affects
+    target_kind: issue
+    target_id: issue.provincial-conference-and-scheduling-hearing-modes
+  - relation: affects
+    target_kind: issue
+    target_id: issue.provincial-motion-and-application-hearing-modes
+  - relation: affects
+    target_kind: issue
+    target_id: issue.provincial-trial-and-assessment-hearing-modes
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-south-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-south-pd-1-civil
+completeness_items:
+  - Every civil event and marked mode in the Central South table.
+  - Shared provincial definitions, qualifications, and event-specific standards.
+  - Route to the regional procedure for requesting a different mode.
+limits:
+  - >-
+    This room does not classify an event, select a mode, resolve an
+    inconsistency, or decide whether a different mode should apply.
+  - >-
+    It does not schedule, change, adjourn, or conduct a proceeding, and it does
+    not provide connection details.
+coverage: reviewed
+as_of_date: 2026-03-17
+verified_on: 2026-08-13
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-for-the-central-south-region/#Part_1_Presumptive_Mode_of_Hearing

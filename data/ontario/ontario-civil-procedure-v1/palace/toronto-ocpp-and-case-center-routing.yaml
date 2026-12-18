@@ -1,0 +1,70 @@
+issue_id: issue.toronto-ocpp-and-case-center-routing
+name: Toronto OCPP and Case Center routing
+scope: >-
+  Toronto's required civil electronic-filing channel, court-staff upload of
+  accepted documents, 500-page cap, pre-hearing bundle check, party-upload and
+  no-deletion controls, and out-of-North-America email fallback.
+stages:
+  - filing and making civil material available for a Toronto hearing
+postures:
+  - a civil, Commercial List, or contested Estates document is filed electronically
+  - a confirmation or scheduling request is submitted
+  - court staff or a party supplies a Case Center document
+  - portal access cannot be arranged from within North America
+factual_forks:
+  - Electronic court filings use OCPP.
+  - Accepted filed documents are pushed to Case Center by court staff.
+  - Compendiums and proposed exhibits remain party uploads.
+  - A pushed document may not exceed 500 pages.
+  - A party-uploaded document must not later be deleted.
+  - Inability to arrange North American access engages the listed email fallback.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.toronto-civil-electronic-filing-and-fees
+  - relation: affects
+    target_kind: issue
+    target_id: issue.ontario-courts-public-portal
+  - relation: affects
+    target_kind: issue
+    target_id: issue.case-center-scope-uploads-and-deadlines
+  - relation: affects
+    target_kind: issue
+    target_id: issue.case-center-format-compendium-and-file-distinction
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-2-to-5-portal-and-case-center
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-7-to-9-case-center-controls
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-11-portal-location-exception
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-civil-scope
+completeness_items:
+  - Civil, Commercial List, and contested Estates portal scope.
+  - Court-staff upload after filing acceptance and portal route for scheduling and confirmation.
+  - 500-page cap, filing deadlines, and 24-hour hearing-bundle review.
+  - Party uploads for compendiums and proposed exhibits and the no-deletion rule.
+  - North America access limit and civil-relevant email fallbacks.
+limits:
+  - >-
+    This room does not determine portal support, acceptance, page count,
+    deadline compliance, bundle completeness, access location, or fallback eligibility.
+  - >-
+    It does not create an account, submit, file, accept, push, upload, review,
+    delete, email, schedule, or confirm a document or event.
+coverage: reviewed
+as_of_date: 2025-10-14
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-toronto-region/#B_Courts_Digital_Transformation_Ontario_Courts_Public_Portal_for_filing_Case_Center

@@ -1,0 +1,48 @@
+issue_id: issue.forms-and-filing
+name: Forms and filing
+scope: >-
+  Questions about selecting and handling court documents in an Ontario
+  Superior Court civil proceeding, including form versions, document format,
+  submission channels, acceptance, filing, issuance, entry, and hearing-system
+  uploads.
+aliases:
+  - court form and filing channel
+  - online court submission
+  - filed accepted or issued
+  - Case Center upload
+stages:
+  - throughout the proceeding
+postures:
+  - the form, version, format, or channel is uncertain
+  - a document has been submitted and its status is unclear
+  - filing and hearing-system upload states may be confused
+  - a rejected document or corrected submission is being considered
+entry_cues:
+  - which originating document or form is being prepared
+  - whether an originating document has been submitted, accepted, or issued
+  - whether a draft or formal order has been filed, issued, or entered
+  - which document version, format, signature, or submission method is involved
+  - whether the concern is filing or a separate hearing-system upload
+rule_groups:
+  - "4"
+edges:
+  - relation: affects
+    target_kind: issue
+    target_id: issue.commencing-proceedings
+  - relation: affects
+    target_kind: issue
+    target_id: issue.judgment-orders-and-costs
+limits:
+  - >-
+    This room does not identify the required form or channel, confirm that a
+    document was accepted, filed, issued, entered, or properly uploaded, or
+    decide whether a signature, fee, waiver, or format is sufficient.
+  - >-
+    It does not provide filing instructions or templates, calculate a deadline,
+    resolve service, or determine which regional direction or restricted-access
+    process applies.
+coverage: skeleton
+as_of_date: 2026-08-04
+verified_on: 2026-08-04
+verification_status: needs_review
+official_source: https://www.ontariocourts.ca/scj/areas-of-law/civil-court/civil-pd/

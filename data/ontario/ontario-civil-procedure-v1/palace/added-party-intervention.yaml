@@ -1,0 +1,61 @@
+issue_id: issue.added-party-intervention
+name: Added-party intervention
+scope: >-
+  A nonparty's leave motion to intervene as an added party, qualifying claims,
+  required delay-and-prejudice consideration, and available orders under
+  Rule 13.01.
+aliases:
+  - nonparty intervene added party interest subject matter
+  - adversely affected by judgment intervention
+  - common question law fact intervenor
+  - undue delay prejudice add person just order
+stages:
+  - seeking intervention as a party
+postures:
+  - a person who is not a party claims an interest in the subject matter
+  - a nonparty may be adversely affected by judgment
+  - a nonparty shares a question of law or fact with a party and the proceeding
+  - the court assesses delay or prejudice from intervention
+entry_cues:
+  - motion for leave to intervene as added party
+  - qualifying interest adverse effect or common question
+  - undue delay or prejudice to existing parties
+  - add person and make just order
+governing_tests:
+  - Is the moving person currently a nonparty?
+  - Does the person claim one of the three stated connections to the proceeding?
+  - Would intervention unduly delay determination of the existing parties' rights?
+  - Would it prejudice determination of those rights?
+  - Should the person be added and what just order, if any, should be made?
+factual_forks:
+  - Interest, potential adverse effect, and a common question are alternative threshold claims.
+  - The court must consider undue delay and prejudice on the motion.
+  - The court may add the person as a party and make a just order.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.parties-and-joinder
+  - relation: alternative_to
+    target_kind: issue
+    target_id: issue.friend-of-the-court-intervention
+  - relation: affects
+    target_kind: issue
+    target_id: issue.appellate-intervention-decision-maker
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-13.01
+completeness_items:
+  - Nonparty status and every qualifying claim under subrule 13.01 (1).
+  - Mandatory considerations and available court orders under subrule 13.01 (2).
+limits:
+  - >-
+    This room does not determine interest, adverse effect, commonality, delay,
+    prejudice, standing, intervention entitlement, party status, or just terms.
+  - >-
+    It does not move, grant leave, add a party, alter pleadings, decide rights,
+    or make an order.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK109

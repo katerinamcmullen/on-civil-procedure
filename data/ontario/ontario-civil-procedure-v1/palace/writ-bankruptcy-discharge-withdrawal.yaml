@@ -1,0 +1,59 @@
+issue_id: issue.writ-bankruptcy-discharge-withdrawal
+name: Writ withdrawal after bankruptcy discharge
+scope: >-
+  A debtor's request to withdraw a writ after a bankruptcy discharge or full
+  performance, the creditor's opportunity to oppose, and the sheriff's ensuing
+  duty under subrules 60.15 (5) to (8).
+aliases:
+  - Rule 60.15 bankruptcy writ withdrawal
+  - debtor request to withdraw writ
+  - discharge or full performance writ
+stages:
+  - after a bankruptcy discharge or certificate of full performance
+  - after the sheriff gives the creditor notice
+  - after the creditor's thirty-day response period
+postures:
+  - the debtor requests withdrawal and supplies discharge material
+  - the creditor moves to establish that the judgment debt was not released
+  - the sheriff decides whether the rule requires or bars withdrawal
+entry_cues:
+  - order of discharge or certificate of full performance
+  - written debtor withdrawal request
+  - creditor motion under the Bankruptcy and Insolvency Act
+  - thirty days after the sheriff's notice
+governing_tests:
+  - Was the judgment debt released by a discharge order or certificate of full performance?
+  - Did the debtor give the sheriff the written request and required proof?
+  - Did the creditor make the specified motion and serve the sheriff with all required material in time?
+  - Has the thirty-day period ended, and does a court order alter the result?
+factual_forks:
+  - A discharge order requires a certified copy; full performance uses a copy of the certificate.
+  - Timely creditor service prevents withdrawal at the debtor's request unless the court orders otherwise.
+  - Without those creditor steps, the sheriff withdraws after the thirty-day point.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.enforcement
+  - relation: affects
+    target_kind: issue
+    target_id: issue.motions-and-applications
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-60.15
+completeness_items:
+  - Debtor request and supporting discharge material under subrule 60.15 (5).
+  - Sheriff notice and creditor opposition steps under subrule 60.15 (6).
+  - Withdrawal or non-withdrawal after the response period under subrules 60.15 (7) and (8).
+limits:
+  - >-
+    This room does not decide whether a judgment debt was released, whether
+    evidence is sufficient, whether service was timely, or whether the court
+    should order withdrawal.
+  - >-
+    It does not prepare or send a request, notice, motion, affidavit, or other
+    material, calculate the thirty-day period, or withdraw a writ.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK598

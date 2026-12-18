@@ -1,0 +1,69 @@
+issue_id: issue.east-region-civil-and-estate-mediation-routing
+name: East Region civil and estate mediation routing
+scope: >-
+  The East Region encouragement to mediate and the distinct Rule 24.1,
+  Rule 75.1, and Rule 75.2 routes for Ottawa actions and estate proceedings.
+stages:
+  - identifying the mediation route for East Region civil litigation
+postures:
+  - parties consider consensual mediation at an appropriate time
+  - an Ottawa non-estate civil action is underway
+  - an Ottawa estate proceeding is underway
+  - court-ordered estate mediation is considered
+factual_forks:
+  - Civil parties throughout the region are encouraged to mediate.
+  - The East direction identifies Rule 24.1 as the Ottawa non-estate action route, subject to that Rule's scope, exclusions, and exemption power.
+  - The East direction identifies Rule 75.1 as the Ottawa estate route, subject to that Rule's place, date, category, and exemption provisions.
+  - Estate mediation may also be ordered under Rule 75.2.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.east-region-ottawa-action-mediation-timing-and-assignment
+  - relation: affects
+    target_kind: issue
+    target_id: issue.mandatory-action-mediation-geographic-and-transfer-scope
+  - relation: affects
+    target_kind: issue
+    target_id: issue.mandatory-action-mediation-exclusions-and-special-participation
+  - relation: affects
+    target_kind: issue
+    target_id: issue.mandatory-action-mediation-exemption-order
+  - relation: affects
+    target_kind: issue
+    target_id: issue.mandatory-estate-mediation-scope-and-definitions
+  - relation: affects
+    target_kind: issue
+    target_id: issue.mandatory-estate-mediation-exemption
+  - relation: affects
+    target_kind: issue
+    target_id: issue.court-ordered-estate-mediation-scope-and-designated-parties
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-east-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-east-pd-19-to-20-civil-part-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-east-pd-36-to-37-mediation-scope
+completeness_items:
+  - Region-wide encouragement to mediate at an appropriate time.
+  - Ottawa non-estate Rule 24.1 route, scope, exclusions, and exemption.
+  - Ottawa estate Rule 75.1 route, scope, and exemption.
+  - Court-ordered estate Rule 75.2 route.
+limits:
+  - >-
+    This room does not classify a proceeding, determine whether a Rule applies,
+    select timing, assess likely settlement, or decide whether mediation is ordered.
+  - >-
+    It does not choose a mediator, schedule, attend, conduct, order, or complete
+    mediation or settle a proceeding.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/practice-direction-for-the-east-region/#GMediation

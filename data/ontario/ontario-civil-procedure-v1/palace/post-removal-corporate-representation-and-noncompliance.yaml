@@ -1,0 +1,62 @@
+issue_id: issue.post-removal-corporate-representation-and-noncompliance
+name: Post-removal corporate representation and noncompliance
+scope: >-
+  A corporation's 30-day representation choices after a lawyer-removal order
+  and proceeding, defence, and appeal consequences for noncompliance under
+  Rule 15.04 (12) and (13).
+aliases:
+  - corporation lawyer removed thirty days appoint new lawyer
+  - corporation leave non lawyer representation serve order parties
+  - corporation noncompliance dismiss proceeding strike defence
+  - corporate appeal dismiss motion deny right heard
+stages:
+  - restoring corporate representation after lawyer removal
+postures:
+  - a removal order has been served on a corporate client
+  - the corporation selects a lawyer or court-leave route
+  - the corporation fails to comply within 30 days
+  - the matter is a proceeding, defence, or appeal
+entry_cues:
+  - thirty days after removal-order service
+  - appoint new lawyer by prescribed notice
+  - leave for representation by a person other than a lawyer
+  - dismissal, defence striking, or appeal hearing consequence
+governing_tests:
+  - Was the removal order served on a corporate client?
+  - Has 30 days elapsed since service?
+  - Did it appoint a new lawyer by the prescribed notice?
+  - Did it instead obtain and serve a non-lawyer representation order?
+  - Is the consequence sought in its proceeding, defence, or appeal?
+factual_forks:
+  - Timely compliance may use either a new lawyer or a served leave order.
+  - >-
+    Noncompliance exposes a proceeding or defence to one set of consequences
+    and an appeal to two specified alternatives.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.lawyer-removal-motion-notice-and-disability-prerequisite
+  - relation: affects
+    target_kind: issue
+    target_id: issue.pleadings-and-default
+  - relation: affects
+    target_kind: issue
+    target_id: issue.appeals-and-review
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-15.04
+completeness_items:
+  - Service trigger, 30-day period, and both compliance routes under subrule 15.04 (12).
+  - Every proceeding, defence, and appeal consequence under subrule 15.04 (13).
+limits:
+  - >-
+    This room does not determine corporate status, calculate a deadline,
+    identify a representative, grant leave, or select a discretionary result.
+  - >-
+    It does not appoint a lawyer, create or serve a notice or order, dismiss a
+    matter, strike a defence, deny a hearing, or make an order.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK133

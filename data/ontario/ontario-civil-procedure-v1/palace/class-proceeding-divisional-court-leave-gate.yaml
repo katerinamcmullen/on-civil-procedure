@@ -1,0 +1,63 @@
+issue_id: issue.class-proceeding-divisional-court-leave-gate
+name: Class-proceeding Divisional Court leave gate
+scope: >-
+  Decision-maker, written-hearing procedure, and exclusive grounds for leave to
+  appeal to the Divisional Court under Rule 12.06 (1), (1.1), and (3).
+aliases:
+  - class proceeding leave appeal Divisional Court other judge
+  - leave motion heard in writing no attendance
+  - miscarriage of justice class appeal leave
+  - precedent other class members good reason doubt correctness
+stages:
+  - seeking leave to appeal a specified class-proceeding order
+postures:
+  - leave is sought through one of the external statutory routes identified in Rule 12.06
+  - the judge who made the order cannot determine leave
+  - the written leave motion is ready for determination
+  - a miscarriage or precedent-based ground is asserted
+entry_cues:
+  - judge other than original decision-maker
+  - motion heard in writing without attendance
+  - miscarriage of justice
+  - precedent and good reason to doubt correctness
+governing_tests:
+  - Is leave sought under one of the statutory provisions identified in Rule 12.06?
+  - Is the motion being heard by a judge other than the judge who made the order?
+  - Is the motion being heard in writing without party or lawyer attendance?
+  - Has there been a miscarriage of justice?
+  - >-
+    Alternatively, may the order be precedential in the stated determination
+    and is there good reason to doubt it?
+factual_forks:
+  - A judge other than the judge who made the order hears the leave motion.
+  - The leave motion is heard in writing without attendance.
+  - Leave requires either a miscarriage of justice or both elements of the precedent-based ground.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.class-proceeding-defined-terms-and-title
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.class-proceeding-leave-motion-and-post-leave-procedure
+  - relation: affects
+    target_kind: issue
+    target_id: issue.appeals-and-review
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-12.06
+completeness_items:
+  - External-route boundary and different-judge requirement under subrule 12.06 (1).
+  - Written hearing without attendance under subrule 12.06 (1.1).
+  - Both exclusive leave grounds and combined elements under subrule 12.06 (3).
+limits:
+  - >-
+    This room does not interpret the external Act, establish appeal jurisdiction,
+    assess miscarriage, precedent, correctness, evidence, or entitlement to leave.
+  - >-
+    It does not select a judge, prepare or hear a motion, grant leave, or decide
+    an appeal.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK105

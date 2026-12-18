@@ -1,0 +1,52 @@
+issue_id: issue.southwest-civil-filing-and-compendium
+name: Southwest civil filing and compendium
+scope: >-
+  Electronic civil filing, strict provincial requirements, in-person
+  infeasibility exception, and the documentary-evidence compendium threshold.
+stages:
+  - filing Southwest civil material
+postures:
+  - an ordinary electronic filing is being prepared
+  - electronic filing is not feasible
+  - counsel is filing more than 30 pages of documentary evidence
+factual_forks:
+  - Electronic filing is mandatory absent explained infeasibility.
+  - Naming, timing, format, length, and fee requirements apply.
+  - Noncompliant documents are not accepted or uploaded.
+  - Counsel filing more than 30 pages of documentary evidence must also file a focused compendium.
+  - The compendium contains only material intended for argument.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.southwest-case-center-and-authority-links
+  - relation: affects
+    target_kind: issue
+    target_id: issue.civil-claims-online-portal
+  - relation: affects
+    target_kind: issue
+    target_id: issue.civil-submissions-online-portal
+  - relation: affects
+    target_kind: issue
+    target_id: issue.case-center-format-compendium-and-file-distinction
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-southwest-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-southwest-pd-17-to-19-civil-filing-compendium
+completeness_items:
+  - Electronic route and provincial filing requirements.
+  - Noncompliance and in-person infeasibility branches.
+  - Counsel-specific documentary page threshold and focused compendium content.
+limits:
+  - This room does not determine filer status, compliance, feasibility, page count, or intended argument use.
+  - It does not file, pay, accept, reject, compile, or upload material.
+coverage: reviewed
+as_of_date: 2026-05-01
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-for-the-southwest-region-2/#B_Filing_Court_Documents

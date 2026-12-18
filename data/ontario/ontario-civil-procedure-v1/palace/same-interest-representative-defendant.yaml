@@ -1,0 +1,52 @@
+issue_id: issue.same-interest-representative-defendant
+name: Same-interest representative defendant
+scope: >-
+  Defence by one or more of numerous persons on behalf or for the benefit of all
+  persons with the same interest, including court authorization, under Rule 12.07.
+aliases:
+  - numerous persons same interest representative defendant
+  - one person defends on behalf of all
+  - defence for benefit of group
+  - court authorizes representative defence
+stages:
+  - arranging representative defence for same-interest persons
+postures:
+  - numerous persons share the same interest
+  - one or more of them may defend for the group
+  - court authorization for representative defence is considered
+entry_cues:
+  - same-interest group on responding side
+  - defend on behalf of all
+  - defend for benefit of all
+  - authorization by court
+governing_tests:
+  - Are there numerous persons with the same interest?
+  - Is one or more of those persons defending?
+  - Is the defence on behalf of or for the benefit of all?
+  - Is court authorization required or sought on the facts?
+factual_forks:
+  - One or more same-interest persons may conduct the representative defence.
+  - The Rule also permits the court to authorize that representation.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.parties-and-joinder
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-12.07
+completeness_items:
+  - >-
+    Numerosity, same-interest, representative, beneficiary, and
+    court-authorization elements under Rule 12.07.
+limits:
+  - >-
+    This room does not determine numerosity, whether interests are the same,
+    representation adequacy, authority, prejudice, binding effect, or defence merits.
+  - >-
+    It does not appoint or authorize anyone, deliver a defence, represent a
+    group, certify a proceeding, or make an order.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK106

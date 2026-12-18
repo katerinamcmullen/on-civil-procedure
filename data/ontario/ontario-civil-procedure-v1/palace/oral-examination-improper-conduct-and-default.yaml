@@ -1,0 +1,71 @@
+issue_id: issue.oral-examination-improper-conduct-and-default
+name: Improper oral-examination conduct and default
+scope: >-
+  The Rules 34.14 and 34.15 responses to abusive or obstructed examinations,
+  bad-faith or oppressive conduct, inadequate answers, production failures,
+  nonattendance, refusal, and noncompliance with examination orders.
+aliases:
+  - Rule 34.14 improper conduct of examination
+  - adjourn examination for directions termination or limits
+  - Rule 34.15 default or misconduct sanctions
+  - reattendance dismissal defence struck evidence struck contempt
+stages:
+  - oral examination
+  - adjournment and continuation of an oral examination
+  - enforcement of an oral-examination order
+postures:
+  - improper conduct may justify adjourning for directions
+  - a person may have improperly caused or taken an adjournment
+  - an examinee failed to attend answer produce swear or obey an order
+  - a prior oral-examination order remains unperformed
+entry_cues:
+  - excessive improper questions interruptions or objections
+  - bad faith annoyance embarrassment or oppression
+  - many evasive unresponsive or unduly lengthy answers
+  - neglected or improperly refused relevant document
+  - personal immediate costs of motion continuation and time thrown away
+  - reattendance dismissal defence or evidence striking and just order
+  - contempt for failure to comply with an examination order
+governing_tests:
+  - Does a listed Rule 34.14 ground permit adjournment to seek directions or an order?
+  - Did improper conduct necessitate the motion or did someone adjourn improperly?
+  - Did a listed Rule 34.15 default occur?
+  - Which sanction branch corresponds to the person's role and default?
+  - Has a person failed to comply with an order covered by subrule 34.15 (2)?
+factual_forks:
+  - Adjournment is tied to seeking directions, termination, or a scope limit.
+  - Personal costs may follow improper conduct or an improper adjournment.
+  - Dismissal or defence striking is limited to the party contexts stated by the Rule.
+  - Noncompliance with a resulting order has a potential contempt branch.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.oral-examination-rule-scope
+  - relation: affects
+    target_kind: issue
+    target_id: issue.discovery-answer-follow-up
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-34.14
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-34.15
+completeness_items:
+  - The four adjournment grounds and available directions or orders in subrule 34.14 (1).
+  - The personal-costs and other-order powers in subrule 34.14 (2).
+  - The defaults and four order branches in subrule 34.15 (1).
+  - The contempt-order branch in subrule 34.15 (2).
+limits:
+  - >-
+    This room does not decide impropriety, abuse, interference, bad faith,
+    reasonableness, oppression, answer quality, relevance, refusal, default,
+    or compliance.
+  - >-
+    It does not adjourn or terminate an examination, compel an answer or
+    production, calculate or award costs, predict sanctions or contempt, or
+    cover motion procedure, external law, or official forms.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK346

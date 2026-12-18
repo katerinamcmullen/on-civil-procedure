@@ -1,0 +1,57 @@
+issue_id: issue.central-west-short-motion-materials-and-scheduling
+name: Central West short-motion materials and scheduling
+scope: >-
+  Regional short-motion material limits, leave for late or nonconforming
+  material, Calendly booking, accessible scheduling, cancellation, and resolution.
+stages:
+  - preparing and scheduling a Central West short civil motion
+  - changing or cancelling a reserved date
+postures:
+  - material is within or beyond provincial limits
+  - the party can or cannot access Calendly
+  - the hearing is more or less than ten days away
+  - cancellation is consensual or contested
+  - the civil motion resolves before the hearing
+factual_forks:
+  - Leave to exceed the material restrictions is granted only in exceptional circumstances.
+  - Leave for additional or late material also requires scheduling and confirmation that comply with the regional direction.
+  - Filing acceptance precedes Case Center upload.
+  - An offline self-represented party may schedule by telephone.
+  - Calendly does not book inside ten days.
+  - Contested date changes go to the motions judge.
+  - Resolution inside five days does not remove attendance absent direction.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.central-west-short-motion-confirmation-and-resolution
+  - relation: affects
+    target_kind: issue
+    target_id: issue.case-center-scope-uploads-and-deadlines
+  - relation: affects
+    target_kind: issue
+    target_id: issue.motion-record-contents-and-supplemental-materials
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-west-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-west-pd-30-to-34-short-materials
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-west-pd-35-to-43-civil-short-scheduling
+completeness_items:
+  - Material limits, exceptional leave, acceptance, and upload sequence.
+  - Calendly and offline self-represented scheduling branches.
+  - Consent, contested, pre-confirmation resolution, and five-day attendance branches.
+limits:
+  - This room does not determine material compliance, leave, consent, or resolution.
+  - It does not file, upload, schedule, cancel, adjourn, or award costs.
+coverage: reviewed
+as_of_date: 2026-06-01
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-for-the-central-west-region/#Limitations_on_Short_Motion_Materials

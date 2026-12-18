@@ -1,0 +1,31 @@
+deadline_id: deadline.statement-of-defence-ontario-service
+name: Statement of defence after service in Ontario
+governing_refs:
+  - authority_id: authority.rules-of-civil-procedure
+    provision_id: provision.rules-18.01
+  - authority_id: authority.rules-of-civil-procedure
+    provision_id: provision.rules-3.01-1
+proposition_ids:
+  - proposition.defence-due-after-ontario-service
+  - proposition.twenty-day-defence-period-computation
+issue_ids:
+  - issue.statement-of-defence-after-service
+trigger_kind: effective-service-of-statement-of-claim
+trigger_date_input: effective-service-date
+offset: 20
+direction: after
+counting_convention: calendar_days
+roll_rule: next_business_day
+calendar_id: calendar.ontario-rules-2026
+conditions:
+  - fact_key: service-location
+    expected_value: ontario
+  - fact_key: notice-of-intent-delivered
+    expected_value: false
+  - fact_key: prescribed-time-modified
+    expected_value: false
+calculation_allowed: true
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK158

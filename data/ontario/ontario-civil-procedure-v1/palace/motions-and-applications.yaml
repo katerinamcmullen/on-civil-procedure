@@ -1,0 +1,42 @@
+issue_id: issue.motions-and-applications
+name: Motions and applications
+scope: >-
+  Questions about procedural requests for court orders made by motion or
+  application, including who may hear the request, notice, evidence, hearing
+  arrangements, and the character of the relief sought.
+aliases:
+  - motion practice
+  - application procedure
+  - request for a court order
+  - dispositive motion
+stages:
+  - before or during a proceeding
+  - disposition
+postures:
+  - procedural relief being considered
+  - motion or application scheduled
+  - response to a requested order being prepared
+entry_cues:
+  - whether to bring or respond to a motion
+  - whether an application procedure is being considered
+  - who may hear the request
+  - what notice, evidence, or hearing arrangement may be required
+  - whether the requested relief could dispose of an issue or proceeding
+rule_groups:
+  - "37"
+  - "38"
+  - "39"
+  - "40"
+limits:
+  - >-
+    This room does not decide whether a motion or application is proper, who
+    has jurisdiction to hear it, what notice or evidence is sufficient, or
+    whether any requested relief should be granted.
+  - >-
+    It does not recommend motion strategy, predict an outcome, or resolve
+    regional scheduling, filing, page-limit, or hearing-format requirements.
+coverage: skeleton
+as_of_date: 2026-07-30
+verified_on: 2026-08-04
+verification_status: needs_review
+official_source: https://www.ontario.ca/laws/regulation/900194

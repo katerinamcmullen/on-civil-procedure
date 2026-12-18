@@ -1,0 +1,57 @@
+issue_id: issue.estate-account-records-and-format
+name: Estate account records and format
+scope: >-
+  Record accuracy, opening and closing statements, transaction accounts,
+  compensation disclosure, and accounting divisions under Rule 74.17.
+aliases:
+  - Rule 74.17 form of estate accounts
+  - estate trustee accounting records
+  - capital and income estate accounts
+stages:
+  - keeping estate records
+  - preparing accounts for filing
+postures:
+  - an estate trustee is recording estate assets and transactions
+  - first or later accounts are being prepared for court
+  - capital and income must be shown separately
+entry_cues:
+  - assets at death or opening date
+  - receipts disbursements and investments
+  - unrealized assets liabilities and compensation
+  - balance forward capital and income
+governing_tests:
+  - Are the estate assets and transactions recorded accurately?
+  - Is this the first or a later passing, and is the correct opening statement included?
+  - Are receipts, disbursements, investments, closing assets, liabilities, and compensation disclosed?
+  - Do the transaction accounts show balances forward?
+  - Does the will or trust require capital and income to be shown separately?
+factual_forks:
+  - First accounts begin with assets at death; later accounts begin with assets and investments at the opening date.
+  - Investment transactions are separated from ordinary receipts and disbursements.
+  - A will or trust that treats capital and income separately requires separate accounting divisions.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.passing-accounts-applicability-and-accounting-scope
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.passing-accounts-filing-service-and-representation
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-74.17
+completeness_items:
+  - Accurate records and first or subsequent opening statements under clauses 74.17 (1) (a) and (b).
+  - Transaction, closing-position, liability, compensation, and court-required information under clauses 74.17 (1) (c) to (j).
+  - Balances forward and separate capital and income treatment under subrules 74.17 (2) and (3).
+limits:
+  - >-
+    This room does not value assets, classify a transaction, calculate
+    compensation, reconcile an account, or decide what additional information
+    the court requires.
+  - >-
+    It does not keep records, prepare schedules, audit accounts, or file them.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK688

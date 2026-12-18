@@ -1,0 +1,63 @@
+issue_id: issue.divisional-court-panel-leave-under-rule-62
+name: Divisional Court panel leave under Rule 62
+scope: >-
+  Covered orders, written procedure, notice, interlocutory leave test,
+  relevance-limited materials, and post-grant Rule 61 route under Rule 62.02.
+aliases:
+  - Rule 62.02 Divisional Court leave
+  - interlocutory appeal conflicting decision test
+  - panel leave doubt correctness and importance
+stages:
+  - seeking Divisional Court leave
+  - preparing written leave materials
+  - after leave is granted
+postures:
+  - a listed Superior Court or tribunal order is proposed for appeal
+  - the moving or responding party prepares relevance-limited materials
+  - a panel has granted leave
+entry_cues:
+  - written panel motion without attendance
+  - conflicting decision and desirable leave
+  - doubt correctness and sufficient importance
+  - seven days after leave grant
+governing_tests:
+  - Is the proposed appeal in one of the three Rule 62.02 categories?
+  - For an interlocutory order, does either branch of the prescribed leave test appear?
+  - Are the notice and inherited Rule 61.03.1 procedures satisfied with the Rule 62 modifications?
+  - Are every factum and record item limited to relevant leave grounds?
+factual_forks:
+  - A different statutory procedure displaces this Rule for the tribunal category.
+  - The two interlocutory leave-test branches are alternatives.
+  - After leave, the appeal proceeds under Rule 61 following the seven-day delivery step.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.appeals-and-review
+  - relation: alternative_to
+    target_kind: issue
+    target_id: issue.divisional-court-leave-motion
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.appeal-commencement-and-jurisdiction-notice
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-62.02
+completeness_items:
+  - Covered panel-leave categories and written procedure under subrules 62.02 (1) and (2).
+  - Incorporated notice procedure under subrule 62.02 (3).
+  - Interlocutory leave test under subrule 62.02 (4).
+  - Incorporated and relevance-limited materials under subrule 62.02 (5).
+  - Seven-day post-grant delivery and Rule 61 continuation under subrule 62.02 (8).
+limits:
+  - >-
+    This room does not classify an order as interlocutory or final, establish
+    a statutory appeal route, decide whether the leave test is met, or predict
+    whether leave will be granted.
+  - >-
+    It does not interpret the external statutes mentioned in the Rule,
+    calculate dates, select materials, file a motion, or supply forms.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK627

@@ -1,0 +1,87 @@
+issue_id: issue.central-east-long-motion-confirmation-and-materials
+name: Central East long-motion confirmation and materials
+scope: >-
+  Central East confirmation, filing, Case Center upload, factum, and compendium
+  directions for a scheduled civil long motion or application, including the
+  source's two express Triage Court material-timing instructions.
+stages:
+  - filing and uploading Central East long-motion or application materials
+  - confirming a Central East long-motion or application hearing
+postures:
+  - a Triage Court date and Calendly invitation have been received
+  - moving-party materials and proof of service are being filed
+  - a party prepares or uploads a factum or compendium
+  - the hearing requires confirmation
+factual_forks:
+  - The direction states two separate Triage Court material-timing instructions without reconciling them.
+  - Confirmation is sent to the local Trial Coordinator, filed, and then uploaded.
+  - Every long motion and application requires a factum or summary of argument.
+  - Long or complex motions require an essential-material compendium with links.
+  - Missing confirmation or required materials can prevent the hearing from proceeding.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: affects
+    target_kind: issue
+    target_id: issue.noticed-motion-confirmation-and-consequences
+  - relation: affects
+    target_kind: issue
+    target_id: issue.application-confirmation-and-no-hearing-consequence
+  - relation: affects
+    target_kind: issue
+    target_id: issue.motion-material-service-filing-and-deadlines
+  - relation: affects
+    target_kind: issue
+    target_id: issue.application-material-service-filing-and-dispensation
+  - relation: affects
+    target_kind: issue
+    target_id: issue.provincial-motion-factum-requirement-and-page-cap
+  - relation: affects
+    target_kind: issue
+    target_id: issue.case-center-format-compendium-and-file-distinction
+  - relation: affects
+    target_kind: issue
+    target_id: issue.computation-and-extension-of-time
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-east-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-east-pd-85-to-87
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-east-pd-88-to-90
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-east-pd-91-to-94
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-east-pd-95
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.central-east-motion-and-application-costs-outlines
+completeness_items:
+  - Confirmation delivery, filing, upload, deadline, and vacation consequence.
+  - Both express material-timing statements tied to the Triage Court date.
+  - Calendly-confirmation filing and invitation-triggered Case Center upload.
+  - Factum requirement, hearing deadline, non-scheduling, and rejection consequences.
+  - Shared provincial 20-page cap and leave route without a duplicated standard.
+  - Compendium contents, filing sequence, links, and possible no-hearing consequence.
+limits:
+  - >-
+    This room does not reconcile the two express material-timing statements,
+    determine which controls in a particular case, calculate either date, or
+    decide whether a document or compendium complies.
+  - >-
+    It does not confirm a hearing, serve, file, upload, draft, link, accept or
+    reject materials, grant leave, vacate a hearing, or reproduce a form.
+  - >-
+    It does not cover adjournment, emergency scheduling, or post-hearing costs
+    submissions.
+coverage: reviewed
+as_of_date: 2026-07-07
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-for-the-central-east-region/#k_Confirming_the_Long_Motion_and_Application

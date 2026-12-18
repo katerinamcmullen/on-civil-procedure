@@ -1,0 +1,45 @@
+issue_id: issue.formal-proof-of-testamentary-instrument
+name: Formal proof of testamentary instrument
+scope: >-
+  Who may seek court-directed formal proof of an instrument advanced as the
+  deceased’s last will under Rule 75.01.
+aliases:
+  - Rule 75.01 prove will in solemn form
+  - formal proof of will
+  - testamentary instrument last will proof
+stages:
+  - challenging or establishing a testamentary instrument
+postures:
+  - an estate trustee seeks formal proof
+  - a financially interested person seeks formal proof
+entry_cues:
+  - instrument put forward as last will
+  - court-directed manner of proof
+  - application under Rule 75.06
+governing_tests:
+  - Is the document being put forward as the deceased’s last will?
+  - Is the applicant an estate trustee or a person appearing financially interested in the estate?
+  - What manner of proof does the court direct under Rule 75.06?
+factual_forks:
+  - Either the estate trustee or another apparently financially interested person may initiate formal proof.
+  - The court determines how the instrument is to be proved through the directions process.
+edges:
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.contentious-estate-directions
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-75.01
+completeness_items:
+  - Eligible applicants, proposed last will, and court-directed proof route under Rule 75.01.
+limits:
+  - >-
+    This room does not determine financial interest, testamentary validity,
+    authenticity, capacity, knowledge and approval, or undue influence.
+  - >-
+    It does not commence an application or prove an instrument.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK698

@@ -1,0 +1,64 @@
+issue_id: issue.discovery-initiation-and-examination-order
+name: Discovery initiation and examination order
+scope: >-
+  The Rule 31.04 prerequisites and priority for initiating examination of a
+  plaintiff or defendant, together with the Rule 31.05 single-oral-examination
+  rule where more than one party is entitled to examine without leave.
+aliases:
+  - Rule 31.04 when examination may be initiated
+  - Rule 31.05 oral examination by more than one party
+  - defence and affidavit prerequisites for discovery
+  - first examination notice sets examination order
+  - one shared oral examination
+stages:
+  - before examination for discovery
+postures:
+  - a plaintiff or defendant is to be examined
+  - a defendant has delivered a defence or been noted in default
+  - competing parties seek to examine each other first
+  - several parties are entitled to conduct an oral examination
+entry_cues:
+  - defence and affidavit prerequisites before examination materials
+  - defaulted defendant discovery branch
+  - which party may examine and complete first
+  - one oral examination shared by multiple entitled parties
+governing_tests:
+  - Is the proposed examinee a plaintiff or defendant?
+  - Have the applicable defence and affidavit-of-documents prerequisites occurred?
+  - Which party first served a notice of examination or written questions?
+  - Are multiple parties entitled to examine without leave?
+factual_forks:
+  - Examination of a plaintiff and examination of a defendant have different prerequisites.
+  - A noted-in-default defendant creates a separate initiation branch.
+  - First service ordinarily gives examination priority unless the court orders otherwise.
+  - Court order or party agreement may displace the single-oral-examination rule.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.discovery-and-documentary-production
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.oral-discovery-question-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-31.04
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-31.05
+completeness_items:
+  - The plaintiff and defendant initiation branches in subrules 31.04 (1) and (2).
+  - The first-service examination priority in subrule 31.04 (3).
+  - The single-oral-examination rule and its order or agreement exceptions in Rule 31.05.
+limits:
+  - >-
+    This room does not decide whether a defence, default, affidavit, service,
+    agreement, or court order is effective.
+  - >-
+    It does not calculate time, schedule an examination, identify a permitted
+    examinee, compel attendance, govern examination procedure, or retrieve
+    official forms.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK312

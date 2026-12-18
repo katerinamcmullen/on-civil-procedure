@@ -1,0 +1,54 @@
+issue_id: issue.sheriff-writ-execution-report
+name: Sheriff's writ-execution report
+scope: >-
+  A filer-requested report on how the sheriff executed a writ and the motion
+  available after non-compliance within a reasonable time under Rule 60.14.
+aliases:
+  - Rule 60.14 sheriff report
+  - report on execution of writ
+  - sheriff failure to report
+stages:
+  - after a writ is filed with a sheriff
+  - after a written report request
+  - after the sheriff fails to report within a reasonable time
+postures:
+  - a party or lawyer who filed the writ requests an execution report
+  - the sheriff sends the report by mail or email
+  - the requesting party seeks an order compelling a report
+entry_cues:
+  - written request for manner of execution
+  - forthwith sheriff report
+  - address shown on the writ
+  - judge motion after unreasonable delay
+governing_tests:
+  - Was the request made in writing by a party or lawyer who filed the writ?
+  - Did the sheriff report forthwith by mail or email to the address on the writ?
+  - If not, has a reasonable time passed for a judge to direct compliance?
+factual_forks:
+  - A compliant request produces a report forthwith by one of two delivery methods.
+  - Failure within a reasonable time permits the requesting party to move before a judge.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.enforcement
+  - relation: affects
+    target_kind: issue
+    target_id: issue.motions-and-applications
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-60.14
+completeness_items:
+  - Written request and forthwith sheriff report under subrule 60.14 (1).
+  - Judge motion after failure within a reasonable time under subrule 60.14 (2).
+limits:
+  - >-
+    This room does not decide whether the requester filed the writ, what a
+    report must conclude, or what time is reasonable.
+  - >-
+    It does not request, prepare, mail, or email a report or bring a compliance
+    motion.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK597

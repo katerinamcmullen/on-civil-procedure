@@ -1,0 +1,40 @@
+issue_id: issue.central-east-construction-lien-under-two-hundred-thousand
+name: Central East construction lien under two hundred thousand dollars
+scope: >-
+  The two-pre-trial cap and expeditious summary-management requirement for a
+  Central East construction lien under $200,000, including counterclaims.
+stages:
+  - managing a lower-value Central East construction-lien action
+postures:
+  - the lien and any counterclaim fall below the stated threshold
+factual_forks:
+  - Counterclaims are included when applying the threshold and conference cap.
+  - No more than two pre-trials are available.
+  - Litigants must manage toward summary settlement or trial.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.central-east-construction-lien-pretrial-purpose-and-mode
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-east-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-east-pd-179
+completeness_items:
+  - Monetary threshold and inclusion of counterclaims.
+  - Maximum of two pre-trials.
+  - Expeditious management toward summary settlement or trial.
+limits:
+  - >-
+    This room does not calculate claim value, classify a counterclaim, count
+    completed pre-trials, or assess expeditious or summary management.
+  - >-
+    It does not value, manage, settle or try an action, schedule a pre-trial,
+    or enforce the conference cap.
+coverage: reviewed
+as_of_date: 2026-07-07
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-for-the-central-east-region/#e_Liens_under_200000

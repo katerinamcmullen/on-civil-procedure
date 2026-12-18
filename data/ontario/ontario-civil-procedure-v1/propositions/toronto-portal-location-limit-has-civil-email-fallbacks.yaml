@@ -1,0 +1,16 @@
+proposition_id: proposition.toronto-portal-location-limit-has-civil-email-fallbacks
+statement: >-
+  The Ontario Courts Public Portal must be accessed from within North America;
+  a filer unable to arrange that access may use the listed Toronto civil,
+  Commercial List, or Estates List email route that applies to the matter.
+role: exception
+authority_refs:
+  - authority_id: authority.scj-toronto-consolidated-practice-direction
+    provision_id: provision.scj-toronto-pd-11-portal-location-exception
+issue_ids:
+  - issue.toronto-ocpp-and-case-center-routing
+as_of_date: 2025-10-14
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-toronto-region/#B_Courts_Digital_Transformation_Ontario_Courts_Public_Portal_for_filing_Case_Center

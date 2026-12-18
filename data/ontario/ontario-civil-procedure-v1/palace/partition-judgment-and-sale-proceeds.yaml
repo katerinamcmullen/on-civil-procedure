@@ -1,0 +1,64 @@
+issue_id: issue.partition-judgment-and-sale-proceeds
+name: Partition judgment and sale proceeds
+scope: >-
+  The prescribed judgment route and the custody and distribution of land-sale
+  proceeds in a partition proceeding under Rules 66.02 and 66.03.
+aliases:
+  - Rule 66 partition judgment
+  - partition sale money paid into court
+  - partition proceeds distribution order
+stages:
+  - judgment for partition or sale
+  - realization of sale proceeds
+  - payment into and out of court
+postures:
+  - judgment for partition or sale is being prepared
+  - land has been sold in the partition proceeding
+  - the parties agree on a route other than immediate payment into court
+  - distribution or payment out is sought
+entry_cues:
+  - prescribed partition or sale judgment
+  - sale money paid forthwith into court
+  - parties agree otherwise
+  - judge or referee order for distribution
+governing_tests:
+  - Is the judgment for partition or sale in the prescribed form?
+  - Was money realized from sale of land in the partition proceeding?
+  - Have the parties agreed that the money need not be paid immediately into court?
+  - Is payment out or distribution supported by a judge's order or an order of the referee on a reference?
+factual_forks:
+  - Party agreement is an exception to immediate payment of sale money into court.
+  - Distribution still requires the stated judicial or reference order.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.partition-proceeding-availability-and-minor-notice
+  - relation: affects
+    target_kind: issue
+    target_id: issue.reference-sales
+  - relation: affects
+    target_kind: issue
+    target_id: issue.reference-payments
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-66.02
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-66.03
+completeness_items:
+  - The prescribed judgment requirement under Rule 66.02.
+  - Immediate payment of land-sale money into court, subject to party agreement, under Rule 66.03.
+  - Distribution or payment out only by judge or on-reference referee order under Rule 66.03.
+limits:
+  - >-
+    This room does not create or validate the prescribed form, settle a
+    judgment, conduct a land sale, interpret a party agreement, or determine
+    beneficial shares.
+  - >-
+    It does not receive, hold, distribute, or pay out money, and no form record
+    is included in this Rules-only slice.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK645

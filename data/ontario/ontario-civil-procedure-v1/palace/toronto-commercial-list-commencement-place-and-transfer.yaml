@@ -1,0 +1,66 @@
+issue_id: issue.toronto-commercial-list-commencement-place-and-transfer
+name: Toronto Commercial List commencement, place, and transfer
+scope: >-
+  Portal commencement, urgent notice, residual-category support, return-date,
+  Toronto-connection, non-mandatory transfer, provisional transfer, and issuance
+  routes for a civil Commercial List matter.
+stages:
+  - commencing or transferring a civil Commercial List matter
+  - obtaining an initial return date
+postures:
+  - a listed civil category or residual commercial matter is being commenced
+  - a non-mandatory matter is sought to be issued on or transferred to the List
+  - a judge outside the List is considering provisional transfer on consent
+factual_forks:
+  - Qualifying Commercial List actions and applications use the portal.
+  - An urgent filing adds a time-sensitive flag and office email.
+  - A residual-category request should include all-party consent and must provide cogent reasons.
+  - A non-Toronto matter needs special Team Lead authorization.
+  - A provisional transfer precedes the transfer motion before a Commercial List judge.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.toronto-commercial-list-scheduling-record-and-timetable
+  - relation: affects
+    target_kind: issue
+    target_id: issue.document-issuance-filing-channels-and-place
+  - relation: affects
+    target_kind: issue
+    target_id: issue.application-originating-process-and-statutory-route
+  - relation: affects
+    target_kind: issue
+    target_id: issue.place-of-commencement-and-mortgage-county
+  - relation: affects
+    target_kind: issue
+    target_id: issue.registrar-originating-process-issuance
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-commercial-9-to-12-commencement-selection-and-place
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-commercial-15-to-17-nonmandatory-transfer-and-issuance
+completeness_items:
+  - Portal and other-office commencement routes.
+  - Urgent flag and Commercial List Office notice.
+  - Residual-category consent qualifier and cogent-reasons requirement.
+  - Initial return date and Toronto material-connection requirements.
+  - Non-mandatory approval, consent qualifier, provisional transfer, and post-conference issuance.
+limits:
+  - >-
+    This room does not cover mandatory insolvency or receivership transfer
+    categories and does not link an official request record.
+  - >-
+    It does not decide eligibility, urgency, connection, consent, reasons,
+    approval, transfer, issuance, place, or return date.
+coverage: reviewed
+as_of_date: 2025-10-14
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-toronto-region/#G4_Originating_Process

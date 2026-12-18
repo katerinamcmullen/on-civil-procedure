@@ -1,0 +1,55 @@
+issue_id: issue.rules-application-and-combined-family-proceedings
+name: Rules application and combined family proceedings
+scope: >-
+  General court application, exclusions, different statutory procedure, and
+  combined-family-proceeding treatment under Rule 1.02.
+aliases:
+  - where Ontario Rules of Civil Procedure apply
+  - Small Claims Court and Family Law Rules excluded
+  - statute provides different procedure
+  - combined family and civil proceeding procedural rules
+stages:
+  - choosing the governing procedural rules
+postures:
+  - a civil proceeding is in the Court of Appeal or Superior Court
+  - a matter may instead be governed by small claims family or statutory procedure
+  - one proceeding combines family and ordinarily civil matters
+entry_cues:
+  - Rules of Civil Procedure application
+  - Small Claims Court exception
+  - Family Law Rules exception or agreement
+  - motion to apply Family Law Rules to combined proceeding
+governing_tests:
+  - Is this a civil proceeding in the Court of Appeal or Superior Court?
+  - Does the small-claims, family-law, or different-statutory-procedure exception apply?
+  - Does the proceeding combine matters from both procedural regimes?
+  - Have the parties agreed, or has the court ordered, which regime applies?
+factual_forks:
+  - The Rules generally apply in the two named courts subject to three exceptions.
+  - >-
+    Agreement or a court order may apply the Family Law Rules to all or part of
+    a combined proceeding.
+edges:
+  - relation: affects
+    target_kind: issue
+    target_id: issue.common-misconceptions-and-out-of-scope-routing
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.rules-defined-terms
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-1.02
+completeness_items:
+  - General application and all three exceptions under subrule 1.02 (1).
+  - Combined proceeding route under subrule 1.02 (1.1).
+limits:
+  - >-
+    This room does not characterize a claim, interpret another regulation or
+    statute, or decide which procedure governs a particular proceeding.
+  - >-
+    It does not create an agreement or obtain an order.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK3

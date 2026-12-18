@@ -1,0 +1,61 @@
+issue_id: issue.court-initiated-county-transfer-and-case-conference
+name: Court-initiated county transfer and case conference
+scope: >-
+  Court-initiated transfer when mandatory-place correction does not apply,
+  including decision-maker, required case conference, interest-of-justice test,
+  and a further order under Rule 13.1.02 (4) to (7).
+aliases:
+  - judge associate judge own initiative county transfer
+  - case conference before venue transfer
+  - court initiated interest justice factors
+  - further court transfer order necessary modifications
+stages:
+  - considering transfer on the court's own initiative
+postures:
+  - mandatory-place correction under subrule 13.1.02 (1) does not apply
+  - a judge or associate judge sits in the commencement county
+  - the court considers transfer without a party motion
+  - an earlier court-initiated transfer order has been made
+entry_cues:
+  - own-initiative transfer to another county
+  - mandatory case conference under Rule 50.13
+  - satisfied transfer desirable in interest of justice
+  - further order with necessary modifications
+governing_tests:
+  - Is the mandatory-place correction route inapplicable?
+  - Is the decision-maker a judge or associate judge sitting in the commencement county?
+  - Was a Rule 50.13 case conference convened before the order?
+  - Is transfer desirable in the interest of justice under the nine factors?
+  - Has a prior court-initiated transfer occurred, requiring necessary modifications?
+factual_forks:
+  - Court initiative is unavailable when subrule 13.1.02 (1) applies.
+  - A case conference must precede the order.
+  - The order requires satisfaction on the same nine interest-of-justice factors.
+  - A further order may use the route with necessary modifications.
+edges:
+  - relation: alternative_to
+    target_kind: issue
+    target_id: issue.party-motion-to-transfer-county
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.transferred-court-file-and-future-filings
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-13.1.02
+completeness_items:
+  - Scope, decision-makers, existing county, and destination under subrule 13.1.02 (4).
+  - Mandatory pre-order case conference under subrule 13.1.02 (5).
+  - Interest-of-justice finding and incorporated factors under subrule 13.1.02 (6).
+  - Further-order route and necessary modifications under subrule 13.1.02 (7).
+limits:
+  - >-
+    This room does not interpret mandatory place, choose a judicial officer,
+    assess justice factors, conduct a conference, define modifications, or transfer.
+  - >-
+    It does not initiate court action, schedule or hold a case conference,
+    transfer a proceeding, or make an order.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK115

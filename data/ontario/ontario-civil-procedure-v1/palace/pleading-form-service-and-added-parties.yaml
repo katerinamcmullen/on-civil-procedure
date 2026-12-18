@@ -1,0 +1,65 @@
+issue_id: issue.pleading-form-service-and-added-parties
+name: Pleading form, service, and added parties
+scope: >-
+  Paragraph form, initial and later service recipients, service on an added
+  party, and the personal-service exception under Rules 25.02 and 25.03.
+aliases:
+  - Rule 25 pleading paragraphs numbered consecutively
+  - serve every pleading opposite and participating parties
+  - added party gets previous pleadings
+  - originating pleading personal service exception
+stages:
+  - formatting and serving a pleading
+  - adding a person as a party
+postures:
+  - a pleading is ready for service
+  - another party has delivered a pleading or notice of intention to defend
+  - a person has been added as a party
+entry_cues:
+  - separate numbered paragraphs
+  - initial pleading recipients
+  - later participating party service
+  - previous pleadings for added party
+  - personal service on non-opposite party
+governing_tests:
+  - Are the pleading's allegations separated into consecutively numbered paragraphs where practical?
+  - Which parties must receive the pleading initially?
+  - Has another party since delivered a pleading or notice of intention to defend?
+  - Who added the new party, and has the court ordered otherwise?
+  - Is an originating pleading being served on someone other than an opposite party?
+factual_forks:
+  - Initial and later service duties use different timing and recipient tests.
+  - The party adding a person ordinarily serves all earlier pleadings on them.
+  - >-
+    An originating pleading does not require personal service on a party who
+    is not an opposite party.
+edges:
+  - relation: affects
+    target_kind: issue
+    target_id: issue.parties-and-joinder
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.pleading-delivery-periods-and-close
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-25.02
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-25.03
+completeness_items:
+  - Paragraph numbering, separation, and practicality qualification.
+  - Every initial and later recipient across the main action and related claims.
+  - Added party, adding party, previous pleadings, and contrary court order.
+  - Originating pleading, opposite party, and personal-service distinction.
+limits:
+  - >-
+    This room does not decide whether paragraph separation is practical,
+    classify a party or pleading, establish prior delivery, or determine service.
+  - >-
+    It does not format, serve, receive, or file a pleading, add a party, make an
+    order, or decide whether another service rule applies.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK228

@@ -1,0 +1,69 @@
+issue_id: issue.motion-notice-service-and-without-notice-orders
+name: Motion-notice service and without-notice orders
+scope: >-
+  The Rule 37.07 requirements for serving affected persons, the two
+  without-notice order routes, after-service of without-notice material,
+  omitted-service responses, and the seven-day minimum notice period.
+aliases:
+  - Rule 37.07 service of motion notice
+  - affected party or person served seven days before hearing
+  - motion order or interim order without notice
+  - serve without-notice order and hearing material afterward
+  - motion dismissed adjourned or service directed for omitted notice
+stages:
+  - serving a motion
+  - hearing a motion
+  - after a without-notice order
+postures:
+  - a person will be affected by the requested order
+  - notice is impracticable or unnecessary
+  - service delay might entail serious consequences
+  - an order was made without notice
+  - someone who ought to have received notice was not served
+entry_cues:
+  - affected party or other person
+  - at least seven days before hearing
+  - order without notice or interim order without notice
+  - service afterward with notice affidavits and documents used
+  - dismissal adjournment or directed service
+governing_tests:
+  - Who will be affected by the requested order?
+  - Does another Rule displace the ordinary service requirement?
+  - Is notice impracticable or unnecessary, or would service delay have serious consequences?
+  - What material must be served after a without-notice order?
+  - Should omitted service produce dismissal, adjournment, or directed service?
+  - Was the noticed motion served at least seven days before hearing?
+factual_forks:
+  - General and interim without-notice orders have different triggers.
+  - The court or another Rule may displace after-service.
+  - Omitted service has three stated procedural responses.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.motions-and-applications
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.motion-notice-filing-and-abandonment
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-37.07
+completeness_items:
+  - The affected-person service rule in subrule 37.07 (1).
+  - The general and interim without-notice routes in subrules 37.07 (2) and (3).
+  - The after-service package and exceptions in subrule 37.07 (4).
+  - All three omitted-notice responses in subrule 37.07 (5).
+  - The minimum notice period in subrule 37.07 (6).
+limits:
+  - >-
+    This room does not decide who is affected, whether another Rule applies,
+    whether notice is impracticable or unnecessary, or whether delay risks
+    serious consequences.
+  - >-
+    It does not calculate the seven-day period, serve material, predict an
+    order or omitted-service response, or cover service mechanics, evidence,
+    external law, court rules, or official forms.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK372

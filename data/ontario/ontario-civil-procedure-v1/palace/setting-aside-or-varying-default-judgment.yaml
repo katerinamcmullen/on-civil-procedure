@@ -1,0 +1,61 @@
+issue_id: issue.setting-aside-or-varying-default-judgment
+name: Setting aside or varying default judgment
+scope: >-
+  The court and judge routes for setting aside or varying default judgment on
+  just terms, and the associated power to set aside the noting of default,
+  under Rule 19.08.
+aliases:
+  - set aside vary default judgment just terms
+  - registrar signed judgment court relief
+  - Rule 19.05 judgment trial judge relief
+  - also set aside noting default
+stages:
+  - seeking relief from default judgment
+postures:
+  - judgment was signed by the registrar or granted on a Rule 19.04 motion
+  - judgment was obtained on a Rule 19.05 motion or after trial
+  - relief from the underlying noting of default is also sought
+entry_cues:
+  - court versus judge route
+  - set aside or vary on just terms
+  - accompanying relief from noting default
+governing_tests:
+  - How was the default judgment obtained?
+  - Does the Rule assign the relief request to the court or to a judge?
+  - What just terms are sought?
+  - Should the underlying noting of default also be set aside?
+factual_forks:
+  - Registrar-signed and Rule 19.04 court-motion judgments use the court route.
+  - Rule 19.05 motion and after-trial judgments use the judge route.
+  - Judgment relief may be accompanied by relief from the noting of default.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.pleadings-and-default
+  - relation: remedy_for
+    target_kind: issue
+    target_id: issue.default-judgment-remainder-interest-and-costs
+  - relation: remedy_for
+    target_kind: issue
+    target_id: issue.default-judgment-motion-evidence-and-outcomes
+  - relation: affects
+    target_kind: issue
+    target_id: issue.setting-aside-noting-default-and-consent-defence
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-19.08
+completeness_items:
+  - Both judgment-source and decision-maker branches under subrules 19.08 (1) and (2).
+  - Set-aside, variation, just-terms, and underlying-default powers.
+limits:
+  - >-
+    This room does not determine judgment validity, the proper decision-maker,
+    just terms, prejudice, discretionary entitlement, or litigation merits.
+  - >-
+    It does not bring or decide a motion, vary or set aside a judgment, set
+    aside default, select terms, update a proceeding, or make an order.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK169

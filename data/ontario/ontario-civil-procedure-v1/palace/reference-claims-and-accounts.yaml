@@ -1,0 +1,64 @@
+issue_id: issue.reference-claims-and-accounts
+name: Claims and accounts on a reference
+scope: >-
+  Advertising for interested persons, filing and adjudicating claims, and the
+  preparation, proof, inspection, and objection procedures for accounts under
+  Rules 55.03 and 55.04.
+aliases:
+  - Rule 55.03 claims on a reference
+  - Rule 55.04 taking accounts
+  - creditors beneficiaries and contested claims
+stages:
+  - identifying interested persons
+  - verifying or adjudicating claims
+  - taking accounts
+postures:
+  - creditors, beneficiaries, or other interested persons are unascertained
+  - filed claims must be examined or contested
+  - a party must prepare and verify an account
+  - vouchers, account books, or itemized objections are in issue
+entry_cues:
+  - Rule 55.03 advertisements, filed claims, and contested claims
+  - Rule 55.04 accounting powers and account preparation
+  - vouchers, books of account, or particulars of objection
+governing_tests:
+  - Who must be invited to file claims and what filing details were advertised?
+  - Who must examine the claims and identify proposed disallowances?
+  - Has a contested claimant received a fixed adjudication date?
+  - Is the account in the required verified, numbered debit-and-credit form?
+  - Does an objection identify the disputed item with sufficient particulars?
+factual_forks:
+  - A missed advertised filing date may cause exclusion, but the referee retains discretion to accept a later claim.
+  - Books may stand as proof only in the absence of evidence to the contrary.
+  - The referee may require further particulars of an account objection.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.judgment-orders-and-costs
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.reference-payments
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-55.03
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-55.04
+completeness_items:
+  - Advertisement, filing, verification, and contested-claim procedure under Rule 55.03.
+  - The five accounting powers and required account format under subrules 55.04 (1) to (3).
+  - Proof by books, vouchers and cross-examination, and itemized objections under subrules 55.04 (4) to (6).
+limits:
+  - >-
+    This room does not identify all creditors, beneficiaries, successors, or
+    other interested persons, decide whether a late claim should be accepted,
+    or adjudicate a contested claim.
+  - >-
+    It does not settle an account, decide whether neglect was wilful, value an
+    allowance or occupation rent, determine what evidence rebuts account
+    books, or decide whether objection particulars are sufficient.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK534

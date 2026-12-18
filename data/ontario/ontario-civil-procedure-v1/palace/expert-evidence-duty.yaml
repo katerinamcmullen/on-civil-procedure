@@ -1,0 +1,57 @@
+issue_id: issue.expert-evidence-duty
+name: Expert evidence duty
+scope: >-
+  Every party-engaged expert's fair, objective, non-partisan, expertise-limited,
+  and court-assistance duties and their priority under Rule 4.1.01.
+aliases:
+  - expert duty fair objective non partisan
+  - expert opinion within area expertise
+  - expert additional assistance court reasonably requires
+  - expert duty prevails obligation to retaining party
+stages:
+  - engaging an expert for a proceeding
+  - preparing or giving expert opinion evidence
+postures:
+  - a party or someone on its behalf engages an expert
+  - the expert provides an opinion within a claimed area of expertise
+  - the court reasonably requires additional assistance
+  - an obligation to the retaining party conflicts with the expert's duty
+entry_cues:
+  - fairness objectivity and non-partisanship
+  - limits of the expert's area of expertise
+  - additional assistance requested by the court
+  - conflict between court duty and retaining-party obligation
+governing_tests:
+  - Is the expert engaged by or on behalf of a party for evidence in the proceeding?
+  - Is the opinion fair, objective, and non-partisan?
+  - Is the opinion confined to matters within the expert's expertise?
+  - What additional assistance does the court reasonably require?
+  - Does an obligation to the retaining party conflict with the Rule 4.1.01 duty?
+factual_forks:
+  - The duty applies to every expert engaged by or on behalf of a party.
+  - Opinion and court-assistance duties are cumulative.
+  - The Rules duty prevails over a conflicting obligation to the retaining party.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.proof-burdens-and-evidentiary-support
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.expert-reports-and-testimony
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-4.1.01
+completeness_items:
+  - Every opinion and assistance duty under subrule 4.1.01 (1).
+  - Priority over obligations to the retaining party under subrule 4.1.01 (2).
+limits:
+  - >-
+    This room does not qualify an expert, define an area of expertise, assess an
+    opinion's independence, determine reasonable assistance, or decide admissibility.
+  - >-
+    It does not retain, instruct, prepare, examine, or challenge an expert.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK54

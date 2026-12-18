@@ -1,0 +1,64 @@
+issue_id: issue.judicial-review-respondent-materials-and-transcripts
+name: Judicial review respondent materials and transcripts
+scope: >-
+  Respondent delivery, record and factum contents, self-represented signature,
+  filing served material within the record, and transcript filing under Rule
+  68.04 (4) to (9).
+aliases:
+  - Rule 68.04 respondent materials
+  - judicial review respondent factum
+  - judicial review transcript copy
+stages:
+  - responding to applicant materials
+  - assembling the respondent record and factum
+  - filing served material and a transcript
+postures:
+  - applicant materials have been served
+  - the respondent relies on additional material
+  - the respondent accepts, disputes, or adds facts and issues
+  - a party will refer to a transcript at the hearing
+entry_cues:
+  - respondent thirty days after applicant materials
+  - two-part record and four-part factum with schedules
+  - self-represented respondent signs the factum
+  - served material in timely record and one transcript copy
+governing_tests:
+  - Was the respondent's record and factum delivered within thirty days after service of the applicant's materials?
+  - Does the respondent record identify and include only the required additional material?
+  - Does the factum comply with Rule 4.06.1, all signature routes, four parts, certificate, schedules, and paragraph numbering?
+  - Was served material included with proof of service within its filing time?
+  - Was one copy filed of any transcript to be used at the hearing?
+factual_forks:
+  - The respondent record contains material not already in the applicant record.
+  - The respondent factum distinguishes accepted, disputed, and additional facts and issues.
+  - A self-represented respondent signs the factum personally.
+  - A timely record can carry served material without a separate filing.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.appeals-and-review
+  - relation: affects
+    target_kind: issue
+    target_id: issue.judicial-review-perfection-and-listing
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-68.04
+completeness_items:
+  - Respondent delivery time under subrule 68.04 (4).
+  - Respondent record contents under subrule 68.04 (5).
+  - Rule 4.06.1 compliance, all signature routes, parts, certificate, schedules, and paragraph numbering under subrules 68.04 (6) and (7).
+  - Record-based filing of timely served material under subrule 68.04 (8).
+  - One transcript copy with the record and factum under subrule 68.04 (9).
+limits:
+  - >-
+    This room does not determine factual agreement, relevance, necessary
+    additional material, issues, law, relief, costs, or whether a transcript
+    will be used.
+  - >-
+    It does not calculate dates, assemble or file materials, write or sign a
+    factum, prove service, or obtain transcripts.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK655

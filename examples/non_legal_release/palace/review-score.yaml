@@ -1,0 +1,22 @@
+issue_id: issue.review-score
+name: Administrative score review
+scope: Fictional league review after a score-submission problem.
+aliases:
+  - challenge a recorded score
+stages:
+  - after score submission
+entry_cues:
+  - the league did not record my result
+remedies:
+  - Ask fictional league staff to review the score card.
+edges:
+  - relation: remedy_for
+    target_kind: issue
+    target_id: issue.submit-score
+limits:
+  - This room does not determine the outcome of a review.
+coverage: reviewed
+as_of_date: 2026-01-01
+verified_on: 2026-01-01
+verification_status: verified
+official_source: https://example.invalid/filing-league/handbook

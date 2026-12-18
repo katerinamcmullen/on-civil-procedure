@@ -1,0 +1,291 @@
+rule_group_id: rule-group.rules-9
+authority_id: authority.rules-of-civil-procedure
+number: '9'
+title: ESTATES AND TRUSTS
+order: 13
+status: in_force
+official_locator: https://www.ontario.ca/laws/regulation/900194#BK87
+provisions:
+- number: '9.01'
+  title: Proceedings by or against Executor, Administrator or Trustee
+  order: 76
+  status: in_force
+  text: |-
+    General Rule
+    9.01 (1) A proceeding may be brought by or against an executor, administrator or trustee as representing an estate or trust and its beneficiaries without joining the beneficiaries as parties. R.R.O. 1990, Reg. 194, r. 9.01 (1).
+    Exceptions
+    (2) Subrule (1) does not apply to a proceeding,
+    (a) to establish or contest the validity of a will;
+    (b) for the interpretation of a will;
+    (c) to remove or replace an executor, administrator or trustee;
+    (d) against an executor, administrator or trustee for fraud or misconduct; or
+    (e) for the administration of an estate or the execution of a trust by the court. R.R.O. 1990, Reg. 194, r. 9.01 (2).
+    Executor, Administrator or Trustee Refusing to be Joined
+    (3) Where a proceeding is commenced by executors, administrators or trustees, any executor, administrator or trustee who does not consent to be joined as a plaintiff or applicant shall be made a defendant or respondent. R.R.O. 1990, Reg. 194, r. 9.01 (3).
+    Beneficiaries and Others Added by Order
+    (4) The court may order that any beneficiary, creditor or other interested person be made a party to a proceeding by or against an executor, administrator or trustee. R.R.O. 1990, Reg. 194, r. 9.01 (4).
+  text_sha256: f198ce966436b25b84578bde0c3130bbde01b808e8848585be8d87c6f7720619
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK88
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 9.01 (1)
+    heading: General Rule
+    heading_source_line: 1
+    text: 9.01 (1) A proceeding may be brought by or against an executor, administrator or trustee as
+      representing an estate or trust and its beneficiaries without joining the beneficiaries as parties.
+      R.R.O. 1990, Reg. 194, r. 9.01 (1).
+    text_sha256: e4997d202f8908e5870e1c541fc85fd1971a96deb9953e92483b083b60dfc064
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 9.01 (2)
+    heading: Exceptions
+    heading_source_line: 3
+    text: (2) Subrule (1) does not apply to a proceeding,
+    text_sha256: f1c2a2716b955387e3df7f2eb1a9aaa354b711fe5bd249a5cff69154a9524db1
+    source_lines:
+    - 4
+  - key: subrule-2.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-2
+    pinpoint: rule 9.01 (2) (a)
+    text: (a) to establish or contest the validity of a will;
+    text_sha256: fbdf276e31dd9a9fe6e25b81ee499fd5701f23e1edad61edbe7433bf8b7cfa22
+    source_lines:
+    - 5
+  - key: subrule-2.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-2
+    pinpoint: rule 9.01 (2) (b)
+    text: (b) for the interpretation of a will;
+    text_sha256: 3d08d5c209b6edc2fa448aa0c2a87e7f885ec09c065604e6bdb54395eb1a39a8
+    source_lines:
+    - 6
+  - key: subrule-2.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-2
+    pinpoint: rule 9.01 (2) (c)
+    text: (c) to remove or replace an executor, administrator or trustee;
+    text_sha256: e78297effc70e6b1a03fdefd83ab3de85e803a766bbc690947e37cb38bd7e0bd
+    source_lines:
+    - 7
+  - key: subrule-2.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-2
+    pinpoint: rule 9.01 (2) (d)
+    text: (d) against an executor, administrator or trustee for fraud or misconduct; or
+    text_sha256: c9ae87364d51babca1ab6f3ce96a9e6d6f4de42991b7be98b9ddb011647938f7
+    source_lines:
+    - 8
+  - key: subrule-2.clause-e
+    kind: clause
+    label: (e)
+    parent_key: subrule-2
+    pinpoint: rule 9.01 (2) (e)
+    text: (e) for the administration of an estate or the execution of a trust by the court. R.R.O. 1990,
+      Reg. 194, r. 9.01 (2).
+    text_sha256: ec4e8b88ef7d179e5fe58833340389457830939fb649b99f994c05f727e1c31f
+    source_lines:
+    - 9
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 9.01 (3)
+    heading: Executor, Administrator or Trustee Refusing to be Joined
+    heading_source_line: 10
+    text: (3) Where a proceeding is commenced by executors, administrators or trustees, any executor,
+      administrator or trustee who does not consent to be joined as a plaintiff or applicant shall be
+      made a defendant or respondent. R.R.O. 1990, Reg. 194, r. 9.01 (3).
+    text_sha256: 16cef18664bde3d4d797de263f2cac927c442aff584aedce2056f2fefe74c125
+    source_lines:
+    - 11
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 9.01 (4)
+    heading: Beneficiaries and Others Added by Order
+    heading_source_line: 12
+    text: (4) The court may order that any beneficiary, creditor or other interested person be made a
+      party to a proceeding by or against an executor, administrator or trustee. R.R.O. 1990, Reg. 194,
+      r. 9.01 (4).
+    text_sha256: 1a89ef29dd3d0a5ac3387155d38748a80e09c48b673009be7480f848f133b943
+    source_lines:
+    - 13
+- number: '9.02'
+  title: Proceeding against Estate that Has No Executor or Administrator
+  order: 77
+  status: in_force
+  text: |-
+    9.02 (1) Where it is sought to commence or continue a proceeding against the estate of a deceased person who has no executor or administrator, the court on motion may appoint a litigation administrator to represent the estate for the purposes of the proceeding. R.R.O. 1990, Reg. 194, r. 9.02 (1).
+    (2) An order in a proceeding to which a litigation administrator is a party binds or benefits the estate of the deceased person, but has no effect on the litigation administrator in a personal capacity, unless a judge orders otherwise. R.R.O. 1990, Reg. 194, r. 9.02 (2).
+  text_sha256: 01dec2d518f6daef41f0a7f935ac71a42b80f0d29004ceb9a827f2b7cd71dd98
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK89
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 9.02 (1)
+    text: 9.02 (1) Where it is sought to commence or continue a proceeding against the estate of a deceased
+      person who has no executor or administrator, the court on motion may appoint a litigation administrator
+      to represent the estate for the purposes of the proceeding. R.R.O. 1990, Reg. 194, r. 9.02 (1).
+    text_sha256: 665126ac0f888de52d271388b62da9d733509c282b8f53c8f4d2950327777c85
+    source_lines:
+    - 1
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 9.02 (2)
+    text: (2) An order in a proceeding to which a litigation administrator is a party binds or benefits
+      the estate of the deceased person, but has no effect on the litigation administrator in a personal
+      capacity, unless a judge orders otherwise. R.R.O. 1990, Reg. 194, r. 9.02 (2).
+    text_sha256: 820ba071d5b660ebf24fbbd339d34da080fad68000c17620292e32d2c7303943
+    source_lines:
+    - 2
+- number: '9.03'
+  title: Remedial Provisions
+  order: 78
+  status: in_force
+  text: |-
+    Proceeding Commenced before Probate or Administration
+    9.03 (1) Where a proceeding is commenced by or against a person as executor or administrator before a grant of probate or administration has been made and the person subsequently receives a grant of probate or administration, the proceeding shall be deemed to have been properly constituted from its commencement. R.R.O. 1990, Reg. 194, r. 9.03 (1).
+    Proceeding Brought by or against Estate
+    (2) A proceeding commenced by or against the estate of a deceased person,
+    (a) by naming “the estate of A.B., deceased”, “the personal representative of A.B., deceased” or any similar designation; or
+    (b) in which the wrong person is named as the personal representative,
+    shall not be treated as a nullity, but the court may order that the proceeding be continued by or against the proper executor or administrator of the deceased or against a litigation administrator appointed for the purpose of the proceeding, and the title of the proceeding shall be amended accordingly. R.R.O. 1990, Reg. 194, r. 9.03 (2).
+    Proceeding Commenced in the Name of or Against a Deceased Person
+    (3) A proceeding commenced in the name of or against a person who has died before its commencement shall not be treated as a nullity, but the court may order that the proceeding be continued by or against the executor or administrator or a litigation administrator appointed for the purpose of the proceeding and the title of the proceeding shall be amended accordingly. R.R.O. 1990, Reg. 194, r. 9.03 (3).
+    Where There is an Executor or Administrator and a Litigation Administrator has been Appointed
+    (4) Where it appears that a deceased person for whom a litigation administrator has been appointed had an executor or administrator at the time of the appointment, the proceeding shall not be treated as a nullity, but the court may order that the proceeding be continued against the executor or administrator and the title of the proceeding shall be amended accordingly. R.R.O. 1990, Reg. 194, r. 9.03 (4).
+    General Power
+    (5) A proceeding by or against a deceased person or an estate shall not be treated as a nullity because it was not properly constituted, but the court may order that the proceeding be reconstituted by analogy to the provisions of this rule. R.R.O. 1990, Reg. 194, r. 9.03 (5).
+    Stay of Proceeding until Properly Constituted
+    (6) No further step in a proceeding referred to in subrule (2), (3), (4) or (5) shall be taken until it is properly constituted and, unless it is properly constituted within a reasonable time, the court may dismiss the proceeding or make such other order as is just. R.R.O. 1990, Reg. 194, r. 9.03 (6).
+    Terms May be Imposed
+    (7) On making an order under this rule, the court may impose such terms as are just, including a term that an executor or an administrator shall not be personally liable in respect of any part of the estate of a deceased person that the executor or administrator has distributed or otherwise dealt with in good faith while not aware that a proceeding had been commenced against the deceased person or the estate. R.R.O. 1990, Reg. 194, r. 9.03 (7).
+  text_sha256: c2826738d1ae0e5c5469d4cd61eb51c8be11398482c143f77dc04f9f04467d7e
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK90
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 9.03 (1)
+    heading: Proceeding Commenced before Probate or Administration
+    heading_source_line: 1
+    text: 9.03 (1) Where a proceeding is commenced by or against a person as executor or administrator
+      before a grant of probate or administration has been made and the person subsequently receives a
+      grant of probate or administration, the proceeding shall be deemed to have been properly constituted
+      from its commencement. R.R.O. 1990, Reg. 194, r. 9.03 (1).
+    text_sha256: 9b4bfe82ccd3a97349119dfd467973deb2952b2992f5a280a6c5a0013bd4a578
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 9.03 (2)
+    heading: Proceeding Brought by or against Estate
+    heading_source_line: 3
+    text: |-
+      (2) A proceeding commenced by or against the estate of a deceased person,
+      shall not be treated as a nullity, but the court may order that the proceeding be continued by or against the proper executor or administrator of the deceased or against a litigation administrator appointed for the purpose of the proceeding, and the title of the proceeding shall be amended accordingly. R.R.O. 1990, Reg. 194, r. 9.03 (2).
+    text_sha256: a277473192c04b767b9caa8c9281500a03b1eb99a1fb47dbe64265ab83d2ca8a
+    source_lines:
+    - 4
+    - 7
+  - key: subrule-2.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-2
+    pinpoint: rule 9.03 (2) (a)
+    text: (a) by naming “the estate of A.B., deceased”, “the personal representative of A.B., deceased”
+      or any similar designation; or
+    text_sha256: c95531cabe67c6b02be8e084676862b8b30da96514eb15793c1613e01796462c
+    source_lines:
+    - 5
+  - key: subrule-2.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-2
+    pinpoint: rule 9.03 (2) (b)
+    text: (b) in which the wrong person is named as the personal representative,
+    text_sha256: 4f7594b6f7d575bb3fded4d431679e74febe0deaec8bf1a43d7682165fecd213
+    source_lines:
+    - 6
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 9.03 (3)
+    heading: Proceeding Commenced in the Name of or Against a Deceased Person
+    heading_source_line: 8
+    text: (3) A proceeding commenced in the name of or against a person who has died before its commencement
+      shall not be treated as a nullity, but the court may order that the proceeding be continued by or
+      against the executor or administrator or a litigation administrator appointed for the purpose of
+      the proceeding and the title of the proceeding shall be amended accordingly. R.R.O. 1990, Reg. 194,
+      r. 9.03 (3).
+    text_sha256: a19567d1d0a7d7626f5922df507924cb8e6d73a4c1d85599133cbb46756d32e8
+    source_lines:
+    - 9
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 9.03 (4)
+    heading: Where There is an Executor or Administrator and a Litigation Administrator has been Appointed
+    heading_source_line: 10
+    text: (4) Where it appears that a deceased person for whom a litigation administrator has been appointed
+      had an executor or administrator at the time of the appointment, the proceeding shall not be treated
+      as a nullity, but the court may order that the proceeding be continued against the executor or administrator
+      and the title of the proceeding shall be amended accordingly. R.R.O. 1990, Reg. 194, r. 9.03 (4).
+    text_sha256: 011bb598ba72ef5f05b5db3f573d49b1fd1c1e0f971bec46544606ef35be6b63
+    source_lines:
+    - 11
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 9.03 (5)
+    heading: General Power
+    heading_source_line: 12
+    text: (5) A proceeding by or against a deceased person or an estate shall not be treated as a nullity
+      because it was not properly constituted, but the court may order that the proceeding be reconstituted
+      by analogy to the provisions of this rule. R.R.O. 1990, Reg. 194, r. 9.03 (5).
+    text_sha256: 83c43bf92e4cf25d8a0e982384c054e60e4a0bee0a1b29845b07d13901ba6c43
+    source_lines:
+    - 13
+  - key: subrule-6
+    kind: subrule
+    label: (6)
+    pinpoint: rule 9.03 (6)
+    heading: Stay of Proceeding until Properly Constituted
+    heading_source_line: 14
+    text: (6) No further step in a proceeding referred to in subrule (2), (3), (4) or (5) shall be taken
+      until it is properly constituted and, unless it is properly constituted within a reasonable time,
+      the court may dismiss the proceeding or make such other order as is just. R.R.O. 1990, Reg. 194,
+      r. 9.03 (6).
+    text_sha256: cf514d7d0be272eb75dc7bf53c60bb9fe12b9da3ba74935538c1c63ccd23c556
+    source_lines:
+    - 15
+  - key: subrule-7
+    kind: subrule
+    label: (7)
+    pinpoint: rule 9.03 (7)
+    heading: Terms May be Imposed
+    heading_source_line: 16
+    text: (7) On making an order under this rule, the court may impose such terms as are just, including
+      a term that an executor or an administrator shall not be personally liable in respect of any part
+      of the estate of a deceased person that the executor or administrator has distributed or otherwise
+      dealt with in good faith while not aware that a proceeding had been commenced against the deceased
+      person or the estate. R.R.O. 1990, Reg. 194, r. 9.03 (7).
+    text_sha256: c7ae7bb3c84fafa20d4375820a0b819694a2fe8da931f3439acbb34301ed5b58
+    source_lines:
+    - 17
+as_of_date: 2026-09-01
+verified_on: 2026-09-03
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK87

@@ -1,0 +1,61 @@
+issue_id: issue.separate-issue-hearing
+name: Separate issue hearing
+scope: >-
+  Routes to a separate hearing on one or more issues, including liability and
+  damages, and every mandatory consideration under Rule 6.1.01.
+aliases:
+  - separate hearing issue liability damages
+  - bifurcation party motion consent conference
+  - severable issues repeated evidence inconsistent findings
+  - prejudice counterclaim crossclaim jury election stage costs
+stages:
+  - seeking or considering a separate issue hearing
+postures:
+  - a party moves for a separate hearing with or without consent
+  - all parties consent at a Rule 50 conference
+  - liability and damages may be heard separately
+  - the court evaluates efficiency, severability, prejudice, and stage
+entry_cues:
+  - dispose shorten simplify or save substantial costs
+  - clearly severable issues
+  - undue evidence repetition or inconsistent findings
+  - prejudice advantage related claims or jury election
+governing_tests:
+  - Is the route a party's motion or a Rule 50 conference?
+  - Does the selected route require the other parties' consent?
+  - Would separation dispose of issues, simplify the remainder, or substantially save costs?
+  - Are the issues clearly severable without undue repetition or inconsistent findings?
+  - >-
+    Would separation unduly prejudice or advantage anyone, including through
+    related claims or jury election?
+  - What is the impact at the current stage and what other matter is relevant?
+factual_forks:
+  - A party's motion may proceed with or without the other parties' consent.
+  - A separate-hearing order at a Rule 50 conference requires party consent.
+  - Liability and damages are express examples, not the only separable issues.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.parties-and-joinder
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-6.1.01
+completeness_items:
+  - Separate-hearing scope and both initiation routes under subrule 6.1.01 (1).
+  - >-
+    Disposition, simplification, costs, severability, repetition, and
+    inconsistent-findings factors under clauses 6.1.01 (2) (a) and (b).
+  - >-
+    Prejudice, related-claim, jury, stage, and other-matter factors under clauses
+    6.1.01 (2) (c) to (e).
+limits:
+  - >-
+    This room does not determine severability, efficiency, cost savings,
+    evidentiary overlap, inconsistent-finding risk, prejudice, consent, or stage impact.
+  - >-
+    It does not bring a motion, obtain consent, separate issues, schedule, or conduct a hearing.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK66

@@ -1,0 +1,60 @@
+issue_id: issue.proof-of-service-by-affidavit-lawyer-or-sheriff
+name: Proof of service by affidavit, lawyer, or sheriff
+scope: >-
+  Proof through a server affidavit, qualifying lawyer certificate, sheriff
+  certificate, and permitted backsheet placement under Rule 16.09 (1), (1.1),
+  (2), and (5).
+aliases:
+  - prove service affidavit person served document
+  - lawyer certificate caused service satisfied effected
+  - sheriff certificate personal residential service proof
+  - affidavit certificate backsheet stamp sticker
+stages:
+  - proving that document service occurred
+postures:
+  - the server can swear a service affidavit
+  - a lawyer served or caused service and is satisfied it occurred
+  - a sheriff effected personal or residential service
+  - proof may be placed on the document's backsheet
+entry_cues:
+  - affidavit of person who served
+  - lawyer certificate of service
+  - sheriff certificate of service
+  - backsheet stamp or sticker
+governing_tests:
+  - Who served or caused service of the document?
+  - Is a server affidavit used?
+  - If a lawyer certificate is used, is the lawyer satisfied service was effected?
+  - Did a sheriff perform personal or residential alternative service?
+  - Is the proof printed or affixed to the served document's backsheet?
+factual_forks:
+  - Affidavit, lawyer certificate, and sheriff certificate are distinct proof routes.
+  - The sheriff route is limited to two service categories.
+  - Affidavit or certificate proof may be integrated into the backsheet.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.service
+  - relation: alternative_to
+    target_kind: issue
+    target_id: issue.proof-of-service-by-admission-or-exchange-record
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-16.09
+completeness_items:
+  - Server and prescribed-affidavit route under subrule 16.09 (1).
+  - Every lawyer-act, satisfaction, and certificate condition under subrule 16.09 (1.1).
+  - Every sheriff, method, and certificate condition under subrule 16.09 (2).
+  - Every backsheet, stamp, and sticker placement option under subrule 16.09 (5).
+limits:
+  - >-
+    This room does not determine who served a document, lawyer satisfaction,
+    sheriff status, affidavit truth, certificate validity, or proof sufficiency.
+  - >-
+    It does not complete or swear an affidavit, certify service, print or affix
+    proof, file a document, or make a factual finding.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK149

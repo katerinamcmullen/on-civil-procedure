@@ -1,0 +1,65 @@
+issue_id: issue.toronto-associate-judge-long-and-status-motions
+name: Toronto associate-judge long and status motions
+scope: >-
+  Toronto long-motion classification and procedure before an associate judge,
+  including the written and contested Rule 48.14 branches.
+stages:
+  - classifying and requesting an associate-judge long motion
+  - addressing a Rule 48.14 dismissal timeline
+postures:
+  - all parties require more than two hours to argue
+  - the action is case managed by an associate judge
+  - a Rule 48.14 motion is consent or confirmed unopposed
+  - a Rule 48.14 status hearing is contested
+factual_forks:
+  - A motion over two hours uses the long-motion email route.
+  - The assigned associate judge sets procedure at a case conference.
+  - A case-managed action uses the managing associate judge's coordinator.
+  - Consent and confirmed-unopposed Rule 48.14 motions are written.
+  - A contested status-hearing motion is scheduled as a long motion.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: affects
+    target_kind: issue
+    target_id: issue.case-management-conferences
+  - relation: affects
+    target_kind: issue
+    target_id: issue.case-managed-motions
+  - relation: affects
+    target_kind: issue
+    target_id: issue.delay-dismissal-consent-timetable-and-status-hearing
+  - relation: affects
+    target_kind: issue
+    target_id: issue.written-motion-routes-and-response
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-civil-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-civil-42-to-43-associate-judge-long-and-status-motions
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-48.14
+completeness_items:
+  - More-than-two-hour long-motion classification and email request.
+  - Assigned-associate-judge case conference and procedural directions.
+  - Case-managed coordinator route.
+  - Rule 48.14 written consent/unopposed and contested long-motion branches.
+limits:
+  - >-
+    This room does not estimate time, assess Rule 48.14 status, determine
+    consent or opposition, select a coordinator, or decide procedure.
+  - >-
+    It does not request, email, schedule, conference, direct, hear, or decide a
+    motion or status hearing.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-toronto-region/#D3_Civil_Matters_before_an_Associate_Judge

@@ -1,0 +1,94 @@
+issue_id: issue.provincial-electronic-document-naming
+name: Civil and Divisional Court electronic document naming
+scope: >-
+  Electronic document names under the provincial civil, Toronto civil, and
+  province-wide Divisional Court directions, including incorporation of the
+  naming protocol into Case Center.
+aliases:
+  - provincial electronic court document naming protocol
+  - document type party type party name DD-MMM-YYYY
+  - no firm abbreviation file number in document name
+  - Case Center Part A document naming protocol
+stages:
+  - naming an electronic court document
+  - preparing a non-Toronto Case Center upload
+  - preparing a Divisional Court Case Center upload
+postures:
+  - a civil document will be submitted electronically outside Toronto
+  - a Toronto civil document will be submitted electronically
+  - a Divisional Court document will be submitted electronically
+  - a non-Toronto Case Center upload needs a compliant document name
+entry_cues:
+  - document type and submitting party details
+  - initials needed to distinguish a party name
+  - creation or signature date in DD-MMM-YYYY format
+  - firm convention abbreviation file number or form number in a name
+governing_tests:
+  - Which civil or Divisional Court naming direction applies?
+  - Does the name identify the document, party type, party, and required date?
+  - Does the name contain a prohibited firm convention, abbreviation, or number?
+  - Is the same protocol being used for the Case Center upload?
+factual_forks:
+  - Toronto uses the same core naming fields through its regional direction.
+  - The Divisional Court direction applies its naming protocol province-wide.
+  - Party initials are included when the name is not unique in the case.
+  - Family cases have an exception for form numbers that is outside this room.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.forms-and-filing
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.case-center-format-compendium-and-file-distinction
+  - relation: affects
+    target_kind: issue
+    target_id: issue.civil-claims-online-portal
+  - relation: affects
+    target_kind: issue
+    target_id: issue.civil-submissions-online-portal
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-civil-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-civil-pd-7
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-civil-pd-9
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-civil-pd-27
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-civil-9-to-10-document-naming
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-divisional-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-divisional-pd-29-document-name-fields
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-divisional-pd-32-document-name-exclusions
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-divisional-pd-51-case-center-naming
+completeness_items:
+  - Electronic document naming fields in paragraph 7.
+  - Civil naming exclusions in paragraph 9.
+  - Case Center incorporation of Part A(2) in paragraph 27.
+  - Toronto civil naming fields and exclusions in Part D.1(c).
+  - Divisional Court naming fields, exclusions, and Case Center incorporation in paragraphs 29, 32, and 51.
+  - Provincial, regional, civil, and Divisional Court scope boundaries.
+limits:
+  - >-
+    This room does not name or upload a document, identify the proper channel,
+    or decide whether a party name is unique.
+  - >-
+    It does not cover the Family exception or determine filing acceptance.
+coverage: reviewed
+as_of_date: 2026-06-08
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/filing-procedures/provincial/consolidated-civil-provincial-practice-direction/#2_Document_Naming_Protocol

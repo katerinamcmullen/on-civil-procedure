@@ -1,0 +1,68 @@
+issue_id: issue.personal-property-held-as-debt-security
+name: Personal property held as debt security
+scope: >-
+  Rule 45.03 recovery where the holder does not dispute the claimant's title
+  but asserts a right to retain personal property as debt security, including
+  claimant notice, replacement security, delivery, and pending disposition.
+aliases:
+  - Rule 45.03 recover property held as security
+  - title undisputed debt lien possession
+  - pay debt interest and costs into court
+  - serve every known possession claimant
+stages:
+  - seeking recovery of property held as debt security
+postures:
+  - recovery of personal property is claimed
+  - the holder does not dispute claimant title
+  - the holder claims a right to retain property as debt security
+  - other people assert possession claims
+entry_cues:
+  - undisputed title and disputed right to retain
+  - pay debt plus directed interest and costs into court
+  - otherwise give security
+  - affidavit names every known possession claimant
+  - every such person served with motion notice
+  - property delivered after compliance while security awaits outcome
+governing_tests:
+  - Does the holder concede the recovery claimant's title?
+  - Is retention claimed only as security for a debt?
+  - What debt, interest, costs, payment, or other security does the court direct?
+  - Does the affidavit identify every known possession claimant and was each served?
+  - Has the claimant complied so the property must be delivered while security awaits outcome?
+factual_forks:
+  - The route requires conceded title but an asserted debt-security right.
+  - Replacement security may include debt plus directed interest and costs.
+  - Known possession claimants require affidavit disclosure and notice.
+  - Compliance exchanges property for money or security pending the proceeding.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.remedies-and-discretionary-relief
+  - relation: affects
+    target_kind: issue
+    target_id: issue.payment-into-court-documents-direction-and-receipt
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-45.03
+completeness_items:
+  - >-
+    Recovery claim, title non-dispute, debt-security retention, debt, interest,
+    costs, payment, other security, and court-direction branches in subrule 45.03 (1).
+  - >-
+    Supporting affidavit, knowledge, every possession claimant, name disclosure,
+    every-person notice, and service requirements in subrule 45.03 (2).
+  - >-
+    Compliance, property delivery, money or security, and proceeding-outcome
+    wait requirements in subrule 45.03 (3).
+limits:
+  - >-
+    This room does not determine title, debt, retention rights, interest, costs,
+    security sufficiency, claimant identity, notice validity, or compliance.
+  - >-
+    It does not recover or deliver property, calculate or pay a debt, provide
+    security, prepare evidence, serve notice, decide rights, or make an order.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK437

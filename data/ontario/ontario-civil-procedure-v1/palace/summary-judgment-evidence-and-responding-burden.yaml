@@ -1,0 +1,53 @@
+issue_id: issue.summary-judgment-evidence-and-responding-burden
+name: Summary-judgment evidence and responding burden
+scope: >-
+  Information-and-belief affidavits, the personal-knowledge adverse-inference
+  risk, and the responding party's evidence burden under Rule 20.02.
+aliases:
+  - summary judgment affidavit information belief
+  - personal knowledge contested facts adverse inference
+  - responding party cannot rely pleading denial
+  - specific facts genuine issue requiring trial evidence
+stages:
+  - assembling and responding to summary-judgment evidence
+postures:
+  - an affidavit relies on information and belief
+  - a person has personal knowledge of contested facts
+  - the responding party relies on pleading allegations or denials
+entry_cues:
+  - information-and-belief affidavit
+  - missing personal-knowledge evidence
+  - adverse inference
+  - specific facts showing a genuine trial issue
+governing_tests:
+  - Does the affidavit satisfy the information-and-belief route in Rule 39.01 (4)?
+  - Was evidence available from a person with personal knowledge of contested facts?
+  - Has the responding party put specific triable facts into evidence?
+factual_forks:
+  - Information and belief is permitted but may carry an adverse-inference risk.
+  - Pleading allegations or denials alone do not answer supporting evidence.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.summary-judgment-movants-timing-and-scope
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.summary-judgment-factums-and-service-times
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-20.02
+completeness_items:
+  - Information-and-belief permission and personal-knowledge inference risk.
+  - Pleading-only prohibition and the specific-facts evidence burden.
+limits:
+  - >-
+    This room does not determine admissibility, source reliability, personal
+    knowledge, contested facts, inference strength, or whether trial is needed.
+  - >-
+    It does not prepare evidence, cross-examine a deponent, draw an inference,
+    decide a motion, or make an order.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK173

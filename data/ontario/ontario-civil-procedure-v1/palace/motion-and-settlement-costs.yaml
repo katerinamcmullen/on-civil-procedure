@@ -1,0 +1,72 @@
+issue_id: issue.motion-and-settlement-costs
+name: Motion and settlement costs
+scope: >-
+  Fixing and paying contested-motion costs, consequences of non-payment,
+  without-notice motion costs, and assessment after settlement under Rules
+  57.03 and 57.04.
+aliases:
+  - Rule 57.03 costs of a motion
+  - Rule 57.04 costs on settlement
+  - non-payment of motion costs
+stages:
+  - contested or without-notice motion
+  - after a motion costs order
+  - settlement with unresolved amount of costs
+postures:
+  - a contested motion has been heard
+  - ordered motion costs were not paid
+  - a motion proceeded without notice
+  - settlement establishes costs entitlement but not the amount
+entry_cues:
+  - subrule 57.03 (1) fixing or exceptional assessment and payment
+  - subrule 57.03 (2) non-payment consequences
+  - subrule 57.03 (3) without-notice motion costs
+  - Rule 57.04 settlement minutes and assessment
+governing_tests:
+  - Was the motion contested and would a different costs order be more just?
+  - Is the case exceptional such that motion costs should be assessed rather than fixed?
+  - Were motion costs paid within the applicable thirty-day period?
+  - Did the motion proceed without notice and did the court order otherwise on costs?
+  - Does the settlement establish payment or recovery of costs without fixing the amount?
+factual_forks:
+  - A contested motion ordinarily produces fixed costs payable within thirty days; exceptional assessment is an alternative.
+  - Non-payment permits a range of discretionary procedural orders.
+  - A without-notice motion ordinarily carries no costs unless the court orders otherwise.
+  - Settlement assessment requires filed minutes showing the costs basis.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.judgment-orders-and-costs
+  - relation: affects
+    target_kind: issue
+    target_id: issue.motions-and-applications
+  - relation: affects
+    target_kind: issue
+    target_id: issue.settlement-and-offers
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.costs-assessment-initiation
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-57.03
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-57.04
+completeness_items:
+  - Ordinary fixing, exceptional assessment, and both thirty-day payment routes for contested motions.
+  - Dismissal, stay, defence-striking, and other just orders available on non-payment.
+  - The no-costs default and court-order exception for a motion without notice.
+  - Assessment route when settlement resolves entitlement but not the costs amount.
+limits:
+  - >-
+    This room does not decide what costs order is more just, whether a case is
+    exceptional, the amount of motion costs, or whether non-payment occurred.
+  - >-
+    It does not calculate either thirty-day period, dismiss or stay a
+    proceeding, strike a defence, interpret settlement minutes, or conduct an
+    assessment under Rule 58.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK553

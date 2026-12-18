@@ -1,0 +1,52 @@
+issue_id: issue.toronto-estates-factums-and-aide-memoires
+name: Toronto Estates factums and aide-memoires
+scope: >-
+  Application, reply, and motion factum treatment and the status and page limit
+  of an aide-memoire or short statement on the Estates List.
+stages:
+  - preparing written argument for an Estates List application or motion
+postures:
+  - an application factum or permitted reply is being prepared
+  - a motion record would benefit from written argument
+  - a short aide-memoire may assist instead
+factual_forks:
+  - An application factum has a 25-page limit without leave.
+  - A permitted reply is five pages and confined to new matters.
+  - A motion factum is helpful but not mandatory under the Rules.
+  - An aide-memoire is not evidence and has a five-page limit.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: affects
+    target_kind: issue
+    target_id: issue.factum-argument-citations-and-electronic-format
+  - relation: affects
+    target_kind: issue
+    target_id: issue.application-record-contents-and-exceptions
+  - relation: affects
+    target_kind: issue
+    target_id: issue.provincial-motion-factum-requirement-and-page-cap
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-estates-65-to-66-factums-and-aide-memoires
+completeness_items:
+  - Application factum requirement, page limit, and leave route.
+  - Reply permission, page limit, and new-matter restriction.
+  - Motion-factum status and usefulness postures.
+  - Aide-memoire subject, page limit, and non-evidence status.
+limits:
+  - >-
+    This room does not determine leave, reply permission, newness, usefulness,
+    argument adequacy, page compliance, or evidentiary treatment.
+  - >-
+    It does not research, draft, serve, file, read, or decide written argument.
+coverage: reviewed
+as_of_date: 2025-10-14
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-toronto-region/#C_Factums_Short_Statements_of_Issues_AideMemoires

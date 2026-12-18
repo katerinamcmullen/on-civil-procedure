@@ -1,0 +1,96 @@
+issue_id: issue.provincial-civil-practice-direction-filing-boundary
+name: Provincial civil practice direction filing boundary
+scope: >-
+  Province-wide application, regional overlay, Case Center upload distinction,
+  registrar-controlled filing or issuance dates, and prior-order completeness
+  under the Consolidated Civil Provincial Practice Direction.
+aliases:
+  - Consolidated Civil Provincial Practice Direction filing
+  - provincial filing practice direction regional overlay
+  - Case Center upload already filed document
+  - registrar accepted filed issued date
+  - filed request prior relevant orders endorsements
+stages:
+  - choosing the applicable provincial or regional filing direction
+  - distinguishing filing from Case Center upload
+  - identifying a filing or issuance date after acceptance
+  - checking prior-order completeness before filing
+postures:
+  - a Superior Court civil proceeding is outside Divisional and Small Claims Court
+  - a Toronto filing or Case Center question requires the regional direction
+  - a document has been uploaded to Case Center
+  - the registrar has accepted a document for filing or issuance
+  - a request relies on a prior order or endorsement
+entry_cues:
+  - provincial civil practice direction
+  - regional practice direction overlay
+  - uploaded to Case Center but not filed
+  - date on accepted document software or confirmation
+  - prior relevant orders travel with filed request
+governing_tests:
+  - Does the provincial civil practice direction apply to the proceeding?
+  - Does the Toronto regional filing and Case Center route apply instead?
+  - Is Case Center upload being mistaken for filing?
+  - Has the registrar accepted the document, and which indicated date controls?
+  - Does the filed request include its relevant prior orders and endorsements?
+factual_forks:
+  - Divisional Court and Small Claims Court proceedings fall outside this direction.
+  - Toronto uses its regional direction for filing and Case Center instructions.
+  - A court order or another practice direction may permit an unfiled upload.
+  - Acceptance precedes the filing or issuance date described by paragraph 3.
+  - Relevant prior orders and endorsements accompany the filed request.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.forms-and-filing
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.provincial-electronic-document-naming
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.provincial-email-and-in-person-filing
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.provincial-filing-prior-order-completeness
+  - relation: affects
+    target_kind: issue
+    target_id: issue.civil-submissions-online-portal
+  - relation: affects
+    target_kind: issue
+    target_id: issue.ontario-courts-public-portal
+  - relation: affects
+    target_kind: issue
+    target_id: issue.case-center-scope-uploads-and-deadlines
+  - relation: affects
+    target_kind: issue
+    target_id: issue.case-center-format-compendium-and-file-distinction
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-civil-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-civil-pd-2
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-civil-pd-3
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-civil-pd-4
+completeness_items:
+  - Province-wide civil scope and the Divisional and Small Claims exclusions.
+  - Regional overlay and the Toronto filing and Case Center route.
+  - Case Center upload and prior-filing boundary in paragraph 2.
+  - Registrar acceptance and filing or issuance date in paragraph 3.
+  - Prior relevant orders and endorsements in paragraph 4.
+limits:
+  - >-
+    This room does not determine the correct region, filing channel, portal
+    support, registrar acceptance, or whether an upload exception applies.
+  - >-
+    It does not submit, accept, file, issue, confirm, or upload a document.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/filing-procedures/provincial/consolidated-civil-provincial-practice-direction/

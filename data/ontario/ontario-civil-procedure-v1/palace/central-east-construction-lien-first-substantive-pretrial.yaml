@@ -1,0 +1,65 @@
+issue_id: issue.central-east-construction-lien-first-substantive-pretrial
+name: Central East construction-lien first substantive pre-trial
+scope: >-
+  Required attendees and the discovery, examinations, motions, land records,
+  service, related actions, lien chart, memorandum, experts, order, witnesses,
+  and time-estimate readiness work for the first substantive pre-trial.
+stages:
+  - preparing for the first substantive construction-lien pre-trial
+postures:
+  - the action has reached its first substantive pre-trial
+  - multiple lien claimants or related lien actions exist
+  - expert evidence or examination-related motions are contemplated
+factual_forks:
+  - Trial counsel and clients attend and resolution is actively canvassed.
+  - Discovery and examination planning must be advanced before the conference.
+  - Multiple claimants and related actions expand the required land and lien record.
+  - Expert, witness, order, and trial-duration readiness must be addressed.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.central-east-construction-lien-timetable-pretrial
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.central-east-construction-lien-subsequent-pretrials
+  - relation: affects
+    target_kind: issue
+    target_id: issue.affidavit-of-documents-and-continuing-disclosure
+  - relation: affects
+    target_kind: issue
+    target_id: issue.oral-examination-reexamination-and-objections
+  - relation: affects
+    target_kind: issue
+    target_id: issue.expert-reports-and-testimony
+  - relation: affects
+    target_kind: issue
+    target_id: issue.central-east-pretrial-memoranda-and-confirmation
+  - relation: affects
+    target_kind: issue
+    target_id: issue.computation-and-extension-of-time
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-east-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-east-pd-171-to-172
+completeness_items:
+  - Trial counsel and client attendance and resolution purpose.
+  - Documentary production, examination, undertaking, refusal, motion, and Scott-schedule steps.
+  - Current title search, multiple-claimant list, Notice of Trial, and service proof.
+  - Related-action confirmation and registered and unregistered lien chart.
+  - Supported pre-trial memorandum, proof of service, and seven-day deadline.
+  - Expert reports, concurrent-evidence question, order, witness lists, and time estimate.
+limits:
+  - >-
+    This room does not assess discovery, title, service, lien, expert,
+    witness, memorandum, order, attendance, settlement, or trial readiness.
+  - >-
+    It does not prepare, exchange, serve or file material, contact court staff,
+    take out an order, select witnesses, estimate a trial, or conduct a pre-trial.
+coverage: reviewed
+as_of_date: 2026-07-07
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-for-the-central-east-region/#c_First_Substantive_Pre-trial_Conference

@@ -1,0 +1,73 @@
+issue_id: issue.discovery-evidence-at-trial
+name: Discovery evidence at trial
+scope: >-
+  Uses of examination-for-discovery evidence at trial under Rule 31.11,
+  including substantive read-ins against an adverse party, impeachment,
+  qualifying evidence, rebuttal, and the stated leave and later-action routes.
+aliases:
+  - Rule 31.11 use of discovery at trial
+  - discovery read-in against adverse party
+  - discovery transcript impeachment
+  - unavailable discovery deponent at trial
+stages:
+  - trial preparation
+  - trial
+postures:
+  - a party proposes to read discovery evidence into its own case
+  - a deponent testifies inconsistently with discovery evidence
+  - only part of the discovery evidence has been introduced
+  - the discovery deponent is a party under disability or is unavailable
+  - discovery evidence came from an earlier action
+entry_cues:
+  - substantive use of an adverse party's discovery evidence
+  - impeachment with a prior discovery answer
+  - qualifying or explanatory parts of a discovery examination
+  - rebutting evidence read into a party's own case
+  - leave to use evidence from a party under disability or unavailable deponent
+  - use in a later action involving the same subject matter
+governing_tests:
+  - Is the proposed use a substantive read-in or impeachment?
+  - >-
+    For a substantive read-in, was the evidence given by an adverse party or a
+    person examined for that party?
+  - Does another part of the examination qualify or explain the part introduced?
+  - Does subrule 31.11 (5), (6), or (8) provide the relevant special route?
+factual_forks:
+  - Substantive read-in and impeachment have different permitted scopes.
+  - A partial read-in may lead to introduction of qualifying or explanatory parts.
+  - A party may rebut discovery evidence that it reads into its own case.
+  - A party under disability and an unavailable deponent engage distinct leave rules.
+  - A discontinued or dismissed former action may engage the subsequent-action rule.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.discovery-and-documentary-production
+  - relation: affects
+    target_kind: issue
+    target_id: issue.deemed-undertaking-discovery-use
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-31.11
+completeness_items:
+  - >-
+    The adverse-party substantive read-in and deponent-impeachment routes in
+    subrules 31.11 (1) and (2).
+  - Qualifying evidence and rebuttal under subrules 31.11 (3) and (4).
+  - >-
+    The party-under-disability and unavailable-deponent leave routes and
+    factors in subrules 31.11 (5) to (7).
+  - Use in a subsequent action under subrule 31.11 (8).
+limits:
+  - >-
+    This room does not decide admissibility, whether parties are adverse,
+    whether an answer is inconsistent, whether another passage qualifies or
+    explains it, or whether a deponent is unavailable for a sufficient reason.
+  - >-
+    It does not predict a trial judge's order or leave decision, select
+    transcript passages, or cover authentication, objections, trial procedure,
+    Rule 31.10 non-party discovery, other evidence rules, or forms.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK320

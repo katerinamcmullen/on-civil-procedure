@@ -1,0 +1,59 @@
+issue_id: issue.simplified-procedure-discovery-limits
+name: Simplified-procedure discovery limits
+scope: >-
+  The examination methods prohibited in a Rule 76 simplified-procedure action
+  and the three-hour total for each party's oral examinations for discovery
+  under Rule 76.04.
+aliases:
+  - Rule 76.04 discovery limits
+  - simplified procedure three-hour discovery cap
+  - written discovery in simplified procedure
+  - affidavit cross-examination in simplified procedure
+stages:
+  - discovery
+  - motions in a simplified-procedure action
+postures:
+  - a party proposes written questions for discovery in a Rule 76 action
+  - a party proposes cross-examining an affidavit deponent
+  - a party proposes examining a witness on a motion
+  - a party is planning or conducting oral discovery under Rule 76
+entry_cues:
+  - whether Rule 35 written discovery is permitted
+  - whether Rule 39.02 or 39.03 examination is permitted
+  - whether the ordinary seven-hour discovery total applies
+  - whether Rule 76 states a consent or leave enlargement route
+governing_tests:
+  - Is the action proceeding under Rule 76?
+  - Is the proposed step one of the three methods prohibited by subrule 76.04 (1)?
+  - Would a party's oral examinations exceed three hours in total?
+factual_forks:
+  - The prohibitions apply only while the action proceeds under Rule 76.
+  - The three-hour total applies per examining party across all persons examined.
+  - Rule 76.04 states no consent or leave enlargement equivalent to Rule 31.05.1.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.discovery-and-documentary-production
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.simplified-procedure-settlement-and-disclosure-meeting
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-76.04
+completeness_items:
+  - The three categorical prohibitions in subrule 76.04 (1).
+  - The per-party three-hour total and absence of an express enlargement route in subrule 76.04 (2).
+limits:
+  - >-
+    This room does not decide whether an action is properly proceeding under
+    Rule 76, has left simplified procedure, or whether time counts toward an
+    oral examination total.
+  - >-
+    It does not track elapsed time, infer an enlargement power not expressed in
+    Rule 76.04, or cover other simplified-procedure requirements, motions,
+    discovery mechanics, sanctions, or forms.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK737

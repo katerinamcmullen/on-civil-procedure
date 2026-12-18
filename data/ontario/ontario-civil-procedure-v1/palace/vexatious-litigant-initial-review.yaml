@@ -1,0 +1,48 @@
+issue_id: issue.vexatious-litigant-initial-review
+name: Vexatious litigant initial review
+scope: >-
+  Post-submission judicial review, hearing-or-dismissal order, case directions,
+  issuance, distribution, and non-reviewability under Rule 2.2.06.
+aliases:
+  - initial review vexatious litigant notice submissions
+  - direct hearing or dismiss with reasons
+  - records evidence proceeding search draft order stay timetable
+stages:
+  - initial judicial review after Rule 2.2 submissions close
+postures:
+  - response and reply periods have expired
+  - the judge decides whether to direct a hearing or dismiss the matter
+entry_cues:
+  - motion or application record direction
+  - supplementary argument further evidence
+  - confirm or search ongoing proceedings
+  - possible stay and timetable
+  - issued signed order promptly provided
+governing_tests:
+  - Have the response and reply periods passed?
+  - Does initial review direct a hearing or dismiss with reasons?
+  - Which listed preparatory directions, stay, or timetable are required?
+  - Was the signed order issued and promptly distributed as specified?
+factual_forks:
+  - A hearing direction for an ongoing-proceeding notice may include a stay pending determination.
+  - The hearing-or-dismissal order cannot be set aside or varied.
+edges:
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.vexatious-litigant-hearing-and-disposition
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-2.2.06
+completeness_items:
+  - Timing and two outcomes under subrule 2.2.06 (1).
+  - Every listed direction and stay or timetable power under subrule 2.2.06 (2).
+  - Issuance, distribution, and non-reviewability under subrules 2.2.06 (3) to (5).
+limits:
+  - >-
+    This room does not determine an outcome, assess evidence, conduct a search,
+    impose a stay or timetable, issue an order, or interpret other Rules.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK24

@@ -1,0 +1,68 @@
+issue_id: issue.jury-findings-retrial-and-verdict-recording
+name: Jury findings, retrial, and verdict recording
+scope: >-
+  Rules 52.08 and 52.09 on unusable or partially usable jury findings, retrial
+  and dismissal branches, partial judgment, and recording the jury verdict.
+aliases:
+  - Rules 52.08 and 52.09 jury disagreement verdict
+  - jury no finding conflicting incomplete answers no judgment
+  - another jury retrial same or later sitting
+  - partial judgment sufficient answers remaining claims
+  - jury verdict endorsed trial record separate document
+stages:
+  - jury deliberation and findings
+  - judgment after jury trial
+  - recording the verdict
+postures:
+  - the jury disagrees
+  - findings do not support judgment
+  - answers are incomplete or conflicting
+  - answers support only some claims
+  - the jury verdict must be recorded
+entry_cues:
+  - disagreement or no usable finding
+  - some but not all answers or conflicting answers
+  - no evidence for plaintiff judgment or other non-entitlement
+  - sufficient answers for partial judgment
+  - endorsement on trial record or separate document
+governing_tests:
+  - Did the jury disagree or make no finding on which judgment can be granted?
+  - Are answers incomplete or conflicting so that judgment cannot be granted?
+  - Is there evidence on which plaintiff judgment could be based?
+  - Do sufficient answers support judgment on some claims but not all?
+  - Should unresolved claims be retried with another jury at this or a later sitting?
+  - Was the verdict endorsed on the trial record or a permitted separate document?
+factual_forks:
+  - Unusable findings permit another-jury retrial at the same or a later sitting.
+  - No supporting evidence or other plaintiff non-entitlement requires dismissal.
+  - Sufficient answers may support judgment on some claims while others follow the retrial rule.
+  - Jury verdict recording follows the separate-endorsement rule with necessary modifications.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.trial-and-evidence
+  - relation: affects
+    target_kind: issue
+    target_id: issue.order-effect-and-endorsement
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-52.08
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-52.09
+completeness_items:
+  - Every disagreement, absent, incomplete, conflicting, and unusable-finding branch.
+  - Retrial timing, another jury, mandatory dismissal, and partial-judgment treatment.
+  - Trial-record, separate-document, and necessary-modification verdict recording.
+limits:
+  - >-
+    This room does not decide whether findings support judgment, answers
+    conflict, evidence supports the plaintiff, or a party is entitled to judgment.
+  - >-
+    It does not discharge or instruct a jury, order retrial, grant or dismiss
+    claims, prepare an endorsement, enter judgment, or decide appeal consequences.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK505

@@ -1,0 +1,67 @@
+issue_id: issue.minor-estate-disposition-application-and-affidavit
+name: Minor estate disposition application and affidavit
+scope: >-
+  Commencement, Children’s Lawyer notice, and supporting-affidavit contents for
+  disposition, support allowance, or guardian relief concerning a minor's
+  property under Rules 67.01 and 67.02.
+aliases:
+  - Rule 67 minor property application
+  - approve sale mortgage lease of minor property
+  - minor estate supporting affidavit
+stages:
+  - commencing the application
+  - giving notice
+  - preparing supporting evidence
+postures:
+  - approval is sought for a sale, mortgage, lease, or other disposition
+  - the applicant must describe the minor's property and the proposed disposition
+  - an allowance for the minor's support is sought
+  - appointment of a guardian is sought
+entry_cues:
+  - notice of application to the Children’s Lawyer
+  - nature amount value and annual income of property
+  - necessity for proposed disposition or support allowance
+  - reasons and facts supporting proposed guardian
+governing_tests:
+  - Is approval sought for a listed disposition of a minor's property?
+  - Has notice to the Children’s Lawyer been addressed?
+  - Does the affidavit state all four categories required for the proposed disposition?
+  - If support is sought, does it state amount, need, and any necessity to resort to property?
+  - If a guardian is sought, does it justify both the appointment and the proposed person?
+factual_forks:
+  - The core disposition application always requires property, value, income, and necessity evidence.
+  - Support-allowance relief adds amount and need evidence and, where applicable, necessity to use the property.
+  - Guardian relief adds reasons for appointment and justification of the proposed guardian.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.motions-and-applications
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.minor-estate-consent-examination-and-inquiry
+  - relation: affects
+    target_kind: issue
+    target_id: issue.proof-burdens-and-evidentiary-support
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-67.01
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-67.02
+completeness_items:
+  - Notice-of-application route and Children’s Lawyer notice under Rule 67.01.
+  - The four disposition-affidavit subjects under subrule 67.02 (1).
+  - Support-allowance affidavit additions under subrule 67.02 (2).
+  - Guardian-appointment affidavit additions under subrule 67.02 (3).
+limits:
+  - >-
+    This room does not value property, calculate income or support, determine
+    necessity, choose a guardian, or assess a proposed disposition's merits.
+  - >-
+    It does not commence or serve an application, draft an affidavit, approve
+    a disposition, award support, or appoint a guardian.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK647

@@ -1,0 +1,58 @@
+issue_id: issue.jury-notice-delivery-and-trial-scope
+name: Jury-notice delivery and trial scope
+scope: >-
+  Rule 47.01's jury-notice route for issues of fact, damages, or both, including
+  delivery before the close of pleadings.
+aliases:
+  - Rule 47.01 jury notice
+  - require facts tried by jury
+  - require damages assessed by jury
+  - deliver jury notice before pleadings close
+stages:
+  - choosing jury procedure before close of pleadings
+postures:
+  - a party wants factual issues tried by a jury
+  - a party wants damages assessed by a jury
+  - the close-of-pleadings deadline is approaching
+entry_cues:
+  - jury for issues of fact
+  - jury assessment of damages
+  - delivery before close of pleadings
+governing_tests:
+  - Does the requested jury role concern issues of fact, damages, or both?
+  - Was the jury notice delivered before the close of pleadings?
+  - Does an external non-jury requirement need separate confirmation?
+factual_forks:
+  - The notice may cover factual issues, damages, or both.
+  - Delivery must occur before pleadings close.
+  - External law may restrict jury availability independently of this room.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.trial-and-evidence
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.jury-notice-striking-and-trial-judge-discretion
+  - relation: affects
+    target_kind: issue
+    target_id: issue.pleading-delivery-periods-and-close
+  - relation: affects
+    target_kind: issue
+    target_id: issue.simplified-procedure-jury-restriction-and-exception
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-47.01
+completeness_items:
+  - The jury roles and before-close delivery requirement stated in Rule 47.01.
+limits:
+  - >-
+    This room does not determine whether external law requires a non-jury trial,
+    whether pleadings have closed, or whether a notice was validly delivered.
+  - >-
+    It does not select trial mode, prepare or deliver a notice, calculate a
+    deadline, assess damages, or decide any factual issue.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK442

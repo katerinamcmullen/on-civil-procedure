@@ -1,0 +1,59 @@
+issue_id: issue.return-and-suspension-of-estate-certificate
+name: Return and suspension of estate certificate
+scope: >-
+  Return order grounds, without-notice route, deposit and suspension effect,
+  directions, and release under Rule 75.05.
+aliases:
+  - return estate appointment certificate to court
+  - suspend estate trustee appointment certificate
+  - release returned probate certificate
+stages:
+  - preserving the estate pending a validity or entitlement dispute
+  - obtaining directions or releasing the certificate
+postures:
+  - testamentary validity or entitlement is disputed
+  - a certificate-revocation application is pending
+  - the returned certificate awaits directions or release
+entry_cues:
+  - without-notice return motion
+  - deposit original certificate forthwith
+  - appointment has no further effect
+  - 30-day directions motion
+governing_tests:
+  - Is testamentary validity, trustee entitlement, or a Rule 75.04 revocation application before the court?
+  - Has the court required notice for a motion otherwise available without notice?
+  - Was the return order served, requiring immediate deposit of the original certificate?
+  - Have the disputed matters been determined or has release been ordered?
+  - Did the party obtaining a validity-or-entitlement return order move for directions within 30 days?
+  - If no directions motion was made, should the certificate be released on the trustee’s without-notice motion?
+factual_forks:
+  - Service of a return order suspends the appointment until determination or ordered release.
+  - A party obtaining the specified return order has 30 days to seek directions, while the trustee may seek directions at any time.
+  - Absence of a directions motion opens the without-notice release route.
+edges:
+  - relation: affects
+    target_kind: issue
+    target_id: issue.revocation-of-estate-appointment-certificate
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.contentious-estate-directions
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-75.05
+completeness_items:
+  - Return grounds and ordinary without-notice motion under subrules 75.05 (1) and (2).
+  - Deposit and suspension effect under subrule 75.05 (3).
+  - Party and trustee directions routes and release under subrules 75.05 (4) to (6).
+limits:
+  - >-
+    This room does not decide testamentary validity, certificate entitlement,
+    revocation, notice, or release, and does not calculate a date from
+    incomplete facts.
+  - >-
+    It does not bring a motion, serve an order, deposit, suspend, or release a
+    certificate.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK702

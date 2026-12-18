@@ -1,0 +1,116 @@
+rule_group_id: rule-group.rules-73
+authority_id: authority.rules-of-civil-procedure
+number: '73'
+title: RECIPROCAL ENFORCEMENT OF UNITED KINGDOM JUDGMENTS
+order: 82
+status: in_force
+official_locator: https://www.ontario.ca/laws/regulation/900194#BK665
+provisions:
+- number: '73.01'
+  title: Definitions
+  order: 588
+  status: in_force
+  text: |-
+    73.01 In rules 73.01 to 73.03,
+    “Act” means the Reciprocal Enforcement of Judgments (U.K.) Act; (“Loi”)
+    “Convention” means the convention appearing as a schedule to the Act; (“Convention”)
+    “judgment” means a judgment to which the Convention applies. (“jugement”) R.R.O. 1990, Reg. 194, r. 73.01.
+  text_sha256: 830dafee0bfdd8acbd21000a9acf2c5e55dabf303ec2b8cf711b535e270bdf59
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK666
+  root_source_lines:
+  - 1
+  passages:
+  - key: definition-act
+    kind: definition
+    label: Act
+    pinpoint: rule 73.01, definition “Act”
+    text: “Act” means the Reciprocal Enforcement of Judgments (U.K.) Act; (“Loi”)
+    text_sha256: 5b3a6521741809b0651d4524bc1a7f3b15f92965e86eeda4c17fbc1e36d62661
+    source_lines:
+    - 2
+  - key: definition-convention
+    kind: definition
+    label: Convention
+    pinpoint: rule 73.01, definition “Convention”
+    text: “Convention” means the convention appearing as a schedule to the Act; (“Convention”)
+    text_sha256: 2ddc8f88b90739c0292e6264f0287b72e29c511ba0023f91786630979c7bea31
+    source_lines:
+    - 3
+  - key: definition-judgment
+    kind: definition
+    label: judgment
+    pinpoint: rule 73.01, definition “judgment”
+    text: “judgment” means a judgment to which the Convention applies. (“jugement”) R.R.O. 1990, Reg.
+      194, r. 73.01.
+    text_sha256: 2dd8e04b7e49cde91f7fa60dce5054090c8a69af8ac197ae103a2f321c9579ea
+    source_lines:
+    - 4
+- number: '73.02'
+  title: Application for Registration of Judgment
+  order: 589
+  status: in_force
+  text: |-
+    Notice of Application
+    73.02 (1) Notice of an application under the Act for registration of a judgment granted by a court in the United Kingdom shall be in Form 73A. R.R.O. 1990, Reg. 194, r. 73.02 (1).
+    Supporting Material
+    (2) The application shall be supported by an affidavit that confirms the statements contained in the notice of application and sets out any additional facts necessary to establish that the applicant is entitled to register and enforce the judgment. R.R.O. 1990, Reg. 194, r. 73.02 (2).
+    (3) The judgment and the original proof of service of the originating process of the United Kingdom court, or certified copies of them, shall accompany the affidavit as exhibits. R.R.O. 1990, Reg. 194, r. 73.02 (3).
+    (4) The affidavit may contain statements of the deponent’s information and belief, if the source of the information and the fact of the belief are specified in the affidavit. R.R.O. 1990, Reg. 194, r. 73.02 (4).
+  text_sha256: 615b5999e43148fd8396c5555e7abf2e91d217a2d4d3403adba68ef2fee8f454
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK667
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 73.02 (1)
+    heading: Notice of Application
+    heading_source_line: 1
+    text: 73.02 (1) Notice of an application under the Act for registration of a judgment granted by a
+      court in the United Kingdom shall be in Form 73A. R.R.O. 1990, Reg. 194, r. 73.02 (1).
+    text_sha256: a0d4a0c4314897cd0c4181681b17cdf62ee802415a5460eee343f656dcea3380
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 73.02 (2)
+    heading: Supporting Material
+    heading_source_line: 3
+    text: (2) The application shall be supported by an affidavit that confirms the statements contained
+      in the notice of application and sets out any additional facts necessary to establish that the applicant
+      is entitled to register and enforce the judgment. R.R.O. 1990, Reg. 194, r. 73.02 (2).
+    text_sha256: 9e3f5c02245179346c4d8f8ac6d49f4635ed37f04a92bf29ecaf4e87103cdf9e
+    source_lines:
+    - 4
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 73.02 (3)
+    text: (3) The judgment and the original proof of service of the originating process of the United
+      Kingdom court, or certified copies of them, shall accompany the affidavit as exhibits. R.R.O. 1990,
+      Reg. 194, r. 73.02 (3).
+    text_sha256: 54b35dfdbeb08c8bdf771489417f801db0f1cf8277503470ce3e785da06f9ea0
+    source_lines:
+    - 5
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 73.02 (4)
+    text: (4) The affidavit may contain statements of the deponent’s information and belief, if the source
+      of the information and the fact of the belief are specified in the affidavit. R.R.O. 1990, Reg.
+      194, r. 73.02 (4).
+    text_sha256: e0b3aa83ba1e0793082e98861f743beada4c650482b3607b3b9f2d8e122587cc
+    source_lines:
+    - 6
+- number: '73.03'
+  title: Enforcement of Judgment
+  order: 590
+  status: in_force
+  text: 73.03 A judgment registered under the Act may be enforced as if it had been granted by the court.
+    R.R.O. 1990, Reg. 194, r. 73.03.
+  text_sha256: c7e33cdb6a11a88588691c4d30d661b1652eadb5693e2bd12ad882c882fd6a36
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK668
+as_of_date: 2026-09-01
+verified_on: 2026-09-03
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK665

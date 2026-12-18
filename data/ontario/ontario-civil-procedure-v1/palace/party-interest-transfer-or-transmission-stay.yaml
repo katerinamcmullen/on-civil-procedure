@@ -1,0 +1,55 @@
+issue_id: issue.party-interest-transfer-or-transmission-stay
+name: Party interest transfer or transmission stay
+scope: >-
+  Stay affecting a party whose interest or liability transfers or transmits by
+  assignment, bankruptcy, death, or another means until an order to continue
+  is obtained under Rule 11.01.
+aliases:
+  - party interest assigned proceeding stayed
+  - liability transferred bankruptcy death stay
+  - transmission during proceeding order to continue
+  - substitute successor before further steps
+stages:
+  - responding to a transfer or transmission during a proceeding
+postures:
+  - a party's interest or liability has moved to another person
+  - the transfer occurred by assignment, bankruptcy, death, or another means
+  - no order to continue by or against the successor has been obtained
+entry_cues:
+  - proceeding stayed with respect to original party
+  - transfer or transmission at any stage
+  - obtain order to continue by or against other person
+governing_tests:
+  - Did a party's interest or liability transfer or transmit to another person?
+  - By what means and at what stage did the change occur?
+  - Which party is affected by the stay?
+  - Has an order to continue by or against the successor been obtained?
+factual_forks:
+  - The change may arise through assignment, bankruptcy, death, or another means.
+  - The stay is with respect to the party whose interest or liability moved.
+  - It lasts until the required continuation order is obtained.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.parties-and-joinder
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.order-to-continue-after-interest-transfer-or-transmission
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-11.01
+completeness_items:
+  - Every stated transfer or transmission means and the at-any-stage trigger.
+  - Scope and duration of the stay under Rule 11.01.
+limits:
+  - >-
+    This room does not determine whether an interest or liability transferred,
+    identify a successor, assess legal effect, or decide the stay's precise scope.
+  - >-
+    It does not assign or transmit an interest, stay or continue a proceeding,
+    substitute a party, or obtain an order.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK96

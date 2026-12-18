@@ -1,0 +1,71 @@
+issue_id: issue.costs-assessment-allowances-and-factors
+name: Costs assessment allowances and factors
+scope: >-
+  Assessable fees and disbursements, proof, directions, set-off, assessment
+  costs, applicable factors, and the effect of court directions under Rules
+  58.05 and 58.06.
+aliases:
+  - Rule 58.05 assessment under Tariffs
+  - Rule 58.06 assessment factors
+  - costs assessment allowances and set-off
+stages:
+  - conducting the assessment
+  - allowing fees and disbursements
+  - applying court directions
+postures:
+  - fees or disbursements are claimed on assessment
+  - proof of a non-court disbursement is required
+  - books, documents, conduct directions, or set-off are in issue
+  - the officer must weigh assessment factors or follow a court direction
+entry_cues:
+  - Rule 58.05 allowed and excluded amounts
+  - Rule 58.05 disbursement proof, production, set-off, and assessment costs
+  - subrule 58.06 (1) eight assessment factors
+  - subrule 58.06 (2) binding and non-binding court-direction outcomes
+governing_tests:
+  - Is the claimed amount allowed by Rule 58.05, the Tariffs, or a court order?
+  - Has a non-court disbursement been proved by affidavit or the appearing lawyer?
+  - Are reciprocal costs suitable for set-off?
+  - Which amount, complexity, importance, duration, conduct, step, admission, or other factors apply?
+  - Did the court make, refuse, or leave an assessment direction to the officer?
+factual_forks:
+  - Court fees and other disbursements have different proof requirements.
+  - Other fees, disbursements, and charges require a court order.
+  - A made or refused court direction binds the officer; a matter expressly left to officer discretion does not.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.judgment-orders-and-costs
+  - relation: affects
+    target_kind: issue
+    target_id: issue.costs-discretion-and-factors
+  - relation: affects
+    target_kind: issue
+    target_id: issue.costs-materials-and-assessment-directions
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.assessment-certificate-objections-and-appeal
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-58.05
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-58.06
+completeness_items:
+  - Defined lawyer and official fees, exclusion of other charges, and disbursement proof under subrules 58.05 (1) to (3).
+  - Production, conduct directions, set-off, and assessment costs under subrules 58.05 (4) to (6).
+  - All eight assessment factors under subrule 58.06 (1).
+  - Binding and discretionary court-direction outcomes under subrule 58.06 (2).
+limits:
+  - >-
+    This room does not interpret the Tariffs or fee regulations, value a fee or
+    disbursement, decide whether proof is sufficient, order production, or
+    determine an appropriate set-off.
+  - >-
+    It does not award assessment costs, weigh the assessment factors, or
+    interpret the scope or effect of a court direction in a particular case.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK563

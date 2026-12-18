@@ -1,0 +1,60 @@
+issue_id: issue.central-south-emergency-civil-motion-routing
+name: Central South emergency civil motion routing
+scope: >-
+  The Central South urgency threshold, Trial Coordinator request content,
+  judicial review, and JSO filing route for an emergency civil motion.
+stages:
+  - requesting emergency civil-motion access in Central South
+  - following the court's direction after judicial urgency review
+postures:
+  - standard procedures are impractical and immediate court access is requested
+  - the urgency request is being prepared for the applicable court location
+  - a judge has accepted the matter as urgent
+factual_forks:
+  - The stated general threshold concerns preservation of life, liberty, or property.
+  - The request contains a draft initiating document, not the full hearing materials.
+  - Judicial acceptance leads to further direction rather than automatic relief.
+  - Hearing materials use JSO only after the matter is found urgent.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: affects
+    target_kind: issue
+    target_id: issue.urgent-motion-before-proceeding-commencement
+  - relation: affects
+    target_kind: issue
+    target_id: issue.motion-notice-service-and-without-notice-orders
+  - relation: affects
+    target_kind: issue
+    target_id: issue.motion-county-and-hearing-date
+  - relation: affects
+    target_kind: issue
+    target_id: issue.provincial-email-and-in-person-filing
+  - relation: affects
+    target_kind: issue
+    target_id: issue.civil-submissions-online-portal
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-south-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-south-pd-124-to-127
+completeness_items:
+  - Immediate-access and general life, liberty, or property urgency threshold.
+  - All seven Trial Coordinator addresses.
+  - Relief, urgency explanation, draft document, and hearing-material exclusion.
+  - Judicial review, further direction, and post-acceptance JSO route.
+limits:
+  - >-
+    This room does not determine urgency, entitlement to relief, notice, the
+    correct initiating document, or whether Rule 37.17 applies.
+  - >-
+    It does not prepare or email a request, draft or file a document, select a
+    court location, review urgency, give directions, or decide the motion.
+coverage: reviewed
+as_of_date: 2025-12-02
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-for-the-central-south-region/#B_Emergency_Civil_Motions

@@ -1,0 +1,50 @@
+issue_id: issue.proceeding-without-vexatious-litigant-leave
+name: Proceeding without vexatious litigant leave
+scope: >-
+  Mandatory stay or dismissal, request, no-notice route, order distribution,
+  and registrar refusal for a proceeding instituted or continued without leave
+  under Rule 2.2.09.
+aliases:
+  - vexatious litigant starts proceeding without leave
+  - mandatory stay or dismissal without notice
+  - registrar refuses originating process or filing
+stages:
+  - enforcing an existing vexatious litigant order
+postures:
+  - a subject plaintiff applicant or appellant proceeded without leave
+  - another party requests a stay or dismissal
+  - the registrar considers issue or filing refusal
+entry_cues:
+  - proceeding falls within existing order
+  - no leave obtained
+  - order may be made without notice
+  - prompt copy to every party
+governing_tests:
+  - Is the plaintiff, applicant, or appellant subject to the order?
+  - Is this proceeding within that order and lacking leave?
+  - Has a party requested an order, or may the court proceed without notice?
+  - Were copies promptly provided after decision?
+  - Are all three registrar-refusal conditions established?
+factual_forks:
+  - Once the court finds all prerequisites, it must stay or dismiss the proceeding.
+  - A party request is available but notice is not required.
+  - The registrar's separate refusal power requires all three stated findings.
+edges:
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-2.2.09
+completeness_items:
+  - Mandatory court response under subrule 2.2.09 (1).
+  - Request, no-notice, and copy rules under subrules 2.2.09 (2) to (4).
+  - Every registrar-refusal condition under subrule 2.2.09 (5).
+limits:
+  - >-
+    This room does not interpret an order, determine coverage or leave status,
+    choose stay versus dismissal, or validate a registrar decision.
+  - >-
+    It does not request, stay, dismiss, issue, refuse, serve, or file anything.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK27

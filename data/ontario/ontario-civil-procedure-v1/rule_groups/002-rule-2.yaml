@@ -1,0 +1,103 @@
+rule_group_id: rule-group.rules-2
+authority_id: authority.rules-of-civil-procedure
+number: '2'
+title: NON-COMPLIANCE WITH THE RULES
+order: 2
+status: in_force
+official_locator: https://www.ontario.ca/laws/regulation/900194#BK11
+provisions:
+- number: '2.01'
+  title: Effect of Non-Compliance
+  order: 11
+  status: in_force
+  text: |-
+    2.01 (1) A failure to comply with these rules is an irregularity and does not render a proceeding or a step, document or order in a proceeding a nullity, and the court,
+    (a) may grant all necessary amendments or other relief, on such terms as are just, to secure the just determination of the real matters in dispute; or
+    (b) only where and as necessary in the interest of justice, may set aside the proceeding or a step, document or order in the proceeding in whole or in part. R.R.O. 1990, Reg. 194, r. 2.01 (1).
+    (2) The court shall not set aside an originating process on the ground that the proceeding should have been commenced by an originating process other than the one employed. R.R.O. 1990, Reg. 194, r. 2.01 (2).
+  text_sha256: 9028b7bd895405e1d762f5e9a2260a97b362aab93f5f53f72bc45df7d9dcede8
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK12
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 2.01 (1)
+    text: 2.01 (1) A failure to comply with these rules is an irregularity and does not render a proceeding
+      or a step, document or order in a proceeding a nullity, and the court,
+    text_sha256: 8fad711b575d309a412fc69833e9deb492760216313d2df50e7486079954cc72
+    source_lines:
+    - 1
+  - key: subrule-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1
+    pinpoint: rule 2.01 (1) (a)
+    text: (a) may grant all necessary amendments or other relief, on such terms as are just, to secure
+      the just determination of the real matters in dispute; or
+    text_sha256: f5748d5b8a1b2aa9c7a4a95e386948aaa144b563e920c4b27db1c689d7ba1b09
+    source_lines:
+    - 2
+  - key: subrule-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1
+    pinpoint: rule 2.01 (1) (b)
+    text: (b) only where and as necessary in the interest of justice, may set aside the proceeding or
+      a step, document or order in the proceeding in whole or in part. R.R.O. 1990, Reg. 194, r. 2.01
+      (1).
+    text_sha256: f8c3ebfd17b268f647a22cdba184f4ada28d454fe2c126f112d6e918ca694cb2
+    source_lines:
+    - 3
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 2.01 (2)
+    text: (2) The court shall not set aside an originating process on the ground that the proceeding should
+      have been commenced by an originating process other than the one employed. R.R.O. 1990, Reg. 194,
+      r. 2.01 (2).
+    text_sha256: c272fb4e81d16ab956222cde45e76f46cb3bb861d45c9342c05328e8852f38ee
+    source_lines:
+    - 4
+- number: '2.02'
+  title: Attacking Irregularity
+  order: 12
+  status: in_force
+  text: |-
+    2.02 A motion to attack a proceeding or a step, document or order in a proceeding for irregularity shall not be made, except with leave of the court,
+    (a) after the expiry of a reasonable time after the moving party knows or ought reasonably to have known of the irregularity; or
+    (b) if the moving party has taken any further step in the proceeding after obtaining knowledge of the irregularity. R.R.O. 1990, Reg. 194, r. 2.02.
+  text_sha256: f858d8b5e8a16f7a767ca00853c7c072aff1a8a30b1863625fe25d9c4c2ca2bd
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK13
+  root_source_lines:
+  - 1
+  passages:
+  - key: clause-a
+    kind: clause
+    label: (a)
+    pinpoint: rule 2.02 (a)
+    text: (a) after the expiry of a reasonable time after the moving party knows or ought reasonably to
+      have known of the irregularity; or
+    text_sha256: 051f59929535e4cf83a8bbcf9b602502310edfdd349b7edaef1791e3cb69ea30
+    source_lines:
+    - 2
+  - key: clause-b
+    kind: clause
+    label: (b)
+    pinpoint: rule 2.02 (b)
+    text: (b) if the moving party has taken any further step in the proceeding after obtaining knowledge
+      of the irregularity. R.R.O. 1990, Reg. 194, r. 2.02.
+    text_sha256: e95712f8e31492566b033723e8e20488f142562af6206d288c1f4b54c8fe4127
+    source_lines:
+    - 3
+- number: '2.03'
+  title: Court May Dispense with Compliance
+  order: 13
+  status: in_force
+  text: 2.03 The court may, only where and as necessary in the interest of justice, dispense with compliance
+    with any rule at any time. R.R.O. 1990, Reg. 194, r. 2.03.
+  text_sha256: 18a78dce5664bc7679889d8a1801c1ff06f69800aabff029cedce688cd331c58
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK14
+as_of_date: 2026-09-01
+verified_on: 2026-09-03
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK11

@@ -1,0 +1,70 @@
+issue_id: issue.trial-record-service-filing-and-transfer
+name: Trial-record service, filing, and transfer
+scope: >-
+  Rule 48.02's defended, undefended, third-party-claim, and different-place
+  routes for serving and filing a Rule 48.03 trial record and proof.
+aliases:
+  - Rule 48.02 set action down trial record
+  - defended action serve trial record and forthwith file proof
+  - undefended action trial record filing
+  - third party trial record main plaintiff service
+  - requisition court file to another trial place
+stages:
+  - setting an action down for trial
+postures:
+  - a defended action is ready to be set down
+  - the court ordered trial of an undefended action
+  - a defended or undefended third-party claim is being set down
+  - the action will be tried somewhere other than its commencement place
+entry_cues:
+  - serve every action and related-claim party
+  - serve third and subsequent parties
+  - forthwith file trial record with proof
+  - serve main-action plaintiff in third-party claim
+  - requisition court file to place of trial
+governing_tests:
+  - Is the action defended or court-ordered to trial while undefended?
+  - Who is a party to the action, counterclaim, crossclaim, or later-party claim?
+  - Is this a defended or undefended third-party claim requiring main-plaintiff service?
+  - Was the record filed forthwith with every required proof of service?
+  - Is the trial place different from the commencement place?
+factual_forks:
+  - A defended action requires broad service before forthwith filing with proof.
+  - A court-ordered undefended action is set down by filing the trial record.
+  - Third-party claims add service on the plaintiff in the main action and proof.
+  - A different trial place requires requisitioning transmission of the court file.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.trial-and-evidence
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.discovery-after-setting-down
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.trial-list-placement-readiness-and-progression
+  - relation: affects
+    target_kind: issue
+    target_id: issue.action-trial-county-and-contrary-order
+  - relation: affects
+    target_kind: issue
+    target_id: issue.third-party-claim-trial-listing-and-timing
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-48.02
+completeness_items:
+  - Defended and court-ordered undefended action routes in subrules 48.02 (1) and (2).
+  - Both third-party-claim routes and proof requirements in subrules (3) and (4).
+  - The different-place requisition and complete-file destination in subrule (5).
+limits:
+  - >-
+    This room does not determine defence status, party status, service or filing
+    validity, record compliance, proof sufficiency, or the proper trial place.
+  - >-
+    It does not prepare, serve, file, or transmit a record, issue a requisition,
+    set down an action, or operate a court office.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK446

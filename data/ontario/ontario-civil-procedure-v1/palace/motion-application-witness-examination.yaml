@@ -1,0 +1,73 @@
+issue_id: issue.motion-application-witness-examination
+name: Motion and application witness examination
+scope: >-
+  The generally applicable Rule 39.03 routes for examining a witness before or
+  at a motion or application hearing, including questioning order, diligence,
+  leave, and trial-witness compulsion.
+aliases:
+  - Rule 39.03 witness examination for motion or application
+  - pre-hearing witness transcript
+  - examine witness at motion hearing with leave
+  - compel hearing witness under Rule 53
+stages:
+  - obtaining motion or application witness evidence
+  - hearing
+postures:
+  - a witness transcript is sought before a pending motion or application
+  - the pending matter may be an application under subsection 140 (3) of the Courts of Justice Act
+  - a person may be examined at the hearing
+  - attendance at a hearing examination must be compelled
+entry_cues:
+  - transcript available for use at hearing
+  - examining party and other parties cross-examine
+  - re-examination on matters raised by other parties
+  - reasonable diligence and adjournment
+  - presiding judge or officer grants leave
+  - Rule 53 witness attendance route
+governing_tests:
+  - Does Rule 39.02 (2) bar the proposed pre-hearing examination?
+  - Is this an application excluded by subrule 39.03 (2.1)?
+  - Is the examination for a pending motion or application hearing transcript?
+  - Which party is examining, cross-examining, or re-examining?
+  - Was the right exercised with reasonable diligence?
+  - Did the presiding judge or officer grant leave for examination at the hearing?
+  - Must attendance be compelled through the Rule 53 trial-witness route?
+factual_forks:
+  - Before-hearing examination produces a transcript for hearing use.
+  - Subrule 39.03 (2.1) excludes its pre-hearing examination and questioning route.
+  - Examination at the hearing requires leave and follows the trial manner.
+  - Compelled attendance incorporates the Rule 53 witness mechanism.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.proof-burdens-and-evidentiary-support
+  - relation: affects
+    target_kind: issue
+    target_id: issue.oral-examination-reexamination-and-objections
+  - relation: affects
+    target_kind: issue
+    target_id: issue.oral-examination-recording-and-transcript
+  - relation: affects
+    target_kind: issue
+    target_id: issue.trial-witness-attendance
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-39.03
+completeness_items:
+  - The civil pre-hearing examination purpose and Rule 39.02 qualification in subrule 39.03 (1).
+  - Examination, cross-examination, and re-examination sequence in subrule 39.03 (2).
+  - The application exception in subrule 39.03 (2.1).
+  - The diligence and adjournment rule in subrule 39.03 (3).
+  - Hearing examination leave, manner, and witness compulsion in subrules 39.03 (4) and (5).
+limits:
+  - >-
+    This room does not determine availability, questioning rights, leave,
+    diligence, admissibility, transcript use, attendance, or compellability.
+  - >-
+    It does not examine or compel a witness, obtain a transcript, seek an
+    adjournment, decide a hearing, or apply evidence law.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK402

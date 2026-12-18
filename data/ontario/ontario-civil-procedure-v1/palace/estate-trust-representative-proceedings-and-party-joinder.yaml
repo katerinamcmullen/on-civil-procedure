@@ -1,0 +1,59 @@
+issue_id: issue.estate-trust-representative-proceedings-and-party-joinder
+name: Estate or trust representative proceedings and party joinder
+scope: >-
+  Proceedings by or against executors, administrators, or trustees without
+  beneficiary joinder, stated exceptions, nonconsenting representatives, and
+  court-ordered joinder under Rule 9.01.
+aliases:
+  - executor administrator trustee represents beneficiaries without joining
+  - estate trust proceeding beneficiary joinder exceptions
+  - nonconsenting executor made defendant
+  - add beneficiary creditor interested person
+stages:
+  - identifying parties to an estate or trust proceeding
+postures:
+  - a representative brings or faces a proceeding for an estate or trust
+  - the proceeding falls within a stated beneficiary-nonjoinder exception
+  - a co-representative does not consent to join as claimant
+  - an interested person may need to be added
+entry_cues:
+  - executor administrator or trustee represents beneficiaries
+  - will validity interpretation removal misconduct or court administration
+  - refusing representative made defendant or respondent
+  - court adds beneficiary creditor or interested person
+governing_tests:
+  - >-
+    Is an executor, administrator, or trustee representing the estate or trust
+    and its beneficiaries?
+  - Does the proceeding fall within one of the five stated exceptions?
+  - Did a co-representative refuse to consent to join as plaintiff or applicant?
+  - Should a beneficiary, creditor, or other interested person be made a party by order?
+factual_forks:
+  - Ordinary representative proceedings do not require beneficiary joinder.
+  - Five listed kinds of proceeding fall outside that ordinary nonjoinder rule.
+  - A nonconsenting representative is placed on the responding side.
+  - The court retains power to add an interested person.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.parties-and-joinder
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-9.01
+completeness_items:
+  - Representative proceeding and beneficiary-nonjoinder rule under subrule 9.01 (1).
+  - Every exception under subrule 9.01 (2).
+  - Nonconsenting representative route under subrule 9.01 (3).
+  - Court-ordered interested-person joinder under subrule 9.01 (4).
+limits:
+  - >-
+    This room does not determine representative status, beneficiary interests,
+    exception applicability, consent, necessary parties, standing, or joinder.
+  - >-
+    It does not commence a proceeding, join or add a person, change party
+    alignment, interpret a will, remove a representative, or administer an estate.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK88

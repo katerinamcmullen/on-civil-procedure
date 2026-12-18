@@ -1,0 +1,45 @@
+issue_id: issue.special-case-hearing-inferences-and-disposition
+name: Special-case hearing, inferences, and disposition
+scope: >-
+  Reasonable inferences from the agreed special-case record and the court's
+  order and judgment powers on deciding the law question under Rule 22.05.
+aliases:
+  - special case hearing reasonable inference agreed facts documents
+  - determine law question order judgment
+  - special case disposition
+stages:
+  - hearing and deciding the special case
+postures:
+  - the agreed special-case record is before the court
+entry_cues:
+  - inference from agreed facts
+  - inference from identified documents
+  - order or judgment following law determination
+governing_tests:
+  - What reasonable inferences arise from the agreed facts and documents?
+  - What order or judgment follows determination of the law question?
+factual_forks:
+  - The inference power reaches both agreed facts and identified documents.
+  - The disposition may be an order or judgment corresponding to the decision.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.special-case-party-agreement-and-efficiency-gate
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-22.05
+completeness_items:
+  - Hearing, agreed facts, documents, and reasonable-inference power.
+  - Law-question determination, order, and judgment powers.
+limits:
+  - >-
+    This room does not draw an inference, find facts, interpret documents,
+    answer the law question, determine relief, or predict disposition.
+  - >-
+    It does not conduct a hearing, admit material, decide the special case,
+    grant judgment, or make an order.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK190

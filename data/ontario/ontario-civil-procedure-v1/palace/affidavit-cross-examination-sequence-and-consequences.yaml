@@ -1,0 +1,73 @@
+issue_id: issue.affidavit-cross-examination-sequence-and-consequences
+name: Affidavit cross-examination sequence and consequences
+scope: >-
+  The generally applicable Rule 39.02 sequence for cross-examining an adverse
+  affidavit deponent, later evidence, diligence, transcripts, and motion costs.
+aliases:
+  - Rule 39.02 cross-examination on affidavit
+  - complete affidavits and witness examinations before cross-examination
+  - later affidavit after cross-examination needs leave or consent
+  - affidavit cross-examination transcript and costs
+stages:
+  - testing motion or application affidavit evidence
+postures:
+  - a party wants to cross-examine an adverse affidavit deponent
+  - the pending matter may be an application under subsection 140 (3) of the Courts of Justice Act
+  - a cross-examining party later wants to add affidavit or witness evidence
+  - an adjournment is sought to complete cross-examination
+  - a transcript was ordered on an ordinary motion
+entry_cues:
+  - every intended affidavit served and Rule 39.03 examination completed
+  - deponent adverse in interest
+  - leave or consent for later evidence
+  - reasonable diligence and adjournment refusal
+  - transcript copy free to adverse parties and partial-indemnity costs
+governing_tests:
+  - Is this an application excluded by subrule 39.02 (1.1)?
+  - Has the party served every affidavit it intends to rely on?
+  - Has the party completed every Rule 39.03 examination it intends to conduct?
+  - Is the affidavit deponent adverse in interest on the motion or application?
+  - Does later evidence have consent or satisfy the mandatory leave route?
+  - Was the cross-examination pursued with reasonable diligence?
+  - Is this an ordinary motion subject to the transcript and costs rules?
+factual_forks:
+  - Subrule 39.02 (1.1) excludes its affidavit cross-examination right.
+  - Cross-examination follows completion of the party's own affidavit and witness evidence.
+  - Later evidence is barred absent consent or leave responding to matter raised.
+  - Summary judgment and contempt motions are excluded from the added transcript and costs rules.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.proof-burdens-and-evidentiary-support
+  - relation: affects
+    target_kind: issue
+    target_id: issue.motion-application-witness-examination
+  - relation: affects
+    target_kind: issue
+    target_id: issue.oral-examination-recording-and-transcript
+  - relation: affects
+    target_kind: issue
+    target_id: issue.motion-and-settlement-costs
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-39.02
+completeness_items:
+  - The civil eligibility and sequencing requirements in subrule 39.02 (1).
+  - The application exception in subrule 39.02 (1.1).
+  - >-
+    Later-affidavit and Rule 39.03 examination prohibition, consent, leave,
+    response, and just-terms branches in subrule 39.02 (2).
+  - The diligence and adjournment rule in subrule 39.02 (3).
+  - Every ordinary-motion transcript, delivery, costs, and exception branch in subrule 39.02 (4).
+limits:
+  - >-
+    This room does not determine adverse interest, completion, entitlement,
+    consent, leave, diligence, transcript use, costs, or whether an exception applies.
+  - >-
+    It does not conduct an examination, prepare evidence, order a transcript,
+    decide an adjournment, or award costs.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK401

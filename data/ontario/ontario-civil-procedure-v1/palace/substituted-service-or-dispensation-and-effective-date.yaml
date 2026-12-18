@@ -1,0 +1,64 @@
+issue_id: issue.substituted-service-or-dispensation-and-effective-date
+name: Substituted service or dispensation and effective date
+scope: >-
+  Court-ordered substituted service or dispensation when prompt required
+  service is impractical, and the effective or deemed dates under Rule 16.04.
+aliases:
+  - prompt personal service impractical substituted service order
+  - interest justice dispense with service
+  - substituted service order specify effective date
+  - dispensed service deemed order date computing time
+stages:
+  - seeking relief from an impractical required service method
+postures:
+  - prompt personal or alternative service is impractical
+  - substituted service may be workable
+  - dispensing with service may be necessary in the interest of justice
+  - an order must fix the time consequence
+entry_cues:
+  - impractical for any reason to effect prompt service
+  - substituted service
+  - dispense with service
+  - effective time stated in order
+  - order date controls time computation
+governing_tests:
+  - Is the document an originating process or otherwise subject to required service?
+  - Is prompt personal or alternative service impractical for any reason?
+  - Is substituted service sought, or is dispensation necessary in the interest of justice?
+  - What effective time does a substituted-service order specify?
+  - What is the order date when service is dispensed with?
+factual_forks:
+  - Impracticality opens the substituted-service route.
+  - Necessity in the interest of justice opens the dispensation route.
+  - The order supplies the effective or deemed date for each route.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.originating-process-personal-alternative-and-deemed-service
+  - relation: alternative_to
+    target_kind: issue
+    target_id: issue.alternative-service-lawyer-acceptance-and-mail-acknowledgement
+  - relation: affects
+    target_kind: issue
+    target_id: issue.computation-and-extension-of-time
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-16.04
+completeness_items:
+  - >-
+    Every document, service, impracticality, substituted, necessity, and
+    justice element under subrule 16.04 (1).
+  - Specified substituted-service effective time under subrule 16.04 (2).
+  - Dispensation, deemed date, and time-computation scope under subrule 16.04 (3).
+limits:
+  - >-
+    This room does not determine impracticality, necessity, justice, an
+    effective date, whether service occurred, or the resulting calendar date.
+  - >-
+    It does not bring a motion, design or effect substituted service, dispense
+    with service, calculate time, serve a document, or make an order.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK142

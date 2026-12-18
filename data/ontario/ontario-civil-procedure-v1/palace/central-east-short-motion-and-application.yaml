@@ -1,0 +1,85 @@
+issue_id: issue.central-east-short-motion-and-application
+name: Central East short motion and application
+scope: >-
+  The Central East route for civil motions and applications expected to take
+  one hour or less, including scheduling, the service-file-upload sequence,
+  confirmation routes and content, removal, and late-material discretion.
+stages:
+  - scheduling and preparing a Central East short motion or application
+  - confirming a Central East short motion or application
+postures:
+  - the total hearing estimate is one hour or less
+  - a cross-motion affects the total hearing estimate
+  - motion or application materials are ready for service and filing
+  - a moving, responding, or joint confirmation is due
+  - materials or confirmation are late or missing
+factual_forks:
+  - A total estimate over one hour requires the long-motion route.
+  - A cross-motion does not expand the one-hour short-matter classification.
+  - Filing precedes Case Center upload, which must be complete by the confirmation deadline.
+  - Moving-party, responding-party, and joint confirmations have distinct timing routes.
+  - The presiding judge controls a request to use late-filed or late-served materials.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: alternative_to
+    target_kind: issue
+    target_id: issue.central-east-long-motion-triage-and-readiness
+  - relation: affects
+    target_kind: issue
+    target_id: issue.noticed-motion-confirmation-and-consequences
+  - relation: affects
+    target_kind: issue
+    target_id: issue.application-confirmation-and-no-hearing-consequence
+  - relation: affects
+    target_kind: issue
+    target_id: issue.case-center-scope-uploads-and-deadlines
+  - relation: affects
+    target_kind: issue
+    target_id: issue.provincial-hearing-time-estimate-consequences
+  - relation: affects
+    target_kind: issue
+    target_id: issue.computation-and-extension-of-time
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-east-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-east-pd-43-to-47
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-east-pd-48-to-52
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-east-pd-53-to-54
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-east-pd-55-to-59
+completeness_items:
+  - Regional scope and relationship with the consolidated provincial directions.
+  - One-hour classification, cross-motion treatment, and long-route boundary.
+  - Scheduling through the Trial Coordinator's Office.
+  - Service, filing, proof of service, and Case Center upload sequence.
+  - Moving-party, responding-party, and joint confirmation routes.
+  - Confirmation issues, material references, and total time estimate.
+  - Removal for missing material or confirmation and no-notice warning.
+  - Presiding-judge control over late materials and possible adjournment costs.
+limits:
+  - >-
+    This room does not classify a particular hearing estimate, calculate a
+    deadline, decide whether materials comply with Rule 4, or determine whether
+    a party has abandoned an issue.
+  - >-
+    It does not schedule, serve, file, upload or confirm a matter, reproduce a
+    form, contact court staff, decide a late-material request, or predict costs.
+  - >-
+    It does not cover Central East hearing modes or the separate long-motion,
+    urgent-motion, case-conference, pre-trial, administrative-dismissal, or
+    trial routes.
+coverage: reviewed
+as_of_date: 2026-07-07
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-for-the-central-east-region/#5_Short_MotionsApplications_One_hour_or_less

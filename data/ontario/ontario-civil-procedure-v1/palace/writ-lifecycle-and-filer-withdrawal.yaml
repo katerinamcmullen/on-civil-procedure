@@ -1,0 +1,57 @@
+issue_id: issue.writ-lifecycle-and-filer-withdrawal
+name: Writ lifecycle and filer withdrawal
+scope: >-
+  Sheriff file treatment of executed, expired, or withdrawn writs and
+  withdrawal instructions by the person who filed a writ under subrules
+  60.15 (1) to (4).
+aliases:
+  - Rule 60.15 writ withdrawal
+  - executed or expired writ file
+  - filer instructions to withdraw writ
+stages:
+  - after full execution or expiry
+  - when a filed writ is withdrawn
+  - when the filer instructs withdrawal against one or more debtors
+postures:
+  - the sheriff updates the status and location of a writ record
+  - the person who filed the writ withdraws against selected debtors
+  - an authorized Teranet user files the withdrawal electronically
+entry_cues:
+  - executed, expired, and withdrawn writ file
+  - date and time of withdrawal
+  - withdrawal against one or more debtors
+  - written or electronic withdrawal instruction
+governing_tests:
+  - Has the writ been fully executed, expired, or withdrawn?
+  - If withdrawn, does it apply to all debtors or only selected debtors?
+  - Did the person who filed the writ give written instructions or use the authorized electronic route?
+factual_forks:
+  - Full execution or expiry moves the writ out of the active file.
+  - Withdrawal is timestamped, but moves the writ out of the active file only if it covers all named debtors.
+  - The filer may withdraw against one or more debtors in writing or through the authorized electronic route.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.enforcement
+  - relation: alternative_to
+    target_kind: issue
+    target_id: issue.writ-bankruptcy-discharge-withdrawal
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-60.15
+completeness_items:
+  - Fully executed or expired writ treatment under subrule 60.15 (1).
+  - Withdrawal recording and all-debtor file transfer under subrule 60.15 (2).
+  - Written and electronic filer withdrawal under subrules 60.15 (3) and (4).
+limits:
+  - >-
+    This room does not determine whether a writ was fully executed, expired,
+    validly withdrawn, or eligible for electronic filing.
+  - >-
+    It does not update a sheriff's file, write or file withdrawal instructions,
+    use Teranet, or withdraw a writ.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK598

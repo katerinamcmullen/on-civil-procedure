@@ -1,0 +1,48 @@
+issue_id: issue.toronto-commercial-list-civil-eligibility
+name: Toronto Commercial List civil eligibility
+scope: >-
+  The non-bankruptcy civil subject-matter categories eligible for the Toronto
+  Commercial List, the optional general-Civil-List route, and the Team Lead's
+  residual-category and caseload discretion.
+stages:
+  - selecting the Toronto Commercial List or general Civil List
+postures:
+  - a commercial action, application, or motion is contemplated
+  - the matter fits a listed civil category or another commercial category
+factual_forks:
+  - A listed civil category may qualify by its core subject matter.
+  - A non-mandatory qualifying matter may use either the Commercial List or general Civil List.
+  - Another commercial matter requires a Team Lead direction informed by current and expected caseload.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.toronto-commercial-list-mode-gowning-and-principles
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.toronto-commercial-list-commencement-place-and-transfer
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-commercial-scope-and-civil-eligibility
+completeness_items:
+  - Every non-bankruptcy civil eligibility category in G.2.
+  - Commercial List versus general Civil List choice for non-mandatory matters.
+  - Team Lead residual-category and caseload discretion.
+limits:
+  - >-
+    This room does not cover bankruptcy, insolvency, receivership, mandatory-
+    category, or substantive commercial-law requirements.
+  - >-
+    It does not decide eligibility, statutory application, materiality, forum,
+    caseload, or whether the Team Lead would give a direction.
+coverage: reviewed
+as_of_date: 2025-10-14
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-toronto-region/#G2_Matters_Eligible_for_the_Commercial_List

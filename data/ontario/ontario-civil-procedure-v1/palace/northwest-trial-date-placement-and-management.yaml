@@ -1,0 +1,48 @@
+issue_id: issue.northwest-trial-date-placement-and-management
+name: Northwest trial-date placement and management
+scope: >-
+  Obtaining or confirming jury and non-jury trial dates at pre-trial, Running
+  List placement, and further trial-management directions.
+stages:
+  - fixing and managing a Northwest civil trial date at pre-trial
+postures:
+  - a jury or non-jury date was obtained before pre-trial
+  - no trial date exists before pre-trial
+  - further trial-management conferences may be needed
+factual_forks:
+  - A pre-existing date is confirmed at pre-trial.
+  - A missing date is obtained at pre-trial.
+  - The judge places or confirms the trial on the appropriate Running List.
+  - The judge gives further trial-management directions as required.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.northwest-running-list-readiness-and-confirmation
+  - relation: affects
+    target_kind: issue
+    target_id: issue.trial-list-placement-readiness-and-progression
+  - relation: affects
+    target_kind: issue
+    target_id: issue.action-pretrial-conference-scheduling
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-northwest-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-northwest-pd-30-trial-date-at-pretrial
+completeness_items:
+  - Prior-date confirmation and no-prior-date acquisition branches.
+  - Jury and non-jury trial scope.
+  - Running List placement and further management directions.
+limits:
+  - This room does not determine availability, proper list, or management needs.
+  - It does not obtain, confirm, place, schedule, direct, or conduct a trial.
+coverage: reviewed
+as_of_date: 2025-09-29
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-for-the-northwest-region/#C_Trial_Dates

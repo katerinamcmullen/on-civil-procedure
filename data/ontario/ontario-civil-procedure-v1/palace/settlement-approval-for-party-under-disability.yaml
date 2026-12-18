@@ -1,0 +1,62 @@
+issue_id: issue.settlement-approval-for-party-under-disability
+name: Settlement approval for a person under disability
+scope: >-
+  Judge-approval requirements and commencement routes for a settlement or
+  consent judgment involving a person under disability under Rule 7.08.
+aliases:
+  - settlement person under disability judge approval binding
+  - consent judgment party under disability approval
+  - pre-proceeding settlement approval application
+  - litigation guardian approval motion without notice
+stages:
+  - seeking approval of a settlement involving a person under disability
+postures:
+  - a settlement concerns a claim by or against a person under disability
+  - consent judgment is sought for or against a party under disability
+  - the settlement was reached before a proceeding began
+  - a litigation guardian seeks approval without notice
+entry_cues:
+  - settlement not binding without judge approval
+  - consent judgment requires approval
+  - pre-proceeding approval by application
+  - no-notice motion or application unless judge orders service
+governing_tests:
+  - Does the settlement concern a claim by or against a person under disability?
+  - Is a consent judgment sought for or against a party under disability?
+  - Was the settlement reached before a proceeding was commenced?
+  - Is the stated external guardianship-appointment exception engaged?
+  - Did the litigation guardian proceed without notice, and did a judge order service?
+factual_forks:
+  - A settlement reached before commencement uses an application for approval.
+  - A litigation guardian may seek approval without notice unless a judge orders service.
+  - The stated external guardianship-appointment settlement is outside Rule 7.08.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.litigation-guardian-representation-duties-and-title
+  - relation: affects
+    target_kind: issue
+    target_id: issue.settlement-and-offers
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.disability-settlement-approval-materials-and-confidentiality
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-7.08
+completeness_items:
+  - Settlement and consent-judgment approval gates under subrules 7.08 (1) and (2).
+  - Stated guardianship-appointment exception under subrule 7.08 (2.1).
+  - Pre-proceeding application route under subrule 7.08 (3).
+  - No-notice and no-service route under subrule 7.08 (3.1).
+limits:
+  - >-
+    This room does not determine disability, settlement validity, judge approval,
+    exception applicability, litigation-guardian authority, or service sufficiency.
+  - >-
+    It does not interpret the external statute, approve a settlement, obtain
+    judgment, commence an application, move, file, or serve.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK77

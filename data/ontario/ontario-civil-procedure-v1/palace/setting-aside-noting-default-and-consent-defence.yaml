@@ -1,0 +1,55 @@
+issue_id: issue.setting-aside-noting-default-and-consent-defence
+name: Setting aside noting default and consent defence
+scope: >-
+  Court-ordered relief from a noting of default on just terms and deemed relief
+  when the plaintiff consents to delivery of a defence under Rule 19.03.
+aliases:
+  - court set aside noting default just terms
+  - plaintiff consents default defendant delivers defence
+  - noting default deemed set aside consent
+  - relief from noting default Rule 19.03
+stages:
+  - removing a noting of default
+postures:
+  - a party seeks a court order on just terms
+  - the plaintiff consents to the default defendant's defence
+entry_cues:
+  - set-aside order
+  - just terms
+  - consented defence delivery
+  - deemed set-aside consequence
+governing_tests:
+  - Has the defendant been noted in default?
+  - Is court-ordered relief sought and on what just terms?
+  - Did the plaintiff consent under clause 19.02 (1) (b)?
+  - Did the default defendant deliver the defence with that consent?
+factual_forks:
+  - The court may order relief on just terms.
+  - A defence delivered with qualifying plaintiff consent deems relief without a separate order.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.pleadings-and-default
+  - relation: remedy_for
+    target_kind: issue
+    target_id: issue.default-admissions-step-bar-and-consent
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-19.03
+completeness_items:
+  - Court power and just-terms condition under subrule 19.03 (1).
+  - >-
+    Every defendant, defence, plaintiff-consent, cross-reference, and deemed
+    consequence under subrule 19.03 (2).
+limits:
+  - >-
+    This room does not determine consent, defence delivery, just terms,
+    prejudice, discretionary relief, default validity, or litigation merits.
+  - >-
+    It does not obtain consent, deliver a defence, set aside or deem relief,
+    bring a motion, select terms, update a proceeding, or make an order.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK164

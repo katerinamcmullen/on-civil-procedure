@@ -1,0 +1,64 @@
+issue_id: issue.toronto-construction-appearance-and-seized-associate-judge
+name: Toronto construction appearance and seized associate judge
+scope: >-
+  Appearance-hearing modes and scope, non-Toronto authorization, seized-judge
+  identification, and adjournment consequence before a construction-lien
+  associate judge.
+stages:
+  - preparing to book a construction-lien appearance or other hearing
+postures:
+  - a directions or reference hearing will proceed in person or remotely
+  - the action or file number is outside Toronto
+  - a specific construction-lien associate judge is seized
+factual_forks:
+  - Appearance procedure covers in-person, telephone, and video hearings.
+  - Directions hearings and hearings within an assigned reference are included.
+  - A non-Toronto appearance requires specific judicial authorization.
+  - A seized judge is identified in the booking request and hearing material.
+  - Failure to identify the seized judge may cause adjournment.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.toronto-construction-short-motion-booking
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.toronto-construction-long-and-urgent-motion-booking
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.toronto-construction-trial-management-and-reference-trial
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.toronto-construction-settlement-conference
+  - relation: affects
+    target_kind: issue
+    target_id: issue.method-of-attendance-and-objections
+  - relation: affects
+    target_kind: issue
+    target_id: issue.toronto-associate-judge-reference-proceedings
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-construction-4-to-6-appearance-and-seized-routing
+completeness_items:
+  - Three hearing modes and both directions and reference-hearing settings.
+  - Non-Toronto action and file-number authorization.
+  - Seized-judge identification locations.
+  - Possible adjournment for omission.
+limits:
+  - >-
+    This room does not determine hearing type, mode, authorization, seizure,
+    identification sufficiency, or whether adjournment should result.
+  - >-
+    It does not request authorization, identify or assign a judge, book,
+    adjourn, conduct, hear, or decide a matter.
+coverage: reviewed
+as_of_date: 2025-10-14
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-toronto-region/#J_Procedures_for_Actions_Governed_by_the_Construction_Act

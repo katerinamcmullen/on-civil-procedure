@@ -1,0 +1,50 @@
+issue_id: issue.southwest-contested-estate-hearing-estimate
+name: Southwest contested-estate hearing estimate
+scope: >-
+  Reassessment of the contested-estate hearing estimate at pre-trial and the
+  possible loss of a hearing date after underestimation.
+stages:
+  - reassessing a Southwest contested-estate hearing estimate at pre-trial
+postures:
+  - the parties supplied an earlier hearing estimate
+  - the pre-trial judge reassesses the required time
+  - the earlier estimate understated the hearing duration
+factual_forks:
+  - The hearing estimate is reassessed at pre-trial.
+  - The pre-trial judge considers whether the parties underestimated the required time.
+  - Underestimation may cause the hearing date to be vacated.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: affects
+    target_kind: issue
+    target_id: issue.provincial-hearing-time-estimate-consequences
+  - relation: affects
+    target_kind: issue
+    target_id: issue.action-pretrial-conference-scheduling
+  - relation: affects
+    target_kind: issue
+    target_id: issue.trial-list-placement-readiness-and-progression
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-southwest-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-southwest-pd-27-to-29-civil-part-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-southwest-pd-56-estate-hearing-estimate
+completeness_items:
+  - Pre-trial reassessment point.
+  - Underestimation finding.
+  - Possible vacation of the hearing date.
+limits:
+  - This room does not calculate duration, find underestimation, or decide whether to vacate a date.
+  - It does not schedule, reassess, vacate, or conduct a pre-trial or hearing.
+coverage: reviewed
+as_of_date: 2026-05-01
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-for-the-southwest-region-2/#Part_4_Additional_Provisions_Regarding_Contested_Estate_Matters_Including_a_Contested_Passing_of_Accounts

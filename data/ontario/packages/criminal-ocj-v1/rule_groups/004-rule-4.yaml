@@ -1,0 +1,488 @@
+rule_group_id: rule-group.ocj-criminal-rules-4
+authority_id: authority.ocj-criminal-rules
+number: '4'
+title: CASE MANAGEMENT
+order: 4
+status: in_force
+official_locator: https://www.ontariocourts.ca/ocj/criminal-court/criminal-rules/
+provisions:
+- number: '4.1'
+  title: Hearing and trial management
+  order: 16
+  status: in_force
+  text: 4.1 When conducting a hearing or trial, the Court has the power to make any order or direction
+    in relation to the conduct of the proceeding that would assist in ensuring that it is conducted in
+    accordance with the fundamental objective set out in rule 1.1.
+  text_sha256: df4414a22f1510e893721a2ab619638768cb6563768fb45f16212cc4d2c87e1d
+  official_locator: https://www.ontariocourts.ca/ocj/criminal-court/criminal-rules/
+- number: '4.2'
+  title: Judicial pre-trial conference
+  order: 17
+  status: in_force
+  text: |-
+    4.2 (1) In this rule, “pre-trial” means a judicial pre-trial conference.
+    (2) Before attending the pre-trial, it is desirable for the parties to
+    (a) meet in order to attempt to resolve issues; and
+    (b) review the file.
+    (3) At the pre-trial, it is required that the parties have authority to make decisions on
+    (a) disclosure;
+    (b) applications, including Charter applications, that the parties will bring at trial;
+    (c) the number of witnesses each party intends to call at the preliminary inquiry or at trial;
+    (d) any admissions the parties are willing to make;
+    (e) any legal issues that the parties anticipate may arise in the proceeding;
+    (f) an estimate of the time needed to complete the proceeding; and
+    (g) resolution of the matter, if appropriate.
+    Materials
+    (4) At least three days before the pre-trial, the prosecutor shall give the pre-trial judge a copy of a synopsis of the allegations, unless a local practice direction provides otherwise.
+    (5) If the defence gives the pre-trial judge additional material, it shall do so at least three days before the pre-trial, if possible.
+    Communications technology
+    (6) If the pre-trial judge agrees, the pre-trial may be held by telephone or by means of some other form of communications technology.
+    Judicial directions
+    (7) After hearing from the parties during the pre-trial, the pre-trial judge may take one or more of the following steps:
+    (a) confirm or amend the estimates of the time required to hear the proceeding;
+    (b) set timelines for the exchange of materials on applications to be heard, or for the completion of disclosure on matters to be set for trial or preliminary hearing;
+    (c) set times for the hearing of applications; and
+    (d) set a date for a further pre-trial, if required.
+    Record of pre-trial agreements and admissions
+    (8) At the completion of the pre-trial, any agreements or admissions may be signed or otherwise recorded, transcribed and attached to the information for the assistance of the trial judge.
+  text_sha256: e29cd4316561f0a36fa87944948067d8e2abba75ba41a8fb083960496a84b677
+  official_locator: https://www.ontariocourts.ca/ocj/criminal-court/criminal-rules/
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 4.2 (1)
+    text: 4.2 (1) In this rule, “pre-trial” means a judicial pre-trial conference.
+    text_sha256: 2c0212cc51e1dc9f0839dc4b49999f43168ebe8051f1a6b08f29f63bb3dd8578
+    source_lines:
+    - 1
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 4.2 (2)
+    text: (2) Before attending the pre-trial, it is desirable for the parties to
+    text_sha256: 92246e10fed27c4e5aaaa03a1d2c442d7885c29d56c0578d90e0c7c0be0d24c1
+    source_lines:
+    - 2
+  - key: subrule-2.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-2
+    pinpoint: rule 4.2 (2) (a)
+    text: (a) meet in order to attempt to resolve issues; and
+    text_sha256: b9936b7c13d7c3c5f3ac23c313f09422ddba49b758901f7eb3388088362fe26e
+    source_lines:
+    - 3
+  - key: subrule-2.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-2
+    pinpoint: rule 4.2 (2) (b)
+    text: (b) review the file.
+    text_sha256: c8f3623daf96dc9cdae00fee4081bc1a394720a4e18120cdc6fd10057e95b9a2
+    source_lines:
+    - 4
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 4.2 (3)
+    text: (3) At the pre-trial, it is required that the parties have authority to make decisions on
+    text_sha256: f5afe75e56d4c7ff40f8f3aa1a68f231dbfd337d26684d6131e3f2959c50487c
+    source_lines:
+    - 5
+  - key: subrule-3.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-3
+    pinpoint: rule 4.2 (3) (a)
+    text: (a) disclosure;
+    text_sha256: f6adc60d446f0b11064f7e8a6a85129d58720243183940149c552e8c505997d1
+    source_lines:
+    - 6
+  - key: subrule-3.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-3
+    pinpoint: rule 4.2 (3) (b)
+    text: (b) applications, including Charter applications, that the parties will bring at trial;
+    text_sha256: 1051d23563f106206e4cb2066147dc4c34b6aa1571d182478b3771e376ddbf9c
+    source_lines:
+    - 7
+  - key: subrule-3.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-3
+    pinpoint: rule 4.2 (3) (c)
+    text: (c) the number of witnesses each party intends to call at the preliminary inquiry or at trial;
+    text_sha256: 60f99c0d66fe360064f114d0d899f636d39f4809799191fcbbdccbfd3128b295
+    source_lines:
+    - 8
+  - key: subrule-3.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-3
+    pinpoint: rule 4.2 (3) (d)
+    text: (d) any admissions the parties are willing to make;
+    text_sha256: cda654ef6f2b27f5810f47cecc57a852fa292dd870517bad52bcef5fc005c70b
+    source_lines:
+    - 9
+  - key: subrule-3.clause-e
+    kind: clause
+    label: (e)
+    parent_key: subrule-3
+    pinpoint: rule 4.2 (3) (e)
+    text: (e) any legal issues that the parties anticipate may arise in the proceeding;
+    text_sha256: 98f88e1fddc439ebde4d4122abc0218531a8e9b0f4a7bbe7342133d272d8a820
+    source_lines:
+    - 10
+  - key: subrule-3.clause-f
+    kind: clause
+    label: (f)
+    parent_key: subrule-3
+    pinpoint: rule 4.2 (3) (f)
+    text: (f) an estimate of the time needed to complete the proceeding; and
+    text_sha256: 4c2bc3e34bffac5bb80221d2a1326b1d62c71077e681680b3ef88e93aef2897f
+    source_lines:
+    - 11
+  - key: subrule-3.clause-g
+    kind: clause
+    label: (g)
+    parent_key: subrule-3
+    pinpoint: rule 4.2 (3) (g)
+    text: (g) resolution of the matter, if appropriate.
+    text_sha256: 34e25542b8345acc49d18ce8d608bb2e979baace066d15e6866048a4b137bd1c
+    source_lines:
+    - 12
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 4.2 (4)
+    heading: Materials
+    heading_source_line: 13
+    text: (4) At least three days before the pre-trial, the prosecutor shall give the pre-trial judge
+      a copy of a synopsis of the allegations, unless a local practice direction provides otherwise.
+    text_sha256: 5fe7ec64f164c4c1d00b4c32b654325cc5678fedfbad11db36a834cdb8d0bdf3
+    source_lines:
+    - 14
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 4.2 (5)
+    text: (5) If the defence gives the pre-trial judge additional material, it shall do so at least three
+      days before the pre-trial, if possible.
+    text_sha256: 9a6a6baf57ee67a399b7706c5618ae68e3c5baac5f79c9942f5530b765b35b1d
+    source_lines:
+    - 15
+  - key: subrule-6
+    kind: subrule
+    label: (6)
+    pinpoint: rule 4.2 (6)
+    heading: Communications technology
+    heading_source_line: 16
+    text: (6) If the pre-trial judge agrees, the pre-trial may be held by telephone or by means of some
+      other form of communications technology.
+    text_sha256: bc8fd7ec61b28c6780751c1c0c21bb4a454157ff292c2573fd8f2e6a0ac08df6
+    source_lines:
+    - 17
+  - key: subrule-7
+    kind: subrule
+    label: (7)
+    pinpoint: rule 4.2 (7)
+    heading: Judicial directions
+    heading_source_line: 18
+    text: '(7) After hearing from the parties during the pre-trial, the pre-trial judge may take one or
+      more of the following steps:'
+    text_sha256: 132f48c351fa01ddea92378dbcd51451349ef756b21946547b7563bf4b2fb901
+    source_lines:
+    - 19
+  - key: subrule-7.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-7
+    pinpoint: rule 4.2 (7) (a)
+    text: (a) confirm or amend the estimates of the time required to hear the proceeding;
+    text_sha256: ea996fd43942c95c1b37ea717e3f9c97c9329cf22b07aeab726396817d115586
+    source_lines:
+    - 20
+  - key: subrule-7.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-7
+    pinpoint: rule 4.2 (7) (b)
+    text: (b) set timelines for the exchange of materials on applications to be heard, or for the completion
+      of disclosure on matters to be set for trial or preliminary hearing;
+    text_sha256: 3e165bc49291bd0eaeb9aa45a04b9cf51ce873fea29babe05af172235a8b7503
+    source_lines:
+    - 21
+  - key: subrule-7.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-7
+    pinpoint: rule 4.2 (7) (c)
+    text: (c) set times for the hearing of applications; and
+    text_sha256: 8fb5cbebc273c0a90cdc381d4fd9ec391e0d757d0d64f208b61cba291103c61e
+    source_lines:
+    - 22
+  - key: subrule-7.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-7
+    pinpoint: rule 4.2 (7) (d)
+    text: (d) set a date for a further pre-trial, if required.
+    text_sha256: 0adb1820033b00d80a361c22e227c130e9867b67faa3101f3ad93eb42d8e5f2c
+    source_lines:
+    - 23
+  - key: subrule-8
+    kind: subrule
+    label: (8)
+    pinpoint: rule 4.2 (8)
+    heading: Record of pre-trial agreements and admissions
+    heading_source_line: 24
+    text: (8) At the completion of the pre-trial, any agreements or admissions may be signed or otherwise
+      recorded, transcribed and attached to the information for the assistance of the trial judge.
+    text_sha256: 8e4d0da82ede594698a75752a84501b9b74bff70def282fc5072cf4f8bc590f1
+    source_lines:
+    - 25
+- number: '4.3'
+  title: Focus hearing, preliminary inquiry
+  order: 18
+  status: in_force
+  text: |-
+    4.3 (1) A proceeding that is to have a preliminary inquiry shall have a hearing under section 536.4 of the Code if the preliminary inquiry judge so directs.
+    (2) The hearing shall be attended by
+    (a) counsel who will be conducting the preliminary inquiry, or another counsel designated by him or her with authority to make binding decisions; and
+    (b) the accused, if he or she is self-represented.
+    Materials
+    (3) The party who requested the preliminary inquiry shall serve the following materials on the opposing parties, together with the statement of issues and witnesses required by section 536.3 of the Code, and file them with proof of service, at least three days before the hearing:
+    (a) a list of witnesses whom the parties seek to have testify in person at the preliminary inquiry and, for each witness named in the list,
+    (i) a brief synopsis of the expected evidence,
+    (ii) an explanation of why in-person testimony is necessary, and
+    (iii) an estimate of the time required to examine or cross-examine the witness;
+    (b) a list of witnesses whom the parties propose to examine through a discovery process;
+    (c) a brief statement as to whether committal for trial is in issue, and on what basis; and
+    (d) a statement of admissions agreed upon between the parties.
+    Absence of agreement
+    (4) At the conclusion of the hearing, if the parties do not agree as to the witnesses to be called at the preliminary inquiry, either party may schedule a hearing in accordance with subsections 540(7), (8) and (9) of the Code.
+  text_sha256: 2f0f09a15b2ab792ec5973aeb14b2f04d9834e451d95068436d1730e4c3d56a5
+  official_locator: https://www.ontariocourts.ca/ocj/criminal-court/criminal-rules/
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 4.3 (1)
+    text: 4.3 (1) A proceeding that is to have a preliminary inquiry shall have a hearing under section
+      536.4 of the Code if the preliminary inquiry judge so directs.
+    text_sha256: 7d0e6d5ceae7d850d281287a00729037d36a5d5df28490f37fc25148d7ab4c8b
+    source_lines:
+    - 1
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 4.3 (2)
+    text: (2) The hearing shall be attended by
+    text_sha256: a3fa7777fa12346d5bfeaf1aa7b7622ef99efa247cf6e27e9f1efb4ffc031664
+    source_lines:
+    - 2
+  - key: subrule-2.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-2
+    pinpoint: rule 4.3 (2) (a)
+    text: (a) counsel who will be conducting the preliminary inquiry, or another counsel designated by
+      him or her with authority to make binding decisions; and
+    text_sha256: a0ee1ede14baa75a412ddb40c5e53ee83e37e80711ca992abd3c969e3b9bbbf9
+    source_lines:
+    - 3
+  - key: subrule-2.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-2
+    pinpoint: rule 4.3 (2) (b)
+    text: (b) the accused, if he or she is self-represented.
+    text_sha256: 9d36e07fbf01d8e325e6526449b20e05beb7f53d83b59130a5b7b7e5e9d32ec7
+    source_lines:
+    - 4
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 4.3 (3)
+    heading: Materials
+    heading_source_line: 5
+    text: '(3) The party who requested the preliminary inquiry shall serve the following materials on
+      the opposing parties, together with the statement of issues and witnesses required by section 536.3
+      of the Code, and file them with proof of service, at least three days before the hearing:'
+    text_sha256: 71ab45c7c57edd50fe288ad227302a592574bbf8ea1121ae179dfb58fa18ec7f
+    source_lines:
+    - 6
+  - key: subrule-3.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-3
+    pinpoint: rule 4.3 (3) (a)
+    text: (a) a list of witnesses whom the parties seek to have testify in person at the preliminary inquiry
+      and, for each witness named in the list,
+    text_sha256: 57d0f97827dab8e52b3195aa6339bb8cfd24c1f32692650c51066c281ad937c3
+    source_lines:
+    - 7
+  - key: subrule-3.clause-a.subclause-i
+    kind: subclause
+    label: (i)
+    parent_key: subrule-3.clause-a
+    pinpoint: rule 4.3 (3) (a) (i)
+    text: (i) a brief synopsis of the expected evidence,
+    text_sha256: 6eef3525d5f96c24f953e5228cdabff0759065af41bc1f0345c6f1f9fdb3def5
+    source_lines:
+    - 8
+  - key: subrule-3.clause-a.subclause-ii
+    kind: subclause
+    label: (ii)
+    parent_key: subrule-3.clause-a
+    pinpoint: rule 4.3 (3) (a) (ii)
+    text: (ii) an explanation of why in-person testimony is necessary, and
+    text_sha256: 157cb2a9b22a538179c0a52fcb855fdbaa3190e81c87a2e9731378c8c7c53903
+    source_lines:
+    - 9
+  - key: subrule-3.clause-a.subclause-iii
+    kind: subclause
+    label: (iii)
+    parent_key: subrule-3.clause-a
+    pinpoint: rule 4.3 (3) (a) (iii)
+    text: (iii) an estimate of the time required to examine or cross-examine the witness;
+    text_sha256: a53a86533987ed88fc69bde3b60adbca3e81569cb86d23f05ab27c2ce7137d94
+    source_lines:
+    - 10
+  - key: subrule-3.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-3
+    pinpoint: rule 4.3 (3) (b)
+    text: (b) a list of witnesses whom the parties propose to examine through a discovery process;
+    text_sha256: cf8288732189a5277978c80590835f0cda773abb6670e8b2fdb25c4798934108
+    source_lines:
+    - 11
+  - key: subrule-3.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-3
+    pinpoint: rule 4.3 (3) (c)
+    text: (c) a brief statement as to whether committal for trial is in issue, and on what basis; and
+    text_sha256: 339c806e0d801e5a40a2e72a94b09cb8968b97381d536f16bd2b06fb42f0e071
+    source_lines:
+    - 12
+  - key: subrule-3.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-3
+    pinpoint: rule 4.3 (3) (d)
+    text: (d) a statement of admissions agreed upon between the parties.
+    text_sha256: ca28c41cabaaac5b87dc54287701ea4b2f4948f2efc5539037ccbc0824bcf4a5
+    source_lines:
+    - 13
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 4.3 (4)
+    heading: Absence of agreement
+    heading_source_line: 14
+    text: (4) At the conclusion of the hearing, if the parties do not agree as to the witnesses to be
+      called at the preliminary inquiry, either party may schedule a hearing in accordance with subsections
+      540(7), (8) and (9) of the Code.
+    text_sha256: 58c6226ec7772761cfc95e058ec9d5e7da8027b84d830b931408acc926f4e05a
+    source_lines:
+    - 15
+- number: '4.4'
+  title: Discovery, preliminary inquiry
+  order: 19
+  status: in_force
+  text: |-
+    4.4 (1) At any time before committal for trial, the evidence of a witness may be taken by means of a discovery process if the parties and the preliminary inquiry judge agree.
+    Official record
+    (2) Evidence taken under subrule (1) forms part of the official record of the preliminary inquiry.
+    Exception, vulnerable witness
+    (3) Subrule (1) does not apply to a witness who is
+    (a) less than 18 years old; or
+    (b) the complainant in a proceeding involving sexual or physical violence.
+  text_sha256: 0df1c38e7a5817cbd5beff9fe7206a9f4a41e0cb9e7e348cc0e65e0948b67c96
+  official_locator: https://www.ontariocourts.ca/ocj/criminal-court/criminal-rules/
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 4.4 (1)
+    text: 4.4 (1) At any time before committal for trial, the evidence of a witness may be taken by means
+      of a discovery process if the parties and the preliminary inquiry judge agree.
+    text_sha256: 8ea54406e6f1872a1a292da2a7c4e3d456afa4056e200fbff1cd943a5f00400c
+    source_lines:
+    - 1
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 4.4 (2)
+    heading: Official record
+    heading_source_line: 2
+    text: (2) Evidence taken under subrule (1) forms part of the official record of the preliminary inquiry.
+    text_sha256: 989366a3c234d9776052642bf00da008154d26d84574f77522254b360740a84a
+    source_lines:
+    - 3
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 4.4 (3)
+    heading: Exception, vulnerable witness
+    heading_source_line: 4
+    text: (3) Subrule (1) does not apply to a witness who is
+    text_sha256: 96fdb63406ead44c6d345af14d6c491533fd071b856c081a1323212525c0d369
+    source_lines:
+    - 5
+  - key: subrule-3.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-3
+    pinpoint: rule 4.4 (3) (a)
+    text: (a) less than 18 years old; or
+    text_sha256: 3df0acab9f48aea63a389182717129fd07f01b5bf0ad9f060c424221f7c6807a
+    source_lines:
+    - 6
+  - key: subrule-3.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-3
+    pinpoint: rule 4.4 (3) (b)
+    text: (b) the complainant in a proceeding involving sexual or physical violence.
+    text_sha256: a6a285f9f4ffea1960fd066fd589dd689ce4552cccd7c569cdde45d0f2ca725c
+    source_lines:
+    - 7
+- number: '4.5'
+  title: Adjournments without the accused personally appearing
+  order: 20
+  status: in_force
+  text: |-
+    4.5 (1) The Court may permit an accused person to appear in a manner other than personally appearing before the Court, if done in accordance with a procedure set out in a practice direction issued under rule 5.1 of these Rules.
+    (2) If a matter is adjourned in the absence of the accused person in accordance with a procedure set out in a practice direction, jurisdiction over the accused person will be preserved under section 485(1.1) of the Criminal Code.
+  text_sha256: cb2536af9e23c62e8ceff7ec2fdcbf5039f22cd69f8fe9dfe86ba6d38b9e098e
+  official_locator: https://www.ontariocourts.ca/ocj/criminal-court/criminal-rules/
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 4.5 (1)
+    text: 4.5 (1) The Court may permit an accused person to appear in a manner other than personally appearing
+      before the Court, if done in accordance with a procedure set out in a practice direction issued
+      under rule 5.1 of these Rules.
+    text_sha256: 2c35750e199c54a2c3404ddf4c261d27fdabc19eccd295d223deb9ddefd44f6d
+    source_lines:
+    - 1
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 4.5 (2)
+    text: (2) If a matter is adjourned in the absence of the accused person in accordance with a procedure
+      set out in a practice direction, jurisdiction over the accused person will be preserved under section
+      485(1.1) of the Criminal Code.
+    text_sha256: 9e7bc91cadbfd2a8891a7f6b98710122a384b787cda659af72a0de0f4114cd16
+    source_lines:
+    - 2
+as_of_date: &id001 2026-09-01
+verified_on: *id001
+verification_status: verified
+official_source: https://www.ontariocourts.ca/ocj/criminal-court/criminal-rules/

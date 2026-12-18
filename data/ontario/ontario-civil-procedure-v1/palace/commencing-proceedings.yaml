@@ -1,0 +1,44 @@
+issue_id: issue.commencing-proceedings
+name: Commencing proceedings
+scope: >-
+  Questions about the procedural steps used to begin an Ontario Superior Court
+  civil proceeding, from selecting an originating document through issuance
+  and the initial post-issuance stage.
+aliases:
+  - starting a civil case
+  - issuing an originating process
+  - statement of claim or notice of application
+  - beginning a court proceeding
+stages:
+  - before commencement
+  - commencement
+postures:
+  - originating document not yet issued
+  - proceeding issued and awaiting the next procedural step
+entry_cues:
+  - how to start an Ontario civil proceeding
+  - which originating document is being considered
+  - whether issuance has occurred
+  - a limitation or notice concern before commencement
+rule_groups:
+  - "14"
+  - "65"
+  - "66"
+  - "67"
+  - "68"
+  - "74"
+  - "74.1"
+  - "75"
+limits:
+  - >-
+    This room does not decide which originating process is required, whether a
+    claim is timely, whether leave or notice is required, or whether a court
+    office will issue a document.
+  - >-
+    It does not resolve service validity, filing-channel instructions, fees,
+    regional practice, or the merits of the proposed proceeding.
+coverage: skeleton
+as_of_date: 2026-07-30
+verified_on: 2026-08-04
+verification_status: needs_review
+official_source: https://www.ontario.ca/laws/regulation/900194

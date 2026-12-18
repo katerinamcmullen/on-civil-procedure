@@ -1,0 +1,163 @@
+rule_group_id: rule-group.coa-criminal-appeal-rules-8
+authority_id: authority.coa-criminal-appeal-rules
+number: '8'
+title: TIME FOR SERVING AND FILING NOTICE OF APPEAL
+order: 8
+status: in_force
+official_locator: https://www.ontariocourts.ca/coa/criminal-appeal-rules/#8_TIME_FOR_SERVING_AND_FILING_NOTICE_OF_APPEAL
+provisions:
+- number: '8'
+  title: TIME FOR SERVING AND FILING NOTICE OF APPEAL
+  order: 8
+  status: in_force
+  text: |-
+    Application
+    (1) This rule does not apply to appeals from orders made under Part XX.1 of the Code.
+    General
+    (2) Appeals shall be commenced within the deadlines set out below unless an extension of time is granted by the court or a judge.
+    Appeal from Conviction or Sentence by Convicted Person
+    (3) Where the appeal is from conviction, sentence, or both, and the appellant is the convicted person, the notice of appeal shall be filed within 30 days after the day on which the sentence is imposed.
+    (4) A convicted person will be considered to have served and filed the notice of appeal:
+    (a) In a solicitor or in-person appeal, on the date the notice of appeal is filed with the Court of Appeal in accordance with subrules 7(2)-(3).
+    (b) In an inmate appeal, on the date the notice of appeal is delivered to the senior official of the institution in which the appellant is in custody in accordance with subrule 53(2).
+    Appeal from Acquittal or Sentence by Attorney General
+    (5) Where the appeal is from acquittal or sentence, or both, the Attorney General shall serve the notice of appeal within 30 days after the day of the acquittal or the day on which the sentence is imposed, whichever is later, and shall file the notice of appeal, with proof of service, no later than 5 days after the expiration of the 30-day appeal period.
+    Appeal from Any Other Order
+    (6) Where the appeal is from any other order and the appellant is not the Attorney General, the notice of appeal shall be served and filed within 30 days after the day of the making of the order sought to be appealed.
+    (7) Parties other than the Attorney General will be considered to have served and filed the notice of appeal from any other order:
+    (a) In a solicitor or in-person appeal, on the date the notice of appeal is filed with the Court of Appeal in accordance with subrules 7(2)-(3).
+    (b) In an inmate appeal, on the date the notice of appeal is delivered to the senior official of the institution in which the appellant is in custody in accordance with subrule 53(2).
+    (8) Where the appeal is from any other order and the appellant is the Attorney General, the notice of appeal shall be served within 30 days after the day of the making of the order sought to be appealed, and the notice of appeal shall be filed, with proof of service, no later than 5 days after the expiration of the 30-day appeal period.
+  text_sha256: afd16de47617553a80390ea0c8df7886911ce7740f7ebae4df02bd027b20a6a9
+  official_locator: https://www.ontariocourts.ca/coa/criminal-appeal-rules/#8_TIME_FOR_SERVING_AND_FILING_NOTICE_OF_APPEAL
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 8 (1)
+    heading: Application
+    heading_source_line: 1
+    text: (1) This rule does not apply to appeals from orders made under Part XX.1 of the Code.
+    text_sha256: b9a78ada57f786fd7c87c95a44d3e030f72b076e5acb90aca6ba38a3e33004ec
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 8 (2)
+    heading: General
+    heading_source_line: 3
+    text: (2) Appeals shall be commenced within the deadlines set out below unless an extension of time
+      is granted by the court or a judge.
+    text_sha256: 253309f94ba60950bc0dd1c5c3d7524cb024c5c6593c77e3ad25ad27a8d603ef
+    source_lines:
+    - 4
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 8 (3)
+    heading: Appeal from Conviction or Sentence by Convicted Person
+    heading_source_line: 5
+    text: (3) Where the appeal is from conviction, sentence, or both, and the appellant is the convicted
+      person, the notice of appeal shall be filed within 30 days after the day on which the sentence is
+      imposed.
+    text_sha256: 159a8d1ee247471dcf7520a141e6dea7192106c38353dd61eea63901d712ab78
+    source_lines:
+    - 6
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 8 (4)
+    text: '(4) A convicted person will be considered to have served and filed the notice of appeal:'
+    text_sha256: 36bf165c986b701d433e47a943c2f20671c30fe5f55199af5c42a62e4ef7248b
+    source_lines:
+    - 7
+  - key: subrule-4.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-4
+    pinpoint: rule 8 (4) (a)
+    text: (a) In a solicitor or in-person appeal, on the date the notice of appeal is filed with the Court
+      of Appeal in accordance with subrules 7(2)-(3).
+    text_sha256: 6e9173b00441fd3228465af5d60fd1d140cdf02ec26f18bc8516536186971198
+    source_lines:
+    - 8
+  - key: subrule-4.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-4
+    pinpoint: rule 8 (4) (b)
+    text: (b) In an inmate appeal, on the date the notice of appeal is delivered to the senior official
+      of the institution in which the appellant is in custody in accordance with subrule 53(2).
+    text_sha256: 920f1530c4577356b37cb31147dec83a7f6c5f4259f75dbbe951ee9248918c39
+    source_lines:
+    - 9
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 8 (5)
+    heading: Appeal from Acquittal or Sentence by Attorney General
+    heading_source_line: 10
+    text: (5) Where the appeal is from acquittal or sentence, or both, the Attorney General shall serve
+      the notice of appeal within 30 days after the day of the acquittal or the day on which the sentence
+      is imposed, whichever is later, and shall file the notice of appeal, with proof of service, no later
+      than 5 days after the expiration of the 30-day appeal period.
+    text_sha256: 5e960073b43c17bc858d93229081d2968a010c06753bceacfdc05602e5bba2d4
+    source_lines:
+    - 11
+  - key: subrule-6
+    kind: subrule
+    label: (6)
+    pinpoint: rule 8 (6)
+    heading: Appeal from Any Other Order
+    heading_source_line: 12
+    text: (6) Where the appeal is from any other order and the appellant is not the Attorney General,
+      the notice of appeal shall be served and filed within 30 days after the day of the making of the
+      order sought to be appealed.
+    text_sha256: 976a46ac3bff3ca4f3fc9f0d530775f4b3df1a004de63c344f2d352e12427888
+    source_lines:
+    - 13
+  - key: subrule-7
+    kind: subrule
+    label: (7)
+    pinpoint: rule 8 (7)
+    text: '(7) Parties other than the Attorney General will be considered to have served and filed the
+      notice of appeal from any other order:'
+    text_sha256: 3c04091d00591dc17f6b6a80c47f10fc39db50860fef0c5355892f0419a84ca6
+    source_lines:
+    - 14
+  - key: subrule-7.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-7
+    pinpoint: rule 8 (7) (a)
+    text: (a) In a solicitor or in-person appeal, on the date the notice of appeal is filed with the Court
+      of Appeal in accordance with subrules 7(2)-(3).
+    text_sha256: 6e9173b00441fd3228465af5d60fd1d140cdf02ec26f18bc8516536186971198
+    source_lines:
+    - 15
+  - key: subrule-7.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-7
+    pinpoint: rule 8 (7) (b)
+    text: (b) In an inmate appeal, on the date the notice of appeal is delivered to the senior official
+      of the institution in which the appellant is in custody in accordance with subrule 53(2).
+    text_sha256: 920f1530c4577356b37cb31147dec83a7f6c5f4259f75dbbe951ee9248918c39
+    source_lines:
+    - 16
+  - key: subrule-8
+    kind: subrule
+    label: (8)
+    pinpoint: rule 8 (8)
+    text: (8) Where the appeal is from any other order and the appellant is the Attorney General, the
+      notice of appeal shall be served within 30 days after the day of the making of the order sought
+      to be appealed, and the notice of appeal shall be filed, with proof of service, no later than 5
+      days after the expiration of the 30-day appeal period.
+    text_sha256: 344074e13abde6a225ff352bed7802af112777ba097f9a32159e86bf260f1383
+    source_lines:
+    - 17
+as_of_date: &id001 2026-09-01
+verified_on: *id001
+verification_status: verified
+official_source: https://www.ontariocourts.ca/coa/criminal-appeal-rules/#8_TIME_FOR_SERVING_AND_FILING_NOTICE_OF_APPEAL

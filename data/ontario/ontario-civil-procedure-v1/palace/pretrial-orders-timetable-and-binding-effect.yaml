@@ -1,0 +1,73 @@
+issue_id: issue.pretrial-orders-timetable-and-binding-effect
+name: Pre-trial orders, timetable, and binding effect
+scope: >-
+  Rule 50.07's powers after a pre-trial does not settle the proceeding, binding
+  effect subject to injustice, and placement of an order with the record.
+aliases:
+  - Rule 50.07 pre-trial conference powers
+  - establish timetable adjourn trial or hearing
+  - case conference if timetable impractical
+  - summary judgment trial management orders
+  - pre-trial order binds unless prevent injustice
+stages:
+  - concluding an unsuccessful pre-trial conference
+  - managing the proceeding after conference
+postures:
+  - the proceeding did not settle
+  - a timetable is possible or impractical
+  - the trial or hearing date may need adjournment
+  - a party seeks departure from a binding conference order to prevent injustice
+entry_cues:
+  - establish timetable
+  - adjourn date subject to regional direction
+  - order Rule 50.13 case conference
+  - necessary or advisable conduct order including Rule 20.05
+  - copy placed with trial or application record
+governing_tests:
+  - Did the proceeding remain unsettled after the conference?
+  - Can a timetable be established, or is a Rule 50.13 conference required?
+  - Is adjournment necessary and supported by the required regional direction?
+  - Which conduct order is necessary or advisable, including a Rule 20.05 order?
+  - Is departure from the order necessary at the hearing to prevent injustice?
+  - Was a copy placed with the trial or application record?
+factual_forks:
+  - An impractical timetable routes to a case conference.
+  - Trial or hearing adjournment depends on regional judicial direction.
+  - Conference orders bind unless the hearing presider acts to prevent injustice.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.trial-and-evidence
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.pretrial-report-certification-and-lawyer-undertaking
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.rule-50-case-conference-route-agenda-and-powers
+  - relation: affects
+    target_kind: issue
+    target_id: issue.timetable-amendment-and-noncompliance
+  - relation: affects
+    target_kind: issue
+    target_id: issue.case-management-conferences
+  - relation: affects
+    target_kind: issue
+    target_id: issue.summary-judgment-trial-management-payment-and-security-directions
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-50.07
+completeness_items:
+  - Every unsettled trigger, power, condition, decision-maker, and incorporated-order branch.
+  - Binding effect, injustice exception, hearing presider, and record-copy duty.
+limits:
+  - >-
+    This room does not determine settlement, timetable practicality, adjournment
+    necessity, regional direction, advisable conduct, injustice, or record compliance.
+  - >-
+    It does not establish or amend a timetable, adjourn, convene, direct, make
+    or vary an order, or place a copy with a record.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK482

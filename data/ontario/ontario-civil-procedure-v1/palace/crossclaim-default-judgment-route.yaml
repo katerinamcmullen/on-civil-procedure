@@ -1,0 +1,43 @@
+issue_id: issue.crossclaim-default-judgment-route
+name: Crossclaim default judgment route
+scope: >-
+  The two exclusive occasions for obtaining crossclaim judgment after a
+  defendant is noted in default on the crossclaim under Rule 28.07.
+aliases:
+  - Rule 28 default of defence to crossclaim
+  - crossclaim judgment at main-action trial
+  - crossclaim judgment on motion to judge
+stages:
+  - seeking judgment after default on a crossclaim
+postures:
+  - a defendant is noted in default in respect of a crossclaim
+  - the crossclaiming defendant seeks judgment against that defendant
+entry_cues:
+  - crossclaim defendant noted in default
+  - judgment only at main-action trial
+  - motion to a judge
+governing_tests:
+  - Was the defendant noted in default specifically on the crossclaim?
+  - Is judgment sought at the main-action trial or on motion to a judge?
+factual_forks:
+  - Judgment may be obtained at the trial of the main action.
+  - The alternative route is a motion to a judge.
+edges:
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-28.07
+completeness_items:
+  - Defendant, crossclaim, noted default, crossclaiming defendant, and judgment.
+  - Main-action trial and motion-to-a-judge routes.
+limits:
+  - >-
+    This room does not establish default, determine entitlement to judgment,
+    assess evidence, or decide which permitted route is appropriate.
+  - >-
+    It does not note default, schedule a trial, bring a motion, enter or enforce
+    judgment, make an order, or update a proceeding.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK263

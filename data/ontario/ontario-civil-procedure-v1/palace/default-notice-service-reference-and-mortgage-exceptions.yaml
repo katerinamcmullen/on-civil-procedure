@@ -1,0 +1,58 @@
+issue_id: issue.default-notice-service-reference-and-mortgage-exceptions
+name: Default notice and service reference and mortgage exceptions
+scope: >-
+  Four reference-procedure and six mortgage-action exceptions to the ordinary
+  no-notice and no-service rule for a default defendant under
+  Rule 19.02 (3) (e) to (n).
+aliases:
+  - default defendant reference report confirmation notice service
+  - hearing directions reference default party notice
+  - mortgage taking account foreclosure sale notice default
+  - mortgage reference report change account service exception
+stages:
+  - applying specialized notice exceptions after default
+postures:
+  - a reference confirmation, report, opposition, or directions hearing arises
+  - a mortgage account, sale conversion, reference, report, or account change arises
+entry_cues:
+  - confirmation motion or reference report
+  - motion opposing confirmation
+  - hearing for directions on reference
+  - notice of taking account
+  - foreclosure-to-sale or mortgage reference
+  - report or change of account
+governing_tests:
+  - Which listed reference-procedure step is involved?
+  - Which listed mortgage-action step is involved?
+  - Does the cross-referenced Rule require notice or service on the default defendant?
+factual_forks:
+  - Four exceptions arise in reference procedure.
+  - Six exceptions arise in mortgage procedure.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.default-admissions-step-bar-and-consent
+  - relation: affects
+    target_kind: issue
+    target_id: issue.reference-directions-and-participation
+  - relation: affects
+    target_kind: issue
+    target_id: issue.mortgage-action-scope-and-default-reference
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-19.02
+completeness_items:
+  - Every reference exception under clauses 19.02 (3) (e) to (h).
+  - Every mortgage exception under clauses 19.02 (3) (i) to (n).
+limits:
+  - >-
+    This room does not apply a cross-referenced Rule, determine default status,
+    notice entitlement, service validity, reference posture, or mortgage posture.
+  - >-
+    It does not give notice, serve a document, take an account, conduct a
+    reference, alter a mortgage action, confirm a report, or make an order.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK163

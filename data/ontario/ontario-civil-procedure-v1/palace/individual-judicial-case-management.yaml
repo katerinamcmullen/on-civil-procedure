@@ -1,0 +1,44 @@
+issue_id: issue.individual-judicial-case-management
+name: Individual judicial case management
+scope: >-
+  Direction that one judge hear all steps and the resulting trial or hearing
+  restriction under Rule 77.06.
+aliases:
+  - particular judge manages every step Rule 77
+  - individual judicial case management
+  - managing judge cannot conduct trial without written consent
+stages:
+  - assigning individual judicial management
+  - determining who may preside at trial or hearing
+postures:
+  - an authorized judicial officer considers directing all steps to one judge
+  - the individually assigned judge may preside at the merits hearing
+entry_cues:
+  - Chief Justice Associate Chief Justice regional senior judge or designate
+  - all steps before a particular judge
+  - written consent of all parties for trial or application hearing
+governing_tests:
+  - Was an individual-management direction made by an authorized judicial officer?
+  - Have all parties given written consent for that judge to preside at the trial or hearing?
+factual_forks:
+  - The direction concerns a proceeding already assigned under Rule 77.
+  - Without every party's written consent, the managing judge cannot preside at the trial or application hearing.
+edges:
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.case-managed-motions
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-77.06
+completeness_items:
+  - Authorized individual-management direction under subrule 77.06 (1).
+  - Trial and hearing restriction under subrule 77.06 (2).
+limits:
+  - >-
+    This room does not determine authority, interpret a direction or consent,
+    select a judge, or decide whether consent should be given.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK754

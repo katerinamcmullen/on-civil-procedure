@@ -1,0 +1,63 @@
+rule_group_id: rule-group.rules-11
+authority_id: authority.rules-of-civil-procedure
+number: '11'
+title: TRANSFER OR TRANSMISSION OF INTEREST
+order: 15
+status: in_force
+official_locator: https://www.ontario.ca/laws/regulation/900194#BK95
+provisions:
+- number: '11.01'
+  title: Effect of Transfer or Transmission
+  order: 82
+  status: in_force
+  text: 11.01 Where at any stage of a proceeding the interest or liability of a party is transferred or
+    transmitted to another person by assignment, bankruptcy, death or other means, the proceeding shall
+    be stayed with respect to the party whose interest or liability has been transferred or transmitted
+    until an order to continue the proceeding by or against the other person has been obtained. R.R.O.
+    1990, Reg. 194, r. 11.01; O. Reg. 14/04, s. 9.
+  text_sha256: aa8b16d6d14217fb790183ac07723a7c06c526cced4fdb7c23c52cff62b46262
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK96
+- number: '11.02'
+  title: Order to Continue
+  order: 83
+  status: in_force
+  text: |-
+    11.02 (1) Where a transfer or transmission of the interest or liability of a party takes place while a proceeding is pending, any interested person may, on filing an affidavit verifying the transfer or transmission of interest or liability, obtain on requisition from the registrar an order to continue (Form 11A), without notice to any other party. R.R.O. 1990, Reg. 194, r. 11.02 (1).
+    (2) An order to continue shall be served forthwith on every other party. R.R.O. 1990, Reg. 194, r. 11.02 (2).
+  text_sha256: 7af0b222e4b0354800ae1fc4c8153049a634fc5684e03ed53c8551bb909bf4b7
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK97
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 11.02 (1)
+    text: 11.02 (1) Where a transfer or transmission of the interest or liability of a party takes place
+      while a proceeding is pending, any interested person may, on filing an affidavit verifying the transfer
+      or transmission of interest or liability, obtain on requisition from the registrar an order to continue
+      (Form 11A), without notice to any other party. R.R.O. 1990, Reg. 194, r. 11.02 (1).
+    text_sha256: 14f6e5304ea7afe414f5efa9c0c62d03f3122630077dc5b71cb5f046cc5ca0b1
+    source_lines:
+    - 1
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 11.02 (2)
+    text: (2) An order to continue shall be served forthwith on every other party. R.R.O. 1990, Reg. 194,
+      r. 11.02 (2).
+    text_sha256: 698a435550dc49428c106ca832c9e8ba2f024c136452a9f5daa84ecc859d3968
+    source_lines:
+    - 2
+- number: '11.03'
+  title: Failure to Obtain Order to Continue Action
+  order: 84
+  status: in_force
+  text: 11.03 Where a transfer or transmission of the interest of a plaintiff takes place while an action
+    is pending and no order to continue is obtained within a reasonable time, a defendant may move to
+    have the action dismissed for delay, and rules 24.02 to 24.05 apply, with necessary modifications.
+    R.R.O. 1990, Reg. 194, r. 11.03.
+  text_sha256: 7b9a9352f7610a8d5d42fcc753ceae570456c4cfd74cca3ac6995bab3971a444
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK98
+as_of_date: 2026-09-01
+verified_on: 2026-09-03
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK95

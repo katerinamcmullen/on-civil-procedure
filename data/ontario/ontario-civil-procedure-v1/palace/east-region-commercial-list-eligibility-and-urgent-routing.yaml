@@ -1,0 +1,97 @@
+issue_id: issue.east-region-commercial-list-eligibility-and-urgent-routing
+name: East Region Commercial List eligibility and urgent routing
+scope: >-
+  The East Region route for classifying a time-sensitive or urgent commercial
+  matter, selecting its filing location, requesting a Commercial List
+  appointment, preserving its file number and location under the Commercial
+  List title, and referring a matter too urgent for the ordinary Tuesday court.
+stages:
+  - assessing East Region Commercial List eligibility
+  - commencing or filing an eligible commercial proceeding
+  - requesting a Commercial List appointment
+  - applying the Commercial List court title without relocating the file
+postures:
+  - urgent commercial relief or a receivership proceeding is contemplated
+  - the matter is an intended or existing proceeding
+  - an appointment is sought through the Commercial List coordinator
+  - the ordinary Tuesday 9:00 a.m. route is too late or otherwise inappropriate
+factual_forks:
+  - Eligibility is always subject to team-lead or designate discretion.
+  - The source identifies six categories rather than all commercial disputes.
+  - >-
+    An urgent intended proceeding, an existing proceeding, and an ordinary
+    action use different commencement or filing routes.
+  - >-
+    The list has no separate filing office; non-bankruptcy documents use normal
+    civil filing procedures.
+  - Placement on the list changes the court title but ordinarily not the file number or location.
+  - More urgent or unsuitable 9:00 a.m. matters are referred for directions.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: affects
+    target_kind: issue
+    target_id: issue.motion-county-and-hearing-date
+  - relation: affects
+    target_kind: issue
+    target_id: issue.application-place-date-and-counterapplication
+  - relation: affects
+    target_kind: issue
+    target_id: issue.place-of-commencement-and-mortgage-county
+  - relation: affects
+    target_kind: issue
+    target_id: issue.document-issuance-filing-channels-and-place
+  - relation: affects
+    target_kind: issue
+    target_id: issue.urgent-motion-before-proceeding-commencement
+  - relation: affects
+    target_kind: issue
+    target_id: issue.interlocutory-injunction-or-mandatory-order-motion-route
+  - relation: affects
+    target_kind: issue
+    target_id: issue.receiver-definition-and-appointment-route
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-east-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-east-pd-45-commercial-list-purpose
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-east-pd-46-commercial-list-filing
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-east-pd-48-commercial-list-eligibility
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-east-pd-49-to-51-commercial-list-filing-location
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-east-pd-52-commercial-list-title
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-east-pd-53-to-54-commercial-list-appointment
+completeness_items:
+  - East Region and provincial-direction scope.
+  - Commercial List purpose and six eligibility categories.
+  - Team-lead or designate discretion over eligibility.
+  - Normal civil filing and the Ottawa Bankruptcy office distinction.
+  - Intended-proceeding, existing-proceeding and ordinary-action filing routes.
+  - Commercial List court title and the contrary-order exception for file number and location.
+  - Coordinator request, ordinary Tuesday 9:00 a.m. court and urgent referral.
+limits:
+  - >-
+    This room does not decide eligibility, urgency, forum, transfer, appointment
+    availability, or entitlement to commercial, injunctive or receivership
+    relief.
+  - >-
+    It does not interpret the listed corporate or insolvency statutes, amend a
+    title, commence or file a proceeding, send a request, schedule an
+    appearance, provide a form, or issue judicial directions.
+coverage: reviewed
+as_of_date: 2025-06-30
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/practice-direction-for-the-east-region/#Part_2A_Time-Sensitive_Commercial_Proceedings

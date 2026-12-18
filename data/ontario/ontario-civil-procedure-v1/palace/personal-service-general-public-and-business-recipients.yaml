@@ -1,0 +1,63 @@
+issue_id: issue.personal-service-general-public-and-business-recipients
+name: Personal service on general, public, and business recipients
+scope: >-
+  Personal-service recipients for ordinary individuals, municipalities, other
+  corporations, boards or commissions, outside persons carrying on Ontario
+  business, partnerships, and sole proprietorships, plus the original-document
+  rule under Rule 16.02 (1) and (2).
+aliases:
+  - personal serve individual municipality corporation board commission
+  - officer director agent control management place business
+  - outside Ontario person carrying business Ontario service
+  - partnership partner sole proprietor personal service
+  - server need not possess original document
+stages:
+  - selecting a personal-service recipient
+postures:
+  - the recipient is an ordinary individual or public body
+  - the recipient is a corporation or outside business person
+  - the recipient is a partnership or sole proprietorship
+  - the server lacks the original document
+entry_cues:
+  - leave a copy with the individual
+  - listed municipal or board official
+  - officer director agent or apparent manager
+  - partner or sole proprietor
+  - no original document needed
+governing_tests:
+  - Which listed recipient category applies?
+  - Was a copy left with a person authorized for that category?
+  - For a business-location recipient, did the person appear in control or management?
+  - For an outside person, was the recipient carrying on Ontario business for them?
+  - Is an original document being demanded from the server?
+factual_forks:
+  - Ordinary individuals receive the copy themselves unless under disability.
+  - Public and business entities use category-specific listed recipients.
+  - The server need not possess or produce the original.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.originating-process-personal-alternative-and-deemed-service
+  - relation: alternative_to
+    target_kind: issue
+    target_id: issue.personal-service-crown-attorney-general-and-absentee
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-16.02
+completeness_items:
+  - Individual recipient under clause 16.02 (1) (a).
+  - Every municipality, corporation, board, and outside-person recipient under clauses (b) to (e).
+  - Every partnership and sole-proprietorship recipient under clauses (m) and (n).
+  - Original-document possession and production rule under subrule 16.02 (2).
+limits:
+  - >-
+    This room does not classify a person or entity, determine office or agency,
+    assess apparent control, verify business activity, or validate service.
+  - >-
+    It does not identify or contact a recipient, leave a copy, effect service,
+    retrieve an original, make a factual finding, or provide business records.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK140

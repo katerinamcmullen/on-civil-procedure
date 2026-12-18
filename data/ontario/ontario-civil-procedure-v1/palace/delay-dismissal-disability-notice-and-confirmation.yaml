@@ -1,0 +1,63 @@
+issue_id: issue.delay-dismissal-disability-notice-and-confirmation
+name: Delay-dismissal disability notice and confirmation
+scope: >-
+  Expanded motion notice and public-office confirmation before dismissing an
+  action for delay where the plaintiff is under disability under Rule 24.02.
+aliases:
+  - plaintiff disability motion dismiss delay notice
+  - litigation guardian Children's Lawyer Public Guardian Trustee
+  - confirmation served takes no position judge orders otherwise
+stages:
+  - protecting a plaintiff under disability on a delay-dismissal motion
+postures:
+  - the plaintiff is under disability
+  - the litigation guardian is not the applicable public office
+  - the served public office is not the plaintiff's litigation guardian
+entry_cues:
+  - motion notice to litigation guardian
+  - additional public-office service
+  - confirmation of service and no position
+  - contrary judge order
+governing_tests:
+  - Was notice served on the plaintiff's litigation guardian?
+  - Is the guardian one of the two named public offices?
+  - Is the plaintiff a minor or under another disability?
+  - Did the additionally served office confirm service and take no position?
+  - Has a judge ordered that dismissal may proceed otherwise?
+factual_forks:
+  - >-
+    A minor engages the Children's Lawyer; another disability engages the
+    Public Guardian and Trustee.
+  - No added office service is specified when that office is already guardian.
+  - Confirmation and no position are ordinarily required before dismissal.
+  - A judge may order otherwise on the confirmation restriction.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.action-delay-dismissal-availability-and-mandatory-threshold
+  - relation: exception_to
+    target_kind: issue
+    target_id: issue.action-delay-dismissal-availability-and-mandatory-threshold
+  - relation: affects
+    target_kind: issue
+    target_id: issue.litigation-guardian-representation-duties-and-title
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-24.02
+completeness_items:
+  - Plaintiff disability, guardian, motion notice, public offices, and status branch.
+  - >-
+    Served office, non-guardian status, confirmation, no-position response,
+    dismissal restriction, and contrary judge order.
+limits:
+  - >-
+    This room does not establish disability, guardian or office status,
+    service, confirmation, position, dismissal entitlement, or judicial relief.
+  - >-
+    It does not serve notice, obtain confirmation, communicate a position,
+    bring or decide a motion, dismiss an action, or make an order.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK201

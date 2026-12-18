@@ -1,0 +1,49 @@
+issue_id: issue.northeast-short-motion-and-sudbury-adjudicator
+name: Northeast short motion and Sudbury adjudicator
+scope: >-
+  The one-hour short-motion route, timely service and filing, general
+  associate-judge jurisdiction, and the Sudbury attendance overlay.
+stages:
+  - scheduling and routing a Northeast short civil motion
+postures:
+  - the motion estimate is one hour or less
+  - Rule 37.02(2) may reserve the motion to a judge
+  - an attendance motion is returnable in Sudbury
+factual_forks:
+  - A motion at or below one hour may be scheduled on a regular motions day.
+  - Rules service and filing timelines remain applicable.
+  - Rule 37.02(2) limits associate-judge jurisdiction.
+  - Sudbury attendance motions ordinarily go to an associate judge unless relief is judge-exclusive.
+  - The registrar can identify dates by adjudicator.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: alternative_to
+    target_kind: issue
+    target_id: issue.northeast-long-motion-timetable-and-date
+  - relation: affects
+    target_kind: issue
+    target_id: issue.motion-adjudicator-jurisdiction
+  - relation: affects
+    target_kind: issue
+    target_id: issue.provincial-hearing-time-estimate-consequences
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-northeast-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-northeast-pd-8-to-9-short-motion-and-adjudicator
+completeness_items:
+  - Time boundary and Rules service and filing route.
+  - General Rule 37.02(2) jurisdiction boundary.
+  - Sudbury adjudicator and registrar-date routes.
+limits:
+  - This room does not estimate time, determine jurisdiction, or classify relief.
+  - It does not serve, file, schedule, assign, hear, or decide a motion.
+coverage: reviewed
+as_of_date: 2026-05-01
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-for-the-northeast-region/#Motions

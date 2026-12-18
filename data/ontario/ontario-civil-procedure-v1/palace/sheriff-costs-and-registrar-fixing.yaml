@@ -1,0 +1,78 @@
+issue_id: issue.sheriff-costs-and-registrar-fixing
+name: Sheriff costs and registrar fixing
+scope: >-
+  Assessment, collection, challenge, and protected prescribed fees for sheriff
+  costs, plus consent and low-fee fixing by a registrar or, for examination-in-
+  aid costs, a sheriff, under Rules 58.12, 58.13, and 60.19.
+aliases:
+  - Rule 58.12 costs of a sheriff
+  - Rule 58.13 costs fixed by registrar
+  - Rule 60.19 examination costs fixed by sheriff or registrar
+  - sheriff fee assessment and registrar costs
+stages:
+  - sheriff fee or expense claim
+  - assessment or debtor motion
+  - registrar fixing costs
+  - examination-in-aid cost fixing
+postures:
+  - a party requires a sheriff to assess a non-prescribed or unassessed charge
+  - either side seeks the sheriff-costs assessment appointment
+  - a judgment debtor challenges an enforcement fee or expense
+  - parties consent to registrar fixing or the lawyer fee falls within the monetary limit
+  - a sheriff or registrar fixes examination-in-aid costs for collection under an enforcement process
+entry_cues:
+  - subrules 58.12 (1) to (3) sheriff bill, collection bar, and assessment procedure
+  - subrules 58.12 (4) and (5) debtor motion, reduction, refund, and prescribed-fee limit
+  - Rule 58.13 registrar authority, fixed amount, bill, and receipts
+  - subrules 60.19 (3) to (5) sheriff or registrar authority, fixed amount, and bill
+governing_tests:
+  - Is the sheriff charge unprescribed or unassessed and has a party required assessment?
+  - Has assessment occurred before the sheriff attempts collection?
+  - Who seeks the appointment and does ordinary inter-party assessment procedure apply?
+  - Does a writ debtor challenge an apparently unreasonable amount and is the fee prescribed?
+  - Do all parties consent, or is the lawyer fee no more than $2,000 before HST?
+  - Is the fixing under the general registrar route or for examination-in-aid enforcement costs?
+factual_forks:
+  - Required sheriff assessment bars collection until completion.
+  - The debtor motion may occur before or after payment and can reach a Tariff A amount if unreasonable.
+  - A prescribed regulatory fee cannot be reduced or refunded through that motion.
+  - Registrar fixing by consent differs from the fixed $750-plus-disbursements route.
+  - Rule 60.19 extends the two fixing routes to a sheriff for examination-in-aid costs and requires a bill of costs.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.judgment-orders-and-costs
+  - relation: affects
+    target_kind: issue
+    target_id: issue.enforcement
+  - relation: affects
+    target_kind: issue
+    target_id: issue.costs-assessment-initiation
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-58.12
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-58.13
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-60.19
+completeness_items:
+  - Sheriff bill, assessment, collection bar, appointment, and ordinary procedure under subrules 58.12 (1) to (3).
+  - Debtor motion timing, notice, unreasonableness, available relief, and prescribed-fee limit under subrules 58.12 (4) and (5).
+  - Consent and $2,000 registrar routes, $750 amount, disbursements, bill, and receipts under Rule 58.13.
+  - Consent and $2,000 sheriff-or-registrar routes, $750 amount, disbursements, and bill under subrules 60.19 (3) to (5).
+limits:
+  - >-
+    This room does not classify a sheriff charge as prescribed, determine
+    whether it was assessed, obtain an appointment, assess costs, or authorize
+    collection.
+  - >-
+    It does not decide unreasonableness, reduce or refund a charge, calculate
+    HST, value disbursements, establish consent, or fix costs through the
+    registrar or sheriff.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194

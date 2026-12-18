@@ -1,0 +1,64 @@
+issue_id: issue.mortgage-redemption-action
+name: Mortgage redemption action
+scope: >-
+  Parties, possession, judgment and mandatory reference, payment default,
+  continued reference routes, later encumbrancers, and account consequences in
+  a redemption action under Rule 64.05.
+aliases:
+  - Rule 64.05 redemption action
+  - judgment for mortgage redemption
+  - redemption plaintiff declared foreclosed
+stages:
+  - pleading a redemption action
+  - default judgment and reference
+  - payment or foreclosure
+  - continuation against subsequent encumbrancers
+postures:
+  - an equity-of-redemption holder brings or defends the action
+  - the defendant has been noted in default
+  - the redemption plaintiff did not pay under the report
+  - the reference may continue against subsequent encumbrancers
+  - the reference finds nothing due to the defendant
+entry_cues:
+  - every redemption judgment directs a reference
+  - redemption plaintiff fails to pay
+  - continued foreclosure or sale reference
+  - nothing due to redemption defendant
+governing_tests:
+  - Were all required equity-of-redemption interests joined, apart from later-added encumbrancers?
+  - Did default judgment for redemption direct the required reference?
+  - Did the plaintiff default on payment under the report?
+  - Which continued-reference route was directed after the plaintiff was foreclosed?
+  - Did a subsequent encumbrancer attend and prove a claim?
+factual_forks:
+  - Subsequent encumbrancers are added only if the redemption plaintiff is declared foreclosed.
+  - Payment default can lead to foreclosure against the plaintiff or dismissal with costs.
+  - A continued reference follows foreclosure-action or sale-action procedure according to the relief directed.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.mortgage-action-scope-and-default-reference
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.mortgage-reference-parties-and-notice
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-64.05
+completeness_items:
+  - Parties and joined possession relief under subrules 64.05 (1) to (3).
+  - Default judgment and the mandatory reference under subrules 64.05 (4) and (5).
+  - Payment default and continued-reference choices under subrules 64.05 (6) to (8).
+  - Encumbrancer redemption time and nothing-due consequences under subrules 64.05 (9) and (10).
+limits:
+  - >-
+    This room does not identify all interests, determine the amount owing,
+    prove a claim, settle rights among defendants, or decide which post-default
+    relief should issue.
+  - >-
+    It does not enter judgment, conduct or continue a reference, declare a
+    party foreclosed, calculate time, or order possession or costs.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK638

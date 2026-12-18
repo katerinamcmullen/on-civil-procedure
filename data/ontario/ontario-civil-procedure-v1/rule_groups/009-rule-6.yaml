@@ -1,0 +1,125 @@
+rule_group_id: rule-group.rules-6
+authority_id: authority.rules-of-civil-procedure
+number: '6'
+title: CONSOLIDATION OR HEARING TOGETHER
+order: 9
+status: in_force
+official_locator: https://www.ontario.ca/laws/regulation/900194#BK62
+provisions:
+- number: '6.01'
+  title: Where Order May Be Made
+  order: 54
+  status: in_force
+  text: |-
+    6.01 (1) Where two or more proceedings are pending in the court and it appears to the court that,
+    (a) they have a question of law or fact in common;
+    (b) the relief claimed in them arises out of the same transaction or occurrence or series of transactions or occurrences; or
+    (c) for any other reason an order ought to be made under this rule,
+    the court may order that,
+    (d) the proceedings be consolidated, or heard at the same time or one immediately after the other; or
+    (e) any of the proceedings be,
+    (i) stayed until after the determination of any other of them, or
+    (ii) asserted by way of counterclaim in any other of them. R.R.O. 1990, Reg. 194, r. 6.01 (1).
+    (2) In the order, the court may give such directions as are just to avoid unnecessary costs or delay and, for that purpose, the court may dispense with service of a notice of listing for trial and abridge the time for placing an action on the trial list. R.R.O. 1990, Reg. 194, r. 6.01 (2).
+  text_sha256: f1e79ec6b93429284904a5994dcb008ca74d815323cfad2a7ce32410781c3cb0
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK63
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 6.01 (1)
+    text: |-
+      6.01 (1) Where two or more proceedings are pending in the court and it appears to the court that,
+      the court may order that,
+    text_sha256: 4b6982421b0dc8b4b337b0da263fcdf7bb7a94e6d69eaf7e9b529b5ac0657105
+    source_lines:
+    - 1
+    - 5
+  - key: subrule-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1
+    pinpoint: rule 6.01 (1) (a)
+    text: (a) they have a question of law or fact in common;
+    text_sha256: 5c01bafd608707c8a969dc1155e9ba87417474b8c075202541164779ef60a71a
+    source_lines:
+    - 2
+  - key: subrule-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1
+    pinpoint: rule 6.01 (1) (b)
+    text: (b) the relief claimed in them arises out of the same transaction or occurrence or series of
+      transactions or occurrences; or
+    text_sha256: 2d9263f0e4d34f053e1e930c16f9b0da6131afb7e7db342eaf57c3e44f775f7f
+    source_lines:
+    - 3
+  - key: subrule-1.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-1
+    pinpoint: rule 6.01 (1) (c)
+    text: (c) for any other reason an order ought to be made under this rule,
+    text_sha256: 8eee677c2c00e1e3d995134f832054228e51f5e6eadfd8f7e0e6d2199e740f96
+    source_lines:
+    - 4
+  - key: subrule-1.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-1
+    pinpoint: rule 6.01 (1) (d)
+    text: (d) the proceedings be consolidated, or heard at the same time or one immediately after the
+      other; or
+    text_sha256: 8a7ed13aa2e49e939f8d413aa2db68664658b05d218e4255cd366d8fecb6e4c6
+    source_lines:
+    - 6
+  - key: subrule-1.clause-e
+    kind: clause
+    label: (e)
+    parent_key: subrule-1
+    pinpoint: rule 6.01 (1) (e)
+    text: (e) any of the proceedings be,
+    text_sha256: ff88ac71d9d75b9b14797fb6ab9d8dfca07902aa507bbc4b8c44b875db0c5f73
+    source_lines:
+    - 7
+  - key: subrule-1.clause-e.subclause-i
+    kind: subclause
+    label: (i)
+    parent_key: subrule-1.clause-e
+    pinpoint: rule 6.01 (1) (e) (i)
+    text: (i) stayed until after the determination of any other of them, or
+    text_sha256: 83aec9e756e285f174c344b372a8a6a32ed49eec872039b0e6382c2ee6b7ea30
+    source_lines:
+    - 8
+  - key: subrule-1.clause-e.subclause-ii
+    kind: subclause
+    label: (ii)
+    parent_key: subrule-1.clause-e
+    pinpoint: rule 6.01 (1) (e) (ii)
+    text: (ii) asserted by way of counterclaim in any other of them. R.R.O. 1990, Reg. 194, r. 6.01 (1).
+    text_sha256: 65df2df09593b48b6431621eedc00471d25f1ae888debd4874731295405b8c6f
+    source_lines:
+    - 9
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 6.01 (2)
+    text: (2) In the order, the court may give such directions as are just to avoid unnecessary costs
+      or delay and, for that purpose, the court may dispense with service of a notice of listing for trial
+      and abridge the time for placing an action on the trial list. R.R.O. 1990, Reg. 194, r. 6.01 (2).
+    text_sha256: a8d5623299279625d33d5bb5f3b47950fdae08cb6eb72ac0b08166daaed2baff
+    source_lines:
+    - 10
+- number: '6.02'
+  title: Discretion of Presiding Judge
+  order: 55
+  status: in_force
+  text: 6.02 Where the court has made an order that proceedings be heard either at the same time or one
+    immediately after the other, the judge presiding at the hearing nevertheless has discretion to order
+    otherwise. R.R.O. 1990, Reg. 194, r. 6.02.
+  text_sha256: cffbd8163984982215a944d89326d910ed81c375d473d0842176a919691cb47f
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK64
+as_of_date: 2026-09-01
+verified_on: 2026-09-03
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK62

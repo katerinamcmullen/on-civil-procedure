@@ -1,0 +1,42 @@
+issue_id: issue.mandatory-estate-mediation-exemption
+name: Mandatory estate mediation exemption
+scope: >-
+  Court-ordered exemption from Rule 75.1 on a party’s motion or the court’s own
+  motion under Rule 75.1.04.
+aliases:
+  - exempt estate proceeding from mandatory mediation
+  - Rule 75.1.04 exemption motion
+  - court exempts mediation on own motion
+stages:
+  - determining whether mandatory mediation will proceed
+postures:
+  - a party seeks exemption
+  - the court considers exemption on its own motion
+entry_cues:
+  - party motion to exempt
+  - court own motion
+governing_tests:
+  - Is an exemption sought by a party or considered by the court on its own motion?
+  - Has the court made an order exempting the proceeding from Rule 75.1?
+factual_forks:
+  - The exemption may originate with a party or the court.
+edges:
+  - relation: exception_to
+    target_kind: issue
+    target_id: issue.mandatory-estate-mediation-scope-and-definitions
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-75.1.04
+completeness_items:
+  - Party-motion and court-initiated exemption routes under Rule 75.1.04.
+limits:
+  - >-
+    This room does not supply an exemption test or predict whether the court
+    will exercise its discretion.
+  - >-
+    It does not bring a motion or make an exemption order.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK711

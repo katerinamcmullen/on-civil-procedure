@@ -1,0 +1,60 @@
+issue_id: issue.east-region-pretrial-scheduling-and-materials
+name: East Region pre-trial scheduling and materials
+scope: >-
+  The East Region route for setting a civil pre-trial after the trial record,
+  preparing and exchanging the brief, posting it without court-record filing,
+  and providing a separate witness list.
+stages:
+  - setting and preparing for an East Region civil pre-trial
+postures:
+  - a trial record has been filed
+  - a party wants to request a pre-trial conference
+  - a brief, settlement update, or witness list is due
+factual_forks:
+  - A coordinator generally sets the conference without a party request.
+  - A party may nevertheless request a conference from the coordinator.
+  - The brief is served and posted to Case Center but not filed in the court record.
+  - The witness list is separate from the brief.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: affects
+    target_kind: issue
+    target_id: issue.action-pretrial-conference-scheduling
+  - relation: affects
+    target_kind: issue
+    target_id: issue.pretrial-documents-and-costs
+  - relation: affects
+    target_kind: issue
+    target_id: issue.pretrial-attendance-authority-and-agenda
+  - relation: affects
+    target_kind: issue
+    target_id: issue.case-center-scope-uploads-and-deadlines
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-east-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-east-pd-19-to-20-civil-part-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-east-pd-30-pretrial
+completeness_items:
+  - Default coordinator scheduling and party-request alternative.
+  - Five-day, 20-page, double-spacing, searchable-PDF, service, and upload requirements.
+  - Court-record exclusion, permitted excerpts and hyperlinks, and settlement update.
+  - Separate intended-witness list and connection explanation.
+limits:
+  - >-
+    This room does not determine readiness, page or format compliance,
+    document relevance, settlement status, witness necessity, or scheduling.
+  - >-
+    It does not request, set, draft, serve, file, post, hyperlink, attend, or
+    conduct a pre-trial.
+coverage: reviewed
+as_of_date: 2025-06-30
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/practice-direction-for-the-east-region/#D_Pre-Trials

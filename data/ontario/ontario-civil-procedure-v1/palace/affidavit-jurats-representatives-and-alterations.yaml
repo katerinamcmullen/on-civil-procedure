@@ -1,0 +1,60 @@
+issue_id: issue.affidavit-jurats-representatives-and-alterations
+name: Affidavit jurats, representatives, accessibility, and alterations
+scope: >-
+  Multiple deponents, corporate and partnership representatives, jurat
+  certificates for reading or interpretation, and altered affidavits under
+  Rule 4.06 (4) to (9).
+aliases:
+  - affidavit multiple deponents separate jurat same time
+  - corporate partnership affidavit officer employee member
+  - affidavit blind illiterate read understood mark jurat
+  - affidavit interpreter language alteration initial leave
+stages:
+  - taking and finalizing an affidavit
+postures:
+  - two or more deponents make one affidavit
+  - a corporation or partnership must make an affidavit as a party
+  - a deponent cannot read or see the affidavit
+  - a deponent does not understand the affidavit's language
+  - an affidavit contains an interlineation erasure or other alteration
+entry_cues:
+  - separate or combined jurat
+  - officer director member or employee representative
+  - read aloud understanding signature or mark
+  - named sworn or affirmed interpreter
+  - alteration initialled by person taking affidavit
+governing_tests:
+  - Does each deponent need a separate jurat, or were all before one person at one time?
+  - Is the representative permitted to make the required affidavit for the entity?
+  - What jurat certificate is required for a deponent who cannot read or see it?
+  - What jurat certificate and interpreter oath or affirmation are required for language?
+  - Was every alteration initialled, or is leave required to use the affidavit?
+factual_forks:
+  - >-
+    A combined jurat is available only when all deponents attend before the
+    same person at the same time.
+  - Corporate and partnership representatives come from different listed groups.
+  - Reading and interpretation require different jurat certificates.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.affidavit-form-content-and-exhibits
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-4.06
+completeness_items:
+  - Multiple-deponent jurats under subrule 4.06 (4).
+  - Corporate and partnership representatives under subrules 4.06 (5) and (6).
+  - Reading and interpretation certificates under subrules 4.06 (7) and (8).
+  - Alteration initials and leave under subrule 4.06 (9).
+limits:
+  - >-
+    This room does not choose a representative, assess capacity or understanding,
+    qualify an interpreter, verify presence, authenticate initials, or grant leave.
+  - >-
+    It does not take, certify, interpret, alter, or seek leave to use an affidavit.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK45

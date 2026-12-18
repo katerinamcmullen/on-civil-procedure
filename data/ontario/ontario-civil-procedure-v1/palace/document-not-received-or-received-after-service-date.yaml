@@ -1,0 +1,62 @@
+issue_id: issue.document-not-received-or-received-after-service-date
+name: Document not received or received after service date
+scope: >-
+  Showing lack or delay of actual notice despite Rules-compliant service in
+  support of default relief, an extension, or an adjournment under Rule 16.07.
+aliases:
+  - served document did not come notice
+  - document notice later than actual deemed service
+  - set aside consequences default document not received
+  - extension time adjournment delayed notice
+stages:
+  - seeking relief after service without timely actual notice
+postures:
+  - service complied with the Rules
+  - the document did not reach the person's notice
+  - actual notice came later than the actual or deemed service date
+  - default, time, or adjournment relief is sought
+entry_cues:
+  - no actual notice despite service
+  - late actual notice
+  - set aside default consequences
+  - extension of time
+  - adjournment request
+governing_tests:
+  - Was the person served in accordance with the Rules?
+  - Did the document never come to the person's notice?
+  - Did it instead arrive after the actual or deemed service time?
+  - Is the showing made for default relief, a time extension, or an adjournment?
+factual_forks:
+  - Complete absence of actual notice and delayed notice are separate branches.
+  - The showing may support any of three specified procedural relief routes.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.service
+  - relation: affects
+    target_kind: issue
+    target_id: issue.pleadings-and-default
+  - relation: affects
+    target_kind: issue
+    target_id: issue.computation-and-extension-of-time
+  - relation: affects
+    target_kind: issue
+    target_id: issue.trial-attendance-and-adjournment
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-16.07
+completeness_items:
+  - Rules-compliant service premise and both actual-notice branches under clauses 16.07 (a) and (b).
+  - Default, extension, and adjournment procedural uses.
+limits:
+  - >-
+    This room does not decide actual notice, timing, credibility, default
+    consequences, extension entitlement, adjournment, or any underlying merits.
+  - >-
+    It does not set aside default, extend time, adjourn a matter, gather
+    evidence, determine service facts, or make an order.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK147

@@ -1,0 +1,49 @@
+issue_id: issue.rule-21-promptness-and-costs
+name: Rule 21 promptness and costs
+scope: >-
+  The prompt-motion requirement and possible costs consequence for delay under
+  Rule 21.02.
+aliases:
+  - Rule 21 motion made promptly
+  - delayed motion affects costs award
+  - failure promptness determination before trial
+stages:
+  - timing a Rule 21 motion
+  - awarding costs after delay
+postures:
+  - a Rule 21.01 motion was not made promptly
+entry_cues:
+  - promptness requirement
+  - delay considered on costs
+governing_tests:
+  - Was the Rule 21.01 motion made promptly?
+  - Should any lack of promptness be considered in the costs award?
+factual_forks:
+  - Delay may affect costs without creating an automatic disposition.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.pretrial-pleading-question-of-law-determination
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.rule-21-factums-and-service-times
+  - relation: affects
+    target_kind: issue
+    target_id: issue.costs-discretion-and-factors
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-21.02
+completeness_items:
+  - Motion scope, promptness obligation, delay, court consideration, and costs.
+limits:
+  - >-
+    This room does not determine promptness, excuse delay, assess prejudice,
+    decide costs entitlement, choose an indemnity basis, or quantify costs.
+  - >-
+    It does not schedule or decide a motion, extend time, fix or award costs,
+    require payment, or make an order.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK183

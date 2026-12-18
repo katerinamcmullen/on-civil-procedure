@@ -1,0 +1,48 @@
+issue_id: issue.central-west-civil-mode-and-change
+name: Central West civil mode and change
+scope: >-
+  Presumptive attendance modes for Central West civil events and the timing
+  and exceptional-circumstances route for requesting a different mode.
+stages:
+  - identifying the mode of a Central West civil event
+  - seeking a different mode before the hearing
+postures:
+  - the event is a trial, pre-trial, case-management event, motion, application, or urgent request
+  - a party seeks a mode change at least 14 days before the event
+  - a party seeks a later change because of an emergency
+factual_forks:
+  - Trials and short or long motions and applications are presumptively in person.
+  - Pre-trials, case-management events, and Assignment Court are presumptively virtual.
+  - Consent or unopposed motions and urgent-motion requests are presumptively in writing.
+  - Exceptional circumstances are required for a mode change.
+  - A request inside 14 days requires an emergency.
+  - A granted request may cause rescheduling.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: affects
+    target_kind: issue
+    target_id: issue.method-of-attendance-and-objections
+  - relation: affects
+    target_kind: issue
+    target_id: issue.provincial-civil-hearing-mode-framework
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-west-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-west-pd-civil-modes-and-change
+completeness_items:
+  - Presumptive civil modes by listed event type.
+  - Exceptional-circumstances standard and 14-day timing branch.
+  - Emergency exception and rescheduling consequence.
+limits:
+  - This room does not determine whether circumstances are exceptional or an emergency.
+  - It does not request, grant, change, schedule, or conduct an appearance.
+coverage: reviewed
+as_of_date: 2026-06-01
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-for-the-central-west-region/#A_Mode_of_Proceedings

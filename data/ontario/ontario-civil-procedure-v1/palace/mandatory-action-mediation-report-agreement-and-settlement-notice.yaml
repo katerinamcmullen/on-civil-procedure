@@ -1,0 +1,62 @@
+issue_id: issue.mandatory-action-mediation-report-agreement-and-settlement-notice
+name: Mandatory action-mediation report, agreement, and settlement notice
+scope: >-
+  Mediator reporting and possible delisting, signed agreements, and the
+  defendant's event-based settlement-notice periods under Rule 24.1.15 (1) to
+  (4).
+aliases:
+  - Rule 24.1 mediator report within ten days
+  - coordinator removes non-reporting mediator
+  - mediation agreement signed parties lawyers
+  - defendant settlement notice unconditional conditional ten days
+stages:
+  - recording the outcome of mandatory action mediation
+postures:
+  - mediation has concluded
+  - some or all issues have been resolved by agreement
+  - the agreement settles the action conditionally or unconditionally
+entry_cues:
+  - report to coordinator and parties
+  - signed mediation agreement
+  - settlement notice after signature or condition satisfaction
+governing_tests:
+  - Did the mediator report to the coordinator and parties within ten days after conclusion?
+  - Did reporting default lead the coordinator to consider removing the mediator?
+  - Is an agreement resolving some or all issues signed by parties or lawyers?
+  - If the agreement settles the action, is it unconditional or conditional?
+  - Did the defendant file the prescribed notice within ten days after the applicable event?
+factual_forks:
+  - Timely reporting completes the mediator's outcome duty.
+  - Reporting default permits, but does not require, removal from the county list.
+  - An issue-resolving agreement must be signed by parties or lawyers.
+  - >-
+    An unconditional settlement measures from signature; a conditional
+    settlement measures from condition satisfaction.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.mandatory-action-mediation-attendance-insurer-and-settlement-authority
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.mandatory-action-mediation-agreement-nonperformance
+  - relation: affects
+    target_kind: issue
+    target_id: issue.settlement-and-offers
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-24.1.15
+completeness_items:
+  - Conclusion, period, report, every recipient, non-reporting, coordinator power, and list.
+  - Agreement scope, signature, parties, lawyers, and every settlement-notice branch.
+limits:
+  - >-
+    This room does not determine conclusion, reporting compliance, delisting,
+    agreement validity, settlement scope, condition satisfaction, or timing.
+  - >-
+    It does not report, remove a mediator, negotiate or sign an agreement,
+    calculate a date, file notice, settle an action, or update a proceeding.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK223

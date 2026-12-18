@@ -1,0 +1,699 @@
+rule_group_id: rule-group.scj-criminal-rules-5
+authority_id: authority.scj-criminal-rules
+number: '5'
+title: Service of Documents
+order: 5
+status: in_force
+official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+provisions:
+- number: '5.01'
+  title: General Rules for Manner of Service
+  order: 21
+  status: in_force
+  text: |-
+    Notices of Application
+    5.01 (1) A notice of application that includes an application for certiorari, habeas corpus, mandamus, procedendo, or prohibition shall be served on the court, judge, justice, coroner, or other person who issued the subpoena or warrant, conducted the inquisition or made the other order or determination or the person in charge of the place where the applicant or respondent is in custody by email, or by any other electronic means permitted by the Court.
+    (2) Where a party is unable to serve a document electronically, personal service is acceptable.
+    (3) Unless otherwise directed by the Court, a notice of application that includes an application to quash a warrant, conviction, subpoena, order, or determination, shall be served upon the Manager of Court Operations at the place where the warrant, conviction, subpoena, order, or determination was made:
+    (a) by mailing a copy to the office of the Manager of Court Operations; or
+    (b) by leaving a copy of such notice of application at the office of the Manager of Court Operations; or
+    (c) by any electronic means authorized by the Manager of Court Operations for filing.
+    Notices of Appeal
+    (4) Where the appellant is the Attorney General, the notice of appeal shall be served personally on each person in respect of whom an appeal is brought against an acquittal, order of dismissal of or staying proceedings on an information, sentence or other final order or other determination, as the case may be.
+    All Other Documents
+    (5) Unless personal service is required, a document may be served on a party by email.
+  text_sha256: 5aa7ec1da0974fe11f3411c92787d82145e8168bf3021a6dcf2dfa25ac882af4
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 5.01 (1)
+    heading: Notices of Application
+    heading_source_line: 1
+    text: 5.01 (1) A notice of application that includes an application for certiorari, habeas corpus,
+      mandamus, procedendo, or prohibition shall be served on the court, judge, justice, coroner, or other
+      person who issued the subpoena or warrant, conducted the inquisition or made the other order or
+      determination or the person in charge of the place where the applicant or respondent is in custody
+      by email, or by any other electronic means permitted by the Court.
+    text_sha256: 1ea53a8c688df2403695c648c89c6d84c21a63f03b6abef46dfe2bfeb2ca69b7
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 5.01 (2)
+    text: (2) Where a party is unable to serve a document electronically, personal service is acceptable.
+    text_sha256: 8eab38d2cdcfcfe1115170d1afdd085089a4eeeb3b0ad093211b4c9b578b7fa3
+    source_lines:
+    - 3
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 5.01 (3)
+    text: '(3) Unless otherwise directed by the Court, a notice of application that includes an application
+      to quash a warrant, conviction, subpoena, order, or determination, shall be served upon the Manager
+      of Court Operations at the place where the warrant, conviction, subpoena, order, or determination
+      was made:'
+    text_sha256: e0d7f6fa1258f44aef9362fa89e0a623a55e64c1291db726c89d26b60cd8e297
+    source_lines:
+    - 4
+  - key: subrule-3.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-3
+    pinpoint: rule 5.01 (3) (a)
+    text: (a) by mailing a copy to the office of the Manager of Court Operations; or
+    text_sha256: 2cfa2b3f464c89f8f60e2e8780ec134f7fe9db642db3d5c2eadb9437dc31b397
+    source_lines:
+    - 5
+  - key: subrule-3.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-3
+    pinpoint: rule 5.01 (3) (b)
+    text: (b) by leaving a copy of such notice of application at the office of the Manager of Court Operations;
+      or
+    text_sha256: 018dcb5e49968c581c7bf405528cf093fd25e8961e3d60976e45425fd56e2d50
+    source_lines:
+    - 6
+  - key: subrule-3.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-3
+    pinpoint: rule 5.01 (3) (c)
+    text: (c) by any electronic means authorized by the Manager of Court Operations for filing.
+    text_sha256: b65d42190759802711315d149fbedfcf4547a644dc8a8bd41a487e611d6a0ad3
+    source_lines:
+    - 7
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 5.01 (4)
+    heading: Notices of Appeal
+    heading_source_line: 8
+    text: (4) Where the appellant is the Attorney General, the notice of appeal shall be served personally
+      on each person in respect of whom an appeal is brought against an acquittal, order of dismissal
+      of or staying proceedings on an information, sentence or other final order or other determination,
+      as the case may be.
+    text_sha256: 3c2a066551061e22e78a87902572907e340e82043c315b3b767f2b9fc363c6f3
+    source_lines:
+    - 9
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 5.01 (5)
+    heading: All Other Documents
+    heading_source_line: 10
+    text: (5) Unless personal service is required, a document may be served on a party by email.
+    text_sha256: f5aac2f78093a52f7eeaf8035e29ff953e5cdf63305cfdc88eda15206af6dee3
+    source_lines:
+    - 11
+- number: '5.02'
+  title: Effective Service
+  order: 22
+  status: in_force
+  text: |-
+    Personal Service
+    5.02 (1) Where personal service of a document is permitted or required, it is effective only if service is made:
+    (a) on an individual, other than a person under disability, by leaving a copy of the document with the individual;
+    (b) on any corporation, by leaving a copy of the document with an officer, director or agent of the corporation, or with a person at any place of business of the corporation who appears to be in control or management of the place of business;
+    (c) on any judge or justice, by leaving a copy of the document with a person in charge of the court office in the place where the adjudication was made;
+    (d) on the Attorney General of Canada, by leaving a copy of the document with the regional office of the Attorney General of Canada located in Toronto or Ottawa or, any staff office of the Attorney General of Canada in the region where the adjudication was made or, the office of the prosecutor retained by the Attorney General of Canada having carriage of the proceedings; and,
+    (e) on the Attorney General of Ontario, by leaving a copy of the document at the office of the Crown Attorney in the place where the adjudication was made, or at the Crown Law Office (Criminal Law) of the Ministry of the Attorney General.
+    (2) A person effecting personal service of a document need not produce or possess the original document.
+    Email Service, Where Personal Service Not Required
+    (3) Service of a document by email is effective only if the email message includes:
+    (a) the sender’s name, address, telephone number, and email address;
+    (b) the date and time of transmission;
+    (c) the name and telephone number of a person to contact in the event of transmission problems; and
+    (d) a statement that the recipient shall comply with subrule 5.02(4) and acknowledge receipt of the document(s).
+    (4) A party who is served in accordance with subrule 5.02(3) shall respond by email, accepting service and confirming the date of acceptance.
+    (5) Where a document is served electronically, it is deemed to be effective on the day it is sent, except where it is sent after 4 p.m. or at any time on a holiday, in which case it is deemed to have been made on the next day that is not a holiday.
+    Service by Mail
+    (6) Where email or personal service are not required a document may be served by mail under these rules by sending the document by prepaid first-class mail or by registered or certified mail.
+    (7) Service of a document by mail, except under subrule 5.03(3), is effective on the fifth day after the document is mailed.
+  text_sha256: 403824fa75ba9bf2460cef83f81547f3804e2c723c51ee83e1081ddfa04ef408
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 5.02 (1)
+    heading: Personal Service
+    heading_source_line: 1
+    text: '5.02 (1) Where personal service of a document is permitted or required, it is effective only
+      if service is made:'
+    text_sha256: 03544419fb15e6522f2b943376bad1801f0a58eb14abed79e4761e8d64a2dc96
+    source_lines:
+    - 2
+  - key: subrule-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1
+    pinpoint: rule 5.02 (1) (a)
+    text: (a) on an individual, other than a person under disability, by leaving a copy of the document
+      with the individual;
+    text_sha256: 909246b96a0395657425c9684c4d4ba5642e51ac436d5ad82af8eed43eb5d56f
+    source_lines:
+    - 3
+  - key: subrule-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1
+    pinpoint: rule 5.02 (1) (b)
+    text: (b) on any corporation, by leaving a copy of the document with an officer, director or agent
+      of the corporation, or with a person at any place of business of the corporation who appears to
+      be in control or management of the place of business;
+    text_sha256: 1a9959e714398375c2b24c09de88b8bd0a21f3b5a2976c2be7e26f9ef092e008
+    source_lines:
+    - 4
+  - key: subrule-1.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-1
+    pinpoint: rule 5.02 (1) (c)
+    text: (c) on any judge or justice, by leaving a copy of the document with a person in charge of the
+      court office in the place where the adjudication was made;
+    text_sha256: 291067f73bf1f0568bf9a55da61221649c411226126cd72ae8097753370bffe5
+    source_lines:
+    - 5
+  - key: subrule-1.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-1
+    pinpoint: rule 5.02 (1) (d)
+    text: (d) on the Attorney General of Canada, by leaving a copy of the document with the regional office
+      of the Attorney General of Canada located in Toronto or Ottawa or, any staff office of the Attorney
+      General of Canada in the region where the adjudication was made or, the office of the prosecutor
+      retained by the Attorney General of Canada having carriage of the proceedings; and,
+    text_sha256: 9246b1b49e97f5978b3ab41a75efb9ab3072ffdfe719a8ff7a68b14625a91c04
+    source_lines:
+    - 6
+  - key: subrule-1.clause-e
+    kind: clause
+    label: (e)
+    parent_key: subrule-1
+    pinpoint: rule 5.02 (1) (e)
+    text: (e) on the Attorney General of Ontario, by leaving a copy of the document at the office of the
+      Crown Attorney in the place where the adjudication was made, or at the Crown Law Office (Criminal
+      Law) of the Ministry of the Attorney General.
+    text_sha256: c977edeab312aaa3eeb9b5929718d74fb6ae01f23dd344f98a4ae5c054a10d21
+    source_lines:
+    - 7
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 5.02 (2)
+    text: (2) A person effecting personal service of a document need not produce or possess the original
+      document.
+    text_sha256: 16ec3f3e7a9314e726b50f26616fb604d493ae0a1bac92d3a93cfb03ef32b1e7
+    source_lines:
+    - 8
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 5.02 (3)
+    heading: Email Service, Where Personal Service Not Required
+    heading_source_line: 9
+    text: '(3) Service of a document by email is effective only if the email message includes:'
+    text_sha256: 9470291018ffa28ce39ebf98bbb578a74b437f2be6b93bfa7f0832f943c8c4c0
+    source_lines:
+    - 10
+  - key: subrule-3.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-3
+    pinpoint: rule 5.02 (3) (a)
+    text: (a) the sender’s name, address, telephone number, and email address;
+    text_sha256: f2a45ddb7b9c468fe8d63e1355f89b8d58917866afeaa22ac3cddb75b83da0aa
+    source_lines:
+    - 11
+  - key: subrule-3.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-3
+    pinpoint: rule 5.02 (3) (b)
+    text: (b) the date and time of transmission;
+    text_sha256: 39ca5cf8d203b697064b38b7c47c7e8d0f3aaf604ee67f2532cfb24c2b24eae6
+    source_lines:
+    - 12
+  - key: subrule-3.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-3
+    pinpoint: rule 5.02 (3) (c)
+    text: (c) the name and telephone number of a person to contact in the event of transmission problems;
+      and
+    text_sha256: 902ee215f22ebeea7e7638226981446f16af6a55098e6bef7afa73a2aae05b60
+    source_lines:
+    - 13
+  - key: subrule-3.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-3
+    pinpoint: rule 5.02 (3) (d)
+    text: (d) a statement that the recipient shall comply with subrule 5.02(4) and acknowledge receipt
+      of the document(s).
+    text_sha256: 146675d06873aa2e079275f016202941ceb48baeddf95e057a2bc40003ff8803
+    source_lines:
+    - 14
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 5.02 (4)
+    text: (4) A party who is served in accordance with subrule 5.02(3) shall respond by email, accepting
+      service and confirming the date of acceptance.
+    text_sha256: d8ae18cf3c04a7e1da495c878736e488ac20df022e6b5f1cbf1c912843906823
+    source_lines:
+    - 15
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 5.02 (5)
+    text: (5) Where a document is served electronically, it is deemed to be effective on the day it is
+      sent, except where it is sent after 4 p.m. or at any time on a holiday, in which case it is deemed
+      to have been made on the next day that is not a holiday.
+    text_sha256: 049ed2c5690c0f23094965cb176d51ecd66576477a919b237a7156c8d1a53cba
+    source_lines:
+    - 16
+  - key: subrule-6
+    kind: subrule
+    label: (6)
+    pinpoint: rule 5.02 (6)
+    heading: Service by Mail
+    heading_source_line: 17
+    text: (6) Where email or personal service are not required a document may be served by mail under
+      these rules by sending the document by prepaid first-class mail or by registered or certified mail.
+    text_sha256: 53a5d612e49f692dd058c7860d397046dae704dcb3f4176571dbc4edca194869
+    source_lines:
+    - 18
+  - key: subrule-7
+    kind: subrule
+    label: (7)
+    pinpoint: rule 5.02 (7)
+    text: (7) Service of a document by mail, except under subrule 5.03(3), is effective on the fifth day
+      after the document is mailed.
+    text_sha256: 6a556d430790a839eb1e66a31ba9832a4f8ec59ceb3ed88418ed9a9cb9bc6cfb
+    source_lines:
+    - 19
+- number: '5.03'
+  title: Alternatives to Personal Service or Email
+  order: 23
+  status: in_force
+  text: |-
+    Where Available
+    5.03 (1) Where these rules or an order of the Court permit service by an alternative to personal service or email, service shall be made in accordance with this rule.
+    Service at Place of Residence
+    (2) Where an attempt is made to effect personal service at a person’s place of residence and for any reason personal service cannot be effected, the document may be served by:
+    (a) leaving a copy, in a sealed envelope addressed to the person, at the place of residence with anyone who appears to be an adult member of the same household; and,
+    (b) on the same day or the following day mailing another copy of the document to the person at the place of residence,
+    and service in this manner is effective on the fifth day after the document is mailed.
+    Service by Mail to Last Known Address
+    (3) Service of a document may be made by sending a copy of the document together with an acknowledgment of receipt card (Form 6) by mail to the last known address of the person to be served, but service by mail under this subrule is effective:
+    (a) only if the acknowledgment of receipt card or a post office receipt bearing a signature that purports to be the signature of the person to be served is received by the sender; and,
+    (b) on the date on which the sender first receives either receipt, signed as provided by subrule 5.03(3)(a).
+    Service on a Corporation
+    (4) Where the head office or principal place of business of a corporation cannot be found, service may be made on the corporation by mailing a copy of the document to the last address registered with the Government of Ontario or the Government of Canada.
+  text_sha256: ca401aedf9ad7822e373d29dc359c489aa3ccc02e60ae5b89599c94c086dc7a0
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 5.03 (1)
+    heading: Where Available
+    heading_source_line: 1
+    text: 5.03 (1) Where these rules or an order of the Court permit service by an alternative to personal
+      service or email, service shall be made in accordance with this rule.
+    text_sha256: 2d21287896320dd4267c46f8ac53facbc57822229616e93f11a32484359642e5
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 5.03 (2)
+    heading: Service at Place of Residence
+    heading_source_line: 3
+    text: |-
+      (2) Where an attempt is made to effect personal service at a person’s place of residence and for any reason personal service cannot be effected, the document may be served by:
+      and service in this manner is effective on the fifth day after the document is mailed.
+    text_sha256: eb73a667fba1d4a30ac7ed8a4d34b80bfa199f0ea30112f420d2d25fa61edb60
+    source_lines:
+    - 4
+    - 7
+  - key: subrule-2.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-2
+    pinpoint: rule 5.03 (2) (a)
+    text: (a) leaving a copy, in a sealed envelope addressed to the person, at the place of residence
+      with anyone who appears to be an adult member of the same household; and,
+    text_sha256: bce4cecc332782c39d7a5602cb38af410b72daee4720c38d0abcb1002cd9d6bc
+    source_lines:
+    - 5
+  - key: subrule-2.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-2
+    pinpoint: rule 5.03 (2) (b)
+    text: (b) on the same day or the following day mailing another copy of the document to the person
+      at the place of residence,
+    text_sha256: 7429a6c95ac55e79922142d5ef15d018875be74aafcc4c5afa4d31949738c5b0
+    source_lines:
+    - 6
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 5.03 (3)
+    heading: Service by Mail to Last Known Address
+    heading_source_line: 8
+    text: '(3) Service of a document may be made by sending a copy of the document together with an acknowledgment
+      of receipt card (Form 6) by mail to the last known address of the person to be served, but service
+      by mail under this subrule is effective:'
+    text_sha256: ae57052741d602b879984d04dfd85323a55848dc7ec8e1306acada42ecf4aa15
+    source_lines:
+    - 9
+  - key: subrule-3.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-3
+    pinpoint: rule 5.03 (3) (a)
+    text: (a) only if the acknowledgment of receipt card or a post office receipt bearing a signature
+      that purports to be the signature of the person to be served is received by the sender; and,
+    text_sha256: 3c285684f56d81434edbe40c7018c9dbb25a67c5a9c5592484bfb46b787c8ba6
+    source_lines:
+    - 10
+  - key: subrule-3.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-3
+    pinpoint: rule 5.03 (3) (b)
+    text: (b) on the date on which the sender first receives either receipt, signed as provided by subrule
+      5.03(3)(a).
+    text_sha256: c31d8ec5c319986e5e6a120243b2cc021d2ade20b1476a832ab8ccab1e2143fd
+    source_lines:
+    - 11
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 5.03 (4)
+    heading: Service on a Corporation
+    heading_source_line: 12
+    text: (4) Where the head office or principal place of business of a corporation cannot be found, service
+      may be made on the corporation by mailing a copy of the document to the last address registered
+      with the Government of Ontario or the Government of Canada.
+    text_sha256: 7e9bb07066b18d2059ea74c85fb36c3c70d875c1ebbdb21946398015ad6defd1
+    source_lines:
+    - 13
+- number: '5.04'
+  title: Substituted Service or Dispensing with Service
+  order: 24
+  status: in_force
+  text: |-
+    Where Order May be Made
+    5.04 (1) Where it appears to the Court that it is impractical for any reason to effect prompt service of any document required to be served personally, by email or any other means provided under these rules, the Court may make an order for substituted service or, where necessary in the interests of justice, may dispense with service.
+    Effective Date of Service
+    (2) In an order for substituted service, the Court shall specify when service in accordance with the order is effective.
+    (3) Where an order is made dispensing with service of a document, the document shall be deemed to have been served on the date of the order for the purpose of the computation of time under these rules.
+  text_sha256: 2aca81f7d86228285628afb01ba70b11d2506caada1fb31da56ba640ecd06c4c
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 5.04 (1)
+    heading: Where Order May be Made
+    heading_source_line: 1
+    text: 5.04 (1) Where it appears to the Court that it is impractical for any reason to effect prompt
+      service of any document required to be served personally, by email or any other means provided under
+      these rules, the Court may make an order for substituted service or, where necessary in the interests
+      of justice, may dispense with service.
+    text_sha256: e9f0801bac256b9f39667b4af15b090f7efca2bfbbf1f8ae7234bc58459811a0
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 5.04 (2)
+    heading: Effective Date of Service
+    heading_source_line: 3
+    text: (2) In an order for substituted service, the Court shall specify when service in accordance
+      with the order is effective.
+    text_sha256: 0bd71bdd6c6a82e61c63ea53e1df5a2bebc4948927a12301ebd8cdce126eaa11
+    source_lines:
+    - 4
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 5.04 (3)
+    text: (3) Where an order is made dispensing with service of a document, the document shall be deemed
+      to have been served on the date of the order for the purpose of the computation of time under these
+      rules.
+    text_sha256: f79ef2974f679ab4d58710cd568bfbbdb2e0085ccc98872543c62d4b524779c6
+    source_lines:
+    - 5
+- number: '5.05'
+  title: Service on Counsel of Record
+  order: 25
+  status: in_force
+  text: |-
+    5.05 (1) Service of a document on the counsel of record for a party may be made:
+    (a) by emailing a copy to counsel’s office in accordance with subrule 5.02(3);
+    (b) by mailing a copy to counsel’s office in accordance with subrule 5.02(6); or,
+    (c) by leaving a copy with counsel or an employee in counsel’s office in accordance with subrule 5.05(2).
+    (2) Where service on a party who has counsel is made by leaving a copy of the document with counsel, or an employee in counsel’s office, service is effective only if acceptance of service and the date of acceptance is endorsed, or otherwise noted on the document, or a copy of it.
+    (3) By accepting service counsel shall be deemed to represent to the Court that they have the authority to accept service on behalf of the client.
+  text_sha256: 09cb9fb0f9a5d1edca4eb95f3266f7613762245b9ca850085b7199cdd730a518
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 5.05 (1)
+    text: '5.05 (1) Service of a document on the counsel of record for a party may be made:'
+    text_sha256: aabe4cb8707cfdb4019c20d4442c10d09d184f4404e839aeef6867e7818d26cc
+    source_lines:
+    - 1
+  - key: subrule-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1
+    pinpoint: rule 5.05 (1) (a)
+    text: (a) by emailing a copy to counsel’s office in accordance with subrule 5.02(3);
+    text_sha256: 27663f7c72d34cbc9b0319c2de35b6e78d10d789ec5abb3ee9c236f2723b9d05
+    source_lines:
+    - 2
+  - key: subrule-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1
+    pinpoint: rule 5.05 (1) (b)
+    text: (b) by mailing a copy to counsel’s office in accordance with subrule 5.02(6); or,
+    text_sha256: 5c82e9d6fdde6e89489c2dbab1e649450f8ae188c43fa2d3db119ddf16c4605e
+    source_lines:
+    - 3
+  - key: subrule-1.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-1
+    pinpoint: rule 5.05 (1) (c)
+    text: (c) by leaving a copy with counsel or an employee in counsel’s office in accordance with subrule
+      5.05(2).
+    text_sha256: 25ada205cbe3e1c2b8c505707a22097bd22a77882f26c626d0c43a1eb6fb3886
+    source_lines:
+    - 4
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 5.05 (2)
+    text: (2) Where service on a party who has counsel is made by leaving a copy of the document with
+      counsel, or an employee in counsel’s office, service is effective only if acceptance of service
+      and the date of acceptance is endorsed, or otherwise noted on the document, or a copy of it.
+    text_sha256: e37dd4abf49811e5beb92ee2e3f872b14246f525ed4f7a79e7558e1cdf0ca64f
+    source_lines:
+    - 5
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 5.05 (3)
+    text: (3) By accepting service counsel shall be deemed to represent to the Court that they have the
+      authority to accept service on behalf of the client.
+    text_sha256: e6a89f5f26a5a19355b008ed8ffe3fe1c46b788513a196872fd2943892343d24
+    source_lines:
+    - 6
+- number: '5.06'
+  title: Where Document Does Not Reach Person Served
+  order: 26
+  status: in_force
+  text: |-
+    5.06 Even though a person has been served with a document in accordance with these rules, the person may show on a motion to set aside the consequences of default, for an extension of time, or in support of a request for an adjournment, that the document:
+    (a) did not come to the notice of the person; or,
+    (b) came to the notice of the person only at some time later than when it was served or is deemed to have been served.
+  text_sha256: 64237a39f8317ef98dec3c51e5dd3ce246cac770e0875b2e63d0b7b93b1faa96
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+  root_source_lines:
+  - 1
+  passages:
+  - key: clause-a
+    kind: clause
+    label: (a)
+    pinpoint: rule 5.06 (a)
+    text: (a) did not come to the notice of the person; or,
+    text_sha256: 2bbd4def31ed1eedc3740ab4de38365e4215c5193ba9000c29392d95827e9449
+    source_lines:
+    - 2
+  - key: clause-b
+    kind: clause
+    label: (b)
+    pinpoint: rule 5.06 (b)
+    text: (b) came to the notice of the person only at some time later than when it was served or is deemed
+      to have been served.
+    text_sha256: 0c098e503c30548e46c0ab4a8f9be6dbf7c3fc62ff6f5cfebc932fabe1a25526
+    source_lines:
+    - 3
+- number: '5.07'
+  title: Validating Service
+  order: 27
+  status: in_force
+  text: |-
+    5.07 Where a document has been served in a manner other than one authorized by these rules or an order, the Court may make an order validating the service where the Court is satisfied that:
+    (a) the document came to the notice of the person to be served; or,
+    (b) the document was served in such a manner that it would have come to the notice of the person to be served, except for the person’s own attempts to evade service.
+  text_sha256: d7a74375adc73ec7f1f72e31d7ca60f037f42992ebec58cef84c3fd7e4f80858
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+  root_source_lines:
+  - 1
+  passages:
+  - key: clause-a
+    kind: clause
+    label: (a)
+    pinpoint: rule 5.07 (a)
+    text: (a) the document came to the notice of the person to be served; or,
+    text_sha256: 6805a9c6cc7da01c411d50113f2ad4691c19bd0a6f4ae30217fe354efb1262f6
+    source_lines:
+    - 2
+  - key: clause-b
+    kind: clause
+    label: (b)
+    pinpoint: rule 5.07 (b)
+    text: (b) the document was served in such a manner that it would have come to the notice of the person
+      to be served, except for the person’s own attempts to evade service.
+    text_sha256: 174e68ced3ee1f3bb775e03fd011a048fa0158c0d413344049a6b3bdaebd1a5a
+    source_lines:
+    - 3
+- number: '5.08'
+  title: Proof of Service
+  order: 28
+  status: in_force
+  text: |-
+    Affidavit of Service
+    5.08 (1) Service of a document may be proved by an affidavit of the person who served it in Form 7.
+    Sheriff’s Certificate
+    (2) Personal service or service under subrule 5.03(2) (service at place of residence) of a document by a sheriff or sheriff’s officer may be proved by a certificate of service in Form 8.
+    Counsel of Record Admission or Acceptance
+    (3) Counsel of record’s written admission or acceptance of service is sufficient proof of service and need not be verified by affidavit.
+    Electronic Service
+    (4) Where a document has been served by email and is being filed electronically, a formal affidavit of service is not required to be filed.
+    (5) A document served by email may be proved by a certificate of service of the person who served the document stating that:
+    (a) they served the document in accordance with these rules; and,
+    (b) they received an acceptance of service, with the date and time of the acceptance; or,
+    (c) they have other evidence establishing that the document was received.
+    (6) If directed by the Court, the party serving the document shall produce any other related documents or evidence referred to in subrule 5.08(5), including, but not limited to, any email confirmations or read receipts.
+  text_sha256: c4b769044559c5b51a7b2ad1e1ffb358230fd7959b30eebd3bdead21b1ba484d
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 5.08 (1)
+    heading: Affidavit of Service
+    heading_source_line: 1
+    text: 5.08 (1) Service of a document may be proved by an affidavit of the person who served it in
+      Form 7.
+    text_sha256: aed8b0e5e3947a9796433a45f005a8641bdb3a999db5b5fc34aa77a0dd5a98b6
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 5.08 (2)
+    heading: Sheriff’s Certificate
+    heading_source_line: 3
+    text: (2) Personal service or service under subrule 5.03(2) (service at place of residence) of a document
+      by a sheriff or sheriff’s officer may be proved by a certificate of service in Form 8.
+    text_sha256: 74d8df7fe29769e64498bf54835243393d8671609959f8592a9f32783b75475c
+    source_lines:
+    - 4
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 5.08 (3)
+    heading: Counsel of Record Admission or Acceptance
+    heading_source_line: 5
+    text: (3) Counsel of record’s written admission or acceptance of service is sufficient proof of service
+      and need not be verified by affidavit.
+    text_sha256: fa127e856ecdc3a4f4dff19953a97064b0d65b24900b7935669a1ffbe5766b59
+    source_lines:
+    - 6
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 5.08 (4)
+    heading: Electronic Service
+    heading_source_line: 7
+    text: (4) Where a document has been served by email and is being filed electronically, a formal affidavit
+      of service is not required to be filed.
+    text_sha256: 08ae5b98929286fb5c5bb82bc8752f4a424b8cafb3ceea8cb0a7c4c94518cd71
+    source_lines:
+    - 8
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 5.08 (5)
+    text: '(5) A document served by email may be proved by a certificate of service of the person who
+      served the document stating that:'
+    text_sha256: 8873c3bcdaf551b6c8108839cef004fda6d3a980245687c5ca35660f7a64d445
+    source_lines:
+    - 9
+  - key: subrule-5.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-5
+    pinpoint: rule 5.08 (5) (a)
+    text: (a) they served the document in accordance with these rules; and,
+    text_sha256: f559ecac3d6c4c6832ec603e830d09263bd617194616b8dbe0a75f5dae15bfbb
+    source_lines:
+    - 10
+  - key: subrule-5.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-5
+    pinpoint: rule 5.08 (5) (b)
+    text: (b) they received an acceptance of service, with the date and time of the acceptance; or,
+    text_sha256: 8df2f6a27488310a6cb3544bbca1063a549f9f9f218652141fdac0529bfaea2c
+    source_lines:
+    - 11
+  - key: subrule-5.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-5
+    pinpoint: rule 5.08 (5) (c)
+    text: (c) they have other evidence establishing that the document was received.
+    text_sha256: 4cb4c058f00a34ffa9b7fe3370faff09c927880669079ba30a96048e48257ebc
+    source_lines:
+    - 12
+  - key: subrule-6
+    kind: subrule
+    label: (6)
+    pinpoint: rule 5.08 (6)
+    text: (6) If directed by the Court, the party serving the document shall produce any other related
+      documents or evidence referred to in subrule 5.08(5), including, but not limited to, any email confirmations
+      or read receipts.
+    text_sha256: 17fd8b1d8b4be3ba5269bf3624a26e74d12eb000e3cad0adf6fe3e5b25361d6a
+    source_lines:
+    - 13
+as_of_date: &id001 2026-09-01
+verified_on: *id001
+verification_status: verified
+official_source: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf

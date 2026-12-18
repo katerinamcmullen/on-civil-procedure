@@ -1,0 +1,340 @@
+rule_group_id: rule-group.rules-44
+authority_id: authority.rules-of-civil-procedure
+number: '44'
+title: INTERIM RECOVERY OF PERSONAL PROPERTY
+order: 53
+status: in_force
+official_locator: https://www.ontario.ca/laws/regulation/900194#BK425
+provisions:
+- number: '44.01'
+  title: Motion for Interim Order
+  order: 374
+  status: in_force
+  text: |-
+    44.01 (1) An interim order under section 104 of the Courts of Justice Act for recovery of possession of personal property may be obtained on motion by the plaintiff, supported by an affidavit setting out,
+    (a) a description of the property sufficient to make it readily identifiable;
+    (b) the value of the property;
+    (c) that the plaintiff is the owner or lawfully entitled to possession of the property;
+    (d) that the property was unlawfully taken from the possession of the plaintiff or is unlawfully detained by the defendant; and
+    (e) the facts and circumstances giving rise to the unlawful taking or detention. R.R.O. 1990, Reg. 194, r. 44.01 (1).
+    (2) The notice of motion shall be served on the defendant unless the court is satisfied that there is reason to believe that the defendant may improperly attempt to prevent recovery of possession of the property or that, for any other sufficient reason, the order should be made without notice. R.R.O. 1990, Reg. 194, r. 44.01 (2).
+  text_sha256: 75a7b3e056720b3daf7e9c5b4fd8b84bb69e15c03a50f07756a23e66d1e2f02f
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK426
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 44.01 (1)
+    text: 44.01 (1) An interim order under section 104 of the Courts of Justice Act for recovery of possession
+      of personal property may be obtained on motion by the plaintiff, supported by an affidavit setting
+      out,
+    text_sha256: cc5eb7575facb30b1f19b32925917de9f8a0f7220fa24ef6c3eea66ff43b5c1e
+    source_lines:
+    - 1
+  - key: subrule-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1
+    pinpoint: rule 44.01 (1) (a)
+    text: (a) a description of the property sufficient to make it readily identifiable;
+    text_sha256: a2d8c7dfc946efdfd2609676db6af38ad0f352ebd26775dfc35d7079e4efc498
+    source_lines:
+    - 2
+  - key: subrule-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1
+    pinpoint: rule 44.01 (1) (b)
+    text: (b) the value of the property;
+    text_sha256: 5757451cf7d822ea19dc0a36cca822a70ca2b2b47523b7c1969ae5c2af51b19a
+    source_lines:
+    - 3
+  - key: subrule-1.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-1
+    pinpoint: rule 44.01 (1) (c)
+    text: (c) that the plaintiff is the owner or lawfully entitled to possession of the property;
+    text_sha256: 468cd70744bdcd7880b865e55751ba410d09827c0ada1599d1bef9ae41e2f625
+    source_lines:
+    - 4
+  - key: subrule-1.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-1
+    pinpoint: rule 44.01 (1) (d)
+    text: (d) that the property was unlawfully taken from the possession of the plaintiff or is unlawfully
+      detained by the defendant; and
+    text_sha256: fca78b9a7df556fee4c30d18734f6445d0d5a295127321dac306ce14f0e4bf8f
+    source_lines:
+    - 5
+  - key: subrule-1.clause-e
+    kind: clause
+    label: (e)
+    parent_key: subrule-1
+    pinpoint: rule 44.01 (1) (e)
+    text: (e) the facts and circumstances giving rise to the unlawful taking or detention. R.R.O. 1990,
+      Reg. 194, r. 44.01 (1).
+    text_sha256: 27564a5020a3a4bf2d1d97a6c9e64ce0e9b14d9efdf06a4e4e4e51e2375101ec
+    source_lines:
+    - 6
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 44.01 (2)
+    text: (2) The notice of motion shall be served on the defendant unless the court is satisfied that
+      there is reason to believe that the defendant may improperly attempt to prevent recovery of possession
+      of the property or that, for any other sufficient reason, the order should be made without notice.
+      R.R.O. 1990, Reg. 194, r. 44.01 (2).
+    text_sha256: 5800650384661df5068a02778788e813897a67c469ae6298a351bf65d09fcf7e
+    source_lines:
+    - 7
+- number: '44.02'
+  title: Order to Contain Description and Value of Property
+  order: 375
+  status: in_force
+  text: 44.02 An interim order for recovery of possession of personal property shall contain a description
+    of the property sufficient to make it readily identifiable and shall state the value of the property.
+    R.R.O. 1990, Reg. 194, r. 44.02.
+  text_sha256: 13eb0355543418a9a8cb058e6f6d56959ff665d0832290e339deb9266a1936b5
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK427
+- number: '44.03'
+  title: Disposition of Motion
+  order: 376
+  status: in_force
+  text: |-
+    Where Made on Notice
+    44.03 (1) On a motion for an interim order for recovery of possession of personal property made on notice to the defendant, the court may,
+    (a) order the plaintiff to pay into court as security twice the value of the property as stated in the order, or such other amount as the court directs, or to give the appropriate sheriff security in such form and amount as the court approves, and direct the sheriff to take the property from the defendant and give it to the plaintiff;
+    (b) order the defendant to pay into court as security twice the value of the property as stated in the order, or such other amount as the court directs, or to give the plaintiff security in such form and amount as the court approves, and direct that the property remain in the possession of the defendant; or
+    (c) make such other order as is just. R.R.O. 1990, Reg. 194, r. 44.03 (1).
+    Where Made Without Notice
+    (2) On a motion for an interim order for the recovery of possession of personal property made without notice to the defendant, the court may,
+    (a) order the plaintiff to pay into court as security twice the value of the property as stated in the order, or such other amount as the court directs, or to give the appropriate sheriff security in such form and amount as the court approves, and direct the sheriff to take and detain the property for a period of ten days after service of the interim order on the defendant before giving it to the plaintiff; or
+    (b) make such other order as is just. R.R.O. 1990, Reg. 194, r. 44.03 (2).
+  text_sha256: 44c607b72148996ccf5ad1f4a5adecb9cc4e73bacbddcfaca5342636b62e82f1
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK428
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 44.03 (1)
+    heading: Where Made on Notice
+    heading_source_line: 1
+    text: 44.03 (1) On a motion for an interim order for recovery of possession of personal property made
+      on notice to the defendant, the court may,
+    text_sha256: dcef922016568d5e99133456ccbcbe9f4634e0ada7bd0d6c4eda831d6ec76d96
+    source_lines:
+    - 2
+  - key: subrule-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1
+    pinpoint: rule 44.03 (1) (a)
+    text: (a) order the plaintiff to pay into court as security twice the value of the property as stated
+      in the order, or such other amount as the court directs, or to give the appropriate sheriff security
+      in such form and amount as the court approves, and direct the sheriff to take the property from
+      the defendant and give it to the plaintiff;
+    text_sha256: 688d032825696072830237ea4dfced3a1f3ca551aad5bfc15984ba408e015cfb
+    source_lines:
+    - 3
+  - key: subrule-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1
+    pinpoint: rule 44.03 (1) (b)
+    text: (b) order the defendant to pay into court as security twice the value of the property as stated
+      in the order, or such other amount as the court directs, or to give the plaintiff security in such
+      form and amount as the court approves, and direct that the property remain in the possession of
+      the defendant; or
+    text_sha256: e23d1fbde20d885f2dd5fccd9aada6ebdfdf97db8ece67579d55c75ab946ca61
+    source_lines:
+    - 4
+  - key: subrule-1.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-1
+    pinpoint: rule 44.03 (1) (c)
+    text: (c) make such other order as is just. R.R.O. 1990, Reg. 194, r. 44.03 (1).
+    text_sha256: d6e60aeeeb9bec857a99a5bbd547216ca55c6bd0e945866c85feb5e84f7a51f6
+    source_lines:
+    - 5
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 44.03 (2)
+    heading: Where Made Without Notice
+    heading_source_line: 6
+    text: (2) On a motion for an interim order for the recovery of possession of personal property made
+      without notice to the defendant, the court may,
+    text_sha256: ca4ca61ded3d93e47a2475534e225a2691216f6e49bae448cd15e05b72b73e73
+    source_lines:
+    - 7
+  - key: subrule-2.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-2
+    pinpoint: rule 44.03 (2) (a)
+    text: (a) order the plaintiff to pay into court as security twice the value of the property as stated
+      in the order, or such other amount as the court directs, or to give the appropriate sheriff security
+      in such form and amount as the court approves, and direct the sheriff to take and detain the property
+      for a period of ten days after service of the interim order on the defendant before giving it to
+      the plaintiff; or
+    text_sha256: b087f6e0a828a801167a69640a07a5b9d53d750fb742b6801eb5f9b3d5c884a3
+    source_lines:
+    - 8
+  - key: subrule-2.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-2
+    pinpoint: rule 44.03 (2) (b)
+    text: (b) make such other order as is just. R.R.O. 1990, Reg. 194, r. 44.03 (2).
+    text_sha256: 22f1b87a228ca9df22c4ee07253ca881f090521db58eb597c8fd0697075a45e1
+    source_lines:
+    - 9
+- number: '44.04'
+  title: Condition and Form of Security
+  order: 377
+  status: in_force
+  text: |-
+    44.04 (1) Where an interim order for the recovery of possession of personal property requires either party to give security, the condition of the security shall be that the party providing the security will return the property to the opposite party without delay when ordered to do so, and pay any damages and costs the opposite party has sustained by reason of the interim order. R.R.O. 1990, Reg. 194, r. 44.04 (1).
+    (2) Where the security is by bond, the bond shall be in Form 44A and shall remain in force until the security is released under rule 44.06. R.R.O. 1990, Reg. 194, r. 44.04 (2).
+    (3) Where the bond is to be given by a person other than an insurer licensed under the Insurance Act to write surety and fidelity insurance, the person giving the bond shall first be approved by the court. R.R.O. 1990, Reg. 194, r. 44.04 (3); O. Reg. 570/98, s. 2.
+  text_sha256: 97fd0bf4b6714e292c968db9c3b369fe420640834b57f05d029dfd2a2264f239
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK429
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 44.04 (1)
+    text: 44.04 (1) Where an interim order for the recovery of possession of personal property requires
+      either party to give security, the condition of the security shall be that the party providing the
+      security will return the property to the opposite party without delay when ordered to do so, and
+      pay any damages and costs the opposite party has sustained by reason of the interim order. R.R.O.
+      1990, Reg. 194, r. 44.04 (1).
+    text_sha256: 06cba4f3cf955fc5333c6a4ab2a1c355c7e5930f2f73e598465dc0201dd7f08e
+    source_lines:
+    - 1
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 44.04 (2)
+    text: (2) Where the security is by bond, the bond shall be in Form 44A and shall remain in force until
+      the security is released under rule 44.06. R.R.O. 1990, Reg. 194, r. 44.04 (2).
+    text_sha256: 9f5ec8871b4470c851b9bd949152ce87b917f9105f05744825c9c977a7be174c
+    source_lines:
+    - 2
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 44.04 (3)
+    text: (3) Where the bond is to be given by a person other than an insurer licensed under the Insurance
+      Act to write surety and fidelity insurance, the person giving the bond shall first be approved by
+      the court. R.R.O. 1990, Reg. 194, r. 44.04 (3); O. Reg. 570/98, s. 2.
+    text_sha256: 87fd95797d272a23eb6ed1ffa30f4c44dc3b15ceed007ceba1d5001793001b3c
+    source_lines:
+    - 3
+- number: '44.05'
+  title: Setting Aside Order
+  order: 378
+  status: in_force
+  text: 44.05 The court on motion may set aside or vary an interim order for the recovery of possession
+    of personal property or stay enforcement of the order. R.R.O. 1990, Reg. 194, r. 44.05.
+  text_sha256: 425e0248eae88b282d5bd6730558ad587af84a074c29a3bba6f42dc02ac0a5d7
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK430
+- number: '44.06'
+  title: Release of Security
+  order: 379
+  status: in_force
+  text: 44.06 Any security furnished pursuant to an order made under rule 44.03 may be released on the
+    filing of the written consent of the parties or by order of the court. R.R.O. 1990, Reg. 194, r. 44.06.
+  text_sha256: 0751e569d1f9e28cde451007570bd8f824ffeac3956deedbd59cc6d0168bad48
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK431
+- number: '44.07'
+  title: Duty of Sheriff
+  order: 380
+  status: in_force
+  text: |-
+    44.07 (1) Before proceeding to enforce an interim order for the recovery of possession of personal property, the sheriff shall ascertain that any security required by the order has been given. R.R.O. 1990, Reg. 194, r. 44.07 (1).
+    (2) The sheriff shall serve the order on the defendant when the property or any part of it is recovered or as soon thereafter as is possible. R.R.O. 1990, Reg. 194, r. 44.07 (2).
+    (3) Where the sheriff is unable to comply with the order, or it is dangerous to do so, the sheriff may move for directions from the court. R.R.O. 1990, Reg. 194, r. 44.07 (3).
+    (4) The sheriff shall, without delay after attempting to enforce the order and in any event within ten days after service of the order, report to the plaintiff on what property has been recovered and, where the sheriff has failed to recover possession of all or part of the property, on what property has not been recovered and the reason for his or her failure to recover it. R.R.O. 1990, Reg. 194, r. 44.07 (4).
+  text_sha256: 5d6cbc0525514978c094b67ff117fbb9efdf03bcd4c345d7362d8682b83aca85
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK432
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 44.07 (1)
+    text: 44.07 (1) Before proceeding to enforce an interim order for the recovery of possession of personal
+      property, the sheriff shall ascertain that any security required by the order has been given. R.R.O.
+      1990, Reg. 194, r. 44.07 (1).
+    text_sha256: a528b6e750858393f36b0559c8547f82806c15e66b28282a241a6d7515b04f6b
+    source_lines:
+    - 1
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 44.07 (2)
+    text: (2) The sheriff shall serve the order on the defendant when the property or any part of it is
+      recovered or as soon thereafter as is possible. R.R.O. 1990, Reg. 194, r. 44.07 (2).
+    text_sha256: 72d6c6651a34b9cafdf95f0e55599c81f88171d5e6d6807f86d321a243bb8b68
+    source_lines:
+    - 2
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 44.07 (3)
+    text: (3) Where the sheriff is unable to comply with the order, or it is dangerous to do so, the sheriff
+      may move for directions from the court. R.R.O. 1990, Reg. 194, r. 44.07 (3).
+    text_sha256: 212463e0c19ffda06ed0bf64d9439b318c6e12eb8bf46e4039c285ee3537e6fc
+    source_lines:
+    - 3
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 44.07 (4)
+    text: (4) The sheriff shall, without delay after attempting to enforce the order and in any event
+      within ten days after service of the order, report to the plaintiff on what property has been recovered
+      and, where the sheriff has failed to recover possession of all or part of the property, on what
+      property has not been recovered and the reason for his or her failure to recover it. R.R.O. 1990,
+      Reg. 194, r. 44.07 (4).
+    text_sha256: 31ca2a9d4e4e9913c7c5f30d077df1de5f84fa1bb4a1c60d3bfce20a23c32b7a
+    source_lines:
+    - 4
+- number: '44.08'
+  title: Where Defendant Prevents Recovery
+  order: 381
+  status: in_force
+  text: |-
+    44.08 Where the sheriff reports that the defendant has prevented the recovery of all or part of the property, the court may make an order,
+    (a) directing the sheriff to take any other personal property of the defendant, to the value of the property that the sheriff was prevented from recovering, and give it to the plaintiff; and
+    (b) directing the plaintiff to hold the substituted property until the defendant surrenders to the plaintiff the property that the sheriff was prevented from recovering. R.R.O. 1990, Reg. 194, r. 44.08.
+  text_sha256: fefd50fdadbe5164cf8f1286b8920b9282c7858ac7359871f4403ab7b084a56b
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK433
+  root_source_lines:
+  - 1
+  passages:
+  - key: clause-a
+    kind: clause
+    label: (a)
+    pinpoint: rule 44.08 (a)
+    text: (a) directing the sheriff to take any other personal property of the defendant, to the value
+      of the property that the sheriff was prevented from recovering, and give it to the plaintiff; and
+    text_sha256: 9d1151dc50e3df6615f2b3329ff630c55d11c14a346f11a1e2bf42d03d438cfa
+    source_lines:
+    - 2
+  - key: clause-b
+    kind: clause
+    label: (b)
+    pinpoint: rule 44.08 (b)
+    text: (b) directing the plaintiff to hold the substituted property until the defendant surrenders
+      to the plaintiff the property that the sheriff was prevented from recovering. R.R.O. 1990, Reg.
+      194, r. 44.08.
+    text_sha256: b41b5ac36ca01b861728a472913d3c38cb3baf6e188d6624c3b3289e9663cd0c
+    source_lines:
+    - 3
+as_of_date: 2026-09-01
+verified_on: 2026-09-03
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK425

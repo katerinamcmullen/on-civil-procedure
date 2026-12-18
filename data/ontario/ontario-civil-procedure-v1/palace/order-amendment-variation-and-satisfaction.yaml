@@ -1,0 +1,68 @@
+issue_id: issue.order-amendment-variation-and-satisfaction
+name: Order amendment, variation, and satisfaction
+scope: >-
+  Motions to amend, set aside, vary, suspend, or carry an order into operation,
+  other post-order relief, and acknowledgment of satisfaction under Rules
+  59.06 and 59.07.
+aliases:
+  - Rules 59.06 and 59.07 post-order relief
+  - accidental slip or omission amendment
+  - set aside vary suspend or satisfy order
+stages:
+  - after an order is made
+  - post-order motion
+  - after satisfaction of an order
+postures:
+  - the order contains an accidental slip or omission
+  - amendment is sought on a point the court did not adjudicate
+  - a party alleges fraud or later-arising or discovered facts
+  - a party seeks suspension, implementation, different relief, or acknowledgment of satisfaction
+entry_cues:
+  - Rule 59.06 amend set aside or vary
+  - suspend or carry order into operation
+  - Rule 59.07 acknowledgment of satisfaction
+governing_tests:
+  - Is the alleged problem an accidental slip, omission, or unadjudicated particular?
+  - Is relief based on fraud or facts arising or discovered after the order?
+  - Is suspension, implementation, or relief beyond the original award sought?
+  - Was satisfaction acknowledged in a signed, witnessed document at the proper court office?
+factual_forks:
+  - Clerical-type amendment and substantive post-order relief arise under different subrules.
+  - Fraud and later facts are stated grounds for set-aside or variation relief.
+  - A satisfaction document may be filed and entered where the order itself was entered.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.judgment-orders-and-costs
+  - relation: affects
+    target_kind: issue
+    target_id: issue.motions-and-applications
+  - relation: affects
+    target_kind: issue
+    target_id: issue.remedies-and-discretionary-relief
+  - relation: affects
+    target_kind: issue
+    target_id: issue.enforcement
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-59.06
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-59.07
+completeness_items:
+  - Amendment route under subrule 59.06 (1).
+  - Set-aside, variation, suspension, implementation, and other-relief routes under subrule 59.06 (2).
+  - Signed and witnessed acknowledgment of satisfaction under Rule 59.07.
+limits:
+  - >-
+    This room does not decide whether an error was accidental, whether a point
+    was adjudicated, whether fraud or later facts are proved, or whether relief
+    should be granted.
+  - >-
+    It does not bring a motion, suspend or enforce an order, prepare a
+    satisfaction document, or determine whether an obligation was satisfied.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK579

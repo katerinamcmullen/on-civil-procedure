@@ -1,0 +1,66 @@
+issue_id: issue.post-removal-disability-or-representative-party-compliance
+name: Post-removal disability or representative-party compliance
+scope: >-
+  The 30-day new-lawyer requirement after removal for representative and
+  disability parties, ordinary noncompliance procedure, step bar, and the
+  boundary for an external minor-claim category under Rule 15.04 (14) and (15).
+aliases:
+  - representative party lawyer removed thirty days appoint new lawyer
+  - litigation guardian new lawyer prescribed notice
+  - failure move directions request case conference no further step
+  - external minor claim different noncompliance branch
+stages:
+  - restoring mandatory representation after lawyer removal
+postures:
+  - a representative party's lawyer has been removed
+  - a disability party's lawyer has been removed
+  - the responsible party or guardian misses the 30-day requirement
+  - an external minor-claim branch may apply
+entry_cues:
+  - representative capacity or litigation guardian
+  - thirty days from removal-order service
+  - prescribed appointment notice
+  - directions motion or case conference
+  - no further procedural step
+governing_tests:
+  - Is the client a representative party or a party under disability?
+  - When was the removal order served?
+  - Did the party or guardian appoint a new lawyer within 30 days?
+  - Must another party move for directions or request a case conference?
+  - Has the motion been heard or the conference held before another step?
+  - Does the externally defined minor-claim branch displace the ordinary route?
+factual_forks:
+  - The representative party or litigation guardian bears the appointment duty.
+  - Ordinary failure requires another party to initiate directions or a conference.
+  - Unless ordered otherwise, every party is barred from further steps meanwhile.
+  - One external minor-claim category follows a different consequence branch.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.lawyer-removal-motion-notice-and-disability-prerequisite
+  - relation: affects
+    target_kind: issue
+    target_id: issue.pleadings-and-default
+  - relation: exception_to
+    target_kind: issue
+    target_id: issue.post-removal-other-client-choice-and-noncompliance
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-15.04
+completeness_items:
+  - Every client category, actor, trigger, deadline, and step under subrule 15.04 (14).
+  - >-
+    Ordinary initiation duty, both routes, step bar, court exception, and the
+    external minor-claim branch under subrule 15.04 (15).
+limits:
+  - >-
+    This room does not determine disability, representative status, guardian
+    authority, deadline expiry, external-category membership, or directions.
+  - >-
+    It does not appoint a lawyer, create or serve a notice, bring a motion,
+    request a conference, authorize a step, or apply external substantive law.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK133

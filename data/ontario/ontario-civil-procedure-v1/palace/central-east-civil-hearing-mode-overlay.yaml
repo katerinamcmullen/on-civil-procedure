@@ -1,0 +1,57 @@
+issue_id: issue.central-east-civil-hearing-mode-overlay
+name: Central East civil hearing-mode overlay
+scope: >-
+  The Central East civil event table that routes trials, conferences, costs,
+  assessments, Triage Court, motions, and applications into the shared
+  provincial hearing-mode standards.
+stages:
+  - identifying the presumptive mode for a Central East civil event
+postures:
+  - a civil trial, conference, assessment, motion, or application is scheduled
+  - a Triage Court or costs event is scheduled
+factual_forks:
+  - Trials and contested long matters are presumptively in person.
+  - Conferences, assessments, Triage Court, and contested short matters are virtual.
+  - Costs and consent, without-notice, and unopposed motions are in writing.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.central-east-hearing-mode-change-request
+  - relation: affects
+    target_kind: issue
+    target_id: issue.provincial-civil-hearing-mode-framework
+  - relation: affects
+    target_kind: issue
+    target_id: issue.provincial-conference-and-scheduling-hearing-modes
+  - relation: affects
+    target_kind: issue
+    target_id: issue.provincial-motion-and-application-hearing-modes
+  - relation: affects
+    target_kind: issue
+    target_id: issue.provincial-trial-and-assessment-hearing-modes
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-east-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-east-pd-2-civil
+completeness_items:
+  - All civil event rows and three modes in the Central East table.
+  - Shared provincial definitions, qualifications, and event-specific standards.
+  - Route to the regional procedure for requesting a different mode.
+limits:
+  - >-
+    This room does not classify an event, select a mode, resolve an
+    inconsistency, or decide whether a different mode should apply.
+  - >-
+    It does not schedule, change, adjourn, or conduct a proceeding, and it does
+    not provide connection details.
+coverage: reviewed
+as_of_date: 2026-07-07
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-for-the-central-east-region/#Civil

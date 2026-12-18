@@ -1,0 +1,64 @@
+issue_id: issue.motion-order-challenge-eligibility-and-timing
+name: Motion-order challenge eligibility and timing
+scope: >-
+  The Rule 37.14 (1) and (2) circumstances permitting a motion to set aside or
+  vary an order, the service and hearing-date requirements, and the court's
+  just-terms power.
+aliases:
+  - Rule 37.14 set aside or vary motion order
+  - order without notice accident mistake insufficient notice
+  - registrar order challenge
+  - serve forthwith first available date at least three days
+  - set aside or vary on just terms
+stages:
+  - challenging an order made on motion
+postures:
+  - an affected person faces an order obtained without notice
+  - a person missed the motion through accident mistake or insufficient notice
+  - a person is affected by a registrar's order
+entry_cues:
+  - three challenge-trigger circumstances
+  - notice served forthwith after learning of order
+  - first available hearing date at least three days after service
+  - set aside or vary on just terms
+governing_tests:
+  - Does one of the three stated challenge circumstances apply?
+  - When did the order come to the affected person's attention?
+  - Was the notice served forthwith and did it name the required hearing date?
+  - On what just terms, if any, should the order be set aside or varied?
+factual_forks:
+  - The route covers a without-notice order, a specified failure to appear, or a registrar order.
+  - The hearing date must be both first available and at least three days after service.
+  - Relief remains discretionary and may carry just terms.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.motions-and-applications
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.motion-order-challenge-forum
+  - relation: remedy_for
+    target_kind: issue
+    target_id: issue.motion-notice-service-and-without-notice-orders
+  - relation: remedy_for
+    target_kind: issue
+    target_id: issue.motion-disposition-and-expedited-proceeding
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-37.14
+completeness_items:
+  - All three eligibility branches in subrule 37.14 (1).
+  - The awareness trigger, forthwith service, and two-part hearing-date rule in subrule 37.14 (1).
+  - The court's set-aside, variation, and just-terms power under subrule 37.14 (2).
+limits:
+  - >-
+    This room does not determine notice, awareness, accident, mistake,
+    eligibility, promptness, date availability, or just terms.
+  - >-
+    It does not calculate time, serve a notice, schedule or decide a challenge,
+    set aside or vary an order, or predict discretionary relief.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK380

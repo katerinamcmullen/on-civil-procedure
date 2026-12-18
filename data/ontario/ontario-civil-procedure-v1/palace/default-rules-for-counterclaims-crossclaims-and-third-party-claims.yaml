@@ -1,0 +1,52 @@
+issue_id: issue.default-rules-for-counterclaims-crossclaims-and-third-party-claims
+name: Default rules for counterclaims, crossclaims, and third party claims
+scope: >-
+  Application of Rules 19.01 to 19.08 with necessary modifications to three
+  related-claim routes, subject to the specific crossclaim and third party
+  claim default rules, under Rule 19.09.
+aliases:
+  - default on counterclaim crossclaim third party claim
+  - Rule 19 necessary modifications related claims
+  - crossclaim default Rule 28.07 exception
+  - third party claim default Rule 29.07 exception
+stages:
+  - applying the default lifecycle to a related claim
+postures:
+  - a counterclaim defendant has not defended
+  - a crossclaim defendant has not defended
+  - a third party has not defended the third party claim
+entry_cues:
+  - counterclaim crossclaim or third party claim default
+  - necessary modifications to Rules 19.01 to 19.08
+  - specific crossclaim or third party claim default provision
+governing_tests:
+  - Is the default in a counterclaim, crossclaim, or third party claim?
+  - What necessary modifications does that related claim require?
+  - Does Rule 28.07 or Rule 29.07 supply a specific exception?
+factual_forks:
+  - The ordinary Rule 19 lifecycle extends across all three related claims.
+  - Crossclaims and third party claims retain their specific default provisions.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.pleadings-and-default
+  - relation: affects
+    target_kind: issue
+    target_id: issue.default-admissions-step-bar-and-consent
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-19.09
+completeness_items:
+  - Every related-claim route, the necessary-modifications rule, and both exceptions.
+limits:
+  - >-
+    This room does not determine default, derive necessary modifications,
+    apply Rules 28.07 or 29.07, or decide which procedural step is available.
+  - >-
+    It does not plead or defend a related claim, note default, obtain judgment,
+    seek relief, amend a record, or make an order.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK170

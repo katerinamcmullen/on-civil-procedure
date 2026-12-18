@@ -1,0 +1,67 @@
+issue_id: issue.discovery-plan-written-contents-and-updates
+name: Discovery-plan written contents and updates
+scope: >-
+  The five written content areas, electronic-discovery consultation, and
+  continuing update duty under Rules 29.1.03 and 29.1.04.
+aliases:
+  - Rule 29.1 discovery plan written contents
+  - document scope affidavit dates and production plan
+  - oral examinees timing and length
+  - electronic discovery principles and plan updates
+stages:
+  - preparing and maintaining a discovery plan
+postures:
+  - the parties are preparing the written plan
+  - electronic discovery may be involved
+  - required plan information has changed
+entry_cues:
+  - five discovery plan content areas
+  - documentary scope and affidavit dates
+  - production timing cost and manner
+  - oral examinees timing and length
+  - expeditious cost-effective proportional discovery
+  - electronic discovery consultation
+  - update changed information
+governing_tests:
+  - Does the plan address every required written content area?
+  - Have the parties consulted and had regard to the identified electronic-discovery principles?
+  - Has any required plan information changed since agreement?
+factual_forks:
+  - Every plan must contain all five listed information categories.
+  - The electronic-discovery consultation applies while preparing the plan.
+  - A change to required information triggers the continuing update duty.
+edges:
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.discovery-plan-noncompliance-and-court-response
+  - relation: affects
+    target_kind: issue
+    target_id: issue.documentary-discovery-scope
+  - relation: affects
+    target_kind: issue
+    target_id: issue.affidavit-of-documents-and-continuing-disclosure
+  - relation: affects
+    target_kind: issue
+    target_id: issue.document-inspection-after-disclosure
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-29.1.03
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-29.1.04
+completeness_items:
+  - Every written content category in subrule 29.1.03 (3).
+  - Electronic-discovery consultation under subrule 29.1.03 (4).
+  - Every change to required information and the Rule 29.1.04 update duty.
+limits:
+  - >-
+    This room does not decide whether plan contents are adequate, relevant,
+    cost-effective, or proportionate, or interpret external discovery principles.
+  - >-
+    It does not draft or update a plan, schedule production or examinations,
+    perform discovery, calculate dates or costs, or update a proceeding.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK287

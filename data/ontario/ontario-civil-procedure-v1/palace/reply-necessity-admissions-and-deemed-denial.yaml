@@ -1,0 +1,66 @@
+issue_id: issue.reply-necessity-admissions-and-deemed-denial
+name: Reply necessity, admissions, and deemed denial
+scope: >-
+  When a reply is required or prohibited, deemed denial without a reply,
+  admissions in a delivered reply, and agreement-denial effect under Rules
+  25.08 and 25.09.
+aliases:
+  - Rule 25 when reply required
+  - reply different version of defence facts
+  - affirmative reply surprise or new issue
+  - no reply deemed denial
+  - reply admits undisputed facts
+  - reply denial of agreement meaning
+stages:
+  - deciding whether and how to reply to a defence
+postures:
+  - the plaintiff intends to prove a different factual version
+  - the defence raises a surprising matter or new issue
+  - no reply was delivered within the prescribed period
+  - a delivered reply addresses factual or agreement allegations
+entry_cues:
+  - different version absent from claim
+  - affirmative reply required
+  - reply only where required
+  - deemed denial after no reply
+  - undisputed defence allegation admitted
+  - agreement denial making versus legality
+governing_tests:
+  - Is the intended different version already pleaded in the claim?
+  - Could the new reply matter surprise the opposite party or raise a new issue?
+  - Does the proposed reply comply with the inconsistent-or-new-claim restriction?
+  - Was a reply delivered within the prescribed period?
+  - Which factual allegations in the defence are undisputed?
+  - Does an agreement denial concern making, implied facts, legality, or sufficiency?
+factual_forks:
+  - A new factual version requires a reply unless already pleaded in the claim.
+  - A surprising or new-issue response requires an affirmative reply.
+  - A reply may not be delivered outside the two required categories.
+  - No timely reply creates deemed denial of the defence's factual allegations.
+  - A delivered reply must admit every undisputed factual allegation.
+edges:
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.pleading-delivery-periods-and-close
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-25.08
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-25.09
+completeness_items:
+  - Every different-version, prior-claim, surprise, new-issue, and restriction branch.
+  - No reply, prescribed period, deemed denial, and every factual allegation.
+  - Delivered reply, undisputed fact, agreement denial, and deemed-denial effect.
+limits:
+  - >-
+    This room does not decide which facts will be proved, whether a matter
+    surprises, whether a reply was timely, or whether an agreement exists.
+  - >-
+    It does not draft or deliver a reply, make an admission or denial,
+    calculate a period, interpret an agreement, or decide a claim.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK234

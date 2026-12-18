@@ -1,0 +1,69 @@
+issue_id: issue.application-record-contents-and-exceptions
+name: Application-record contents and exceptions
+scope: >-
+  The Rule 38.09 application-record organization, filing served material within
+  a record, transcript incorporation, and the Rule 74, 74.1, and 75 estate
+  exceptions to the ordinary record and factum regime.
+aliases:
+  - Rule 38.09 application record contents
+  - table notice affidavits transcripts and court-file material
+  - served application material filed inside record
+  - application transcript Rule 34.18
+  - estate application record and factum exceptions
+stages:
+  - assembling application materials
+postures:
+  - the applicant's application record is being assembled
+  - served application material is being prepared for filing
+  - a party intends to use an evidence transcript
+  - the application is under Rule 74, 74.1, or 75
+entry_cues:
+  - five ordered application-record categories
+  - served material filed as part of timely record
+  - transcript filed under Rule 34.18
+  - estate exclusion or no-factum exception
+governing_tests:
+  - Does the applicant's record contain the five required categories in order?
+  - Was material served and was the record filed within the material's filing time?
+  - Will a party refer to an evidence transcript at the application hearing?
+  - Is the application under Rule 74, 74.1, or 75?
+factual_forks:
+  - Served material may be filed inside a timely party record instead of separately.
+  - Transcript use invokes the separate Rule 34.18 requirements.
+  - Rule 74 and 74.1 applications exclude the ordinary Rule 38.09 material regime.
+  - Rule 75 applications retain that regime but dispense with both parties' factums.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.motions-and-applications
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.application-material-service-filing-and-dispensation
+  - relation: affects
+    target_kind: issue
+    target_id: issue.oral-examination-transcript-and-recording-court-use
+  - relation: affects
+    target_kind: issue
+    target_id: issue.factum-argument-citations-and-electronic-format
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-38.09
+completeness_items:
+  - All five ordered applicant-record categories under subrule 38.09 (2).
+  - Inside-record filing, proof, separate-filing, and timing branches in subrule 38.09 (5).
+  - Transcript use and Rule 34.18 incorporation in subrule 38.09 (6).
+  - >-
+    Every Rule 74, 74.1, and 75 application and factum exception in subrules
+    38.09 (7) and (8).
+limits:
+  - >-
+    This room does not assess relevance, completeness, service, timing,
+    transcript compliance, factum compliance, or estate-route classification.
+  - >-
+    It does not assemble, serve, or file a record, proof, transcript, or factum;
+    calculate time; decide an application; or reproduce an official form.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK393

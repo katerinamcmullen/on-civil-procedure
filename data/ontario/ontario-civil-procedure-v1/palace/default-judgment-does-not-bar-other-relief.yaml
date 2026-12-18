@@ -1,0 +1,44 @@
+issue_id: issue.default-judgment-does-not-bar-other-relief
+name: Default judgment does not bar other relief
+scope: >-
+  The Rule 19.07 consequence that default judgment against a defendant does
+  not prevent the plaintiff from proceeding against the same defendant for
+  other relief.
+aliases:
+  - default judgment other relief same defendant
+  - judgment does not prevent remaining relief
+  - proceed for additional relief after default judgment
+stages:
+  - after obtaining default judgment
+postures:
+  - judgment was obtained against a defendant noted in default
+  - the plaintiff seeks other relief against that defendant
+entry_cues:
+  - remaining relief after default judgment
+  - same defendant and different relief
+governing_tests:
+  - Was judgment obtained against a defendant who was noted in default?
+  - Is the plaintiff proceeding against the same defendant for other relief?
+factual_forks:
+  - The existing judgment and the other requested relief are distinct.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.pleadings-and-default
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-19.07
+completeness_items:
+  - Default status, existing judgment, same defendant, and other-relief elements.
+limits:
+  - >-
+    This room does not identify available relief, determine preclusion or
+    entitlement, interpret a judgment, assess satisfaction, or advise strategy.
+  - >-
+    It does not commence or continue a claim, seek or grant relief, alter a
+    judgment, enforce an order, or make an order.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK168

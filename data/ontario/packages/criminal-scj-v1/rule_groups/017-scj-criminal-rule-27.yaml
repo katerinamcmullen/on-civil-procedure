@@ -1,0 +1,436 @@
+rule_group_id: rule-group.scj-criminal-rules-27
+authority_id: authority.scj-criminal-rules
+number: '27'
+title: Constitutional Issues
+order: 17
+status: in_force
+official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+provisions:
+- number: '27.01'
+  title: Application of the Rule
+  order: 94
+  status: in_force
+  text: |-
+    27.01 This rule applies to applications in criminal proceedings:
+    (a) to declare unconstitutional and of no force and effect, in whole or in part, any enactment of the Parliament of Canada;
+    (b) to declare unconstitutional and of no force and effect, in whole or in part, any rule or principle of law applicable to criminal proceedings, whether on account of subsections 8(2) or 8(3) of the Criminal Code or otherwise; and,
+    (c) to stay proceedings upon an indictment against an accused, in whole or in part, or for any other remedy under subsection 24(1) of the Charter, and/or subsection 52(1) of the Constitution Act, 1982 on account of an infringement or denial of any right or freedom guaranteed under the Charter or otherwise.
+  text_sha256: d1b342de2cacc5563894843f627db4bcf6edc4de6bc6c1b2d95e6dbf80e73576
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+  root_source_lines:
+  - 1
+  passages:
+  - key: clause-a
+    kind: clause
+    label: (a)
+    pinpoint: rule 27.01 (a)
+    text: (a) to declare unconstitutional and of no force and effect, in whole or in part, any enactment
+      of the Parliament of Canada;
+    text_sha256: 742b71fd1b77c7503d834db9a2451b4d6130dfbd23b58ce3934d35c3142679ce
+    source_lines:
+    - 2
+  - key: clause-b
+    kind: clause
+    label: (b)
+    pinpoint: rule 27.01 (b)
+    text: (b) to declare unconstitutional and of no force and effect, in whole or in part, any rule or
+      principle of law applicable to criminal proceedings, whether on account of subsections 8(2) or 8(3)
+      of the Criminal Code or otherwise; and,
+    text_sha256: 7da84fdb8231b5ec8f0b3e9158b31c7f7f60c0d76c92ce12e149becb68c18214
+    source_lines:
+    - 3
+  - key: clause-c
+    kind: clause
+    label: (c)
+    pinpoint: rule 27.01 (c)
+    text: (c) to stay proceedings upon an indictment against an accused, in whole or in part, or for any
+      other remedy under subsection 24(1) of the Charter, and/or subsection 52(1) of the Constitution
+      Act, 1982 on account of an infringement or denial of any right or freedom guaranteed under the Charter
+      or otherwise.
+    text_sha256: ebe3c027757ea47d3e5b5696f4b3c32d5f19467b173c07a88551844a61efe463
+    source_lines:
+    - 4
+- number: '27.02'
+  title: To Whom Application Made
+  order: 95
+  status: in_force
+  text: |-
+    27.02 (1) Applications under this rule shall be made to a judge of the Court in the place where the criminal proceedings are being or are to be heard.
+    (2) If an application made under subrule 27.01(1)(a) or 27.01(1)(b) relates to an application under Part III of these rules, the application under this rule shall be heard and determined by the judge who hears the applications under Part III of these rules.
+  text_sha256: dad0b904a7bcbb2e4f2999e5872fb809dd3529ab47047c5c416af4a36b09ccb9
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 27.02 (1)
+    text: 27.02 (1) Applications under this rule shall be made to a judge of the Court in the place where
+      the criminal proceedings are being or are to be heard.
+    text_sha256: fa4e3bf71fd309d12b8607e629c264e917a5c8d94fdb2262ecd550bd4b6deb6c
+    source_lines:
+    - 1
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 27.02 (2)
+    text: (2) If an application made under subrule 27.01(1)(a) or 27.01(1)(b) relates to an application
+      under Part III of these rules, the application under this rule shall be heard and determined by
+      the judge who hears the applications under Part III of these rules.
+    text_sha256: fe7f6d17254b9f6a8f221456a866a76548f4016778210840fc6da4ccc9c0da09
+    source_lines:
+    - 2
+- number: '27.03'
+  title: Contents of Notice
+  order: 96
+  status: in_force
+  text: |-
+    27.03 The notice of application and constitutional issue in Form 5 shall state:
+    (a) the place and date of hearing in accordance with rules 27.02 and 27.04;
+    (b) the precise relief sought upon the application;
+    (c) the grounds to be argued, including a concise statement of the constitutional issue to be raised, a statement of the constitutional principles to be argued and a reference to any statutory provision or rule upon which reliance will be placed;
+    (d) the documentary, affidavit and other evidence to be used at the hearing of the application; and,
+    (e) whether any order is required abridging or extending the time for service or filing of the notice of application or supporting materials required under rule 6.05.
+  text_sha256: d75a3a08199828d4d2d6a729f4916dabe5a815f840ebf278c368baf2d9c901ec
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+  root_source_lines:
+  - 1
+  passages:
+  - key: clause-a
+    kind: clause
+    label: (a)
+    pinpoint: rule 27.03 (a)
+    text: (a) the place and date of hearing in accordance with rules 27.02 and 27.04;
+    text_sha256: 2c2cca90c70c7caef2f0e37920fdf5f38e72d9c5218d8ddf8f457b2db4097b35
+    source_lines:
+    - 2
+  - key: clause-b
+    kind: clause
+    label: (b)
+    pinpoint: rule 27.03 (b)
+    text: (b) the precise relief sought upon the application;
+    text_sha256: 92646cc473c66e803af8084eb96f86caa693c1822a9fd2d267efd3719827e752
+    source_lines:
+    - 3
+  - key: clause-c
+    kind: clause
+    label: (c)
+    pinpoint: rule 27.03 (c)
+    text: (c) the grounds to be argued, including a concise statement of the constitutional issue to be
+      raised, a statement of the constitutional principles to be argued and a reference to any statutory
+      provision or rule upon which reliance will be placed;
+    text_sha256: 887110b2733cc4b606099e28ccd4eedf70eca6678d44afb0c481d843ae873b98
+    source_lines:
+    - 4
+  - key: clause-d
+    kind: clause
+    label: (d)
+    pinpoint: rule 27.03 (d)
+    text: (d) the documentary, affidavit and other evidence to be used at the hearing of the application;
+      and,
+    text_sha256: 2697683967a86319fe7ddd4da0ac6abb660286fc15cdb1c9e6ef147739b3807a
+    source_lines:
+    - 5
+  - key: clause-e
+    kind: clause
+    label: (e)
+    pinpoint: rule 27.03 (e)
+    text: (e) whether any order is required abridging or extending the time for service or filing of the
+      notice of application or supporting materials required under rule 6.05.
+    text_sha256: e55b45bd817606b660183981d7eb60018782b09b439e65927bcb64d6ee57d874
+    source_lines:
+    - 6
+- number: '27.04'
+  title: Filing and Service of Notice
+  order: 97
+  status: in_force
+  text: |-
+    General Rule
+    27.04 (1) An applicant shall serve a notice of application and constitutional issue in Form 5 and in accordance with rule 27.03, not later than 30 days before the date on which the application is scheduled to be heard.
+    Manner of Service
+    (2) For applications under rule 27.01 for a declaration or remedy, service of the notice of application and constitutional issue in Form 5 and other materials required by these rules, the Criminal Code, or federal statute shall be made upon:
+    (a) the Constitutional Law Division of the Ministry of the Attorney General of Ontario;
+    (b) the regional office of the Attorney General of Canada at Toronto or the office of the Attorney General of Canada at Ottawa;
+    (c) all other parties to the proceedings;
+    (d) the office of the prosecutor having carriage of the proceedings; and,
+    (e) upon such other persons and upon such terms as the Court or trial judge may direct.
+    Filing with Proof of Service
+    (3) The notice of application and constitutional issue in Form 5 and supporting material, together with proof of service thereof, shall be filed with the court office in the place where the application is to be heard, and uploaded, at least 30 days before the date fixed for the hearing of the application.
+  text_sha256: e469bdda2d4e349c9ff09dc78a245dd2a79c9f1ea53cf332fc12b9c316fece7e
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 27.04 (1)
+    heading: General Rule
+    heading_source_line: 1
+    text: 27.04 (1) An applicant shall serve a notice of application and constitutional issue in Form
+      5 and in accordance with rule 27.03, not later than 30 days before the date on which the application
+      is scheduled to be heard.
+    text_sha256: 22c310ebfb9fcefe6120a45c17118f4f37655f4e9253acf9360a9f8059423727
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 27.04 (2)
+    heading: Manner of Service
+    heading_source_line: 3
+    text: '(2) For applications under rule 27.01 for a declaration or remedy, service of the notice of
+      application and constitutional issue in Form 5 and other materials required by these rules, the
+      Criminal Code, or federal statute shall be made upon:'
+    text_sha256: c365e4f177bfcc2752b8cc0dbe99e9db629b32b89f068b54838d1b5aa521ec00
+    source_lines:
+    - 4
+  - key: subrule-2.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-2
+    pinpoint: rule 27.04 (2) (a)
+    text: (a) the Constitutional Law Division of the Ministry of the Attorney General of Ontario;
+    text_sha256: 3c8db6ef2d56197eccc11e508e689b4bf97b711d74de8a6a7d676a61c2f94d92
+    source_lines:
+    - 5
+  - key: subrule-2.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-2
+    pinpoint: rule 27.04 (2) (b)
+    text: (b) the regional office of the Attorney General of Canada at Toronto or the office of the Attorney
+      General of Canada at Ottawa;
+    text_sha256: 53be609dd8821c7a996b805049bb4d8fb7634479354e1a0492593aadcce1208d
+    source_lines:
+    - 6
+  - key: subrule-2.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-2
+    pinpoint: rule 27.04 (2) (c)
+    text: (c) all other parties to the proceedings;
+    text_sha256: b07d0fbac3930042dd5838b2b1fe78a4a00330e3c04b28a17b07258f0a5058b2
+    source_lines:
+    - 7
+  - key: subrule-2.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-2
+    pinpoint: rule 27.04 (2) (d)
+    text: (d) the office of the prosecutor having carriage of the proceedings; and,
+    text_sha256: d4a28993eefadc73afaf61628e25627b5291335253f7c283bcf1b7585e975e05
+    source_lines:
+    - 8
+  - key: subrule-2.clause-e
+    kind: clause
+    label: (e)
+    parent_key: subrule-2
+    pinpoint: rule 27.04 (2) (e)
+    text: (e) upon such other persons and upon such terms as the Court or trial judge may direct.
+    text_sha256: 33d65d5a0b5dda2a23630a89f8046bf295f111866b8ef2660f860740260fef03
+    source_lines:
+    - 9
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 27.04 (3)
+    heading: Filing with Proof of Service
+    heading_source_line: 10
+    text: (3) The notice of application and constitutional issue in Form 5 and supporting material, together
+      with proof of service thereof, shall be filed with the court office in the place where the application
+      is to be heard, and uploaded, at least 30 days before the date fixed for the hearing of the application.
+    text_sha256: df7b5417863b1c72c54bbbcc7cdac4bad6d404a0bb90966d3fd6df8494d5a0b6
+    source_lines:
+    - 11
+- number: '27.05'
+  title: Materials for Use on the Application
+  order: 98
+  status: in_force
+  text: |-
+    Applicant’s Application Record
+    27.05 (1) Unless otherwise directed by the Court, the applicant shall serve, on every other party, an application record in accordance with subrule 6.05(2) and file, and upload, the application with the court office in the place where the application is to be heard, not later than 30 days before the date on which the application is scheduled to be heard.
+    Respondent’s Application Record
+    (2) Where the respondent seeks to rely on material other than that filed by the applicant, the respondent shall serve on every other party, file, and upload a respondent’s application record in accordance with subrule 6.05(4), not later than 10 days before the date of the hearing of the application, unless otherwise directed by the Court.
+    Intervener’s Application Record
+    (3) Where an intervener seeks to rely on material other than that filed by the applicant, respondent, or any other person granted leave to intervene, the intervener shall serve on every party and every other intervener, file, and upload an intervener’s application record in accordance with subrule 27.05(4) not later than 5 days before the date of the hearing of the application, unless otherwise directed by the Court.
+    (4) An intervener’s application record shall contain, in consecutively numbered pages:
+    (a) a table of contents describing each document, including each exhibit, by its nature and date and in the case of an exhibit, by exhibit number or letter; and
+    (b) a copy of any material to be used by the intervener on the application and not included in any other application record filed on the application.
+    Documents May be Filed as Part of Record
+    (5) Any documents served by a party for use on an application may be filed and uploaded, together with proof of service, as part of the party’s application record and need not be filed separately if the record is filed within the time prescribed for filing the notice or other material.
+    Transcript of Evidence
+    (6) A party who intends to refer to a transcript of evidence at the hearing of an application shall file and upload a copy of the transcript as provided by rule 4.07.
+    Books of Authorities
+    (7) Unless otherwise ordered by a judge of the Court, books of authorities complying with rule 32 are required and shall be served, filed within the time limits described in subrules 6.05(1) and 6.05(3), and uploaded.
+    Factum Required
+    (8) Factums complying with rule 33 are required on applications under this rule unless otherwise directed by the Court.
+    (9) Factums shall be served, filed within the time limits described in subrules 6.05(1) and 6.05(3), and uploaded, unless otherwise directed by a judge of the Court.
+  text_sha256: 4ae34ce6e7dc134f2dddd87f0a3865ca332433f0d55aac0aafe317809915459a
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 27.05 (1)
+    heading: Applicant’s Application Record
+    heading_source_line: 1
+    text: 27.05 (1) Unless otherwise directed by the Court, the applicant shall serve, on every other
+      party, an application record in accordance with subrule 6.05(2) and file, and upload, the application
+      with the court office in the place where the application is to be heard, not later than 30 days
+      before the date on which the application is scheduled to be heard.
+    text_sha256: 7ee03d3895d93099cbf079f13dc386c5f901e926dedad78b097a3ed1cda8627d
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 27.05 (2)
+    heading: Respondent’s Application Record
+    heading_source_line: 3
+    text: (2) Where the respondent seeks to rely on material other than that filed by the applicant, the
+      respondent shall serve on every other party, file, and upload a respondent’s application record
+      in accordance with subrule 6.05(4), not later than 10 days before the date of the hearing of the
+      application, unless otherwise directed by the Court.
+    text_sha256: 8bda10d159a68236679b7c04c481fa95c58f526b25dabf8ba640ee7ea0eb865b
+    source_lines:
+    - 4
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 27.05 (3)
+    heading: Intervener’s Application Record
+    heading_source_line: 5
+    text: (3) Where an intervener seeks to rely on material other than that filed by the applicant, respondent,
+      or any other person granted leave to intervene, the intervener shall serve on every party and every
+      other intervener, file, and upload an intervener’s application record in accordance with subrule
+      27.05(4) not later than 5 days before the date of the hearing of the application, unless otherwise
+      directed by the Court.
+    text_sha256: 3ba130c1e3b2977ff9bf06d45ea04d70a06d7b00b0a84b445fe7df64e6d1c766
+    source_lines:
+    - 6
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 27.05 (4)
+    text: '(4) An intervener’s application record shall contain, in consecutively numbered pages:'
+    text_sha256: 24c9d35acbf0d9f08a721bb45f965ad3a8014e38d8ba084315b03d9e2ae31e71
+    source_lines:
+    - 7
+  - key: subrule-4.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-4
+    pinpoint: rule 27.05 (4) (a)
+    text: (a) a table of contents describing each document, including each exhibit, by its nature and
+      date and in the case of an exhibit, by exhibit number or letter; and
+    text_sha256: 80a0d90b4d98cbf34c1cd8c5861ab58cf54f5c598d5414421100119ce4f434e9
+    source_lines:
+    - 8
+  - key: subrule-4.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-4
+    pinpoint: rule 27.05 (4) (b)
+    text: (b) a copy of any material to be used by the intervener on the application and not included
+      in any other application record filed on the application.
+    text_sha256: f543ba7ed62bcb3b3f4701d0cdec665eb896af0ace150095ecbfcff92e7f6d4e
+    source_lines:
+    - 9
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 27.05 (5)
+    heading: Documents May be Filed as Part of Record
+    heading_source_line: 10
+    text: (5) Any documents served by a party for use on an application may be filed and uploaded, together
+      with proof of service, as part of the party’s application record and need not be filed separately
+      if the record is filed within the time prescribed for filing the notice or other material.
+    text_sha256: 4c45582c7f5f0e93dcf8634ccf219524dd56d737ceaa75e31ba3c11babdacd57
+    source_lines:
+    - 11
+  - key: subrule-6
+    kind: subrule
+    label: (6)
+    pinpoint: rule 27.05 (6)
+    heading: Transcript of Evidence
+    heading_source_line: 12
+    text: (6) A party who intends to refer to a transcript of evidence at the hearing of an application
+      shall file and upload a copy of the transcript as provided by rule 4.07.
+    text_sha256: 6109b8e6097ea9fc2c21be1979bb00e1ed957914930285a60a5266dc299883c6
+    source_lines:
+    - 13
+  - key: subrule-7
+    kind: subrule
+    label: (7)
+    pinpoint: rule 27.05 (7)
+    heading: Books of Authorities
+    heading_source_line: 14
+    text: (7) Unless otherwise ordered by a judge of the Court, books of authorities complying with rule
+      32 are required and shall be served, filed within the time limits described in subrules 6.05(1)
+      and 6.05(3), and uploaded.
+    text_sha256: 0c01dd412ff7517a71d71e748d04e286ce16d90af059d0415f333d88195e5047
+    source_lines:
+    - 15
+  - key: subrule-8
+    kind: subrule
+    label: (8)
+    pinpoint: rule 27.05 (8)
+    heading: Factum Required
+    heading_source_line: 16
+    text: (8) Factums complying with rule 33 are required on applications under this rule unless otherwise
+      directed by the Court.
+    text_sha256: 85e11dc93e38c7186d30b941324b89dd9154a02205da4d04bdda74b82ae5400a
+    source_lines:
+    - 17
+  - key: subrule-9
+    kind: subrule
+    label: (9)
+    pinpoint: rule 27.05 (9)
+    text: (9) Factums shall be served, filed within the time limits described in subrules 6.05(1) and
+      6.05(3), and uploaded, unless otherwise directed by a judge of the Court.
+    text_sha256: 6db38ac62e93b7f51ea8b9df3d977c6b3b2adcca65642cd009d52640ad35b37f
+    source_lines:
+    - 18
+- number: '27.06'
+  title: The Hearing of Applications
+  order: 99
+  status: in_force
+  text: |-
+    Place of Hearing
+    27.06 Applications under this rule shall be heard at the place provided for in rule 6.06.
+  text_sha256: 87639824aad53e599b8dbe7ea9da8cb7a24255f8fbef6efa4976c3cbbf085459
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+- number: '27.07'
+  title: Evidence on Applications
+  order: 100
+  status: in_force
+  text: 27.07 Rules 6.07 to 6.09 govern the evidence that may be adduced on an application under this
+    rule.
+  text_sha256: f9e63a7fe15265a8beb7657d9c83d715e9d5f8eaaab1c51a70b137d3a5a8bc76
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+- number: '27.08'
+  title: Abandonment of Applications
+  order: 101
+  status: in_force
+  text: 27.08 Rule 6.10 governs the abandonment of applications under this rule.
+  text_sha256: 35aeac7621f7cfcdddd3785bc3ba43a418ae3c7d1c25f7e6aefe592996e434e6
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+- number: '27.09'
+  title: Dismissal on Reference or Application
+  order: 102
+  status: in_force
+  text: 27.09 Rule 6.11 governs the dismissal of applications for lack of merit.
+  text_sha256: 63edae94f3b3b2c3edea5352b573d78ed2837ab40efd5bfcf60e817945dd3e71
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+- number: '27.10'
+  title: Interventions
+  order: 103
+  status: in_force
+  text: 27.10 Any person interested in a proceeding between other parties may, by leave of the judge presiding
+    over that proceeding, or by leave of the Chief Justice or a judge designated by the Chief Justice,
+    intervene therein upon such terms and conditions and with such rights and privileges as the judge,
+    the Chief Justice, or the designated judge may determine.
+  text_sha256: cb6311d586b7d71ed42b9e6d2236beb8f8da901573768c83cef221096b59325d
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+as_of_date: &id001 2026-09-01
+verified_on: *id001
+verification_status: verified
+official_source: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf

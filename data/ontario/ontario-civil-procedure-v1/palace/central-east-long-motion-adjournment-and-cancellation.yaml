@@ -1,0 +1,83 @@
+issue_id: issue.central-east-long-motion-adjournment-and-cancellation
+name: Central East long-motion adjournment and cancellation
+scope: >-
+  Central East readiness, consent, opposed, late, and cancellation routes for
+  a scheduled civil long motion or application, including queue priority,
+  timetable and costs materials, and possible costs consequences.
+stages:
+  - after a Central East long-motion date has been assigned
+  - seeking adjournment or removing an unneeded triage date
+postures:
+  - the long motion has been called on at least two days' notice
+  - all interested parties consent in writing to adjournment
+  - an adjournment is opposed more than five days before the hearing
+  - adjournment is sought within five days of the hearing
+  - a triage date is no longer required
+factual_forks:
+  - All-party written consent, opposition, and proximity to the hearing use different routes.
+  - Only one consent adjournment is granted and a fixed-date matter ordinarily loses priority.
+  - A request within five days ordinarily goes to the presiding judge on the hearing date.
+  - The parties remain ready to proceed unless and until adjournment is granted.
+  - Removing an unneeded triage date can carry costs if the matter should have remained listed.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: affects
+    target_kind: issue
+    target_id: issue.motion-disposition-and-expedited-proceeding
+  - relation: affects
+    target_kind: issue
+    target_id: issue.costs-discretion-and-factors
+  - relation: affects
+    target_kind: issue
+    target_id: issue.costs-materials-and-assessment-directions
+  - relation: affects
+    target_kind: issue
+    target_id: issue.computation-and-extension-of-time
+  - relation: affects
+    target_kind: issue
+    target_id: issue.central-east-long-motion-confirmation-and-materials
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-east-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-east-pd-74-to-75
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-east-pd-76-to-78
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-east-pd-79
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-east-pd-80-to-83
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-east-pd-84
+completeness_items:
+  - Readiness on two days' notice and consequences of unnecessary adjournment.
+  - Written-consent request, one-adjournment limit, and ordinary loss of priority.
+  - Opposed request and response route more than five days before the hearing.
+  - Presiding-judge route within five days and continued readiness to proceed.
+  - Timetable and costs-outline material required for the late route.
+  - Calendly cancellation route and costs warning for improper removal.
+limits:
+  - >-
+    This room does not decide whether an adjournment is necessary, whether a
+    matter should remain listed, whether an opponent's position succeeds, or
+    whether costs or other directions should be ordered.
+  - >-
+    It does not calculate dates, request or decide an adjournment, cancel a
+    triage date, restore queue priority, prepare costs materials, or award
+    costs.
+  - >-
+    It does not cover long-motion confirmation, hearing materials, urgent
+    motions, or the distinct costs-submission route after the hearing.
+coverage: reviewed
+as_of_date: 2026-07-07
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-for-the-central-east-region/#f_Adjournment_of_Long_Motions_Applications

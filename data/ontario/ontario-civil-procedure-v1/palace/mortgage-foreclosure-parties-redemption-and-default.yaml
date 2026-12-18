@@ -1,0 +1,62 @@
+issue_id: issue.mortgage-foreclosure-parties-redemption-and-default
+name: Mortgage foreclosure parties, redemption, and default
+scope: >-
+  Parties, joined claims, requests to redeem, redemption rights, and the
+  default-judgment branches in a foreclosure action under Rule 64.03 (1) to
+  (13).
+aliases:
+  - Rule 64.03 foreclosure action
+  - foreclosure request to redeem
+  - mortgage foreclosure default judgment
+stages:
+  - pleading a foreclosure action
+  - responding or requesting redemption
+  - default judgment
+  - redemption on a reference
+postures:
+  - persons interested in the equity of redemption must be identified
+  - subsequent encumbrancers were omitted initially or added on a reference
+  - a defendant wants to redeem without defending
+  - a defaulted defendant did or did not request redemption
+entry_cues:
+  - all persons interested in the equity of redemption
+  - request to redeem before being noted in default
+  - seven days notice and sixty days to redeem
+  - foreclosure judgment with or without a reference
+governing_tests:
+  - Which persons interested in the equity of redemption must be named initially?
+  - Was any subsequent encumbrancer omitted under the stated expediency exception and later added?
+  - Was a request to redeem served and filed before the applicable cutoff?
+  - Is a subsequent encumbrancer's claim proved or undisputed?
+  - Which default-judgment branch applies given the request to redeem and requested reference?
+factual_forks:
+  - Subsequent encumbrancers may be omitted initially when expedient but can be added on the post-judgment reference.
+  - A subsequent encumbrancer must verify the particulars and amount of the redemption claim.
+  - Default judgment differs according to whether redemption was requested and whether a reference concerning subsequent encumbrancers is wanted.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.mortgage-action-scope-and-default-reference
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.mortgage-foreclosure-orders-and-sale-conversion
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-64.03
+completeness_items:
+  - Initial and added parties, costs consequence, pleading, and joined claims under subrules 64.03 (1) to (5).
+  - Request, proof, notice, and time consequences for redemption under subrules 64.03 (6) to (8).
+  - Default-judgment branches and disputed-account reference under subrules 64.03 (9) to (11).
+  - Redemption by named and added defendants under subrules 64.03 (12) and (13).
+limits:
+  - >-
+    This room does not identify every person interested in the equity of
+    redemption, decide whether omission is expedient, or prove an encumbrance.
+  - >-
+    It does not prepare a pleading or request, calculate a filing deadline,
+    take an account, determine priority, or enter judgment.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK636

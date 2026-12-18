@@ -1,0 +1,55 @@
+issue_id: issue.motion-disposition-and-expedited-proceeding
+name: Motion disposition and expedited proceeding
+scope: >-
+  The Rule 37.13 (1) powers to grant, dismiss, or adjourn a motion in whole or
+  in part on terms, place an action on a speedy-trial list, or set a just time
+  and place for an application hearing.
+aliases:
+  - Rule 37.13 disposition of motion
+  - grant dismiss or adjourn motion in whole or part on terms
+  - action speedy trial list after motion
+  - application hearing just time and place
+stages:
+  - disposing of a motion
+postures:
+  - a motion is being decided
+  - the proceeding is an action that may require speedy trial
+  - the proceeding is an application requiring a hearing time and place
+entry_cues:
+  - grant relief dismiss or adjourn
+  - whole or part with or without terms
+  - placed forthwith or later on speedy-trial list
+  - application heard at just time and place
+governing_tests:
+  - Should the requested relief be granted or the motion dismissed or adjourned?
+  - Should disposition cover the whole motion or only part and include terms?
+  - Is the proceeding an action or an application?
+  - Should an action be listed for speedy trial or an application hearing be set?
+factual_forks:
+  - The disposition may address all or only part of the motion and may impose terms.
+  - Actions and applications have different procedural-acceleration orders.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.motions-and-applications
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.motion-conversion-and-trial-of-issue
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-37.13
+completeness_items:
+  - Every basic disposition, scope, and terms branch in subrule 37.13 (1).
+  - The action speedy-trial and application time-and-place branches in subrule 37.13 (1).
+limits:
+  - >-
+    This room does not decide entitlement, scope, terms, adjournment, trial
+    urgency, or a just application-hearing time or place.
+  - >-
+    It does not grant relief, dismiss or adjourn a motion, schedule a trial or
+    application, predict an order, or apply current court scheduling rules.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK379

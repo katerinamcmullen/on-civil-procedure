@@ -1,0 +1,66 @@
+issue_id: issue.pending-litigation-certificate-discharge-and-factums
+name: Pending-litigation certificate discharge and factums
+scope: >-
+  Rule 42.02 procedure for seeking discharge of a certificate of pending
+  litigation by motion, including the consent exception and required moving-
+  and responding-party factum sequence.
+aliases:
+  - Rule 42.02 discharge certificate of pending litigation
+  - motion to court to discharge certificate
+  - consent motion factum exception
+  - moving factum seven days responding factum four days
+stages:
+  - seeking discharge of a certificate
+postures:
+  - a party seeks a discharge order
+  - the discharge motion is or is not on consent
+  - moving and responding factums are being prepared
+entry_cues:
+  - discharge obtained on motion to court
+  - each party serves compliant factum unless consent
+  - moving factum with proof seven days before
+  - responding factum with proof four days before
+  - filing in court office where motion will be heard
+governing_tests:
+  - Is discharge sought by motion to the court?
+  - Is the motion made on consent?
+  - If not, did every party serve every other party with a compliant factum?
+  - Were moving and responding factums served and filed with proof on time?
+factual_forks:
+  - A consent discharge motion is excepted from the Rule 42.02 factum duty.
+  - A contested motion uses mandatory seven- and four-day factum lead periods.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.pending-litigation-certificate-claim-order-and-service
+  - relation: affects
+    target_kind: issue
+    target_id: issue.factum-argument-citations-and-electronic-format
+  - relation: affects
+    target_kind: issue
+    target_id: issue.motion-material-service-filing-and-deadlines
+  - relation: affects
+    target_kind: issue
+    target_id: issue.computation-and-extension-of-time
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-42.02
+completeness_items:
+  - The discharge-order motion route in subrule 42.02 (1).
+  - >-
+    The every-party factum duty, other-party service, content, and consent
+    exception in subrule 42.02 (2).
+  - Moving-party service, filing, proof, office, and seven-day requirements in subrule 42.02 (3).
+  - Responding-party service, filing, proof, office, and four-day requirements in subrule 42.02 (4).
+limits:
+  - >-
+    This room does not determine entitlement to discharge, consent, factum
+    compliance, service or filing validity, proof sufficiency, or whether material is late.
+  - >-
+    It does not calculate time, draft, serve, or file a factum, discharge a
+    certificate, decide a motion, apply external law, or link forms.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK419

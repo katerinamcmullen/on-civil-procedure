@@ -1,0 +1,59 @@
+issue_id: issue.estate-certificate-application-review-and-will-date
+name: Estate certificate application review and will date
+scope: >-
+  Registrar notice of a blocking deposited will, evidence of an undated or
+  imperfectly dated will's execution, and certificate notes after specified
+  judicial orders under Rule 74.12.
+aliases:
+  - Rule 74.12 probate application procedure
+  - deposited will prevents confirmation notice
+  - establish undated will execution date
+stages:
+  - registrar review of appointment application
+  - resolving will-date evidence
+  - recording a later judicial determination
+postures:
+  - a deposited will or codicil prevents statutory confirmation
+  - a will is undated or imperfectly dated
+  - a judge voids a beneficial gift or declares a listed person has no estate interest
+entry_cues:
+  - registrar notice to trustee named in deposited will
+  - attesting-witness or between-dates evidence
+  - search found no later possible will
+  - registrar note on appointment certificate
+governing_tests:
+  - Did the registrar determine that a deposited instrument prevents confirmation under the referenced Act?
+  - Was the application and prescribed notice mailed to the named trustee's last court-record address?
+  - Which permitted evidence establishes execution date for the undated or imperfectly dated will?
+  - Has a judge made one of the specified orders requiring a dated certificate note?
+factual_forks:
+  - A blocking deposited instrument triggers registrar notice to its named trustee.
+  - Date may be established by a witness, bounded-date evidence, or a search yielding no later possible will when direct evidence cannot be obtained.
+  - Only the specified judicial determinations produce the Rule 74.12 certificate note.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.estate-trustee-appointment-application-material
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.estate-tax-deposit-and-compliance
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-74.12
+completeness_items:
+  - Registrar copy and notice after a blocking deposited instrument under subrule 74.12 (1); revoked subrules (2) and (3) are excluded.
+  - Three evidence routes for execution date under subrule 74.12 (4).
+  - Dated certificate note after either specified judicial determination under subrule 74.12 (5); revoked subrule (6) is excluded.
+limits:
+  - >-
+    This room does not interpret the Estates Act, decide whether confirmation
+    is prevented, determine a will's execution date or validity, assess a
+    search, or decide beneficial interests.
+  - >-
+    It does not send notice, obtain evidence, make an order, alter a
+    certificate, or model prescribed notices or referenced statutes.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK681

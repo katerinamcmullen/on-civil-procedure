@@ -1,0 +1,67 @@
+issue_id: issue.contempt-orders-and-substitute-performance
+name: Contempt orders and substitute performance
+scope: >-
+  Available contempt orders, corporate officers and directors, committal,
+  later relief, substitute performance, and related costs and expenses under
+  subrules 60.11 (5) to (10).
+aliases:
+  - Rule 60.11 contempt sanctions
+  - corporate contempt and committal
+  - act done by another person at disobedient person's expense
+stages:
+  - disposition of contempt motion
+  - enforcement or later review of contempt order
+  - substitute performance of the required act
+postures:
+  - the judge finds contempt
+  - a corporation is in contempt
+  - imprisonment was ordered
+  - discharge, set-aside, variation, directions, or other relief is sought
+  - another person may perform the required act
+entry_cues:
+  - imprisonment, fine, act, costs, other order, and sequestration
+  - officer or director order
+  - warrant of committal
+  - post-contempt motion relief
+  - substitute performance costs and Rule 58 assessment
+governing_tests:
+  - Which just order or listed contempt consequence is considered?
+  - Is a corporation in contempt and is relief against an officer or director considered?
+  - Is imprisonment to be enforced or later relief sought concerning the order?
+  - Should the act be performed by the enforcing party or a judicial appointee at the disobedient person's expense?
+factual_forks:
+  - A contempt finding opens six listed orders and possible sequestration leave.
+  - Corporate contempt may extend the same orders and sequestration to officers or directors.
+  - Substitute performance may be ordered instead of or in addition to contempt.
+  - Substitute-performance motion costs and expenses are fixed by the judge or assessed under Rule 58.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.enforcement
+  - relation: affects
+    target_kind: issue
+    target_id: issue.sequestration-leave-scope-and-variation
+  - relation: affects
+    target_kind: issue
+    target_id: issue.costs-assessment-initiation
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-60.11
+completeness_items:
+  - Just orders, six listed consequences, and sequestration leave under subrule 60.11 (5).
+  - Corporate officer or director route under subrule 60.11 (6).
+  - Committal and later motion relief under subrules 60.11 (7) and (8).
+  - Substitute performance and costs and expenses under subrules 60.11 (9) and (10).
+limits:
+  - >-
+    This room does not find contempt, select or impose a sanction, determine
+    corporate responsibility, grant sequestration, decide later relief, or
+    authorize substitute performance.
+  - >-
+    It does not issue or execute a committal warrant, perform the act, calculate
+    costs or expenses, or conduct a Rule 58 assessment.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK594

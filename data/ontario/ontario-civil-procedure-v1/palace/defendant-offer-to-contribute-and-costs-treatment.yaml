@@ -1,0 +1,62 @@
+issue_id: issue.defendant-offer-to-contribute-and-costs-treatment
+name: Defendant offer to contribute and costs treatment
+scope: >-
+  Rule 49.12's defendant-to-defendant contribution offer, possible costs and
+  indemnity treatment, and incorporated offer rules.
+aliases:
+  - Rule 49.12 offer to contribute
+  - jointly liable defendant offer contribution to settlement
+  - costs indemnity for contribution offer
+  - withdrawal expiry without prejudice disclosure applies
+stages:
+  - allocating settlement contribution among defendants
+  - determining costs
+postures:
+  - multiple defendants face alleged joint or joint-and-several liability
+  - one defendant offers another a contribution toward settlement
+  - the offering defendant seeks costs or indemnity treatment
+entry_cues:
+  - serve another defendant prescribed contribution offer
+  - court considers offer for offering defendant costs
+  - indemnity for costs payable to plaintiff
+  - Rules 49.04 to 49.06 and 49.13 incorporated
+governing_tests:
+  - Are at least two defendants alleged to share joint liability to the plaintiff?
+  - Did one defendant serve another with an offer to contribute toward settlement?
+  - Should the court consider the offer for costs, indemnity, or both?
+  - How do the incorporated withdrawal, effect, disclosure, and discretion rules apply?
+factual_forks:
+  - The contribution offer runs between defendants, not between plaintiff and defendant.
+  - The court may award offering-defendant costs, indemnity for plaintiff costs, or both.
+  - Four incorporated Rule 49 provisions apply as though this were an offer to settle.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.settlement-and-offers
+  - relation: affects
+    target_kind: issue
+    target_id: issue.written-settlement-offer-costs-discretion
+  - relation: affects
+    target_kind: issue
+    target_id: issue.settlement-offer-timing-withdrawal-and-expiry
+  - relation: affects
+    target_kind: issue
+    target_id: issue.settlement-offer-without-prejudice-and-court-disclosure
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-49.12
+completeness_items:
+  - Liability trigger, offering and recipient defendants, service, and contribution purpose.
+  - Every costs and indemnity branch and all four incorporated rules.
+limits:
+  - >-
+    This room does not determine liability, contribution entitlement, service,
+    offer validity, costs, indemnity, or incorporated-rule application.
+  - >-
+    It does not prepare, serve, accept, or enforce a contribution offer, award
+    costs, order indemnity, or link an official form.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK471

@@ -1,0 +1,106 @@
+rule_group_id: rule-group.coa-criminal-appeal-rules-20
+authority_id: authority.coa-criminal-appeal-rules
+number: '20'
+title: POST-SENTENCE REPORT
+order: 20
+status: in_force
+official_locator: https://www.ontariocourts.ca/coa/criminal-appeal-rules/#20_POST-SENTENCE_REPORT
+provisions:
+- number: '20'
+  title: POST-SENTENCE REPORT
+  order: 20
+  status: in_force
+  text: |-
+    (1) In this rule, a post-sentence report includes a report prepared to assist the court in considering the circumstances of an Aboriginal offender under s. 718.2(e) of the Code and in accordance with the decision of R. v. Gladue, [1999] 1 S.C.R. 688..
+    (2) A person who has been sentenced may apply to a judge for an order that a post-sentence report be prepared.
+    (3) In an inmate appeal, a judge, with the consent of the appellant, may order that a post-sentence report be prepared.
+    (4) Where a post-sentence report is ordered by a judge, the Registrar shall forthwith transmit the order to the probation officer or such other person designated by the judge to prepare the report.
+    (5) The probation officer or such other person designated by the judge to prepare the report shall prepare the report in writing and file it with the Registrar as soon as is practicable or within the time as directed in the order, and the Registrar shall forthwith forward a copy of the report to the lawyer for each party to the appeal and to any party who is not represented by a lawyer.
+    (6) In the absence of a post-sentence report or a formal application to admit fresh evidence, the panel hearing a sentence appeal may receive, on consent of the parties or as permitted by the court, evidence regarding the current status or post-sentence conduct of the person who has been sentenced.
+    (7) A party who seeks to file evidence pursuant to subrule 20(6) shall serve a copy of the proposed evidence on all other parties at least five days in advance of the hearing date.
+    (8) If a party does not serve a copy of the proposed evidence on all other parties at least five days in advance of the hearing, they shall serve it on all other parties as soon as possible and thereafter may seek leave of the court at the hearing to file the proposed evidence.
+  text_sha256: 34e76b1fd00ef8a34e4726be004faba52577b9701726c9a89349f634d48ea18a
+  official_locator: https://www.ontariocourts.ca/coa/criminal-appeal-rules/#20_POST-SENTENCE_REPORT
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 20 (1)
+    text: (1) In this rule, a post-sentence report includes a report prepared to assist the court in considering
+      the circumstances of an Aboriginal offender under s. 718.2(e) of the Code and in accordance with
+      the decision of R. v. Gladue, [1999] 1 S.C.R. 688..
+    text_sha256: cdb00ce8878d36a4829b849d2f0e8895382fabb3c1a1c56080ff102d491e91c8
+    source_lines:
+    - 1
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 20 (2)
+    text: (2) A person who has been sentenced may apply to a judge for an order that a post-sentence report
+      be prepared.
+    text_sha256: 32a1e43584c3824bc238bf2ede422a572566b194a7bfcc4b5b9849b0c5a508ad
+    source_lines:
+    - 2
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 20 (3)
+    text: (3) In an inmate appeal, a judge, with the consent of the appellant, may order that a post-sentence
+      report be prepared.
+    text_sha256: 967cb7f76984bd639367291231a709ffddc74f74d95108c5cc8fb3b3fe4183c8
+    source_lines:
+    - 3
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 20 (4)
+    text: (4) Where a post-sentence report is ordered by a judge, the Registrar shall forthwith transmit
+      the order to the probation officer or such other person designated by the judge to prepare the report.
+    text_sha256: f8d5e6d3b64386ccbeb00c219f44ea5061d1b8232ad7e77d8d438f7f85aa457f
+    source_lines:
+    - 4
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 20 (5)
+    text: (5) The probation officer or such other person designated by the judge to prepare the report
+      shall prepare the report in writing and file it with the Registrar as soon as is practicable or
+      within the time as directed in the order, and the Registrar shall forthwith forward a copy of the
+      report to the lawyer for each party to the appeal and to any party who is not represented by a lawyer.
+    text_sha256: 64e176b9b1b558b1e089188d1c86c14bf6ecbf5cbd3a2df03dc958c192f5d3d5
+    source_lines:
+    - 5
+  - key: subrule-6
+    kind: subrule
+    label: (6)
+    pinpoint: rule 20 (6)
+    text: (6) In the absence of a post-sentence report or a formal application to admit fresh evidence,
+      the panel hearing a sentence appeal may receive, on consent of the parties or as permitted by the
+      court, evidence regarding the current status or post-sentence conduct of the person who has been
+      sentenced.
+    text_sha256: 00b43071bbc26d9cb7d80744ab444bd050edca81b85c53c77ebbb76bd2fd4d95
+    source_lines:
+    - 6
+  - key: subrule-7
+    kind: subrule
+    label: (7)
+    pinpoint: rule 20 (7)
+    text: (7) A party who seeks to file evidence pursuant to subrule 20(6) shall serve a copy of the proposed
+      evidence on all other parties at least five days in advance of the hearing date.
+    text_sha256: 23d6de5e0f752d1dd379282eab50b32dcdaf3a4da80ccd2a92829d883f08e2b0
+    source_lines:
+    - 7
+  - key: subrule-8
+    kind: subrule
+    label: (8)
+    pinpoint: rule 20 (8)
+    text: (8) If a party does not serve a copy of the proposed evidence on all other parties at least
+      five days in advance of the hearing, they shall serve it on all other parties as soon as possible
+      and thereafter may seek leave of the court at the hearing to file the proposed evidence.
+    text_sha256: b2c06c4bc1031721a713f2dcbf0bb112cb22ef4aac722dc6ca666e7cfb86701a
+    source_lines:
+    - 8
+as_of_date: &id001 2026-09-01
+verified_on: *id001
+verification_status: verified
+official_source: https://www.ontariocourts.ca/coa/criminal-appeal-rules/#20_POST-SENTENCE_REPORT

@@ -1,0 +1,54 @@
+issue_id: issue.statutory-documents-directed-to-sheriff
+name: Statutory documents directed to sheriff
+scope: >-
+  Application of the Rules to a warrant or other document issued under an Act
+  and the distinct direction-to-enforce contents under Rule 60.07.1.
+aliases:
+  - Rule 60.07.1 statutory sheriff document
+  - Minister or body warrant treated as writ
+  - statutory direction to enforce
+stages:
+  - after issuance of a statutory document directed to a sheriff
+  - filing and directing enforcement
+postures:
+  - a Minister or body issued a warrant or other document under an Act
+  - the document is directed to and filed with a sheriff
+  - the Minister or body seeks enforcement
+entry_cues:
+  - Rule 60.07.1 necessary modifications
+  - statutory document treated as seizure-and-sale writ
+  - statutory direction amount, interest, payments, and balance
+governing_tests:
+  - Was the document issued by a Minister or body under an Act and directed to a sheriff?
+  - Has the Minister or body filed the document with the sheriff?
+  - Does the direction state issuance, amount, interest, payment, and balance particulars?
+factual_forks:
+  - The Rules apply with necessary modifications except for subrule 60.07 (13).
+  - The statutory-document direction has its own listed financial contents.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.enforcement
+  - relation: alternative_to
+    target_kind: issue
+    target_id: issue.seizure-and-sale-issuance
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-60.07.1
+completeness_items:
+  - Necessary-modifications rule and subrule 60.07 (13) exception under subrule 60.07.1 (1).
+  - Filed-document enforcement direction and required contents under subrule 60.07.1 (2).
+  - Subrule 60.07.1 (3) is revoked and supplies no current procedure.
+limits:
+  - >-
+    This room does not decide whether a document qualifies, determine the
+    necessary modifications, establish the amount owing or interest, or decide
+    whether enforcement is available.
+  - >-
+    It does not file a statutory document, prepare a direction, or instruct or
+    supervise the sheriff.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK590

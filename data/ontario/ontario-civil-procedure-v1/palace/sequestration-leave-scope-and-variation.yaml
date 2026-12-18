@@ -1,0 +1,59 @@
+issue_id: issue.sequestration-leave-scope-and-variation
+name: Sequestration leave, scope, and variation
+scope: >-
+  The purpose of a sequestration writ, leave and ineffectiveness conditions,
+  available property scope, and later variation or discharge under Rule 60.09.
+aliases:
+  - Rule 60.09 writ of sequestration
+  - ineffective enforcement measures
+  - sequestration variation or discharge
+stages:
+  - selecting sequestration
+  - leave motion
+  - after writ issuance
+postures:
+  - other enforcement measures are or likely will be ineffective
+  - the creditor seeks possession and income collection until compliance
+  - all or only part of real and personal property is considered
+  - variation or discharge is sought
+entry_cues:
+  - Rule 60.09 leave motion
+  - other measures ineffective
+  - all or part of real and personal property
+  - just-term variation or discharge
+governing_tests:
+  - Are other enforcement measures ineffective or likely to be ineffective?
+  - What real or personal property scope is sought?
+  - Is the motion for initial leave or later variation or discharge?
+factual_forks:
+  - Sequestration requires leave on motion and an ineffectiveness finding.
+  - The leave order may reach all or only part of the person's real and personal property.
+  - Later variation or discharge may be ordered on just terms.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.enforcement
+  - relation: affects
+    target_kind: issue
+    target_id: issue.motions-and-applications
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-60.09
+completeness_items:
+  - Writ purpose and leave-on-motion requirement under subrule 60.09 (1).
+  - Other-enforcement-measures condition under subrule 60.09 (2).
+  - Property scope under subrule 60.09 (3).
+  - Variation or discharge under subrule 60.09 (4).
+limits:
+  - >-
+    This room does not decide whether other measures are ineffective, identify
+    reachable property or income, grant leave, set terms, or decide variation
+    or discharge.
+  - >-
+    It does not bring a motion, issue or enforce a writ, take possession,
+    collect income, or value property.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK592

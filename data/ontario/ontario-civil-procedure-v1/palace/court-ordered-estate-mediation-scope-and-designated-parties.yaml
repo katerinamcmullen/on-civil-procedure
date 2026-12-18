@@ -1,0 +1,50 @@
+issue_id: issue.court-ordered-estate-mediation-scope-and-designated-parties
+name: Court-ordered estate mediation scope and designated parties
+scope: >-
+  Triggering directions and designated-party meaning for court-ordered estate
+  mediation under Rules 75.2.01 and 75.2.02.
+aliases:
+  - Rule 75.2 court-ordered estates mediation
+  - passing accounts mediation ordered by court
+  - estate directions mediation designated party
+stages:
+  - determining whether Rule 75.2 applies
+postures:
+  - the court directs mediation in a passing-of-accounts or estate-directions order
+  - an order requires a party to attend the mediation
+entry_cues:
+  - direction under Rule 74.18 or 75.06
+  - designated party required to attend
+governing_tests:
+  - Did the court direct mediation under Rule 74.18 (13.2) (b) or 75.06 (3.1) (b)?
+  - Which parties does that order or a Rule 75.2.03 (4) direction require to attend?
+factual_forks:
+  - Rule 75.2 applies because of the specified court direction, not automatically by location or subject matter.
+  - Designated-party status follows an attendance requirement in one of the listed orders.
+edges:
+  - relation: alternative_to
+    target_kind: issue
+    target_id: issue.mandatory-estate-mediation-scope-and-definitions
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.court-ordered-estate-mediation-directions
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-75.2.01
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-75.2.02
+completeness_items:
+  - Triggering passing-accounts or estate-directions orders under Rule 75.2.01.
+  - Designated-party definition under Rule 75.2.02.
+limits:
+  - >-
+    This room does not determine whether mediation should be ordered, interpret
+    an order, or identify a designated party without the attendance direction.
+  - >-
+    It does not make an order or conduct mediation.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK722

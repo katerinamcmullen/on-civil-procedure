@@ -1,0 +1,46 @@
+issue_id: issue.central-west-long-motion-adjournment-and-settlement
+name: Central West long-motion adjournment and settlement
+scope: >-
+  Consent and contested long-motion adjournment routes across the 21-day and
+  seven-day boundaries, costs, rebooking priority, and settlement notice.
+stages:
+  - seeking to adjourn or reporting settlement of a Central West long motion
+postures:
+  - the request is contested, consented to, or unopposed
+  - the hearing is at least or less than 21 days away
+  - the hearing is at least or less than seven days away
+  - the long motion has settled
+factual_forks:
+  - Only one consent adjournment is granted.
+  - A contested request made at least 21 days before the hearing uses triage; a later contested request is made to the motions judge on the scheduled hearing date.
+  - A consent or unopposed request made at least seven days before uses triage; unless the court directs otherwise, a later request requires attendance.
+  - A request made less than seven days before requires clear and compelling circumstances beyond party control.
+  - For a contested request all counsel and parties bring a bill of costs; if an adjournment is granted they bring costs outlines.
+  - Rebooking receives no priority.
+  - Settlement is reported immediately.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: affects
+    target_kind: issue
+    target_id: issue.central-west-long-motion-factum-compendium-and-confirmation
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-west-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-west-pd-68-to-83-long-adjournment-settlement
+completeness_items:
+  - Consent limit and contested 21-day branches.
+  - Consent and unopposed seven-day branches and late-request standard.
+  - Costs, new-date priority, and settlement-notice consequences.
+limits:
+  - This room does not calculate a boundary or decide consent, reasons, costs, or adjournment.
+  - It does not notify, attend, rebook, settle, or make an order.
+coverage: reviewed
+as_of_date: 2026-06-01
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-for-the-central-west-region/#AdjournmentsSettlements_of_Long_Motions_in_All_Locations

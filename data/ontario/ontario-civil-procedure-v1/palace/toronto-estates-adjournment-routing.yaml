@@ -1,0 +1,50 @@
+issue_id: issue.toronto-estates-adjournment-routing
+name: Toronto Estates List adjournment routing
+scope: >-
+  Exceptional-circumstances readiness and the distinct Estates List routes for
+  dates set at or outside a 9:30 a.m. scheduling appointment.
+stages:
+  - seeking to adjourn a scheduled Estates List matter
+postures:
+  - the date was or was not set at a scheduling appointment
+  - the request is a first or second consent adjournment
+  - the matter may not yet be hearing-ready
+factual_forks:
+  - An adjournment requires exceptional circumstances and a compelling reason.
+  - A scheduling-appointment date returns to another scheduling appointment even on consent.
+  - A first consent adjournment of another date may use the Estates Office.
+  - A second consent adjournment uses a scheduling appointment and readiness review.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: affects
+    target_kind: issue
+    target_id: issue.toronto-estates-hearing-mode-and-scheduling
+  - relation: affects
+    target_kind: issue
+    target_id: issue.trial-attendance-and-adjournment
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-estates-37-to-41-adjournments
+completeness_items:
+  - Readiness, exceptional-circumstances, compelling-reason, and mitigation principles.
+  - Late-retainer qualification.
+  - Scheduling-appointment date route and hearing-list removal.
+  - First and second consent routes for another date.
+limits:
+  - >-
+    This room does not determine readiness, exceptional circumstances,
+    compelling reason, request count, prejudice, or whether to adjourn.
+  - >-
+    It does not seek, consent to, schedule, grant, or conduct an adjournment or
+    restore a matter to the hearing list.
+coverage: reviewed
+as_of_date: 2025-10-14
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-toronto-region/#G_Adjournments

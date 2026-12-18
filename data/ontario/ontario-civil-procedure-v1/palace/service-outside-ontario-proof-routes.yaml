@@ -1,0 +1,51 @@
+issue_id: issue.service-outside-ontario-proof-routes
+name: Service outside Ontario proof routes
+scope: >-
+  Proof of outside service through an Ontario Rules method, a destination-law
+  method, or the Convention for contracting-state service under Rule 17.05 (4).
+aliases:
+  - prove service outside Ontario Rules method
+  - foreign jurisdiction local law proof service
+  - contracting state Convention proof
+  - outside service proof alternatives
+stages:
+  - proving service completed outside Ontario
+postures:
+  - Ontario procedural proof is available
+  - destination law supplies proof
+  - contracting-state service uses Convention proof
+entry_cues:
+  - Ontario proof-of-service method
+  - law where service occurred
+  - Convention proof in contracting state
+governing_tests:
+  - Was service completed outside Ontario?
+  - Can it be proved by an Ontario Rules method?
+  - Can it be proved under destination law?
+  - If in a contracting state, can it be proved under the Convention?
+factual_forks:
+  - Ontario procedure and destination law provide general alternatives.
+  - Convention proof adds a route only for contracting-state service.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.service-outside-ontario-originating-process-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-17.05
+completeness_items:
+  - Ontario proof route under clause 17.05 (4) (a).
+  - Destination-law proof route under clause 17.05 (4) (b).
+  - Contracting-state predicate and Convention proof route under clause 17.05 (4) (c).
+limits:
+  - >-
+    This room does not determine applicable foreign law, contracting-state
+    status, authenticity, service validity, or evidentiary sufficiency.
+  - >-
+    It does not import foreign or Convention records, create or link form
+    records, generate proof, file evidence, or make a factual finding.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK155

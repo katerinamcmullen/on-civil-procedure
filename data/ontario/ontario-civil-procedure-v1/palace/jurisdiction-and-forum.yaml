@@ -1,0 +1,38 @@
+issue_id: issue.jurisdiction-and-forum
+name: Jurisdiction and forum
+scope: >-
+  Questions about which Ontario civil court or forum, if any, may hear a
+  matter, whether the contemplated route is an action or application, where
+  the proceeding would be commenced, and proposed service outside Ontario.
+aliases:
+  - court and location for a civil proceeding
+  - action or application
+  - place of commencement
+  - service outside Ontario
+stages:
+  - before commencement
+  - commencement
+postures:
+  - forum, route, or place not yet selected
+  - service outside Ontario being considered
+entry_cues:
+  - which court or forum may hear the matter
+  - whether the contemplated route is an action or application
+  - where the proceeding should be commenced
+  - proposed service outside Ontario
+rule_groups:
+  - "1"
+  - "13.1"
+limits:
+  - >-
+    This room does not decide subject-matter jurisdiction, the correct place of
+    commencement, the required originating process, or whether service outside
+    Ontario is authorized or effective.
+  - >-
+    It does not resolve limitation periods, regional practice,
+    specialized-list procedure, or case-specific relief.
+coverage: skeleton
+as_of_date: 2026-07-30
+verified_on: 2026-08-04
+verification_status: needs_review
+official_source: https://www.ontario.ca/laws/regulation/900194

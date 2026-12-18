@@ -1,0 +1,63 @@
+issue_id: issue.reference-evidence-and-reporting
+name: Evidence and reporting on a reference
+scope: >-
+  Witness and expert evidence, party examination, documents, instruments,
+  rulings, and preparation of the referee's report under subrules 55.02 (13)
+  to (22).
+aliases:
+  - Rule 55.02 evidence on a reference
+  - Rule 55.02 reference report procedure
+  - settling a referee report
+stages:
+  - hearing the reference
+  - evidentiary rulings
+  - settling and filing the report
+postures:
+  - oral or expert evidence will be received on a reference
+  - a party must be examined or produce documents
+  - an instrument necessary under the directing order is not executed or delivered
+  - a party requests reasons for a ruling
+  - the referee's report is being settled, served, or filed
+entry_cues:
+  - subrules 55.02 (13) to (18) evidence, documents, instruments, and rulings
+  - subrules 55.02 (19) to (22) settling and serving the report
+  - Rules 52.03, 53.03, and 53.08 on a reference
+governing_tests:
+  - Has the referee directed a mode other than recorded oral witness evidence?
+  - Do the incorporated trial-witness or expert provisions apply with necessary modifications?
+  - Has a party requested that a ruling and its reasons be included in a report?
+  - Which parties appeared and must receive notice or the signed report?
+factual_forks:
+  - Ordinary witnesses, party examination, party experts, and a referee-appointed expert follow distinct routes.
+  - A ruling and reasons may appear in the final report or, in the referee's discretion, an interim report.
+  - Notice of the report-settlement date may be dispensed with by the referee.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.judgment-orders-and-costs
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.motions-and-reports-on-a-reference
+  - relation: affects
+    target_kind: issue
+    target_id: issue.expert-reports-and-testimony
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-55.02
+completeness_items:
+  - Witness, expert, and referee-appointed expert evidence under subrules 55.02 (13) to (14.2).
+  - Party examination, documents, instruments, and rulings under subrules 55.02 (15) to (18).
+  - Settlement, drafting, service, filing, and estate-report format under subrules 55.02 (19) to (22).
+limits:
+  - >-
+    This room does not determine admissibility, compel a witness or party,
+    appoint an expert, decide what documents are fit for production, or rule
+    on the merits of any evidence.
+  - >-
+    It does not prepare or confirm a report, resolve objections to it, or
+    provide the prescribed estate-administration form.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK533

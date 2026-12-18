@@ -1,0 +1,89 @@
+issue_id: issue.provincial-authority-book-source-and-content
+name: Provincial authority-book source and content
+scope: >-
+  Provincial civil directions for when no book of authorities is needed, online
+  PDF and table-link requirements, public and nonpublic source treatment,
+  cited-portion limits, and electronic-decision currency under paragraphs 94 to
+  98 of the Consolidated Civil Provincial Practice Direction.
+aliases:
+  - no book authorities all public hyperlinks
+  - online PDF authority book internal table hyperlinks
+  - public authorities table links only
+  - nonpublic unreported textbook private database cited portions
+  - electronic decision obtained date verify amendment
+stages:
+  - deciding whether a book of authorities is needed
+  - selecting authority-book content and links
+  - checking an electronic decision before filing
+postures:
+  - a factum hyperlinks every authority to a public website
+  - a public authority and a nonpublic authority require different treatment
+  - a civil authority book is being prepared
+  - a decision came from an electronic database
+entry_cues:
+  - all-public hyperlinks and no authority book
+  - online PDF and internally linked table of contents
+  - public authority appears only as table link
+  - nonpublic authority uses cited portions rather than full text
+  - obtained date and amendment check
+governing_tests:
+  - Does every factum authority have a publicly accessible hyperlink?
+  - Must a book be filed online as a PDF?
+  - Is the authority publicly accessible or available only from a nonpublic source?
+  - Which cited portions belong in the civil authority book?
+  - Did the court order otherwise about full text?
+  - Was an electronic decision's obtained date recorded and amendment status verified?
+factual_forks:
+  - All-public factum hyperlinks make a book unnecessary.
+  - Public authorities appear only as table-of-contents links.
+  - Nonpublic authority texts belong in the book as cited portions.
+  - A court order may permit full text in a civil authority book.
+  - Electronic database decisions add an obtained-date and amendment check.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.book-of-authorities-requirement-and-content
+  - relation: affects
+    target_kind: issue
+    target_id: issue.factum-argument-citations-and-electronic-format
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-4.06.1
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-civil-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-civil-pd-94
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-civil-pd-95
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-civil-pd-96
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-civil-pd-97
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-civil-pd-98
+completeness_items:
+  - No-book route for all-public factum hyperlinks in paragraph 94.
+  - Online PDF and internally linked table requirements in paragraph 95.
+  - Public-authority table-link treatment in paragraph 96.
+  - Nonpublic-source classes, cited portions, and court-order exception in paragraph 97.
+  - Electronic-decision obtained-date and amendment check in paragraph 98.
+  - Rule 4.06.1 and provincial civil scope boundaries.
+limits:
+  - >-
+    This room does not determine public availability, select cited portions,
+    validate a link, or establish whether a decision was amended.
+  - >-
+    It does not research, copy, assemble, hyperlink, verify, serve, file, or
+    upload a factum or book of authorities.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/filing-procedures/provincial/consolidated-civil-provincial-practice-direction/#3_Books_of_Authorities

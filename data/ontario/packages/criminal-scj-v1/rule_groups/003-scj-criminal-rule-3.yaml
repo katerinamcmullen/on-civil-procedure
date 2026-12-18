@@ -1,0 +1,130 @@
+rule_group_id: rule-group.scj-criminal-rules-3
+authority_id: authority.scj-criminal-rules
+number: '3'
+title: Time
+order: 3
+status: in_force
+official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+provisions:
+- number: '3.01'
+  title: Computation
+  order: 8
+  status: in_force
+  text: |-
+    3.01 (1) In the computation of time under these rules or an order, except where a contrary intention appears,
+    (a) where there is a reference to a number of days between two events, they shall be counted by excluding the day on which the first event happens and including the day on which the second event happens;
+    (b) where a period of less than 7 days is prescribed, holidays shall not be counted;
+    (c) where the time for doing an act under these rules expires on a holiday, the act may be done on the next day that is not a holiday; and
+    (d) service, filing, or uploading of a document, other than an originating process, made after 4 p.m. or at any time on a holiday shall be deemed to have been made on the next day that is not a holiday.
+    (2) Where a time of day is mentioned in these rules or in any document in a proceeding, the time referred to shall be taken as the time observed locally.
+  text_sha256: 4861d1472fb86d75abd863f3c9301ba7d1982a96c30899858fc9e37de044202f
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 3.01 (1)
+    text: 3.01 (1) In the computation of time under these rules or an order, except where a contrary intention
+      appears,
+    text_sha256: c93c40b9373e834a8feb4bdaf8218ae8bbea12e35efb3916fe89d74b54439b04
+    source_lines:
+    - 1
+  - key: subrule-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1
+    pinpoint: rule 3.01 (1) (a)
+    text: (a) where there is a reference to a number of days between two events, they shall be counted
+      by excluding the day on which the first event happens and including the day on which the second
+      event happens;
+    text_sha256: d763d9a4a0328addf99c119fb83e221304a28b3530d7f0e535e757cc6e3fad42
+    source_lines:
+    - 2
+  - key: subrule-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1
+    pinpoint: rule 3.01 (1) (b)
+    text: (b) where a period of less than 7 days is prescribed, holidays shall not be counted;
+    text_sha256: a5f434dfdcab4df2707d0704c843430915f3e3c74b298d7dd164e6f8763f41e1
+    source_lines:
+    - 3
+  - key: subrule-1.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-1
+    pinpoint: rule 3.01 (1) (c)
+    text: (c) where the time for doing an act under these rules expires on a holiday, the act may be done
+      on the next day that is not a holiday; and
+    text_sha256: 2d70f71cd6215d1c235417ac8cb240ff73c4253583bb7251632e8022a79d0906
+    source_lines:
+    - 4
+  - key: subrule-1.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-1
+    pinpoint: rule 3.01 (1) (d)
+    text: (d) service, filing, or uploading of a document, other than an originating process, made after
+      4 p.m. or at any time on a holiday shall be deemed to have been made on the next day that is not
+      a holiday.
+    text_sha256: e30d3be898c1582ce21827643c55c095ce2e429af7e8561ffa1d5a0c54135505
+    source_lines:
+    - 5
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 3.01 (2)
+    text: (2) Where a time of day is mentioned in these rules or in any document in a proceeding, the
+      time referred to shall be taken as the time observed locally.
+    text_sha256: c60286b704e003b512baca1ea51a747b4adfd28aacb3451414ca6c5867374367
+    source_lines:
+    - 6
+- number: '3.02'
+  title: Extension or Abridgment
+  order: 9
+  status: in_force
+  text: |-
+    General Powers of Court
+    3.02 (1) Subject to subrule 3.02(3), the Court may by order extend or abridge any time prescribed by these rules or an order in accordance with rule 2.01, on such terms as are just.
+    (2) An application for an order extending time may be made before or after the expiration of the time prescribed.
+    Consent in Writing
+    (3) Any time prescribed by these rules for serving, filing or delivering a document may be extended or abridged on consent of the parties in writing and with the approval of the Court or in such other form as a judge of the Court may direct.
+  text_sha256: d08ebe05810522c670fc69168b17c5775e0437d044e734445a4f9c10bae77a60
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 3.02 (1)
+    heading: General Powers of Court
+    heading_source_line: 1
+    text: 3.02 (1) Subject to subrule 3.02(3), the Court may by order extend or abridge any time prescribed
+      by these rules or an order in accordance with rule 2.01, on such terms as are just.
+    text_sha256: d49bde88ace728ae6244c855a98b226106e2db351186bd693b75ec4da0824f8c
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 3.02 (2)
+    text: (2) An application for an order extending time may be made before or after the expiration of
+      the time prescribed.
+    text_sha256: 813b1f8fd06fde4d4681ee9aa1e4da7f97764d23d730306ca2419f8eefb756c6
+    source_lines:
+    - 3
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 3.02 (3)
+    heading: Consent in Writing
+    heading_source_line: 4
+    text: (3) Any time prescribed by these rules for serving, filing or delivering a document may be extended
+      or abridged on consent of the parties in writing and with the approval of the Court or in such other
+      form as a judge of the Court may direct.
+    text_sha256: c2a5d6fa4c9c2de54d7859cc84035e4cd3d30f63f515aeebfb3fad202159b888
+    source_lines:
+    - 5
+as_of_date: &id001 2026-09-01
+verified_on: *id001
+verification_status: verified
+official_source: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf

@@ -1,0 +1,65 @@
+issue_id: issue.nonparty-document-production-with-leave
+name: Non-party document production with leave
+scope: >-
+  The Rule 30.10 motion for production of a non-privileged document held by a
+  person who is not a party, including the two required findings, notice and
+  service, inspection by the court, certified-copy directions, and production
+  costs.
+aliases:
+  - Rule 30.10 production from non-parties with leave
+  - non-party document discovery before trial
+  - document held by someone outside the action
+  - cost of producing a non-party document
+stages:
+  - documentary discovery
+  - before trial
+postures:
+  - a relevant document is held by a person who is not a party
+  - a party is considering a motion for non-party document production
+  - privilege, relevance, or necessity for discovery is uncertain
+  - a certified copy or reimbursement of production costs is considered
+entry_cues:
+  - whether leave is available for production from a non-party
+  - material relevance and unfairness in proceeding to trial without discovery
+  - who must receive notice and how the non-party is served
+  - court inspection of the document
+  - preparation and use of a certified copy
+  - responsibility for the non-party's reasonable production cost
+governing_tests:
+  - Is the document in a non-party's possession, control, or power and not privileged?
+  - Is it relevant to a material issue in the action?
+  - Would trial without discovery of the document be unfair to the moving party?
+  - Has notice been given to every other party and properly served on the non-party?
+  - Is privilege, relevance, necessity, a certified copy, or production cost in issue?
+factual_forks:
+  - Both material relevance and unfairness must be established for the production order.
+  - The non-party receives protected service as well as notice of the motion.
+  - Uncertainty about relevance or necessity permits court inspection of the document.
+  - A certified copy may be used for all purposes in place of the original.
+  - The moving party ordinarily bears the non-party's reasonable production cost.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.discovery-and-documentary-production
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-30.10
+completeness_items:
+  - The document status and two required findings in subrule 30.10 (1).
+  - Notice to every other party and protected service on the non-party under subrule 30.10 (2).
+  - Court inspection for privilege, relevance, or necessity under subrule 30.10 (3).
+  - Certified-copy directions and substitution under subrule 30.10 (4).
+  - Responsibility for reasonable production costs under subrule 30.10 (5).
+limits:
+  - >-
+    This room does not decide possession, control, power, privilege, relevance,
+    necessity, materiality, unfairness, effective service, or reasonable cost.
+  - >-
+    It does not predict whether the court will order production, inspect a
+    document, direct a certified copy, shift costs, or determine admissibility,
+    and it does not cover motion procedure generally or official forms.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK304

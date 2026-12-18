@@ -1,0 +1,82 @@
+issue_id: issue.east-region-ottawa-action-mediation-timing-and-assignment
+name: East Region Ottawa action-mediation timing and assignment
+scope: >-
+  The Ottawa departure from automatic 180-day roster assignment and completion,
+  pre-set-down completion and certification, no-trial-date consequence, later
+  roster-assignment triggers, and post-assignment Rule 24.1 obligations.
+stages:
+  - timing and completing mandatory mediation in an Ottawa non-estate action
+  - assigning a roster mediator after the regional deferral
+postures:
+  - 180 days have or have not elapsed since the defence was filed
+  - the parties agree mediation is likely to succeed
+  - the action is about to be set down without completion certification
+  - a party or judicial officer requests roster assignment
+factual_forks:
+  - The coordinator does not automatically assign a mediator at 180 days.
+  - Completion may be deferred, but not beyond setting the action down.
+  - An unexempted action needs completion certification for a trial date.
+  - Missing certification leads to a case conference to schedule mediation.
+  - Later roster assignment follows either a party request or judicial direction.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.east-region-civil-and-estate-mediation-routing
+  - relation: affects
+    target_kind: issue
+    target_id: issue.mandatory-action-mediation-session-timing-and-adjustment
+  - relation: affects
+    target_kind: issue
+    target_id: issue.mandatory-action-mediator-selection-filing-and-assignment
+  - relation: affects
+    target_kind: issue
+    target_id: issue.mandatory-action-mediation-exemption-order
+  - relation: affects
+    target_kind: issue
+    target_id: issue.assigned-mandatory-action-mediator-session-notice-and-timing
+  - relation: affects
+    target_kind: issue
+    target_id: issue.mandatory-action-mediation-statements-and-preparation
+  - relation: affects
+    target_kind: issue
+    target_id: issue.mandatory-action-mediation-attendance-insurer-and-settlement-authority
+  - relation: affects
+    target_kind: issue
+    target_id: issue.mandatory-action-mediation-report-agreement-and-settlement-notice
+  - relation: affects
+    target_kind: issue
+    target_id: issue.trial-set-down-eligibility
+  - relation: affects
+    target_kind: issue
+    target_id: issue.rule-50-case-conference-route-agenda-and-powers
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-east-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-east-pd-19-to-20-civil-part-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-east-pd-38-ottawa-mediation-timing
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-east-pd-39-to-40-ottawa-roster-mediator
+completeness_items:
+  - Regional exceptions to automatic assignment and 180-day completion.
+  - Agreed later timing before set-down.
+  - Completion certification, trial-date consequence, and case-conference route.
+  - Both later roster-assignment triggers.
+  - Post-assignment Rules, mediator fees, and regulation references.
+limits:
+  - >-
+    This room does not calculate 180 days, establish exemption, determine likely
+    success, verify completion, assign a trial date, or interpret fee regulations.
+  - >-
+    It does not choose or assign a mediator, request assignment, certify, set
+    down, schedule, case manage, pay, conduct, or complete mediation.
+coverage: reviewed
+as_of_date: 2025-06-30
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/practice-direction-for-the-east-region/#GMediation

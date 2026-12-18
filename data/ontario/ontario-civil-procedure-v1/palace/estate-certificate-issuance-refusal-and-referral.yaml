@@ -1,0 +1,65 @@
+issue_id: issue.estate-certificate-issuance-refusal-and-referral
+name: Estate certificate issuance, refusal, and referral
+scope: >-
+  Registrar issuance conditions and information requests, mandatory refusal,
+  judicial referral, and refusal notice methods under Rule 74.14.
+aliases:
+  - Rule 74.14 issue estate trustee certificate
+  - registrar refuses probate certificate
+  - probate application referred to judge
+stages:
+  - registrar determination
+  - requesting missing material
+  - issuance, refusal, or judicial referral
+postures:
+  - the registrar reviews prevention, completeness, and tax conditions
+  - required information, evidence, or documentation is missing
+  - an issue requires determination by a judge
+  - refusal notice must be sent
+entry_cues:
+  - issuance not statutorily prevented
+  - all required information evidence documentation and tax condition
+  - registrar request refusal or referral to judge
+  - refusal notice by lettermail or specified email
+governing_tests:
+  - Is issuance unblocked under the referenced Estates Act provision?
+  - Does the application contain all Rule- or Act-required information, evidence, and documentation?
+  - Has the Rule 74.13 deposit route or statutory-order exception been satisfied?
+  - Did a judge direct issuance?
+  - Does the registrar require more material, remain unsatisfied, or identify a judicial issue?
+  - Was any refusal notice sent by an accepted mail or email route?
+factual_forks:
+  - The registrar may issue upon satisfaction of all three conditions or judicial direction.
+  - Missing required material may be requested before final determination.
+  - Unsatisfied conditions require refusal unless a judge must determine an issue, in which case referral is mandatory.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.estate-trustee-appointment-application-material
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.estate-certificate-authentication
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.estate-trustee-status-confirmation
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-74.14
+completeness_items:
+  - Three satisfaction conditions and judicial direction under subrule 74.14 (1).
+  - Registrar request for required material under subrule 74.14 (2).
+  - Mandatory refusal and mandatory judicial referral branches under subrules 74.14 (3) and (4).
+  - Refusal notice recipients and lettermail or email routes under subrule 74.14 (5).
+limits:
+  - >-
+    This room does not interpret statutory prevention, determine application
+    completeness, assess tax compliance, decide whether an issue is judicial,
+    or validate contact details.
+  - >-
+    It does not request material, issue or refuse a certificate, refer an
+    application, send notice, or model prescribed forms or statutes.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK683

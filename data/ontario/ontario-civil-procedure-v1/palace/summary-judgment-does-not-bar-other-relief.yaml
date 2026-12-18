@@ -1,0 +1,46 @@
+issue_id: issue.summary-judgment-does-not-bar-other-relief
+name: Summary judgment does not bar other relief
+scope: >-
+  The Rule 20.07 consequence that summary judgment does not prevent a plaintiff
+  from proceeding against the same defendant for other relief.
+aliases:
+  - summary judgment other relief same defendant
+  - judgment does not prevent remaining relief
+  - proceed additional relief after summary judgment
+stages:
+  - after obtaining summary judgment
+postures:
+  - the plaintiff obtained summary judgment against a defendant
+  - the plaintiff seeks other relief against that defendant
+entry_cues:
+  - remaining relief after summary judgment
+  - same defendant and different relief
+governing_tests:
+  - Did the plaintiff obtain summary judgment?
+  - Is the plaintiff proceeding against the same defendant for other relief?
+factual_forks:
+  - The summary judgment and the other requested relief are distinct.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.summary-judgment-genuine-issue-and-agreed-determination
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.summary-judgment-enforcement-stay-pending-other-issues
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-20.07
+completeness_items:
+  - Plaintiff, summary judgment, same defendant, and other-relief elements.
+limits:
+  - >-
+    This room does not identify available relief, determine entitlement or
+    preclusion, interpret judgment terms, assess satisfaction, or advise strategy.
+  - >-
+    It does not commence or continue a claim, seek or grant relief, alter a
+    judgment, enforce an order, or make an order.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK178

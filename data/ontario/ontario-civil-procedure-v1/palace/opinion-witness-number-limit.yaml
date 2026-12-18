@@ -1,0 +1,43 @@
+issue_id: issue.opinion-witness-number-limit
+name: Opinion-witness number limit
+scope: >-
+  The Evidence Act section 12 requirement for leave before a party calls more
+  than three witnesses entitled to give opinion evidence on either side.
+aliases:
+  - more than three opinion witnesses
+  - fourth expert witness leave
+  - Evidence Act section 12 expert limit
+stages:
+  - selecting opinion witnesses for a hearing
+postures:
+  - one side proposes to call a fourth or later opinion witness
+entry_cues:
+  - count of witnesses entitled to give opinion evidence
+  - leave to exceed three witnesses on one side
+governing_tests:
+  - Would more than three opinion witnesses be called on one side?
+  - Has the judge or other person presiding given leave?
+factual_forks:
+  - The statutory threshold is more than three witnesses on either side.
+  - The section does not create a leave requirement for a first, second, or third opinion witness.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.trial-and-evidence
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.evidence-act-12
+completeness_items:
+  - Witness type, numerical threshold, side-specific count, and presiding decision-maker leave.
+limits:
+  - >-
+    This room does not decide whether a witness may give opinion evidence or
+    whether leave should be granted.
+  - >-
+    It does not govern expert-report content, service, late evidence, or general
+    admissibility.
+coverage: reviewed
+as_of_date: 2026-08-25
+verified_on: 2026-08-29
+verification_status: verified
+official_source: https://www.ontario.ca/laws/statute/90e23#BK11

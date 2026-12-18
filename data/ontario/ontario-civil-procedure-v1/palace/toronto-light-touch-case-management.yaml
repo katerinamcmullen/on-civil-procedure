@@ -1,0 +1,70 @@
+issue_id: issue.toronto-light-touch-case-management
+name: Toronto light-touch case management
+scope: >-
+  Toronto requests for Rule 77 case management and for assignment of one judge
+  to hear motions or steps under Rules 37.15 and 77.06.
+stages:
+  - seeking assignment to case management
+  - seeking one judge for motions or other steps
+postures:
+  - the request is on consent, unopposed, or opposed
+  - consent exists without an explanation under Rule 77.05 (4)
+  - significant judge-exclusive motions or steps are or are not likely
+factual_forks:
+  - Light-touch case management is available as needed or requested.
+  - Consent alone does not satisfy the Rule 77.05 (4) criteria.
+  - An accepted action is assigned to an associate judge or judge.
+  - A single-judge request is made in writing to the Regional Senior Judge or designate.
+  - Judge assignment is normally reserved for significant judge-exclusive work.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: affects
+    target_kind: issue
+    target_id: issue.civil-case-management-powers
+  - relation: affects
+    target_kind: issue
+    target_id: issue.individual-judicial-case-management
+  - relation: affects
+    target_kind: issue
+    target_id: issue.case-managed-motions
+  - relation: affects
+    target_kind: issue
+    target_id: issue.case-management-conferences
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-civil-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-civil-36-case-management
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-37.15
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-77.05
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-77.06
+completeness_items:
+  - Light-touch availability and requesting authorities.
+  - Consent limit and Rule 77.05 (4) criteria.
+  - Assignment to an associate judge or judge after acceptance.
+  - Written Rules 37.15 and 77.06 request and normal judge-assignment threshold.
+limits:
+  - >-
+    This room does not assess need, consent, opposition, Rule 77 criteria,
+    jurisdiction, likely steps, or whether assignment should be made.
+  - >-
+    It does not prepare, submit, accept, assign, manage, hear, or decide a
+    proceeding, motion, or step.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-toronto-region/#D2_Civil_Matters_before_a_Judge

@@ -1,0 +1,209 @@
+rule_group_id: rule-group.rules-26
+authority_id: authority.rules-of-civil-procedure
+number: '26'
+title: AMENDMENT OF PLEADINGS
+order: 32
+status: in_force
+official_locator: https://www.ontario.ca/laws/regulation/900194#BK238
+provisions:
+- number: '26.01'
+  title: General Power of Court
+  order: 208
+  status: in_force
+  text: 26.01 On motion at any stage of an action the court shall grant leave to amend a pleading on such
+    terms as are just, unless prejudice would result that could not be compensated for by costs or an
+    adjournment. R.R.O. 1990, Reg. 194, r. 26.01.
+  text_sha256: 091b382f79d82ecce4e812521561a66cca7fe320e043fbb5b043fb8aa8f7d999
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK239
+- number: '26.02'
+  title: When Amendments may be Made
+  order: 209
+  status: in_force
+  text: |-
+    26.02 A party may amend the party’s pleading,
+    (a) without leave, before the close of pleadings, if the amendment does not include or necessitate the addition, deletion or substitution of a party to the action;
+    (b) on filing the consent of all parties and, where a person is to be added or substituted as a party, the person’s consent; or
+    (c) with leave of the court. R.R.O. 1990, Reg. 194, r. 26.02.
+  text_sha256: b0f151b44f5c9dac7699bc12c703fdfe21c3a52d998bdd1ad5197f195b77da35
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK240
+  root_source_lines:
+  - 1
+  passages:
+  - key: clause-a
+    kind: clause
+    label: (a)
+    pinpoint: rule 26.02 (a)
+    text: (a) without leave, before the close of pleadings, if the amendment does not include or necessitate
+      the addition, deletion or substitution of a party to the action;
+    text_sha256: c439388682c431ff2f8b660c0e8b299a153b22fd2780d4bb21bd9e301c0439d2
+    source_lines:
+    - 2
+  - key: clause-b
+    kind: clause
+    label: (b)
+    pinpoint: rule 26.02 (b)
+    text: (b) on filing the consent of all parties and, where a person is to be added or substituted as
+      a party, the person’s consent; or
+    text_sha256: 7a9d39cdeed5160e16dd118593baf781b09d828c18ef406ae95dbf7c405c054f
+    source_lines:
+    - 3
+  - key: clause-c
+    kind: clause
+    label: (c)
+    pinpoint: rule 26.02 (c)
+    text: (c) with leave of the court. R.R.O. 1990, Reg. 194, r. 26.02.
+    text_sha256: 7c8fcb479dd30375a0081a7541a88056c1e06d1b342cf715215ee04fbeaf0519
+    source_lines:
+    - 4
+- number: '26.03'
+  title: How Amendments Made
+  order: 210
+  status: in_force
+  text: |-
+    26.03 (1) An amendment to a pleading shall be made on the face of the copy filed in the court office, except that where the amendment is so extensive as to make the amended pleading difficult or inconvenient to read the party shall file a fresh copy of the original pleading as amended, bearing the date of the original pleading and the title of the pleading preceded by the word “amended”. R.R.O. 1990, Reg. 194, r. 26.03 (1).
+    (2) An amendment to a pleading shall be underlined so as to distinguish the amended wording from the original, and the registrar shall note on the amended pleading the date on which, and the authority by which, the amendment was made. R.R.O. 1990, Reg. 194, r. 26.03 (2).
+    (3) Where a pleading has been amended more than once each subsequent amendment shall be underlined with an additional line for each occasion. R.R.O. 1990, Reg. 194, r. 26.03 (3).
+  text_sha256: 94ce15b0f72e06058f862cfc579e3d6c958ae896de7ea6207e58068e83074541
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK241
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 26.03 (1)
+    text: 26.03 (1) An amendment to a pleading shall be made on the face of the copy filed in the court
+      office, except that where the amendment is so extensive as to make the amended pleading difficult
+      or inconvenient to read the party shall file a fresh copy of the original pleading as amended, bearing
+      the date of the original pleading and the title of the pleading preceded by the word “amended”.
+      R.R.O. 1990, Reg. 194, r. 26.03 (1).
+    text_sha256: d6abe4e8ab397cf21c2082b2b7c945c3f7c9ab8a36f01799caaefcdb8ac46abe
+    source_lines:
+    - 1
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 26.03 (2)
+    text: (2) An amendment to a pleading shall be underlined so as to distinguish the amended wording
+      from the original, and the registrar shall note on the amended pleading the date on which, and the
+      authority by which, the amendment was made. R.R.O. 1990, Reg. 194, r. 26.03 (2).
+    text_sha256: da96caff81898459d6babf089b74a2c6aa558ec134df8df419699a22072e77b2
+    source_lines:
+    - 2
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 26.03 (3)
+    text: (3) Where a pleading has been amended more than once each subsequent amendment shall be underlined
+      with an additional line for each occasion. R.R.O. 1990, Reg. 194, r. 26.03 (3).
+    text_sha256: b94476334af0f1120346c168e1bc37626360611068bf7a3c1016bbf17fe56d82
+    source_lines:
+    - 3
+- number: '26.04'
+  title: Service of Amended Pleading
+  order: 211
+  status: in_force
+  text: |-
+    Service on Every Party to Action and Related Actions
+    26.04 (1) An amended pleading shall be served forthwith on every person who is, at the time of service, a party to the main action or to a counterclaim, crossclaim or third party claim in the main action, unless the court orders otherwise. R.R.O. 1990, Reg. 194, r. 26.04 (1).
+    (2) Proof of service of an amended pleading other than an originating process shall be filed forthwith after it is served. R.R.O. 1990, Reg. 194, r. 26.04 (2).
+    Amended Originating Process
+    (3) Where an amended pleading is an originating process,
+    (a) it need not be served personally on a party who was served with the original pleading and responded to it; and
+    (b) it shall be served personally or by an alternative to personal service under rule 16.03 on an opposite party who has not responded to the original pleading, whether or not the party has been noted in default. R.R.O. 1990, Reg. 194, r. 26.04 (3).
+  text_sha256: 9f35f2288e9cad15d62cc546612fca036dc584dbbab792b3fae16f2321a3da83
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK242
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 26.04 (1)
+    heading: Service on Every Party to Action and Related Actions
+    heading_source_line: 1
+    text: 26.04 (1) An amended pleading shall be served forthwith on every person who is, at the time
+      of service, a party to the main action or to a counterclaim, crossclaim or third party claim in
+      the main action, unless the court orders otherwise. R.R.O. 1990, Reg. 194, r. 26.04 (1).
+    text_sha256: 6f4318b41e6b81501277b1ff8b7e0366e31951f97595064c7f4f47a2cbfbfe9e
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 26.04 (2)
+    text: (2) Proof of service of an amended pleading other than an originating process shall be filed
+      forthwith after it is served. R.R.O. 1990, Reg. 194, r. 26.04 (2).
+    text_sha256: 7296021ec1b7893dff582ec1ae23e9f05d273b67e15c0487fbb98ea120f66885
+    source_lines:
+    - 3
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 26.04 (3)
+    heading: Amended Originating Process
+    heading_source_line: 4
+    text: (3) Where an amended pleading is an originating process,
+    text_sha256: d43694df1c2b946e1bc6cc5cb11d79da8008220cd034c7384963d1127444e319
+    source_lines:
+    - 5
+  - key: subrule-3.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-3
+    pinpoint: rule 26.04 (3) (a)
+    text: (a) it need not be served personally on a party who was served with the original pleading and
+      responded to it; and
+    text_sha256: 48e54099b3f359f36a413aeb5e655df49f7fbb8aa15c083f15fcc5fafb9cc64a
+    source_lines:
+    - 6
+  - key: subrule-3.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-3
+    pinpoint: rule 26.04 (3) (b)
+    text: (b) it shall be served personally or by an alternative to personal service under rule 16.03
+      on an opposite party who has not responded to the original pleading, whether or not the party has
+      been noted in default. R.R.O. 1990, Reg. 194, r. 26.04 (3).
+    text_sha256: 66c01a67e780f31e9318a97049a74aa82730590b515cee0506380cec4f6ba689
+    source_lines:
+    - 7
+- number: '26.05'
+  title: Responding to an Amended Pleading
+  order: 212
+  status: in_force
+  text: |-
+    26.05 (1) A party shall respond to an amended pleading within the time remaining for responding to the original pleading, or within ten days after service of the amended pleading, whichever is the longer period, unless the court orders otherwise. R.R.O. 1990, Reg. 194, r. 26.05 (1).
+    (2) A party who has responded to a pleading that is subsequently amended and does not respond to the amended pleading within the prescribed time shall be deemed to rely on the party’s original pleading in answer to the amended pleading. R.R.O. 1990, Reg. 194, r. 26.05 (2).
+  text_sha256: bef3f00463f404d315982ea7b3ffa730979f574176268b0fcbbe45c17bfbce3b
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK243
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 26.05 (1)
+    text: 26.05 (1) A party shall respond to an amended pleading within the time remaining for responding
+      to the original pleading, or within ten days after service of the amended pleading, whichever is
+      the longer period, unless the court orders otherwise. R.R.O. 1990, Reg. 194, r. 26.05 (1).
+    text_sha256: c9ef37476b5d47175397383a637b24c9ec124f4116cd43b45782e3f223301799
+    source_lines:
+    - 1
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 26.05 (2)
+    text: (2) A party who has responded to a pleading that is subsequently amended and does not respond
+      to the amended pleading within the prescribed time shall be deemed to rely on the party’s original
+      pleading in answer to the amended pleading. R.R.O. 1990, Reg. 194, r. 26.05 (2).
+    text_sha256: b15532416f5fe54efccced504ef4d05d1613171000f5246d4a798037d3756151
+    source_lines:
+    - 2
+- number: '26.06'
+  title: Amendment at Trial
+  order: 213
+  status: in_force
+  text: 26.06 Where a pleading is amended at the trial, and the amendment is made on the face of the record,
+    an order need not be taken out and the pleading as amended need not be filed or served unless the
+    court orders otherwise. R.R.O. 1990, Reg. 194, r. 26.06.
+  text_sha256: 45d8a3bce040ac18f20bde0e2b5a533919646ded48e0b94e33d7e4958119754a
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK244
+as_of_date: 2026-09-01
+verified_on: 2026-09-03
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK238

@@ -1,0 +1,95 @@
+rule_group_id: rule-group.rules-45
+authority_id: authority.rules-of-civil-procedure
+number: '45'
+title: INTERIM PRESERVATION OF PROPERTY
+order: 54
+status: in_force
+official_locator: https://www.ontario.ca/laws/regulation/900194#BK434
+provisions:
+- number: '45.01'
+  title: Interim Order for Preservation or Sale
+  order: 382
+  status: in_force
+  text: |-
+    45.01 (1) The court may make an interim order for the custody or preservation of any property in question in a proceeding or relevant to an issue in a proceeding, and for that purpose may authorize entry on or into any property in the possession of a party or of a person not a party. R.R.O. 1990, Reg. 194, r. 45.01 (1).
+    (2) Where the property is of a perishable nature or likely to deteriorate or for any other reason ought to be sold, the court may order its sale in such manner and on such terms as are just. R.R.O. 1990, Reg. 194, r. 45.01 (2).
+  text_sha256: ff08b2bfd165017fe17fbb9c98c41e8a577b0b175c4509c5373b01cff43d86fe
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK435
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 45.01 (1)
+    text: 45.01 (1) The court may make an interim order for the custody or preservation of any property
+      in question in a proceeding or relevant to an issue in a proceeding, and for that purpose may authorize
+      entry on or into any property in the possession of a party or of a person not a party. R.R.O. 1990,
+      Reg. 194, r. 45.01 (1).
+    text_sha256: 9f78515d0a82ad6dd07ff7b0c831f377174d86d7a5f923592c8aefa58881f5d2
+    source_lines:
+    - 1
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 45.01 (2)
+    text: (2) Where the property is of a perishable nature or likely to deteriorate or for any other reason
+      ought to be sold, the court may order its sale in such manner and on such terms as are just. R.R.O.
+      1990, Reg. 194, r. 45.01 (2).
+    text_sha256: e2f7e63f4a4f459352a6b8bb21ede228466841876dafb9700957309a59eef7e6
+    source_lines:
+    - 2
+- number: '45.02'
+  title: Specific Fund
+  order: 383
+  status: in_force
+  text: 45.02 Where the right of a party to a specific fund is in question, the court may order the fund
+    to be paid into court or otherwise secured on such terms as are just. R.R.O. 1990, Reg. 194, r. 45.02.
+  text_sha256: 0800f02db37927b99bc719776c79ec10eae86bc42d643bc0a8eeb14e6e9104a6
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK436
+- number: '45.03'
+  title: Recovery of Personal Property Held as Security
+  order: 384
+  status: in_force
+  text: |-
+    45.03 (1) Where in a proceeding a party from whom the recovery of personal property is claimed does not dispute the title of the party making the claim, but claims the right to retain the property as security for a debt, the court may order the party claiming recovery of the property to pay into court or otherwise give security for the debt and such further sum, if any, for interest and costs as the court directs. R.R.O. 1990, Reg. 194, r. 45.03 (1).
+    (2) The affidavit in support of a motion under subrule (1) shall disclose the name of every person asserting a claim to possession of the property of whom the party claiming recovery has knowledge and every such person shall be served with notice of the motion. R.R.O. 1990, Reg. 194, r. 45.03 (2).
+    (3) On compliance with an order under subrule (1), the property shall be given to the party claiming recovery and the money in court or the security shall await the outcome of the proceeding. R.R.O. 1990, Reg. 194, r. 45.03 (3).
+  text_sha256: cc3aeabe77e47c86a961ee9dc2b27a34232da6f8c2fa95fc65565ab2a94295e4
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK437
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 45.03 (1)
+    text: 45.03 (1) Where in a proceeding a party from whom the recovery of personal property is claimed
+      does not dispute the title of the party making the claim, but claims the right to retain the property
+      as security for a debt, the court may order the party claiming recovery of the property to pay into
+      court or otherwise give security for the debt and such further sum, if any, for interest and costs
+      as the court directs. R.R.O. 1990, Reg. 194, r. 45.03 (1).
+    text_sha256: ce4da3ef7c191eab95253e4ba37c4e365db2004f182229d8f7d2a07d8f05ef41
+    source_lines:
+    - 1
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 45.03 (2)
+    text: (2) The affidavit in support of a motion under subrule (1) shall disclose the name of every
+      person asserting a claim to possession of the property of whom the party claiming recovery has knowledge
+      and every such person shall be served with notice of the motion. R.R.O. 1990, Reg. 194, r. 45.03
+      (2).
+    text_sha256: 8e3790d012c3c43e6412de2804427c502bc3993352cddf8e70443449c2d7bcb7
+    source_lines:
+    - 2
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 45.03 (3)
+    text: (3) On compliance with an order under subrule (1), the property shall be given to the party
+      claiming recovery and the money in court or the security shall await the outcome of the proceeding.
+      R.R.O. 1990, Reg. 194, r. 45.03 (3).
+    text_sha256: d33585d7c06549e4d78c76a7372a5a023f01632b4fe879ec84c5b05e7025cc90
+    source_lines:
+    - 3
+as_of_date: 2026-09-01
+verified_on: 2026-09-03
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK434

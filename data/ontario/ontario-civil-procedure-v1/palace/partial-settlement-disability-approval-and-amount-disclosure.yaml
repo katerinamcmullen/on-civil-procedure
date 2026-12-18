@@ -1,0 +1,73 @@
+issue_id: issue.partial-settlement-disability-approval-and-amount-disclosure
+name: Partial-settlement disability approval and amount disclosure
+scope: >-
+  Rule 49.14's approval-pending notices and safeguards, judge directions, and
+  monetary-value disclosure treatment with and without a party under disability.
+aliases:
+  - Rule 49.14 partial settlement disability approval
+  - litigation guardian informs parties after approval motion filing
+  - no prejudicial step before judge determination
+  - settlement terms protected from outsiders pending approval
+  - court direction disclosure monetary value double recovery
+stages:
+  - seeking judge approval of a partial settlement
+  - after approval
+  - determining settlement-amount disclosure
+postures:
+  - the partial settlement requires Rule 7.08 approval
+  - the approval motion and record were filed
+  - the judge approved and may modify ordinary disclosure
+  - settlement amount disclosure is required or disputed
+entry_cues:
+  - litigation guardian seven-day filing notice
+  - judge modifies ordinary disclosure requirements
+  - seven-day post-approval notice
+  - no reasonably prejudicial step pending decision
+  - terms confined to parties and lawyers
+  - seek court direction on amount disclosure for disability
+governing_tests:
+  - Was the approval notice and record filed, and were all parties informed within seven days?
+  - Did the judge approve and give directions modifying ordinary disclosure?
+  - Were all parties informed within seven days after approval, subject to those directions?
+  - Was any reasonably prejudicial step taken before the approval decision?
+  - Were terms disclosed outside the permitted audience or Rules routes?
+  - Is a party under disability, and what direction is sought on monetary-value disclosure?
+factual_forks:
+  - Pending approval replaces ordinary disclosure with notice and anti-prejudice safeguards.
+  - Approval lets the judge modify disclosure and triggers a further seven-day notice.
+  - Without disability, Rule 49.14 does not limit another amount-disclosure duty.
+  - With disability, the litigation guardian seeks court direction on that duty.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.partial-settlement-definition-and-application
+  - relation: exception_to
+    target_kind: issue
+    target_id: issue.partial-settlement-disclosure-record-and-remedies
+  - relation: affects
+    target_kind: issue
+    target_id: issue.settlement-approval-for-party-under-disability
+  - relation: affects
+    target_kind: issue
+    target_id: issue.case-management-conferences
+  - relation: affects
+    target_kind: issue
+    target_id: issue.written-motion-routes-and-response
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-49.14
+completeness_items:
+  - Every filing, notice, direction, approval, timing, prejudice, and audience safeguard.
+  - Both disability branches, other disclosure duties, double recovery, and direction routes.
+limits:
+  - >-
+    This room does not determine disability, guardian status, approval, notice,
+    prejudice, audience, disclosure law, double recovery, or appropriate directions.
+  - >-
+    It does not calculate dates, file or serve approval material, notify parties,
+    disclose terms or amounts, seek directions, move, confer, approve, or order.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK473

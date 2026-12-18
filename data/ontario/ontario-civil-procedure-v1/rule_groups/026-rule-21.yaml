@@ -1,0 +1,214 @@
+rule_group_id: rule-group.rules-21
+authority_id: authority.rules-of-civil-procedure
+number: '21'
+title: DETERMINATION OF AN ISSUE BEFORE TRIAL
+order: 26
+status: in_force
+official_locator: https://www.ontario.ca/laws/regulation/900194#BK181
+provisions:
+- number: '21.01'
+  title: Where Available
+  order: 156
+  status: in_force
+  text: |-
+    To Any Party on a Question of Law
+    21.01 (1) A party may move before a judge,
+    (a) for the determination, before trial, of a question of law raised by a pleading in an action where the determination of the question may dispose of all or part of the action, substantially shorten the trial or result in a substantial saving of costs; or
+    (b) to strike out a pleading on the ground that it discloses no reasonable cause of action or defence,
+    and the judge may make an order or grant judgment accordingly. R.R.O. 1990, Reg. 194, r. 21.01 (1).
+    (2) No evidence is admissible on a motion,
+    (a) under clause (1) (a), except with leave of a judge or on consent of the parties;
+    (b) under clause (1) (b). R.R.O. 1990, Reg. 194, r. 21.01 (2).
+    To Defendant
+    (3) A defendant may move before a judge to have an action stayed or dismissed on the ground that,
+    Jurisdiction
+    (a) the court has no jurisdiction over the subject matter of the action;
+    Capacity
+    (b) the plaintiff is without legal capacity to commence or continue the action or the defendant does not have the legal capacity to be sued;
+    Another Proceeding Pending
+    (c) another proceeding is pending in Ontario or another jurisdiction between the same parties in respect of the same subject matter; or
+    Action Frivolous, Vexatious or Abuse of Process
+    (d) the action is frivolous or vexatious or is otherwise an abuse of the process of the court,
+    and the judge may make an order or grant judgment accordingly. R.R.O. 1990, Reg. 194, r. 21.01 (3).
+  text_sha256: d50b60e9a2e735972995cf94d9aa96f24554eae43b58e4477a1491cee761d0d2
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK182
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 21.01 (1)
+    heading: To Any Party on a Question of Law
+    heading_source_line: 1
+    text: |-
+      21.01 (1) A party may move before a judge,
+      and the judge may make an order or grant judgment accordingly. R.R.O. 1990, Reg. 194, r. 21.01 (1).
+    text_sha256: 86a07b3116f7fb95f8af8aa30e8e08a2d149f6de5128cb696ad5777bafae7cf7
+    source_lines:
+    - 2
+    - 5
+  - key: subrule-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1
+    pinpoint: rule 21.01 (1) (a)
+    text: (a) for the determination, before trial, of a question of law raised by a pleading in an action
+      where the determination of the question may dispose of all or part of the action, substantially
+      shorten the trial or result in a substantial saving of costs; or
+    text_sha256: 7692c764c438dd5497abb68d8fc6633f45c7e5e68a61d19ff32dc021ff43f907
+    source_lines:
+    - 3
+  - key: subrule-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1
+    pinpoint: rule 21.01 (1) (b)
+    text: (b) to strike out a pleading on the ground that it discloses no reasonable cause of action or
+      defence,
+    text_sha256: 75a34b601ec71b5df41252775b4b3a6c3051c9e53b3cb46f9c27abb60dc4a16a
+    source_lines:
+    - 4
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 21.01 (2)
+    text: (2) No evidence is admissible on a motion,
+    text_sha256: 9b3cfee448f09fae5d5f55d5e479d8d1b9c315063bb7e7f8165ce51050238059
+    source_lines:
+    - 6
+  - key: subrule-2.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-2
+    pinpoint: rule 21.01 (2) (a)
+    text: (a) under clause (1) (a), except with leave of a judge or on consent of the parties;
+    text_sha256: 7836ea9aa824faa7507551c5b55be45d803374125445beaf136e1ad26c480356
+    source_lines:
+    - 7
+  - key: subrule-2.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-2
+    pinpoint: rule 21.01 (2) (b)
+    text: (b) under clause (1) (b). R.R.O. 1990, Reg. 194, r. 21.01 (2).
+    text_sha256: 20e5f0c213ff2cf90aecb7e856fbe802d6f276572feb65ccd3677aab5e14318e
+    source_lines:
+    - 8
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 21.01 (3)
+    heading: To Defendant
+    heading_source_line: 9
+    text: |-
+      (3) A defendant may move before a judge to have an action stayed or dismissed on the ground that,
+      and the judge may make an order or grant judgment accordingly. R.R.O. 1990, Reg. 194, r. 21.01 (3).
+    text_sha256: 682ccfd41d21bb335df38593b8f8c9997f56344f3527455bb89e4dd671313ebc
+    source_lines:
+    - 10
+    - 19
+  - key: subrule-3.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-3
+    pinpoint: rule 21.01 (3) (a)
+    heading: Jurisdiction
+    heading_source_line: 11
+    text: (a) the court has no jurisdiction over the subject matter of the action;
+    text_sha256: 74679d358dbb0d55ccf5981a915763139fccef6c5d5cecdc33125a3328aab318
+    source_lines:
+    - 12
+  - key: subrule-3.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-3
+    pinpoint: rule 21.01 (3) (b)
+    heading: Capacity
+    heading_source_line: 13
+    text: (b) the plaintiff is without legal capacity to commence or continue the action or the defendant
+      does not have the legal capacity to be sued;
+    text_sha256: 13c86755b5563819dcc4ad6df4bd7ce2b5b1b4cb03294767dbc8368195f919cc
+    source_lines:
+    - 14
+  - key: subrule-3.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-3
+    pinpoint: rule 21.01 (3) (c)
+    heading: Another Proceeding Pending
+    heading_source_line: 15
+    text: (c) another proceeding is pending in Ontario or another jurisdiction between the same parties
+      in respect of the same subject matter; or
+    text_sha256: ab5a4dffacc6216cb053271022c3f2f5c4d4e68672a752daf0462c90dd442548
+    source_lines:
+    - 16
+  - key: subrule-3.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-3
+    pinpoint: rule 21.01 (3) (d)
+    heading: Action Frivolous, Vexatious or Abuse of Process
+    heading_source_line: 17
+    text: (d) the action is frivolous or vexatious or is otherwise an abuse of the process of the court,
+    text_sha256: 01a02933e912ddd90169e60ecbd9e143478f5cd6d268f55a5caaaa7ece5584fb
+    source_lines:
+    - 18
+- number: '21.02'
+  title: Motion to be Made Promptly
+  order: 157
+  status: in_force
+  text: 21.02 A motion under rule 21.01 shall be made promptly and a failure to do so may be taken into
+    account by the court in awarding costs. R.R.O. 1990, Reg. 194, r. 21.02.
+  text_sha256: 87c835bff6b31e6e7bbe9a4c234a3d183d3d84112710e534945677b1e2c29e01
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK183
+- number: '21.03'
+  title: Factums Required
+  order: 158
+  status: in_force
+  text: |-
+    21.03 (1) On a motion under rule 21.01, each party shall serve on every other party to the motion a factum that meets the requirements of rule 4.06.1. O. Reg. 14/04, s. 15; O. Reg. 300/24, s. 6.
+    (2) The moving party’s factum shall be served and filed with proof of service in the court office where the motion is to be heard at least seven days before the hearing. O. Reg. 394/09, s. 5.
+    (3) The responding party’s factum shall be served and filed with proof of service in the court office where the motion is to be heard at least four days before the hearing. O. Reg. 394/09, s. 5.
+    (4) Revoked: O. Reg. 394/09, s. 5.
+  text_sha256: 4786dee53ebe4591c9fbbbccde94ef945ddd2d078058e77b30a7606c0daac2fd
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK184
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 21.03 (1)
+    text: 21.03 (1) On a motion under rule 21.01, each party shall serve on every other party to the motion
+      a factum that meets the requirements of rule 4.06.1. O. Reg. 14/04, s. 15; O. Reg. 300/24, s. 6.
+    text_sha256: 199e628361f5707c28ff383c3bd58367b57a3bb3e0cc0d37c688a1814043d397
+    source_lines:
+    - 1
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 21.03 (2)
+    text: (2) The moving party’s factum shall be served and filed with proof of service in the court office
+      where the motion is to be heard at least seven days before the hearing. O. Reg. 394/09, s. 5.
+    text_sha256: a3721c17596a9561058a7d5e1d25832f237fe6c61f08ef9ca805f77e3993db85
+    source_lines:
+    - 2
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 21.03 (3)
+    text: (3) The responding party’s factum shall be served and filed with proof of service in the court
+      office where the motion is to be heard at least four days before the hearing. O. Reg. 394/09, s.
+      5.
+    text_sha256: 8c9b5dde500213cb315041f52755de9c2588f175c2ce43fed3fc6baedf4e5110
+    source_lines:
+    - 3
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 21.03 (4)
+    text: '(4) Revoked: O. Reg. 394/09, s. 5.'
+    text_sha256: 8fa2ca06d83e3366f696e75cbae0c69e14e318a9817427970f0173dbf39f8725
+    source_lines:
+    - 4
+as_of_date: 2026-09-01
+verified_on: 2026-09-03
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK181

@@ -1,0 +1,53 @@
+issue_id: issue.rule-21-factums-and-service-times
+name: Rule 21 factums and service times
+scope: >-
+  Factum content, service, filing, proof, court-office, and moving- and
+  responding-party timing requirements under Rule 21.03.
+aliases:
+  - Rule 21 factum Rule 4.06.1
+  - moving party factum lead period
+  - responding party factum lead period
+  - file proof service motion court office
+stages:
+  - serving and filing Rule 21 factums
+postures:
+  - a party participates in a Rule 21.01 motion
+  - a moving or responding factum is being prepared
+entry_cues:
+  - factum compliant with Rule 4.06.1
+  - service on every motion party
+  - moving-party service and filing threshold
+  - responding-party service and filing threshold
+governing_tests:
+  - Does each party's factum comply with Rule 4.06.1?
+  - Was it served on every other party to the motion?
+  - Does the moving or responding party satisfy its prescribed lead period?
+  - Was it filed with proof in the office where the motion will be heard?
+factual_forks:
+  - Every motion party has a factum obligation.
+  - Moving and responding parties have different minimum lead periods.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.pretrial-pleading-question-of-law-determination
+  - relation: affects
+    target_kind: issue
+    target_id: issue.factum-argument-citations-and-electronic-format
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-21.03
+completeness_items:
+  - Every-party service and Rule 4.06.1 content requirements.
+  - Both parties' distinct service, filing, proof, office, and lead-period rules.
+limits:
+  - >-
+    This room does not compute either lead period, determine service validity,
+    assess factum compliance, or resolve filing acceptance.
+  - >-
+    It does not draft, serve, or file a factum or proof, alter a prescribed
+    period, schedule a hearing, or decide a motion.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK184

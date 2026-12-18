@@ -1,0 +1,59 @@
+issue_id: issue.electronic-original-retention-and-toronto-conversion
+name: Electronic original retention and Toronto conversion
+scope: >-
+  Paper-original retention and inspection plus Toronto registrar and sheriff
+  conversion of paper documents under Rule 4.05 (10) to (14), together with the
+  provincial direction's non-Toronto email-original instructions.
+aliases:
+  - retain paper original after electronic filing thirty days appeal
+  - produce original within five days inspection copy
+  - Toronto registrar converts paper court file to electronic
+  - Toronto sheriff document conversion
+  - emailed hardcopy original retention and prompt inspection
+stages:
+  - preserving originals after electronic filing or conversion
+postures:
+  - an electronically filed document was originally signed certified or commissioned on paper
+  - a Toronto paper document is converted into the electronic court file
+entry_cues:
+  - retain through thirtieth day after appeal period
+  - court or party inspection request
+  - return converted paper document
+  - electronic copy treated as filed or issued document
+governing_tests:
+  - Was the electronically filed document originally executed on paper?
+  - Has the retention period expired or was inspection requested?
+  - Did the Toronto registrar or sheriff prepare and include an electronic copy?
+  - Was the paper original returned, engaging modified retention?
+  - Is the prepared electronic copy treated as the filed or issued document?
+factual_forks:
+  - Original retention and five-day production apply to electronically filed paper originals.
+  - Toronto conversion can extend to sheriff-filed documents with role substitutions.
+  - >-
+    The Rules' longer retention and five-day production requirements remain
+    governing when they apply to an emailed original.
+edges:
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-4.05
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-civil-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-civil-pd-13
+completeness_items:
+  - Retention and inspection requirements under subrule 4.05 (10).
+  - Registrar, sheriff, return, and legal-effect rules under subrules 4.05 (11) to (14).
+  - Provincial email-original retention and inspection instructions outside Toronto.
+limits:
+  - >-
+    This room does not calculate an appeal period, authenticate an original,
+    determine inspection compliance, or control registrar or sheriff conversion.
+  - >-
+    It does not retain, return, inspect, copy, or convert a document.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK40

@@ -1,0 +1,315 @@
+rule_group_id: rule-group.scj-criminal-rules-31
+authority_id: authority.scj-criminal-rules
+number: '31'
+title: Applications to Exclude Evidence
+order: 23
+status: in_force
+official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+provisions:
+- number: '31.01'
+  title: Application of the Rule
+  order: 133
+  status: in_force
+  text: |-
+    31.01 This rule applies where a party seeks to exclude evidence that is presumptively admissible at common law for all issues that it is reasonably foreseeable another party will seek to introduce in the proceedings, including but not limited to:
+    (a) evidence of prior criminal convictions of an accused;
+    (b) evidence of after-the-fact or post-offence conduct; and,
+    (c) evidence alleged to have been obtained by constitutional infringement exclusion of which is sought under subsection 24(2) of the Charter.
+  text_sha256: be4a56131a6e71b3da61ae03eb0084b78d3b0c81b86f830af2b81d6c2183f82e
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+  root_source_lines:
+  - 1
+  passages:
+  - key: clause-a
+    kind: clause
+    label: (a)
+    pinpoint: rule 31.01 (a)
+    text: (a) evidence of prior criminal convictions of an accused;
+    text_sha256: e9a87c998bd21aa88440da036ca29eb137382fb1cc2a595c382e9797ae0343b4
+    source_lines:
+    - 2
+  - key: clause-b
+    kind: clause
+    label: (b)
+    pinpoint: rule 31.01 (b)
+    text: (b) evidence of after-the-fact or post-offence conduct; and,
+    text_sha256: f61df6fe2c1dd41fa1f11dcec7119f7b9bc07aa21e188e7094086380f52342a1
+    source_lines:
+    - 3
+  - key: clause-c
+    kind: clause
+    label: (c)
+    pinpoint: rule 31.01 (c)
+    text: (c) evidence alleged to have been obtained by constitutional infringement exclusion of which
+      is sought under subsection 24(2) of the Charter.
+    text_sha256: e7b810fdee299ebd80a8ee9c8948f5df6c886683a3a6fca4594055fba3232ef0
+    source_lines:
+    - 4
+- number: '31.02'
+  title: Requirement of Notice
+  order: 134
+  status: in_force
+  text: |-
+    Form of Notice
+    31.02 (1) Applications to exclude evidence under this rule shall be commenced by a notice of application in Form 1.
+    Contents of Notice
+    (2) The notice of application in Form 1 shall state:
+    (a) the place and date of hearing as determined in accordance with these rules;
+    (b) a detailed description of the presumptively admissible evidence the applicant seeks to exclude in the proceedings;
+    (c) a precise, case-specific statement of the basis and grounds upon which the evidence is said to be inadmissible;
+    (d) a detailed summary of the evidence or other material upon which the party seeking exclusion relies and a statement of the manner in which the applicant proposes to introduce the evidence;
+    (e) an estimate of the time required to introduce the evidence and other material to be relied upon in support of the application; and,
+    (f) whether any order is required abridging or extending any times established by the pre-trial conference or case management judge or required for service and filing by this rule.
+  text_sha256: d17c1b8d94d239c7337d39362ccc53281e275274e503c19d592cb5fad5b68bcd
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 31.02 (1)
+    heading: Form of Notice
+    heading_source_line: 1
+    text: 31.02 (1) Applications to exclude evidence under this rule shall be commenced by a notice of
+      application in Form 1.
+    text_sha256: bbc6581fcc9da795a1a07263780dcabbf08294078316666052334036c24f6414
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 31.02 (2)
+    heading: Contents of Notice
+    heading_source_line: 3
+    text: '(2) The notice of application in Form 1 shall state:'
+    text_sha256: ff88898c796269477faab58b3d94a8def168ba381e9df61ea249cd199eca88af
+    source_lines:
+    - 4
+  - key: subrule-2.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-2
+    pinpoint: rule 31.02 (2) (a)
+    text: (a) the place and date of hearing as determined in accordance with these rules;
+    text_sha256: 2d3f218161c4b6139a3cf4651ccb0130be8b141b459ada6934a2b64061f4e5ab
+    source_lines:
+    - 5
+  - key: subrule-2.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-2
+    pinpoint: rule 31.02 (2) (b)
+    text: (b) a detailed description of the presumptively admissible evidence the applicant seeks to exclude
+      in the proceedings;
+    text_sha256: 242205e7eaa8d8a30ad5df5534331782ddb9ccd877227b5e21daec7c4233926d
+    source_lines:
+    - 6
+  - key: subrule-2.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-2
+    pinpoint: rule 31.02 (2) (c)
+    text: (c) a precise, case-specific statement of the basis and grounds upon which the evidence is said
+      to be inadmissible;
+    text_sha256: dcc100e592a4ffd56ea0505f4c67e09acebaa5d5f1780956c559d263de75b88c
+    source_lines:
+    - 7
+  - key: subrule-2.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-2
+    pinpoint: rule 31.02 (2) (d)
+    text: (d) a detailed summary of the evidence or other material upon which the party seeking exclusion
+      relies and a statement of the manner in which the applicant proposes to introduce the evidence;
+    text_sha256: 3a2fc8398d5a283791365dbf090fee4f734ddf0451d535002af89d13a5ff6fcc
+    source_lines:
+    - 8
+  - key: subrule-2.clause-e
+    kind: clause
+    label: (e)
+    parent_key: subrule-2
+    pinpoint: rule 31.02 (2) (e)
+    text: (e) an estimate of the time required to introduce the evidence and other material to be relied
+      upon in support of the application; and,
+    text_sha256: 8a6ab240b2784e79747b251470b962375f886d7a7b6f42d1266de49433b6b892
+    source_lines:
+    - 9
+  - key: subrule-2.clause-f
+    kind: clause
+    label: (f)
+    parent_key: subrule-2
+    pinpoint: rule 31.02 (2) (f)
+    text: (f) whether any order is required abridging or extending any times established by the pre-trial
+      conference or case management judge or required for service and filing by this rule.
+    text_sha256: d1b6f63d4ed496f6f2b46c7a4765b5b6ef267c446c1414e936af98414e5a1e58
+    source_lines:
+    - 10
+- number: '31.03'
+  title: Filing and Service of Notice
+  order: 135
+  status: in_force
+  text: |-
+    General Rule
+    31.03 (1) Any party who seeks to have evidence excluded under this rule shall give the notice required by rule 31.02 not less than 30 days before the date fixed for the hearing of the pre-trial applications or trial, unless otherwise directed by the Court.
+    Manner of Service
+    (2) Service of the notice of application in Form 1 and any other supporting materials required by these rules or directed by the Court shall be made in accordance with rule 5.
+    Filing of Proof of Service
+    (3) The notice of application in Form 1 and any other supporting materials required by these rules or directed by the Court, together with proof of service, shall be filed with the court office in the place where the application is to be heard, and uploaded, not later than 30 days before the date fixed for the hearing of the pre-trial applications or trial, unless otherwise directed by the Court.
+  text_sha256: bb00fb7a02123abb46839e533d7e6b62c27fabd6acdb27bd70d16833d2cdb2fa
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 31.03 (1)
+    heading: General Rule
+    heading_source_line: 1
+    text: 31.03 (1) Any party who seeks to have evidence excluded under this rule shall give the notice
+      required by rule 31.02 not less than 30 days before the date fixed for the hearing of the pre-trial
+      applications or trial, unless otherwise directed by the Court.
+    text_sha256: ba1d89e8b33a7ffeb2f2f6d0b47211681f0d28d2349930b42846856bfa7bc4c5
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 31.03 (2)
+    heading: Manner of Service
+    heading_source_line: 3
+    text: (2) Service of the notice of application in Form 1 and any other supporting materials required
+      by these rules or directed by the Court shall be made in accordance with rule 5.
+    text_sha256: a4d93ac5847da42a574d7dea36869cabd3ad8589013a600b6dbdc56b3276ebbf
+    source_lines:
+    - 4
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 31.03 (3)
+    heading: Filing of Proof of Service
+    heading_source_line: 5
+    text: (3) The notice of application in Form 1 and any other supporting materials required by these
+      rules or directed by the Court, together with proof of service, shall be filed with the court office
+      in the place where the application is to be heard, and uploaded, not later than 30 days before the
+      date fixed for the hearing of the pre-trial applications or trial, unless otherwise directed by
+      the Court.
+    text_sha256: 1730422874ce5a6c3b2ca1f8fa28d5b340e852c5919ea3cc445a2a662b2aebdc
+    source_lines:
+    - 6
+- number: '31.04'
+  title: Materials for Use on Application
+  order: 136
+  status: in_force
+  text: |-
+    Applicant’s Application Record
+    31.04 (1) In addition to any other materials that may be required by these rules or directed by the Court, an applicant under this rule shall include in an application record:
+    (a) the notice of application in Form 1;
+    (b) a copy of the indictment to which the application relates;
+    (c) materials relied upon in support of the application where it is proposed to argue the case for exclusion in whole or in part on a basis other than the testimony of witnesses;
+    (d) where it is proposed to argue the case for exclusion in whole or in part on the basis of testimony of witnesses, copies of prior statements or statements of anticipated evidence in sufficient detail to show the essential features of the evidence proposed for admission; and,
+    (e) any other materials that may assist the judge in identifying and determining the admissibility issues raised.
+    Respondent’s Application Record
+    (2) Where the respondent seeks to rely on material other than that filed by the applicant, the respondent shall file and upload a respondent’s application record and any other materials on which the respondent proposes to rely.
+    Books of Authorities
+    (3) Books of authorities shall be served, filed, and uploaded in accordance with rule 32, unless otherwise directed by the Court.
+    Factum Required
+    (4) Factums complying with rule 33 are required on applications under this rule unless otherwise directed by the Court.
+  text_sha256: 2ee78563ce32b0315b66246b939641f275daf66e994c460b6f4ba50ba2699722
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 31.04 (1)
+    heading: Applicant’s Application Record
+    heading_source_line: 1
+    text: '31.04 (1) In addition to any other materials that may be required by these rules or directed
+      by the Court, an applicant under this rule shall include in an application record:'
+    text_sha256: 382cc871bcf89a9eb90f5bfea948d2ac89ac81e32e125b01a287244aab833f22
+    source_lines:
+    - 2
+  - key: subrule-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1
+    pinpoint: rule 31.04 (1) (a)
+    text: (a) the notice of application in Form 1;
+    text_sha256: f0b147e32a7877153121a4231a0e266cf0ed41bea682967361f09fc8242d7410
+    source_lines:
+    - 3
+  - key: subrule-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1
+    pinpoint: rule 31.04 (1) (b)
+    text: (b) a copy of the indictment to which the application relates;
+    text_sha256: bfeefc9c3b1a2007f66cc5e9fdb5c7f0180f664d941e091fad6ef5a9e106b77c
+    source_lines:
+    - 4
+  - key: subrule-1.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-1
+    pinpoint: rule 31.04 (1) (c)
+    text: (c) materials relied upon in support of the application where it is proposed to argue the case
+      for exclusion in whole or in part on a basis other than the testimony of witnesses;
+    text_sha256: 3b557fc546ee4998ac0dd9bea6564183e4aa317543de8faec06be76fc92503b7
+    source_lines:
+    - 5
+  - key: subrule-1.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-1
+    pinpoint: rule 31.04 (1) (d)
+    text: (d) where it is proposed to argue the case for exclusion in whole or in part on the basis of
+      testimony of witnesses, copies of prior statements or statements of anticipated evidence in sufficient
+      detail to show the essential features of the evidence proposed for admission; and,
+    text_sha256: db60753ba701b16689a753f11231adc3e9ccaf152b1a5bb61389a7c77194b703
+    source_lines:
+    - 6
+  - key: subrule-1.clause-e
+    kind: clause
+    label: (e)
+    parent_key: subrule-1
+    pinpoint: rule 31.04 (1) (e)
+    text: (e) any other materials that may assist the judge in identifying and determining the admissibility
+      issues raised.
+    text_sha256: fdd9a3ce1a476efc28167e7d31e2ca27cefe3f33a823674e57edbbc05b5631f7
+    source_lines:
+    - 7
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 31.04 (2)
+    heading: Respondent’s Application Record
+    heading_source_line: 8
+    text: (2) Where the respondent seeks to rely on material other than that filed by the applicant, the
+      respondent shall file and upload a respondent’s application record and any other materials on which
+      the respondent proposes to rely.
+    text_sha256: 5da0964a0aeac86dfc3e83087c83e8963028e3cffbe31a2d152e0ec29d55d663
+    source_lines:
+    - 9
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 31.04 (3)
+    heading: Books of Authorities
+    heading_source_line: 10
+    text: (3) Books of authorities shall be served, filed, and uploaded in accordance with rule 32, unless
+      otherwise directed by the Court.
+    text_sha256: 1fad7e9074641011d89b9b25f44ecac35acea9949f29c9505491eb38c4f5cc85
+    source_lines:
+    - 11
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 31.04 (4)
+    heading: Factum Required
+    heading_source_line: 12
+    text: (4) Factums complying with rule 33 are required on applications under this rule unless otherwise
+      directed by the Court.
+    text_sha256: 6c4c189cc7344df975abb0cb1a24d5733abefc89283371d41473dd70371484ec
+    source_lines:
+    - 13
+as_of_date: &id001 2026-09-01
+verified_on: *id001
+verification_status: verified
+official_source: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf

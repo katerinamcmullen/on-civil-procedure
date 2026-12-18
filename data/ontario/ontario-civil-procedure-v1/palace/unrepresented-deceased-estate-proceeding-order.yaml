@@ -1,0 +1,56 @@
+issue_id: issue.unrepresented-deceased-estate-proceeding-order
+name: Unrepresented deceased-estate proceeding order
+scope: >-
+  Continuing without an estate representative or appointing one when an
+  interested deceased person's estate has no executor or administrator, and
+  the resulting binding effect under Rule 10.02.
+aliases:
+  - deceased estate interest no executor administrator
+  - continue proceeding without estate representative
+  - appoint person to represent estate proceeding
+  - order binds estate as if personal representative party
+stages:
+  - addressing an unrepresented estate interested in a proceeding
+postures:
+  - a deceased person's estate has an interest in the matter
+  - the estate has no executor or administrator
+  - the judge considers proceeding without representation or appointing a person
+entry_cues:
+  - order continuing in absence of estate representative
+  - appoint representative for purposes of proceeding
+  - order binds estate subject to relief
+  - treat estate as if executor or administrator were party
+governing_tests:
+  - Does the deceased person's estate have an interest in the matter in question?
+  - Does the estate lack an executor or administrator?
+  - Should the proceeding continue without a representative or should one be appointed?
+  - Is the resulting order binding subject to Rule 10.03?
+factual_forks:
+  - The judge may continue without representation or appoint a representative.
+  - Either route permits the resulting order to bind the estate as stated.
+  - Binding effect remains subject to the relief route in Rule 10.03.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.parties-and-joinder
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.relief-from-representation-order-binding-effect
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-10.02
+completeness_items:
+  - Estate-interest and no-representative triggers under Rule 10.02.
+  - Both continuation routes and resulting binding effect subject to Rule 10.03.
+limits:
+  - >-
+    This room does not determine death, estate interest, absence of a personal
+    representative, appointment fitness, procedural fairness, or binding effect.
+  - >-
+    It does not continue a proceeding, appoint a person, represent or bind an
+    estate, adjudicate an interest, or make an order.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK93

@@ -1,0 +1,62 @@
+issue_id: issue.settlement-offer-scope-and-claims
+name: Settlement-offer scope and claims
+scope: >-
+  Rules 49.01, 49.01.1, and 49.02 on defined party roles, proceedings and claims
+  reached by Rule 49, and service of an offer containing specified terms.
+aliases:
+  - Rules 49.01 to 49.02 offer to settle scope
+  - plaintiff includes applicant defendant includes respondent
+  - settlement offers in actions applications motions and related claims
+  - offer one or more claims specified terms
+stages:
+  - preparing an offer to settle
+postures:
+  - a party wishes to offer settlement of some or all claims
+  - the proceeding is an action, application, motion, or related claim
+  - applicant or respondent terminology is used
+entry_cues:
+  - plaintiff includes applicant
+  - defendant includes respondent
+  - necessary modifications for motions and related claims
+  - serve another party an offer for one or more claims
+governing_tests:
+  - Which defined plaintiff or defendant role applies?
+  - Is this an action, application, motion, counterclaim, crossclaim, or later-party claim?
+  - Which one or more claims and specified terms does the offer cover?
+  - Was the offer served on another party using the prescribed offer document?
+factual_forks:
+  - Applicant and respondent are included in the plaintiff and defendant terms.
+  - Motions and related claims use Rule 49 with necessary modifications.
+  - A single offer may settle one claim, several claims, or all claims it specifies.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.settlement-and-offers
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.settlement-offer-timing-withdrawal-and-expiry
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-49.01
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-49.01.1
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-49.02
+completeness_items:
+  - Both defined-term inclusions in Rule 49.01.
+  - Every proceeding and claim route in Rule 49.01.1.
+  - Parties, recipient, claim range, specified terms, service, and prescribed offer document.
+limits:
+  - >-
+    This room does not determine party or claim status, necessary modifications,
+    authority to settle, offer validity, term meaning, or enforceability.
+  - >-
+    It does not draft, serve, evaluate, negotiate, accept, or link an official
+    offer form.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK459

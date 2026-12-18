@@ -1,0 +1,68 @@
+issue_id: issue.payment-out-under-order-report-or-consent
+name: Payment out under order, report, or consent
+scope: >-
+  The authorized payment-out routes, required material, institutional
+  exceptions, interest, and insurer consent under Rule 72.03 (1) to (6).
+aliases:
+  - Rule 72.03 payment out of court
+  - payment out under order report or consent
+  - insurer consent for payment out
+stages:
+  - selecting a payment-out authority
+  - filing payment-out material
+  - Accountant payment with interest
+postures:
+  - an order or confirmed report directs payment
+  - all parties consent and no relevant party is under disability
+  - a further-order condition prevents consent-only payment
+  - the Children’s Lawyer or Public Guardian and Trustee seeks payment
+  - an insurer paid into court for a party
+entry_cues:
+  - only under order report or consent
+  - request instrument and confirmation or no-appeal affidavit
+  - all-party consent and no disability affidavit
+  - accrued interest unless otherwise provided
+governing_tests:
+  - Is payment supported by an order, confirmed report, or valid consent route?
+  - Have the request, instrument, and applicable affidavit requirements been met or previously filed?
+  - Does the institutional applicant exception apply?
+  - For consent, did all parties consent and are the payer and payee free from disability?
+  - Does the payment-in order require a further payment-out order?
+  - Does an instrument displace accrued interest or permit insurer consent and receipt?
+factual_forks:
+  - Order and report payment requires proof of confirmation or expiry of appeal time with no pending appeal.
+  - The Children’s Lawyer and Public Guardian and Trustee may use a multi-proceeding request and omit that affidavit.
+  - Consent payment is unavailable when the payment-in order requires a further order.
+  - A qualifying insurer can consent for the party and may receive money owed to that party.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.judgment-orders-and-costs
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.payment-out-special-recipients-and-disability
+  - relation: affects
+    target_kind: issue
+    target_id: issue.reference-payments
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-72.03
+completeness_items:
+  - Exclusive order, report, or consent routes under subrule 72.03 (1).
+  - Request, instrument, affidavit, status, and Accountant payment under subrule 72.03 (2).
+  - Children’s Lawyer and Public Guardian and Trustee exception under subrule 72.03 (3).
+  - Consent material, disability statement, and further-order exclusion under subrules 72.03 (4) and (4.1).
+  - Interest default and insurer route under subrules 72.03 (5) and (6).
+limits:
+  - >-
+    This room does not confirm a report, calculate appeal time or interest,
+    determine disability, validate consent, or decide entitlement or insurer
+    authority.
+  - >-
+    It does not prepare affidavits or requests, file instruments, authorize or
+    execute payment, or model Accountant-provided forms.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK662

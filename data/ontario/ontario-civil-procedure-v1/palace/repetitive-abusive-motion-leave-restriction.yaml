@@ -1,0 +1,54 @@
+issue_id: issue.repetitive-abusive-motion-leave-restriction
+name: Repetitive abusive-motion leave restriction
+scope: >-
+  The Rule 37.16 party-motion route and threshold for prohibiting another party
+  from making further motions in the proceeding without leave.
+aliases:
+  - Rule 37.16 prohibit further motions without leave
+  - multiplicity frivolous or vexatious motions
+  - motions intended to delay or add proceeding costs
+  - repeated motions abuse court process
+stages:
+  - restricting further motions
+postures:
+  - one party seeks a further-motion restriction against another
+  - repeated motions are said to cause delay or added cost
+  - a multiplicity of motions is said to abuse court process
+entry_cues:
+  - party motion for leave restriction
+  - judge or associate judge
+  - multiplicity of frivolous or vexatious motions
+  - delay cost or other abuse purpose
+governing_tests:
+  - Did a party move for the restriction against another party?
+  - Is there a multiplicity of frivolous or vexatious motions?
+  - Is the other party attempting delay, added cost, or another abuse of process?
+  - Should further motions in this proceeding require leave?
+factual_forks:
+  - A restriction requires a party's motion and a judge or associate judge's order.
+  - Multiplicity must be tied to delay, added cost, or another abuse of court process.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.motions-and-applications
+  - relation: remedy_for
+    target_kind: issue
+    target_id: issue.facially-frivolous-vexatious-or-abusive-motions
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-37.16
+completeness_items:
+  - Party-motion route and available judge or associate judge under Rule 37.16.
+  - Multiplicity, frivolous-or-vexatious, purpose, abuse, and further-motion branches.
+limits:
+  - >-
+    This room does not determine multiplicity, frivolousness, vexatiousness,
+    purpose, delay, cost, abuse, or whether a restriction is warranted.
+  - >-
+    It does not prohibit a motion, seek or grant leave, screen a new motion, or
+    apply the distinct facial-screening procedure under Rule 2.1.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK382

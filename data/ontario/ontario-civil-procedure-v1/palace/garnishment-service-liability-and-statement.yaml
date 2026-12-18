@@ -1,0 +1,69 @@
+issue_id: issue.garnishment-service-liability-and-statement
+name: Garnishment service, liability, and statement
+scope: >-
+  Service on the debtor and garnishee, territorial and branch rules, attached
+  debts and exclusions, payment to the sheriff, and the garnishee's statement
+  under subrules 60.08 (7) to (15.2), apart from the detailed co-owner route.
+aliases:
+  - Rule 60.08 garnishment service
+  - garnishee liability and payment
+  - garnishee statement
+stages:
+  - after notice issuance
+  - service on debtor and garnishee
+  - garnishee response and payment
+postures:
+  - the creditor serves the notice and supporting material
+  - the garnishee is outside Ontario or is a financial institution
+  - a current, future, or excluded debt is considered
+  - the garnishee admits, disputes, or pays less than the notice amount
+entry_cues:
+  - notice with affidavit or blank statement
+  - ordinary, personal, alternative, or outside-Ontario service
+  - ten-day liability and ten-dollar deduction
+  - included and excluded debts
+  - garnishee payment or statement
+governing_tests:
+  - Were the correct documents served on the debtor and garnishee by a permitted method?
+  - Does outside-Ontario service rest on Ontario suing entitlement and was a financial institution served at the payable branch?
+  - Is the debt within the six-year attached class or a stated post-service exclusion?
+  - Did the garnishee pay in time or serve and file a statement within ten days?
+factual_forks:
+  - The debtor receives the affidavit while the garnishee receives a blank statement.
+  - Liability timing is the later of ten days after service and ten days after the debt becomes payable.
+  - Later-opened accounts, later employment, and later insurance policies are excluded.
+  - Admission routes to sheriff payment; dispute or reduced payment routes to a statement.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.enforcement
+  - relation: affects
+    target_kind: issue
+    target_id: issue.service
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.garnishment-hearing-default-and-termination
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.garnishment-joint-debt-and-co-owner
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-60.08
+completeness_items:
+  - Recipient documents and permitted service under subrules 60.08 (7) and (8).
+  - Outside-Ontario and financial-institution service under subrules 60.08 (9) and (10); subrule (10.1) is revoked.
+  - Liability timing, included debts, and exclusions under subrules 60.08 (11) to (13).
+  - Payment and statement routes under subrules 60.08 (14) and (15); detailed co-owner notice is covered in the connected room.
+limits:
+  - >-
+    This room does not decide whether service was effective, whether Ontario
+    suing entitlement exists, whether a debt is attached or excluded, or what
+    amount is payable under the Wages Act.
+  - >-
+    It does not serve material, calculate either ten-day period, make payment,
+    prepare a statement, or decide a dispute.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK591

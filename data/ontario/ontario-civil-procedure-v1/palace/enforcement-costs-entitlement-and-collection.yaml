@@ -1,0 +1,58 @@
+issue_id: issue.enforcement-costs-entitlement-and-collection
+name: Enforcement costs entitlement and collection
+scope: >-
+  Partial-indemnity entitlement for enforcement steps and the amounts and proof
+  that may be included in or collected under a writ or garnishment notice under
+  subrules 60.19 (1), (1.1), and (2).
+aliases:
+  - Rule 60.19 costs of enforcement
+  - partial indemnity enforcement costs
+  - collect costs under writ or garnishment
+stages:
+  - taking steps to enforce an order
+  - preparing or renewing a writ or garnishment notice
+  - adding recoverable costs to an enforcement process
+postures:
+  - an enforcing party claims partial-indemnity costs
+  - the court is asked to order otherwise
+  - the party seeks to include document, disbursement, examination, or other costs
+entry_cues:
+  - examination in aid costs
+  - issue, service, filing, enforcement, or renewal costs
+  - electronic writ filing or issuance costs
+  - fifty-dollar document amount, receipts, affidavit, or assessment certificate
+governing_tests:
+  - Is the party entitled to enforce the order and is the step within a listed or otherwise authorized procedure?
+  - Has the court ordered a result other than partial-indemnity entitlement?
+  - Which claimed amount is document preparation, a public-officer disbursement, an examination amount, or another cost?
+  - Was the proof required for that category filed with the sheriff or registrar?
+factual_forks:
+  - The default entitlement is on the partial indemnity scale unless the court orders otherwise.
+  - Electronic seizure-and-sale filing and issuance costs are expressly included.
+  - Four collection categories use a fixed amount or distinct receipt, affidavit, and assessment-certificate proof.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.enforcement
+  - relation: affects
+    target_kind: issue
+    target_id: issue.sheriff-costs-and-registrar-fixing
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-60.19
+completeness_items:
+  - Partial-indemnity entitlement and listed enforcement steps under subrule 60.19 (1).
+  - Express inclusion of electronic seizure-and-sale costs under subrule 60.19 (1.1).
+  - Four collection categories and their required proof under subrule 60.19 (2).
+limits:
+  - >-
+    This room does not decide entitlement, scale, whether a step is authorized,
+    whether proof is sufficient, or what an assessment certificate allows.
+  - >-
+    It does not calculate costs, prepare or file proof, include an amount in an
+    enforcement process, or collect it.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK602

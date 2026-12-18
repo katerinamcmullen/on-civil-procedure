@@ -1,0 +1,59 @@
+issue_id: issue.central-south-short-trial-scheduling-court
+name: Central South short-trial scheduling court
+scope: >-
+  Notice, date canvassing, consent-date, disagreement, consent-adjournment, and
+  virtual-attendance routes for Central South short-trial scheduling court.
+stages:
+  - arranging trial and pre-trial dates after filing the trial record
+postures:
+  - scheduling-court notice has been received
+  - parties agree or disagree on available dates
+  - consent adjournment or attendance is being considered
+factual_forks:
+  - Timely consent dates remove the need to attend scheduling court.
+  - Only disagreement sends date assignment to scheduling court.
+  - Consent procedural orders are unavailable there.
+  - Without a timely consent route, attendance is virtual.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.central-south-trial-classification-and-set-down
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.central-south-short-trial-readiness-and-adjournment
+  - relation: affects
+    target_kind: issue
+    target_id: issue.trial-record-service-filing-and-transfer
+  - relation: affects
+    target_kind: issue
+    target_id: issue.action-pretrial-conference-scheduling
+  - relation: affects
+    target_kind: issue
+    target_id: issue.provincial-conference-and-scheduling-hearing-modes
+  - relation: affects
+    target_kind: issue
+    target_id: issue.computation-and-extension-of-time
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-south-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-south-pd-168-to-175
+completeness_items:
+  - Notice receipt and five-day service.
+  - Date acquisition, canvassing, and expected agreement.
+  - Timely consent-date and consent-adjournment routes.
+  - Disagreement, procedural-order exclusion, and virtual attendance.
+limits:
+  - >-
+    This room does not calculate a deadline, obtain or assess dates, determine
+    agreement, or decide an adjournment.
+  - >-
+    It does not serve notice, canvass dates, prepare or file consent, assign or
+    adjourn dates, or attend scheduling court.
+coverage: reviewed
+as_of_date: 2025-12-02
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-for-the-central-south-region/#Short_Trials_8212_Trial_Scheduling_Court

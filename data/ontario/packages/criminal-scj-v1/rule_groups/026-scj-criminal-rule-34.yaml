@@ -1,0 +1,168 @@
+rule_group_id: rule-group.scj-criminal-rules-34
+authority_id: authority.scj-criminal-rules
+number: '34'
+title: Hearing of Pre-Trial and Other Applications
+order: 26
+status: in_force
+official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+provisions:
+- number: '34.01'
+  title: Order and Manner of Applications
+  order: 139
+  status: in_force
+  text: 34.01 The presiding judge shall determine the order in which pre-trial and other applications
+    shall be heard and the manner in which the evidence in support of any application shall be presented.
+  text_sha256: 9e8b28b43a230fa10fea78abf21b26e81adbeec8ddb8e4c2c785ce0e4c8360c2
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+- number: '34.02'
+  title: Preliminary Assessment of Application
+  order: 140
+  status: in_force
+  text: 34.02 The presiding judge may conduct a preliminary assessment of the merits of any pre-trial
+    or other application and may dismiss the application without further hearing or inquiry where the
+    application is manifestly frivolous.
+  text_sha256: fabd7a73ca06b8f22afbbf23acc185531c294ed082a8574398045edc7e03e19b
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+- number: '34.03'
+  title: Dismissal for Non-Compliance with Rules
+  order: 141
+  status: in_force
+  text: |-
+    34.03 Where an applicant has failed to comply with the rules governing an application, the application shall not be heard unless the presiding judge grants leave, after taking into account all the circumstances of the case, including but not limited to:
+    (a) the nature of the applicant’s non-compliance with these rules;
+    (b) the apparent merits of the application as reflected in any materials filed and any submissions made in the proceeding;
+    (c) the right of the applicant to raise issues, including issues relating to the admissibility of evidence and to have those issues determined on their merits;
+    (d) the right of other parties to have a reasonable opportunity to respond to any issues raised by an applicant;
+    (e) the need for an expeditious determination of pre-trial applications and the orderly conduct of trial proceedings;
+    (f) the history of the pre-trial applications and the proceedings;
+    (g) any notice given to other parties about the issues raised in the pre-trial applications;
+    (h) any prejudice to any other party in the proceeding;
+    (i) the nature of the issues raised and the extent of their impact on the course of the trial or other proceeding;
+    (j) any explanation advanced for failure to comply with these rules; and,
+    (k) any other factors the judge considers relevant.
+  text_sha256: 1b33cd1b56c35aa99235689bc4b9868f15b091ae226b55a32e21ba15d214c43f
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+  root_source_lines:
+  - 1
+  passages:
+  - key: clause-a
+    kind: clause
+    label: (a)
+    pinpoint: rule 34.03 (a)
+    text: (a) the nature of the applicant’s non-compliance with these rules;
+    text_sha256: b58cc75bd1f1f9ba58d8443fa573126a453e1d281a18453d676bc3cf31b1f57f
+    source_lines:
+    - 2
+  - key: clause-b
+    kind: clause
+    label: (b)
+    pinpoint: rule 34.03 (b)
+    text: (b) the apparent merits of the application as reflected in any materials filed and any submissions
+      made in the proceeding;
+    text_sha256: a9530981358659b790cee52bbd9617bd83637c9e8eb9a52fd3e7cfcd019d705d
+    source_lines:
+    - 3
+  - key: clause-c
+    kind: clause
+    label: (c)
+    pinpoint: rule 34.03 (c)
+    text: (c) the right of the applicant to raise issues, including issues relating to the admissibility
+      of evidence and to have those issues determined on their merits;
+    text_sha256: f6910786ac80cc9c91c9803f91955c9db74ec3ded943d90aafbc3f7cdf0dc356
+    source_lines:
+    - 4
+  - key: clause-d
+    kind: clause
+    label: (d)
+    pinpoint: rule 34.03 (d)
+    text: (d) the right of other parties to have a reasonable opportunity to respond to any issues raised
+      by an applicant;
+    text_sha256: 7011836036c1a6906ec1654b8fe6b99f8031226ac6cdd5ecfb536624bc5c325a
+    source_lines:
+    - 5
+  - key: clause-e
+    kind: clause
+    label: (e)
+    pinpoint: rule 34.03 (e)
+    text: (e) the need for an expeditious determination of pre-trial applications and the orderly conduct
+      of trial proceedings;
+    text_sha256: f9792c450f92b0865c7e064d0c2d750584ccbbf874dd589882cf8cf7e5290b43
+    source_lines:
+    - 6
+  - key: clause-f
+    kind: clause
+    label: (f)
+    pinpoint: rule 34.03 (f)
+    text: (f) the history of the pre-trial applications and the proceedings;
+    text_sha256: e4b0c9b87a9ee6e6043cd7b7f82811e5fccee7d5b8e934fe5a2fa22bac823dbd
+    source_lines:
+    - 7
+  - key: clause-g
+    kind: clause
+    label: (g)
+    pinpoint: rule 34.03 (g)
+    text: (g) any notice given to other parties about the issues raised in the pre-trial applications;
+    text_sha256: 7fc9b65aa31ae5dc40377008ff18c9ffd99f7893050d59dbdfb974ec03cdb723
+    source_lines:
+    - 8
+  - key: clause-h
+    kind: clause
+    label: (h)
+    pinpoint: rule 34.03 (h)
+    text: (h) any prejudice to any other party in the proceeding;
+    text_sha256: 6885005e85512565f32e7c62bb488d2df6bbf925c0fd27f0c9c19b18cd6342ee
+    source_lines:
+    - 9
+  - key: clause-i
+    kind: clause
+    label: (i)
+    pinpoint: rule 34.03 (i)
+    text: (i) the nature of the issues raised and the extent of their impact on the course of the trial
+      or other proceeding;
+    text_sha256: 2dc66de38a127fff51dab990641c885352f62c7d278626ac19d0c785d4a7385a
+    source_lines:
+    - 10
+  - key: clause-j
+    kind: clause
+    label: (j)
+    pinpoint: rule 34.03 (j)
+    text: (j) any explanation advanced for failure to comply with these rules; and,
+    text_sha256: c215d3ad0fd8908399e0078f85fe8fcb2d79dd99c76cdaa9cd3003a4640eb6dd
+    source_lines:
+    - 11
+  - key: clause-k
+    kind: clause
+    label: (k)
+    pinpoint: rule 34.03 (k)
+    text: (k) any other factors the judge considers relevant.
+    text_sha256: 18b2dc7704e0194ebe842be6ba7e936a77a1156643f89054dad11532657da0c5
+    source_lines:
+    - 12
+- number: '34.04'
+  title: Limitations on Oral Argument
+  order: 142
+  status: in_force
+  text: 34.04 The presiding judge may impose limits on oral submissions on any pre-trial or other application.
+  text_sha256: 44cf0e5c6b78e8649fd62a12d45ef4ec2e3cf9737793b22a4270f2eb8f571297
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+- number: '34.05'
+  title: Written Argument
+  order: 143
+  status: in_force
+  text: 34.05 The presiding judge may order that the parties provide written submissions about any issue
+    to be heard and determined as a pre-trial application.
+  text_sha256: 138ddf673e827bce7647284312491bd45959dccca9ea117f6dcd485501477f35
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+- number: '34.06'
+  title: Rule 34.06
+  order: 144
+  status: in_force
+  text: 34.06 Where written submissions are required by the Court, the presiding judge will determine
+    the manner in which each party is to provide their written submissions to the Court and to each other
+    party.
+  text_sha256: 4fb8a76114f3769e1391508cc059645c1cd7859878d17c84d2ca62771a932df0
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+as_of_date: &id001 2026-09-01
+verified_on: *id001
+verification_status: verified
+official_source: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf

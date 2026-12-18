@@ -1,0 +1,62 @@
+issue_id: issue.southwest-contested-estate-directions-gate
+name: Southwest contested-estate directions gate
+scope: >-
+  The supplemental regional estate route, the one-five-hour-day threshold for
+  directions, exceptional dispensation, shorter-matter availability, and Rule
+  75.06's preparation framework.
+stages:
+  - deciding whether a Southwest contested estate matter needs directions
+postures:
+  - the matter is a contested estate matter or contested passing of accounts
+  - the estimated hearing is over one five-hour day
+  - exceptional dispensation is sought
+  - a shorter matter may benefit from directions
+factual_forks:
+  - The estate route supplements the ordinary Southwest civil route.
+  - It includes a contested passing of accounts.
+  - A matter over one five-hour day cannot be scheduled for hearing without directions unless a judge dispenses with the requirement.
+  - A judge may dispense with the requirement only in exceptional circumstances.
+  - A shorter matter may also use directions.
+  - Rule 75.06 permits a tailored just, expeditious, and least-expensive framework.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.southwest-contested-estate-directions-content-and-scheduling
+  - relation: affects
+    target_kind: issue
+    target_id: issue.contentious-estate-directions
+  - relation: affects
+    target_kind: issue
+    target_id: issue.passing-accounts-filing-service-and-representation
+  - relation: affects
+    target_kind: issue
+    target_id: issue.provincial-hearing-time-estimate-consequences
+  - relation: affects
+    target_kind: issue
+    target_id: issue.southwest-contested-estate-hearing-estimate
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-southwest-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-southwest-pd-27-to-29-civil-part-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-southwest-pd-51-to-53-estate-directions-gate
+completeness_items:
+  - Contested-estate and contested-passing scope.
+  - One-five-hour-day threshold.
+  - Exceptional dispensation and shorter-matter availability.
+  - Rule 75.06 preparation purpose.
+limits:
+  - This room does not determine estate classification, duration, exceptionality, or appropriate directions.
+  - It does not seek, dispense with, draft, grant, or enforce directions.
+coverage: reviewed
+as_of_date: 2026-05-01
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-for-the-southwest-region-2/#Part_4_Additional_Provisions_Regarding_Contested_Estate_Matters_Including_a_Contested_Passing_of_Accounts

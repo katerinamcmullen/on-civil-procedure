@@ -1,0 +1,63 @@
+issue_id: issue.third-party-defence-and-reply-periods
+name: Third party defence and reply periods
+scope: >-
+  Geographically tiered third party defence periods, subject to the listed
+  notice-of-intent and late-defence routes, and the reply period under Rules
+  29.03 and 29.04.
+aliases:
+  - Rule 29 third party defence twenty forty sixty days
+  - third party served Ontario Canada US elsewhere
+  - reply to third party defence ten days
+stages:
+  - responding to a third party claim
+postures:
+  - a third party was served in or outside Ontario
+  - a notice-of-intent or late-defence route may apply
+  - the defendant considers replying to the third party defence
+entry_cues:
+  - Ontario twenty-day defence
+  - Canada or United States forty-day defence
+  - elsewhere sixty-day defence
+  - reply within ten days
+governing_tests:
+  - Where was the third party served?
+  - Does a notice-of-intent or late-defence route modify the defence period?
+  - Was a third party defence served, and is a reply contemplated?
+factual_forks:
+  - Ontario service produces a twenty-day defence period.
+  - Service elsewhere in Canada or in the United States produces forty days.
+  - Service anywhere else produces sixty days.
+  - An optional reply to third party defence has a ten-day period.
+edges:
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.third-party-main-action-defence-rights-and-binding
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.effects-after-third-party-defence
+  - relation: alternative_to
+    target_kind: issue
+    target_id: issue.third-party-default-judgment-route
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-29.03
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-29.04
+completeness_items:
+  - >-
+    Third party, defence, service, every service location, twenty, forty, and
+    sixty days, and both incorporated response routes.
+  - Reply, third party defence, service, optionality, and ten-day period.
+limits:
+  - >-
+    This room does not establish service or location, calculate a period, apply
+    another response route, or decide whether a reply is needed.
+  - >-
+    It does not draft, deliver, serve, or file a pleading, calculate a deadline,
+    invoke a response route, note default, or update a proceeding.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK271

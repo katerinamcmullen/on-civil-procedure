@@ -1,0 +1,52 @@
+issue_id: issue.improper-written-discovery-conduct
+name: Improper written-discovery conduct
+scope: >-
+  The Rule 35.05 motion to terminate a written examination or limit its scope
+  for excessive improper questions or bad-faith or unreasonable oppressive conduct.
+aliases:
+  - Rule 35.05 improper conduct of written examination
+  - terminate written discovery or limit scope
+  - excessive improper written questions
+  - bad faith unreasonable annoying embarrassing or oppressive examination
+stages:
+  - examination for discovery by written questions
+postures:
+  - the examinee or another party challenges the written examination's conduct
+  - termination or a scope limit is sought
+entry_cues:
+  - excess of improper questions abusing right to examine
+  - examination conducted in bad faith
+  - unreasonable manner that annoys embarrasses or oppresses examinee
+  - motion by examinee or any party
+governing_tests:
+  - Is the motion brought by the examinee or any party?
+  - Do excessive improper questions abuse the right to examine?
+  - Is the examination conducted in bad faith?
+  - Is its manner unreasonable so as to annoy, embarrass, or oppress the examinee?
+  - Is termination or a scope limit sought?
+factual_forks:
+  - Either listed conduct branch may support the court's power.
+  - The available intervention is termination or limitation of scope.
+edges:
+  - relation: remedy_for
+    target_kind: issue
+    target_id: issue.written-discovery-questions-and-answers
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-35.05
+completeness_items:
+  - The permitted moving persons and two conduct branches in Rule 35.05.
+  - The termination and scope-limitation powers in Rule 35.05.
+limits:
+  - >-
+    This room does not decide impropriety, excess, abuse, bad faith,
+    unreasonableness, annoyance, embarrassment, oppression, or appropriate scope.
+  - >-
+    It does not terminate or limit an examination, predict an order, assess
+    costs or other remedies, or cover motion procedure, external law, or
+    official forms.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK357

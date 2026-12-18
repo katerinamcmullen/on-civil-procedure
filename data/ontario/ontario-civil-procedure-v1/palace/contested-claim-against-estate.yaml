@@ -1,0 +1,52 @@
+issue_id: issue.contested-claim-against-estate
+name: Contested claim against estate
+scope: >-
+  Claim and contestation records, service and filing, trial scheduling, and
+  summary trial procedure under Rule 75.08.
+aliases:
+  - contested claim against estate
+  - estate notice of contestation thirty days
+  - summary trial estate claim
+stages:
+  - responding to a contested estate claim
+  - fixing and conducting trial
+postures:
+  - an estate claimant has received a notice of contestation
+  - the filed claim is ready for a trial date
+entry_cues:
+  - notice contesting estate claim
+  - serve estate trustee within 30 days
+  - registrar fixes trial
+  - summary trial or directions
+governing_tests:
+  - Is the claim and contestation within the referenced statutory claim route?
+  - Did the claimant serve the estate trustee and file the claim, contestation notice, and proof within 30 days after receiving the notice?
+  - Has filing occurred so the registrar can fix a trial date?
+  - Should trial remain summary or should the judge direct issues, parties, and pleadings?
+factual_forks:
+  - Filing the claim and contestation record triggers the registrar’s trial-date function.
+  - Trial is summary by default, subject to judicial directions for a fuller procedure.
+edges:
+  - relation: affects
+    target_kind: issue
+    target_id: issue.contentious-estate-directions
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-75.08
+completeness_items:
+  - Prescribed contestation and claim records under subrules 75.08 (1) and (2).
+  - Thirty-day service and filing sequence under subrule 75.08 (3).
+  - Trial date and summary-procedure default under subrules 75.08 (4) and (5).
+limits:
+  - >-
+    This room does not interpret the referenced statutory claim provisions,
+    determine service or filing validity, calculate a date from incomplete
+    facts, or decide trial procedure.
+  - >-
+    It adds no Estates Act authority and does not serve, file, schedule, or try
+    a claim.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK706

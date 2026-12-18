@@ -1,0 +1,428 @@
+rule_group_id: rule-group.family-rules-1.3
+authority_id: authority.family-law-rules
+number: '1.3'
+title: ACCESS TO COURT FILES
+order: 4
+status: in_force
+official_locator: https://www.ontario.ca/laws/regulation/990114#BK6
+provisions:
+- number: '1.3'
+  title: Access to court files
+  order: 4
+  status: in_force
+  text: |-
+    Definition
+    1.3 (1) In this rule,
+    “restricted access order” means an order that access to all or part of a court file be limited or that any portion of it be redacted before being provided to a person, including an order under subsection 137 (2) of the Courts of Justice Act or clause 70 (1) (a) of the Children’s Law Reform Act. O. Reg. 590/22, s. 1.
+    Requirement to notify re access to certain filed documents
+    (2) Subject to subrule (4), a person who, under subsection 137 (1) of the Courts of Justice Act, wishes to see any document filed in a case referred to in subrule (3) must first give at least 10 days written notice to,
+    (a) the parties to the case; and
+    (b) the Children’s Lawyer, if the Children’s Lawyer is,
+    (i) representing a child in the case, or
+    (ii) conducting an investigation under section 112 of the Courts of Justice Act in relation to the case. O. Reg. 590/22, s. 1.
+    Affected cases
+    (3) Subrule (2) applies with respect to the following cases, unless the case is already subject to a restricted access order:
+    1. A case involving a claim respecting decision-making responsibility, parenting time or contact with respect to a child under the Divorce Act (Canada) or Part III of the Children’s Law Reform Act.
+    2. A case involving an order under Part I of the Children’s Law Reform Act.
+    3. An international child abduction case.
+    4. A case involving the filing of a domestic contract under subsection 35 (1) of the Family Law Act.
+    5. A case involving the filing of a family arbitration award under section 59.9 of the Family Law Act. O. Reg. 590/22, s. 1; O. Reg. 150/25, s. 1.
+    Exempted persons
+    (4) Subrule (2) does not apply with respect to the following persons:
+    1. A party or their licensed representative.
+    2. A person authorized in writing by a party or the party’s licensed representative.
+    3. The Director of the Family Responsibility Office.
+    4. The Children’s Lawyer.
+    5. A children’s aid society.
+    6. Legal Aid Ontario.
+    7. A recipient, or an agency referred to in clause (b) or (c) of the definition of “recipient” in subrule 2 (1) when attempting to determine whether it is a recipient.
+    8. A Crown Attorney, assistant Crown Attorney or Deputy Crown Attorney.
+    9. A police officer, First Nation Officer or officer of the Royal Canadian Mounted Police, when acting in the course of their duties.
+    10. A service provider within the meaning of section 149 of the Courts of Justice Act. O. Reg. 590/22, s. 1; O. Reg. 105/23, s. 1 (1, 2); O. Reg. 172/25, s. 2.
+    Shortening notice time
+    (5) The court may shorten the time specified in subrule (2) under subrule 3 (5), but only if it is of the opinion that there is a situation of urgency requiring it. O. Reg. 590/22, s. 1.
+    Request for restricted access order
+    (6) A party who receives notice under subrule (2) and who wants to obtain a restricted access order with respect to the court file shall do so by making a motion before the expiry of the notice period specified under that subrule requesting the order. O. Reg. 590/22, s. 1.
+    Motion form
+    (7) Despite subrule 14 (9),
+    (a) the party making the motion shall use a motion form (Form 14B) instead of a notice of motion; and
+    (b) an affidavit (Form 14A) may be included, but is not required to be included. O. Reg. 590/22, s. 1.
+    Service
+    (8) The motion form shall be served on every other party to the case, the person who gave notice under subrule (2), and, if the notice was given to the Children’s Lawyer under clause (2) (b), the Children’s Lawyer. O. Reg. 590/22, s. 1.
+    Exception
+    (9) Subrules (6) to (8) do not apply if, at the time a party receives notice under subrule (2), the party has already made a motion or application for a restricted access order. O. Reg. 590/22, s. 1.
+    Access to document
+    (10) Access to a document filed in a case to which subrule (2) applies shall not be given to a person to whom that subrule applies, until,
+    (a) the person files an affidavit (Form 14A) confirming,
+    (i) the date on which the person gave notice under subrule (2), and to whom and by what method, and
+    (ii) that the person has not been served with notice of a motion or application for a restricted access order; or
+    (b) if a motion or application has been made in accordance with these rules for a restricted access order, the court determines the motion or application. O. Reg. 590/22, s. 1; O. Reg. 105/23, s. 1 (3).
+  text_sha256: 930edd20d6b0114622002fcb5feadbc5e8f5b37e86a4079b02f6eeda0c907640
+  official_locator: https://www.ontario.ca/laws/regulation/990114#BK7
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 1.3 (1)
+    heading: Definition
+    heading_source_line: 1
+    text: 1.3 (1) In this rule,
+    text_sha256: 3071b686828763210bb88bb81fa2c05c8bc8eeae5d02b8424e35347f095a0e9a
+    source_lines:
+    - 2
+  - key: subrule-1.definition-restricted-access-order
+    kind: definition
+    label: restricted access order
+    parent_key: subrule-1
+    pinpoint: rule 1.3 (1), definition “restricted access order”
+    text: “restricted access order” means an order that access to all or part of a court file be limited
+      or that any portion of it be redacted before being provided to a person, including an order under
+      subsection 137 (2) of the Courts of Justice Act or clause 70 (1) (a) of the Children’s Law Reform
+      Act. O. Reg. 590/22, s. 1.
+    text_sha256: 691a1d3540a275c6459e707141bee20127681590185efffa80ed32bddac1a4be
+    source_lines:
+    - 3
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 1.3 (2)
+    heading: Requirement to notify re access to certain filed documents
+    heading_source_line: 4
+    text: (2) Subject to subrule (4), a person who, under subsection 137 (1) of the Courts of Justice
+      Act, wishes to see any document filed in a case referred to in subrule (3) must first give at least
+      10 days written notice to,
+    text_sha256: ac85898c58e5282e0cc5ce55d75d2e834e00adadc69d60f017e1d4861be157b7
+    source_lines:
+    - 5
+  - key: subrule-2.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-2
+    pinpoint: rule 1.3 (2) (a)
+    text: (a) the parties to the case; and
+    text_sha256: add0514b5c9f899cfc56d68d610dd3de8afd25e265c083acb4fda587a65c655c
+    source_lines:
+    - 6
+  - key: subrule-2.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-2
+    pinpoint: rule 1.3 (2) (b)
+    text: (b) the Children’s Lawyer, if the Children’s Lawyer is,
+    text_sha256: 6602a99642de089db9602e2a8e08b7be66b50cd3cd9697a7e8c047511a033837
+    source_lines:
+    - 7
+  - key: subrule-2.clause-b.subclause-i
+    kind: subclause
+    label: (i)
+    parent_key: subrule-2.clause-b
+    pinpoint: rule 1.3 (2) (b) (i)
+    text: (i) representing a child in the case, or
+    text_sha256: 8c8b668ba5871388cf28545324db1d8d128ed8505e6f96a950e2c1fe45542c3b
+    source_lines:
+    - 8
+  - key: subrule-2.clause-b.subclause-ii
+    kind: subclause
+    label: (ii)
+    parent_key: subrule-2.clause-b
+    pinpoint: rule 1.3 (2) (b) (ii)
+    text: (ii) conducting an investigation under section 112 of the Courts of Justice Act in relation
+      to the case. O. Reg. 590/22, s. 1.
+    text_sha256: 7fb38127f00c2e44d136447db3d4850d56ae93608ed9b9f49a59316c1e70c45a
+    source_lines:
+    - 9
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 1.3 (3)
+    heading: Affected cases
+    heading_source_line: 10
+    text: '(3) Subrule (2) applies with respect to the following cases, unless the case is already subject
+      to a restricted access order:'
+    text_sha256: f3f498c038019931a9197a646b7ec3eda0fe89642f50f504c002ba9de421035b
+    source_lines:
+    - 11
+  - key: subrule-3.paragraph-1
+    kind: paragraph
+    label: '1.'
+    parent_key: subrule-3
+    pinpoint: rule 1.3 (3), paragraph 1
+    text: 1. A case involving a claim respecting decision-making responsibility, parenting time or contact
+      with respect to a child under the Divorce Act (Canada) or Part III of the Children’s Law Reform
+      Act.
+    text_sha256: 38da289478ef4a89746fb2c67702e8a7b8a26742771b9986bf03ab63978fa4f7
+    source_lines:
+    - 12
+  - key: subrule-3.paragraph-2
+    kind: paragraph
+    label: '2.'
+    parent_key: subrule-3
+    pinpoint: rule 1.3 (3), paragraph 2
+    text: 2. A case involving an order under Part I of the Children’s Law Reform Act.
+    text_sha256: d99c16b9e9f252b1a1dd2cdf121743e342e02bc200aca08fb87a30d4698b0e68
+    source_lines:
+    - 13
+  - key: subrule-3.paragraph-3
+    kind: paragraph
+    label: '3.'
+    parent_key: subrule-3
+    pinpoint: rule 1.3 (3), paragraph 3
+    text: 3. An international child abduction case.
+    text_sha256: 565354f29df4b186cd8aed1640c607e6c47866fb06d7be7e36dc42e4703a4316
+    source_lines:
+    - 14
+  - key: subrule-3.paragraph-4
+    kind: paragraph
+    label: '4.'
+    parent_key: subrule-3
+    pinpoint: rule 1.3 (3), paragraph 4
+    text: 4. A case involving the filing of a domestic contract under subsection 35 (1) of the Family
+      Law Act.
+    text_sha256: f6667535a4c4d35caf50d616db991546b5d45f07d5c3ac848dfa5f708d4bf453
+    source_lines:
+    - 15
+  - key: subrule-3.paragraph-5
+    kind: paragraph
+    label: '5.'
+    parent_key: subrule-3
+    pinpoint: rule 1.3 (3), paragraph 5
+    text: 5. A case involving the filing of a family arbitration award under section 59.9 of the Family
+      Law Act. O. Reg. 590/22, s. 1; O. Reg. 150/25, s. 1.
+    text_sha256: 0b5691a6070b670c41e7b5992780c0111c53d3c656520106e19b446b8c2691b6
+    source_lines:
+    - 16
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 1.3 (4)
+    heading: Exempted persons
+    heading_source_line: 17
+    text: '(4) Subrule (2) does not apply with respect to the following persons:'
+    text_sha256: 46300019bb9b41d9be135318491df7cb0b4d45de26ea05a9d0d23b92b91c6f6f
+    source_lines:
+    - 18
+  - key: subrule-4.paragraph-1
+    kind: paragraph
+    label: '1.'
+    parent_key: subrule-4
+    pinpoint: rule 1.3 (4), paragraph 1
+    text: 1. A party or their licensed representative.
+    text_sha256: 9493343afc2709e766c385244ff7eebe1d5e1e518722e4a9e744269290346d52
+    source_lines:
+    - 19
+  - key: subrule-4.paragraph-2
+    kind: paragraph
+    label: '2.'
+    parent_key: subrule-4
+    pinpoint: rule 1.3 (4), paragraph 2
+    text: 2. A person authorized in writing by a party or the party’s licensed representative.
+    text_sha256: 9962fad5bcfafaf931c83159dc5134b7cff944742c5137270767078e459cafbc
+    source_lines:
+    - 20
+  - key: subrule-4.paragraph-3
+    kind: paragraph
+    label: '3.'
+    parent_key: subrule-4
+    pinpoint: rule 1.3 (4), paragraph 3
+    text: 3. The Director of the Family Responsibility Office.
+    text_sha256: 0bce0bdec457cbf488fb90aa327dd4cf320ffe28fc2646a0c3eaecdef15f614a
+    source_lines:
+    - 21
+  - key: subrule-4.paragraph-4
+    kind: paragraph
+    label: '4.'
+    parent_key: subrule-4
+    pinpoint: rule 1.3 (4), paragraph 4
+    text: 4. The Children’s Lawyer.
+    text_sha256: 608929329818a4d90555440d4bb5412d728f1a50a00f24b6729464e4b4e4c0cc
+    source_lines:
+    - 22
+  - key: subrule-4.paragraph-5
+    kind: paragraph
+    label: '5.'
+    parent_key: subrule-4
+    pinpoint: rule 1.3 (4), paragraph 5
+    text: 5. A children’s aid society.
+    text_sha256: 6f5cc8047e7be91b0d60e74a3745586ab229a60d2d0f0e2419c12c0a98208cc4
+    source_lines:
+    - 23
+  - key: subrule-4.paragraph-6
+    kind: paragraph
+    label: '6.'
+    parent_key: subrule-4
+    pinpoint: rule 1.3 (4), paragraph 6
+    text: 6. Legal Aid Ontario.
+    text_sha256: effdf36241f89899458c9be9df0f3f6dcee9f0ce28bbc3de800c62f739b8a0cd
+    source_lines:
+    - 24
+  - key: subrule-4.paragraph-7
+    kind: paragraph
+    label: '7.'
+    parent_key: subrule-4
+    pinpoint: rule 1.3 (4), paragraph 7
+    text: 7. A recipient, or an agency referred to in clause (b) or (c) of the definition of “recipient”
+      in subrule 2 (1) when attempting to determine whether it is a recipient.
+    text_sha256: 94cd95015d0e4feabc93201eafc2ba0039cd6f07e6dfd371e131077e524ad52d
+    source_lines:
+    - 25
+  - key: subrule-4.paragraph-8
+    kind: paragraph
+    label: '8.'
+    parent_key: subrule-4
+    pinpoint: rule 1.3 (4), paragraph 8
+    text: 8. A Crown Attorney, assistant Crown Attorney or Deputy Crown Attorney.
+    text_sha256: c86c50901f56581efa1bc2539ae2b6422442e0e5d507573ab5dbefd6a71ea0d1
+    source_lines:
+    - 26
+  - key: subrule-4.paragraph-9
+    kind: paragraph
+    label: '9.'
+    parent_key: subrule-4
+    pinpoint: rule 1.3 (4), paragraph 9
+    text: 9. A police officer, First Nation Officer or officer of the Royal Canadian Mounted Police, when
+      acting in the course of their duties.
+    text_sha256: 358cf32f2678aac27852158b9314f8ee0ed0fdc7924005860c090a558f88240e
+    source_lines:
+    - 27
+  - key: subrule-4.paragraph-10
+    kind: paragraph
+    label: '10.'
+    parent_key: subrule-4
+    pinpoint: rule 1.3 (4), paragraph 10
+    text: 10. A service provider within the meaning of section 149 of the Courts of Justice Act. O. Reg.
+      590/22, s. 1; O. Reg. 105/23, s. 1 (1, 2); O. Reg. 172/25, s. 2.
+    text_sha256: 0fb515964841f3770e6ffe81bc4c90a9e4bd7e4a6a7fcb2f697164929197ead3
+    source_lines:
+    - 28
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 1.3 (5)
+    heading: Shortening notice time
+    heading_source_line: 29
+    text: (5) The court may shorten the time specified in subrule (2) under subrule 3 (5), but only if
+      it is of the opinion that there is a situation of urgency requiring it. O. Reg. 590/22, s. 1.
+    text_sha256: ff68f7e4b8980d6d989862890df4d351d1193c033e1259d4c80edc0d351bd009
+    source_lines:
+    - 30
+  - key: subrule-6
+    kind: subrule
+    label: (6)
+    pinpoint: rule 1.3 (6)
+    heading: Request for restricted access order
+    heading_source_line: 31
+    text: (6) A party who receives notice under subrule (2) and who wants to obtain a restricted access
+      order with respect to the court file shall do so by making a motion before the expiry of the notice
+      period specified under that subrule requesting the order. O. Reg. 590/22, s. 1.
+    text_sha256: fa56258cc0e1dceca6c72af91df571cb3ba5d5afa68a72f7959e0de2f4162251
+    source_lines:
+    - 32
+  - key: subrule-7
+    kind: subrule
+    label: (7)
+    pinpoint: rule 1.3 (7)
+    heading: Motion form
+    heading_source_line: 33
+    text: (7) Despite subrule 14 (9),
+    text_sha256: 492e968016e7f91af0aeff8231b5c3a5a0b98c3f14920399d4b0ec76de68a094
+    source_lines:
+    - 34
+  - key: subrule-7.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-7
+    pinpoint: rule 1.3 (7) (a)
+    text: (a) the party making the motion shall use a motion form (Form 14B) instead of a notice of motion;
+      and
+    text_sha256: 45b7fba9d94052b03a99f133a8e408001a37f3b0a437dfb4fdcd34672ce45032
+    source_lines:
+    - 35
+  - key: subrule-7.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-7
+    pinpoint: rule 1.3 (7) (b)
+    text: (b) an affidavit (Form 14A) may be included, but is not required to be included. O. Reg. 590/22,
+      s. 1.
+    text_sha256: 40e0d78a13c7ccf97ea31c40807432670576c359f077a6936a495c638b46d95a
+    source_lines:
+    - 36
+  - key: subrule-8
+    kind: subrule
+    label: (8)
+    pinpoint: rule 1.3 (8)
+    heading: Service
+    heading_source_line: 37
+    text: (8) The motion form shall be served on every other party to the case, the person who gave notice
+      under subrule (2), and, if the notice was given to the Children’s Lawyer under clause (2) (b), the
+      Children’s Lawyer. O. Reg. 590/22, s. 1.
+    text_sha256: 3a244cafa7c40df065bf5a7aa0e8bad6563d3b71dab590e49466e14324cf351f
+    source_lines:
+    - 38
+  - key: subrule-9
+    kind: subrule
+    label: (9)
+    pinpoint: rule 1.3 (9)
+    heading: Exception
+    heading_source_line: 39
+    text: (9) Subrules (6) to (8) do not apply if, at the time a party receives notice under subrule (2),
+      the party has already made a motion or application for a restricted access order. O. Reg. 590/22,
+      s. 1.
+    text_sha256: 9af59eafcead70d224f25717ef004371c8218006441f0c0fd65a9ee6ec2ddae8
+    source_lines:
+    - 40
+  - key: subrule-10
+    kind: subrule
+    label: (10)
+    pinpoint: rule 1.3 (10)
+    heading: Access to document
+    heading_source_line: 41
+    text: (10) Access to a document filed in a case to which subrule (2) applies shall not be given to
+      a person to whom that subrule applies, until,
+    text_sha256: 5b4c6bac35dbe88863b16c6be737750a0ca1a893226b672e571fe7e3462dae45
+    source_lines:
+    - 42
+  - key: subrule-10.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-10
+    pinpoint: rule 1.3 (10) (a)
+    text: (a) the person files an affidavit (Form 14A) confirming,
+    text_sha256: 6bc89b9541b9d9505c2cbdff88e3a6037a6952aba8236b7048fa97897db2afb9
+    source_lines:
+    - 43
+  - key: subrule-10.clause-a.subclause-i
+    kind: subclause
+    label: (i)
+    parent_key: subrule-10.clause-a
+    pinpoint: rule 1.3 (10) (a) (i)
+    text: (i) the date on which the person gave notice under subrule (2), and to whom and by what method,
+      and
+    text_sha256: 6a039ad8a7a55d3de2639a01d1ffe07c29dd949bb9222983d6e77b6463367a19
+    source_lines:
+    - 44
+  - key: subrule-10.clause-a.subclause-ii
+    kind: subclause
+    label: (ii)
+    parent_key: subrule-10.clause-a
+    pinpoint: rule 1.3 (10) (a) (ii)
+    text: (ii) that the person has not been served with notice of a motion or application for a restricted
+      access order; or
+    text_sha256: fbb6c9fa0a0b9863a7fa1985ac8be831dd036354fc99e33290b590c521b3abe5
+    source_lines:
+    - 45
+  - key: subrule-10.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-10
+    pinpoint: rule 1.3 (10) (b)
+    text: (b) if a motion or application has been made in accordance with these rules for a restricted
+      access order, the court determines the motion or application. O. Reg. 590/22, s. 1; O. Reg. 105/23,
+      s. 1 (3).
+    text_sha256: 0dd4411a9da927ed33e532072e43573a07e05be9082f999679d3f0aeb63e1f3a
+    source_lines:
+    - 46
+as_of_date: 2026-08-26
+verified_on: 2026-08-30
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/990114#BK6

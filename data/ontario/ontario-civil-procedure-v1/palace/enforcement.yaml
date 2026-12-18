@@ -1,0 +1,43 @@
+issue_id: issue.enforcement
+name: Enforcement
+scope: >-
+  Questions about compliance with and enforcement of an Ontario Superior Court
+  civil judgment or order, including information about assets, available
+  enforcement processes, stays, satisfaction, and procedural closeout.
+aliases:
+  - enforcing a court order
+  - collecting a judgment
+  - writ or garnishment
+  - compliance and contempt
+stages:
+  - post-judgment
+  - enforcement
+postures:
+  - a judgment or order has not been satisfied or followed
+  - an enforcement method is being considered or is underway
+  - information about assets or compliance is being sought
+  - a stay, satisfaction, or enforcement closeout is in issue
+entry_cues:
+  - whether the order requires payment, another act, or both
+  - what information is available about assets or compliance
+  - which enforcement process is being considered
+  - whether a stay or competing proceeding may affect enforcement
+  - whether satisfaction or another endpoint needs to be recorded
+rule_groups:
+  - "60"
+  - "64"
+  - "73"
+limits:
+  - >-
+    This room does not decide whether an order is enforceable, which
+    enforcement method is available or appropriate, whether assets can be
+    reached, or whether contempt or other relief is available.
+  - >-
+    It does not calculate amounts, interest, exemptions, or deadlines, direct a
+    sheriff or third party, predict recovery, or resolve bankruptcy, immunity,
+    stay, priority, or cross-border enforcement questions.
+coverage: skeleton
+as_of_date: 2026-07-30
+verified_on: 2026-08-04
+verification_status: needs_review
+official_source: https://www.ontario.ca/laws/regulation/900194

@@ -1,0 +1,56 @@
+issue_id: issue.rules-interpretation-proportionality-and-just-terms
+name: Rules interpretation, proportionality, and just terms
+scope: >-
+  Merits-focused construction, proportional directions, analogy, legacy cost
+  labels, and just terms on orders under Rules 1.04 and 1.05.
+aliases:
+  - liberal interpretation just expeditious least expensive merits
+  - proportionality importance complexity amount
+  - procedure by analogy where Rules silent
+  - party party solicitor client cost terminology
+  - court imposes just terms and directions
+stages:
+  - interpreting or applying the Rules
+  - making an order
+postures:
+  - competing procedural interpretations are proposed
+  - no Rule directly provides for a matter
+  - an older cost label appears
+  - an order may require terms or directions
+entry_cues:
+  - just most expeditious least expensive determination on merits
+  - proportionate order or direction
+  - analogy to the Rules
+  - partial or substantial indemnity mapping
+  - terms that are just
+governing_tests:
+  - Which construction advances a just, expeditious, and economical merits determination?
+  - What response is proportionate to importance, complexity, and amount?
+  - Which analogous Rules practice addresses an unprovided-for matter?
+  - Does a legacy cost term map to partial or substantial indemnity costs?
+  - What just terms or directions may accompany the order?
+factual_forks:
+  - Rules silence invokes analogy rather than an ungrounded new procedure.
+  - Party-and-party maps to partial indemnity; solicitor-and-client maps to substantial indemnity.
+edges:
+  - relation: affects
+    target_kind: issue
+    target_id: issue.judgment-orders-and-costs
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-1.04
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-1.05
+completeness_items:
+  - Construction, proportionality, analogy, and cost-label mappings under Rule 1.04.
+  - Just terms and directions under Rule 1.05.
+limits:
+  - >-
+    This room does not choose an interpretation, measure proportionality,
+    identify an analogy, assess costs, or determine just terms on facts.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK5

@@ -1,0 +1,59 @@
+issue_id: issue.northeast-administrative-dismissal-routing
+name: Northeast administrative-dismissal routing
+scope: >-
+  Rule 48.14 consent and unopposed basket motions, Sudbury adjudicator routing,
+  and contested status-hearing assignment by hearing duration.
+stages:
+  - routing a Northeast Rule 48.14 dismissal-timeline matter
+postures:
+  - the motion or timetable is consented to or confirmed unopposed
+  - the status-hearing motion is contested
+  - the proceeding is in Sudbury or elsewhere in the region
+  - the contested matter fits written, one-hour, or longer procedure
+factual_forks:
+  - Consent and confirmed-unopposed matters use a written basket motion.
+  - Sudbury basket matters go to an associate judge.
+  - Elsewhere a judge or associate judge may hear the basket matter.
+  - A contested matter starts on a short list.
+  - The adjudicator chooses written, one-hour regular, or long-motion procedure.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: affects
+    target_kind: issue
+    target_id: issue.delay-dismissal-consent-timetable-and-status-hearing
+  - relation: affects
+    target_kind: issue
+    target_id: issue.registrar-delay-dismissal-thresholds-and-exceptions
+  - relation: affects
+    target_kind: issue
+    target_id: issue.written-motion-routes-and-response
+  - relation: affects
+    target_kind: issue
+    target_id: issue.motion-adjudicator-jurisdiction
+  - relation: affects
+    target_kind: issue
+    target_id: issue.northeast-short-motion-and-sudbury-adjudicator
+  - relation: affects
+    target_kind: issue
+    target_id: issue.northeast-long-motion-timetable-and-date
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-northeast-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-northeast-pd-32-to-33-administrative-dismissal
+completeness_items:
+  - Consent, confirmed-unopposed, and consent-timetable basket route.
+  - Sudbury and rest-of-region adjudicator branches.
+  - Contested short-list start and three possible assigned procedures.
+limits:
+  - This room does not determine Rule 48.14 status, consent, adjudicator, or duration.
+  - It does not file, route, schedule, hear, dismiss, or set a timetable.
+coverage: reviewed
+as_of_date: 2026-05-01
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-for-the-northeast-region/#G_Administrative_Dismissals

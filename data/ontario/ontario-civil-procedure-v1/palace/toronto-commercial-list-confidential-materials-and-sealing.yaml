@@ -1,0 +1,53 @@
+issue_id: issue.toronto-commercial-list-confidential-materials-and-sealing
+name: Toronto Commercial List confidential materials and sealing
+scope: >-
+  Public-redacted, office-email, direct-judge, no-filing, no-upload, sealing-
+  test, publication-notice, and sealed-envelope routes for Commercial List
+  material.
+stages:
+  - seeking sealing or non-publication relief on the Commercial List
+postures:
+  - public redacted and confidential material must use different routes
+  - provincial publication-ban notice may apply
+  - a sealing order is granted with a physical-delivery term
+factual_forks:
+  - Public redacted material follows ordinary service and filing.
+  - Confidential material uses the Commercial List Office or a directed judicial email.
+  - Confidential material stays out of office filing and Case Center absent direction.
+  - Sealing remains subject to the applicable test.
+  - A granted order usually requires a marked physical sealed envelope.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: affects
+    target_kind: issue
+    target_id: issue.provincial-case-center-confidential-material-routing
+  - relation: affects
+    target_kind: issue
+    target_id: issue.motion-public-access-and-private-hearing-routes
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-commercial-73-to-75-confidential-and-sealing
+completeness_items:
+  - Public-redacted ordinary route.
+  - Office and direct-judge confidential delivery.
+  - Filing and Case Center prohibitions.
+  - Applicable test and provincial publication-notice issue.
+  - Usual physical sealed-envelope term and public-record treatment.
+limits:
+  - >-
+    This room does not classify confidentiality, apply a sealing or publication-
+    ban test, determine notice, redaction, delivery, or an order term.
+  - >-
+    It does not redact, serve, file, email, upload, notify, seal, deliver, or
+    decide confidential material.
+coverage: reviewed
+as_of_date: 2025-10-14
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-toronto-region/#G18_Materials_for_use_of_Court

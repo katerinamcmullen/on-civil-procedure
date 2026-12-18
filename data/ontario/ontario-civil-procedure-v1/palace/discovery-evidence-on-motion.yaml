@@ -1,0 +1,65 @@
+issue_id: issue.discovery-evidence-on-motion
+name: Discovery evidence on a motion
+scope: >-
+  Rule 39.04 use of examination-for-discovery evidence at a motion hearing,
+  including the adverse-party route with modified Rule 31.11 treatment and the
+  consent limit on a party's own discovery evidence.
+aliases:
+  - Rule 39.04 discovery evidence on motion
+  - adverse party discovery transcript on motion
+  - Rule 31.11 with necessary modifications
+  - own examination for discovery requires consent
+stages:
+  - preparing evidence for a motion hearing
+  - hearing a motion
+postures:
+  - a party proposes to use an adverse party's discovery evidence
+  - a party proposes to use its own discovery evidence
+  - the deponent was examined for, in place of, or in addition to a party
+entry_cues:
+  - examination for discovery used at motion hearing
+  - adverse party discovery or representative deponent
+  - own discovery evidence
+  - consent of other parties
+  - Rule 31.11 applied with necessary modifications
+governing_tests:
+  - Is the discovery evidence offered at a motion hearing?
+  - Was it given by an adverse party or a person examined for that party?
+  - How does Rule 31.11 apply with necessary modifications?
+  - Is the party attempting to use its own discovery evidence?
+  - Did every other party consent to that use?
+factual_forks:
+  - Adverse-party discovery has the incorporated Rule 31.11 route.
+  - A party's own discovery evidence is unavailable without other-party consent.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.proof-burdens-and-evidentiary-support
+  - relation: affects
+    target_kind: issue
+    target_id: issue.discovery-evidence-at-trial
+  - relation: affects
+    target_kind: issue
+    target_id: issue.deemed-undertaking-discovery-use
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-39.04
+completeness_items:
+  - >-
+    The adverse-party, representative-deponent, hearing-use, and modified Rule
+    31.11 branches in subrule 39.04 (1).
+  - >-
+    The own-party, representative-deponent, prohibition, and unanimous-consent
+    branches in subrule 39.04 (2).
+limits:
+  - >-
+    This room does not determine adversity, consent, admissibility, transcript
+    scope, how Rule 31.11 is modified, or whether the evidence may be used.
+  - >-
+    It does not select transcript passages, obtain consent, present or exclude
+    evidence, decide a motion, or apply external evidence law.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK403

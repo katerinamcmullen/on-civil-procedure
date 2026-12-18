@@ -1,0 +1,66 @@
+rule_group_id: rule-group.coa-criminal-appeal-rules-24
+authority_id: authority.coa-criminal-appeal-rules
+number: '24'
+title: APPLICATIONS TO REVIEW A DECISION RESPECTING JUDICIAL INTERIM RELEASE UNDER SECTION 18(2) OF THE
+  EXTRADITION ACT
+order: 24
+status: in_force
+official_locator: https://www.ontariocourts.ca/coa/criminal-appeal-rules/#24_APPLICATIONS_TO_REVIEW_A_DECISION_RESPECTING_JUDICIAL_INTERIM_RELEASE_UNDER_SECTION_182_OF_THE_EXTRADITION_ACT
+provisions:
+- number: '24'
+  title: APPLICATIONS TO REVIEW A DECISION RESPECTING JUDICIAL INTERIM RELEASE UNDER SECTION 18(2) OF
+    THE EXTRADITION ACT
+  order: 24
+  status: in_force
+  text: |-
+    (1) An application to review a decision respecting judicial interim release under s. 18(2) of the Extradition Act shall be treated as a motion before a judge and, subject to subrule 24(2), shall be governed by rule 21.
+    (2) Unless otherwise directed or ordered by a practice direction, the court or a judge:
+    (a) In addition to the requirements set out in subrule 21(14), the moving party’s motion record shall contain all of the material that was before the court that made the order that the moving party seeks to have reviewed; and
+    (b) The parties shall each serve and file a factum in accordance with subrules 21(21)-(25) and consisting of a concise summary of the relevant facts and a concise argument of the law relating to the issue(s).
+  text_sha256: 6aaa82583ed4b419e496e7a41912ee37686abb6e5c6c8006683823574fa0ad92
+  official_locator: https://www.ontariocourts.ca/coa/criminal-appeal-rules/#24_APPLICATIONS_TO_REVIEW_A_DECISION_RESPECTING_JUDICIAL_INTERIM_RELEASE_UNDER_SECTION_182_OF_THE_EXTRADITION_ACT
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 24 (1)
+    text: (1) An application to review a decision respecting judicial interim release under s. 18(2) of
+      the Extradition Act shall be treated as a motion before a judge and, subject to subrule 24(2), shall
+      be governed by rule 21.
+    text_sha256: 25391bd0b83366bb47f04d25fbc31d9dc3abec05d73d3f84b241e387dc0c398f
+    source_lines:
+    - 1
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 24 (2)
+    text: '(2) Unless otherwise directed or ordered by a practice direction, the court or a judge:'
+    text_sha256: dcb15812903f6114923306b8c793f68d27d0063a7d5169c7a95302d45741f3fa
+    source_lines:
+    - 2
+  - key: subrule-2.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-2
+    pinpoint: rule 24 (2) (a)
+    text: (a) In addition to the requirements set out in subrule 21(14), the moving party’s motion record
+      shall contain all of the material that was before the court that made the order that the moving
+      party seeks to have reviewed; and
+    text_sha256: 130c690f437d27222b32a88f7e6d986a02d711ef10f0ae94cc7fad2c69f2ebbf
+    source_lines:
+    - 3
+  - key: subrule-2.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-2
+    pinpoint: rule 24 (2) (b)
+    text: (b) The parties shall each serve and file a factum in accordance with subrules 21(21)-(25) and
+      consisting of a concise summary of the relevant facts and a concise argument of the law relating
+      to the issue(s).
+    text_sha256: 29f32720b2a30473b9bf32b4e5c8fa8f524de133418ade97e463be277fa58d82
+    source_lines:
+    - 4
+as_of_date: &id001 2026-09-01
+verified_on: *id001
+verification_status: verified
+official_source: https://www.ontariocourts.ca/coa/criminal-appeal-rules/#24_APPLICATIONS_TO_REVIEW_A_DECISION_RESPECTING_JUDICIAL_INTERIM_RELEASE_UNDER_SECTION_182_OF_THE_EXTRADITION_ACT

@@ -1,0 +1,61 @@
+issue_id: issue.interim-property-custody-preservation-and-sale
+name: Interim property custody, preservation, and sale
+scope: >-
+  Rule 45.01 powers to order interim custody or preservation of property at
+  issue or relevant in a proceeding, authorize entry onto party or nonparty
+  property, and order a just sale where appropriate.
+aliases:
+  - Rule 45.01 interim preservation of property
+  - custody of property in question
+  - authorize entry onto party or nonparty property
+  - perishable deteriorating property interim sale
+stages:
+  - preserving property during a proceeding
+postures:
+  - property is in question or relevant to an issue
+  - entry is needed onto property held by a party or nonparty
+  - property is perishable or likely to deteriorate
+  - another reason supports sale before disposition
+entry_cues:
+  - interim custody or preservation
+  - entry on or into property
+  - party or nonparty possession
+  - perishable likely to deteriorate or otherwise ought to be sold
+  - sale manner and just terms
+governing_tests:
+  - Is the property in question or relevant to an issue in the proceeding?
+  - Is entry onto or into party or nonparty property required for preservation?
+  - Is the property perishable, likely to deteriorate, or otherwise one that ought to be sold?
+  - What sale manner and terms are just?
+factual_forks:
+  - Custody and preservation may concern property held by a party or nonparty.
+  - Sale may rest on perishability, likely deterioration, or another reason.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.remedies-and-discretionary-relief
+  - relation: affects
+    target_kind: issue
+    target_id: issue.property-inspection-order
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-45.01
+completeness_items:
+  - >-
+    Interim custody, preservation, property-in-question, relevance, and party-
+    or nonparty-entry powers in subrule 45.01 (1).
+  - >-
+    Perishable nature, likely deterioration, other reason for sale, sale
+    manner, and just terms in subrule 45.01 (2).
+limits:
+  - >-
+    This room does not determine relevance, necessity, possession, entry
+    authority, perishability, deterioration, sale need, manner, or just terms.
+  - >-
+    It does not enter, take custody, preserve, value, or sell property, prepare
+    or decide a motion, make an order, apply external law, or predict an outcome.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK435

@@ -1,0 +1,73 @@
+issue_id: issue.settlement-offer-timing-withdrawal-and-expiry
+name: Settlement-offer timing, withdrawal, and expiry
+scope: >-
+  Rules 49.03 and 49.04 on when an offer may be made, the seven-day costs
+  threshold, withdrawal before acceptance, specified expiry, and claim disposal.
+aliases:
+  - Rules 49.03 and 49.04 offer timing withdrawal expiry
+  - settlement offer any time seven days before hearing costs
+  - serve written withdrawal before acceptance
+  - offer deemed withdrawn when acceptance time expires
+  - offer cannot be accepted after claim disposed
+stages:
+  - while an offer remains open
+  - approaching the hearing
+postures:
+  - a party is deciding when to make an offer
+  - the offering party wants to withdraw it before acceptance
+  - the offer has its own acceptance period
+  - the court has disposed of the offered claim
+entry_cues:
+  - offer at any time
+  - less than seven days before hearing
+  - written withdrawal served before acceptance
+  - specified time expires without acceptance or withdrawal
+  - court disposal ends acceptance
+governing_tests:
+  - When was the offer made relative to commencement of the hearing?
+  - Was written withdrawal served before acceptance?
+  - Did a specified acceptance period expire without acceptance or withdrawal?
+  - Has the court disposed of the claim covered by the offer?
+factual_forks:
+  - An offer may be made at any time, but late timing removes Rule 49.10 consequences.
+  - A served written withdrawal is effective only before acceptance.
+  - An unaccepted time-limited offer is deemed withdrawn when its period expires.
+  - Court disposal of the claim ends the ability to accept.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.settlement-and-offers
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.settlement-offer-without-prejudice-and-court-disclosure
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.settlement-offer-acceptance-payment-and-costs
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.settlement-offer-cost-consequences-and-comparison
+  - relation: affects
+    target_kind: issue
+    target_id: issue.computation-and-extension-of-time
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-49.03
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-49.04
+completeness_items:
+  - Anytime availability and the seven-day Rule 49.10 threshold.
+  - Withdrawal timing, served writing, and optional prescribed notice format.
+  - Specified-time deemed withdrawal and post-disposal acceptance bar.
+limits:
+  - >-
+    This room does not calculate a period, establish service or acceptance,
+    interpret an expiry term, identify hearing commencement, or determine disposal.
+  - >-
+    It does not make, withdraw, serve, accept, revive, or evaluate an offer and
+    does not link an official notice form.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK462

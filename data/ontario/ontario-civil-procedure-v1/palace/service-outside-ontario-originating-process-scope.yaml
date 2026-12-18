@@ -1,0 +1,60 @@
+issue_id: issue.service-outside-ontario-originating-process-scope
+name: Service outside Ontario originating-process scope
+scope: >-
+  The expanded meaning of originating process for Rules 17.02 to 17.06,
+  including a counterclaim limited to existing main-action parties and a
+  crossclaim, under Rule 17.01.
+aliases:
+  - outside Ontario originating process definition counterclaim crossclaim
+  - counterclaim only parties main action service outside
+  - crossclaim included originating process Rule 17
+  - service out of province process scope
+stages:
+  - classifying process for service outside Ontario
+postures:
+  - a counterclaim targets only existing main-action parties
+  - a crossclaim requires service outside Ontario
+entry_cues:
+  - expanded originating-process definition
+  - party-only counterclaim
+  - crossclaim
+  - Rules 17.02 to 17.06
+governing_tests:
+  - Is the document otherwise an originating process?
+  - Is it a counterclaim against only parties to the main action?
+  - Is it a crossclaim?
+  - Is the definition being applied within Rules 17.02 to 17.06?
+factual_forks:
+  - A party-only counterclaim is included for this Rule 17 sequence.
+  - A crossclaim is also included.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.service
+  - relation: affects
+    target_kind: issue
+    target_id: issue.jurisdiction-and-forum
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.service-outside-ontario-without-leave-claim-categories
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.service-outside-ontario-with-leave-and-supporting-evidence
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-17.01
+completeness_items:
+  - Every affected Rule and both included process categories under Rule 17.01.
+  - Existing-party limitation on the counterclaim category.
+limits:
+  - >-
+    This room does not classify a pleading, identify the main-action parties,
+    determine claim propriety, authorize outside service, or decide jurisdiction.
+  - >-
+    It does not create or serve process, add a party or claim, file a document,
+    make a jurisdictional submission, or update a proceeding.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK151

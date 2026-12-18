@@ -1,0 +1,63 @@
+issue_id: issue.mortgage-sale-action
+name: Mortgage sale action
+scope: >-
+  Parties, joined claims, redemption, default and final orders, sale proceeds,
+  priorities, and deficiency relief in a mortgage sale action under Rule 64.04.
+aliases:
+  - Rule 64.04 sale action
+  - sale of mortgaged property
+  - mortgage sale deficiency order
+stages:
+  - pleading a sale action
+  - redemption and default
+  - final order for sale
+  - distribution and deficiency
+postures:
+  - persons interested in the equity of redemption must be joined
+  - a named defendant seeks to redeem
+  - a subsequent encumbrancer asserts a redemption right
+  - a default or payment failure may support sale
+  - sale proceeds are insufficient
+entry_cues:
+  - subsequent encumbrancers added after judgment
+  - request to redeem in sale action
+  - immediate sale or sale with reference
+  - purchase money and deficiency
+governing_tests:
+  - Which equity-of-redemption parties must be named and which encumbrancers are added later?
+  - Is the person seeking redemption a named defendant entitled to use that route?
+  - Which default-judgment or final-sale condition applies?
+  - Were proceeds paid into court or otherwise directed and applied by priority?
+  - Is any defendant personally liable for an unpaid mortgage deficiency?
+factual_forks:
+  - Subsequent encumbrancers are added on the post-judgment reference and cannot request redemption in a sale action.
+  - Default judgment differs depending on whether a qualifying defendant requested redemption.
+  - A deficiency order depends on inadequate purchase money and personal liability for the mortgage debt.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.mortgage-action-scope-and-default-reference
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.mortgage-reference-parties-and-notice
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-64.04
+completeness_items:
+  - Parties, pleading, and joined claims under subrules 64.04 (1) to (4).
+  - Redemption request, exclusion, notice, time, and payment under subrules 64.04 (5) to (9).
+  - Default and final-sale orders under subrules 64.04 (8), (10), and (11).
+  - Sale direction, purchase-money application, and deficiency under subrules 64.04 (12) to (14).
+limits:
+  - >-
+    This room does not identify all interests, prove claims or personal
+    liability, determine priorities, value property, or calculate a
+    deficiency.
+  - >-
+    It does not prepare requests or pleadings, calculate deadlines, enter an
+    order, conduct a sale, or direct payment out of court.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK637

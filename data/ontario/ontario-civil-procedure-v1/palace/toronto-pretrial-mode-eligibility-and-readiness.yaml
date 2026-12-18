@@ -1,0 +1,74 @@
+issue_id: issue.toronto-pretrial-mode-eligibility-and-readiness
+name: Toronto pre-trial mode, eligibility, and readiness
+scope: >-
+  Toronto's remote presumption, fixed-trial-date gate, settlement readiness,
+  and thirty-day expert-readiness certificate route for a civil pre-trial.
+stages:
+  - determining whether a Toronto civil action is ready for its pre-trial
+postures:
+  - a trial date has or has not been fixed
+  - an expert report, critical production, or other necessary evidence is outstanding
+  - the pre-trial is at least thirty days away
+factual_forks:
+  - Pre-trials are presumptively remote, subject to Rule 1.08 and judicial discretion.
+  - The court hears pre-trials for cases with fixed trial dates.
+  - Parties and counsel attend intending and authorized to settle.
+  - Each party submits an expert-readiness certificate through the portal at least thirty days before.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.toronto-pretrial-materials-and-case-center-routing
+  - relation: affects
+    target_kind: issue
+    target_id: issue.toronto-pretrial-date-change
+  - relation: affects
+    target_kind: issue
+    target_id: issue.action-pretrial-conference-scheduling
+  - relation: affects
+    target_kind: issue
+    target_id: issue.pretrial-readiness-certificate-and-brief
+  - relation: affects
+    target_kind: issue
+    target_id: issue.pretrial-attendance-authority-and-agenda
+  - relation: affects
+    target_kind: issue
+    target_id: issue.method-of-attendance-and-objections
+  - relation: affects
+    target_kind: issue
+    target_id: issue.provincial-conference-and-scheduling-hearing-modes
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-civil-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-civil-52-to-54-pretrial-mode-and-readiness
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-1.08
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-50.03.1
+completeness_items:
+  - Remote presumption, Rule 1.08 qualification, discretion, and location notice.
+  - Fixed trial date and full settlement intention and authority.
+  - Expert-report, production, and evidence readiness impediments.
+  - Thirty-day certificate timing, expert status, and portal route.
+limits:
+  - >-
+    This room does not decide a hearing mode, settlement authority, readiness,
+    evidentiary sufficiency, or whether a trial date is fixed.
+  - >-
+    It does not calculate the thirty-day date, prepare or submit a certificate,
+    schedule or conduct a pre-trial, or link an official form.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-toronto-region/#D4_Pre-Trial_Conferences_before_Judges_and_Associate_Judges

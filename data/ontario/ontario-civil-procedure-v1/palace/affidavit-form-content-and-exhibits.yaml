@@ -1,0 +1,59 @@
+issue_id: issue.affidavit-form-content-and-exhibits
+name: Affidavit form, content, and exhibits
+scope: >-
+  Affidavit form, voice, deponent identity, paragraphs, execution, permissible
+  evidence, and attached or produced exhibits under Rule 4.06 (1) to (3).
+aliases:
+  - affidavit first person numbered paragraphs personal knowledge
+  - affidavit deponent full name relationship to party
+  - attached exhibit filed produced exhibit registrar
+  - documentary exhibit copy served unless impractical
+stages:
+  - preparing an affidavit and its exhibits
+postures:
+  - a deponent prepares evidence for use in a proceeding
+  - an exhibit is attached or produced and shown
+  - a documentary exhibit must accompany service
+entry_cues:
+  - prescribed affidavit form and first-person evidence
+  - deponent identity and connection to a party
+  - personal knowledge or evidence available from the witness
+  - exhibit marking attachment filing registrar custody and service copy
+governing_tests:
+  - Does the affidavit use the prescribed form, voice, identity, paragraphs, and execution?
+  - Is each statement within the deponent's permissible evidence?
+  - Was each exhibit marked by the person taking the affidavit?
+  - Is the exhibit attached, produced for registrar custody, or copied for service?
+  - Does impracticality excuse service of a documentary exhibit copy?
+factual_forks:
+  - The Rules may provide an exception to the ordinary affidavit-evidence limit.
+  - Attached exhibits and produced-and-shown exhibits follow different filing and custody routes.
+  - A documentary exhibit copy ordinarily accompanies service of the affidavit.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.forms-and-filing
+  - relation: affects
+    target_kind: issue
+    target_id: issue.proof-burdens-and-evidentiary-support
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.affidavit-jurats-representatives-and-alterations
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-4.06
+completeness_items:
+  - Every affidavit preparation requirement under subrule 4.06 (1).
+  - Evidence-content limit and Rules exception under subrule 4.06 (2).
+  - Every attached, produced, documentary, custody, return, and service rule under subrule 4.06 (3).
+limits:
+  - >-
+    This room does not complete the prescribed form, draft evidence, decide
+    admissibility or personal knowledge, authenticate an exhibit, or assess impracticality.
+  - >-
+    It does not swear, affirm, mark, attach, file, leave, return, or serve evidence.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK45

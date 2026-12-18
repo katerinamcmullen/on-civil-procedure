@@ -1,0 +1,59 @@
+issue_id: issue.estate-mediation-noncompliance-remedies
+name: Estate mediation non-compliance remedies
+scope: >-
+  Route-specific further-directions movers, 15- and 30-day sequence,
+  appearances, and available orders after a non-compliance certificate under
+  Rules 75.1.10 and 75.2.07.
+aliases:
+  - estate mediation certificate non-compliance remedy
+  - further directions after cancelled mediation
+  - strike document or costs mediation noncompliance
+  - applicant motion after court-ordered mediation cancellation
+stages:
+  - after a mediation session is cancelled for non-compliance
+postures:
+  - the mandatory-route carriage party must seek further directions
+  - the court-ordered-route applicant must seek further directions
+  - another designated party may act after the initial mover defaults
+entry_cues:
+  - 15-day carriage-party motion
+  - 30-day designated-party fallback
+  - Ottawa associate judge
+  - timetable strike document costs or just order
+governing_tests:
+  - Was a non-compliance certificate filed after a cancelled session?
+  - Did the carriage party or applicant for the applicable route bring further directions within 15 days after the cancelled-session date?
+  - If not, did another designated party act within 30 days after that date?
+  - Does the mandatory route require a judge or Ottawa associate judge, or does the court-ordered route use the court?
+  - Which appearance, timetable, striking, costs, or other just order is considered?
+factual_forks:
+  - The carriage party has the first 15-day obligation under Rule 75.1; the applicant has it under Rule 75.2.
+  - Another designated party has a 30-day fallback if the initial mover defaults.
+  - The decision-maker may require appearances and use the listed procedural or costs remedies.
+edges:
+  - relation: affects
+    target_kind: issue
+    target_id: issue.contentious-estate-directions
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-75.1.10
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-75.2.07
+completeness_items:
+  - Initial 15-day motion under subrules 75.1.10 (1) and 75.2.07 (1).
+  - Other-party 30-day fallback under subrules 75.1.10 (1.1) and 75.2.07 (2).
+  - Appearances and available orders under subrules 75.1.10 (2) and 75.2.07 (3).
+limits:
+  - >-
+    This room does not determine compliance, calculate a date from incomplete
+    facts, select the decision-maker outside the stated rule, or predict an
+    order.
+  - >-
+    It does not bring a motion, require attendance, strike a document, or award
+    costs.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK717

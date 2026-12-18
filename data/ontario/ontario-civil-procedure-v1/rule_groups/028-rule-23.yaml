@@ -1,0 +1,246 @@
+rule_group_id: rule-group.rules-23
+authority_id: authority.rules-of-civil-procedure
+number: '23'
+title: DISCONTINUANCE AND WITHDRAWAL
+order: 28
+status: in_force
+official_locator: https://www.ontario.ca/laws/regulation/900194#BK191
+provisions:
+- number: '23.01'
+  title: Discontinuance by Plaintiff
+  order: 164
+  status: in_force
+  text: |-
+    23.01 (1) A plaintiff may discontinue all or part of an action against any defendant,
+    (a) before the close of pleadings, by serving on all parties who have been served with the statement of claim a notice of discontinuance (Form 23A) and filing the notice with proof of service;
+    (b) after the close of pleadings, with leave of the court; or
+    (c) at any time, by filing the consent of all parties. R.R.O. 1990, Reg. 194, r. 23.01 (1); O. Reg. 427/01, s. 10.
+    (2) If a party to an action is under disability, the action may be discontinued by or against the party only with leave of a judge obtained on motion under rule 7.07.1. O. Reg. 19/03, s. 6.
+  text_sha256: fa317a252493009f068f81a171c1e438e6bee9076ff258b8a84d2a40f98d3835
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK192
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 23.01 (1)
+    text: 23.01 (1) A plaintiff may discontinue all or part of an action against any defendant,
+    text_sha256: f0c4ca4d3ba6bfff192019f4789a30d05c9e469196586f7dec966d6b68657d97
+    source_lines:
+    - 1
+  - key: subrule-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1
+    pinpoint: rule 23.01 (1) (a)
+    text: (a) before the close of pleadings, by serving on all parties who have been served with the statement
+      of claim a notice of discontinuance (Form 23A) and filing the notice with proof of service;
+    text_sha256: d5f4efd7c8e4da41007d8e6dd7fd44b380b7af06dbbcb94a64d63a4257e83879
+    source_lines:
+    - 2
+  - key: subrule-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1
+    pinpoint: rule 23.01 (1) (b)
+    text: (b) after the close of pleadings, with leave of the court; or
+    text_sha256: a21ca3842039355ef5190e83703e09e679fdc524b4c54fd1a6130ccd4182ffb9
+    source_lines:
+    - 3
+  - key: subrule-1.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-1
+    pinpoint: rule 23.01 (1) (c)
+    text: (c) at any time, by filing the consent of all parties. R.R.O. 1990, Reg. 194, r. 23.01 (1);
+      O. Reg. 427/01, s. 10.
+    text_sha256: 53005d3c3a5f0521e7032e126667de0a14ea3094857337b8df8e9bf5d20c11aa
+    source_lines:
+    - 4
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 23.01 (2)
+    text: (2) If a party to an action is under disability, the action may be discontinued by or against
+      the party only with leave of a judge obtained on motion under rule 7.07.1. O. Reg. 19/03, s. 6.
+    text_sha256: b8cf5c7b1f7c7fc796643949f9e122c2dda16281d414a7928bca975cca2ae0bd
+    source_lines:
+    - 5
+- number: '23.02'
+  title: Effect of Discontinuance on Counterclaim
+  order: 165
+  status: in_force
+  text: 23.02 Where an action is discontinued against a defendant who has counterclaimed, the defendant
+    may deliver within thirty days after the discontinuance a notice of election to proceed with the counterclaim
+    (Form 23B), and if the defendant fails to do so, the counterclaim shall be deemed to be discontinued
+    without costs. R.R.O. 1990, Reg. 194, r. 23.02.
+  text_sha256: e40673d3106701af8418a61b8cf38a51ff25c93f5f936658bf469ce9ef6285fb
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK193
+- number: '23.03'
+  title: Effect of Discontinuance on Crossclaim or Third Party Claim
+  order: 166
+  status: in_force
+  text: |-
+    23.03 (1) Where an action is discontinued against a defendant who has crossclaimed or made a third party claim, the crossclaim or third party claim shall be deemed to be dismissed thirty days after the discontinuance unless the court orders otherwise during the thirty-day period. R.R.O. 1990, Reg. 194, r. 23.03; O. Reg. 394/09, s. 7 (1).
+    (1.1) Where an action against a defendant against whom a crossclaim has been made is discontinued, the crossclaim shall be deemed to be dismissed thirty days after the discontinuance, unless the court orders otherwise during the thirty-day period. O. Reg. 394/09, s. 7 (2).
+    Effect of deemed dismissal on subsequent action
+    (2) A deemed dismissal under this rule is not a defence to a subsequent action unless the court orders otherwise during the thirty-day period. O. Reg. 770/92, s. 6; O. Reg. 394/09, s. 7 (3).
+  text_sha256: b644ce3c1fef0cf88a6f90810cf734271ad3f25aa2548bd3c72fec26dc7b2083
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK194
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 23.03 (1)
+    text: 23.03 (1) Where an action is discontinued against a defendant who has crossclaimed or made a
+      third party claim, the crossclaim or third party claim shall be deemed to be dismissed thirty days
+      after the discontinuance unless the court orders otherwise during the thirty-day period. R.R.O.
+      1990, Reg. 194, r. 23.03; O. Reg. 394/09, s. 7 (1).
+    text_sha256: 96394fcdb0bdf77f42805d3ee5a381261501ad2efd066b89bbaaa31944922a9b
+    source_lines:
+    - 1
+  - key: subrule-1-1
+    kind: subrule
+    label: (1.1)
+    pinpoint: rule 23.03 (1.1)
+    text: (1.1) Where an action against a defendant against whom a crossclaim has been made is discontinued,
+      the crossclaim shall be deemed to be dismissed thirty days after the discontinuance, unless the
+      court orders otherwise during the thirty-day period. O. Reg. 394/09, s. 7 (2).
+    text_sha256: ac69207e3d91eab7190e01bfa48aa8bedc733671ec9f0e87b042f9823ec77a60
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 23.03 (2)
+    heading: Effect of deemed dismissal on subsequent action
+    heading_source_line: 3
+    text: (2) A deemed dismissal under this rule is not a defence to a subsequent action unless the court
+      orders otherwise during the thirty-day period. O. Reg. 770/92, s. 6; O. Reg. 394/09, s. 7 (3).
+    text_sha256: 32940732266e0f9b5d7f5db6be72e060fecd30e0e1bbbda58ce5cd2a395e62c0
+    source_lines:
+    - 4
+- number: '23.04'
+  title: Effect of Discontinuance on Subsequent Action
+  order: 167
+  status: in_force
+  text: |-
+    23.04 (1) The discontinuance of all or part of an action is not a defence to a subsequent action, unless the order giving leave to discontinue or a consent filed by the parties provides otherwise. R.R.O. 1990, Reg. 194, r. 23.04 (1).
+    (2) Where a plaintiff has discontinued and is liable for costs of an action, and another action involving the same subject matter is subsequently brought between the same parties or their representatives or successors in interest before payment of the costs of the discontinued action, the court may order a stay of the subsequent action until the costs of the discontinued action have been paid. R.R.O. 1990, Reg. 194, r. 23.04 (2).
+  text_sha256: 3a955f567d9484cd0fb51ac49f992cb389c02135fea5566043fb3056ae0a0034
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK195
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 23.04 (1)
+    text: 23.04 (1) The discontinuance of all or part of an action is not a defence to a subsequent action,
+      unless the order giving leave to discontinue or a consent filed by the parties provides otherwise.
+      R.R.O. 1990, Reg. 194, r. 23.04 (1).
+    text_sha256: 73e615a99af74b00a6a72808d824a9bb2f349449f75f102b23a58724b9b57747
+    source_lines:
+    - 1
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 23.04 (2)
+    text: (2) Where a plaintiff has discontinued and is liable for costs of an action, and another action
+      involving the same subject matter is subsequently brought between the same parties or their representatives
+      or successors in interest before payment of the costs of the discontinued action, the court may
+      order a stay of the subsequent action until the costs of the discontinued action have been paid.
+      R.R.O. 1990, Reg. 194, r. 23.04 (2).
+    text_sha256: d377b08fcffe26ee2cb1ff55db794e5eae11564f2027af5d15891627087c551f
+    source_lines:
+    - 2
+- number: '23.05'
+  title: Costs of Discontinuance, Deemed Dismissal
+  order: 168
+  status: in_force
+  text: |-
+    23.05 (1) If all or part of an action is discontinued, any party to the action may, within thirty days after the action is discontinued, make a motion respecting the costs of the action. O. Reg. 394/09, s. 8.
+    (2) If a crossclaim or third party claim is deemed to be dismissed, any party to the crossclaim or third party claim may, within thirty days after the deemed dismissal, make a motion respecting the costs of the crossclaim or third party claim. O. Reg. 394/09, s. 8.
+  text_sha256: 74558fe80b6e1312085f56ff2a2f380042d5a7d76aa11e83366a95db8a02af2f
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK196
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 23.05 (1)
+    text: 23.05 (1) If all or part of an action is discontinued, any party to the action may, within thirty
+      days after the action is discontinued, make a motion respecting the costs of the action. O. Reg.
+      394/09, s. 8.
+    text_sha256: 47dcbacb65074bcd4b40282a39a8aa536b3e1845bb88d1016b1386cbaad11296
+    source_lines:
+    - 1
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 23.05 (2)
+    text: (2) If a crossclaim or third party claim is deemed to be dismissed, any party to the crossclaim
+      or third party claim may, within thirty days after the deemed dismissal, make a motion respecting
+      the costs of the crossclaim or third party claim. O. Reg. 394/09, s. 8.
+    text_sha256: e39d04f100e0b047723941577f42d9519512008882b91dbf09875b083550ba1c
+    source_lines:
+    - 2
+- number: '23.06'
+  title: Withdrawal by Defendant
+  order: 169
+  status: in_force
+  text: |-
+    23.06 (1) A defendant may withdraw all or part of the statement of defence with respect to any plaintiff at any time by delivering to all parties a notice of withdrawal of defence (Form 23C), but,
+    (a) where the defendant has crossclaimed or made a third party claim, leave to withdraw must be obtained from the court; and
+    (b) where the defendant seeks to withdraw an admission in the statement of defence, rule 51.05 (withdrawal of admission) applies. R.R.O. 1990, Reg. 194, r. 23.06 (1).
+    (2) Where a defendant withdraws the whole of the statement of defence, the defendant shall be deemed to be noted in default. R.R.O. 1990, Reg. 194, r. 23.06 (2).
+  text_sha256: 7eb87cb62ea515126f47dbbd66f2b5af6b255f274a6e005de3f9f5b122617253
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK197
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 23.06 (1)
+    text: 23.06 (1) A defendant may withdraw all or part of the statement of defence with respect to any
+      plaintiff at any time by delivering to all parties a notice of withdrawal of defence (Form 23C),
+      but,
+    text_sha256: ac5ba72184cdee93abfe95e1d25611fcd243fc3409cca5ef10a5bcfd4cda3eeb
+    source_lines:
+    - 1
+  - key: subrule-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1
+    pinpoint: rule 23.06 (1) (a)
+    text: (a) where the defendant has crossclaimed or made a third party claim, leave to withdraw must
+      be obtained from the court; and
+    text_sha256: e3b0cdd59a6acd6bf039cb26e8984a2c13b92e44a2967b9e7225f785734f2a43
+    source_lines:
+    - 2
+  - key: subrule-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1
+    pinpoint: rule 23.06 (1) (b)
+    text: (b) where the defendant seeks to withdraw an admission in the statement of defence, rule 51.05
+      (withdrawal of admission) applies. R.R.O. 1990, Reg. 194, r. 23.06 (1).
+    text_sha256: cee5cc6e5bba45d6b27a0cc116099a57fe1bac6decaad97b25db3e9c69d86175
+    source_lines:
+    - 3
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 23.06 (2)
+    text: (2) Where a defendant withdraws the whole of the statement of defence, the defendant shall be
+      deemed to be noted in default. R.R.O. 1990, Reg. 194, r. 23.06 (2).
+    text_sha256: 8e6ada50eb3298b57eb62b9227389c070daabd794a8df42c3ccd886eb1a7cc98
+    source_lines:
+    - 4
+- number: '23.07'
+  title: Application to Counterclaims, Crossclaims and Third Party Claims
+  order: 170
+  status: in_force
+  text: 23.07 Rules 23.01 to 23.06 apply, with necessary modifications, to counterclaims, crossclaims
+    and third party claims. R.R.O. 1990, Reg. 194, r. 23.07.
+  text_sha256: 8e87638c16d28786e6ee6904c5a2e1e13675e1fcfeb32b8d5d707320de03712e
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK198
+as_of_date: 2026-09-01
+verified_on: 2026-09-03
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK191

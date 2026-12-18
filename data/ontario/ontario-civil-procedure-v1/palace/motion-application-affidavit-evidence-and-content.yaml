@@ -1,0 +1,64 @@
+issue_id: issue.motion-application-affidavit-evidence-and-content
+name: Motion and application affidavit evidence and content
+scope: >-
+  The Rule 39.01 affidavit-evidence route for motions and applications,
+  including the distinct information-and-belief limits and the required
+  content for expert opinion evidence.
+aliases:
+  - Rule 39.01 evidence by affidavit
+  - motion affidavit information and belief
+  - application affidavit noncontentious facts
+  - expert opinion on motion or application
+stages:
+  - preparing motion or application evidence
+postures:
+  - affidavit evidence is proposed for a motion or application
+  - information-and-belief evidence is proposed
+  - an expert opinion will be used on a motion or application
+entry_cues:
+  - evidence by affidavit unless another rule provides otherwise
+  - source of information and fact of belief
+  - contentious or noncontentious application facts
+  - expert information listed by Rule 53.03
+governing_tests:
+  - Does another statute or Rule displace the affidavit-evidence route?
+  - Is the affidavit for a motion or an application?
+  - Are the source of information and fact of belief specified?
+  - For an application, are the information-and-belief facts noncontentious?
+  - Does expert opinion evidence include the required Rule 53.03 information?
+factual_forks:
+  - Motion affidavits and application affidavits have different belief-evidence limits.
+  - Expert opinion evidence adds the incorporated Rule 53.03 content requirements.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.proof-burdens-and-evidentiary-support
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.motion-application-affidavit-service-and-filing
+  - relation: affects
+    target_kind: issue
+    target_id: issue.without-notice-full-disclosure-and-order-relief
+  - relation: affects
+    target_kind: issue
+    target_id: issue.expert-reports-and-testimony
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-39.01
+completeness_items:
+  - The default affidavit-evidence route and other-law qualification in subrule 39.01 (1).
+  - Motion information-and-belief evidence requirements in subrule 39.01 (4).
+  - Application information-and-belief evidence requirements in subrule 39.01 (5).
+  - Expert opinion information requirements in subrule 39.01 (7).
+limits:
+  - >-
+    This room does not decide admissibility, whether facts are contentious,
+    whether a source or belief is sufficient, or whether evidence is expert opinion.
+  - >-
+    It does not prepare evidence, resolve factual disputes, qualify an expert,
+    apply external evidence law, or predict a ruling.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK400

@@ -1,0 +1,59 @@
+issue_id: issue.mandatory-action-mediation-noncompliance-referral-and-remedies
+name: Mandatory action-mediation non-compliance referral and remedies
+scope: >-
+  Coordinator referral, optional Rule 50.13 case conference, and the full
+  remedy set after a Rule 24.1 non-compliance certificate under Rule 24.1.13.
+aliases:
+  - Rule 24.1 non-compliance certificate referral
+  - judge associate judge case conference Rule 50.13
+  - timetable strike document dismiss action defence costs just order
+stages:
+  - responding judicially to mediation non-compliance
+postures:
+  - the mediation coordinator has a filed non-compliance certificate
+  - the non-complying party is a plaintiff or defendant
+entry_cues:
+  - referral to judge or associate judge
+  - optional case conference
+  - procedural merits and costs remedies
+governing_tests:
+  - Was a Rule 24.1 non-compliance certificate filed?
+  - Did the coordinator refer the matter to a judge or associate judge?
+  - Should a Rule 50.13 case conference be convened?
+  - Which timetable, document-striking, costs, or other just order is considered?
+  - Is the non-complying party a plaintiff or defendant for the dispositive branch?
+factual_forks:
+  - Filing triggers coordinator referral to a judge or associate judge.
+  - The judicial officer may convene a Rule 50.13 case conference.
+  - Plaintiff non-compliance permits dismissal; defendant non-compliance permits defence striking.
+  - Timetable, document, costs, and other just orders remain available.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.mandatory-action-mediation-statements-and-preparation
+  - relation: affects
+    target_kind: issue
+    target_id: issue.case-management-conferences
+  - relation: affects
+    target_kind: issue
+    target_id: issue.default-admissions-step-bar-and-consent
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-24.1.13
+completeness_items:
+  - Certificate filing, coordinator, referral, both judicial officers, and case conference.
+  - >-
+    Timetable, any filed document, party status, action dismissal, defence
+    striking, costs, other just order, and discretion.
+limits:
+  - >-
+    This room does not establish non-compliance, select a decision-maker or
+    remedy, predict discretion, determine costs, or assess justness.
+  - >-
+    It does not refer a matter, convene a conference, set a timetable, strike a
+    document or defence, dismiss an action, award costs, or make an order.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK221

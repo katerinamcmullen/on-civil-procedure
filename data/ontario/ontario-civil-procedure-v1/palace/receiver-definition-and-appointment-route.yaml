@@ -1,0 +1,54 @@
+issue_id: issue.receiver-definition-and-appointment-route
+name: Receiver definition and appointment route
+scope: >-
+  Rules 41.01 and 41.02 defining receiver for Rule 41 and providing the
+  procedural appointment route by motion to a judge in a pending or intended proceeding.
+aliases:
+  - Rule 41 receiver or receiver and manager
+  - Rule 41.02 appointment of receiver
+  - receiver motion to judge
+  - receiver in pending or intended proceeding
+stages:
+  - seeking appointment of a receiver
+postures:
+  - a receiver or receiver and manager is contemplated
+  - the proceeding is pending or intended
+entry_cues:
+  - receiver includes receiver and manager
+  - appointment on motion to a judge
+  - pending or intended proceeding
+governing_tests:
+  - Does the Rule 41 reference to receiver include a receiver and manager?
+  - Is appointment sought in a pending or intended proceeding?
+  - Is the procedural request made by motion to a judge?
+factual_forks:
+  - The Rule 41 defined term reaches both a receiver and a receiver and manager.
+  - Appointment uses the same route for pending and intended proceedings.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.remedies-and-discretionary-relief
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.receiver-appointment-order-and-reference
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-41.01
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-41.02
+completeness_items:
+  - The receiver and receiver-and-manager definition in Rule 41.01.
+  - The appointment, motion, judge, pending-proceeding, and intended-proceeding route in Rule 41.02.
+limits:
+  - >-
+    This room does not determine jurisdiction, entitlement, necessity,
+    suitability, the substantive appointment test, or whether a receiver should be appointed.
+  - >-
+    It does not select or appoint a receiver, prepare or decide a motion,
+    define managerial powers, apply external law, or predict an outcome.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK410

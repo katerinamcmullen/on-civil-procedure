@@ -1,0 +1,701 @@
+version: civil-composed-source-led-v4
+reviewed_on: 2026-09-03
+questions:
+- scenario_id: civil-core-01
+  lane: core_litigation
+  query_form: workflow
+  partition: development
+  question: >-
+    A limitation period is about to expire and there is not enough time to prepare a statement of claim. Can the plaintiff start with a notice of action, when must the statement of claim be filed, can the notice be served by itself, and which forms are used?
+  sources:
+  - rules::rule 14.03 (2)
+  - rules::rule 14.03 (3)
+  - rules::rule 14.03 (4)
+  - civil_form::Form 14C
+  - civil_form::Form 14D
+- scenario_id: civil-core-02
+  lane: core_litigation
+  query_form: multi_part
+  partition: development
+  question: >-
+    Counsel is preparing a Toronto motion in the Superior Court. What must each party put in Case Center, which filed documents does the registrar upload in Toronto, and what upload deadline applies when a confirmation of motion is required?
+  sources:
+  - rules::rule 4.05.3 (3)
+  - rules::rule 4.05.3 (3.0.1)
+  - rules::rule 4.05.3 (4), paragraph 1
+  - civil_form::Form 37B
+- scenario_id: civil-core-03
+  lane: core_litigation
+  query_form: workflow
+  partition: development
+  question: >-
+    A party wants the opponent to admit facts and authenticate documents before trial. How is the request made, what must the recipient do within 20 days, what follows from no adequate response, and which forms apply?
+  sources:
+  - rules::rule 51.02 (1)
+  - rules::rule 51.03 (1)
+  - rules::rule 51.03 (2)
+  - civil_form::Form 51A
+  - civil_form::Form 51B
+- scenario_id: civil-core-04
+  lane: core_litigation
+  query_form: multi_part
+  partition: development
+  question: >-
+    A plaintiff wants to make a formal offer to settle shortly before trial. How may the offer be made, why does the seven-day point matter, what cost consequence can follow if the plaintiff does better at trial, and which offer form is used?
+  sources:
+  - rules::rule 49.02 (1)
+  - rules::rule 49.03
+  - rules::rule 49.10 (1)
+  - civil_form::Form 49A
+- scenario_id: civil-core-05
+  lane: core_litigation
+  query_form: comparison
+  partition: development
+  question: >-
+    The parties intend to call an expert and a responding expert at trial. Compare their report deadlines before the pre-trial conference, identify the required report contents, and identify the current acknowledgment of expert's duty.
+  sources:
+  - rules::rule 53.03 (1)
+  - rules::rule 53.03 (2)
+  - rules::rule 53.03 (2.1)
+  - "civil_form::Form 53 — Acknowledgment of Expert's Duty — version 2026-06-01"
+- scenario_id: civil-core-06
+  lane: core_litigation
+  query_form: multi_part
+  partition: holdout
+  question: >-
+    A plaintiff proposes an Ontario Superior Court action seeking $185,000 and return of personal property worth $10,000. Is simplified procedure mandatory, how must the originating document identify the procedure, and which notice form addresses whether the action continues under Rule 76?
+  sources:
+  - rules::rule 76.02 (1)
+  - rules::rule 76.02 (4)
+  - civil_form::Form 76A
+- scenario_id: civil-core-07
+  lane: core_litigation
+  query_form: comparison
+  partition: holdout
+  question: >-
+    An Ontario originating process must be served first in a Hague Service Convention state and then in a country that is not a contracting state. How do the permitted methods differ, how may service be proved, and which forms supply the request for service and summary of the document to be served?
+  sources:
+  - rules::rule 17.05 (2)
+  - rules::rule 17.05 (3)
+  - rules::rule 17.05 (4)
+  - civil_form::Form 17A
+  - civil_form::Form 17B
+- scenario_id: civil-core-08
+  lane: core_litigation
+  query_form: comparison
+  partition: holdout
+  question: >-
+    Counsel is deciding between seeking leave to appeal to the Court of Appeal and commencing an appeal there as of right. What are the different notice forms and service deadlines, and what jurisdiction information must a notice of appeal state?
+  sources:
+  - rules::rule 61.03.1 (2)
+  - rules::rule 61.03.1 (3)
+  - rules::rule 61.04 (1)
+  - civil_form::Form 61A.1
+  - civil_form::Form 61A.2
+
+- scenario_id: civil-access-01
+  lane: court_access_and_records
+  query_form: workflow
+  partition: development
+  question: >-
+    An individual says they meet Ontario's financial test for a fee waiver and wants to apply administratively rather than to a judge. Who receives the request, what test governs eligibility, what certificate follows approval, and which request form is used?
+  sources:
+  - aja::section 4.3 (1)
+  - aja::section 4.3 (4)
+  - fee_reg::section 2
+  - fee_form::Form 3
+- scenario_id: civil-access-02
+  lane: court_access_and_records
+  query_form: comparison
+  partition: development
+  question: >-
+    A litigant does not qualify for an administrative fee waiver but says paying court fees would cause serious hardship. What judicial route is available, how does it differ from the prescribed financial test, and which court-request form applies?
+  sources:
+  - aja::section 4.4 (1)
+  - fee_reg::section 2
+  - fee_form::Form 4
+- scenario_id: civil-access-03
+  lane: court_access_and_records
+  query_form: multi_part
+  partition: development
+  question: >-
+    A person with a fee-waiver certificate orders a transcript and later asks the sheriff to enforce a writ. Which transcript fees and sheriff travel costs remain payable despite the waiver, and how are those amounts prescribed?
+  sources:
+  - fee_reg::section 3
+  - transcript_fees::section 2 (1), paragraph 1
+  - sheriff_fees::section 2
+- scenario_id: civil-access-04
+  lane: court_access_and_records
+  query_form: workflow
+  partition: development
+  question: >-
+    A litigation guardian seeks a fee waiver for a person under disability. Who must complete the request, and which forms distinguish a request to the registrar, clerk or sheriff from a request to the court?
+  sources:
+  - fee_reg::section 7 (2)
+  - fee_form::Form 6
+  - fee_form::Form 7
+- scenario_id: civil-access-05
+  lane: court_access_and_records
+  query_form: workflow
+  partition: development
+  question: >-
+    A party wants an Ontario proceeding conducted bilingually. How may the requisition be made, which future hearings may it specify, when must it be delivered, and which bilingual-proceeding requisition form is available?
+  sources:
+  - bilingual_reg::section 5 (1)
+  - bilingual_reg::section 5 (2)
+  - bilingual_reg::section 5 (3)
+  - bilingual_form::Form RR3008
+- scenario_id: civil-access-06
+  lane: court_access_and_records
+  query_form: comparison
+  partition: holdout
+  question: >-
+    An authorized court transcriptionist can provide either a paper transcript or an electronic transcript. Which certificate accompanies each, how may the certificate be proved, and when is a separate certificate of recording unnecessary?
+  sources:
+  - recording_reg::section 4 (1)
+  - recording_reg::section 4 (3)
+  - recording_reg::section 4 (4)
+  - evidence_form::Form 2
+  - evidence_form::Form 3
+- scenario_id: civil-access-07
+  lane: court_access_and_records
+  query_form: multi_part
+  partition: holdout
+  question: >-
+    A prospective juror asks whether they are eligible and requests disability-related accommodation when returning the mandatory eligibility form. What are the basic eligibility and disability rules, what is the response deadline for the accommodation request, and which digital form is used?
+  sources:
+  - juries::section 2
+  - juries::section 4
+  - juries::section 6 (7)
+  - jury_form::Form 1A
+- scenario_id: civil-access-08
+  lane: court_access_and_records
+  query_form: workflow
+  partition: holdout
+  question: >-
+    A sheriff is summoning a person for jury service. How much advance notice is ordinarily required, when may the summons be sent electronically, and which official summons form applies?
+  sources:
+  - juries::section 17 (1)
+  - juries::section 17 (2)
+  - jury_form::Form 4
+
+- scenario_id: civil-claims-01
+  lane: small_claims_and_construction
+  query_form: workflow
+  partition: development
+  question: >-
+    A person wants to sue for $48,000 in Ontario Small Claims Court. Is the amount within the court's monetary jurisdiction, how is the action commenced, and which plaintiff's claim form is used?
+  sources:
+  - small_claims_limit::section 1 (1)
+  - small_claims_rules::rule 7.01 (1)
+  - small_claims_form::Form 7A
+- scenario_id: civil-claims-02
+  lane: small_claims_and_construction
+  query_form: workflow
+  partition: development
+  question: >-
+    A defendant was served with a Small Claims Court plaintiff's claim. When and where must the defence be delivered, and which defence form and proof-of-service form are used?
+  sources:
+  - small_claims_rules::rule 9.01
+  - small_claims_form::Form 9A
+  - small_claims_form::Form 8A
+- scenario_id: civil-claims-03
+  lane: small_claims_and_construction
+  query_form: workflow
+  partition: development
+  question: >-
+    After defending a Small Claims Court action, the defendant wants to claim against the plaintiff and another person arising from the same transaction. When may a defendant's claim be issued, when is leave required, and which form starts it?
+  sources:
+  - small_claims_rules::rule 10.01 (1)
+  - small_claims_rules::rule 10.01 (2)
+  - small_claims_form::Form 10A
+- scenario_id: civil-claims-04
+  lane: small_claims_and_construction
+  query_form: multi_part
+  partition: development
+  question: >-
+    A Small Claims Court judgment creditor wants to garnish a debt, but more than six years have passed since the order. What starts garnishment, what extra permission is required because of the delay, and which notice form is used?
+  sources:
+  - small_claims_rules::rule 20.08 (2.1)
+  - small_claims_rules::rule 20.08 (3)
+  - small_claims_rules::rule 20.08 (4)
+  - small_claims_form::Form 20E
+- scenario_id: civil-claims-05
+  lane: small_claims_and_construction
+  query_form: workflow
+  partition: development
+  question: >-
+    An owner receives a proper invoice on a construction project but intends not to pay all of it. What notice must the owner give, by when, and which prescribed owner notice of non-payment is used?
+  sources:
+  - construction::section 6.4 (2)
+  - construction_form::Form 1.1
+- scenario_id: civil-claims-06
+  lane: small_claims_and_construction
+  query_form: comparison
+  partition: holdout
+  question: >-
+    A contractor has not been fully paid by the owner. Compare the notice required when the owner has issued its own notice of non-payment with the notice required when the contractor independently disputes a subcontractor's entitlement, including the adjudication undertaking and timing. Which two forms apply?
+  sources:
+  - construction::section 6.5 (5)
+  - construction::section 6.5 (6)
+  - construction::section 6.5 (7)
+  - construction_form::Form 1.2
+  - construction_form::Form 1.3
+- scenario_id: civil-claims-07
+  lane: small_claims_and_construction
+  query_form: workflow
+  partition: holdout
+  question: >-
+    A contractor's lien is approaching expiry. When does the preservation period run, how is the lien preserved, what must happen before it can be perfected, and which claim-for-lien and certificate-of-action forms are involved?
+  sources:
+  - construction::section 31 (2)
+  - construction::section 34 (1)
+  - construction::section 36 (1)
+  - construction_form::Form 12
+  - construction_form::Form 14
+- scenario_id: civil-claims-08
+  lane: small_claims_and_construction
+  query_form: workflow
+  partition: holdout
+  question: >-
+    A construction payment dispute is being referred to adjudication. What must the notice of adjudication contain, when must the referring party provide its documents after the adjudicator is appointed, and when must the adjudicator determine the matter?
+  sources:
+  - construction::section 13.7 (1)
+  - construction::section 13.11
+  - construction::section 13.13 (1)
+
+- scenario_id: civil-estates-01
+  lane: estates_trusts_and_property
+  query_form: workflow
+  partition: development
+  question: >-
+    An Ontario estate is valued at $140,000. Does it fall within the small-estate limit, what material must accompany an application for a small estate certificate, what waiting period applies before filing, and which application and request-to-file forms begin the process?
+  sources:
+  - small_estates::section 1
+  - rules::rule 74.1.03 (1)
+  - rules::rule 74.1.03 (2)
+  - estate_form::Form 74.1A
+  - estate_form::Form 74.1B
+- scenario_id: civil-estates-02
+  lane: estates_trusts_and_property
+  query_form: workflow
+  partition: development
+  question: >-
+    A beneficiary wants notice if someone applies for an estate certificate. Who may file a request for notice, how long does it remain effective, and which form is used?
+  sources:
+  - rules::rule 74.03 (1)
+  - rules::rule 74.03 (3)
+  - estate_form::Form 74P
+- scenario_id: civil-estates-03
+  lane: estates_trusts_and_property
+  query_form: workflow
+  partition: development
+  question: >-
+    An estate trustee is applying to pass accounts and a beneficiary intends to object. What must the trustee file, what notice does the court issue, when must the objection be served and filed, and which verification and objection forms apply?
+  sources:
+  - rules::rule 74.18 (1)
+  - rules::rule 74.18 (2)
+  - rules::rule 74.18 (7)
+  - estate_form::Form 74.43
+  - estate_form::Form 74.45
+- scenario_id: civil-estates-04
+  lane: estates_trusts_and_property
+  query_form: multi_part
+  partition: development
+  question: >-
+    In an administration proceeding, what may the reference order direct about inquiries and accounts, how may creditor claims be solicited and contested claims sent to adjudication, when may interim reports or interlocutory orders be required, and which judgment form records the administration order?
+  sources:
+  - rules::rule 54.04 (1)
+  - rules::rule 55.03 (1)
+  - rules::rule 55.03 (4)
+  - rules::rule 65.02 (1)
+  - civil_form::Form 65A
+- scenario_id: civil-estates-05
+  lane: estates_trusts_and_property
+  query_form: workflow
+  partition: development
+  question: >-
+    Co-owners cannot agree whether land should be partitioned or sold. Who may bring the proceeding, when may the court order sale instead of partition, how is the proceeding begun under Rule 66, and which judgment form is used?
+  sources:
+  - partition::section 2
+  - partition::section 3 (1)
+  - rules::rule 66.01 (1)
+  - rules::rule 66.02
+  - civil_form::Form 66A
+- scenario_id: civil-estates-06
+  lane: estates_trusts_and_property
+  query_form: workflow
+  partition: holdout
+  question: >-
+    Trustees face a disputed question while administering a trust and want the court's advice before acting. What statutory protection can an opinion, advice or direction provide, and which Rules provision permits the issue to be brought by application?
+  sources:
+  - trustee::section 60 (1)
+  - trustee::section 60 (2)
+  - rules::rule 14.05 (3) (a)
+- scenario_id: civil-estates-07
+  lane: estates_trusts_and_property
+  query_form: workflow
+  partition: holdout
+  question: >-
+    The beneficiaries want court approval to vary a trust for people who cannot consent for themselves. What authority permits approval on their behalf, what Rules provision permits a variation-of-trust application, and which notice of application is used?
+  sources:
+  - variation::section 1 (1)
+  - rules::rule 14.05 (3) (f)
+  - civil_form::Form 14E
+- scenario_id: civil-estates-08
+  lane: estates_trusts_and_property
+  query_form: workflow
+  partition: holdout
+  question: >-
+    A mortgagee intends to exercise a power of sale. Who must receive the statutory notice, which regulation prescribes its form, and which current notice-of-sale form is used?
+  sources:
+  - mortgages::section 31 (1)
+  - mortgage_forms_reg::section 1
+  - mortgage_form::Form 1
+
+- scenario_id: civil-public-01
+  lane: public_cross_border_and_arbitration
+  query_form: workflow
+  partition: development
+  question: >-
+    A client wants judicial review of an Ontario statutory decision. What relief may be sought by originating notice, what is the ordinary deadline, which court ordinarily hears the application, and which notice of application is used?
+  sources:
+  - judicial_review::section 2 (1)
+  - judicial_review::section 5 (1)
+  - judicial_review::section 6 (1)
+  - civil_form::Form 68A
+- scenario_id: civil-public-02
+  lane: public_cross_border_and_arbitration
+  query_form: workflow
+  partition: development
+  question: >-
+    An urgent judicial-review application is tied to an existing Superior Court proceeding. When may it be brought in the Superior Court rather than the Divisional Court, what can happen if leave is refused, and who must receive notice of every judicial-review application?
+  sources:
+  - judicial_review::section 6 (2)
+  - judicial_review::section 6 (3)
+  - judicial_review::section 9 (4)
+- scenario_id: civil-public-03
+  lane: public_cross_border_and_arbitration
+  query_form: multi_part
+  partition: development
+  question: >-
+    A claimant plans an Ontario damages action against the Crown. How far in advance must notice of the claim be served, what additional particulars may the Attorney General require, and how is a document requiring personal service on the Crown served?
+  sources:
+  - crown::section 18 (1)
+  - crown::section 18 (2)
+  - crown::section 15
+- scenario_id: civil-public-04
+  lane: public_cross_border_and_arbitration
+  query_form: comparison
+  partition: development
+  question: >-
+    In one civil action the Crown is a party, while another action is against a Crown employee personally. What special discovery rules apply when the Crown is a party, when is the Crown protected from non-party discovery, and can either claim be tried by a jury?
+  sources:
+  - crown::section 19 (1)
+  - crown::section 19 (2)
+  - crown::section 20
+- scenario_id: civil-public-05
+  lane: public_cross_border_and_arbitration
+  query_form: workflow
+  partition: development
+  question: >-
+    A defendant is sued in court over a dispute covered by an Ontario arbitration agreement. When must the court stay the action, what statutory exceptions permit refusal, and who initially decides an objection to the arbitral tribunal's jurisdiction?
+  sources:
+  - arbitration::section 7 (1)
+  - arbitration::section 7 (2)
+  - arbitration::section 17 (1)
+- scenario_id: civil-public-06
+  lane: public_cross_border_and_arbitration
+  query_form: comparison
+  partition: holdout
+  question: >-
+    The arbitration is international and commercial rather than domestic. Which international instruments have force of law in Ontario, and what happens to the court proceeding when the parties are referred to arbitration under the Convention or Model Law?
+  sources:
+  - international_arbitration::section 2
+  - international_arbitration::section 5 (1)
+  - international_arbitration::section 9
+- scenario_id: civil-public-07
+  lane: public_cross_border_and_arbitration
+  query_form: comparison
+  partition: holdout
+  question: >-
+    Compare bringing an out-of-province witness summons into Ontario with sending an Ontario summons to another province. What certificate and witness-fee requirements apply to the incoming summons, what consequence follows non-compliance after proper notice, what must an Ontario judge certify for the outgoing summons, and which certificate form is prescribed?
+  sources:
+  - interprovincial::section 2 (1)
+  - interprovincial::section 4
+  - interprovincial::section 5 (1)
+  - interprovincial_forms_reg::section 1
+  - interprovincial_form::Form 1
+- scenario_id: civil-public-08
+  lane: public_cross_border_and_arbitration
+  query_form: multi_part
+  partition: holdout
+  question: >-
+    A creditor holds a judgment from another Canadian province and wants to register it in Ontario. Which provinces and territories are reciprocating states, what is the registration deadline and court route, and what grounds can prevent registration?
+  sources:
+  - reciprocal::section 2 (1)
+  - reciprocal::section 3
+  - reciprocal_jurisdictions::section 1
+
+- scenario_id: civil-enforcement-01
+  lane: judgment_enforcement_and_creditors
+  query_form: workflow
+  partition: development
+  question: >-
+    A judgment creditor wants a writ of seizure and sale and later needs to keep it alive. How is the writ obtained, when does it expire, how is it renewed before expiry, and which issue and renewal forms are used?
+  sources:
+  - rules::rule 60.07 (1)
+  - rules::rule 60.07 (6)
+  - rules::rule 60.07 (8)
+  - civil_form::Form 60A
+  - civil_form::Form 60E
+- scenario_id: civil-enforcement-02
+  lane: judgment_enforcement_and_creditors
+  query_form: workflow
+  partition: development
+  question: >-
+    A creditor wants to garnish money owed to a judgment debtor, but the judgment is more than six years old. When is garnishment available, what leave is required, what must be filed to obtain it, and which requisition and notice forms apply?
+  sources:
+  - rules::rule 60.08 (1)
+  - rules::rule 60.08 (2)
+  - rules::rule 60.08 (4)
+  - civil_form::Form 60G
+  - civil_form::Form 60H
+- scenario_id: civil-enforcement-03
+  lane: judgment_enforcement_and_creditors
+  query_form: multi_part
+  partition: development
+  question: >-
+    A sheriff seizes the only motor vehicle of an individual judgment debtor. What statutory exemption applies, what is the current prescribed value, how quickly must the debtor claim the exemption, and where is a dispute decided?
+  sources:
+  - execution::section 2 (1), paragraph 4
+  - execution_exemptions::section 1 (1), paragraph 3
+  - execution_exemptions::section 3 (1)
+  - execution::section 8 (1)
+- scenario_id: civil-enforcement-04
+  lane: judgment_enforcement_and_creditors
+  query_form: workflow
+  partition: development
+  question: >-
+    A creditor wants to examine an individual judgment debtor about assets and non-payment. What subjects may be examined, how often may the examination ordinarily occur, how must the debtor be served, and are the examination costs recoverable?
+  sources:
+  - rules::rule 60.18 (2)
+  - rules::rule 60.18 (4)
+  - rules::rule 60.18 (7)
+  - rules::rule 60.19 (1)
+- scenario_id: civil-enforcement-05
+  lane: judgment_enforcement_and_creditors
+  query_form: workflow
+  partition: development
+  question: >-
+    A plaintiff says an Ontario debtor is about to leave with property to defeat creditors. When can property be seized under the Absconding Debtors Act, must an action already be pending, and what must the supporting affidavit establish?
+  sources:
+  - absconding::section 2 (1)
+  - absconding::section 2 (2)
+  - absconding::section 3
+- scenario_id: civil-enforcement-06
+  lane: judgment_enforcement_and_creditors
+  query_form: multi_part
+  partition: holdout
+  question: >-
+    A judgment creditor obtains a receiver by way of equitable execution. When does the Creditors' Relief Act provision apply, what must the receiver do with money collected, and which receivership costs receive priority?
+  sources:
+  - creditors_relief::section 9 (1)
+  - creditors_relief::section 9 (2)
+  - creditors_relief::section 9 (3)
+- scenario_id: civil-enforcement-07
+  lane: judgment_enforcement_and_creditors
+  query_form: workflow
+  partition: holdout
+  question: >-
+    A judgment creditor serves a notice of garnishment against the Ontario Crown. When is the notice deemed served, what special service method applies, and what general Rules authority permits garnishment of a debt owed to the judgment debtor?
+  sources:
+  - crown_garnishment::section 1
+  - crown_garnishment::section 2
+  - rules::rule 60.08 (1)
+- scenario_id: civil-enforcement-08
+  lane: judgment_enforcement_and_creditors
+  query_form: comparison
+  partition: holdout
+  question: >-
+    An insolvent Ontario debtor transfers property to favour one creditor shortly before making a general assignment. When can the transfer be void as a preference, when is preferential intent presumed, and how do the statutory exceptions for a compliant general assignment and protected transactions operate?
+  sources:
+  - assignments::section 4 (2)
+  - assignments::section 4 (3)
+  - assignments::section 5 (1)
+  - assignments::section 5 (5)
+
+- scenario_id: civil-insolvency-01
+  lane: bankruptcy_and_proposals
+  query_form: workflow
+  partition: development
+  question: >-
+    An insolvent person intends to make a Division I proposal. What must a notice of intention contain, what cash-flow material must follow within ten days, what happens if the proposal deadline is missed, and which prescribed notice form is used?
+  sources:
+  - bia::section 50.4 (1)
+  - bia::section 50.4 (2)
+  - bia::section 50.4 (8)
+  - osb_form::Form 33
+- scenario_id: civil-insolvency-02
+  lane: bankruptcy_and_proposals
+  query_form: multi_part
+  partition: development
+  question: >-
+    An unsecured creditor wants to participate in a bankrupt estate and vote at the meeting of creditors. What must the creditor prove to share in a distribution, who decides whether the proof is admitted for voting, and which proof-of-claim form is used?
+  sources:
+  - bia::section 124 (1)
+  - bia::section 124 (2)
+  - bia::section 108 (1)
+  - osb_form::Form 31
+- scenario_id: civil-insolvency-03
+  lane: bankruptcy_and_proposals
+  query_form: workflow
+  partition: development
+  question: >-
+    An individual with $220,000 of debts excluding the mortgage on their principal residence wants to make a consumer proposal. Do they meet the statutory debt definition, how are proceedings commenced, what financial information must be provided, and which proposal form applies?
+  sources:
+  - bia::section 66.11, definition of “consumer debtor”
+  - bia::section 66.13 (1)
+  - bia_rules::rule 96
+  - osb_form::Form 47
+- scenario_id: civil-insolvency-04
+  lane: bankruptcy_and_proposals
+  query_form: comparison
+  partition: development
+  question: >-
+    After a debtor becomes bankrupt, compare the stay affecting ordinary creditors with the position of a secured creditor that wants to realize on its security.
+  sources:
+  - bia::section 69.3 (1)
+  - bia::section 69.3 (2)
+- scenario_id: civil-insolvency-05
+  lane: bankruptcy_and_proposals
+  query_form: workflow
+  partition: development
+  question: >-
+    A secured creditor intends to enforce against substantially all of an insolvent person's inventory and receivables. What advance notice and waiting period apply, how may earlier enforcement be authorized and when may that consent be obtained, how must the notice be served, and which form is used?
+  sources:
+  - bia::section 244 (1)
+  - bia::section 244 (2)
+  - bia::section 244 (2.1)
+  - bia_rules::rule 124
+  - osb_form::Form 86
+- scenario_id: civil-insolvency-06
+  lane: bankruptcy_and_proposals
+  query_form: workflow
+  partition: holdout
+  question: >-
+    A receiver has taken control of an insolvent company's property. When and to whom must the receiver give the initial notice, what initial and interim reporting duties follow, and which notice-and-statement form applies?
+  sources:
+  - bia::section 245 (1)
+  - bia::section 246 (1)
+  - bia::section 246 (2)
+  - osb_form::Form 87
+- scenario_id: civil-insolvency-07
+  lane: bankruptcy_and_proposals
+  query_form: comparison
+  partition: holdout
+  question: >-
+    A trustee, rather than a creditor or the Superintendent, opposes an individual bankrupt's automatic discharge. What notice must the trustee give, what court step ordinarily follows an opposition, and which prescribed opposition form is used?
+  sources:
+  - bia::section 168.2 (1), paragraph (c)
+  - bia::section 168.2 (2)
+  - osb_form::Form 80
+- scenario_id: civil-insolvency-08
+  lane: bankruptcy_and_proposals
+  query_form: workflow
+  partition: holdout
+  question: >-
+    A trustee is closing a summary-administration bankruptcy. What must be sent to seek taxation of accounts and discharge, what must be sent if the Superintendent does not request taxation, how may a creditor object, and which statement and notice forms apply?
+  sources:
+  - bia_rules::rule 62
+  - bia_rules::rule 64 (1)
+  - bia_rules::rule 64 (2)
+  - osb_form::Form 13
+  - osb_form::Form 15
+
+- scenario_id: civil-restructuring-01
+  lane: restructuring_and_commercial_list
+  query_form: workflow
+  partition: development
+  question: >-
+    A debtor company with more than $5 million in claims seeks CCAA protection. What monetary threshold applies, what stay may be granted on the initial application and for how long, what appropriateness finding and ordinary-course limit apply to the initial relief, and which Ontario model initial order is available?
+  sources:
+  - ccaa::section 3 (1)
+  - ccaa::section 11.001
+  - ccaa::section 11.02 (1)
+  - ccaa::section 11.02 (3), paragraph (a)
+  - commercial_form::Initial Order CCAA
+- scenario_id: civil-restructuring-02
+  lane: restructuring_and_commercial_list
+  query_form: multi_part
+  partition: development
+  question: >-
+    Once a CCAA initial order is made, who must be appointed to monitor the company, what filing duty does the monitor owe to the Superintendent, which regulation identifies the initial-order information, and what federal form contains it?
+  sources:
+  - ccaa::section 11.7 (1)
+  - ccaa::section 23 (1), paragraph (f)
+  - ccaa_reg::section 9
+  - ccaa_reg::Schedule, Form 1
+- scenario_id: civil-restructuring-03
+  lane: restructuring_and_commercial_list
+  query_form: workflow
+  partition: development
+  question: >-
+    A CCAA debtor says a supplier is essential to its continued operation but the supplier will not continue delivery. When may the supplier be declared critical, what supply order may follow, and what charge must accompany a compelled-supply order?
+  sources:
+  - ccaa::section 11.4 (1)
+  - ccaa::section 11.4 (2)
+  - ccaa::section 11.4 (3)
+- scenario_id: civil-restructuring-04
+  lane: restructuring_and_commercial_list
+  query_form: workflow
+  partition: development
+  question: >-
+    A CCAA debtor proposes to disclaim an agreement. Who must receive notice and what role does the monitor have, which regulation prescribes the notice and service methods, and which federal form is used?
+  sources:
+  - ccaa::section 32 (1)
+  - ccaa_reg::section 13
+  - ccaa_reg::Schedule, Form 4
+- scenario_id: civil-restructuring-05
+  lane: restructuring_and_commercial_list
+  query_form: multi_part
+  partition: development
+  question: >-
+    A CCAA debtor seeks approval to sell assets outside the ordinary course of business. Why is court authorization required, what factors govern approval, and which Ontario model approval and vesting order is available?
+  sources:
+  - ccaa::section 36 (1)
+  - ccaa::section 36 (3)
+  - commercial_form::Approval and Vesting Order
+- scenario_id: civil-restructuring-06
+  lane: restructuring_and_commercial_list
+  query_form: workflow
+  partition: holdout
+  question: >-
+    A foreign representative seeks Canadian recognition of a foreign restructuring proceeding under the CCAA. Who may apply, when must recognition be granted, and which Ontario model orders address initial and supplemental recognition of a foreign main proceeding?
+  sources:
+  - ccaa::section 46 (1)
+  - ccaa::section 47 (1)
+  - commercial_form::Order – Initial Recognition Order Foreign Main Proceeding
+  - commercial_form::Order – Supplemental Recognition Order Foreign Main Proceeding
+- scenario_id: civil-restructuring-07
+  lane: restructuring_and_commercial_list
+  query_form: workflow
+  partition: holdout
+  question: >-
+    A secured creditor seeks a court-appointed receiver over substantially all of a debtor company's business assets in Toronto. What federal authority permits the appointment, what does the Toronto bankruptcy practice direction require for bringing and preparing the matter, and which model receivership order is available?
+  sources:
+  - bia::section 243 (1)
+  - toronto_bankruptcy::Part H, H.1 General Procedures
+  - toronto_bankruptcy::Part H, H.3 Materials for Hearing
+  - commercial_form::Receivership Order
+- scenario_id: civil-restructuring-08
+  lane: restructuring_and_commercial_list
+  query_form: workflow
+  partition: holdout
+  question: >-
+    A creditor considers petitioning to wind up an insolvent company under the Winding-up and Restructuring Act. In what circumstances may a winding-up order be made, who may apply, what notice must ordinarily be given to the company, and can related proceedings be restrained before the order?
+  sources:
+  - wura::section 10
+  - wura::section 11
+  - wura::section 12 (2)
+  - wura::section 17

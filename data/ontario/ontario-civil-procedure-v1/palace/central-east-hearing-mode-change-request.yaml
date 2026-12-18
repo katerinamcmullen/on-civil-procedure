@@ -1,0 +1,51 @@
+issue_id: issue.central-east-hearing-mode-change-request
+name: Central East hearing-mode change request
+scope: >-
+  The timing, written-email, copied-party, prior-direction, and late-request
+  rules for changing a Central East presumptive hearing mode.
+stages:
+  - requesting a different mode for a Central East event
+postures:
+  - an event was scheduled virtually before the direction was released
+  - a party seeks a mode different from the current presumption
+  - the scheduled hearing date has arrived without an earlier request
+factual_forks:
+  - Earlier virtual bookings remain virtual despite the current guidelines.
+  - A prior judicial direction may displace the presumptive mode.
+  - A party request must be made at the earliest opportunity in writing.
+  - A request first raised on the hearing date will not be considered.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.central-east-civil-hearing-mode-overlay
+  - relation: affects
+    target_kind: issue
+    target_id: issue.method-of-attendance-and-objections
+  - relation: affects
+    target_kind: issue
+    target_id: issue.provincial-civil-hearing-mode-framework
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-east-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-east-pd-3-to-7
+completeness_items:
+  - Treatment of virtual events scheduled before release of the direction.
+  - Presumptive treatment of events scheduled on or after March 1, 2024.
+  - Prior judge or associate-judge direction.
+  - Earliest-opportunity, first-event, written-email, and copied-party requirements.
+  - Consequence of waiting until the scheduled hearing date.
+limits:
+  - >-
+    This room does not determine when an opportunity first arose, whether an
+    earlier direction applies, or whether a mode should change.
+  - >-
+    It does not prepare or email a request, copy parties, direct a mode,
+    schedule an event, or conduct a hearing.
+coverage: reviewed
+as_of_date: 2026-07-07
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-for-the-central-east-region/#B_Change_to_Presumptive_Mode_of_Hearing

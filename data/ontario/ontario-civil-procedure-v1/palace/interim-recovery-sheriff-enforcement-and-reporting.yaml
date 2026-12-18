@@ -1,0 +1,72 @@
+issue_id: issue.interim-recovery-sheriff-enforcement-and-reporting
+name: Interim recovery sheriff enforcement and reporting
+scope: >-
+  Rule 44.07 duties before, during, and after sheriff enforcement of an interim
+  personal-property recovery order, including security verification, order
+  service, directions, and recovery reporting.
+aliases:
+  - Rule 44.07 sheriff interim recovery duties
+  - verify security before property recovery
+  - serve interim order on defendant when property recovered
+  - sheriff directions if unable or dangerous
+  - sheriff recovery report within ten days
+stages:
+  - enforcing an interim personal-property order
+postures:
+  - the sheriff is preparing to enforce the order
+  - property or part of it has been recovered
+  - compliance is impossible or dangerous
+  - enforcement was attempted and results must be reported
+entry_cues:
+  - ascertain required security was given
+  - serve order at recovery or as soon as possible
+  - move for directions if unable or dangerous
+  - report without delay and no later than ten days after service
+  - identify recovered and unrecovered property and reason for failure
+governing_tests:
+  - Has every security required by the order been given before enforcement?
+  - Was the order served when property was recovered or as soon afterward as possible?
+  - Is compliance impossible or dangerous, permitting a directions motion?
+  - Was the plaintiff told what was and was not recovered and why, within the reporting period?
+factual_forks:
+  - Security verification precedes enforcement.
+  - Order service occurs at recovery or as soon afterward as possible.
+  - Inability or danger opens a sheriff motion for court directions.
+  - Reporting is due without delay and absolutely within ten days after order service.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.interim-personal-property-motion-evidence-and-order
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.prevented-interim-recovery-and-substituted-property
+  - relation: affects
+    target_kind: issue
+    target_id: issue.sheriff-enforcement-directions-motion
+  - relation: affects
+    target_kind: issue
+    target_id: issue.computation-and-extension-of-time
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-44.07
+completeness_items:
+  - The pre-enforcement required-security check in subrule 44.07 (1).
+  - >-
+    Defendant service, recovery timing, partial-recovery reach, and
+    as-soon-as-possible branch in subrule 44.07 (2).
+  - The unable, dangerous, sheriff-motion, and court-directions route in subrule 44.07 (3).
+  - >-
+    Without-delay and ten-day timing, plaintiff recipient, recovered and
+    unrecovered property, and failure-reason requirements in subrule 44.07 (4).
+limits:
+  - >-
+    This room does not determine security compliance, service validity,
+    inability, danger, reporting compliance, recoverability, or reasons for failure.
+  - >-
+    It does not enforce an order, take or deliver property, serve or report,
+    calculate time, bring or decide a directions motion, or apply external law.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK432

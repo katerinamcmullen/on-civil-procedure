@@ -1,0 +1,64 @@
+issue_id: issue.trial-record-content-certificate-and-updates
+name: Trial-record content, certificate, and updates
+scope: >-
+  Rule 48.03's ordered trial-record contents, lawyer certificate, and materials
+  that the filing party must add before trial.
+aliases:
+  - Rule 48.03 trial record contents
+  - trial record table pleadings jury notice particulars orders
+  - lawyer trial record certificate
+  - update trial record before trial
+stages:
+  - preparing and maintaining the trial record
+postures:
+  - a party is preparing the record used to set an action down
+  - a lawyer must certify the record
+  - relevant material arose after the record was filed
+entry_cues:
+  - ordered trial record contents
+  - pleading and particulars copies
+  - special damages notice and trial orders
+  - post-filing conference report order notice or affidavit
+governing_tests:
+  - Does the record contain each applicable item in the prescribed order?
+  - Can the lawyer certify document completeness, pleading expiry, and applicable status facts?
+  - Which specified materials arose after filing and must be placed with the record before trial?
+factual_forks:
+  - Initial contents vary with jury, pleading, particulars, damages, and order history.
+  - >-
+    Certificate statements about default, judgment, discontinuance, or dismissal
+    apply when relevant.
+  - >-
+    Later notices, orders, conference materials, and undefended-action evidence
+    supplement the record.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.trial-and-evidence
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.trial-record-service-filing-and-transfer
+  - relation: affects
+    target_kind: issue
+    target_id: issue.jury-notice-delivery-and-trial-scope
+  - relation: affects
+    target_kind: issue
+    target_id: issue.pleading-delivery-periods-and-close
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-48.03
+completeness_items:
+  - Every live initial content and certificate item in subrule 48.03 (1).
+  - Every live post-filing addition in subrule 48.03 (2).
+limits:
+  - >-
+    This room does not decide applicability, document sufficiency, pleading or
+    party status, certificate truth, evidence use, or record completeness.
+  - >-
+    It does not prepare, certify, update, serve, or file a trial record and
+    does not link or supply official forms.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK447

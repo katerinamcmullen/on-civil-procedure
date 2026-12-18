@@ -1,0 +1,63 @@
+issue_id: issue.crossclaim-availability-and-scope
+name: Crossclaim availability and scope
+scope: >-
+  The liability, transaction, issue-binding, and listed statutory contribution
+  routes for a defendant's crossclaim against a co-defendant under Rule 28.01.
+aliases:
+  - Rule 28 when crossclaim available
+  - co-defendant liable for plaintiff claim
+  - independent related-transaction claim against co-defendant
+  - bind co-defendant to issue determination
+  - statutory contribution must use crossclaim
+stages:
+  - deciding whether a claim against a co-defendant is a crossclaim
+postures:
+  - a defendant says a co-defendant may answer for the plaintiff's claim
+  - a defendant has an independent related claim against a co-defendant
+  - a co-defendant should be bound by an issue in the main action
+  - the listed statutory contribution route is contemplated
+entry_cues:
+  - all or part of plaintiff claim
+  - independent damages or other relief
+  - same or related transaction or occurrence
+  - bound by issue between plaintiff and defendant
+  - contribution from co-defendant
+governing_tests:
+  - May the co-defendant be liable for all or part of the plaintiff's claim?
+  - >-
+    Does an independent damages or relief claim arise from a transaction or
+    occurrence involved in or related to the main action?
+  - Should the co-defendant be bound by an issue between plaintiff and defendant?
+  - Is the defendant seeking the listed statutory contribution from a co-defendant?
+factual_forks:
+  - Potential liability for all or part of the plaintiff's claim is one route.
+  - An independent claim must arise from a main-action or related transaction.
+  - Issue-binding between plaintiff and defendant is a separate route.
+  - The listed statutory contribution claim must be made by crossclaim.
+edges:
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.crossclaim-document-and-commencement-by-delivery
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-28.01
+completeness_items:
+  - >-
+    Defendant, co-defendant, potential liability for all or part of the
+    plaintiff's claim, and the issue-binding route.
+  - >-
+    Independent damages or other relief, every transaction-or-occurrence
+    branch, and the main-action or related-transaction connection.
+  - Listed statutory contribution, co-defendant, and mandatory crossclaim route.
+limits:
+  - >-
+    This room does not determine liability, contribution, transaction
+    relatedness, issue preclusion, or whether a right or claim exists.
+  - >-
+    It does not apply external contribution law, draft or deliver a crossclaim,
+    determine damages or relief, bind a party, or decide a claim.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK257

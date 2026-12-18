@@ -1,0 +1,156 @@
+rule_group_id: rule-group.scj-criminal-rules-32
+authority_id: authority.scj-criminal-rules
+number: '32'
+title: Books of Authorities
+order: 24
+status: in_force
+official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+provisions:
+- number: '32.01'
+  title: Rule 32.01
+  order: 137
+  status: in_force
+  text: |-
+    32.01 (1) Books of authorities shall be served, filed, and uploaded by the applicant not later than 30 days before the date fixed for the hearing of the pre-trial applications or trial, unless otherwise directed by the Court.
+    Respondent’s Authorities
+    (2) Where factums are required, books of authorities shall be served, filed, and uploaded by the respondent not later than 10 days before the date fixed for the hearing of the pre-trial applications or trial, unless otherwise directed by the Court or a practice direction.
+    Authorities Included
+    (3) Unless directed otherwise by the Court, where a factum contains hyperlinks to the authorities being relied upon, a book of authorities is not required to be filed and uploaded.
+    (4) Only authorities being referred to in oral argument shall be included in a book of authorities.
+    Marking of Authorities
+    (5) Unless directed otherwise by the Court, where authorities being relied upon are not available on free public websites and cannot be hyperlinked in a factum, an abbreviated book of authorities shall be filed electronically and uploaded in PDF format.
+    (6) Abbreviated books of authorities filed and uploaded electronically shall include a table of contents with internal hyperlinks to the cases and textbook excerpts contained within it.
+    Duplication of Authorities
+    (7) A party shall not duplicate authorities filed and uploaded by any other party.
+    Joint Books of Authorities
+    (8) If the parties agree to file a joint electronic book of authorities, it shall be served, filed, and uploaded by one of the parties on behalf of all parties not later than 10 days before the date fixed for the hearing of the pre-trial applications or trial, unless otherwise directed by the Court or practice direction.
+    Title of Book of Authorities
+    (9) A book of authorities filed only by the applicant shall be titled “Applicant’s Book of Authorities”; a book of authorities filed only by the respondent shall be titled “Respondent’s Book of Authorities”; and a joint book of authorities shall be titled “Joint Book of Authorities”.
+    (10) Where the Court appoints amicus curiae, and a book of authorities is permitted or required in accordance with these rules, a book of authorities filed by the amicus shall be titled “Amicus Curiae’s Book of Authorities”.
+    Practice Directions
+    (11) The Court may provide further direction regarding the format and content of books of authorities through its practice directions.
+  text_sha256: ec462be29fa69d23f31d442a11d7f4ffb2eddce1ecd021c9892c92230765a2ce
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 32.01 (1)
+    text: 32.01 (1) Books of authorities shall be served, filed, and uploaded by the applicant not later
+      than 30 days before the date fixed for the hearing of the pre-trial applications or trial, unless
+      otherwise directed by the Court.
+    text_sha256: 55e6bebb48e8622e61cdc80020d7a4c04230b62d380d45147be7eac25ed5cc6b
+    source_lines:
+    - 1
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 32.01 (2)
+    heading: Respondent’s Authorities
+    heading_source_line: 2
+    text: (2) Where factums are required, books of authorities shall be served, filed, and uploaded by
+      the respondent not later than 10 days before the date fixed for the hearing of the pre-trial applications
+      or trial, unless otherwise directed by the Court or a practice direction.
+    text_sha256: c63414843aeb97864c2c4ff38d62e2d59321934a98dc6a5c1cfb32f9cb80644b
+    source_lines:
+    - 3
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 32.01 (3)
+    heading: Authorities Included
+    heading_source_line: 4
+    text: (3) Unless directed otherwise by the Court, where a factum contains hyperlinks to the authorities
+      being relied upon, a book of authorities is not required to be filed and uploaded.
+    text_sha256: 54c78433d08b2f1821bfaea85087a8de14963d0fa7d6cd4e89df67347c3831a0
+    source_lines:
+    - 5
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 32.01 (4)
+    text: (4) Only authorities being referred to in oral argument shall be included in a book of authorities.
+    text_sha256: 68ec428e831a8f311c8d054f659b4af14fb59ed51eba4ce874570aa515020fe3
+    source_lines:
+    - 6
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 32.01 (5)
+    heading: Marking of Authorities
+    heading_source_line: 7
+    text: (5) Unless directed otherwise by the Court, where authorities being relied upon are not available
+      on free public websites and cannot be hyperlinked in a factum, an abbreviated book of authorities
+      shall be filed electronically and uploaded in PDF format.
+    text_sha256: 757900bcb00e9a4d6c4aadebe5d76b38726017fd62ef0d52ca3f4b19f3a04433
+    source_lines:
+    - 8
+  - key: subrule-6
+    kind: subrule
+    label: (6)
+    pinpoint: rule 32.01 (6)
+    text: (6) Abbreviated books of authorities filed and uploaded electronically shall include a table
+      of contents with internal hyperlinks to the cases and textbook excerpts contained within it.
+    text_sha256: 0e8f2129da7d87eb9549157acb44f9f572a74606628723056ecf3e425a7afcec
+    source_lines:
+    - 9
+  - key: subrule-7
+    kind: subrule
+    label: (7)
+    pinpoint: rule 32.01 (7)
+    heading: Duplication of Authorities
+    heading_source_line: 10
+    text: (7) A party shall not duplicate authorities filed and uploaded by any other party.
+    text_sha256: db8d78a8c6ed5e75aea8bdf9c5d53c6edaae9e66bd6c270dce53c9495ce48d4e
+    source_lines:
+    - 11
+  - key: subrule-8
+    kind: subrule
+    label: (8)
+    pinpoint: rule 32.01 (8)
+    heading: Joint Books of Authorities
+    heading_source_line: 12
+    text: (8) If the parties agree to file a joint electronic book of authorities, it shall be served,
+      filed, and uploaded by one of the parties on behalf of all parties not later than 10 days before
+      the date fixed for the hearing of the pre-trial applications or trial, unless otherwise directed
+      by the Court or practice direction.
+    text_sha256: d38bfdd65cacbca12c5c1d7901742d47098706c1a0dff22512fdeef021c19038
+    source_lines:
+    - 13
+  - key: subrule-9
+    kind: subrule
+    label: (9)
+    pinpoint: rule 32.01 (9)
+    heading: Title of Book of Authorities
+    heading_source_line: 14
+    text: (9) A book of authorities filed only by the applicant shall be titled “Applicant’s Book of Authorities”;
+      a book of authorities filed only by the respondent shall be titled “Respondent’s Book of Authorities”;
+      and a joint book of authorities shall be titled “Joint Book of Authorities”.
+    text_sha256: 2270b7d05590abf2e7f772f34d3867bae7bc0dc235ffbf7f593dd45d60b7bf85
+    source_lines:
+    - 15
+  - key: subrule-10
+    kind: subrule
+    label: (10)
+    pinpoint: rule 32.01 (10)
+    text: (10) Where the Court appoints amicus curiae, and a book of authorities is permitted or required
+      in accordance with these rules, a book of authorities filed by the amicus shall be titled “Amicus
+      Curiae’s Book of Authorities”.
+    text_sha256: e9c6cc78939b6941c379f00b697f0ebafe9cc67133af3ce6f51598262c1e30e9
+    source_lines:
+    - 16
+  - key: subrule-11
+    kind: subrule
+    label: (11)
+    pinpoint: rule 32.01 (11)
+    heading: Practice Directions
+    heading_source_line: 17
+    text: (11) The Court may provide further direction regarding the format and content of books of authorities
+      through its practice directions.
+    text_sha256: 4e2849a1d05cd3d16f50b05c3769acb795ac4c97610a7fc16f709fa7d06dea0f
+    source_lines:
+    - 18
+as_of_date: &id001 2026-09-01
+verified_on: *id001
+verification_status: verified
+official_source: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf

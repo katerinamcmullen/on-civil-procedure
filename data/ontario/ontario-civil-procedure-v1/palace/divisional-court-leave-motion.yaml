@@ -1,0 +1,60 @@
+issue_id: issue.divisional-court-leave-motion
+name: Divisional Court leave motion
+scope: >-
+  Notice, materials, response, hearing, grant, and joined-appeal routes for a
+  Divisional Court leave motion under Rule 61.03.
+aliases:
+  - Rule 61.03 leave to appeal
+  - Divisional Court leave materials
+  - Divisional appeal leave deadlines
+stages:
+  - seeking leave before an appeal
+  - preparing or responding to leave materials
+  - after leave is granted
+postures:
+  - the moving party seeks Divisional Court leave
+  - the responding party considers a response record or factum
+  - leave is joined to an appeal or cross-appeal as of right
+entry_cues:
+  - fifteen days to serve and five days to file
+  - thirty-day moving record and fifteen-day response
+  - proposed questions on appeal
+  - seven days after leave is granted
+governing_tests:
+  - Does Rule 61.03 govern this Divisional Court leave route?
+  - Were the notice and moving or responding materials delivered in the prescribed sequence?
+  - Is this an ordinary leave motion or a joined-appeal route under subrule (7) or (8)?
+factual_forks:
+  - Responding materials are optional, but any response served and filed follows the stated period and proof-of-service requirement.
+  - Joined appeals use the hearing panel rather than the ordinary subrules (1) to (6) sequence.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.appeals-and-review
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.appeal-commencement-and-jurisdiction-notice
+  - relation: affects
+    target_kind: issue
+    target_id: issue.appeal-delay-dismissal
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-61.03
+completeness_items:
+  - Notice service and filing under subrule 61.03 (1).
+  - Moving and responding materials under subrules 61.03 (2) and (3).
+  - Questions, hearing date, and post-leave notice under subrules 61.03 (4) to (6).
+  - Joined appeal and cross-appeal routes under subrules 61.03 (7) to (9).
+limits:
+  - >-
+    This room does not decide whether Divisional Court leave is required or
+    available, whether another statute changes the period, or whether leave
+    should be granted.
+  - >-
+    It does not calculate dates, draft or file materials, select evidence, or
+    interpret the external statute mentioned by the Rule.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK607

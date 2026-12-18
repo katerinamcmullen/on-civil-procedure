@@ -1,0 +1,75 @@
+issue_id: issue.oral-examination-rule-scope
+name: Rule 34 oral-examination scope
+scope: >-
+  The five oral-examination settings to which Rules 34.02 to 34.19 apply under
+  Rule 34.01, spanning discovery, evidence before trial, motion or application
+  evidence, and examination in aid of execution.
+aliases:
+  - Rule 34.01 application of oral examination procedure
+  - proceedings governed by Rule 34
+  - oral examination procedure scope
+  - discovery affidavit motion witness and execution examinations
+stages:
+  - before an oral examination
+postures:
+  - the governing oral-examination procedure must be identified
+  - an examination arises in discovery evidence motion or execution procedure
+entry_cues:
+  - examination for discovery under Rule 31
+  - evidence taken before trial under Rule 36
+  - cross-examination on affidavit under Rule 39.02
+  - witness examined before a pending motion or application under Rule 39.03
+  - examination in aid of execution under Rule 60.18
+governing_tests:
+  - Is the proposed step one of the five examinations listed by Rule 34.01?
+  - Does another listed Rule qualify how Rule 34 applies to that examination?
+factual_forks:
+  - Rule 36.02 qualifies Rule 34 procedure for evidence taken before trial.
+  - Rules 39.02 and 39.03 distinguish two motion-evidence settings.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.proof-burdens-and-evidentiary-support
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.ontario-oral-examination-examiner-and-place
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.outside-ontario-oral-examination
+  - relation: affects
+    target_kind: issue
+    target_id: issue.discovery-examination-form-and-election
+  - relation: affects
+    target_kind: issue
+    target_id: issue.evidence-taken-before-trial
+  - relation: affects
+    target_kind: issue
+    target_id: issue.motions-and-applications
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.affidavit-cross-examination-sequence-and-consequences
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.motion-application-witness-examination
+  - relation: affects
+    target_kind: issue
+    target_id: issue.examination-in-aid-debtor-scope-and-frequency
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-34.01
+completeness_items:
+  - The five listed oral-examination contexts in Rule 34.01.
+  - The Rule 36.02 qualification for evidence taken before trial.
+limits:
+  - >-
+    This room identifies Rule 34's procedural reach but does not decide whether
+    an examination is available, authorized, properly commenced, or admissible.
+  - >-
+    It does not choose an examination route, determine another Rule's
+    requirements, or cover scheduling, attendance, questioning, transcripts,
+    external law, or official forms.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK334

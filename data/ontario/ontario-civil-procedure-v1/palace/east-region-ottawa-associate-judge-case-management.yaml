@@ -1,0 +1,53 @@
+issue_id: issue.east-region-ottawa-associate-judge-case-management
+name: East Region Ottawa Associate Judge case management
+scope: >-
+  Ottawa access to the Associate Judges and Case Management Centre, the routine
+  coordinator route, optional Rule 77 order, and standing Rule 50.13 authority.
+stages:
+  - requesting and conducting routine civil case management in Ottawa
+postures:
+  - a routine Ottawa case conference is requested
+  - an Associate Judge may convene a conference or make a case-management order
+  - a separate Rule 77 order is considered
+factual_forks:
+  - Routine requests go to the Case Management Coordinator.
+  - A Rule 77 order may be made where necessary.
+  - Standing Rule 50.13 authority does not require a separate order in each proceeding.
+  - Associate Judge conference authority does not itself require Rule 77 to apply.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.east-region-civil-case-management-route
+  - relation: affects
+    target_kind: issue
+    target_id: issue.rule-50-case-conference-route-agenda-and-powers
+  - relation: affects
+    target_kind: issue
+    target_id: issue.civil-case-management-application-and-exclusions
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-east-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-east-pd-19-to-20-civil-part-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-east-pd-34-to-35-ottawa-case-management
+completeness_items:
+  - Associate Judges and Case Management Centre route.
+  - Routine request to the Case Management Coordinator.
+  - Optional Rule 77 order where necessary.
+  - Standing Rule 50.13 authority and absence of per-proceeding or Rule 77 prerequisites.
+limits:
+  - >-
+    This room does not determine whether a request is routine, whether Rule 77
+    is necessary, or the scope of an Associate Judge's order in a proceeding.
+  - >-
+    It does not prepare a request, contact the coordinator, apply Rule 77,
+    convene a conference, make an order, or case manage a proceeding.
+coverage: reviewed
+as_of_date: 2025-06-30
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/practice-direction-for-the-east-region/#F_Case_Management

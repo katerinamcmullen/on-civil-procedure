@@ -1,0 +1,57 @@
+issue_id: issue.association-or-trade-union-representative-claim
+name: Association or trade-union representative claim
+scope: >-
+  Court-authorized proceeding by one or more members for all members of an
+  unincorporated association or trade union when the external class route would
+  be unduly expensive or inconvenient, under Rule 12.08.
+aliases:
+  - unincorporated association representative proceeding members
+  - trade union member brings claim for all
+  - class proceeding unduly expensive inconvenient
+  - court authorizes representative claimant
+stages:
+  - selecting a representative claim route for association or union members
+postures:
+  - numerous persons belong to an unincorporated association or trade union
+  - the external class-proceeding route would be unduly expensive or inconvenient
+  - one or more members seek authorization to proceed for all
+entry_cues:
+  - member claims determined through representative proceeding
+  - on behalf of or for benefit of all members
+  - expense or inconvenience of class route
+  - authorization by court
+governing_tests:
+  - Are numerous persons members of an unincorporated association or trade union?
+  - Would the external class-proceeding route be unduly expensive or inconvenient for their claims?
+  - Are one or more members seeking to proceed for the entire group?
+  - Has the court authorized the representative proceeding?
+factual_forks:
+  - The Rule applies only to the stated association or trade-union membership setting.
+  - Undue expense or inconvenience of the external class route is required.
+  - One or more members may be authorized to proceed for all.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.parties-and-joinder
+  - relation: alternative_to
+    target_kind: issue
+    target_id: issue.class-proceeding-defined-terms-and-title
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-12.08
+completeness_items:
+  - >-
+    Membership, numerosity, external-route burden, claimant, authorization, and
+    group-benefit elements under Rule 12.08.
+limits:
+  - >-
+    This room does not interpret the external Act, determine membership,
+    numerosity, expense, inconvenience, adequacy, authorization, or claim merits.
+  - >-
+    It does not authorize a member, commence or certify a proceeding, represent
+    a group, determine claims, or make an order.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK107

@@ -1,0 +1,71 @@
+issue_id: issue.counterclaim-defence-and-reply-periods
+name: Counterclaim defence and reply periods
+scope: >-
+  Existing-party and geographically tiered new-party defence periods, combined
+  reply documents, and the reply-to-defence period under Rules 27.05 and 27.06.
+aliases:
+  - Rule 27 defence to counterclaim twenty days
+  - new counterclaim defendant Ontario Canada US elsewhere period
+  - reply and defence to counterclaim same document
+  - reply to defence to counterclaim ten days
+stages:
+  - responding to a counterclaim
+postures:
+  - the plaintiff or another existing party must defend a counterclaim
+  - a new counterclaim defendant was served in or outside Ontario
+  - the plaintiff also delivers a main-action reply
+  - a reply to the counterclaim defence is contemplated
+entry_cues:
+  - existing-party defence within twenty days
+  - new defendant twenty forty or sixty days
+  - combined reply and defence to counterclaim
+  - reply to defence within ten days
+governing_tests:
+  - Was the counterclaim defendant already a main-action party?
+  - Where was a new counterclaim defendant served?
+  - Does a notice-of-intent or late-defence route modify the new-party period?
+  - Is the plaintiff also delivering a reply in the main action?
+  - Was a defence to counterclaim served, and is a reply required?
+factual_forks:
+  - The plaintiff and another existing party have a twenty-day defence period.
+  - >-
+    A new counterclaim defendant has twenty, forty, or sixty days according to
+    service location, subject to the two stated response routes.
+  - A plaintiff's main-action reply and counterclaim defence share one document.
+  - Any reply to the defence to counterclaim has a ten-day period.
+edges:
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.counterclaim-joint-or-separate-trial
+  - relation: affects
+    target_kind: issue
+    target_id: issue.notice-of-intent-for-new-counterclaim-defendant-or-third-party
+  - relation: affects
+    target_kind: issue
+    target_id: issue.default-rules-for-counterclaims-crossclaims-and-third-party-claims
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-27.05
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-27.06
+completeness_items:
+  - >-
+    Plaintiff, every existing-party counterclaim defendant, service, twenty
+    days, main-action reply, combined document, and title.
+  - >-
+    New-party status, every service location, twenty, forty, and sixty days,
+    intent-notice route, and late-defence route.
+  - Reply, defence to counterclaim, service, optionality, and ten-day period.
+limits:
+  - >-
+    This room does not establish party status, service, location, or response,
+    calculate a period, apply another response route, or decide if reply is needed.
+  - >-
+    It does not draft, deliver, serve, or file a pleading, calculate a deadline,
+    invoke a response route, note default, or update a proceeding.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK250

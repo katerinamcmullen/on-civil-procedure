@@ -1,0 +1,67 @@
+issue_id: issue.mortgage-foreclosure-orders-and-sale-conversion
+name: Mortgage foreclosure orders and sale conversion
+scope: >-
+  Foreclosure after non-participation or payment default, requests and security
+  for sale, conversion between foreclosure and sale, carriage, notice, and the
+  resulting reference procedure under Rule 64.03 (14) to (26).
+aliases:
+  - final mortgage foreclosure order
+  - convert foreclosure to sale
+  - reconvert mortgage sale to foreclosure
+stages:
+  - after a foreclosure reference
+  - final foreclosure
+  - requesting or directing sale
+  - conducting the resulting sale reference
+postures:
+  - a served encumbrancer did not attend and prove a claim
+  - payment required by judgment or report was not made
+  - a defendant or subsequent encumbrancer requests sale
+  - a party moves to convert or reconvert the remedy
+  - carriage of the sale is transferred
+entry_cues:
+  - confirmation of report and final foreclosure
+  - request for sale and security for costs
+  - immediate sale instead of foreclosure
+  - likely insufficient property value and reconversion
+governing_tests:
+  - Has the relevant claim, attendance, report-confirmation, or payment-default condition for final foreclosure occurred?
+  - Is the person requesting sale an ordinary defendant, a named subsequent encumbrancer, or one added on the reference?
+  - Were the applicable request, proof, timing, and security conditions met?
+  - Is conversion sought before judgment in court or after judgment before the referee?
+  - If reconversion is sought, does the stated value-insufficiency condition appear?
+factual_forks:
+  - Final foreclosure can follow failure to prove a claim, absence of qualifying redemption claims, or payment default.
+  - The sale-request route and security requirements differ for ordinary defendants and subsequent encumbrancers.
+  - A party may seek sale instead of foreclosure, while low expected value can support reconversion.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.mortgage-action-scope-and-default-reference
+  - relation: alternative_to
+    target_kind: issue
+    target_id: issue.mortgage-sale-action
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.mortgage-reference-parties-and-notice
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-64.03
+completeness_items:
+  - Final-foreclosure routes under subrules 64.03 (14) to (16).
+  - Sale requests, claim proof, security, and treatment of security under subrules 64.03 (17) to (21).
+  - Conversion, immediate sale, and reconversion under subrules 64.03 (22) and (23).
+  - Notice, carriage transfer, and sale-reference procedure under subrules 64.03 (24) to (26).
+limits:
+  - >-
+    This room does not prove an encumbrance, determine property value,
+    calculate security, settle priorities, or decide whether conversion is
+    warranted.
+  - >-
+    It does not issue a final order, direct a sale, transfer carriage, or
+    conduct a reference or sale.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK636

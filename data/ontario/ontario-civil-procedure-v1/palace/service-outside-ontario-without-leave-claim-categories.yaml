@@ -1,0 +1,65 @@
+issue_id: issue.service-outside-ontario-without-leave-claim-categories
+name: Service outside Ontario without leave claim categories
+scope: >-
+  The no-court-order gateway and every live property, estate, instrument, trust,
+  security, contract, tort, injunction, judgment, statutory, presence, joined
+  claim, and public-debt category under Rule 17.02.
+aliases:
+  - serve outside Ontario without leave court order categories
+  - Ontario property estate trust mortgage contract tort claim
+  - injunction foreign judgment statute resident carrying business Ontario
+  - counterclaim crossclaim third party tax debt service outside
+stages:
+  - determining whether outside service may proceed without leave
+postures:
+  - an originating process or notice of reference targets a party outside Ontario
+  - one or more listed connecting claim categories may apply
+entry_cues:
+  - no court order needed
+  - Ontario property, estate, trust, security, contract, or tort connection
+  - injunction or outside judgment
+  - statutory authorization or Ontario residence or business
+  - joined claim or public tax and debt recovery
+governing_tests:
+  - Is the document an originating process or notice of a reference?
+  - Does the proceeding against this party consist of a listed claim?
+  - Which property, estate, instrument, trust, or security connection applies?
+  - Which Ontario contract or tort connection applies?
+  - Does a remaining injunction, judgment, statutory, presence, claim, or debt category apply?
+factual_forks:
+  - One or more listed claims can support outside service without a court order.
+  - Property and estate categories have location or residence conditions.
+  - Contract claims have four alternative Ontario connections.
+  - >-
+    The remaining categories turn on relief, judgment, authorization, presence,
+    claim type, or creditor.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.service-outside-ontario-originating-process-scope
+  - relation: alternative_to
+    target_kind: issue
+    target_id: issue.service-outside-ontario-with-leave-and-supporting-evidence
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.service-outside-ontario-process-content-and-companion-materials
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-17.02
+completeness_items:
+  - Document, party, proceeding, claim, and no-order gateway under Rule 17.02.
+  - >-
+    Every live category and every condition in clauses 17.02 (a) to (g), (i),
+    (m), (n), and (p) to (r).
+limits:
+  - >-
+    This room does not determine claim character, property location, residence,
+    contract formation or breach, tort location, statutory authority, or claim propriety.
+  - >-
+    It does not authorize or effect service, commence or amend a claim, decide
+    jurisdiction or forum, apply external law, collect a debt, or make an order.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK152

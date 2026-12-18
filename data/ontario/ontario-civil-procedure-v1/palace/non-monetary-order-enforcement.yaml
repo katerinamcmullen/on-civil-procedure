@@ -1,0 +1,54 @@
+issue_id: issue.non-monetary-order-enforcement
+name: Non-monetary order enforcement
+scope: >-
+  The contempt route for enforcing an order to do a non-payment act or abstain
+  from an act under Rule 60.05.
+aliases:
+  - Rule 60.05 act or abstention enforcement
+  - non-monetary order contempt route
+stages:
+  - after a non-monetary order
+  - alleged disobedience
+  - selecting an enforcement route
+postures:
+  - an order requires an act other than payment of money
+  - an order requires a person to abstain from an act
+  - the person refuses or neglects to obey
+entry_cues:
+  - Rule 60.05 do or abstain from act
+  - refusal or neglect to obey
+  - contempt under Rule 60.11
+governing_tests:
+  - Does the order require a non-payment act or abstention?
+  - Has the person refused or neglected to obey it?
+factual_forks:
+  - The route excludes an order whose required act is payment of money.
+  - Rule 60.05 routes qualifying disobedience to the Rule 60.11 contempt process.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.enforcement
+  - relation: affects
+    target_kind: issue
+    target_id: issue.remedies-and-discretionary-relief
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.contempt-motion-evidence-and-attendance
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-60.05
+completeness_items:
+  - Non-payment act and abstention orders covered by Rule 60.05.
+  - Refusal-or-neglect condition and Rule 60.11 contempt route.
+limits:
+  - >-
+    This room does not interpret the order, decide whether conduct was refusal
+    or neglect, find contempt, or determine what relief is just.
+  - >-
+    It does not bring a contempt motion or cover the motion, service,
+    evidence, arrest, sanction, or discharge procedure under Rule 60.11.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK587

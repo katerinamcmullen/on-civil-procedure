@@ -1,0 +1,62 @@
+issue_id: issue.discovery-examination-form-and-election
+name: Form and election of examination for discovery
+scope: >-
+  The Rule 31.02 choice between oral examination and written questions and
+  answers, including the leave requirement to use both forms and the ordinary
+  oral form where more than one party is entitled to examine a person.
+aliases:
+  - Rule 31.02 form of examination for discovery
+  - choose oral discovery or written questions
+  - leave to use both forms of discovery
+  - multiple parties entitled to examine one person
+stages:
+  - planning examination for discovery
+postures:
+  - an examining party is choosing oral or written discovery
+  - an examining party seeks to use both forms against one person
+  - more than one party is entitled to examine the same person
+entry_cues:
+  - oral examination or written questions and answers
+  - leave to subject a person to both forms
+  - agreement among all parties entitled to examine
+governing_tests:
+  - Which form of examination has the examining party elected?
+  - Is the same person to be subjected to both forms without leave?
+  - Are multiple parties entitled to examine the person and have all agreed otherwise?
+factual_forks:
+  - The examining party ordinarily elects between oral and written discovery.
+  - Leave is required to subject a person to both forms.
+  - Multiple examining parties ordinarily require an oral examination.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.discovery-and-documentary-production
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.oral-discovery-examinees-and-duration
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.written-discovery-questions-and-answers
+  - relation: affects
+    target_kind: issue
+    target_id: issue.discovery-document-definition
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-31.02
+completeness_items:
+  - The form election and leave requirement in subrule 31.02 (1).
+  - The multiple-examining-party oral default and agreement route in subrule 31.02 (2).
+limits:
+  - >-
+    This room does not decide whether a party is entitled to examine a person,
+    whether an agreement or leave exists, or which form is strategically
+    appropriate.
+  - >-
+    It does not cover selection of the examinee, initiation, attendance,
+    procedure during examination, written-question mechanics, or official
+    forms.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK310

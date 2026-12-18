@@ -1,0 +1,53 @@
+issue_id: issue.central-west-long-motion-timetable-and-triage
+name: Central West long-motion timetable and triage
+scope: >-
+  The one-hour long-motion boundary, complete initiating record, readiness
+  timetable, and location-specific triage routes to a hearing date.
+stages:
+  - initiating and readying a Central West long motion or application
+  - obtaining a long-motion hearing date
+postures:
+  - the total estimate is at least one hour
+  - the matter is in Brampton or Milton
+  - the matter is in Orangeville, Guelph, Walkerton, or Owen Sound
+  - the parties agree or cannot agree on a readiness timetable
+factual_forks:
+  - In Brampton and Milton, a complete record is initially returnable on a date to be determined.
+  - In Brampton and Milton, a consent timetable may be approved without attendance.
+  - In Brampton and Milton, failure to agree within 45 days opens the brief virtual Triage Court route.
+  - Orangeville, Guelph, Walkerton, and Owen Sound instead begin with a virtual judicial triage conference, with a follow-up after readiness where necessary.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: alternative_to
+    target_kind: issue
+    target_id: issue.central-west-short-motion-classification-and-estimate
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.central-west-long-motion-adjournment-and-settlement
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.central-west-long-motion-factum-compendium-and-confirmation
+  - relation: affects
+    target_kind: issue
+    target_id: issue.motion-record-contents-and-supplemental-materials
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-west-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-west-pd-53-to-67-long-initiation-triage
+completeness_items:
+  - One-hour boundary and complete-record initiation.
+  - Consent, 45-day disagreement, and ready-for-date branches.
+  - Brampton and Milton Triage Court and four-centre conference routes.
+limits:
+  - This room does not estimate a hearing, determine readiness, or settle a timetable.
+  - It does not serve, file, approve, schedule, or conduct triage.
+coverage: reviewed
+as_of_date: 2026-06-01
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-for-the-central-west-region/#APPLICABLE_TO_BRAMPTON_AND_MILTON

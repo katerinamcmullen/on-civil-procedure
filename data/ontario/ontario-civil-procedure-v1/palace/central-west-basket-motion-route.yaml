@@ -1,0 +1,52 @@
+issue_id: issue.central-west-basket-motion-route
+name: Central West basket-motion route
+scope: >-
+  Mandatory basket treatment of simple civil matters, filed-material format,
+  draft-order requirement, judicial escalation, and misrouting consequences.
+stages:
+  - routing and preparing a Central West basket motion
+postures:
+  - the matter is simple, procedural, on consent, or known uncontested
+  - the reviewing judge requires submissions, notice, an oral hearing, or open court
+  - the matter was placed on a short or regular motions list
+factual_forks:
+  - Eligible matters must use the basket route.
+  - An editable draft order accompanies the filing.
+  - Hyperlinks and bookmarks are acceptance requirements.
+  - Case Center upload is not required.
+  - The judge may escalate procedure or redirect a misrouted matter with costs.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: alternative_to
+    target_kind: issue
+    target_id: issue.central-west-short-motion-classification-and-estimate
+  - relation: affects
+    target_kind: issue
+    target_id: issue.motion-notice-service-and-without-notice-orders
+  - relation: affects
+    target_kind: issue
+    target_id: issue.draft-order-preparation-and-content
+  - relation: affects
+    target_kind: issue
+    target_id: issue.case-center-format-compendium-and-file-distinction
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-west-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-west-pd-89-to-91-basket-motion
+completeness_items:
+  - Eligibility, draft-order, navigability, and no-upload requirements.
+  - Further submissions, oral hearing, notice, and open-court branches.
+  - Short-list or regular-list misrouting and costs consequence.
+limits:
+  - This room does not decide eligibility, notice, hearing mode, or costs.
+  - It does not draft, file, review, redirect, hear, or decide a motion.
+coverage: reviewed
+as_of_date: 2026-06-01
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-for-the-central-west-region/#C_Basket_Motions

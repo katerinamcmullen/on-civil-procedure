@@ -1,0 +1,44 @@
+issue_id: issue.mandatory-action-mediation-confidentiality
+name: Mandatory action-mediation confidentiality
+scope: >-
+  Without-prejudice treatment of session communications and mediator notes and
+  records under Rule 24.1.14.
+aliases:
+  - Rule 24.1 mediation confidentiality
+  - without prejudice session communications
+  - mediator notes and records settlement discussions
+stages:
+  - conducting and concluding mandatory action mediation
+postures:
+  - a participant considers the status of a communication or mediator record
+entry_cues:
+  - communications at mediation session
+  - mediator notes and records
+  - deemed without-prejudice discussions
+governing_tests:
+  - Was the communication made at the mediation session?
+  - Is the material a mediator note or record?
+  - What follows from deemed without-prejudice settlement-discussion status?
+factual_forks:
+  - The Rule covers both session communications and mediator notes and records.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.mandatory-action-mediation-attendance-insurer-and-settlement-authority
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-24.1.14
+completeness_items:
+  - Every covered communication and record and the deemed settlement-discussion status.
+limits:
+  - >-
+    This room does not determine the wider law of settlement privilege,
+    admissibility, waiver, exceptions, or treatment of material outside the Rule.
+  - >-
+    It does not disclose or withhold material, advise on privilege, rule on
+    evidence, conduct mediation, or make an order.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK222

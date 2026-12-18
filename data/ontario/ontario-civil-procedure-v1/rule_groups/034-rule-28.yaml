@@ -1,0 +1,398 @@
+rule_group_id: rule-group.rules-28
+authority_id: authority.rules-of-civil-procedure
+number: '28'
+title: CROSSCLAIM
+order: 34
+status: in_force
+official_locator: https://www.ontario.ca/laws/regulation/900194#BK256
+provisions:
+- number: '28.01'
+  title: Where Available
+  order: 224
+  status: in_force
+  text: |-
+    28.01 (1) A defendant may crossclaim against a co-defendant who,
+    (a) is or may be liable to the defendant for all or part of the plaintiff’s claim;
+    (b) is or may be liable to the defendant for an independent claim for damages or other relief arising out of,
+    (i) a transaction or occurrence or series of transactions or occurrences involved in the main action, or
+    (ii) a related transaction or occurrence or series of transactions or occurrences; or
+    (c) should be bound by the determination of an issue arising between the plaintiff and the defendant. R.R.O. 1990, Reg. 194, r. 28.01 (1).
+    (2) A defendant who claims contribution from a co-defendant under the Negligence Act shall do so by way of crossclaim. R.R.O. 1990, Reg. 194, r. 28.01 (2).
+  text_sha256: e139d00d507ac026a9c5a90804162757b7258f25c0b2df648d5ce9e0abae4b6e
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK257
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 28.01 (1)
+    text: 28.01 (1) A defendant may crossclaim against a co-defendant who,
+    text_sha256: 2a0c270f5ac03629c3605da56904b29456226d2ef1003b22582188419511b207
+    source_lines:
+    - 1
+  - key: subrule-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1
+    pinpoint: rule 28.01 (1) (a)
+    text: (a) is or may be liable to the defendant for all or part of the plaintiff’s claim;
+    text_sha256: f7af93c242d900e3f6b809b63053517208e83f01b5ecd91c4ba656f9e733ef6b
+    source_lines:
+    - 2
+  - key: subrule-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1
+    pinpoint: rule 28.01 (1) (b)
+    text: (b) is or may be liable to the defendant for an independent claim for damages or other relief
+      arising out of,
+    text_sha256: 96bf17645c608939530d21f748417c61c51cd4bffae141be8aafc8bca74b1184
+    source_lines:
+    - 3
+  - key: subrule-1.clause-b.subclause-i
+    kind: subclause
+    label: (i)
+    parent_key: subrule-1.clause-b
+    pinpoint: rule 28.01 (1) (b) (i)
+    text: (i) a transaction or occurrence or series of transactions or occurrences involved in the main
+      action, or
+    text_sha256: d04603d3c8c21113da4d36463cbbac2d9fb79aeedd8622b87623b7008fe65b7d
+    source_lines:
+    - 4
+  - key: subrule-1.clause-b.subclause-ii
+    kind: subclause
+    label: (ii)
+    parent_key: subrule-1.clause-b
+    pinpoint: rule 28.01 (1) (b) (ii)
+    text: (ii) a related transaction or occurrence or series of transactions or occurrences; or
+    text_sha256: dc39f41eb39e0ce64b42f1834dabffc8932622417b462926fc8c6194d8dc84cc
+    source_lines:
+    - 5
+  - key: subrule-1.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-1
+    pinpoint: rule 28.01 (1) (c)
+    text: (c) should be bound by the determination of an issue arising between the plaintiff and the defendant.
+      R.R.O. 1990, Reg. 194, r. 28.01 (1).
+    text_sha256: c643ae28a5e22d32bd80ab06ffa17c5aad882d450d3c3cde57a64327bfa2f021
+    source_lines:
+    - 6
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 28.01 (2)
+    text: (2) A defendant who claims contribution from a co-defendant under the Negligence Act shall do
+      so by way of crossclaim. R.R.O. 1990, Reg. 194, r. 28.01 (2).
+    text_sha256: 82105b91012ec33d6e0c23af401e77bf911f8707d67177f3a49efe175400497f
+    source_lines:
+    - 7
+- number: '28.02'
+  title: Statement of Defence and Crossclaim
+  order: 225
+  status: in_force
+  text: 28.02 A crossclaim (Form 28A) shall be included in the same document as the statement of defence
+    and the document shall be entitled a statement of defence and crossclaim. R.R.O. 1990, Reg. 194, r.
+    28.02.
+  text_sha256: bc970696e0a588f94c6244751b021c81e54c705a3d3a55b75d8d7c1ea7825464
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK258
+- number: '28.03'
+  title: Amending Defence to Add Crossclaim
+  order: 226
+  status: in_force
+  text: 28.03 A defendant who has delivered a statement of defence that does not contain a crossclaim
+    and who wishes to crossclaim may amend the statement of defence in accordance with rules 26.02 and
+    26.03 in order to add the crossclaim, and rule 26.05 (responding to amended pleading) applies to the
+    amended statement of defence and crossclaim. R.R.O. 1990, Reg. 194, r. 28.03.
+  text_sha256: 52de556d2ee73c07e367b6e74543d18fdd8948bb1866161d950cd6dc7ce165de
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK259
+- number: '28.04'
+  title: Time for Delivery of Statement of Defence and Crossclaim
+  order: 227
+  status: in_force
+  text: |-
+    28.04 (1) A statement of defence and crossclaim shall be delivered,
+    (a) within the time prescribed by rule 18.01 for delivery of the statement of defence in the main action or at any time before the defendant is noted in default; or
+    (b) subsequently with leave, which the court shall grant unless the plaintiff would be prejudiced thereby. R.R.O. 1990, Reg. 194, r. 28.04 (1).
+    (2) A statement of defence and crossclaim need not be served personally on a defendant against whom a crossclaim is made, unless the defendant has failed to deliver a notice of intent to defend or a statement of defence in the main action, in which case the defendant shall be served personally or by an alternative to personal service under rule 16.03, whether or not the defendant has been noted in default in the main action. R.R.O. 1990, Reg. 194, r. 28.04 (2).
+  text_sha256: bf01c4626662ba41aeed44d7de901d704a57041b42ac4bcc491ce1fae763f211
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK260
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 28.04 (1)
+    text: 28.04 (1) A statement of defence and crossclaim shall be delivered,
+    text_sha256: de32af5e0f6566c0288836bb16370e179dc88f3293719c90000a599240db05eb
+    source_lines:
+    - 1
+  - key: subrule-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1
+    pinpoint: rule 28.04 (1) (a)
+    text: (a) within the time prescribed by rule 18.01 for delivery of the statement of defence in the
+      main action or at any time before the defendant is noted in default; or
+    text_sha256: b7a02d97029cd11b121a7f436f86e11504e636bfc8dd7253f4fd1d6d0a682cd9
+    source_lines:
+    - 2
+  - key: subrule-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1
+    pinpoint: rule 28.04 (1) (b)
+    text: (b) subsequently with leave, which the court shall grant unless the plaintiff would be prejudiced
+      thereby. R.R.O. 1990, Reg. 194, r. 28.04 (1).
+    text_sha256: e9011072cae20f3782843d338de88de9e0dca290aedcd857ec7050b73d8cfd6b
+    source_lines:
+    - 3
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 28.04 (2)
+    text: (2) A statement of defence and crossclaim need not be served personally on a defendant against
+      whom a crossclaim is made, unless the defendant has failed to deliver a notice of intent to defend
+      or a statement of defence in the main action, in which case the defendant shall be served personally
+      or by an alternative to personal service under rule 16.03, whether or not the defendant has been
+      noted in default in the main action. R.R.O. 1990, Reg. 194, r. 28.04 (2).
+    text_sha256: 9af04171823c092db917eb31e0470eae6095ed958957a11bf3dda23005bac385
+    source_lines:
+    - 4
+- number: '28.05'
+  title: Time for Delivery of Defence to Crossclaim
+  order: 228
+  status: in_force
+  text: |-
+    Defence to Crossclaim
+    28.05 (1) Subject to subrule (2), a defence to crossclaim (Form 28B) shall be delivered within twenty days after service of the statement of defence and crossclaim. R.R.O. 1990, Reg. 194, r. 28.05 (1).
+    Where Defence to Crossclaim not Required
+    (2) Where,
+    (a) a crossclaim contains no claim other than a claim for contribution or indemnity under the Negligence Act;
+    (b) the defendant to the crossclaim has delivered a statement of defence in the main action; and
+    (c) the defendant to the crossclaim in response to the crossclaim relies on the facts pleaded in the defendant’s statement of defence in the main action and not on a different version of the facts or on any matter that might, if not specifically pleaded, take the crossclaiming defendant by surprise,
+    the defendant to the crossclaim need not deliver a defence to the crossclaim and shall be deemed to deny the allegations of fact made in the crossclaim and to rely on the facts pleaded in the statement of defence in the main action. R.R.O. 1990, Reg. 194, r. 28.05 (2).
+  text_sha256: 7152a5ad78dfa20e19734c70ae6091f3611f84103279ec43da1bdf65b86eb5ac
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK261
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 28.05 (1)
+    heading: Defence to Crossclaim
+    heading_source_line: 1
+    text: 28.05 (1) Subject to subrule (2), a defence to crossclaim (Form 28B) shall be delivered within
+      twenty days after service of the statement of defence and crossclaim. R.R.O. 1990, Reg. 194, r.
+      28.05 (1).
+    text_sha256: ab7ef333b106545558d25c0385fca5fce2e0f56b0cc64424a0d848b08220cd4b
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 28.05 (2)
+    heading: Where Defence to Crossclaim not Required
+    heading_source_line: 3
+    text: |-
+      (2) Where,
+      the defendant to the crossclaim need not deliver a defence to the crossclaim and shall be deemed to deny the allegations of fact made in the crossclaim and to rely on the facts pleaded in the statement of defence in the main action. R.R.O. 1990, Reg. 194, r. 28.05 (2).
+    text_sha256: 1068399048174069f3d4ff7e306e747cf2119e5c36303b44b0e9e7f40cac9787
+    source_lines:
+    - 4
+    - 8
+  - key: subrule-2.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-2
+    pinpoint: rule 28.05 (2) (a)
+    text: (a) a crossclaim contains no claim other than a claim for contribution or indemnity under the
+      Negligence Act;
+    text_sha256: 1c85d0088ebf526210d2adfe1660f5003df3110f275e3ba130eea2f8de4ceca2
+    source_lines:
+    - 5
+  - key: subrule-2.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-2
+    pinpoint: rule 28.05 (2) (b)
+    text: (b) the defendant to the crossclaim has delivered a statement of defence in the main action;
+      and
+    text_sha256: 284a03358763d2aecb249de936754c870a6f19c36b4db2f4d04a0a919725358a
+    source_lines:
+    - 6
+  - key: subrule-2.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-2
+    pinpoint: rule 28.05 (2) (c)
+    text: (c) the defendant to the crossclaim in response to the crossclaim relies on the facts pleaded
+      in the defendant’s statement of defence in the main action and not on a different version of the
+      facts or on any matter that might, if not specifically pleaded, take the crossclaiming defendant
+      by surprise,
+    text_sha256: 41999751b9f146333b9e73e61d2529289de6b0699d0563abb6f5e21230d4f0af
+    source_lines:
+    - 7
+- number: '28.06'
+  title: Contents of Defence to Crossclaim
+  order: 229
+  status: in_force
+  text: |-
+    May Defend Against Crossclaim and Against Plaintiff’s Claim Against Co-defendant
+    28.06 (1) In a defence to crossclaim, the defendant may,
+    (a) defend against the crossclaim; and
+    (b) where appropriate, defend against the plaintiff’s claim against the crossclaiming defendant, in which case the defendant may raise any defence open to the crossclaiming defendant. R.R.O. 1990, Reg. 194, r. 28.06 (1).
+    Separate Part for Defence Against Plaintiff
+    (2) Where the defendant defends against the plaintiff’s claim against the crossclaiming defendant, the defence to crossclaim shall contain a separate part entitled a defence to plaintiff’s claim against crossclaiming defendant. R.R.O. 1990, Reg. 194, r. 28.06 (2).
+    Consequence of Defending Against Plaintiff
+    (3) A defendant who defends against the plaintiff’s claim against the crossclaiming defendant,
+    (a) has the same rights and obligations in the action, including those in respect of discovery, trial and appeal, as a defendant to that claim; and
+    (b) is bound by any order or determination made in the main action between the plaintiff and the crossclaiming defendant. R.R.O. 1990, Reg. 194, r. 28.06 (3).
+    Time for Reply by Plaintiff
+    (4) The plaintiff’s reply, if any, to the defence to plaintiff’s claim against crossclaiming defendant shall be delivered within ten days after service of that defence. R.R.O. 1990, Reg. 194, r. 28.06 (4).
+    Consequence of Not Defending Against Plaintiff
+    (5) A defendant who does not defend against the plaintiff’s claim against the crossclaiming defendant is bound by any order or determination made in the main action between the plaintiff and the crossclaiming defendant. R.R.O. 1990, Reg. 194, r. 28.06 (5).
+  text_sha256: aac21777e082d071b8a89a3c042a0802d5df5a3f942e83abccfecf777de9180f
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK262
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 28.06 (1)
+    heading: May Defend Against Crossclaim and Against Plaintiff’s Claim Against Co-defendant
+    heading_source_line: 1
+    text: 28.06 (1) In a defence to crossclaim, the defendant may,
+    text_sha256: 79f7b98e6f17c5ad0ca643e5b3cc15db710749b757ebcba6d37dfc0ceb3cbee1
+    source_lines:
+    - 2
+  - key: subrule-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1
+    pinpoint: rule 28.06 (1) (a)
+    text: (a) defend against the crossclaim; and
+    text_sha256: 26c0ea0d70d4cf576c759716a9d0ba1e0c864553de6966a47c564317ed4a3f85
+    source_lines:
+    - 3
+  - key: subrule-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1
+    pinpoint: rule 28.06 (1) (b)
+    text: (b) where appropriate, defend against the plaintiff’s claim against the crossclaiming defendant,
+      in which case the defendant may raise any defence open to the crossclaiming defendant. R.R.O. 1990,
+      Reg. 194, r. 28.06 (1).
+    text_sha256: fe3185beb9d078746407448562e2b72e192f3177ff82a78f68340895d3be9d00
+    source_lines:
+    - 4
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 28.06 (2)
+    heading: Separate Part for Defence Against Plaintiff
+    heading_source_line: 5
+    text: (2) Where the defendant defends against the plaintiff’s claim against the crossclaiming defendant,
+      the defence to crossclaim shall contain a separate part entitled a defence to plaintiff’s claim
+      against crossclaiming defendant. R.R.O. 1990, Reg. 194, r. 28.06 (2).
+    text_sha256: 28142c43bbbbf242ea566c63255f4b3b9bc2280591a746f0cbf9dab7a533d07b
+    source_lines:
+    - 6
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 28.06 (3)
+    heading: Consequence of Defending Against Plaintiff
+    heading_source_line: 7
+    text: (3) A defendant who defends against the plaintiff’s claim against the crossclaiming defendant,
+    text_sha256: 429b1781a8fcf40b5ed14066d035847a4240134a289f2b243d1b8ad12a09efd9
+    source_lines:
+    - 8
+  - key: subrule-3.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-3
+    pinpoint: rule 28.06 (3) (a)
+    text: (a) has the same rights and obligations in the action, including those in respect of discovery,
+      trial and appeal, as a defendant to that claim; and
+    text_sha256: 89ad0215461fcf418af159ae41adddbe3a4db4d052a23e56e15326bb29adbbb3
+    source_lines:
+    - 9
+  - key: subrule-3.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-3
+    pinpoint: rule 28.06 (3) (b)
+    text: (b) is bound by any order or determination made in the main action between the plaintiff and
+      the crossclaiming defendant. R.R.O. 1990, Reg. 194, r. 28.06 (3).
+    text_sha256: 327dc834ba08c7818ed9b7cf951bc29da2616af13ac4d679e108a3b34f570b9c
+    source_lines:
+    - 10
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 28.06 (4)
+    heading: Time for Reply by Plaintiff
+    heading_source_line: 11
+    text: (4) The plaintiff’s reply, if any, to the defence to plaintiff’s claim against crossclaiming
+      defendant shall be delivered within ten days after service of that defence. R.R.O. 1990, Reg. 194,
+      r. 28.06 (4).
+    text_sha256: 2025cd69548b753c0844e43a31f2a83795f9aab043f89497fc2afd9c0eaa2cf1
+    source_lines:
+    - 12
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 28.06 (5)
+    heading: Consequence of Not Defending Against Plaintiff
+    heading_source_line: 13
+    text: (5) A defendant who does not defend against the plaintiff’s claim against the crossclaiming
+      defendant is bound by any order or determination made in the main action between the plaintiff and
+      the crossclaiming defendant. R.R.O. 1990, Reg. 194, r. 28.06 (5).
+    text_sha256: d71d5bf8e1c4bf3c352f1a1bd2f18a7990b2edcbbbd45dd36a9304a90162126c
+    source_lines:
+    - 14
+- number: '28.07'
+  title: Effect of Default of Defence to Crossclaim
+  order: 230
+  status: in_force
+  text: 28.07 Where a defendant against whom a crossclaim is made is noted in default in respect of the
+    crossclaim, the crossclaiming defendant may obtain judgment against the other defendant only at the
+    trial of the main action or on motion to a judge. R.R.O. 1990, Reg. 194, r. 28.07.
+  text_sha256: 3d9d3e6a1bf8faf746ec20ba956bef7dbe15da06edd731fe1182879ef39873d5
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK263
+- number: '28.08'
+  title: Time for Delivery of Reply to Defence to Crossclaim
+  order: 231
+  status: in_force
+  text: 28.08 A reply to defence to crossclaim (Form 28C), if any, shall be delivered within ten days
+    after service of the defence to crossclaim. R.R.O. 1990, Reg. 194, r. 28.08.
+  text_sha256: 1a1a77087e7d32de0e6fdee489b7e1423645c70385f8b34d0ade4722b8d7c00e
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK264
+- number: '28.09'
+  title: Trial of Crossclaim
+  order: 232
+  status: in_force
+  text: 28.09 A crossclaim shall be tried at or immediately after the trial of the main action, unless
+    the court orders otherwise. R.R.O. 1990, Reg. 194, r. 28.09.
+  text_sha256: 599deee73a80b2c170be9210d6435ef866a25d4396889f7c3d7e646d1c252f49
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK265
+- number: '28.10'
+  title: Prejudice or Delay to Plaintiff
+  order: 233
+  status: in_force
+  text: 28.10 A plaintiff is not to be prejudiced or unnecessarily delayed by reason of a crossclaim,
+    and on motion by the plaintiff the court may make such order or impose such terms, including an order
+    that the crossclaim proceed as a separate action, as are necessary to prevent prejudice or delay where
+    that may be done without injustice to the parties to the crossclaim. R.R.O. 1990, Reg. 194, r. 28.10.
+  text_sha256: 0cdd1d66b1300724b2b004bb7be7c4c96b46cff791b0fea8729f0c224b85dc5a
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK266
+- number: '28.11'
+  title: Application to Counterclaims and Third Party Claims
+  order: 234
+  status: in_force
+  text: 28.11 Rules 28.01 to 28.10 apply, with necessary modifications, to the assertion of a crossclaim
+    between co-defendants to a counterclaim or between third parties to a third party claim. R.R.O. 1990,
+    Reg. 194, r. 28.11.
+  text_sha256: 0503b8c85b3ee7c8d4d9d6a5d7ddb433ae0889fa252310bb9385da9c823f88db
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK267
+as_of_date: 2026-09-01
+verified_on: 2026-09-03
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK256

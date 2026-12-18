@@ -1,0 +1,51 @@
+issue_id: issue.central-south-motion-document-navigation
+name: Central South motion-document navigation
+scope: >-
+  The regional bookmark and hyperlink requirements for motion, application,
+  case-conference, and written-motion documents and the stated consequences of
+  non-compliance.
+stages:
+  - preparing navigable Central South civil hearing documents
+postures:
+  - a record, compendium, authority book, factum, affidavit, or exhibit is prepared
+factual_forks:
+  - Index links must reach the referenced tab.
+  - Affidavit and exhibit links run in both directions.
+  - Links uploaded to Case Center must survive download.
+  - The hearing judge retains discretion over listed consequences.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: affects
+    target_kind: issue
+    target_id: issue.court-document-format-and-electronic-signatures
+  - relation: affects
+    target_kind: issue
+    target_id: issue.case-center-format-compendium-and-file-distinction
+  - relation: affects
+    target_kind: issue
+    target_id: issue.costs-discretion-and-factors
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-south-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-south-pd-128
+completeness_items:
+  - Documents and hearing types covered by paragraph 128.
+  - Index, tab, affidavit, exhibit, and download-survival requirements.
+  - Every stated filing, hearing, review, and costs consequence.
+limits:
+  - >-
+    This room does not assess formatting, navigation, relevance, or whether a
+    consequence should be imposed.
+  - >-
+    It does not prepare, link, bookmark, convert, file, upload, reject, adjourn,
+    dismiss, review, or award costs.
+coverage: reviewed
+as_of_date: 2025-12-02
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-for-the-central-south-region/#Hyperlinking_and_Bookmarking_Requirements

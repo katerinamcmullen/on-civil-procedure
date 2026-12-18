@@ -1,0 +1,55 @@
+issue_id: issue.east-region-interregional-transfer
+name: East Region interregional transfer
+scope: >-
+  The written route and designated approving judges for a motion to transfer a
+  civil proceeding from another region into an East Region court centre.
+stages:
+  - seeking transfer into the East Region
+postures:
+  - a civil proceeding is in another region and an East Region centre is proposed
+factual_forks:
+  - The incoming transfer motion is in writing.
+  - The Regional Senior Judge or designate receives the motion.
+  - Each centre's Local Administrative Judge is designated to approve an incoming transfer.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: alternative_to
+    target_kind: issue
+    target_id: issue.east-region-intraregional-transfer
+  - relation: affects
+    target_kind: issue
+    target_id: issue.party-motion-to-transfer-county
+  - relation: affects
+    target_kind: issue
+    target_id: issue.transfer-motion-location-and-in-person-hearing
+  - relation: affects
+    target_kind: issue
+    target_id: issue.transferred-court-file-and-future-filings
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-east-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-east-pd-19-to-20-civil-part-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-east-pd-42-to-43-interregional-transfer
+completeness_items:
+  - Scope covering incoming interregional and intraregional transfers.
+  - Written incoming motion.
+  - Regional Senior Judge and designate route.
+  - Local Administrative Judge designation at every receiving centre.
+limits:
+  - >-
+    This room does not determine entitlement, destination, receiving capacity,
+    provincial-process compliance, or whether approval should be granted.
+  - >-
+    It does not prepare, file, hear, approve, order, or implement a transfer.
+coverage: reviewed
+as_of_date: 2025-06-30
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/practice-direction-for-the-east-region/#I_Motions_to_Transfer_a_Civil_Proceeding_under_Rule_13102_of_the_Rules_of_Civil_Procedure

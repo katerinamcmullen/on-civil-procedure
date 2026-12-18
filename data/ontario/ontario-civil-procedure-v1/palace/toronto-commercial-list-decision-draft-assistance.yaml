@@ -1,0 +1,47 @@
+issue_id: issue.toronto-commercial-list-decision-draft-assistance
+name: Toronto Commercial List decision-draft assistance
+scope: >-
+  Plaintiff or moving-party counsel's typed-draft, editable-copy, source-copy,
+  and difficult-passage highlighting assistance for an untranscribed
+  handwritten or dictated Commercial List disposition.
+stages:
+  - assisting the court after an untranscribed Commercial List disposition
+postures:
+  - an endorsement, order, or decision was handwritten or dictated but not transcribed
+factual_forks:
+  - The plaintiff or moving-party counsel supplies the assistance.
+  - The package includes typed and electronic versions plus the source material.
+  - Difficult passages are highlighted for judicial editing.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: affects
+    target_kind: issue
+    target_id: issue.order-effect-and-endorsement
+  - relation: affects
+    target_kind: issue
+    target_id: issue.order-issuance-and-delivery
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-commercial-77-decision-draft-assistance
+completeness_items:
+  - Triggering disposition types and absence of transcription.
+  - Responsible counsel.
+  - Typed draft, electronic version, source copy or media, and highlighted passages.
+limits:
+  - >-
+    This room does not interpret handwriting or dictation, decide difficulty,
+    establish accuracy, edit judicial reasons, or determine the disposition.
+  - >-
+    It does not transcribe, type, highlight, send, settle, issue, enter, or
+    revise an endorsement, order, or decision.
+coverage: reviewed
+as_of_date: 2025-10-14
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-toronto-region/#G20_Reasons_for_Decision

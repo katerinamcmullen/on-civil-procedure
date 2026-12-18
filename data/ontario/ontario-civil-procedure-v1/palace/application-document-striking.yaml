@@ -1,0 +1,48 @@
+issue_id: issue.application-document-striking
+name: Application-document striking
+scope: >-
+  Rule 38.12's incorporation of Rule 25.11, with necessary modifications, for
+  any document filed on an application.
+aliases:
+  - Rule 38.12 strike application document
+  - Rule 25.11 applies with necessary modifications
+  - document filed on application
+stages:
+  - challenging an application document
+postures:
+  - all or part of a document filed on an application is challenged
+entry_cues:
+  - application document striking or expungement
+  - incorporated Rule 25.11 grounds and relief
+governing_tests:
+  - Was the challenged document filed on an application?
+  - How does Rule 25.11 apply with necessary modifications?
+factual_forks:
+  - Rule 38.12 imports rather than repeats the Rule 25.11 regime.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.motions-and-applications
+  - relation: remedy_for
+    target_kind: issue
+    target_id: issue.application-record-contents-and-exceptions
+  - relation: affects
+    target_kind: issue
+    target_id: issue.striking-pleading-or-document-for-prejudice-scandal-or-abuse
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-38.12
+completeness_items:
+  - Rule 25.11 incorporation, necessary modifications, and every filed application document.
+limits:
+  - >-
+    This room does not determine whether a document was filed, how Rule 25.11
+    must be modified, whether a striking ground exists, or how discretion applies.
+  - >-
+    It does not reproduce Rule 25.11, prepare or decide a motion, strike or
+    amend a document, dismiss an application, or make an order.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK397

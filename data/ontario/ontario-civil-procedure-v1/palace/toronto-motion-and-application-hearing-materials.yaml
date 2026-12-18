@@ -1,0 +1,62 @@
+issue_id: issue.toronto-motion-and-application-hearing-materials
+name: Toronto motion and application hearing materials
+scope: >-
+  Toronto delivery of Case Center and hearing access, motion costs outlines,
+  Word versions of factums and draft orders, and the incorporated compendium rules.
+stages:
+  - preparing Toronto motion or application materials for a judge or associate judge
+postures:
+  - access details become available
+  - a party will seek motion costs
+  - a factum, draft order, or compendium is submitted
+factual_forks:
+  - The moving party distributes Case Center and hearing access promptly.
+  - A motion costs outline is served and filed and may not exceed three pages.
+  - Portal factums and draft orders also require Word versions.
+  - Compendiums follow Rule 4.05.3 and the provincial civil direction.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: affects
+    target_kind: issue
+    target_id: issue.case-center-scope-uploads-and-deadlines
+  - relation: affects
+    target_kind: issue
+    target_id: issue.case-center-format-compendium-and-file-distinction
+  - relation: affects
+    target_kind: issue
+    target_id: issue.costs-materials-and-assessment-directions
+  - relation: affects
+    target_kind: issue
+    target_id: issue.factum-argument-citations-and-electronic-format
+  - relation: affects
+    target_kind: issue
+    target_id: issue.draft-order-preparation-and-content
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-civil-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-civil-17-to-20-hearing-materials
+completeness_items:
+  - Case Center invitation and hearing-link recipients and timing.
+  - Motion costs-outline service, portal filing, and three-page limit.
+  - Additional Word version for portal factums and draft orders.
+  - Rule 4.05.3 and provincial paragraph 28 compendium route.
+limits:
+  - >-
+    This room does not identify every stakeholder, assess costs entitlement,
+    count pages, validate format, select compendium content, or verify access.
+  - >-
+    It does not distribute access, prepare, serve, file, convert, upload, seek,
+    assess, or award costs or other relief.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-toronto-region/#D1e_Material_Filing_Directions_for_Motions_and_Applications_before_Judges_and_Associate_Judges

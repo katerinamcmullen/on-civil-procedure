@@ -1,0 +1,78 @@
+issue_id: issue.medical-examination-motion-order-and-scope
+name: Medical-examination motion, order, and scope
+scope: >-
+  The Courts of Justice Act section 105 power and the Rules 33.01 to 33.03 route
+  for an adverse party to seek a physical or mental examination where the
+  condition is in question, including further examinations and scope disputes.
+aliases:
+  - Courts of Justice Act section 105 examination
+  - Rule 33.01 motion for medical examination
+  - Rule 33.02 order and further examinations
+  - Rule 33.03 dispute about examination scope
+  - physical or mental condition in question
+  - health practitioner named in examination order
+stages:
+  - before a medical examination
+  - medical examination
+postures:
+  - an adverse party seeks a physical or mental examination
+  - the proposed order's practitioner arrangements or purpose are considered
+  - a second or further examination is sought
+  - the parties dispute the examination's scope
+entry_cues:
+  - relevance and substance when another party first raises the condition
+  - condition in question and adverse-party motion
+  - notice to every other party
+  - time place purpose and named practitioner
+  - costs or other just terms for further examinations
+  - court determination of a scope dispute
+governing_tests:
+  - Does section 105 authorize the examination or further examination?
+  - Is the motion by an adverse party and is the condition in question?
+  - Has every other party received notice?
+  - Which practitioners must be named and what arrangements may be specified?
+  - Is a second or further examination sought and on what just terms?
+  - Is there a dispute about the scope of the examination?
+factual_forks:
+  - Section 105 supplies the examination power and a special test where another party first raises the condition.
+  - The order must name the practitioner and may state time, place, and purpose.
+  - Further examinations are discretionary and may carry just terms.
+  - A scope dispute may be determined on motion.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.discovery-and-documentary-production
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.medical-examination-information-and-attendance
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.courts-of-justice-act-105
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-33.01
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-33.02
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-33.03
+completeness_items:
+  - The section 105 examination power, further-examination power, and special allegation test.
+  - The adverse-party, condition-in-question, and notice requirements in Rule 33.01.
+  - The order content and further-examination power in Rule 33.02.
+  - The motion to determine an examination-scope dispute in Rule 33.03.
+limits:
+  - >-
+    This room does not decide whether a condition is in question, whether an
+    allegation is relevant and substantial, whether interests are adverse, or
+    whether notice is effective.
+  - >-
+    It does not predict an order, select a practitioner, set examination terms,
+    or resolve a scope dispute, and it does not cover motion procedure,
+    scheduling, professional duties, or official forms.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK324

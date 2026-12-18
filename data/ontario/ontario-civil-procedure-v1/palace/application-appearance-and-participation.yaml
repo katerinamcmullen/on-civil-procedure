@@ -1,0 +1,65 @@
+issue_id: issue.application-appearance-and-participation
+name: Application appearance and participation
+scope: >-
+  The Rule 38.07 notice-of-appearance duty, consequences of omission, limited
+  outside-Ontario jurisdiction-motion exception, and passing-accounts exception.
+aliases:
+  - Rule 38.07 notice of appearance application
+  - respondent forthwith delivers prescribed appearance notice
+  - no appearance no documents evidence examination or hearing
+  - outside Ontario Rule 17.06 motion before appearance
+  - passing accounts appearance exception
+stages:
+  - entering and maintaining respondent participation
+postures:
+  - a respondent was served with an application notice
+  - no notice of appearance was delivered
+  - an outside-Ontario respondent challenges jurisdiction before appearing
+  - the application is to pass accounts under Rule 74
+entry_cues:
+  - forthwith prescribed appearance notice
+  - loss of step notice and further documents
+  - no filing examination cross-examination or hearing without leave
+  - amended notice changing relief still served
+  - outside-service motion and passing-accounts exceptions
+governing_tests:
+  - Did the served respondent deliver the prescribed appearance notice forthwith?
+  - Which participation consequence or document-service exception applies?
+  - Did the presiding judge grant leave to be heard?
+  - Is an outside-Ontario respondent making a Rule 17.06 (1) motion before appearing?
+  - Is this a Rule 74 passing-accounts application?
+factual_forks:
+  - An amended notice changing relief remains deliverable despite nonappearance.
+  - Court order may restore service of another document and leave may restore a hearing voice.
+  - The outside-service motion may precede appearance and carries response-material service.
+  - Passing-accounts applications exclude the appearance duty and omission consequences.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.motions-and-applications
+  - relation: affects
+    target_kind: issue
+    target_id: issue.outside-service-set-aside-or-stay-motion-and-grounds
+  - relation: affects
+    target_kind: issue
+    target_id: issue.passing-accounts-responses-and-participation
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-38.07
+completeness_items:
+  - Forthwith appearance duty in subrule 38.07 (1).
+  - Every omitted-appearance consequence, exception, order, and leave branch in subrule 38.07 (2).
+  - Outside-Ontario motion timing and response-material entitlement in subrule 38.07 (3).
+  - Complete Rule 74 passing-accounts exception in subrule 38.07 (4).
+limits:
+  - >-
+    This room does not determine service, promptness, entitlement, leave,
+    document scope, examination rights, jurisdiction, or estate classification.
+  - >-
+    It does not deliver an appearance, serve or file material, examine a
+    witness, challenge jurisdiction, attend a hearing, or reproduce a form.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK391

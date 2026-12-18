@@ -1,0 +1,55 @@
+issue_id: issue.summary-judgment-evidence-weighing-credibility-and-mini-trial
+name: Summary-judgment evidence weighing, credibility, and mini-trial
+scope: >-
+  A judge's evidence-weighing, credibility, inference, and oral-evidence powers,
+  subject to the interests-of-justice trial boundary, under Rule 20.04 (2.1)
+  and (2.2).
+aliases:
+  - summary judgment weigh evidence credibility inference
+  - interests justice powers only at trial
+  - mini trial oral evidence time limit
+  - genuine issue requiring trial judicial powers
+stages:
+  - deciding whether a genuine issue requires trial
+postures:
+  - the parties have submitted evidence on the motion
+  - a judge considers evaluating evidence beyond the paper record
+entry_cues:
+  - weigh evidence
+  - evaluate deponent credibility
+  - draw reasonable inference
+  - order oral evidence with time limits
+governing_tests:
+  - Is a judge determining whether a genuine issue requires trial?
+  - Do the interests of justice require the powers to be reserved for trial?
+  - Is oral evidence needed to exercise one of the listed powers?
+  - Should presentation of oral evidence be time-limited?
+factual_forks:
+  - All submitted evidence must be considered.
+  - The interests of justice may reserve the enhanced powers for trial.
+  - Oral evidence may be ordered from one or more parties with optional limits.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.summary-judgment-genuine-issue-and-agreed-determination
+  - relation: affects
+    target_kind: issue
+    target_id: issue.summary-judgment-amount-law-and-accounting-routes
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-20.04
+completeness_items:
+  - Evidence consideration and all three enhanced powers.
+  - Interests-of-justice boundary and oral-evidence power with optional limits.
+limits:
+  - >-
+    This room does not weigh evidence, assess credibility, draw an inference,
+    determine the interests of justice, or decide whether trial is required.
+  - >-
+    It does not order or receive oral evidence, set time limits, conduct a
+    mini-trial, decide the motion, or make an order.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK175

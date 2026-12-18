@@ -1,0 +1,55 @@
+issue_id: issue.delay-dismissal-subsequent-action-and-unpaid-costs-stay
+name: Delay dismissal, subsequent action, and unpaid-costs stay
+scope: >-
+  The ordinary effect of delay dismissal on a subsequent action and the
+  discretionary stay for unpaid dismissal costs under Rule 24.05.
+aliases:
+  - delay dismissal not defence subsequent action
+  - dismissal order provides otherwise
+  - same subject matter parties unpaid costs stay
+stages:
+  - considering a subsequent action after delay dismissal
+  - addressing unpaid costs from the dismissed action
+postures:
+  - delay dismissal is asserted as a defence to a subsequent action
+  - a plaintiff whose action was dismissed with costs brings a matched later action
+entry_cues:
+  - no-defence rule and dismissal-order exception
+  - unpaid costs from delay-dismissed action
+  - stay of later action until payment
+governing_tests:
+  - Does the dismissal order alter the ordinary later-action effect?
+  - Does the later action involve the same subject matter?
+  - Are the parties the same or their representatives or successors in interest?
+  - Was the earlier action dismissed with unpaid costs before the later action began?
+factual_forks:
+  - Delay dismissal ordinarily does not defend against a later action.
+  - The dismissal order can provide otherwise.
+  - A qualifying later action may be stayed until the earlier costs are paid.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.action-delay-dismissal-availability-and-mandatory-threshold
+  - relation: affects
+    target_kind: issue
+    target_id: issue.stay-effect-and-enforcement
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-24.05
+completeness_items:
+  - Delay dismissal, later action, defence effect, dismissal order, and exception.
+  - >-
+    Costs award, non-payment, subject matter, participants, timing, court power,
+    stay, and payment endpoint.
+limits:
+  - >-
+    This room does not determine the effect of an order, identity of subject
+    matter or participants, costs status, payment, or stay merits.
+  - >-
+    It does not commence or defend an action, interpret an order, calculate
+    costs, seek or impose a stay, record payment, or make an order.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK205

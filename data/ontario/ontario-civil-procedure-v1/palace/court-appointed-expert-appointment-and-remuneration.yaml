@@ -1,0 +1,68 @@
+issue_id: issue.court-appointed-expert-appointment-and-remuneration
+name: Court-appointed expert appointment and remuneration
+scope: >-
+  Rule 52.03's appointment, selection, instructions, Rules-based enabling order,
+  remuneration, initial payment responsibility, and opposed-motion security.
+aliases:
+  - Rule 52.03 court appointed independent expert
+  - judge initiative or party motion expert appointment
+  - agreed expert instructions property inspection
+  - expert report attendance remuneration payment security
+stages:
+  - preparing for trial
+  - appointing an independent expert
+postures:
+  - a party moves for an independent expert
+  - a judge considers appointment on initiative
+  - the parties may agree on an expert
+  - instructions or a property inspection may be required
+  - remuneration, initial responsibility, or security is being set
+entry_cues:
+  - one or more experts at any time
+  - fact or opinion relevant to an action issue
+  - judge names expert agreed where possible
+  - instructions and necessary further orders
+  - report fee and trial attendance amount
+  - opposed motion security for remuneration
+governing_tests:
+  - Is appointment sought by party motion or considered on judicial initiative?
+  - What relevant fact or opinion question will the independent expert address?
+  - Is an expert agreed by the parties available for the judge to name?
+  - What instructions and Rules-based enabling orders are necessary?
+  - What report fee and trial-attendance amount form the remuneration?
+  - Who bears initial payment responsibility, and is security sought on an opposed motion?
+factual_forks:
+  - A judge may appoint one or more independent experts at any time.
+  - The judge names the expert and uses an agreed expert where possible.
+  - The appointment order gives instructions and may support them with further orders.
+  - The appointing judge fixes remuneration and initial payment responsibility.
+  - An opposed party motion permits just security as an appointment condition.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.trial-and-evidence
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.court-appointed-expert-report-and-trial-use
+  - relation: affects
+    target_kind: issue
+    target_id: issue.property-inspection-order
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-52.03
+completeness_items:
+  - Initiator, timing, number, independence, inquiry, relevance, and issue elements.
+  - Judicial naming, party agreement, instructions, and Rules-based enabling orders.
+  - Report fee, attendance amount, initial responsibility, opposition, and security.
+limits:
+  - >-
+    This room does not decide expert independence, relevance, agreement,
+    necessary instructions, remuneration, responsibility, or just security.
+  - >-
+    It does not bring or decide a motion, appoint or instruct an expert, make an
+    inspection order, fix or collect payment, or apply authority outside the Rules.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK500

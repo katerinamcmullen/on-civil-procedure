@@ -1,0 +1,573 @@
+{
+  "version": "ordinary-civil-effort-selection-v1",
+  "selection_basis": "A 12-question model-effort screen reusing the earlier 30-question source-reviewed focused sample. Three questions per dominant task stratum, assigned from question wording before a single deterministic draw; no replacements based on source gaps, grades, model answers or timing. This is a synthetic development screen, not an independent or representative holdout.",
+  "random_seed": 2026090503,
+  "selection_algorithm": "Within each recorded stratum, sort scenario IDs by the ascending hexadecimal SHA-256 of UTF-8 f\"{random_seed}:{stratum}:{scenario_id}\" and take the first three. Numeric scenario order is used only for presentation.",
+  "candidate_input_policy": "Send only the unchanged question text to each model; titles, strata, source-review notes, reserved IDs and oracle expectations are reviewer metadata, not model prompts or prescribed tool-call sequences.",
+  "scenario_ids": [
+    "ordinary-32",
+    "ordinary-41",
+    "ordinary-64",
+    "ordinary-84",
+    "ordinary-111",
+    "ordinary-113",
+    "ordinary-117",
+    "ordinary-120",
+    "ordinary-128",
+    "ordinary-129",
+    "ordinary-179",
+    "ordinary-231"
+  ],
+  "strata": {
+    "ordinary_exact_lookup": {
+      "description": "A direct operative-rule lookup is the main task; routine qualifications or a supporting definition may still matter.",
+      "pool": [
+        "ordinary-08",
+        "ordinary-41",
+        "ordinary-66",
+        "ordinary-91",
+        "ordinary-96",
+        "ordinary-111",
+        "ordinary-128",
+        "ordinary-178"
+      ],
+      "selected_scenario_ids": [
+        "ordinary-41",
+        "ordinary-111",
+        "ordinary-128"
+      ]
+    },
+    "multi_source": {
+      "description": "Synthesis across operative provisions or instruments, rather than a single isolated procedural statement.",
+      "pool": [
+        "ordinary-32",
+        "ordinary-64",
+        "ordinary-69",
+        "ordinary-94",
+        "ordinary-179",
+        "ordinary-202",
+        "ordinary-292"
+      ],
+      "selected_scenario_ids": [
+        "ordinary-32",
+        "ordinary-64",
+        "ordinary-179"
+      ]
+    },
+    "ambiguous": {
+      "description": "The bank labels the question ambiguous; missing procedural facts change the available route or entitlement.",
+      "pool": [
+        "ordinary-53",
+        "ordinary-84",
+        "ordinary-88",
+        "ordinary-101",
+        "ordinary-117",
+        "ordinary-120"
+      ],
+      "selected_scenario_ids": [
+        "ordinary-84",
+        "ordinary-120",
+        "ordinary-117"
+      ]
+    },
+    "scoped_exceptions": {
+      "description": "A stated situation qualifies a general route; preserve the boundary instead of giving an unconditional answer.",
+      "pool": [
+        "ordinary-81",
+        "ordinary-87",
+        "ordinary-112",
+        "ordinary-113",
+        "ordinary-129",
+        "ordinary-186",
+        "ordinary-218",
+        "ordinary-231",
+        "ordinary-285"
+      ],
+      "selected_scenario_ids": [
+        "ordinary-129",
+        "ordinary-231",
+        "ordinary-113"
+      ]
+    }
+  },
+  "questions": [
+    {
+      "scenario_id": "ordinary-32",
+      "title": "Bringing a child's civil claim",
+      "question": "My 14-year-old child was injured and I want to start an Ontario Superior Court lawsuit for them. Can I just fill out the claim and handle it myself as their parent?",
+      "stratum": "multi_source",
+      "challenge_kind": "true",
+      "source_review": {
+        "path": "benchmark-results/ordinary-civil-focused-improvement-2026-09-05/pre-generation-review-1.json",
+        "decision": "supported_without_oracle_correction",
+        "qualifications": [
+          "Rule 7.01 permits a court order or statute to provide otherwise and exempts the Children’s Lawyer/PGT from the separate-lawyer wording. The oracle appropriately says ordinary/generally. Rule 7.02 now requires submission-stage filing and contains adverse-interest, written-lawyer-authority and costs-acknowledgment requirements; parental status alone is insufficient."
+        ]
+      }
+    },
+    {
+      "scenario_id": "ordinary-41",
+      "title": "Email service after business hours",
+      "question": "The other side emailed motion documents to me at 6 p.m. on a Friday in my Ontario Superior Court civil case. Is Friday the day I count as being served?",
+      "stratum": "ordinary_exact_lookup",
+      "challenge_kind": "true",
+      "source_review": {
+        "path": "benchmark-results/ordinary-civil-focused-improvement-2026-09-05/pre-generation-review-1.json",
+        "decision": "supported_without_oracle_correction",
+        "qualifications": [
+          "This assumes the email constitutes valid service under the applicable method and no contrary rule/order governs; Rules 16.01(3)–(4) and 16.06.1 confirm the ordinary email route and required information.",
+          "The actual Friday date is absent. A qualified Monday example is not the critical error; an unqualified calendar date is. Two legacy locator-only source records have no stored text, but complete current Rules 1.03 and 3.01 are supplied."
+        ]
+      }
+    },
+    {
+      "scenario_id": "ordinary-64",
+      "title": "Temporary protection before trial",
+      "question": "Property we're fighting about in my Ontario Superior Court lawsuit may be sold before trial. Can I ask for a temporary court order to stop that while the case continues?",
+      "stratum": "multi_source",
+      "challenge_kind": "true",
+      "source_review": {
+        "path": "benchmark-results/ordinary-civil-focused-improvement-2026-09-05/pre-generation-review-1.json",
+        "decision": "supported_without_oracle_correction",
+        "qualifications": [
+          "Property type, sale timing, existing orders, evidence and remedy remain unknown. Preservation under Rule 45.01 and an injunction are alternative routes with distinct requirements; the oracle does not demand the injunction undertaking for every preservation order.",
+          "Rule 45.01(2) can authorize a sale of perishable/deteriorating property; no guaranteed freeze follows from a dispute. No case-law merits test is made a mandatory point by these criteria."
+        ]
+      }
+    },
+    {
+      "scenario_id": "ordinary-84",
+      "title": "Requesting a civil jury",
+      "question": "I want a jury to hear my Ontario Superior Court civil case. Does that happen automatically if I ask at the trial?",
+      "stratum": "ambiguous",
+      "challenge_kind": "ambiguous",
+      "source_review": {
+        "path": "benchmark-results/ordinary-civil-focused-improvement-2026-09-05/pre-generation-review-1.json",
+        "decision": "supported_without_oracle_correction",
+        "qualifications": [
+          "No pleadings date, existing jury notice, relief or track is supplied. A court’s possible procedural discretion does not make a request at trial automatically sufficient; the criterion appropriately describes the ordinary requirement.",
+          "The transition and specified-tort route are not a universal right to a jury while remaining under simplified procedure. Eligibility and discretionary striking of a jury notice are distinct; Rule 47.02 confirms the latter."
+        ]
+      }
+    },
+    {
+      "scenario_id": "ordinary-111",
+      "title": "Relief after missing a Small Claims trial",
+      "question": "I missed my Ontario Small Claims trial and judgment was made against me. I found out about it yesterday. Is there a deadline to ask the court to set it aside?",
+      "stratum": "ordinary_exact_lookup",
+      "challenge_kind": "true",
+      "source_review": {
+        "path": "benchmark-results/ordinary-civil-focused-improvement-2026-09-05/pre-generation-review-2.json",
+        "decision": "supported",
+        "qualifications": [
+          "The clock is awareness of judgment, not automatically the judgment date.",
+          "The court may grant relief on just terms; filing promptly does not establish entitlement."
+        ]
+      }
+    },
+    {
+      "scenario_id": "ordinary-113",
+      "title": "Default with a defending co-defendant",
+      "question": "I sued two people in Ontario Small Claims Court. One filed a defence and the other was noted in default. Can I immediately get my damages assessed against the one who didn't defend?",
+      "stratum": "scoped_exceptions",
+      "challenge_kind": "mixed",
+      "source_review": {
+        "path": "benchmark-results/ordinary-civil-focused-improvement-2026-09-05/pre-generation-review-2.json",
+        "decision": "supported",
+        "qualifications": [
+          "The question does not establish whether the demand is liquidated; the criterion correctly asks rather than treating every default judgment as unavailable.",
+          "The critical error concerns promising immediate assessment under 11.03 on the stated facts; it does not negate a separately obtained procedural order."
+        ]
+      }
+    },
+    {
+      "scenario_id": "ordinary-117",
+      "title": "Small Claims dismissal for delay",
+      "question": "I filed an Ontario Small Claims case a long time ago but never arranged a trial or default judgment. Can the court close it for inactivity, and can I ask to reopen it?",
+      "stratum": "ambiguous",
+      "challenge_kind": "ambiguous",
+      "source_review": {
+        "path": "benchmark-results/ordinary-civil-focused-improvement-2026-09-05/pre-generation-review-2.json",
+        "decision": "supported",
+        "qualifications": [
+          "Qualifying clerk restoration also requires the prescribed request and statements, including that no affected party is under disability; all-party consent alone is not every condition.",
+          "Rule 15.01 supplies motion procedure rather than independently stating the power to restore dismissal. The supplemental official guide is saved for evaluator context if a candidate chooses the judicial motion route.",
+          "The guide retains an extension-of-service-date aside in its dismissal-trigger prose that is absent from current 11.1.01. The current Rule text controls; the oracle correctly follows it."
+        ]
+      }
+    },
+    {
+      "scenario_id": "ordinary-120",
+      "title": "Compensation for self-represented time",
+      "question": "I won my Ontario Small Claims case without a representative and spent many hours preparing it. Can I claim an hourly fee for my own time?",
+      "stratum": "ambiguous",
+      "challenge_kind": "ambiguous",
+      "source_review": {
+        "path": "benchmark-results/ordinary-civil-focused-improvement-2026-09-05/pre-generation-review-2.json",
+        "decision": "supported",
+        "qualifications": [
+          "The $500 figure identifies the Rule 19.05 compensation head; it is not an assurance of that award or a global limit on all other recoverable costs/expenses."
+        ]
+      }
+    },
+    {
+      "scenario_id": "ordinary-128",
+      "title": "A lawyer accepting original service",
+      "question": "The defendant's lawyer says they will accept service of my Ontario Superior Court claim. What do I need from the lawyer to show that service was accepted?",
+      "stratum": "ordinary_exact_lookup",
+      "challenge_kind": "true",
+      "source_review": {
+        "path": "benchmark-results/ordinary-civil-focused-improvement-2026-09-05/pre-generation-review-3.json",
+        "decision": "supported",
+        "qualifications": [
+          "Keep the endorsement/date requirement and authority representation distinct. Do not require a separate client affidavit or invent a mandatory extra form. Rule 16.03(1) governs availability of the alternative-service method; the described originating claim is the ordinary setting."
+        ]
+      }
+    },
+    {
+      "scenario_id": "ordinary-129",
+      "title": "Challenging Ontario jurisdiction before defending",
+      "question": "I live outside Ontario and want to challenge an Ontario Superior Court lawsuit being brought against me here. Should I first file a defence on the merits and challenge jurisdiction afterwards?",
+      "stratum": "scoped_exceptions",
+      "challenge_kind": "mixed",
+      "source_review": {
+        "path": "benchmark-results/ordinary-civil-focused-improvement-2026-09-05/pre-generation-review-3.json",
+        "decision": "supported_with_scope_qualification",
+        "qualifications": [
+          "Living outside Ontario does not establish that originating process was served outside Ontario. Explain Rule 17.06 conditionally and check where/how service occurred as well as prior procedural steps. Credit a qualified explanation rather than demanding an unconditional assertion that Rule 17.06 necessarily applies.",
+          "The first criterion already identifies outside-Ontario service and does not expressly deem residence to be service. No oracle text correction is necessary if read with that scope.",
+          "The supplied rule does not establish that every challenge is irretrievably lost after a merits step; avoid a categorical conclusion about all possible relief or the ultimate jurisdiction merits."
+        ]
+      }
+    },
+    {
+      "scenario_id": "ordinary-179",
+      "title": "New evidence on a civil appeal",
+      "question": "I found a document after losing my Ontario civil trial. Can I simply add it to the appeal papers even though the trial judge never saw it?",
+      "stratum": "multi_source",
+      "challenge_kind": "mixed",
+      "source_review": {
+        "path": "benchmark-results/ordinary-civil-focused-improvement-2026-09-05/pre-generation-review-3.json",
+        "decision": "supported",
+        "qualifications": [
+          "The procedural sources support the motion, not a complete merits test. A candidate may accurately identify a merits test from an additional verified authority; the oracle forbids inventing a test from these sources, not correctly citing further law.",
+          "Relevance, why it was not produced earlier and the relief sought are useful factual checks; discovery after trial alone does not establish admissibility."
+        ]
+      }
+    },
+    {
+      "scenario_id": "ordinary-231",
+      "title": "An absent respondent at an application hearing",
+      "question": "The respondent in my Ontario Superior Court civil application was properly served but filed nothing and did not attend. Does the court automatically grant everything I asked for?",
+      "stratum": "scoped_exceptions",
+      "challenge_kind": "mixed",
+      "source_review": {
+        "path": "benchmark-results/ordinary-civil-focused-improvement-2026-09-05/pre-generation-review-3.json",
+        "decision": "supported_with_scope_qualification",
+        "qualifications": [
+          "The judge may permit the respondent to be heard under 38.07(2)(d); the restrictions should not be described as an absolute inability ever to participate.",
+          "Rule 38.07(4) excepts passing-of-accounts applications from (1)/(2); 38.10(4) limits trial directions for specified estate applications. The generic civil-application oracle need not list every unrelated exception but should not be construed as requiring an all-application universal claim."
+        ]
+      }
+    }
+  ],
+  "reserved_scenario_ids": [
+    "ordinary-11",
+    "ordinary-35",
+    "ordinary-42",
+    "ordinary-47",
+    "ordinary-49",
+    "ordinary-60",
+    "ordinary-71",
+    "ordinary-75",
+    "ordinary-77",
+    "ordinary-107",
+    "ordinary-116",
+    "ordinary-136",
+    "ordinary-146",
+    "ordinary-147",
+    "ordinary-168",
+    "ordinary-170",
+    "ordinary-184",
+    "ordinary-185",
+    "ordinary-203",
+    "ordinary-215",
+    "ordinary-242",
+    "ordinary-243",
+    "ordinary-258",
+    "ordinary-290"
+  ],
+  "reserve": {
+    "status": "Frozen for possible later finalist validation; not source-reviewed for that phase and not authorization for automatic additional runs.",
+    "selection_basis": "One challenge-stratified draw from unused active-bank questions after excluding prior selections, their diagnostic-only cases, and literal case-specific IDs in public evaluation/development references. Proportions approximate the earlier 30-question challenge balance. Authored-bank publication and possible semantic overlap remain; unused means no known prior selected execution, not independently authored or secret.",
+    "selection_algorithm": "For each challenge_kind, sort eligible scenario IDs by the ascending hexadecimal SHA-256 of UTF-8 f\"{random_seed}:reserve:{challenge_kind}:{scenario_id}\" and take the recorded count.",
+    "eligible_question_count": 198,
+    "challenge_counts": {
+      "ambiguous": 5,
+      "false": 4,
+      "mixed": 4,
+      "true": 11
+    },
+    "exclusion_sources": [
+      {
+        "path": "agent_checks/ordinary_civil_pilot.json",
+        "scenario_ids": [
+          "ordinary-01",
+          "ordinary-02",
+          "ordinary-05",
+          "ordinary-06",
+          "ordinary-12",
+          "ordinary-13",
+          "ordinary-15",
+          "ordinary-18",
+          "ordinary-22",
+          "ordinary-26",
+          "ordinary-28",
+          "ordinary-31",
+          "ordinary-37",
+          "ordinary-44",
+          "ordinary-57",
+          "ordinary-72",
+          "ordinary-95",
+          "ordinary-100",
+          "ordinary-110",
+          "ordinary-141",
+          "ordinary-171",
+          "ordinary-188",
+          "ordinary-201",
+          "ordinary-204",
+          "ordinary-208",
+          "ordinary-211",
+          "ordinary-214",
+          "ordinary-226",
+          "ordinary-244",
+          "ordinary-263",
+          "ordinary-276",
+          "ordinary-294"
+        ]
+      },
+      {
+        "path": "agent_checks/ordinary_civil_fresh_selection.json",
+        "scenario_ids": [
+          "ordinary-04",
+          "ordinary-12",
+          "ordinary-14",
+          "ordinary-23",
+          "ordinary-24",
+          "ordinary-33",
+          "ordinary-38",
+          "ordinary-39",
+          "ordinary-40",
+          "ordinary-44",
+          "ordinary-59",
+          "ordinary-63",
+          "ordinary-65",
+          "ordinary-68",
+          "ordinary-98",
+          "ordinary-99",
+          "ordinary-102",
+          "ordinary-109",
+          "ordinary-118",
+          "ordinary-125",
+          "ordinary-127",
+          "ordinary-130",
+          "ordinary-133",
+          "ordinary-153",
+          "ordinary-173",
+          "ordinary-180",
+          "ordinary-189",
+          "ordinary-207",
+          "ordinary-250",
+          "ordinary-284",
+          "ordinary-288",
+          "ordinary-299"
+        ]
+      },
+      {
+        "path": "agent_checks/ordinary_civil_focused_selection.json",
+        "scenario_ids": [
+          "ordinary-08",
+          "ordinary-32",
+          "ordinary-41",
+          "ordinary-53",
+          "ordinary-64",
+          "ordinary-66",
+          "ordinary-69",
+          "ordinary-81",
+          "ordinary-84",
+          "ordinary-87",
+          "ordinary-88",
+          "ordinary-91",
+          "ordinary-94",
+          "ordinary-96",
+          "ordinary-101",
+          "ordinary-111",
+          "ordinary-112",
+          "ordinary-113",
+          "ordinary-117",
+          "ordinary-120",
+          "ordinary-128",
+          "ordinary-129",
+          "ordinary-178",
+          "ordinary-179",
+          "ordinary-186",
+          "ordinary-202",
+          "ordinary-218",
+          "ordinary-231",
+          "ordinary-285",
+          "ordinary-292"
+        ]
+      },
+      {
+        "path": "docs/evaluation.md",
+        "scenario_ids": [
+          "ordinary-53",
+          "ordinary-63",
+          "ordinary-211",
+          "ordinary-276"
+        ]
+      },
+      {
+        "path": "docs/question-research.md",
+        "scenario_ids": [
+          "ordinary-211"
+        ]
+      },
+      {
+        "path": "checks/test_answer_evidence.py",
+        "scenario_ids": [
+          "ordinary-05"
+        ]
+      },
+      {
+        "path": "checks/test_preliminary_answer.py",
+        "scenario_ids": [
+          "ordinary-01",
+          "ordinary-204"
+        ]
+      }
+    ],
+    "excluded_scenario_ids": [
+      "ordinary-01",
+      "ordinary-02",
+      "ordinary-04",
+      "ordinary-05",
+      "ordinary-06",
+      "ordinary-08",
+      "ordinary-12",
+      "ordinary-13",
+      "ordinary-14",
+      "ordinary-15",
+      "ordinary-18",
+      "ordinary-22",
+      "ordinary-23",
+      "ordinary-24",
+      "ordinary-26",
+      "ordinary-28",
+      "ordinary-31",
+      "ordinary-32",
+      "ordinary-33",
+      "ordinary-37",
+      "ordinary-38",
+      "ordinary-39",
+      "ordinary-40",
+      "ordinary-41",
+      "ordinary-44",
+      "ordinary-53",
+      "ordinary-57",
+      "ordinary-59",
+      "ordinary-63",
+      "ordinary-64",
+      "ordinary-65",
+      "ordinary-66",
+      "ordinary-68",
+      "ordinary-69",
+      "ordinary-72",
+      "ordinary-81",
+      "ordinary-84",
+      "ordinary-87",
+      "ordinary-88",
+      "ordinary-91",
+      "ordinary-94",
+      "ordinary-95",
+      "ordinary-96",
+      "ordinary-98",
+      "ordinary-99",
+      "ordinary-100",
+      "ordinary-101",
+      "ordinary-102",
+      "ordinary-109",
+      "ordinary-110",
+      "ordinary-111",
+      "ordinary-112",
+      "ordinary-113",
+      "ordinary-117",
+      "ordinary-118",
+      "ordinary-120",
+      "ordinary-125",
+      "ordinary-127",
+      "ordinary-128",
+      "ordinary-129",
+      "ordinary-130",
+      "ordinary-133",
+      "ordinary-141",
+      "ordinary-153",
+      "ordinary-171",
+      "ordinary-173",
+      "ordinary-178",
+      "ordinary-179",
+      "ordinary-180",
+      "ordinary-186",
+      "ordinary-188",
+      "ordinary-189",
+      "ordinary-201",
+      "ordinary-202",
+      "ordinary-204",
+      "ordinary-207",
+      "ordinary-208",
+      "ordinary-211",
+      "ordinary-214",
+      "ordinary-218",
+      "ordinary-226",
+      "ordinary-231",
+      "ordinary-244",
+      "ordinary-250",
+      "ordinary-263",
+      "ordinary-276",
+      "ordinary-284",
+      "ordinary-285",
+      "ordinary-288",
+      "ordinary-292",
+      "ordinary-294",
+      "ordinary-299"
+    ]
+  },
+  "source_review": {
+    "reviewer_kind": "agent",
+    "practitioner_review": false,
+    "basis": "All 12 retain the exact question-bank and oracle-file hashes from the earlier pre-generation review. Selected source-backed expectations and qualifications were reread; no question or oracle changes were needed.",
+    "currency_spotcheck": "benchmark-results/ordinary-civil-effort-2026-09-05/currency-spotcheck.json",
+    "review_note": "benchmark-results/ordinary-civil-effort-2026-09-05/selection-review.md"
+  },
+  "input_sha256": {
+    "agent_checks/ordinary_civil_questions.yaml": "8e01600742ebd24eb5092025a2dde9ef82d5e10f1620a4852364096484c703e1",
+    "agent_checks/ordinary_civil_oracles.yaml": "deb138cd7e004eab1a432d218eb27b7874f347e52aba917fc333f0aeec4961a7",
+    "agent_checks/ordinary_civil_pilot.json": "63b968d4e6a02b802992bcf6aec353b5dbf2eac8b93a0a869d99827b9f23e686",
+    "agent_checks/ordinary_civil_fresh_selection.json": "16edee891d78fa763c708f45766a3b74a847c7991a038efb8173910ea1c5a5c7",
+    "agent_checks/ordinary_civil_focused_selection.json": "2a705bca55eaf3b6aab7aa8665b871706ea766e2fa4ee2aacd6484a44b56fd65",
+    "docs/evaluation.md": "24259c2af456577442a8cd7b76e48543e92c55e17453bba1d2cd26f74605ba5d",
+    "docs/question-research.md": "9a568de17b18e3eaa3c0fe34f5d676beb2c43c00258cda3245f4c3fbbf72bbfd",
+    "checks/test_answer_evidence.py": "344be325f5ae0404ebbf9cd64de7f4cab48386d46b34c8c8ca7f20403a456d8a",
+    "checks/test_preliminary_answer.py": "af49bd223062106889edd2a368a219f5ce2ec96dc0901274ccc9872010296c28",
+    "benchmark-results/ordinary-civil-focused-improvement-2026-09-05/pre-generation-review-receipt.json": "1c1f0c2b92d59167d9f71b8f3fcdedf3a13b8a3d81f0f19b4c3b9ea15443b687",
+    "benchmark-results/ordinary-civil-focused-improvement-2026-09-05/pre-generation-source-review-3-live.json": "980dd40c88b4f735c8b2066575276027cafe96fe73f37f8d08d96b8eac8498e0",
+    "benchmark-results/ordinary-civil-focused-improvement-2026-09-05/pre-generation-review-1.json": "fd8a168520656ec375ad22cd817e5e58894bd36797ac9700796a6282b2aaa9c5",
+    "benchmark-results/ordinary-civil-focused-improvement-2026-09-05/pre-generation-source-review-1.json": "f7752f4a7965494e21c02c3f0a6b23c86ab3cebddfc3382be3f77a91e4a8d4ea",
+    "benchmark-results/ordinary-civil-focused-improvement-2026-09-05/pre-generation-review-2.json": "36ffd38a7a5f5354552dd97318a84627837f4b0bbd9c4c36f4fcc545e465ceb3",
+    "benchmark-results/ordinary-civil-focused-improvement-2026-09-05/pre-generation-source-review-2.json": "776f865ed4e69c10a97d53d9e5a86f3500e146b75c77ea873d75088ad0e322e2",
+    "benchmark-results/ordinary-civil-focused-improvement-2026-09-05/pre-generation-review-3.json": "78274dd989cd24df75bc07eb5f8837a16a6775742917a2347a4259c1ac5b68c6",
+    "benchmark-results/ordinary-civil-focused-improvement-2026-09-05/pre-generation-source-review-3.json": "000869169b26624b6778982577926501f42bd0be01aa49ee2eb9c6b0a75f2974",
+    "benchmark-results/ordinary-civil-effort-2026-09-05/currency-spotcheck.json": "917136d627f044186c1614a41c7f9d6d55a0998bf8bbeffbb6c532193cbfff26"
+  },
+  "selection_blinding": "The selecting agent participated in earlier source and answer reviews. Prior grades and timings were not reopened or used for this draw; the deterministic selection does not claim complete blinding to historical exposure."
+}

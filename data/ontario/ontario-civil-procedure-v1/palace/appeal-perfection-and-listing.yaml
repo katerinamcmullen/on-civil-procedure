@@ -1,0 +1,62 @@
+issue_id: issue.appeal-perfection-and-listing
+name: Appeal perfection and listing
+scope: >-
+  Perfection periods and materials, original-record motions, special
+  directions, certificate of perfection, and listing under Rule 61.09.
+aliases:
+  - Rule 61.09 perfecting appeal
+  - thirty or sixty day appeal perfection
+  - certificate of perfection and listing
+stages:
+  - perfecting an appeal
+  - listing a perfected appeal
+postures:
+  - no transcript is required
+  - a transcript is required and completion notice was received
+  - a party seeks an original record or exhibit
+  - the appeal has been perfected and is ready to list
+entry_cues:
+  - thirty days after notice filing
+  - sixty days after transcript completion notice
+  - serve and file appeal materials
+  - certificate of perfection and hearing list
+governing_tests:
+  - Which Rule 61.09 perfection trigger applies?
+  - Were all prescribed materials served and filed with proof before the certificate of perfection was served and filed with proof?
+  - Is an order for an original record or exhibit needed?
+  - Has a judge given special directions varying the material rules?
+factual_forks:
+  - No-transcript and transcript-required appeals have different triggers and periods.
+  - Original records and exhibits are sent only if an appellate judge orders it.
+  - Perfection leads the Registrar to list the appeal and notify certificate-listed persons.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.appeals-and-review
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.respondent-factum-compendium-and-cross-appeal-response
+  - relation: affects
+    target_kind: issue
+    target_id: issue.appeal-delay-dismissal
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-61.09
+completeness_items:
+  - Alternative perfection periods under subrule 61.09 (1).
+  - Original record and exhibit motion under subrule 61.09 (2).
+  - Service and filing under subrule 61.09 (3), followed by the certificate requirements and email fields under subrule 61.09 (3.1).
+  - Special directions and listing under subrules 61.09 (4) and (5).
+limits:
+  - >-
+    This room does not decide whether a transcript is required, whether an
+    original item is necessary, whether materials comply, or whether special
+    directions are in the interest of justice.
+  - >-
+    It does not calculate a perfection date, assemble or file materials, issue
+    a certificate, or list an appeal.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK614

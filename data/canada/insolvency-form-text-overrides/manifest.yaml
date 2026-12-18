@@ -1,0 +1,234 @@
+schema_version: '1'
+overrides:
+- requested_url: https://ised-isde.canada.ca/site/office-superintendent-bankruptcy/sites/default/files/attachments/2022/Form-2-EN-2015.pdf
+  source_sha256: 5e448eb90668dc34b0b36d16b59ed9eaee48adda45946a7dd5cb88b60c58429f
+  text_file: osb-2.txt
+  reason: PDF without an extractable text layer
+- requested_url: https://ised-isde.canada.ca/site/office-superintendent-bankruptcy/sites/default/files/attachments/2022/Form-3-EN-2015.pdf
+  source_sha256: 9efbb6f98a295e4371545c29a651997b7f1345f75bcee5cb231e2e1f440b46f0
+  text_file: osb-3.txt
+  reason: PDF without an extractable text layer
+- requested_url: https://ised-isde.canada.ca/site/office-superintendent-bankruptcy/sites/default/files/attachments/2022/Form-4-2016-02-09.pdf
+  source_sha256: 817589bbda2daa9ea7f705cfacb24252cabedce82df04967a73f2ab34c36150b
+  text_file: osb-4.txt
+  reason: PDF without an extractable text layer
+- requested_url: https://ised-isde.canada.ca/site/office-superintendent-bankruptcy/sites/default/files/attachments/2022/Form10.pdf
+  source_sha256: 4caadccb52262b8d2647a16b2fbbe4a678e790a7576b54841872a2fcb87f4712
+  text_file: osb-10.txt
+  reason: PDF without an extractable text layer
+- requested_url: https://ised-isde.canada.ca/site/office-superintendent-bankruptcy/sites/default/files/attachments/2022/Form11.pdf
+  source_sha256: 295d57b150e3033373b6d36c2196a9e9a05ceb73dad135a2c06e6fce4239bebd
+  text_file: osb-11.txt
+  reason: PDF without an extractable text layer
+- requested_url: https://ised-isde.canada.ca/site/office-superintendent-bankruptcy/sites/default/files/attachments/2022/Form12.pdf
+  source_sha256: ae07d63a03767f5a6a5134cfde6c1b9e7d683b1a6ee7e96ef08a6aeea735aa90
+  text_file: osb-12.txt
+  reason: PDF without an extractable text layer
+- requested_url: https://ised-isde.canada.ca/site/office-superintendent-bankruptcy/sites/default/files/attachments/2022/Form13.pdf
+  source_sha256: 695fc1e932e54f8ea6dfd1f439a3345d593c17fadbcde9b7c4e1fe2408db4c5e
+  text_file: osb-13.txt
+  reason: PDF without an extractable text layer
+- requested_url: https://ised-isde.canada.ca/site/office-superintendent-bankruptcy/sites/default/files/attachments/2022/Form15.pdf
+  source_sha256: 13b186a40cfb8e87ae3daf3b9bac8d526e0c6fcc5ce916bfd327ebec236ea34f
+  text_file: osb-15.txt
+  reason: PDF without an extractable text layer
+- requested_url: https://ised-isde.canada.ca/site/office-superintendent-bankruptcy/sites/default/files/attachments/2022/Form16.pdf
+  source_sha256: 5f461308740bb4b49e07dce5f4945c7c9ffb5312e22cb458552acc82e60e4798
+  text_file: osb-16.txt
+  reason: PDF without an extractable text layer
+- requested_url: https://ised-isde.canada.ca/site/office-superintendent-bankruptcy/sites/default/files/attachments/2022/Form17.pdf
+  source_sha256: 14b39cf3c3397cdbdca040730334ad98b16abcb6c5f5f4be062deda5c3de91ca
+  text_file: osb-17.txt
+  reason: PDF without an extractable text layer
+- requested_url: https://ised-isde.canada.ca/site/office-superintendent-bankruptcy/sites/default/files/attachments/2022/Form19.pdf
+  source_sha256: 9518689edd40ab245819ff048a92345e1a3492ab00181015fb62ba4555572555
+  text_file: osb-19.txt
+  reason: PDF without an extractable text layer
+- requested_url: https://ised-isde.canada.ca/site/office-superintendent-bankruptcy/sites/default/files/attachments/2022/Form20.1.pdf
+  source_sha256: 5e82a55bee2872638948cd2196e14ee095b74dcd2f80374ccaaf1af45c9963ea
+  text_file: osb-20-1.txt
+  reason: PDF without an extractable text layer
+- requested_url: https://ised-isde.canada.ca/site/office-superintendent-bankruptcy/sites/default/files/attachments/2022/Form20.pdf
+  source_sha256: a02a997ddcc2517b2d5fa6a318171e5bc2b1405cc5bdcb9440c181ebc2d2874b
+  text_file: osb-20.txt
+  reason: PDF without an extractable text layer
+- requested_url: https://ised-isde.canada.ca/site/office-superintendent-bankruptcy/sites/default/files/attachments/2022/Form29.pdf
+  source_sha256: a2364e5b016f8bb8946fa6040cadbde4d4b60cc0bef4aaad43e94e6fb4c71f28
+  text_file: osb-29.txt
+  reason: PDF without an extractable text layer
+- requested_url: https://ised-isde.canada.ca/site/office-superintendent-bankruptcy/sites/default/files/attachments/2022/Form34.pdf
+  source_sha256: 03af5adfd02c88f73d781161fe620620ce28d7e2148bbcfddf819ab827fde96b
+  text_file: osb-34.txt
+  reason: PDF without an extractable text layer
+- requested_url: https://ised-isde.canada.ca/site/office-superintendent-bankruptcy/sites/default/files/attachments/2022/Form35.pdf
+  source_sha256: 02b8d9ede583a14aacb7745aa8dd43bffc57dc42bd8792e0f9757edea135bcfd
+  text_file: osb-35.txt
+  reason: PDF without an extractable text layer
+- requested_url: https://ised-isde.canada.ca/site/office-superintendent-bankruptcy/sites/default/files/attachments/2022/Form38.pdf
+  source_sha256: 85fa2910bda394ad4faca3b3a31d36c31c4ecab0d7d23a65e3dfd16d7635c17e
+  text_file: osb-38.txt
+  reason: PDF without an extractable text layer
+- requested_url: https://ised-isde.canada.ca/site/office-superintendent-bankruptcy/sites/default/files/attachments/2022/Form39.pdf
+  source_sha256: 2425592795fff1c60ca0232cd9a8b49c23036bbcadb0973fd72aa9b26554c0dc
+  text_file: osb-39.txt
+  reason: PDF without an extractable text layer
+- requested_url: https://ised-isde.canada.ca/site/office-superintendent-bankruptcy/sites/default/files/attachments/2022/Form40.1.pdf
+  source_sha256: 69d4845aef78364d448c290ef013191f73cb9244feab5681bc85c03d82e8858e
+  text_file: osb-40-1.txt
+  reason: PDF without an extractable text layer
+- requested_url: https://ised-isde.canada.ca/site/office-superintendent-bankruptcy/sites/default/files/attachments/2022/Form40.pdf
+  source_sha256: 4d52d9da4b0359022c0589b0d3bfc535e8bb7004aa07bcb0b188ba3509723767
+  text_file: osb-40.txt
+  reason: PDF without an extractable text layer
+- requested_url: https://ised-isde.canada.ca/site/office-superintendent-bankruptcy/sites/default/files/attachments/2022/Form41.pdf
+  source_sha256: cf09037869863b9f3e99bf1d6a9f1fba5ea263c43d4e6d6f0c0202abab094960
+  text_file: osb-41.txt
+  reason: PDF without an extractable text layer
+- requested_url: https://ised-isde.canada.ca/site/office-superintendent-bankruptcy/sites/default/files/attachments/2022/Form42.pdf
+  source_sha256: 6e6bede4e5d392e4c47fd28f577a1925c7026de6c4ca880e497fdebb0050e619
+  text_file: osb-42.txt
+  reason: PDF without an extractable text layer
+- requested_url: https://ised-isde.canada.ca/site/office-superintendent-bankruptcy/sites/default/files/attachments/2022/Form43.1.pdf
+  source_sha256: 89175aae692d536db2f1b6c622de73d18b17648428bbeadc35073b4151d505e1
+  text_file: osb-43-1.txt
+  reason: PDF without an extractable text layer
+- requested_url: https://ised-isde.canada.ca/site/office-superintendent-bankruptcy/sites/default/files/attachments/2022/Form43.pdf
+  source_sha256: 6368f9ba821e26869f007df28e763f0645a4b10e1935311b63eccf2c0af9c08a
+  text_file: osb-43.txt
+  reason: PDF without an extractable text layer
+- requested_url: https://ised-isde.canada.ca/site/office-superintendent-bankruptcy/sites/default/files/attachments/2022/Form44.1.pdf
+  source_sha256: a9694ef06926b29718e04673e056a3d68b9960de68259a539318590b92cd973e
+  text_file: osb-44-1.txt
+  reason: PDF without an extractable text layer
+- requested_url: https://ised-isde.canada.ca/site/office-superintendent-bankruptcy/sites/default/files/attachments/2022/Form44.pdf
+  source_sha256: 232d66c1fb79dde9fd300c88cbb5e4186d257d85949ce33418a96a4390e35aed
+  text_file: osb-44.txt
+  reason: PDF without an extractable text layer
+- requested_url: https://ised-isde.canada.ca/site/office-superintendent-bankruptcy/sites/default/files/attachments/2022/Form46.pdf
+  source_sha256: 25d1f60d3beb1840771c4805fbf91a5038d68ee7628bd8f23c4cdef98b78434f
+  text_file: osb-46.txt
+  reason: PDF without an extractable text layer
+- requested_url: https://ised-isde.canada.ca/site/office-superintendent-bankruptcy/sites/default/files/attachments/2022/Form54.2.pdf
+  source_sha256: 8d8dbe6a266889d07ec554125ce159dce6963d0b4faf95f8d24a77424a7e9de0
+  text_file: osb-54-2.txt
+  reason: PDF without an extractable text layer
+- requested_url: https://ised-isde.canada.ca/site/office-superintendent-bankruptcy/sites/default/files/attachments/2022/Form54.pdf
+  source_sha256: 8ea989448b2f74f56744e68c262eeda8d1a04ff3c7ac4d42fcac667345e9c810
+  text_file: osb-54.txt
+  reason: PDF without an extractable text layer
+- requested_url: https://ised-isde.canada.ca/site/office-superintendent-bankruptcy/sites/default/files/attachments/2022/Form55.1.pdf
+  source_sha256: 5b8e6ccd56dcf705fe4c244c95efe2807a106c05c53964af6e322859c360c507
+  text_file: osb-55-1.txt
+  reason: PDF without an extractable text layer
+- requested_url: https://ised-isde.canada.ca/site/office-superintendent-bankruptcy/sites/default/files/attachments/2022/Form55.pdf
+  source_sha256: 7acfc1c695559fc764af63c53255611f2603b1d53157ff7e212255599506dfc4
+  text_file: osb-55.txt
+  reason: PDF without an extractable text layer
+- requested_url: https://ised-isde.canada.ca/site/office-superintendent-bankruptcy/sites/default/files/attachments/2022/Form6.pdf
+  source_sha256: c9f56b8128ecb32eb8145a45b39283f37fbc76d97d536c552aab30f70ab4ebe9
+  text_file: osb-6.txt
+  reason: PDF without an extractable text layer
+- requested_url: https://ised-isde.canada.ca/site/office-superintendent-bankruptcy/sites/default/files/attachments/2022/Form60.pdf
+  source_sha256: 6a347e95235945de95b09bd14064df13cf7bccf7860a825117c45c230eec9c2b
+  text_file: osb-60.txt
+  reason: PDF without an extractable text layer
+- requested_url: https://ised-isde.canada.ca/site/office-superintendent-bankruptcy/sites/default/files/attachments/2022/Form61.pdf
+  source_sha256: e0755ccbafa2f460b2131355315422e47a22dbce745de974487f102321db5d87
+  text_file: osb-61.txt
+  reason: PDF without an extractable text layer
+- requested_url: https://ised-isde.canada.ca/site/office-superintendent-bankruptcy/sites/default/files/attachments/2022/Form63.pdf
+  source_sha256: cee3c4e5af921edd176994299af14afd3eff26f6d02fb863f3d1c3affa5de336
+  text_file: osb-63.txt
+  reason: PDF without an extractable text layer
+- requested_url: https://ised-isde.canada.ca/site/office-superintendent-bankruptcy/sites/default/files/attachments/2022/Form65.pdf
+  source_sha256: 11f70ceb9d9dc5d9c5f4124bb1e0600b8c5f2a441ce8f29186d4aac475892618
+  text_file: osb-65-pre-2024.txt
+  reason: PDF without an extractable text layer
+- requested_url: https://ised-isde.canada.ca/site/office-superintendent-bankruptcy/sites/default/files/attachments/2022/Form69.pdf
+  source_sha256: 546a25bddb7a5440b79b0e5a36ca4da06d5ee10e5faf58a21d1191858e2c2596
+  text_file: osb-69.txt
+  reason: PDF without an extractable text layer
+- requested_url: https://ised-isde.canada.ca/site/office-superintendent-bankruptcy/sites/default/files/attachments/2022/Form7.pdf
+  source_sha256: e505bfdf5fea987aa3ae922c1e7da5f03d2dea349e8ca3aa0f008c0c15937a2d
+  text_file: osb-7.txt
+  reason: PDF without an extractable text layer
+- requested_url: https://ised-isde.canada.ca/site/office-superintendent-bankruptcy/sites/default/files/attachments/2022/Form70.pdf
+  source_sha256: a212563fd5e1a8537ab11a1102f6f5ab2b08ab60453b3533c28086cc4bec027b
+  text_file: osb-70.txt
+  reason: PDF without an extractable text layer
+- requested_url: https://ised-isde.canada.ca/site/office-superintendent-bankruptcy/sites/default/files/attachments/2022/Form76.pdf
+  source_sha256: e52561cf5ab6e8b890d2127356076771e40397f007cbffa6a2eab260f784acb5
+  text_file: osb-76.txt
+  reason: PDF without an extractable text layer
+- requested_url: https://ised-isde.canada.ca/site/office-superintendent-bankruptcy/sites/default/files/attachments/2022/Form77.pdf
+  source_sha256: 73bda5992e7f5db15b1abb2279bf7c99611d3b55315d6c91eb22d214f0592b24
+  text_file: osb-77.txt
+  reason: PDF without an extractable text layer
+- requested_url: https://ised-isde.canada.ca/site/office-superintendent-bankruptcy/sites/default/files/attachments/2022/Form8.pdf
+  source_sha256: 061a3af3b375fece94ca5cc149e5713c2acec741d022197a844990e065b800ca
+  text_file: osb-8.txt
+  reason: PDF without an extractable text layer
+- requested_url: https://ised-isde.canada.ca/site/office-superintendent-bankruptcy/sites/default/files/attachments/2022/Form80.pdf
+  source_sha256: 70630e41be27b051405c2623be54e039e9a815c84c0fe70adfde836f173e743e
+  text_file: osb-80.txt
+  reason: PDF without an extractable text layer
+- requested_url: https://ised-isde.canada.ca/site/office-superintendent-bankruptcy/sites/default/files/attachments/2022/Form81.pdf
+  source_sha256: 0b925d5c9073103b8e854a69c3df1d3bf227f00cd88c19f781d2bac0b41e667f
+  text_file: osb-81.txt
+  reason: PDF without an extractable text layer
+- requested_url: https://ised-isde.canada.ca/site/office-superintendent-bankruptcy/sites/default/files/attachments/2022/Form82.pdf
+  source_sha256: 0ad15ddfdfc4b09b70514f46df17497b7ab4cc07b47ec7dc1760680a91dc2aab
+  text_file: osb-82.txt
+  reason: PDF without an extractable text layer
+- requested_url: https://ised-isde.canada.ca/site/office-superintendent-bankruptcy/sites/default/files/attachments/2022/Form83.pdf
+  source_sha256: 16ab64bc498d6f05abae81f4c5dc7644d67375e2783327d39e82ac4dbdfa70cd
+  text_file: osb-83.txt
+  reason: PDF without an extractable text layer
+- requested_url: https://ised-isde.canada.ca/site/office-superintendent-bankruptcy/sites/default/files/attachments/2022/Form84.pdf
+  source_sha256: 252d5ee3baee227c62060030db5dadc353a5e3736bbea8aba0167273729ec62d
+  text_file: osb-84.txt
+  reason: PDF without an extractable text layer
+- requested_url: https://ised-isde.canada.ca/site/office-superintendent-bankruptcy/sites/default/files/attachments/2022/Form9.pdf
+  source_sha256: f0568fbffe5b4fc3102097d7a97ad4f065a14304cf8829df3af4916e0ee7f6ff
+  text_file: osb-9.txt
+  reason: PDF without an extractable text layer
+- requested_url: https://www.ontariocourts.ca/scj/files/forms/com/anton-piller-order-EN.doc
+  source_sha256: 78f7eaeaaf0729bcbc0631905892b68c8584a6d2af4ed46369f05401226d581b
+  text_file: anton-piller-order-EN.txt
+  reason: legacy Word document
+- requested_url: https://www.ontariocourts.ca/scj/files/forms/com/approval-and-vesting-order-EN.doc
+  source_sha256: 73e0f2a6e243cf0d5b3db0cd874cdedf8af6b3ad2f965a8a5801afc8d7470384
+  text_file: approval-and-vesting-order-EN.txt
+  reason: legacy Word document
+- requested_url: https://www.ontariocourts.ca/scj/files/forms/com/interim-order-plan-of-arrangement-en.doc
+  source_sha256: c5a9133ef7d7fd7667ef99c45bc63203c71aee3e3f5fb43a6527d4e77a4561f3
+  text_file: interim-order-plan-of-arrangement-en.txt
+  reason: legacy Word document
+- requested_url: https://www.ontariocourts.ca/scj/files/forms/com/intitial-order-ccaa-en.doc
+  source_sha256: 6920156b080f9dd7701010073a22d387c6a9561482e471db9949ad4be6de41e2
+  text_file: intitial-order-ccaa-en.txt
+  reason: legacy Word document
+- requested_url: https://www.ontariocourts.ca/scj/files/forms/com/mareva-order-EN.doc
+  source_sha256: c29d3cb842441d8c5dff71cde0f38c1d934466c6dbcb3852ed976ae81b798aac
+  text_file: mareva-order-EN.txt
+  reason: legacy Word document
+- requested_url: https://www.ontariocourts.ca/scj/files/forms/com/order-final-order-plan-of-arrangement-EN.doc
+  source_sha256: 57402230fc56e382a8d089fa62230710ba47af022e986216af94420465be5dca
+  text_file: order-final-order-plan-of-arrangement-EN.txt
+  reason: legacy Word document
+- requested_url: https://www.ontariocourts.ca/scj/files/forms/com/order-initial-recognition-order-foreign-main-proceeding-EN.doc
+  source_sha256: 2e6b7e0e6f10998e499b97cd7669bdae59c38793c46beee8dc86b9bf363c2c2b
+  text_file: order-initial-recognition-order-foreign-main-proceeding-EN.txt
+  reason: legacy Word document
+- requested_url: https://www.ontariocourts.ca/scj/files/forms/com/order-supplemental-recognition-order-foreign-main-proceeding-en.doc
+  source_sha256: 4c8e26c748b284752ead1b1a45948da8dcc767aad381ed708b8dc2e4cf6000e3
+  text_file: order-supplemental-recognition-order-foreign-main-proceeding-en.txt
+  reason: legacy Word document
+- requested_url: https://www.ontariocourts.ca/scj/files/forms/com/receivership-discharge-order-EN.doc
+  source_sha256: fb09015cce2289b0a02f1ccc64061562f52b4b3e29743b4165c328bc468f0499
+  text_file: receivership-discharge-order-EN.txt
+  reason: legacy Word document
+- requested_url: https://www.ontariocourts.ca/scj/files/forms/com/receivership-order-en.doc
+  source_sha256: 5362d22560de9e2434da551500fdc61ef5e4164b5de75273975e9b02c410f943
+  text_file: receivership-order-en.txt
+  reason: legacy Word document

@@ -1,0 +1,71 @@
+issue_id: issue.statement-of-claim-and-notice-of-action-route
+name: Statement-of-claim and notice-of-action route
+scope: >-
+  Statement of claim as ordinary action process, the urgent notice-of-action
+  route, follow-up claim timing and permission, joint service, and ability to
+  alter or extend the claim under Rule 14.03 other than information filing.
+aliases:
+  - action commenced statement of claim general mortgage
+  - insufficient time notice of action short claim
+  - statement claim thirty days consent leave
+  - notice action served together claim alter extend
+stages:
+  - choosing and completing originating process for an action
+postures:
+  - a statement of claim is the ordinary originating process
+  - another Rule supplies a counterclaim or third-or-later-party exception
+  - insufficient time exists to prepare the full statement of claim
+  - a notice of action has issued and the follow-up claim is due
+entry_cues:
+  - prescribed general or mortgage statement of claim
+  - notice of action with short nature of claim
+  - file full claim within thirty days
+  - later consent or court leave on notice to defendant
+  - serve notice and claim together
+governing_tests:
+  - Is the action within the ordinary statement-of-claim route or a listed exception?
+  - Was there insufficient time to prepare a statement of claim?
+  - Does the notice of action briefly state the nature of the claim?
+  - Was the statement of claim filed within thirty days after notice issuance?
+  - If later, was written defendant consent or court leave on notice obtained?
+  - Are the notice and statement of claim served together?
+  - Does the statement of claim alter or extend the notice claim?
+factual_forks:
+  - A prescribed general or mortgage statement of claim is the ordinary action process.
+  - Urgency permits a notice of action containing a short claim description.
+  - The follow-up claim has a thirty-day filing route and a later consent-or-leave route.
+  - Joint service is required, while the full claim may alter or extend the notice.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.action-default-and-ordinary-or-simplified-procedure
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.originating-process-information-for-court-use
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.money-only-claim-payment-and-dismissal
+  - relation: affects
+    target_kind: issue
+    target_id: issue.pleadings-and-default
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-14.03
+completeness_items:
+  - Ordinary statement-of-claim route and every listed exception under subrule 14.03 (1).
+  - Urgency and short-description requirements under subrule 14.03 (2).
+  - Thirty-day, written-consent, leave, and notice branches under subrule 14.03 (3).
+  - Joint-service requirement under subrule 14.03 (4).
+  - Alteration-or-extension permission under subrule 14.03 (5).
+limits:
+  - >-
+    This room does not classify an action, assess urgency, draft a claim,
+    calculate a deadline, determine consent or leave, service, or amendment merits.
+  - >-
+    It does not complete, issue, file, serve, or amend a form, obtain consent or
+    leave, or commence an action.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK120

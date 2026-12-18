@@ -1,0 +1,69 @@
+issue_id: issue.interpleader-application-motion-and-evidence
+name: Interpleader application, motion, and evidence
+scope: >-
+  Rule 43.03 procedure for choosing an application or motion, notifying
+  claimants to substantiate their claims, providing the required affidavit,
+  and using the separate enforcement-proceeding motion route.
+aliases:
+  - Rule 43.03 obtain interpleader order
+  - interpleader application if no proceeding
+  - interpleader motion in existing proceeding
+  - interpleader affidavit property claimants no collusion
+  - enforcement interpleader motion in writ proceeding
+stages:
+  - commencing or bringing interpleader proceedings
+postures:
+  - no proceeding concerning the property has commenced
+  - a proceeding concerning the property already exists
+  - an enforcement claimant uses the Rule 43.02 (2) route
+entry_cues:
+  - application naming claimants as respondents
+  - motion in proceeding on notice to claimants
+  - claimants required to attend and substantiate claims
+  - affidavit identifies property claimants interest collusion and willingness
+  - motion in proceeding where writ issued against debtor
+governing_tests:
+  - Has a proceeding concerning the property already commenced?
+  - Does that posture require an application or a motion in the proceeding?
+  - Does the notice require claimants to attend and substantiate their claims?
+  - Does the affidavit contain every required identity and neutrality statement?
+  - For enforcement interpleader, is the motion in the writ proceeding on notice to other claimants?
+factual_forks:
+  - No existing property proceeding requires an application with claimant respondents.
+  - An existing property proceeding requires a motion on notice to claimants.
+  - Enforcement interpleader uses a motion in the proceeding where the writ issued.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.interpleader-property-claimants-and-availability
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.interpleader-stakeholder-property-and-liability-relief
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.interpleader-claim-resolution-and-judge-route
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-43.03
+completeness_items:
+  - >-
+    No-proceeding application, claimant respondents, existing-proceeding
+    motion, notice, and claimant-substantiation requirements in paragraphs 43.03 (1) 1 to 3.
+  - >-
+    Every property, claimant, address, interest, lien, collusion, deposit, and
+    disposition affidavit requirement in paragraph 43.03 (1) 4.
+  - >-
+    The enforcement claimant, motion, notice, writ proceeding, other claimant,
+    attendance, and substantiation requirements in subrule 43.03 (2).
+limits:
+  - >-
+    This room does not determine the correct route, claimant status, notice or
+    affidavit sufficiency, collusion, entitlement, or whether a claim is substantiated.
+  - >-
+    It does not prepare or commence an application, bring a motion, draft an
+    affidavit, decide an order, apply external law, or link forms.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK423

@@ -1,0 +1,83 @@
+issue_id: issue.provincial-civil-hearing-mode-framework
+name: Provincial civil hearing-mode framework
+scope: >-
+  The province-wide definitions, regional overlay and court-discretion
+  principles that qualify the civil hearing-mode presumptions in Part E of the
+  Consolidated Civil Provincial Practice Direction.
+aliases:
+  - Ontario civil mode of proceeding defaults
+  - virtual in-person in-writing and hybrid proceeding definitions
+  - provincial civil hearing mode judicial discretion
+  - regional hearing-mode direction overlay
+stages:
+  - identifying the expected mode for a civil hearing or conference
+  - considering a different mode from the provincial default
+postures:
+  - the event may proceed in person virtually in writing or as a hybrid
+  - a regional direction may add a presumption or scheduling process
+  - participant needs or the evidentiary record may affect the mode
+entry_cues:
+  - provincial mode of proceeding
+  - default appearance format
+  - hybrid proceeding definition
+  - judicial discretion over virtual or in-person attendance
+  - access or technology considerations
+governing_tests:
+  - Which defined mode and event category are involved?
+  - Which province-wide default applies to that event category?
+  - Does an applicable regional direction add or alter the relevant process?
+  - Which Rule 1.08 or Part E considerations bear on the court's discretion?
+factual_forks:
+  - A hybrid proceeding has both physical and virtual participants.
+  - An in-writing proceeding is decided on a paper record without oral submissions.
+  - Regional directions may add related presumptions and scheduling processes.
+  - The final mode remains within the court's discretion despite a default.
+edges:
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.provincial-conference-and-scheduling-hearing-modes
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.provincial-motion-and-application-hearing-modes
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.provincial-trial-and-assessment-hearing-modes
+  - relation: affects
+    target_kind: issue
+    target_id: issue.method-of-attendance-and-objections
+  - relation: affects
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-civil-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-civil-pd-50
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-civil-pd-51-to-54
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-civil-pd-55
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-civil-pd-56-framework
+completeness_items:
+  - Province-wide civil scope and regional-direction overlay.
+  - Hybrid, in-person, in-writing and virtual proceeding definitions.
+  - Court discretion, Rule 1.08 and participant-access considerations.
+  - Routes to every civil event category in paragraph 56.
+limits:
+  - >-
+    This room does not select a mode, determine a region, assess participant
+    needs or evidence, or decide how the court will exercise its discretion.
+  - >-
+    It does not schedule an event, operate a virtual platform, calculate a
+    period, or supply regional booking instructions.
+coverage: reviewed
+as_of_date: 2026-03-17
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/filing-procedures/provincial/consolidated-civil-provincial-practice-direction/#Part_E_Mode_of_Proceeding

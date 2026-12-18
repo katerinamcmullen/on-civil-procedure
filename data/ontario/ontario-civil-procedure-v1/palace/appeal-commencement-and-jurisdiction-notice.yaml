@@ -1,0 +1,69 @@
+issue_id: issue.appeal-commencement-and-jurisdiction-notice
+name: Appeal commencement and jurisdiction notice
+scope: >-
+  Service, content, service exceptions, heading, and filing of an appellate
+  notice and evidence certificate under Rule 61.04.
+aliases:
+  - Rule 61.04 notice of appeal
+  - thirty days after order made
+  - appeal jurisdiction basis and filing
+stages:
+  - commencing an appeal
+  - serving and filing the notice of appeal
+postures:
+  - an appellant is preparing or delivering the initiating documents
+  - a person may be affected by the appeal
+  - a defaulted or unheard respondent may fall within the service exception
+entry_cues:
+  - order appealed from was made
+  - thirty-day notice service
+  - ten-day filing after service
+  - final or interlocutory and leave status in notice
+governing_tests:
+  - Does the ordinary 30-day Rule 61.04 commencement period apply?
+  - Who must receive the notice and evidence certificate, and does subrule (1.1) except anyone?
+  - Does the notice state the required relief, grounds, and jurisdictional basis?
+  - Was the notice filed with proof of service within 10 days after service?
+factual_forks:
+  - The ordinary commencement trigger is making of the appealed order, not its later issuance or entry.
+  - A defaulted defendant or an unheard non-appearing respondent may fall within the service exception.
+  - Leave-required proceedings first follow the applicable leave route.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.appeals-and-review
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.appeal-evidence-and-transcripts
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.cross-appeal-and-notice-amendment
+  - relation: affects
+    target_kind: issue
+    target_id: issue.appellate-security-for-costs
+  - relation: affects
+    target_kind: issue
+    target_id: issue.appellate-motions-and-order-review
+  - relation: affects
+    target_kind: issue
+    target_id: issue.appeal-automatic-stay
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-61.04
+completeness_items:
+  - Commencement documents, period, and recipients under subrule 61.04 (1).
+  - Defaulted and unheard respondent service exceptions under subrule 61.04 (1.1).
+  - Appeal heading and notice contents under subrules 61.04 (2) and (3).
+  - Filing with proof of service under subrule 61.04 (4).
+limits:
+  - >-
+    This room does not classify the order, establish appellate jurisdiction,
+    determine whether leave is required, or decide whether a person is affected.
+  - >-
+    It does not calculate a date, extend time, serve or file documents, or
+    supply form content.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK609

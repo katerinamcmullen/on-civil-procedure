@@ -1,0 +1,45 @@
+issue_id: issue.central-west-short-motion-classification-and-estimate
+name: Central West short-motion classification and estimate
+scope: >-
+  The under-one-hour short-motion boundary, cross-motion treatment, estimate
+  inputs, and consequences of an inaccurate estimate.
+stages:
+  - classifying and estimating a Central West civil motion
+postures:
+  - the total motion may fit within one hour
+  - a responding party brings a cross-motion
+  - the estimate proves unrealistic before or during the hearing
+factual_forks:
+  - The classification uses total hearing time below one hour.
+  - A cross-motion does not increase the available short-motion time.
+  - Issues, documents, and necessary authorities inform the estimate.
+  - An inaccurate estimate may lead to adjournment, no expedition, and costs.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.central-west-short-motion-materials-and-scheduling
+  - relation: affects
+    target_kind: issue
+    target_id: issue.provincial-hearing-time-estimate-consequences
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-west-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-west-pd-26-to-29-short-classification
+completeness_items:
+  - Under-one-hour boundary and cross-motion treatment.
+  - Required estimate considerations.
+  - Triage, adjournment, rescheduling, expedition, and costs consequences.
+limits:
+  - This room does not calculate time or classify a particular motion.
+  - It does not adjourn, schedule, expedite, or award costs.
+coverage: reviewed
+as_of_date: 2026-06-01
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-for-the-central-west-region/#ShortRegular_Motions

@@ -1,0 +1,60 @@
+issue_id: issue.guardian-appointment-motion-service-and-confidentiality
+name: Guardian appointment motion service and confidentiality
+scope: >-
+  Ten-day service of appointment-motion materials, privileged or prejudicial
+  redactions, and judge-only unredacted materials under Rule 7.03.1 (6) to (8).
+aliases:
+  - guardian appointment motion materials ten days service
+  - notice motion record party under disability proposed guardian lawyer
+  - privileged prejudicial information redact omit
+  - unredacted materials judge not court file
+stages:
+  - serving and filing a guardian-appointment motion
+postures:
+  - the appointment motion has a hearing date
+  - the affected party may be a minor or absentee
+  - the proposed guardian or lawyer may differ from the mover
+  - motion material contains privileged or potentially prejudicial information
+entry_cues:
+  - notice and motion record served at least 10 days before hearing
+  - modified notice to every other party
+  - redaction or omission before filing
+  - complete unredacted versions delivered to presiding decision-maker
+governing_tests:
+  - Is service occurring at least 10 days before the motion hearing?
+  - Must the affected party receive both documents, or is that party a minor or absentee?
+  - Must the proposed guardian or lawyer receive both because neither is the mover?
+  - Did every other party receive the notice of motion?
+  - Does privilege or potential prejudice require redaction or omission before filing or service?
+  - >-
+    Were complete unredacted versions given only to the presiding judge or
+    associate judge and excluded from the court file?
+factual_forks:
+  - A minor or absentee need not receive the notice and record under this service rule.
+  - Other parties receive the notice, while specified participants receive the notice and record.
+  - Complete unredacted materials go to the presiding decision-maker but not the court file.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.court-appointed-guardian-trigger-and-identification-request
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.guardian-appointment-evidence-and-public-office-fallback
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-7.03.1
+completeness_items:
+  - Ten-day deadline and every notice and record recipient under subrule 7.03.1 (6).
+  - Filing and other-party notice redaction requirements under subrule 7.03.1 (7).
+  - Complete unredacted delivery and court-file exclusion under subrule 7.03.1 (8).
+limits:
+  - >-
+    This room does not calculate a service date, determine status as minor or
+    absentee, decide privilege or prejudice, validate redactions, or prove delivery.
+  - >-
+    It does not draft, redact, serve, file, deliver, seal, or schedule motion materials.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK72

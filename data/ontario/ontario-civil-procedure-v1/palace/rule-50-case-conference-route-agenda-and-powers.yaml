@@ -1,0 +1,78 @@
+issue_id: issue.rule-50-case-conference-route-agenda-and-powers
+name: Rule 50 case-conference route, agenda, and powers
+scope: >-
+  Rule 50.13's initiation, attendance, settlement authority, timetable agenda,
+  notice-or-consent powers, and judge-only relief and hearing branches.
+aliases:
+  - Rule 50.13 case conference
+  - judge directs anytime initiative or party request
+  - lawyers appear parties participate settlement approval access
+  - identify issues resolve disputes establish amend timetable
+  - notice or consent procedural order pre-trial directions relief hearing
+stages:
+  - directing and conducting a case conference
+postures:
+  - a judge considers a conference at any time
+  - lawyers and parties prepare to participate
+  - a timetable is needed, agreed, or already exists
+  - procedural relief or a hearing may be considered
+entry_cues:
+  - judicial initiative or party request
+  - authority and knowledge duties
+  - contested and uncontested issues
+  - specific event schedule and timetable
+  - notice and appropriateness or party consent
+  - judge-only interlocutory relief or hearing
+governing_tests:
+  - Has a judge directed the conference on initiative or request?
+  - Will lawyers appear and parties participate unless ordered otherwise?
+  - Is any necessary approval person telephone-accessible throughout?
+  - Are lawyers informed and authorized for the agenda?
+  - Which issues, resolution methods, event schedule, or timetable require attention?
+  - Was notice given and is the step appropriate, or did the parties consent?
+  - Does the proposed interlocutory relief or hearing require a judge?
+factual_forks:
+  - A judge may direct a case conference at any time before either judicial officer.
+  - Attendance, approval access, knowledge, and authority mirror pre-trial duties.
+  - The agenda can create, review, or amend a timetable.
+  - Four powers require notice and appropriateness or consent.
+  - Only a judge may grant interlocutory relief or convene a hearing.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.settlement-and-offers
+  - relation: affects
+    target_kind: issue
+    target_id: issue.case-management-conferences
+  - relation: affects
+    target_kind: issue
+    target_id: issue.timetable-amendment-and-noncompliance
+  - relation: affects
+    target_kind: issue
+    target_id: issue.action-pretrial-conference-scheduling
+  - relation: affects
+    target_kind: issue
+    target_id: issue.interlocutory-injunction-or-mandatory-order-motion-route
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-50.13
+completeness_items:
+  - >-
+    Every initiator, timing, adjudicator, attendance, participation, exception,
+    approval, and lawyer-duty element.
+  - >-
+    Every issue, resolution, schedule, timetable, notice, appropriateness,
+    consent, power, and judge-only branch.
+limits:
+  - >-
+    This room does not determine conference need, participation, authority,
+    issue status, resolution method, schedule, notice, consent, appropriateness,
+    procedural relief, interlocutory entitlement, or hearing necessity.
+  - >-
+    It does not direct, schedule, attend, or conduct a conference, arrange
+    access, agree to or set a timetable, give notice, consent, order, or hear.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK488

@@ -1,0 +1,57 @@
+issue_id: issue.mail-service-method-effective-date-and-early-filing
+name: Mail-service method, effective date, and early filing
+scope: >-
+  Permitted mail classes, the ordinary fifth-day effective rule, the
+  acknowledged-mail exception, and filing with proof before effectiveness
+  under Rule 16.06.
+aliases:
+  - service by regular lettermail registered mail
+  - mail effective fifth day after mailed
+  - acknowledgment receipt mail exception Rule 16.03
+  - file document proof before mail service effective
+stages:
+  - serving a document by mail
+postures:
+  - the Rules authorize mail service
+  - acknowledged mail under Rule 16.03 may apply
+  - filing is considered before service becomes effective
+entry_cues:
+  - regular lettermail or registered mail
+  - fifth day after mailing
+  - acknowledgment-card exception
+  - early filing with proof of service
+governing_tests:
+  - Is the document being served by mail under the Rules?
+  - Was regular lettermail or registered mail used?
+  - Is this acknowledged mail under subrule 16.03 (4)?
+  - What is the fifth day after mailing?
+  - Is filing with proof proposed before that effective date?
+factual_forks:
+  - Rules mail uses either regular lettermail or registered mail.
+  - Acknowledged mail uses its receipt-card effective date instead.
+  - Other mail is effective on day five but may be filed with proof earlier.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.ordinary-document-recipient-and-delivery-methods
+  - relation: affects
+    target_kind: issue
+    target_id: issue.computation-and-extension-of-time
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-16.06
+completeness_items:
+  - Both authorized mail classes under subrule 16.06 (1).
+  - Exception, effective date, and early-filing rule under subrule 16.06 (2).
+limits:
+  - >-
+    This room does not determine mail authorization, dispatch, receipt,
+    effective service, proof adequacy, a holiday, or a calendar date.
+  - >-
+    It does not mail or file a document, create proof, calculate a date,
+    confirm delivery, buy postage, or perform a court-file operation.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK144

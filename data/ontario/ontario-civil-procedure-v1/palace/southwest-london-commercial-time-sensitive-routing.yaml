@@ -1,0 +1,46 @@
+issue_id: issue.southwest-london-commercial-time-sensitive-routing
+name: Southwest London time-sensitive commercial routing
+scope: >-
+  The represented London commercial categories, the time-sensitivity gate, and
+  direct trial-coordinator scheduling for the dedicated route.
+stages:
+  - classifying and scheduling a time-sensitive London commercial matter
+postures:
+  - a civil commercial matter falls within a represented category
+  - the matter is time-sensitive
+  - the matter is incidental to a represented commercial subject
+  - a scheduling request is filed for the trial coordinator
+factual_forks:
+  - The dedicated route exists to schedule time-sensitive matters promptly.
+  - Represented BIA matters are limited to those beyond the Deputy Registrar's section 192 jurisdiction.
+  - CCAA, secured-transactions, farm-debt, bank-priority, corporate, partnership, and bulk-sales subjects are also represented.
+  - A matter incidental to a represented subject is included.
+  - The trial coordinator directly schedules an identified time-sensitive matter.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: affects
+    target_kind: issue
+    target_id: issue.southwest-civil-filing-and-compendium
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-southwest-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-southwest-pd-45-46-47a-c-e-j-commercial-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-southwest-pd-48-to-50-commercial-procedure
+completeness_items:
+  - Dedicated scheduling purpose, time-sensitivity gate, and direct scheduling.
+  - Represented commercial and incidental subjects.
+limits:
+  - This room does not determine commercial classification, statutory coverage, incidentality, or time-sensitivity.
+  - It does not prepare a scheduling submission, file, schedule, or hear a matter.
+coverage: reviewed
+as_of_date: 2026-05-01
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-for-the-southwest-region-2/#Part_3_Time-sensitive_Commercial_Proceedings_in_London

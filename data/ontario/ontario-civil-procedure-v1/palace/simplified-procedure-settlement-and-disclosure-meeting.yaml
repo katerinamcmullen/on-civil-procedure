@@ -1,0 +1,50 @@
+issue_id: issue.simplified-procedure-settlement-and-disclosure-meeting
+name: Simplified procedure settlement and disclosure meeting
+scope: >-
+  Required meeting or telephone call about complete documentary disclosure and
+  possible settlement within 60 days under Rule 76.08.
+aliases:
+  - Rule 76 settlement discussion sixty days
+  - simplified action document disclosure meeting
+  - first defence telephone call settlement
+stages:
+  - after the first defence or intent-to-defend filing
+  - before setting the action down
+postures:
+  - parties must review disclosure and settlement prospects
+entry_cues:
+  - meeting or telephone call
+  - all relevant documents disclosed
+  - settlement of any or all issues
+governing_tests:
+  - Was the first statement of defence or notice of intent to defend filed?
+  - Did the parties meet or speak within 60 days after that filing?
+  - Did they consider both complete relevant-document disclosure and possible settlement of any or all issues?
+factual_forks:
+  - The required discussion may occur in a meeting or telephone call.
+  - It must address both disclosure completeness and settlement possibility.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.simplified-procedure-scope-and-other-rules
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.simplified-procedure-trial-readiness
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-76.08
+completeness_items:
+  - Trigger, 60-day period, permitted discussion methods, and two required subjects under Rule 76.08.
+limits:
+  - >-
+    This room does not determine disclosure completeness, evaluate settlement,
+    prove that a discussion occurred, or calculate a date from incomplete
+    facts.
+  - >-
+    It does not arrange or conduct a discussion, disclose documents, or settle
+    issues.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK739

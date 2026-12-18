@@ -1,0 +1,50 @@
+issue_id: issue.nonparty-order-enforcement
+name: Non-party order enforcement
+scope: >-
+  Enforcement by a non-party beneficiary and against a non-party subject to an
+  enforceable order under Rule 60.06.
+aliases:
+  - Rule 60.06 non-party enforcement
+  - order for benefit of person not a party
+  - order enforceable against person not a party
+stages:
+  - after an order benefiting or binding a non-party
+  - selecting the manner of enforcement
+postures:
+  - a non-party is the beneficiary of an order
+  - an order may be enforced against a non-party
+entry_cues:
+  - Rule 60.06 enforcement by non-party
+  - Rule 60.06 enforcement against non-party
+governing_tests:
+  - Was the order made for the benefit of a person who is not a party?
+  - May the order be enforced against a person who is not a party?
+factual_forks:
+  - The Rule separately addresses a non-party enforcing and enforcement against a non-party.
+  - In each qualifying case, enforcement proceeds as though the person were a party.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.enforcement
+  - relation: affects
+    target_kind: issue
+    target_id: issue.parties-and-joinder
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-60.06
+completeness_items:
+  - Enforcement by a non-party beneficiary under subrule 60.06 (1).
+  - Enforcement against a non-party under subrule 60.06 (2).
+limits:
+  - >-
+    This room does not decide whether an order benefits or may be enforced
+    against a non-party, identify an available enforcement method, or resolve
+    notice, standing, or jurisdiction questions.
+  - >-
+    It does not add a person as a party, commence enforcement, or decide any
+    defence or relief available to the person.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK588

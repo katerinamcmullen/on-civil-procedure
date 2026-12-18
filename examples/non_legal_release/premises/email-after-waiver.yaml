@@ -1,0 +1,18 @@
+premise_id: premise.email-after-waiver
+practitioner_phrasings:
+  - email delivery is sufficient after an express score-card waiver
+public_phrasings:
+  - i can use email if staff waived the score card
+determination: conditionally_correct
+conditions:
+  - fact_key: staff-waiver
+    expected_value: true
+issue_ids:
+  - issue.submit-score
+governing_proposition_ids:
+  - proposition.score-card-required
+boundary: This check does not decide whether an alleged waiver was actually given.
+as_of_date: 2026-01-01
+verified_on: 2026-01-01
+verification_status: verified
+official_source: https://example.invalid/filing-league/handbook#section-2-1

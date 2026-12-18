@@ -1,0 +1,85 @@
+issue_id: issue.order-effect-and-endorsement
+name: Order effect and endorsement
+scope: >-
+  When an order takes effect and how the decision-maker's endorsement is made
+  and filed under Rules 59.01 and 59.02, together with the provincial
+  effective-date confirmation and Case Center release route.
+aliases:
+  - Rules 59.01 and 59.02 order effect and endorsement
+  - effective date of order
+  - separate endorsement document
+  - Case Center orders and endorsements bundle release
+stages:
+  - when an order is made
+  - endorsement of an order
+  - before preparation of the formal order
+  - release after a Case Center hearing
+postures:
+  - the effective date of an order must be identified
+  - the decision-maker records the disposition by endorsement
+  - an endorsement is made on a separate paper or electronic document
+  - the registrar receives an endorsement for the court file
+  - a hearing used Case Center and court staff release the result
+entry_cues:
+  - Rule 59.01 effective date
+  - Rule 59.02 endorsement location and contents
+  - registrar filing of endorsements
+  - Case Center release instead of email
+governing_tests:
+  - Did the order state an effective date different from the date it was made?
+  - Was the endorsement made on a listed proceeding record or separately?
+  - Does a separate endorsement contain every required hearing and participation particular?
+  - Has the endorsement been filed in the court file?
+  - Did the hearing use Case Center, and did the court direct another release route?
+factual_forks:
+  - An order may displace the ordinary effective-date rule in its own terms.
+  - A separate endorsement may be paper or electronic and may include reasons.
+  - Required particulars distinguish participants from parties or lawyers who did not participate.
+  - A Case Center hearing ordinarily leads to bundle release instead of email.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.judgment-orders-and-costs
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.draft-order-preparation-and-content
+  - relation: affects
+    target_kind: issue
+    target_id: issue.appeal-commencement-and-jurisdiction-notice
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-59.01
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-59.02
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-civil-pd-39
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-civil-pd-118
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-divisional-pd-149
+completeness_items:
+  - Effective date under Rule 59.01.
+  - Matching civil and Divisional Court effective-date statements in paragraphs 118 and 149.
+  - Permitted endorsement locations under subrule 59.02 (1).
+  - >-
+    Format, optional reasons, and mandatory particulars for a separate
+    endorsement under subrule 59.02 (2).
+  - Registrar filing under subrule 59.02 (3).
+  - Case Center release and court-direction qualification in paragraph 39.
+limits:
+  - >-
+    This room does not determine what the order means, whether it was validly
+    made, or whether a stated different effective date applies to a particular
+    act.
+  - >-
+    It does not prepare an endorsement or formal order, supply reasons, verify
+    a signature, release a result, or file material with the court.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK574

@@ -1,0 +1,74 @@
+issue_id: issue.toronto-estates-mandatory-mediation-directions
+name: Toronto Estates mandatory mediation directions
+scope: >-
+  Toronto timing and combined-motion routes for mandatory estate-mediation
+  directions and additional advance provisions for a productive session.
+stages:
+  - obtaining directions for mandatory estate mediation
+postures:
+  - the matter is a contested passing of accounts or another covered proceeding
+  - a mediation order is on consent or contested
+factual_forks:
+  - Rule 75.1 applies only to listed proceeding categories begun at a listed place on or after its prescribed date.
+  - On a party's motion or its own motion, the court may exempt a proceeding from Rule 75.1.
+  - A contested passing addresses directions on its initial return.
+  - Another matter normally combines mediation and Rule 75.06 directions.
+  - A consent mediation order may issue at a scheduling appointment.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.toronto-estates-pretrial-and-trial-readiness
+  - relation: affects
+    target_kind: issue
+    target_id: issue.mandatory-estate-mediation-scope-and-definitions
+  - relation: affects
+    target_kind: issue
+    target_id: issue.mandatory-estate-mediation-exemption
+  - relation: affects
+    target_kind: issue
+    target_id: issue.mandatory-estate-mediation-directions
+  - relation: affects
+    target_kind: issue
+    target_id: issue.mandatory-estate-mediator-choice-assignment-and-notice
+  - relation: affects
+    target_kind: issue
+    target_id: issue.estate-mediation-attendance-and-settlement-authority
+  - relation: affects
+    target_kind: issue
+    target_id: issue.estate-mediation-report-and-agreement
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-estates-52-to-55-mandatory-mediation
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-75.1.02
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-75.1.04
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-75.1.05
+completeness_items:
+  - Rule 75.1.02 place, date, and category scope, plus the Rule 75.1.04 exemption.
+  - Contested-passing initial-return route.
+  - Combined Rule 75.06 motion and consent scheduling-appointment routes.
+  - Rule 75.1.05 subjects and additional productive-session directions.
+limits:
+  - >-
+    This room does not classify a proceeding, determine consent, select a
+    mediator or terms, evaluate productivity, or decide mediation directions.
+  - >-
+    It does not move, schedule, order, mediate, report, settle, or enforce a
+    mediation obligation.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-toronto-region/#H_Mandatory_Mediation_Rule_751

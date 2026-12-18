@@ -1,0 +1,21 @@
+form_id: form.score-card
+form_number: FL-1
+title: Round score card
+official_download_url: https://example.invalid/filing-league/forms/fl-1.pdf
+posted_on: 2026-01-01
+rule_refs:
+  - authority_id: authority.filing-league-handbook
+    provision_id: provision.handbook-2-1
+issue_ids:
+  - issue.submit-score
+language_availability:
+  - English
+available_formats:
+  - PDF
+required_items:
+  - Participant name and round number.
+  - Recorded score and submission date.
+as_of_date: 2026-01-01
+verified_on: 2026-01-01
+verification_status: verified
+official_source: https://example.invalid/filing-league/forms

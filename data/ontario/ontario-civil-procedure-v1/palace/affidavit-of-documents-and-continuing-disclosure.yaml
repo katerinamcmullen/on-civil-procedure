@@ -1,0 +1,82 @@
+issue_id: issue.affidavit-of-documents-and-continuing-disclosure
+name: Affidavit of documents and continuing disclosure
+scope: >-
+  The content, service, and filing treatment of an affidavit of documents in
+  an ordinary Ontario Superior Court action under Rule 30.03, together with
+  supplementary disclosure under Rule 30.07 when a later document or an error
+  is discovered and the continuing effect of that duty after setting down.
+aliases:
+  - Rule 30.03 affidavit of documents
+  - Rule 30.07 supplementary affidavit
+  - affidavit schedules and lawyer certificate
+  - later document or inaccurate affidavit
+stages:
+  - documentary discovery
+  - after service of an affidavit of documents
+  - after setting down for trial
+postures:
+  - an affidavit of documents is being prepared or reviewed
+  - a later document or error has been discovered
+  - continuing disclosure is required after the action has been set down
+entry_cues:
+  - the required disclosure and schedules in an affidavit of documents
+  - whether a represented party's lawyer must certify the affidavit
+  - whether the affidavit is served or filed
+  - a supplementary affidavit after a later document or error
+  - continuing documentary disclosure after setting down
+governing_tests:
+  - What does Rule 30.03 require the affidavit and any lawyer's certificate to contain?
+  - Has a Rule 30.07 trigger for a supplementary affidavit occurred?
+  - Does setting down alter the Rule 30.07 supplementary-affidavit duty?
+factual_forks:
+  - A represented party's affidavit requires the lawyer's certificate in subrule 30.03 (4).
+  - Subrule 30.03 (5) distinguishes service from filing.
+  - Rule 30.07 applies after service when a stated later-document or error trigger occurs.
+  - Subrule 48.04 (2) does not relieve a party from the Rule 30.07 obligation after setting down.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.discovery-and-documentary-production
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.document-inspection-after-disclosure
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.documentary-disclosure-remedies-and-trial-use
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-30.03-1-to-3
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-30.03-4
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-30.03-5
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-30.07
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-48.04-2
+completeness_items:
+  - >-
+    The affidavit content, schedules, certificate, and filing treatment in
+    subrules 30.03 (1) to (5).
+  - >-
+    The Rule 30.07 supplementary-affidavit duty and its subrule 48.04 (2)
+    treatment after setting down.
+limits:
+  - >-
+    This room does not decide whether a document is relevant, within a party's
+    possession, control, or power, privileged, adequately described, or
+    producible, or whether an affidavit is complete.
+  - >-
+    It does not cover the initial service date, discovery-plan requirements,
+    inspection mechanics, remedies for omission or non-compliance, privileged
+    document trial use, or simplified procedure. It does not select between
+    Form 30A and Form 30B without knowing the party type or complete either form.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK297

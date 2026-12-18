@@ -1,0 +1,57 @@
+issue_id: issue.proof-of-service-by-admission-or-exchange-record
+name: Proof of service by admission or exchange record
+scope: >-
+  Proof through a lawyer's written admission or acceptance, a physical
+  document-exchange date stamp, or a complete electronic-exchange service
+  record under Rule 16.09 (3), (4), and (4.1).
+aliases:
+  - lawyer written admission acceptance sufficient proof no verification
+  - physical document exchange date stamp prove service
+  - electronic exchange record document pages sender recipient date time
+  - service record party relationship proof
+stages:
+  - proving service without an affidavit or certificate
+postures:
+  - a lawyer admitted or accepted service in writing
+  - a physical document exchange date stamp exists
+  - an electronic exchange generated a service record
+entry_cues:
+  - sufficient written proof without verification
+  - date-stamped served copy
+  - exchange-generated record
+  - document, page, actor, relationship, recipient, date, and time fields
+governing_tests:
+  - Did a lawyer admit or accept service in writing for a party?
+  - Is further verification being demanded despite that writing?
+  - Does a physical-exchange date stamp appear on the document or copy?
+  - Did the electronic exchange generate the service record?
+  - Does it identify every required document, page, actor, relationship, and time field?
+factual_forks:
+  - Written lawyer admission or acceptance is independently sufficient proof.
+  - Physical exchange relies on the date stamp.
+  - Electronic exchange relies on a generated record with enumerated fields.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.service
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-16.09
+completeness_items:
+  - Every writing, party, sufficiency, and verification element under subrule 16.09 (3).
+  - Every exchange and date-stamp element under subrule 16.09 (4).
+  - >-
+    Both service clauses and every document, page, server, party, relationship,
+    recipient, date, and time field under subrule 16.09 (4.1).
+limits:
+  - >-
+    This room does not authenticate a writing, stamp, or exchange record,
+    determine service, verify fields, or decide evidentiary sufficiency.
+  - >-
+    It does not admit or accept service, generate or modify an exchange record,
+    stamp a document, file proof, contact a lawyer, or make a factual finding.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK149

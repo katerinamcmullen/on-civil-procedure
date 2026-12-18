@@ -1,0 +1,70 @@
+issue_id: issue.toronto-commercial-list-adr-pretrial-and-trial-management
+name: Toronto Commercial List ADR, pre-trial, and trial management
+scope: >-
+  Voluntary dispute resolution, referral, progress reporting, intensive pre-
+  trial scope and materials, and two-month trial-management timing for a
+  Commercial List matter.
+stages:
+  - exploring or conducting voluntary dispute resolution
+  - preparing for an intensive Commercial List pre-trial
+  - arranging trial management
+postures:
+  - private mediation or another resolution method may be appropriate
+  - an issue was referred and progress reports are required
+  - an entire case or significant issue is ready for intensive pre-trial
+factual_forks:
+  - Voluntary dispute resolution is encouraged but mandatory action mediation does not apply.
+  - A case-management or supervising judge may refer an issue, especially on consent.
+  - Counsel report referred-process progress at agreed intervals.
+  - The pre-trial brief is delivered at least five days before and has five subject groups.
+  - Trial management is arranged at least two months before trial.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: affects
+    target_kind: issue
+    target_id: issue.toronto-commercial-list-current-bundle-and-compendium
+  - relation: affects
+    target_kind: issue
+    target_id: issue.mandatory-action-mediation-exclusions-and-special-participation
+  - relation: affects
+    target_kind: issue
+    target_id: issue.action-pretrial-conference-scheduling
+  - relation: affects
+    target_kind: issue
+    target_id: issue.pretrial-attendance-authority-and-agenda
+  - relation: affects
+    target_kind: issue
+    target_id: issue.pretrial-readiness-certificate-and-brief
+  - relation: affects
+    target_kind: issue
+    target_id: issue.toronto-pretrial-trial-management
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-commercial-53-to-58-adr-pretrial-and-trial-management
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-24.1.04
+completeness_items:
+  - Private and other voluntary resolution encouragement.
+  - Shared mandatory-mediation exclusion.
+  - Case-management or supervising-judge and counsel duties, referral, consent, and reporting.
+  - Intensive pre-trial scope, booking, time, and five brief subjects.
+  - Trial-management purpose and two-month timing.
+limits:
+  - >-
+    This room does not select a process, compel agreement, assess suitability,
+    settle, set report timing, or determine pre-trial or trial arrangements.
+  - >-
+    It does not mediate, refer, report, prepare or deliver a brief, schedule,
+    manage, or decide a proceeding, and it does not link an official checklist.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-toronto-region/#G17_Alternative_Dispute_Resolution_and_PreTrials

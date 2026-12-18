@@ -1,0 +1,79 @@
+issue_id: issue.estate-trustee-appointment-application-material
+name: Estate trustee appointment application material
+scope: >-
+  The application, proof, draft certificate, will evidence, renunciations,
+  consents, limited appointment, security, and court-directed material under
+  Rule 74.04 (1).
+aliases:
+  - Rule 74.04 estate trustee appointment
+  - probate application material
+  - will execution proof renunciation consent security
+stages:
+  - preparing an appointment application
+  - proving death and any will
+  - obtaining renunciations and consents
+postures:
+  - appointment with or without a will is sought
+  - a will is formal, holograph, altered, or lacks available witnesses
+  - another entitled trustee does not join
+  - the applicant needs majority-interest consent or a limited appointment
+entry_cues:
+  - application proof of service death and draft certificate
+  - original will codicils and execution evidence
+  - renunciation and majority-interest consent
+  - limited-assets draft order security and court-directed material
+governing_tests:
+  - Are the application, required proof, draft certificate, and any court order included?
+  - Which will-evidence branch applies to the instrument and witness circumstances?
+  - Have all required non-joining persons renounced?
+  - Is majority-value consent required and obtained from persons entitled to distribution?
+  - Does a limited-assets appointment require a draft order?
+  - Has any required security and additional court-directed material been addressed?
+factual_forks:
+  - Formal, unattested-alteration, unavailable-witness, and holograph instruments require different evidence.
+  - Renunciation depends on whether the estate has a will; majority-interest consent depends on the applicant's nomination status.
+  - A with-a-will appointment limited to identified assets adds a draft-order requirement.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.estate-non-contentious-definitions
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.estate-trustee-appointment-beneficiary-service
+  - relation: alternative_to
+    target_kind: issue
+    target_id: issue.foreign-estate-trustee-nominee-appointment
+  - relation: alternative_to
+    target_kind: issue
+    target_id: issue.succeeding-estate-trustee-appointment
+  - relation: alternative_to
+    target_kind: issue
+    target_id: issue.foreign-estate-appointment-resealing-or-ancillary-certificate
+  - relation: alternative_to
+    target_kind: issue
+    target_id: issue.estate-trustee-during-litigation-certificate
+  - relation: affects
+    target_kind: issue
+    target_id: issue.estate-proceeding-request-for-notice
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-74.04
+completeness_items:
+  - Core application, proof of service and death, draft certificate, and court order under clauses 74.04 (1) (a) to (c.1).
+  - Original instrument and formal, alteration, unavailable-witness, or holograph proof branches under clause 74.04 (1) (d).
+  - With-will and without-will renunciation branches under clause 74.04 (1) (e).
+  - Majority-value consent condition under clause 74.04 (1) (f).
+  - Limited-assets order, security, and court-directed material under clauses 74.04 (1) (g) to (i).
+limits:
+  - >-
+    This room does not determine testamentary validity, due execution,
+    entitlement, priority, majority value, security, or whether the court
+    should direct other material or a limited appointment.
+  - >-
+    It does not prepare or file an application, prove death, obtain consent or
+    renunciation, issue a certificate, or model prescribed forms or statutes.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK673

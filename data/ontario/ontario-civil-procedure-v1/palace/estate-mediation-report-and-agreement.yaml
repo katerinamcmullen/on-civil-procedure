@@ -1,0 +1,81 @@
+issue_id: issue.estate-mediation-report-and-agreement
+name: Estate mediation report and agreement
+scope: >-
+  Route-specific mediator reporting, signed agreement, resolved-matter notice,
+  disability approval timing, and non-performance options under Rules 75.1.12
+  (1) to (6) and 75.2.09 (1) to (6).
+aliases:
+  - estate mediation outcome report
+  - signed estate mediation agreement
+  - enforce or continue after settlement breach
+  - court-ordered mediator report filed by applicant
+stages:
+  - concluding mediation
+  - documenting or enforcing settlement
+postures:
+  - the mediator reports under the applicable mandatory or court-ordered route
+  - some or all issues settle
+  - a signed agreement is not performed
+entry_cues:
+  - mediator report within ten days
+  - agreement signed by parties or lawyers
+  - all issues resolved notice
+  - judgment on agreement or continue proceeding
+governing_tests:
+  - >-
+    Did the mediator report to the recipients required by the applicable route
+    within 10 days after conclusion?
+  - >-
+    In the court-ordered route, did the applicant file the report within 10
+    days after receiving it?
+  - >-
+    Is an agreement resolving some or all issues signed by the designated
+    parties or their lawyers?
+  - >-
+    If all issues resolved, did the route’s responsible party file court notice
+    within the applicable 10-day event period, including any later disability
+    approval?
+  - >-
+    If a party breached the signed agreement, will another party seek judgment
+    on its terms or continue as though no agreement existed?
+factual_forks:
+  - >-
+    The mandatory route reports to the coordinator and parties and permits
+    delisting; the court-ordered route reports to the parties and requires
+    applicant filing.
+  - >-
+    The mandatory-route carriage party files a full-resolution notice; the
+    court-ordered applicant or another agreed designated party does so.
+  - >-
+    Court-notice timing depends on whether the full settlement is
+    unconditional, conditional, or requires disability approval.
+  - Breach permits either a judgment motion or continuation of the proceeding.
+edges:
+  - relation: alternative_to
+    target_kind: issue
+    target_id: issue.unresolved-estate-mediation-next-steps
+  - relation: affects
+    target_kind: issue
+    target_id: issue.estate-mediation-confidentiality
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-75.1.12
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-75.2.09
+completeness_items:
+  - Route-specific reports under subrules 75.1.12 (1), (2) and 75.2.09 (1), (2).
+  - Signed agreement under subrules 75.1.12 (3) and 75.2.09 (3).
+  - Full-resolution notice and approval timing under subrules 75.1.12 (4), (5) and 75.2.09 (4), (5).
+  - Non-performance options under subrules 75.1.12 (6) and 75.2.09 (6).
+limits:
+  - >-
+    This room does not interpret a settlement, determine approval or breach,
+    calculate a date from incomplete facts, or decide judgment or continuation.
+  - >-
+    It does not report, sign, file notice, enforce, or resume a proceeding.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK719

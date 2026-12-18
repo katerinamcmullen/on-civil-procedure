@@ -1,0 +1,67 @@
+issue_id: issue.unascertained-interested-person-representation-order
+name: Unascertained interested-person representation order
+scope: >-
+  Appointment of representatives for unborn, unascertained, contingent, or
+  otherwise affected interests that cannot readily be ascertained, found, or
+  served, and the order's binding effect under Rule 10.01 (1) and (2).
+aliases:
+  - represent unborn or unascertained class
+  - contingent future interest representation order
+  - interested person cannot be found served
+  - representation order binds represented persons
+stages:
+  - arranging representation for interests not readily before the court
+postures:
+  - >-
+    a proceeding concerns a listed interpretation, estate, trust, transaction,
+    or administration matter
+  - a person or class is unborn, unascertained, or has a stated kind of interest
+  - the affected person or class cannot readily be ascertained, found, or served
+entry_cues:
+  - appoint one or more representatives by judge order
+  - interpretation of instrument or legislative text
+  - estate trust transaction or other necessary matter
+  - resulting order binds represented person or class subject to relief
+governing_tests:
+  - Does the proceeding concern one of the listed matters or otherwise require representation?
+  - Is the person or class unborn, unascertained, or holder of a stated kind of interest?
+  - May the person or class be affected by the proceeding?
+  - Can the person or class readily be ascertained, found, or served?
+  - Who may appropriately represent the interest?
+  - Is a later order binding subject to Rule 10.03?
+factual_forks:
+  - The Rule lists interpretation, estate, trust, transaction, and administration matters.
+  - It also permits an order in another matter where that appears necessary or desirable.
+  - The represented interest may be present, future, contingent, or unascertained.
+  - Binding effect remains subject to the relief route in Rule 10.03.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.parties-and-joinder
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.represented-nonparty-settlement-approval
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.relief-from-representation-order-binding-effect
+  - relation: alternative_to
+    target_kind: issue
+    target_id: issue.unrepresented-deceased-estate-proceeding-order
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-10.01
+completeness_items:
+  - Every matter, interest, and availability branch under subrule 10.01 (1).
+  - Binding effect and Rule 10.03 qualification under subrule 10.01 (2).
+limits:
+  - >-
+    This room does not interpret an instrument or external enactment, identify
+    interests, assess necessity, desirability, availability, fitness, or binding effect.
+  - >-
+    It does not find or serve anyone, appoint a representative, adjudicate an
+    interest, bind a person, approve a transaction, or make an order.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK92

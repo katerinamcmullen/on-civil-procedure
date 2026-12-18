@@ -1,0 +1,68 @@
+issue_id: issue.written-discovery-questions-and-answers
+name: Written-discovery questions and answers
+scope: >-
+  The Rules 35.01 and 35.02 procedure for serving written-discovery questions,
+  answering by affidavit within fifteen days, and serving the answers on every
+  other party forthwith.
+aliases:
+  - Rule 35.01 written discovery question list
+  - Rule 35.02 answer affidavit within fifteen days
+  - written questions served on examinee and every other party
+  - written discovery answers served forthwith
+stages:
+  - examination for discovery by written questions
+postures:
+  - an examining party is commencing written discovery
+  - the examinee is preparing and serving answers
+  - the examining party received answers and must serve the other parties
+entry_cues:
+  - prescribed question list
+  - service on person examined and every other party
+  - prescribed answer affidavit
+  - fifteen days after service of questions
+  - examining party serves answers forthwith
+governing_tests:
+  - Was the question list served on the examinee and every other party?
+  - Did the examinee answer through the prescribed affidavit?
+  - Was the answer affidavit served within fifteen days after the question list?
+  - Did the examining party serve every other party forthwith?
+factual_forks:
+  - The examinee serves answers first on the examining party.
+  - The examining party then serves those answers on every other party.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.discovery-and-documentary-production
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.written-discovery-objections-and-follow-up
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.written-discovery-court-use
+  - relation: affects
+    target_kind: issue
+    target_id: issue.deemed-undertaking-discovery-use
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-35.01
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-35.02
+completeness_items:
+  - The question-list recipients in Rule 35.01.
+  - The affidavit form, recipient, and fifteen-day period in subrule 35.02 (1).
+  - The examining party's further service duty in subrule 35.02 (2).
+limits:
+  - >-
+    This room does not decide whether written discovery is available, whether
+    a question is proper, whether an answer is adequate, or whether service is
+    effective.
+  - >-
+    It does not calculate the fifteen-day period, prepare or serve questions
+    or answers, apply the deemed undertaking, or cover service mechanics,
+    affidavit requirements, or official forms.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK353

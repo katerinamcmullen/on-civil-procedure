@@ -1,0 +1,71 @@
+issue_id: issue.property-inspection-order
+name: Inspection of real or personal property
+scope: >-
+  The Rule 32.01 order for inspection of real or personal property, including
+  the necessity threshold, authorized entry and inspection methods, required
+  arrangements and just terms, and the ordinary notice requirement with its
+  two exceptions.
+aliases:
+  - Rule 32 inspection of property
+  - order to inspect real or personal property
+  - entry temporary possession measuring surveying photographing
+  - samples observations tests and experiments
+  - compensation and notice for property inspection
+stages:
+  - discovery
+  - inspection of property
+postures:
+  - inspection is sought to determine an issue in the proceeding
+  - property is held by a party or a person who is not a party
+  - a proposed inspection involves entry possession measurement samples or tests
+  - notice to the person in possession may have serious consequences
+entry_cues:
+  - necessity for proper determination of an issue
+  - real or personal property
+  - temporary possession or entry on or into property
+  - measuring surveying photographing samples observations tests or experiments
+  - time place manner compensation or other terms
+  - notice to the person in possession or dispensing with service
+governing_tests:
+  - Does inspection appear necessary for proper determination of an issue?
+  - What property and inspection activity would the order authorize?
+  - What time, place, manner, compensation, or other just terms are proposed?
+  - Has the person in possession received notice?
+  - Would service or its delay entail serious consequences, or is there another sufficient reason?
+factual_forks:
+  - The necessity threshold applies to both real and personal property.
+  - Entry and temporary possession may concern property held by a party or non-party.
+  - The court may authorize several listed inspection and testing methods.
+  - The order must set inspection arrangements and may impose compensation.
+  - The two without-notice branches concern serious consequences or another sufficient reason.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.discovery-and-documentary-production
+  - relation: affects
+    target_kind: issue
+    target_id: issue.deemed-undertaking-discovery-use
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-32.01
+completeness_items:
+  - The necessity threshold in subrule 32.01 (1).
+  - >-
+    The entry, possession, observation, measurement, sampling, and testing
+    powers in subrule 32.01 (2).
+  - The required arrangements and optional just terms in subrule 32.01 (3).
+  - The notice requirement and two exceptions in subrule 32.01 (4).
+limits:
+  - >-
+    This room does not decide necessity, possession, the proper inspection
+    method, just terms, compensation, serious consequences, sufficient reason,
+    or effective notice or service.
+  - >-
+    It does not predict whether the court will make an order, authorize a
+    method, dispense with service, or determine admissibility, and it does not
+    cover motion procedure, scheduling, enforcement, or official forms.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK322

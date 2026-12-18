@@ -1,0 +1,56 @@
+issue_id: issue.toronto-commercial-list-written-record-and-oral-evidence
+name: Toronto Commercial List written record and oral evidence
+scope: >-
+  Written-record presumption, limited oral-evidence exception, non-conversion,
+  witness and issue restriction, judicial discretion, and remote-or-in-person
+  selection for a Commercial List application or motion.
+stages:
+  - deciding how evidence will be presented on a Commercial List matter
+postures:
+  - a written record may fairly adjudicate the matter
+  - a relevant issue may need oral evidence from a party or key witness
+factual_forks:
+  - Applications and motions commonly proceed fairly on a written record.
+  - Oral evidence is exceptional and ordinarily does not convert the whole application or call every witness.
+  - A case conference restricts oral evidence to the necessary issues and witnesses.
+  - The presiding judge retains discretion and selects each witness's mode.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.toronto-commercial-list-decision-draft-assistance
+  - relation: affects
+    target_kind: issue
+    target_id: issue.application-trial-treatment-and-estate-exception
+  - relation: affects
+    target_kind: issue
+    target_id: issue.evidence-by-witnesses-and-affidavit
+  - relation: affects
+    target_kind: issue
+    target_id: issue.method-of-attendance-and-objections
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-commercial-72-written-record-and-oral-evidence
+completeness_items:
+  - Written-record ordinary treatment and fairness qualifier.
+  - Exceptional oral evidence and non-conversion effects.
+  - Case-conference restriction by issue and witness.
+  - Presiding-judge discretion and mode selection.
+limits:
+  - >-
+    This room does not determine fairness, relevance, necessity, conversion,
+    witness scope, admissibility, credibility, discretion, or hearing mode.
+  - >-
+    It does not prepare evidence, convene a conference, examine a witness,
+    select a mode, hear, or decide a matter.
+coverage: reviewed
+as_of_date: 2025-10-14
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-toronto-region/#G18_Materials_for_use_of_Court

@@ -1,0 +1,53 @@
+issue_id: issue.simplified-procedure-low-award-cost-consequences
+name: Simplified procedure low-award cost consequences
+scope: >-
+  Plaintiff cost denial, reasonableness and added-claim exception, offer rule,
+  and possible defendant-cost liability for a qualifying judgment under Rule
+  76.13 (2) to (6).
+aliases:
+  - plaintiff wins under two hundred thousand ordinary procedure no costs
+  - Rule 76 low judgment cost denial
+  - plaintiff may pay defendant costs simplified threshold
+stages:
+  - determining costs after a qualifying plaintiff judgment
+postures:
+  - the plaintiff wins money or property worth no more than $200,000
+  - the action was ordinary at trial
+  - another party’s added claim made Rule 76 unavailable
+entry_cues:
+  - judgment exclusively money or property
+  - no plaintiff costs unless simplified at trial or ordinary route reasonable
+  - despite plaintiff offer to settle
+  - additional defendant costs
+governing_tests:
+  - Does the plaintiff’s judgment award only money or property totalling $200,000 or less at commencement value, excluding interest and costs?
+  - Was the action proceeding under Rule 76 when trial began?
+  - If not, was ordinary commencement or continuation reasonable?
+  - Did another party’s added claim make Rule 76 unavailable?
+  - Should the plaintiff also pay some or all defendant costs in the trial judge’s discretion?
+factual_forks:
+  - A qualifying low judgment ordinarily denies plaintiff costs if the action was not simplified at trial.
+  - Reasonable ordinary procedure or another party’s disqualifying added claim can preserve recovery.
+  - The rule operates despite the plaintiff-offer provision and permits an additional defendant-cost order.
+edges:
+  - relation: affects
+    target_kind: issue
+    target_id: issue.simplified-procedure-eligibility-and-election
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-76.13
+completeness_items:
+  - Qualifying judgment conditions under subrule 76.13 (2).
+  - Cost denial, reasonableness alternatives, and offer-rule priority under subrules 76.13 (3) and (4).
+  - Other-party added-claim exception and possible defendant-cost award under subrules 76.13 (5) and (6).
+limits:
+  - >-
+    This room does not value property, calculate awards, determine procedural
+    reasonableness, apply an offer, or exercise costs discretion.
+  - >-
+    It does not claim, deny, assess, or award costs.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK746

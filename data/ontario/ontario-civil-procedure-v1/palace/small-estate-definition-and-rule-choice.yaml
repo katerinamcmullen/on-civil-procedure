@@ -1,0 +1,54 @@
+issue_id: issue.small-estate-definition-and-rule-choice
+name: Small estate definition and rule choice
+scope: >-
+  Imported small-estate meaning and the relationship between Rules 74.1 and 74
+  under Rules 74.1.01 and 74.1.02.
+aliases:
+  - Rule 74.1 small estate
+  - small estate certificate procedure
+  - Rule 74 provisions that continue for small estates
+stages:
+  - selecting the estate certificate route
+postures:
+  - an estate may meet the referenced small-estate definition
+  - an applicant is choosing between a small-estate and ordinary certificate
+entry_cues:
+  - small estate within Estates Act meaning
+  - Rule 74.1 instead of ordinary appointment provisions
+  - continued application of the rest of Rule 74
+governing_tests:
+  - Is the estate a small estate within the meaning imported by Rule 74.1.01?
+  - Is the applicant electing to seek a small estate certificate under Rule 74.1?
+  - Which specified Rule 74 provisions are displaced and which continue to apply?
+factual_forks:
+  - A qualifying estate may use the small-estate certificate route.
+  - Rules 74.04 to 74.10 and 74.14 are displaced, but the balance of Rule 74 continues with respect to the small-estate process.
+edges:
+  - relation: alternative_to
+    target_kind: issue
+    target_id: issue.estate-trustee-appointment-application-material
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.small-estate-certificate-application-materials
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-74.1.01
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-74.1.02
+completeness_items:
+  - Imported small-estate meaning under Rule 74.1.01.
+  - Optional small-estate certificate route and displaced provisions under subrule 74.1.02 (1).
+  - Continued application of the balance of Rule 74 under subrule 74.1.02 (2).
+limits:
+  - >-
+    This room does not interpret or apply the statutory small-estate threshold,
+    value estate assets, or decide whether the small-estate route should be
+    selected.
+  - >-
+    It adds no statute authority and does not apply for any certificate.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK691

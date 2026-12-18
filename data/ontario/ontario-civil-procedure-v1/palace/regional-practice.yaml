@@ -1,0 +1,50 @@
+issue_id: issue.regional-practice
+name: Regional practice
+scope: >-
+  Questions about provincial and regional administrative or hearing practices
+  for an Ontario Superior Court civil proceeding, including local directions,
+  scheduling, confirmation, attendance mode, filing, and hearing-system use.
+aliases:
+  - local civil practice direction
+  - local court instructions for arranging a hearing
+  - motion scheduling and confirmation
+  - local Case Center requirements
+stages:
+  - throughout the proceeding
+postures:
+  - the relevant court location or region is uncertain
+  - a provincial or regional direction must be identified
+  - a hearing date, mode, or confirmation is being arranged
+  - a discovery-related motion requires local routing
+entry_cues:
+  - which county, court location, or region is involved
+  - whether a provincial or regional direction may govern the step
+  - how a discovery-related motion is scheduled or filed locally
+  - how a motion or application hearing is booked, confirmed, or attended
+  - whether local filing or hearing-system instructions are involved
+rule_groups:
+  - "77"
+edges:
+  - relation: affects
+    target_kind: issue
+    target_id: issue.jurisdiction-and-forum
+  - relation: affects
+    target_kind: issue
+    target_id: issue.discovery-and-documentary-production
+  - relation: affects
+    target_kind: issue
+    target_id: issue.motions-and-applications
+limits:
+  - >-
+    This room does not decide the proper place of commencement or hearing, which
+    direction applies, whether a local list or urgent process is available, or
+    whether a scheduling, confirmation, filing, or upload step is compliant.
+  - >-
+    It does not provide current booking instructions, deadlines, contact
+    information, hearing availability, or an answer where a regional direction
+    modifies or supplements provincial procedure.
+coverage: skeleton
+as_of_date: 2026-08-04
+verified_on: 2026-08-04
+verification_status: needs_review
+official_source: https://www.ontariocourts.ca/scj/practice-directions/

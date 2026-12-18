@@ -1,0 +1,52 @@
+issue_id: issue.case-managed-motions
+name: Motions in a case-managed proceeding
+scope: >-
+  Decision-maker, referral, materials, costs, and formal-order rules for motions
+  under Rule 77.07.
+aliases:
+  - Rule 77 case managed motion
+  - particular judge referral to associate judge
+  - motion without record costs addressed no formal order
+stages:
+  - bringing and concluding a motion in a case-managed proceeding
+postures:
+  - a party seeks motion relief under Rule 77
+  - a particular judge manages all steps
+  - the motion has been decided
+entry_cues:
+  - motion only to judge or associate judge
+  - supporting material or motion record depends on practical requirements
+  - costs addressed on every motion
+  - written disposition without prepared issued or entered order
+governing_tests:
+  - Which judge or associate judge must hear the motion?
+  - Can the particular judge refer the motion under subrule 37.02 (2)?
+  - What supporting material does the situation practically require?
+  - Were costs addressed under rule 57.03?
+  - May the written disposition stand without a formal order?
+factual_forks:
+  - Individual assignment routes motions to the particular judge, subject to permitted referral.
+  - Supporting material and a motion record may be unnecessary in a practical situation.
+  - An appeal or leave motion prevents reliance on the no-formal-order route.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.civil-case-management-powers
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-77.07
+completeness_items:
+  - Decision-maker and referral rules under subrules 77.07 (1) to (3).
+  - Materials and costs under subrules 77.07 (4) and (5).
+  - No-formal-order route and appeal exception under subrule 77.07 (6).
+limits:
+  - >-
+    This room does not determine jurisdiction, evidentiary sufficiency, costs,
+    referral, or whether an appeal or leave motion exists.
+  - >-
+    It does not bring, hear, decide, record, or appeal a motion.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK755

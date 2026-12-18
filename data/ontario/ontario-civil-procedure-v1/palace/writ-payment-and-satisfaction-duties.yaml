@@ -1,0 +1,64 @@
+issue_id: issue.writ-payment-and-satisfaction-duties
+name: Writ payment and satisfaction duties
+scope: >-
+  Creditor duties to report payments, withdraw writs after full satisfaction,
+  and provide payment, balance, and interest statements under Rule 60.16.
+aliases:
+  - Rule 60.16 creditor writ duties
+  - payment notice to sheriff
+  - satisfied order withdraw all writs
+  - statement of amounts paid and owing
+stages:
+  - after payment under a filed writ of seizure and sale
+  - after full satisfaction of an order
+  - after a sheriff requests an account statement
+postures:
+  - the creditor reports a payment to the sheriff
+  - the creditor must withdraw all related writs
+  - the debtor moves after the creditor fails to withdraw
+  - the creditor supplies a requested or voluntary balance statement
+entry_cues:
+  - forthwith payment notice
+  - full satisfaction and withdrawal from every sheriff
+  - debtor motion to withdraw
+  - ten-day payment, balance, and postjudgment-interest statement
+governing_tests:
+  - Was a payment received by or for the creditor under a filed writ of seizure and sale?
+  - Has the order been satisfied in full, and were all related writs withdrawn from every sheriff?
+  - Did the sheriff request a statement and specify its date?
+  - Does the statement include payments, the balance with postjudgment interest, and calculation details?
+factual_forks:
+  - Any payment triggers forthwith notice; full satisfaction triggers withdrawal of every related writ.
+  - Creditor non-withdrawal permits a debtor motion for a withdrawal order.
+  - A requested statement is due within ten days; the creditor may also file the same information voluntarily at any time.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.enforcement
+  - relation: affects
+    target_kind: issue
+    target_id: issue.writ-lifecycle-and-filer-withdrawal
+  - relation: affects
+    target_kind: issue
+    target_id: issue.motions-and-applications
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-60.16
+completeness_items:
+  - Payment notice and its electronic route under subrules 60.16 (1) and (1.1).
+  - Full-satisfaction withdrawal and debtor motion under subrules 60.16 (2) and (3).
+  - Requested statement contents and ten-day period under subrule 60.16 (4).
+  - Voluntary and electronic statements under subrules 60.16 (5) and (6).
+limits:
+  - >-
+    This room does not decide whether payment was received, whether an order is
+    fully satisfied, the balance owing, or the correctness of an interest
+    calculation.
+  - >-
+    It does not give notice, withdraw a writ, bring a motion, calculate the
+    ten-day period, prepare a statement, or use Teranet.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK599

@@ -1,0 +1,57 @@
+issue_id: issue.toronto-commercial-list-adjournment-settlement-and-continuity
+name: Toronto Commercial List adjournment, settlement, and continuity
+scope: >-
+  Non-adjournment presumption, special-circumstances threshold, consent route,
+  early notice, post-settlement-discussion timetable, settlement reporting, and
+  judicial continuity for a scheduled Commercial List matter.
+stages:
+  - seeking to adjourn a scheduled Commercial List matter
+  - returning an unresolved settlement adjournment to adjudication
+  - arranging later substantive components before the same judge
+postures:
+  - an adjournment is sought or appears likely
+  - settlement discussions caused an adjournment but did not resolve the matter
+  - a judge already decided a substantive component
+factual_forks:
+  - A scheduled matter ordinarily proceeds on its merits.
+  - Adjournment requires special circumstances and a material reason.
+  - A consent request uses the trial office or a directed 9:30 a.m. attendance.
+  - Unresolved settlement discussions lead to a timetable-setting case conference.
+  - Judicial continuity applies where possible.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: remedy_for
+    target_kind: issue
+    target_id: issue.toronto-commercial-list-dates-urgency-and-time-estimates
+  - relation: affects
+    target_kind: issue
+    target_id: issue.rule-50-case-conference-route-agenda-and-powers
+  - relation: affects
+    target_kind: issue
+    target_id: issue.trial-attendance-and-adjournment
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-commercial-38-to-43-adjournment-settlement-and-continuity
+completeness_items:
+  - Merits-hearing presumption and adjournment threshold.
+  - Counsel timing efforts, consent route, other-counsel position, and early notice.
+  - Unresolved settlement timetable and continuing settlement-reporting duties.
+  - Same-judge continuation for later substantive components where possible.
+limits:
+  - >-
+    This room does not decide special circumstances, material reason, consent,
+    settlement prospects, reasonable time, timetable, or judicial availability.
+  - >-
+    It does not negotiate, email, adjourn, schedule, settle, set a timetable,
+    assign a judge, or decide a matter.
+coverage: reviewed
+as_of_date: 2025-10-14
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-toronto-region/#G11_Adjournments_and_Settlements

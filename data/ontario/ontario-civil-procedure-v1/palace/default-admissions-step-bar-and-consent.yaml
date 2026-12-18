@@ -1,0 +1,65 @@
+issue_id: issue.default-admissions-step-bar-and-consent
+name: Default admissions, step bar, and consent
+scope: >-
+  Deemed factual admissions, the defence and action-step bar with its
+  set-aside, leave, and plaintiff-consent exceptions, and removal of the default
+  defendant's consent requirement under Rule 19.02 (1) and (2).
+aliases:
+  - noted default admits claim factual allegations
+  - default defendant cannot defence take step
+  - motion set aside default judgment leave court plaintiff consent
+  - action step without consent default defendant
+stages:
+  - determining immediate consequences after noting default
+postures:
+  - a defendant has been noted in default
+  - a defence or another action step is proposed
+  - another step ordinarily requires defendant consent
+entry_cues:
+  - deemed admission of factual allegations
+  - bar on defence and other steps
+  - set-aside motion exception
+  - leave or plaintiff consent
+  - default defendant consent unnecessary
+governing_tests:
+  - Has the defendant been noted in default?
+  - Which statement-of-claim allegations are factual?
+  - Is the proposed act a defence, set-aside motion, or another step?
+  - Has the court granted leave or the plaintiff consented?
+  - Does another Rule ordinarily require the default defendant's consent?
+factual_forks:
+  - Default deems factual allegations admitted.
+  - Set-aside motions remain available despite the ordinary participation bar.
+  - Court leave or plaintiff consent can permit another step.
+  - Other parties need not obtain the default defendant's consent for a step.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.pleadings-and-default
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.default-notice-service-rule-and-pleading-exceptions
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.default-notice-service-reference-and-mortgage-exceptions
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.setting-aside-noting-default-and-consent-defence
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-19.02
+completeness_items:
+  - Every admission, defence, step, motion, leave, and consent element under subrule 19.02 (1).
+  - Every override, action-step, and consent element under subrule 19.02 (2).
+limits:
+  - >-
+    This room does not determine valid default, fact versus law, scope of an
+    admission, leave, consent, permitted participation, or litigation strategy.
+  - >-
+    It does not admit facts, deliver a defence, take or block a step, obtain
+    consent or leave, set aside default, or make an order.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK163

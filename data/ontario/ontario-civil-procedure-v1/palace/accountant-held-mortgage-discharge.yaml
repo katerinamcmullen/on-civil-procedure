@@ -1,0 +1,59 @@
+issue_id: issue.accountant-held-mortgage-discharge
+name: Accountant-held mortgage discharge
+scope: >-
+  Request, full-payment condition, execution, document handover, receipt, and
+  insurance-policy assignment for a mortgage held by the Accountant under Rule
+  72.04.
+aliases:
+  - Rule 72.04 mortgage discharge
+  - Accountant executes mortgage discharge
+  - Accountant-held mortgage documents and insurance
+stages:
+  - requesting discharge
+  - establishing full payment
+  - executing and completing the discharge handover
+postures:
+  - a person claims entitlement to discharge of a mortgage held by the Accountant
+  - the secured money may have been paid in full
+  - mortgage documents and an insurance policy must be handed over or assigned
+entry_cues:
+  - discharge document sent to Accountant
+  - Accountant satisfied secured money paid in full
+  - related documents exchanged for receipt
+  - insurance policy assigned as directed in writing
+governing_tests:
+  - Is the mortgage held by the Accountant and is the requester entitled to discharge?
+  - Was the required discharge document sent with an execution request?
+  - Is the Accountant satisfied that all secured money has been paid?
+  - After execution, were documents handed over for a receipt and any policy assigned to the entitled person or written designee?
+factual_forks:
+  - Execution depends on the Accountant's satisfaction that secured money is fully paid.
+  - Handover of mortgage documents requires a receipt.
+  - An insurance policy goes to the entitled person unless that person directs another recipient in writing.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.judgment-orders-and-costs
+  - relation: affects
+    target_kind: issue
+    target_id: issue.mortgage-action-scope-and-default-reference
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-72.04
+completeness_items:
+  - Entitled-person request and discharge document under subrule 72.04 (1).
+  - Full-payment condition and Accountant execution under subrule 72.04 (2).
+  - Related-document handover, receipt, and insurance-policy assignment under subrule 72.04 (3).
+limits:
+  - >-
+    This room does not establish discharge entitlement, determine the secured
+    balance, verify payment, prepare a registrable discharge, or resolve
+    insurance rights.
+  - >-
+    It does not request or execute a discharge, transfer documents, issue a
+    receipt, assign a policy, or operate the Accountant's records.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK663

@@ -1,0 +1,87 @@
+issue_id: issue.oral-examination-oath-and-interpreter
+name: Oral-examination oath and interpreter
+scope: >-
+  The Rules 34.08 and 34.09 requirements for an examinee's oath or affirmation
+  and for a competent, independent, sworn interpreter, including who supplies
+  the interpreter, together with the costs and Tariff treatment of interpreter
+  services at an examination.
+aliases:
+  - Rule 34.08 oath or affirmation before oral examination
+  - Rule 34.09 oral examination interpreter
+  - interpreter examination costs Tariff A
+  - deaf mute or language interpretation at examination
+  - party or examining party supplies interpreter
+stages:
+  - immediately before an oral examination
+  - oral examination
+postures:
+  - the examinee must take an oath or make an affirmation
+  - the examination occurs inside or outside Ontario
+  - the examinee requires language or accessibility interpretation
+  - responsibility for supplying an interpreter must be identified
+  - interpreter expense is claimed as a cost of the examination
+entry_cues:
+  - who may administer the oath or affirmation
+  - examination outside Ontario
+  - examinee does not understand the examination language
+  - examinee is deaf or mute
+  - competent independent interpreter oath or affirmation
+  - party examinee representative or other person
+  - English and French interpretation supplied by government
+  - reasonable interpreter amount under Tariff A Part II item 29
+governing_tests:
+  - Was the oath or affirmation administered before examination?
+  - Who is authorized to administer it at the examination location?
+  - Does the examinee require an interpreter under Rule 34.09?
+  - Is the interpreter competent, independent, and sworn or affirmed?
+  - Which party ordinarily supplies the interpreter?
+  - Does the English-French government-provided exception apply?
+  - If costs are awarded, what amount may the Tariff allow for interpreter services?
+factual_forks:
+  - The permitted oath administrator depends on whether the examination is in Ontario.
+  - Interpreter responsibility depends on the examinee's role.
+  - Government-provided English-French interpretation displaces the ordinary allocation.
+  - Supplying the interpreter and recovering interpreter expense as costs are distinct questions.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.oral-examination-rule-scope
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.oral-examination-document-production
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-34.08
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-34.09
+  - relation: affects
+    target_kind: issue
+    target_id: issue.costs-discretion-and-factors
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-57.01
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-tariff-a-part-ii-item-29
+completeness_items:
+  - The oath or affirmation and inside- or outside-Ontario administrator branches in Rule 34.08.
+  - >-
+    The interpreter trigger and competency, independence, and oath
+    requirements in subrule 34.09 (1).
+  - The provider allocation and English-French exception in subrule 34.09 (2).
+  - Rule 57.01 costs fixing and Tariff A's interpreter-services item.
+limits:
+  - >-
+    This room does not decide authorization, competence, independence,
+    interpretation need or quality, language ability, disability, who acts on
+    behalf of a party, or whether costs should be awarded.
+  - >-
+    It does not arrange or provide an interpreter, administer an oath, assess
+    accessibility or professional duties, fix or assess costs, apply external
+    law, or cover official forms.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK341

@@ -1,0 +1,53 @@
+issue_id: issue.contentious-estate-directions
+name: Contentious estate directions
+scope: >-
+  Standing, service, procedural directions, estate trustee during litigation,
+  and mediation directions under Rule 75.06.
+aliases:
+  - Rule 75.06 estate directions
+  - order giving directions will challenge
+  - contentious estate procedure parties issues pleadings
+stages:
+  - structuring a contentious estate matter
+  - directing pleadings summary procedure or mediation
+postures:
+  - a financially interested person brings a standalone directions application
+  - a party moves for directions in another Rule 75 proceeding
+entry_cues:
+  - issues parties and service directions
+  - summary procedure or statement of claim
+  - estate trustee during litigation and security
+  - mandatory or court-ordered mediation
+governing_tests:
+  - Does the applicant or moving person appear financially interested in the estate?
+  - Were all apparently financially interested persons or court-directed recipients served at least 10 days before the hearing?
+  - Which issues, parties, roles, service steps, summary process, pleadings, interim trustee, security, or other just procedures should be directed?
+  - Is the proceeding subject to mandatory mediation, or should mediation under Rule 75.2 be ordered?
+factual_forks:
+  - Directions may be sought in a standalone application or by motion in another proceeding.
+  - The court can select summary procedure or pleadings and can appoint an estate trustee during litigation.
+  - Mediation directions depend on whether Rule 75.1 applies or Rule 75.2 mediation is ordered.
+edges:
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.contentious-estate-pleadings-and-nonparticipation
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-75.06
+completeness_items:
+  - Standing and application or motion route under subrule 75.06 (1).
+  - Recipients and 10-day service under subrule 75.06 (2).
+  - Available procedural and interim-trustee directions under subrule 75.06 (3).
+  - Mediation and prescribed-order provisions under subrules 75.06 (3.1) and (4).
+limits:
+  - >-
+    This room does not determine financial interest, select issues or parties,
+    decide procedure or security, or determine whether mediation applies.
+  - >-
+    It does not serve material, obtain directions, appoint a trustee, order
+    mediation, or create a prescribed form record.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK703

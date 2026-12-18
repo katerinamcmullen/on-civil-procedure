@@ -1,0 +1,51 @@
+issue_id: issue.court-ordered-estate-mediation-directions
+name: Court-ordered estate mediation directions
+scope: >-
+  Applicant’s directions motion, combination with estate directions,
+  prior-directions exception, and available directions under Rule 75.2.03.
+aliases:
+  - directions for court-ordered estate mediation
+  - combine mediation and estate directions motion
+  - prior court-ordered mediation directions
+stages:
+  - structuring a court-ordered mediation
+postures:
+  - the applicant seeks conduct directions
+  - the triggering order already supplied mediation directions
+entry_cues:
+  - motion in Rule 75.06 manner
+  - combined directions motions
+  - issues roles timing attendance notice and costs
+governing_tests:
+  - Has the applicant moved for conduct directions in the Rule 75.06 manner?
+  - Should the motion be combined with a general estate-directions motion?
+  - Did the court already give mediation directions under Rule 74.18 or 75.06, displacing a further motion unless ordered otherwise?
+  - Which Rule 75.1.05 (4) directions should be given for this mediation?
+factual_forks:
+  - A directions motion is ordinary unless the specified prior order already supplied directions.
+  - The court may use the same categories of conduct directions as for mandatory estate mediation.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.contentious-estate-directions
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.court-ordered-estate-mediator-selection
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-75.2.03
+completeness_items:
+  - Applicant motion and permitted combination under subrules 75.2.03 (1) and (2).
+  - Prior-directions exception under subrule 75.2.03 (3).
+  - Available conduct directions under subrule 75.2.03 (4).
+limits:
+  - >-
+    This room does not decide whether another motion is required or select the
+    issues, participants, timing, attendance method, notice, or cost allocation.
+  - >-
+    It does not bring a motion or make directions.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK724

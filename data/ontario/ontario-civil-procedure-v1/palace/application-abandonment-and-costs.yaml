@@ -1,0 +1,60 @@
+issue_id: issue.application-abandonment-and-costs
+name: Application abandonment and costs
+scope: >-
+  The Rule 38.08 express and deemed application-abandonment routes, ordinary
+  respondent costs, and judge-leave and notice requirements when a party is
+  under disability.
+aliases:
+  - Rule 38.08 abandon application
+  - notice of abandonment or no appearance deemed abandoned
+  - respondent application costs after abandonment
+  - disability application abandonment judge leave and notice
+stages:
+  - abandoning an application
+postures:
+  - the applicant intends to abandon
+  - the applicant failed to attend the hearing
+  - a served respondent seeks costs
+  - an application party is under disability
+entry_cues:
+  - delivered abandonment notice
+  - deemed abandonment for failure to appear
+  - respondent costs unless court orders otherwise
+  - judge leave and litigation-guardian notice
+  - additional public-office notice based on disability category
+governing_tests:
+  - Did the applicant deliver an abandonment notice or fail to appear?
+  - Did the court order against deemed abandonment or ordinary respondent costs?
+  - Is a party under disability and is abandonment by or against that party?
+  - Was judge leave obtained on notice to every required recipient?
+factual_forks:
+  - Failure to appear produces deemed abandonment unless the court orders otherwise.
+  - A served respondent ordinarily receives costs after either abandonment route.
+  - Disability requires judge leave and notice to the litigation guardian.
+  - Additional notice depends on the guardian and whether the party is a minor.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.motions-and-applications
+  - relation: affects
+    target_kind: issue
+    target_id: issue.litigation-guardian-representation-duties-and-title
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-38.08
+completeness_items:
+  - Express and deemed abandonment and court-order branch in subrules 38.08 (1) and (2).
+  - Served-respondent costs and court-order branch in subrule 38.08 (3).
+  - Every disability, leave, guardian, public-office, and minor branch in subrule 38.08 (4).
+limits:
+  - >-
+    This room does not determine abandonment, appearance, service, disability,
+    guardian identity, notice validity, leave, or costs entitlement.
+  - >-
+    It does not abandon an application, deliver notice, seek or grant leave,
+    notify a public office, calculate costs, or make an order.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK392

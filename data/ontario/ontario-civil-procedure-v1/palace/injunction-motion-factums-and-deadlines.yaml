@@ -1,0 +1,64 @@
+issue_id: issue.injunction-motion-factums-and-deadlines
+name: Injunction-motion factums and deadlines
+scope: >-
+  Rule 40.04's required compliant factums and the moving-party seven-day and
+  responding-party four-day service and filing sequence for a Rule 40.01 motion.
+aliases:
+  - Rule 40.04 injunction factums
+  - mandatory order factum deadlines
+  - moving party factum seven days
+  - responding party factum four days
+stages:
+  - serving and filing interlocutory-relief materials
+postures:
+  - a party participates in a Rule 40.01 motion
+  - the moving party prepares its factum
+  - the responding party prepares its factum
+entry_cues:
+  - each party serves compliant factum
+  - factum meets Rule 4.06.1
+  - moving factum filed with proof seven days before
+  - responding factum filed with proof four days before
+  - court office where motion will be heard
+governing_tests:
+  - Is this a motion under Rule 40.01?
+  - Did each party serve a Rule 4.06.1-compliant factum on every other party?
+  - Did the moving party meet the seven-day service and filing requirements?
+  - Did the responding party meet the four-day service and filing requirements?
+factual_forks:
+  - Factums are mandatory for every party to the motion.
+  - Moving and responding parties have different hearing lead periods.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.interlocutory-injunction-or-mandatory-order-motion-route
+  - relation: affects
+    target_kind: issue
+    target_id: issue.factum-argument-citations-and-electronic-format
+  - relation: affects
+    target_kind: issue
+    target_id: issue.motion-material-service-filing-and-deadlines
+  - relation: affects
+    target_kind: issue
+    target_id: issue.computation-and-extension-of-time
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-40.04
+completeness_items:
+  - >-
+    Every-party, every-other-party, service, and Rule 4.06.1 content
+    requirements in subrule 40.04 (1).
+  - Moving-party service, filing, proof, office, and seven-day requirements in subrule 40.04 (2).
+  - Responding-party service, filing, proof, office, and four-day requirements in subrule 40.04 (3).
+limits:
+  - >-
+    This room does not determine party status, factum compliance, service or
+    filing validity, proof sufficiency, hearing office, or whether material is late.
+  - >-
+    It does not calculate time, draft, serve, or file a factum, prepare proof,
+    extend a deadline, decide a motion, or apply current local filing rules.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK409

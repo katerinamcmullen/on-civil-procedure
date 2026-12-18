@@ -1,0 +1,56 @@
+issue_id: issue.validating-unauthorized-service
+name: Validating unauthorized service
+scope: >-
+  Court validation of a document served by an unauthorized method where the
+  recipient had actual notice or would have had notice but for their own
+  evasion under Rule 16.08.
+aliases:
+  - validate service unauthorized manner actual notice
+  - defective method document came recipient notice
+  - would come notice except own attempt evade service
+  - court order validating service
+stages:
+  - seeking validation of service by an unauthorized method
+postures:
+  - service used a method not authorized by the Rules or an order
+  - the document actually reached the intended recipient
+  - the recipient's own evasion prevented otherwise likely notice
+entry_cues:
+  - unauthorized service manner
+  - actual notice despite defect
+  - likely notice but for evasion
+  - validating order
+governing_tests:
+  - Was the service method unauthorized by both the Rules and any order?
+  - Did the document nevertheless come to the intended recipient's notice?
+  - If not, would the method have brought notice but for the recipient's own evasion?
+  - Is a validating order sought?
+factual_forks:
+  - Actual notice supplies one validation route.
+  - Likely notice defeated by the recipient's own evasion supplies the other.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.service
+  - relation: alternative_to
+    target_kind: issue
+    target_id: issue.substituted-service-or-dispensation-and-effective-date
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-16.08
+completeness_items:
+  - Unauthorized-method and court-satisfaction predicates under Rule 16.08.
+  - Actual-notice branch under clause 16.08 (a).
+  - Likely-notice, own-attempts, and evasion branch under clause 16.08 (b).
+limits:
+  - >-
+    This room does not determine authorization, actual or likely notice,
+    causation, evasion, credibility, prejudice, or validation entitlement.
+  - >-
+    It does not validate service, serve a document, find facts, gather evidence,
+    cure a defect, bring a motion, or make an order.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK148

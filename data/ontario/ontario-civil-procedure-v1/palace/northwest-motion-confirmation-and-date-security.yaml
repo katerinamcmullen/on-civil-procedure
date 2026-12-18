@@ -1,0 +1,52 @@
+issue_id: issue.northwest-motion-confirmation-and-date-security
+name: Northwest motion confirmation and date security
+scope: >-
+  Filing and party upload of civil confirmations, five-day timing, staff and
+  judicial uses, consultation, and short-list or special-date consequences.
+stages:
+  - consulting and confirming a Northwest civil motion
+postures:
+  - a short, long, or other special-date matter is scheduled
+  - the confirmation is timely or late
+  - the filed confirmation has or has not been uploaded by a party
+factual_forks:
+  - Every civil motion requires filing and Case Center upload.
+  - Both steps are due five business days before the event.
+  - Late filing may strike or remove the matter.
+  - Staff use the filing for status and time but do not upload or forward it.
+  - Parties must genuinely confer and upload the confirmation.
+  - The judge uses it for issues and selected review material.
+  - Missing special-date upload may vacate or adjourn the date.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: affects
+    target_kind: issue
+    target_id: issue.noticed-motion-confirmation-and-consequences
+  - relation: affects
+    target_kind: issue
+    target_id: issue.application-confirmation-and-no-hearing-consequence
+  - relation: affects
+    target_kind: issue
+    target_id: issue.case-center-scope-uploads-and-deadlines
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-northwest-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-northwest-pd-17-to-22-civil-confirmation
+completeness_items:
+  - All-motion scope, filing and upload, and five-day timing.
+  - Staff status and time use and no-upload/no-forward limit.
+  - Consultation and judicial issues and materials use.
+  - Short-list, schedule, and special-date consequences.
+limits:
+  - This room does not calculate timing or determine consultation, issue scope, or consequence.
+  - It does not confer, file, upload, forward, strike, remove, vacate, or adjourn.
+coverage: reviewed
+as_of_date: 2025-09-29
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-for-the-northwest-region/#Confirmation_Forms

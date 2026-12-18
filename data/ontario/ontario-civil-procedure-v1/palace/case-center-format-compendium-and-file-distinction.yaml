@@ -1,0 +1,105 @@
+issue_id: issue.case-center-format-compendium-and-file-distinction
+name: Case Center format, compendium, and court-file distinction
+scope: >-
+  Upload formats and names, factum and authority standards, compendium contents
+  and links, copy identity, original retention, and the filing-service boundary
+  under Rule 4.05.3 (6) to (11), together with the applicable provincial
+  direction's naming, bookmark, Word-format, compendium-locator, and
+  Rule-compliance instructions.
+aliases:
+  - Case Center PDF Word Excel exhibit format file name
+  - Case Center Import Bookmarks editable Word
+  - Case Center compendium excerpts hyperlinks CanLII e-Laws
+  - compendium case title headnote record first page Case Center page
+  - Case Center identical court file retain original
+  - Case Center upload not filing or service
+stages:
+  - formatting and uploading Case Center materials
+  - preserving an uploaded original outside the court file
+postures:
+  - a party or registrar prepares a Case Center copy
+  - a party prepares a compendium
+  - an uploaded document is not in the court file
+  - uploaded information conflicts with the court-file document
+entry_cues:
+  - PDF Word Excel or accepted exhibit format
+  - Import Bookmarks PDF and editable Word
+  - document type party type party name and DD-MMM-YYYY
+  - relied-on excerpts and hyperlinks
+  - upload does not amount to filing or service
+governing_tests:
+  - Does the upload use the required format and file name?
+  - Does a factum or book of authorities meet the incorporated electronic standard?
+  - Does the compendium contain only relied-on materials and required links?
+  - Do case and record excerpts carry the required source locators?
+  - Is the uploaded copy identical to the court-file document subject to permitted changes?
+  - Must an original outside the court file be retained and produced?
+  - Is an upload being mistaken for filing or service?
+factual_forks:
+  - Draft orders and factums require both PDF and Word; other materials have different formats.
+  - >-
+    Compendium links include internal excerpts and freely accessible official
+    sources where applicable.
+  - An unfiled upload engages retention, but still does not amount to filing or service.
+  - >-
+    The Rules' PDF-and-Word requirement remains governing alongside the
+    provincial direction's bookmark and editable-Word instructions.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.case-center-scope-uploads-and-deadlines
+  - relation: affects
+    target_kind: issue
+    target_id: issue.factum-argument-citations-and-electronic-format
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-4.05.3
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-civil-pd-2
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-civil-pd-24
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-civil-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-civil-pd-7
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-civil-pd-9
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-civil-pd-27
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-civil-pd-28-compendium-and-exhibits
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-civil-pd-33
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-civil-pd-34
+completeness_items:
+  - Upload formats, names, and incorporated standards under subrule 4.05.3 (6).
+  - Compendium contents and links under subrules 4.05.3 (7) and (7.1).
+  - Copy identity, original retention, and production under subrules 4.05.3 (8) and (9).
+  - Court-file priority and filing-service boundary under subrules 4.05.3 (10) and (11).
+  - Provincial practice-direction prior-filing boundary and its exception gate.
+  - Provincial direction scope limits for Toronto and Divisional Court.
+  - Provincial document naming protocol under paragraphs 7, 9, and 27.
+  - Provincial compendium source locators under paragraph 28.
+  - Bookmark, Word-format, Rule-compliance, and leave directions in paragraphs 33 and 34.
+limits:
+  - >-
+    This room does not convert files, validate links, determine relied-on
+    excerpts, authenticate copies, calculate retention, verify production, or
+    determine which regional direction applies.
+  - >-
+    It does not upload, file, serve, retain, inspect, or produce a document.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK44

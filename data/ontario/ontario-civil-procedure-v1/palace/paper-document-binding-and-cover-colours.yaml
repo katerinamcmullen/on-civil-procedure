@@ -1,0 +1,63 @@
+issue_id: issue.paper-document-binding-and-cover-colours
+name: Paper document binding and cover colours
+scope: >-
+  Backsheets, front and bound covers, transcript-volume numbering, cover stock,
+  and the electronic-document exclusion under Rule 4.07.
+aliases:
+  - paper motion record cover green orange white light blue
+  - transcript light grey red appeal book buff
+  - factum book authorities white green covers
+  - cover stock electronic filing Case Center exception
+stages:
+  - preparing a paper record, transcript, factum, or authority book
+postures:
+  - a motion, application, trial, or appeal record is prepared on paper
+  - a transcript or appeal book is bound on paper
+  - a factum or book of authorities is filed on paper
+  - the same document exists electronically and on paper
+entry_cues:
+  - light blue backsheet and motion front-cover colour
+  - light grey transcript or buff appeal book
+  - red appeal transcript and numbered volumes
+  - white or green factum and authority-book covers
+  - 176-gram cover stock
+governing_tests:
+  - Which paper document category and filing-party role select the cover colour?
+  - Is an appeal transcript incorporated into another record or split into volumes?
+  - Does the backsheet or cover use the specified stock?
+  - Is the document only electronic, or is a paper version also before the court?
+factual_forks:
+  - >-
+    Motion front covers vary for a respondent, the externally referenced
+    further-evidence motion, and other motions.
+  - Appeal transcripts use red unless incorporated into the appeal book or record.
+  - The rule excludes electronic copies but applies to a paper version of the same document.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.forms-and-filing
+  - relation: affects
+    target_kind: issue
+    target_id: issue.factum-argument-citations-and-electronic-format
+  - relation: affects
+    target_kind: issue
+    target_id: issue.case-center-format-compendium-and-file-distinction
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-4.07
+completeness_items:
+  - Record backsheets and motion front covers under subrules 4.07 (1) and (1.1).
+  - Transcript and appeal-book binding under subrules 4.07 (2) to (4).
+  - Factum and authority-book binding under subrule 4.07 (5).
+  - Cover stock and electronic-document boundary under subrules 4.07 (6) and (7).
+limits:
+  - >-
+    This room does not classify a document or party, interpret the external
+    motion reference, inspect colour or stock, or determine electronic status.
+  - >-
+    It does not print, bind, file, provide, or upload a document.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK47

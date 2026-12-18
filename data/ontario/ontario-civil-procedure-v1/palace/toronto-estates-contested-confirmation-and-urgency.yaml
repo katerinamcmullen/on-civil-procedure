@@ -1,0 +1,65 @@
+issue_id: issue.toronto-estates-contested-confirmation-and-urgency
+name: Toronto Estates contested confirmation and urgency
+scope: >-
+  Confirmation, Case Center, virtual-access, and urgent-vetting routes for a
+  contested Toronto Estates List application or motion.
+stages:
+  - confirming or seeking urgent scheduling of a contested Estates List matter
+postures:
+  - a contested hearing is at least five days away
+  - the hearing is virtual
+  - a hearing is requested on an urgent basis
+factual_forks:
+  - Confirmation uses five days excluding weekends and holidays.
+  - Case Center documents use three days and virtual coordinates appear two to three days before.
+  - An urgent request is portal-filed, time-sensitive, and accompanied by the proposed initiating notice.
+  - The Team Lead Judge or designate vets urgency and the Estates Office gives approved details.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: affects
+    target_kind: issue
+    target_id: issue.application-confirmation-and-no-hearing-consequence
+  - relation: affects
+    target_kind: issue
+    target_id: issue.noticed-motion-confirmation-and-consequences
+  - relation: affects
+    target_kind: issue
+    target_id: issue.case-center-scope-uploads-and-deadlines
+  - relation: affects
+    target_kind: issue
+    target_id: issue.toronto-time-sensitive-filing-and-urgent-judge-request
+  - relation: affects
+    target_kind: issue
+    target_id: issue.motion-county-and-hearing-date
+  - relation: affects
+    target_kind: issue
+    target_id: issue.computation-and-extension-of-time
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-estates-42-confirmation-and-case-center
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-estates-43-to-44-urgent-matters
+completeness_items:
+  - Confirmation timing, weekday exclusion, and portal route.
+  - Case Center invitation, document timing, and virtual coordinates.
+  - Urgent flag, proposed notice, and every stated request subject.
+  - Team Lead review and approved-hearing notice.
+limits:
+  - >-
+    This room does not calculate timing, determine contest or urgency, assess a
+    proposed notice, or decide whether to approve a hearing.
+  - >-
+    It does not confirm, file, upload, request, vet, schedule, notify, or conduct
+    a hearing, and it does not link an official form.
+coverage: reviewed
+as_of_date: 2025-10-14
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-toronto-region/#F6_Contested_Matters

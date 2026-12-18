@@ -1,0 +1,68 @@
+issue_id: issue.payment-into-court-documents-direction-and-receipt
+name: Payment into court documents, direction, and receipt
+scope: >-
+  Rule 72 definitions and the filing, bank-direction, payment, forwarding,
+  mailing, and receipt routes for paying money into court under Rules 72.01 and
+  72.02 (1) to (8).
+aliases:
+  - Rule 72 payment into court
+  - Accountant bank direction payment into court
+  - mail money into court
+stages:
+  - requesting payment into court
+  - receiving a bank direction
+  - making payment and obtaining a receipt
+postures:
+  - money is authorized to be paid into court
+  - the proceeding began in Toronto or elsewhere
+  - documents are filed with the Accountant or registrar
+  - the payer uses the directed bank route or mail route
+entry_cues:
+  - Accountant of the Superior Court of Justice
+  - written request citing payment authority
+  - direction to receive money and specified bank account
+  - bank or Accountant receipt
+governing_tests:
+  - Which Rule 72 official is the Accountant and which registrar is relevant?
+  - What rule, statute, order, report, or settlement material authorizes payment?
+  - Were the written request and supporting instrument filed with the proper recipient for the commencement location?
+  - Was money paid to the specified bank account under the direction, or mailed with the documents to the Accountant?
+  - Were the required receipt and Accountant copy produced?
+factual_forks:
+  - Toronto proceedings use the Accountant rather than the local-registrar filing option.
+  - Registrar-filed documents are forwarded to the Accountant before the directed bank payment.
+  - Mailing the documents and money to the Accountant is an alternative to the bank-direction route.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.judgment-orders-and-costs
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.payment-into-court-notice-receipts-and-legacy-transfer
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.payment-out-under-order-report-or-consent
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-72.01
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-72.02
+completeness_items:
+  - Accountant and registrar definitions under Rule 72.01.
+  - General route, filing recipient, request, and supporting instrument under subrules 72.02 (1) and (2).
+  - Direction, registrar forwarding, bank payment, and receipt duties under subrules 72.02 (3) to (6).
+  - Mail-payment alternative and Accountant receipt under subrules 72.02 (7) and (8).
+limits:
+  - >-
+    This room does not determine whether payment into court is authorized,
+    identify the amount, verify an instrument, select a bank, or interpret
+    federal banking law.
+  - >-
+    It does not prepare or file a request, issue a direction, transfer money,
+    generate a receipt, or operate an Accountant, registrar, or bank account.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK659

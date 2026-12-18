@@ -1,0 +1,68 @@
+issue_id: issue.toronto-commercial-list-summary-judgment-and-application-management
+name: Toronto Commercial List summary-judgment and application management
+scope: >-
+  Designated-judge scheduling, minimum conference duration, preparation gate,
+  appropriateness, partial disposition, credibility, oral evidence, timing, and
+  direction requirements for Commercial List summary judgment and applications.
+stages:
+  - preparing a Commercial List summary-judgment motion for scheduling
+  - managing an application that may require oral evidence
+postures:
+  - evidence has or has not crystallized the issues
+  - partial disposition, credibility, disputed facts, or oral evidence may matter
+  - the conference judge has or has not directed that a date be booked
+factual_forks:
+  - The Team Lead or designate schedules every summary-judgment motion.
+  - The case conference lasts at least 30 minutes.
+  - The ordinary gate combines advanced evidence, listed conference subjects, and judicial direction.
+  - An application uses the same management but may be scheduled before any Commercial List judge.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.toronto-commercial-list-current-bundle-and-compendium
+  - relation: affects
+    target_kind: issue
+    target_id: issue.summary-judgment-movants-timing-and-scope
+  - relation: affects
+    target_kind: issue
+    target_id: issue.summary-judgment-genuine-issue-and-agreed-determination
+  - relation: affects
+    target_kind: issue
+    target_id: issue.summary-judgment-evidence-weighing-credibility-and-mini-trial
+  - relation: affects
+    target_kind: issue
+    target_id: issue.summary-judgment-trial-discovery-and-motion-directions
+  - relation: affects
+    target_kind: issue
+    target_id: issue.application-trial-treatment-and-estate-exception
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-commercial-50-to-52-summary-judgment-and-applications
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-20.04
+completeness_items:
+  - Designated scheduler and 30-minute conference minimum.
+  - Evidence-advancement gate.
+  - Appropriateness, partial disposition, credibility, oral evidence, time, and directions subjects.
+  - Conference-judge booking direction.
+  - Application management and broader scheduling route.
+limits:
+  - >-
+    This room does not determine appropriateness, genuine issue, partial relief,
+    credibility, oral-evidence need, preparation sufficiency, time, or directions.
+  - >-
+    It does not prepare evidence, schedule, convene, direct, hear, or decide a
+    motion or application.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-toronto-region/#G15_Motions_for_Summary_Judgment

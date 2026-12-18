@@ -1,0 +1,63 @@
+issue_id: issue.service-outside-non-convention-state-manner
+name: Service outside Ontario in a non-Convention state
+scope: >-
+  Service of originating process or another document in a jurisdiction that is
+  not a contracting state, using an Ontario or local-law method reasonably
+  expected to give notice, under Rule 17.05 (2).
+aliases:
+  - serve outside Ontario jurisdiction not contracting state
+  - Ontario Rules method or foreign local law method
+  - reasonably expected come recipient notice
+  - non Convention country service manner
+stages:
+  - selecting the manner of service in a non-contracting jurisdiction
+postures:
+  - the destination is not a contracting state
+  - an Ontario Rules method is considered
+  - a method under destination law is considered
+entry_cues:
+  - originating process or other document
+  - non-contracting destination
+  - Ontario service method
+  - local-law service method
+  - reasonable expectation of notice
+governing_tests:
+  - Is the service destination not a contracting state?
+  - Is the document originating process or another document?
+  - Is the proposed method provided by the Ontario Rules or destination law?
+  - Could it reasonably be expected to bring the document to the recipient's notice?
+factual_forks:
+  - The service method may come from Ontario procedure or destination law.
+  - Either route retains the reasonable-notice expectation.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.service-outside-ontario-originating-process-scope
+  - relation: alternative_to
+    target_kind: issue
+    target_id: issue.service-outside-convention-state-manner
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.service-outside-ontario-proof-routes
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.outside-service-set-aside-or-stay-motion-and-grounds
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-17.05
+completeness_items:
+  - >-
+    Every document, destination, Ontario method, local method, and notice
+    condition under subrule 17.05 (2).
+limits:
+  - >-
+    This room does not determine contracting-state status, destination law,
+    authorization, likely notice, effective service, or jurisdiction.
+  - >-
+    It does not research or apply foreign law, select or effect service, contact
+    a recipient, obtain destination assistance, or make a factual finding.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK155

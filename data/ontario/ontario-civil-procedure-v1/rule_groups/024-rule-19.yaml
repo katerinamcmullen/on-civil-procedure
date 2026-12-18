@@ -1,0 +1,751 @@
+rule_group_id: rule-group.rules-19
+authority_id: authority.rules-of-civil-procedure
+number: '19'
+title: DEFAULT PROCEEDINGS
+order: 24
+status: in_force
+official_locator: https://www.ontario.ca/laws/regulation/900194#BK161
+provisions:
+- number: '19.01'
+  title: Noting Default
+  order: 138
+  status: in_force
+  text: |-
+    Where no Defence Delivered
+    19.01 (1) Where a defendant fails to deliver a statement of defence within the prescribed time, the plaintiff may, on filing proof of service of the statement of claim, or of deemed service under subrule 16.01 (2), require the registrar to note the defendant in default. R.R.O. 1990, Reg. 194, r. 19.01 (1); O. Reg. 113/01, s. 3.
+    (1.1) Revoked: O. Reg. 43/14, s. 7.
+    Where Defence Struck Out
+    (2) Where the statement of defence of a defendant has been struck out,
+    (a) without leave to deliver another; or
+    (b) with leave to deliver another, and the defendant has failed to deliver another within the time allowed,
+    the plaintiff may, on filing a copy of the order striking out the statement of defence, require the registrar to note the defendant in default. R.R.O. 1990, Reg. 194, r. 19.01 (2).
+    Noting of Default by Co-defendant
+    (3) Where a plaintiff has failed to require the registrar to note a defendant in default, the court on motion of any other defendant who has delivered a statement of defence, on notice to the plaintiff, may order the registrar to note the other defendant in default. R.R.O. 1990, Reg. 194, r. 19.01 (3)
+    Party under Disability
+    (4) If a party to an action is under disability, the party may be noted in default only with leave of a judge obtained on motion under rule 7.07. O. Reg. 19/03, s. 5.
+    Late Delivery of Defence
+    (5) A defendant may deliver a statement of defence at any time before being noted in default under this rule. R.R.O. 1990, Reg. 194, r. 19.01 (5).
+  text_sha256: b4bc46bf85416ab733df170ec7e323e3ef496f340791578386eac5172fef2870
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK162
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 19.01 (1)
+    heading: Where no Defence Delivered
+    heading_source_line: 1
+    text: 19.01 (1) Where a defendant fails to deliver a statement of defence within the prescribed time,
+      the plaintiff may, on filing proof of service of the statement of claim, or of deemed service under
+      subrule 16.01 (2), require the registrar to note the defendant in default. R.R.O. 1990, Reg. 194,
+      r. 19.01 (1); O. Reg. 113/01, s. 3.
+    text_sha256: cb4152bb5a0509ffd71399dca2827792e8236ff7dd7f0fa3bffd553b9b8bef67
+    source_lines:
+    - 2
+  - key: subrule-1-1
+    kind: subrule
+    label: (1.1)
+    pinpoint: rule 19.01 (1.1)
+    text: '(1.1) Revoked: O. Reg. 43/14, s. 7.'
+    text_sha256: 44d249f1b0ff54347925fbbe9dd269f36e4ba1ba23405f28f380fe7f2f975aeb
+    source_lines:
+    - 3
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 19.01 (2)
+    heading: Where Defence Struck Out
+    heading_source_line: 4
+    text: |-
+      (2) Where the statement of defence of a defendant has been struck out,
+      the plaintiff may, on filing a copy of the order striking out the statement of defence, require the registrar to note the defendant in default. R.R.O. 1990, Reg. 194, r. 19.01 (2).
+    text_sha256: 96cfdbef3ac47a271dbc8341feea957cbd06559bee7828d8b72d6d7cd731dce6
+    source_lines:
+    - 5
+    - 8
+  - key: subrule-2.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-2
+    pinpoint: rule 19.01 (2) (a)
+    text: (a) without leave to deliver another; or
+    text_sha256: b6bb4c97139166680861adbd332b5844c532654a274fa7f68d4c9a27b81c15f6
+    source_lines:
+    - 6
+  - key: subrule-2.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-2
+    pinpoint: rule 19.01 (2) (b)
+    text: (b) with leave to deliver another, and the defendant has failed to deliver another within the
+      time allowed,
+    text_sha256: ffee00226ac6e0e6b514da494ab1caf002c50e54e71d6c158f04f3c26024a733
+    source_lines:
+    - 7
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 19.01 (3)
+    heading: Noting of Default by Co-defendant
+    heading_source_line: 9
+    text: (3) Where a plaintiff has failed to require the registrar to note a defendant in default, the
+      court on motion of any other defendant who has delivered a statement of defence, on notice to the
+      plaintiff, may order the registrar to note the other defendant in default. R.R.O. 1990, Reg. 194,
+      r. 19.01 (3)
+    text_sha256: c8c19c31e15be143225238fc9bf93f9c3b08e89cb479e144a2f6fd5765ac9c3c
+    source_lines:
+    - 10
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 19.01 (4)
+    heading: Party under Disability
+    heading_source_line: 11
+    text: (4) If a party to an action is under disability, the party may be noted in default only with
+      leave of a judge obtained on motion under rule 7.07. O. Reg. 19/03, s. 5.
+    text_sha256: 3339fc9c6e8cfb0f9da739adedc45aa822aca3c48e3b872e79fbcc9017cfc576
+    source_lines:
+    - 12
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 19.01 (5)
+    heading: Late Delivery of Defence
+    heading_source_line: 13
+    text: (5) A defendant may deliver a statement of defence at any time before being noted in default
+      under this rule. R.R.O. 1990, Reg. 194, r. 19.01 (5).
+    text_sha256: 64dbb0a58b61d161459e595011c0fa3d89d58d405ae43e7fea52eba2c56e2297
+    source_lines:
+    - 14
+- number: '19.02'
+  title: Consequences of Noting Default
+  order: 139
+  status: in_force
+  text: |-
+    19.02 (1) A defendant who has been noted in default,
+    (a) is deemed to admit the truth of all allegations of fact made in the statement of claim; and
+    (b) shall not deliver a statement of defence or take any other step in the action, other than a motion to set aside the noting of default or any judgment obtained by reason of the default, except with leave of the court or the consent of the plaintiff. R.R.O. 1990, Reg. 194, r. 19.02 (1).
+    (2) Despite any other rule, where a defendant has been noted in default, any step in the action that requires the consent of a defendant may be taken without the consent of the defendant in default. R.R.O. 1990, Reg. 194, r. 19.02 (2).
+    (3) Despite any other rule, a defendant who has been noted in default is not entitled to notice of any step in the action and need not be served with any document in the action, except where the court orders otherwise or where a party requires the personal attendance of the defendant, and except as provided in,
+    (a) subrule 26.04 (3) (amended pleading);
+    (b) subrule 27.04 (3) (counterclaim);
+    (c) subrule 28.04 (2) (crossclaim);
+    (d) subrule 29.11 (2) (fourth or subsequent party claim);
+    (e) subrule 54.08 (1) (motion for confirmation of report on reference);
+    (f) subrule 54.09 (1) (report on reference);
+    (g) subrule 54.09 (3) (motion to oppose confirmation of report on reference);
+    (h) subrule 55.02 (2) (notice of hearing for directions on reference);
+    (i) clause 64.03 (8) (a) (notice of taking of account in foreclosure action);
+    (j) subrule 64.03 (24) (notice of reference in action converted from foreclosure to sale);
+    (k) subrule 64.04 (7) (notice of taking of account in sale action);
+    (l) subrule 64.06 (8) (notice of reference in mortgage action);
+    (m) subrule 64.06 (17) (report on reference in mortgage action); and
+    (n) subrule 64.06 (21) (notice of change of account);
+    (o), (p) Revoked: O. Reg. 131/04, s. 10 (2).
+    R.R.O. 1990, Reg. 194, r. 19.02 (3); O. Reg. 69/95, s. 19; O. Reg. 131/04, s. 10.
+  text_sha256: 1da5953547f744dfc34823ad821e91fee7d3e689c1a6f2b6dad2547ce779a550
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK163
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 19.02 (1)
+    text: 19.02 (1) A defendant who has been noted in default,
+    text_sha256: 99b6d0771d696f12b2e8ad108b9d453cdac2567d48812d8eb6ed7c8eb362be52
+    source_lines:
+    - 1
+  - key: subrule-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1
+    pinpoint: rule 19.02 (1) (a)
+    text: (a) is deemed to admit the truth of all allegations of fact made in the statement of claim;
+      and
+    text_sha256: 2a44fc03809b81c9372384269a434f626c966a26cc67a6c28f33120f35447d3f
+    source_lines:
+    - 2
+  - key: subrule-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1
+    pinpoint: rule 19.02 (1) (b)
+    text: (b) shall not deliver a statement of defence or take any other step in the action, other than
+      a motion to set aside the noting of default or any judgment obtained by reason of the default, except
+      with leave of the court or the consent of the plaintiff. R.R.O. 1990, Reg. 194, r. 19.02 (1).
+    text_sha256: 8e1f98fcd452991506f807dbafd9307354dc1b3a9492af374b3ce425cd1c1a6d
+    source_lines:
+    - 3
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 19.02 (2)
+    text: (2) Despite any other rule, where a defendant has been noted in default, any step in the action
+      that requires the consent of a defendant may be taken without the consent of the defendant in default.
+      R.R.O. 1990, Reg. 194, r. 19.02 (2).
+    text_sha256: 4c7c31102184fd60f431d09257b6fd1cea7cf89d943a1ec1aa60fe703efeca8a
+    source_lines:
+    - 4
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 19.02 (3)
+    text: |-
+      (3) Despite any other rule, a defendant who has been noted in default is not entitled to notice of any step in the action and need not be served with any document in the action, except where the court orders otherwise or where a party requires the personal attendance of the defendant, and except as provided in,
+      R.R.O. 1990, Reg. 194, r. 19.02 (3); O. Reg. 69/95, s. 19; O. Reg. 131/04, s. 10.
+    text_sha256: 5a84ad40bf0c1e43f5cb94b1842437e943f0fd9c05d16bd7bce9533fc84db147
+    source_lines:
+    - 5
+    - 21
+  - key: subrule-3.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-3
+    pinpoint: rule 19.02 (3) (a)
+    text: (a) subrule 26.04 (3) (amended pleading);
+    text_sha256: cf38de02e08c5e1181af2507cab51c1e786e3ef625f46287f1445a5a460f21f9
+    source_lines:
+    - 6
+  - key: subrule-3.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-3
+    pinpoint: rule 19.02 (3) (b)
+    text: (b) subrule 27.04 (3) (counterclaim);
+    text_sha256: 75d060bc4139bfb79293c286f1719ae655f9403f0b4c0b1a0a0b4f57e3195518
+    source_lines:
+    - 7
+  - key: subrule-3.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-3
+    pinpoint: rule 19.02 (3) (c)
+    text: (c) subrule 28.04 (2) (crossclaim);
+    text_sha256: 65845659506382013fc2b802aa0ad709a0bc4ee68b854a13617681391100c6c4
+    source_lines:
+    - 8
+  - key: subrule-3.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-3
+    pinpoint: rule 19.02 (3) (d)
+    text: (d) subrule 29.11 (2) (fourth or subsequent party claim);
+    text_sha256: be818fcd7d6c09ab321e0bbffca165c268d7d9c0be941c5510a9d91d2ad12e05
+    source_lines:
+    - 9
+  - key: subrule-3.clause-e
+    kind: clause
+    label: (e)
+    parent_key: subrule-3
+    pinpoint: rule 19.02 (3) (e)
+    text: (e) subrule 54.08 (1) (motion for confirmation of report on reference);
+    text_sha256: 43bbe4f7df71285a3ea98db1c32814385f4371a0c020e923e2a0d3198f099bea
+    source_lines:
+    - 10
+  - key: subrule-3.clause-f
+    kind: clause
+    label: (f)
+    parent_key: subrule-3
+    pinpoint: rule 19.02 (3) (f)
+    text: (f) subrule 54.09 (1) (report on reference);
+    text_sha256: 3d17253cd9c8c3a81756eb3ef66e8bce3cefb032a7d10ab069476cdb82d67c3d
+    source_lines:
+    - 11
+  - key: subrule-3.clause-g
+    kind: clause
+    label: (g)
+    parent_key: subrule-3
+    pinpoint: rule 19.02 (3) (g)
+    text: (g) subrule 54.09 (3) (motion to oppose confirmation of report on reference);
+    text_sha256: c12fe6514db61b9437c10989a5e24562a8e28a050fea59262416e5f878586f5e
+    source_lines:
+    - 12
+  - key: subrule-3.clause-h
+    kind: clause
+    label: (h)
+    parent_key: subrule-3
+    pinpoint: rule 19.02 (3) (h)
+    text: (h) subrule 55.02 (2) (notice of hearing for directions on reference);
+    text_sha256: a9ed1eb52b0a69639157d59e8d4bd81d524bd968bf8f5d3715a3eeda3372afe3
+    source_lines:
+    - 13
+  - key: subrule-3.clause-i
+    kind: clause
+    label: (i)
+    parent_key: subrule-3
+    pinpoint: rule 19.02 (3) (i)
+    text: (i) clause 64.03 (8) (a) (notice of taking of account in foreclosure action);
+    text_sha256: 2150569685eef74678413433ffd503e056a9114e14ff2b41ecae0683ba3e6811
+    source_lines:
+    - 14
+  - key: subrule-3.clause-j
+    kind: clause
+    label: (j)
+    parent_key: subrule-3
+    pinpoint: rule 19.02 (3) (j)
+    text: (j) subrule 64.03 (24) (notice of reference in action converted from foreclosure to sale);
+    text_sha256: 7870c6abe73785e54fc5b5957533f27cbcdd5d8fc78e25e3b4169c52d7023eaa
+    source_lines:
+    - 15
+  - key: subrule-3.clause-k
+    kind: clause
+    label: (k)
+    parent_key: subrule-3
+    pinpoint: rule 19.02 (3) (k)
+    text: (k) subrule 64.04 (7) (notice of taking of account in sale action);
+    text_sha256: 3b1a9a5ad48a90874c12f94210dbc05c1ee1f029415e2a272dd66b337ac4e04b
+    source_lines:
+    - 16
+  - key: subrule-3.clause-l
+    kind: clause
+    label: (l)
+    parent_key: subrule-3
+    pinpoint: rule 19.02 (3) (l)
+    text: (l) subrule 64.06 (8) (notice of reference in mortgage action);
+    text_sha256: 30cc690aadbd8ac8191b331c307e8cd90c43547c96bbaca388fd104006ffa6f6
+    source_lines:
+    - 17
+  - key: subrule-3.clause-m
+    kind: clause
+    label: (m)
+    parent_key: subrule-3
+    pinpoint: rule 19.02 (3) (m)
+    text: (m) subrule 64.06 (17) (report on reference in mortgage action); and
+    text_sha256: 3132ad493c4f314a82eeb8fc0254aecef17f242d8386a21b48c217357f138d17
+    source_lines:
+    - 18
+  - key: subrule-3.clause-n
+    kind: clause
+    label: (n)
+    parent_key: subrule-3
+    pinpoint: rule 19.02 (3) (n)
+    text: (n) subrule 64.06 (21) (notice of change of account);
+    text_sha256: 9fd4519ec4c43e78a06131f9013298f60c92473fa2eedcc1d5157464a2904613
+    source_lines:
+    - 19
+  - key: subrule-3.clause-o-and-p
+    kind: clause
+    label: (o), (p)
+    parent_key: subrule-3
+    pinpoint: rule 19.02 (3) (o), (p)
+    text: '(o), (p) Revoked: O. Reg. 131/04, s. 10 (2).'
+    text_sha256: 7df696ea31b325ed73bdde8dc89a0465e72800dd1c4018e50480bd926868d192
+    source_lines:
+    - 20
+- number: '19.03'
+  title: Setting Aside the Noting of Default
+  order: 140
+  status: in_force
+  text: |-
+    19.03 (1) The noting of default may be set aside by the court on such terms as are just. R.R.O. 1990, Reg. 194, r. 19.03 (1).
+    (2) Where a defendant delivers a statement of defence with the consent of the plaintiff under clause 19.02 (1) (b), the noting of default against the defendant shall be deemed to have been set aside. R.R.O. 1990, Reg. 194, r. 19.03 (2).
+  text_sha256: a911c7dec74702737f68f392c7b869126139142ea7456cc542762ee26084dc2b
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK164
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 19.03 (1)
+    text: 19.03 (1) The noting of default may be set aside by the court on such terms as are just. R.R.O.
+      1990, Reg. 194, r. 19.03 (1).
+    text_sha256: f6ddfc92649648afe3696f1aedae94f163e7f33b03b4c8e8e86310049f0af778
+    source_lines:
+    - 1
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 19.03 (2)
+    text: (2) Where a defendant delivers a statement of defence with the consent of the plaintiff under
+      clause 19.02 (1) (b), the noting of default against the defendant shall be deemed to have been set
+      aside. R.R.O. 1990, Reg. 194, r. 19.03 (2).
+    text_sha256: 16cd6cbb9c7c4127640606f280405d2308d648cf664de02a9d89125e6fe6211a
+    source_lines:
+    - 2
+- number: '19.04'
+  title: By Signing Default Judgment
+  order: 141
+  status: in_force
+  text: |-
+    Where Available
+    19.04 (1) Where a defendant has been noted in default, the plaintiff may require the registrar to sign judgment against the defendant in respect of a claim for,
+    (a) a debt or liquidated demand in money, including interest if claimed in the statement of claim (Form 19A);
+    (b) the recovery of possession of land (Form 19B);
+    (c) the recovery of possession of personal property (Form 19C); or
+    (d) foreclosure, sale or redemption of a mortgage (Forms 64B to 64D, 64G to 64K and 64M). R.R.O. 1990, Reg. 194, r. 19.04 (1).
+    (1.1) Revoked: O. Reg. 14/04, s. 13.
+    Requisition for Default Judgment
+    (2) Before the signing of default judgment, the plaintiff shall file with the registrar a requisition for default judgment (Form 19D),
+    (a) stating that the claim comes within the class of cases for which default judgment may properly be signed;
+    (b) stating whether there has been any partial payment of the claim and setting out the date and amount of any partial payment;
+    (c) where the plaintiff has claimed prejudgment interest in the statement of claim, setting out how the interest is calculated;
+    (d) where the plaintiff has claimed postjudgment interest in the statement of claim at a rate other than as provided in section 129 of the Courts of Justice Act, setting out the rate; and
+    (e) stating whether the plaintiff wishes costs to be fixed by the registrar or assessed. R.R.O. 1990, Reg. 194, r. 19.04 (2).
+    Registrar may Decline to Sign Default Judgment
+    (3) The registrar may decline to sign default judgment if uncertain,
+    (a) whether the claim comes within the class of cases for which default judgment may properly be signed; or
+    (b) of the amount or rate that is properly recoverable for prejudgment or postjudgment interest. O. Reg. 171/98, s. 4.
+    (3.1) If the registrar declines to sign default judgment, the plaintiff may,
+    (a) move before a judge for judgment under rule 19.05; or
+    (b) in the case of a claim referred to in subrule (1), make a motion to the court for default judgment. O. Reg. 171/98, s. 4.
+    Where Claim Partially Satisfied
+    (4) Where the claim has been partially satisfied, the default judgment shall be confined to the remainder of the claim. R.R.O. 1990, Reg. 194, r. 19.04 (4).
+    Postjudgment Interest
+    (5) Where the registrar signs default judgment and the plaintiff has claimed postjudgment interest in the statement of claim at a rate other than as provided in section 129 of the Courts of Justice Act, the default judgment shall provide for postjudgment interest at the rate claimed. R.R.O. 1990, Reg. 194, r. 19.04 (5).
+    Costs
+    (6) On signing a default judgment, the registrar shall fix the costs under Tariff A to which the plaintiff is entitled against the defendant in default and shall include the costs in the judgment unless,
+    (a) the judgment directs a reference; or
+    (b) the plaintiff states in the requisition that he or she wishes to have the costs assessed,
+    in which case the judgment shall include costs to be determined on the reference or on assessment. R.R.O. 1990, Reg. 194, r. 19.04 (6).
+  text_sha256: dd03343ebc59e21b65ad2f191cd19f10305210a5e5528d6425162196c985ffc6
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK165
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 19.04 (1)
+    heading: Where Available
+    heading_source_line: 1
+    text: 19.04 (1) Where a defendant has been noted in default, the plaintiff may require the registrar
+      to sign judgment against the defendant in respect of a claim for,
+    text_sha256: dea36f7d52bebc95087a946f7bc134bc9961eae4c4da958b8771d2e0a0a42672
+    source_lines:
+    - 2
+  - key: subrule-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1
+    pinpoint: rule 19.04 (1) (a)
+    text: (a) a debt or liquidated demand in money, including interest if claimed in the statement of
+      claim (Form 19A);
+    text_sha256: 87393455686901f6fb7ff2db0d6d1c1641ab70c4fa7019124e5ae40b14e3517a
+    source_lines:
+    - 3
+  - key: subrule-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1
+    pinpoint: rule 19.04 (1) (b)
+    text: (b) the recovery of possession of land (Form 19B);
+    text_sha256: f4b5b62f59164ee16e3ed24b1517e577594f8a70e400a6dabfb168b98701f5e4
+    source_lines:
+    - 4
+  - key: subrule-1.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-1
+    pinpoint: rule 19.04 (1) (c)
+    text: (c) the recovery of possession of personal property (Form 19C); or
+    text_sha256: de1d05264a6c326006b778f584387b8fb9d87e080d7f959adc9832db6f2324a7
+    source_lines:
+    - 5
+  - key: subrule-1.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-1
+    pinpoint: rule 19.04 (1) (d)
+    text: (d) foreclosure, sale or redemption of a mortgage (Forms 64B to 64D, 64G to 64K and 64M). R.R.O.
+      1990, Reg. 194, r. 19.04 (1).
+    text_sha256: a3ffb2036786902229567f873985c2ec2088e79419411f6e92bbb11cfef4506e
+    source_lines:
+    - 6
+  - key: subrule-1-1
+    kind: subrule
+    label: (1.1)
+    pinpoint: rule 19.04 (1.1)
+    text: '(1.1) Revoked: O. Reg. 14/04, s. 13.'
+    text_sha256: a0e2d500d57d6e20d7814a66662e68b3652087221a7b6e65913a1c8884f13d01
+    source_lines:
+    - 7
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 19.04 (2)
+    heading: Requisition for Default Judgment
+    heading_source_line: 8
+    text: (2) Before the signing of default judgment, the plaintiff shall file with the registrar a requisition
+      for default judgment (Form 19D),
+    text_sha256: a540e0714db187a258747bcadb298b0142f9cff035ee4ffa3d7a7bb7094fe025
+    source_lines:
+    - 9
+  - key: subrule-2.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-2
+    pinpoint: rule 19.04 (2) (a)
+    text: (a) stating that the claim comes within the class of cases for which default judgment may properly
+      be signed;
+    text_sha256: 3981319d4e1c9ca5a566556e687c508ac94f76d83d5374801ecd48717d3a6eb0
+    source_lines:
+    - 10
+  - key: subrule-2.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-2
+    pinpoint: rule 19.04 (2) (b)
+    text: (b) stating whether there has been any partial payment of the claim and setting out the date
+      and amount of any partial payment;
+    text_sha256: 6403760ad248c03c6701799c2826c951e7ca915c6453ca74114ac3d1133fd9cb
+    source_lines:
+    - 11
+  - key: subrule-2.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-2
+    pinpoint: rule 19.04 (2) (c)
+    text: (c) where the plaintiff has claimed prejudgment interest in the statement of claim, setting
+      out how the interest is calculated;
+    text_sha256: 1d4e6b6a4de63396caf20471fdfbac974db114b562eeeef5a5f7374b40b7c1d1
+    source_lines:
+    - 12
+  - key: subrule-2.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-2
+    pinpoint: rule 19.04 (2) (d)
+    text: (d) where the plaintiff has claimed postjudgment interest in the statement of claim at a rate
+      other than as provided in section 129 of the Courts of Justice Act, setting out the rate; and
+    text_sha256: 70831c375a603721ab837663508b9f546b620ce5f6094b99e81cbb582a764e69
+    source_lines:
+    - 13
+  - key: subrule-2.clause-e
+    kind: clause
+    label: (e)
+    parent_key: subrule-2
+    pinpoint: rule 19.04 (2) (e)
+    text: (e) stating whether the plaintiff wishes costs to be fixed by the registrar or assessed. R.R.O.
+      1990, Reg. 194, r. 19.04 (2).
+    text_sha256: b6677af17815fc9413994976f276e59aed97c286eecbb185be5cd559fa8b161c
+    source_lines:
+    - 14
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 19.04 (3)
+    heading: Registrar may Decline to Sign Default Judgment
+    heading_source_line: 15
+    text: (3) The registrar may decline to sign default judgment if uncertain,
+    text_sha256: f9fd945aa5a3f45a4af2e6b74b6db2cacf355730bb746f987a668ac522e0f336
+    source_lines:
+    - 16
+  - key: subrule-3.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-3
+    pinpoint: rule 19.04 (3) (a)
+    text: (a) whether the claim comes within the class of cases for which default judgment may properly
+      be signed; or
+    text_sha256: dacec4b6dd64e2766c623fe43330c61fdb6e00b0e982b0566d9f4d8cf1a73465
+    source_lines:
+    - 17
+  - key: subrule-3.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-3
+    pinpoint: rule 19.04 (3) (b)
+    text: (b) of the amount or rate that is properly recoverable for prejudgment or postjudgment interest.
+      O. Reg. 171/98, s. 4.
+    text_sha256: e6cc88ce33bb171aa9cd2836c5f47a199aee7bd1073af7b4e01403dbed007e24
+    source_lines:
+    - 18
+  - key: subrule-3-1
+    kind: subrule
+    label: (3.1)
+    pinpoint: rule 19.04 (3.1)
+    text: (3.1) If the registrar declines to sign default judgment, the plaintiff may,
+    text_sha256: 83993612fbcebe136c63fdf0379f7d6c999e5d4f33e59937b6b510d9247ddc71
+    source_lines:
+    - 19
+  - key: subrule-3-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-3-1
+    pinpoint: rule 19.04 (3.1) (a)
+    text: (a) move before a judge for judgment under rule 19.05; or
+    text_sha256: e28b227ea257f57065a99da34dcaf2779a85df69a7ecdd2799e480d690ea7f96
+    source_lines:
+    - 20
+  - key: subrule-3-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-3-1
+    pinpoint: rule 19.04 (3.1) (b)
+    text: (b) in the case of a claim referred to in subrule (1), make a motion to the court for default
+      judgment. O. Reg. 171/98, s. 4.
+    text_sha256: cec7e8b594dd1abc27b8c6bcde10b19f9333d9e314d93394478fc1c010a11876
+    source_lines:
+    - 21
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 19.04 (4)
+    heading: Where Claim Partially Satisfied
+    heading_source_line: 22
+    text: (4) Where the claim has been partially satisfied, the default judgment shall be confined to
+      the remainder of the claim. R.R.O. 1990, Reg. 194, r. 19.04 (4).
+    text_sha256: 376c9b08c27309c57d5adfed83619872721ba910bbfcf43842cc4aa2e4aea4c9
+    source_lines:
+    - 23
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 19.04 (5)
+    heading: Postjudgment Interest
+    heading_source_line: 24
+    text: (5) Where the registrar signs default judgment and the plaintiff has claimed postjudgment interest
+      in the statement of claim at a rate other than as provided in section 129 of the Courts of Justice
+      Act, the default judgment shall provide for postjudgment interest at the rate claimed. R.R.O. 1990,
+      Reg. 194, r. 19.04 (5).
+    text_sha256: 90d9f30f091f9690928614ab5cacdcddac84e31040611f9663ce99007689ae35
+    source_lines:
+    - 25
+  - key: subrule-6
+    kind: subrule
+    label: (6)
+    pinpoint: rule 19.04 (6)
+    heading: Costs
+    heading_source_line: 26
+    text: |-
+      (6) On signing a default judgment, the registrar shall fix the costs under Tariff A to which the plaintiff is entitled against the defendant in default and shall include the costs in the judgment unless,
+      in which case the judgment shall include costs to be determined on the reference or on assessment. R.R.O. 1990, Reg. 194, r. 19.04 (6).
+    text_sha256: 8ad3659074fd1f53af054811491194f102e610551d3e13962f7f21c95a0caf03
+    source_lines:
+    - 27
+    - 30
+  - key: subrule-6.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-6
+    pinpoint: rule 19.04 (6) (a)
+    text: (a) the judgment directs a reference; or
+    text_sha256: 0691fce29bd05cd81d04ef98da3ac3f18cf8bae09d3cd42503708cc2f5acc451
+    source_lines:
+    - 28
+  - key: subrule-6.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-6
+    pinpoint: rule 19.04 (6) (b)
+    text: (b) the plaintiff states in the requisition that he or she wishes to have the costs assessed,
+    text_sha256: 0255cd355a80e54f1bac8273bff0393c93e77b757e68f59c3cf6326ec9dd3da4
+    source_lines:
+    - 29
+- number: '19.05'
+  title: By Motion for Judgment
+  order: 142
+  status: in_force
+  text: |-
+    19.05 (1) Where a defendant has been noted in default, the plaintiff may move before a judge for judgment against the defendant on the statement of claim in respect of any claim for which default judgment has not been signed. R.R.O. 1990, Reg. 194, r. 19.05 (1).
+    (2) A motion for judgment under subrule (1) shall be supported by evidence given by affidavit if the claim is for unliquidated damages. R.R.O. 1990, Reg. 194, r. 19.05 (2); O. Reg. 131/04, s. 11.
+    (3) On a motion for judgment under subrule (1), the judge may grant judgment, dismiss the action or order that the action proceed to trial and that oral evidence be presented. R.R.O. 1990, Reg. 194, r. 19.05 (3).
+    (4) Where an action proceeds to trial, a motion for judgment on the statement of claim against a defendant noted in default may be made at the trial. R.R.O. 1990, Reg. 194, r. 19.05 (4).
+  text_sha256: 00faac65404296aea0fd8d05b498277852ec79cd5c369f3a7bfcc2d71baa3946
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK166
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 19.05 (1)
+    text: 19.05 (1) Where a defendant has been noted in default, the plaintiff may move before a judge
+      for judgment against the defendant on the statement of claim in respect of any claim for which default
+      judgment has not been signed. R.R.O. 1990, Reg. 194, r. 19.05 (1).
+    text_sha256: 643bdce823f7ad29db54c21094106616f200c708831296921e0721937b23890e
+    source_lines:
+    - 1
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 19.05 (2)
+    text: (2) A motion for judgment under subrule (1) shall be supported by evidence given by affidavit
+      if the claim is for unliquidated damages. R.R.O. 1990, Reg. 194, r. 19.05 (2); O. Reg. 131/04, s.
+      11.
+    text_sha256: cfc332068e4e25eaea49bff465e322cc26c2c109bdb5db8e734a3b28a44583a1
+    source_lines:
+    - 2
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 19.05 (3)
+    text: (3) On a motion for judgment under subrule (1), the judge may grant judgment, dismiss the action
+      or order that the action proceed to trial and that oral evidence be presented. R.R.O. 1990, Reg.
+      194, r. 19.05 (3).
+    text_sha256: 46412a3de3bedb9f79fca8102d2cb480339b38778e22d96eeeff026dfa39f3ef
+    source_lines:
+    - 3
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 19.05 (4)
+    text: (4) Where an action proceeds to trial, a motion for judgment on the statement of claim against
+      a defendant noted in default may be made at the trial. R.R.O. 1990, Reg. 194, r. 19.05 (4).
+    text_sha256: 931d6c6e1085431f11588f35c7f6c5b50e5e1a520ffa7ddea4bd58c67a20c9d0
+    source_lines:
+    - 4
+- number: '19.06'
+  title: Facts Must Entitle Plaintiff to Judgment
+  order: 143
+  status: in_force
+  text: 19.06 A plaintiff is not entitled to judgment on a motion for judgment or at trial merely because
+    the facts alleged in the statement of claim are deemed to be admitted, unless the facts entitle the
+    plaintiff to judgment. R.R.O. 1990, Reg. 194, r. 19.06.
+  text_sha256: 3964816d7e5320234f1ca4c1bf2fa4dd89791854956f455bf676ec9bb165175d
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK167
+- number: '19.07'
+  title: Effect of Default Judgment
+  order: 144
+  status: in_force
+  text: 19.07 A judgment obtained against a defendant who has been noted in default does not prevent the
+    plaintiff from proceeding against the same defendant for any other relief. R.R.O. 1990, Reg. 194,
+    r. 19.07.
+  text_sha256: 464f928f6075823443add984002aa30c37a09b4d92b49a784379e324e3fb36b5
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK168
+- number: '19.08'
+  title: Setting Aside Default Judgment
+  order: 145
+  status: in_force
+  text: |-
+    19.08 (1) A judgment against a defendant who has been noted in default that is signed by the registrar or granted by the court on motion under rule 19.04 may be set aside or varied by the court on such terms as are just. R.R.O. 1990, Reg. 194, r. 19.08 (1).
+    (2) A judgment against a defendant who has been noted in default that is obtained on a motion for judgment on the statement of claim under rule 19.05 or that is obtained after trial may be set aside or varied by a judge on such terms as are just. R.R.O. 1990, Reg. 194, r. 19.08 (2).
+    (3) On setting aside a judgment under subrule (1) or (2) the court or judge may also set aside the noting of default under rule 19.03. R.R.O. 1990, Reg. 194, r. 19.08 (3).
+  text_sha256: bac76218e443f513c2a18597a6e922203e6c9466f495ec8f6626576875eb3a35
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK169
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 19.08 (1)
+    text: 19.08 (1) A judgment against a defendant who has been noted in default that is signed by the
+      registrar or granted by the court on motion under rule 19.04 may be set aside or varied by the court
+      on such terms as are just. R.R.O. 1990, Reg. 194, r. 19.08 (1).
+    text_sha256: 85d3c817e18a0389a0dc8bd079eb4916aeaf47824ad7bf8ddcade0b13632adf2
+    source_lines:
+    - 1
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 19.08 (2)
+    text: (2) A judgment against a defendant who has been noted in default that is obtained on a motion
+      for judgment on the statement of claim under rule 19.05 or that is obtained after trial may be set
+      aside or varied by a judge on such terms as are just. R.R.O. 1990, Reg. 194, r. 19.08 (2).
+    text_sha256: 51c25bafbf8993cb4fcba86db363df00c52e0500da4a809813c5c7c2fcf07f6f
+    source_lines:
+    - 2
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 19.08 (3)
+    text: (3) On setting aside a judgment under subrule (1) or (2) the court or judge may also set aside
+      the noting of default under rule 19.03. R.R.O. 1990, Reg. 194, r. 19.08 (3).
+    text_sha256: 766163ba3f081ea01d60af5aad702cc103926cde83d35cc756b1063b65d1f867
+    source_lines:
+    - 3
+- number: '19.09'
+  title: Application to Counterclaims, Crossclaims and Third Party Claims
+  order: 146
+  status: in_force
+  text: 19.09 Rules 19.01 to 19.08 apply, with necessary modifications, to counterclaims, crossclaims
+    and third party claims, subject to rules 28.07 (default of defence to crossclaim) and 29.07 (default
+    of defence to third party claim). R.R.O. 1990, Reg. 194, r. 19.09.
+  text_sha256: 42c15d430e2eb60d26a1ea2d8c50ecc5c8c1e001df703bc6a2bceb9dbcc9c05e
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK170
+as_of_date: 2026-09-01
+verified_on: 2026-09-03
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK161

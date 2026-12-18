@@ -1,0 +1,53 @@
+issue_id: issue.counterclaims-by-related-claim-defendants-and-third-parties
+name: Counterclaims by related-claim defendants and third parties
+scope: >-
+  Application of Rules 27.01 through 27.09, with necessary modifications, to
+  counterclaims by defendants to counterclaims or crossclaims and by third
+  parties under Rule 27.10.
+aliases:
+  - Rule 27 counterclaim by defendant to counterclaim
+  - counterclaim by defendant to crossclaim
+  - third party asserts counterclaim
+  - Rules 27.01 to 27.09 necessary modifications
+stages:
+  - identifying whether the Rule 27 route extends to a related-claim party
+postures:
+  - a defendant to a counterclaim seeks to counterclaim
+  - a defendant to a crossclaim seeks to counterclaim
+  - a third party seeks to counterclaim
+entry_cues:
+  - defendant to counterclaim
+  - defendant to crossclaim
+  - third-party counterclaim
+  - necessary modifications to ordinary counterclaim rules
+governing_tests:
+  - Is the prospective counterclaimant a defendant to a counterclaim?
+  - Is the prospective counterclaimant a defendant to a crossclaim?
+  - Is the prospective counterclaimant a third party?
+  - What modifications are necessary when applying Rules 27.01 through 27.09?
+factual_forks:
+  - Each of the three listed related-claim roles may use the Rule 27 route.
+  - The ordinary counterclaim rules apply with modifications required by the role.
+edges:
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.counterclaim-scope-and-additional-defendants
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-27.10
+completeness_items:
+  - >-
+    Defendant to counterclaim, defendant to crossclaim, third party, assertion
+    of a counterclaim, Rules 27.01 through 27.09, and necessary modifications.
+limits:
+  - >-
+    This room does not decide whether a claim is a counterclaim, crossclaim, or
+    third party claim, or specify every modification required by a later route.
+  - >-
+    It does not draft, issue, deliver, or serve a pleading, add a party, assert
+    a claim, determine liability, or update a proceeding.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK255

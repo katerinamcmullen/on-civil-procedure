@@ -1,0 +1,64 @@
+issue_id: issue.mandatory-action-mediation-exclusions-and-special-participation
+name: Mandatory action-mediation exclusions and special participation
+scope: >-
+  The six categorical exclusions, class-status branches, and optional Crown
+  participation after an unserved statutory notice under Rule 24.1.04 (2) to
+  (3), without adding external statutory authority.
+aliases:
+  - Rule 24.1 mandatory mediation exceptions
+  - estate mediation commercial list mortgage construction insolvency
+  - class certification denied or certified
+  - Crown Ontario notice not served may participate not required
+stages:
+  - checking exclusions after geographic scope is satisfied
+postures:
+  - a categorical or recent-prior-mediation exclusion may apply
+  - class certification was denied or granted
+  - required external statutory notice to the Crown was not served
+entry_cues:
+  - Rule 75.1 or Rule 64 action
+  - recent prior statutory mediation
+  - Commercial List or listed external-law category
+  - denied or granted class certification
+  - optional Crown participation
+governing_tests:
+  - Does one of the six listed categorical exclusions apply?
+  - Was the prior statutory mediation less than a year before the first defence?
+  - Is the construction-category claim the stated trust-claim exception?
+  - Was class certification denied or was the action certified?
+  - Was the required external notice unserved, making Crown participation optional?
+factual_forks:
+  - >-
+    Estate mediation, Commercial List, mortgage, and listed external-law
+    actions are excluded as stated.
+  - A listed construction trust claim remains outside that categorical exclusion.
+  - A class action enters after certification is denied and exits if certified.
+  - The Crown may participate without being required when the specified notice is unserved.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.mandatory-action-mediation-geographic-and-transfer-scope
+  - relation: exception_to
+    target_kind: issue
+    target_id: issue.mandatory-action-mediation-geographic-and-transfer-scope
+  - relation: affects
+    target_kind: issue
+    target_id: issue.mandatory-estate-mediation-scope-and-definitions
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-24.1.04
+completeness_items:
+  - Every categorical exclusion, recent-mediation timing, and trust-claim exception.
+  - Both class-certification branches and the unserved-notice Crown branch.
+limits:
+  - >-
+    This room does not interpret external legislation, determine certification,
+    classify an action, calculate the prior-mediation interval, or prove notice.
+  - >-
+    It adds no external authority and does not mediate, serve notice, certify a
+    class, decide participation, or make an order.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK212

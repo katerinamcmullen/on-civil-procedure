@@ -1,0 +1,53 @@
+issue_id: issue.discovery-document-definition
+name: Incorporated document definition in discovery rules
+scope: >-
+  The single Rule 30.01 document definition incorporated by Rules 29.1, 29.2,
+  and 31 through Rules 29.1.02, 29.2.01, and 31.01.
+aliases:
+  - Rule 29.1 document definition
+  - Rule 29.2 document definition
+  - Rule 31.01 document definition
+  - discovery plan proportionality and examination document meaning
+  - same meaning as clause 30.01 (1) (a)
+stages:
+  - interpreting document in discovery rules
+postures:
+  - the word document is used in discovery-plan analysis
+  - the word document is used in discovery-proportionality analysis
+  - the word document is used in examination-for-discovery analysis
+entry_cues:
+  - document meaning
+  - incorporated Rule 30.01 definition
+  - discovery plan proportionality or examination
+governing_tests:
+  - Does the question concern document as used in Rule 29.1, Rule 29.2, or Rule 31?
+  - Has the incorporated clause 30.01 (1) (a) meaning been used?
+factual_forks:
+  - All three Rules incorporate the same source definition.
+edges:
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-29.1.02
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-29.2.01
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-31.01
+completeness_items:
+  - >-
+    The incorporated clause 30.01 (1) (a) document meaning for Rules 29.1,
+    29.2, and 31.
+limits:
+  - >-
+    This room identifies the incorporated definition but does not reproduce or
+    apply Rule 30.01's full content or classify particular material as a
+    document.
+  - >-
+    It does not decide disclosure or production, inspect material, make an
+    order, or update a proceeding.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK309

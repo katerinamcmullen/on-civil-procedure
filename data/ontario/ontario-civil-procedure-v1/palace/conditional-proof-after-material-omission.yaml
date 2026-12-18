@@ -1,0 +1,66 @@
+issue_id: issue.conditional-proof-after-material-omission
+name: Conditional proof after material omission
+scope: >-
+  Rule 52.10's judge-alone and jury routes when accident, mistake, or another
+  cause leaves a material fact or document unproved at trial.
+aliases:
+  - Rule 52.10 failure to prove fact or document
+  - accident mistake material proof omitted at trial
+  - proceed subject to later proof time and terms
+  - jury verdict as if fact proved conditional effect
+  - no later proof judgment opposite party
+stages:
+  - trial
+  - proof after the trial proceeds
+  - judgment
+postures:
+  - a party failed to prove a material fact or document
+  - the omission arose through accident, mistake, or another cause
+  - the judge considers allowing proof afterwards
+  - a jury verdict may be made conditional on later proof
+entry_cues:
+  - material fact or document not proved
+  - trial proceeds subject to proof afterwards
+  - judge-directed time and terms
+  - verdict as if proof made
+  - later proof condition or opposite-party judgment
+governing_tests:
+  - Was a fact or document material to the party's case left unproved?
+  - Did the failure arise through accident, mistake, or another cause?
+  - Should the trial proceed subject to proof afterwards at a directed time and on terms?
+  - In a jury trial, should the jury find a verdict as if proof had been made?
+  - Was later proof completed as directed, or does the opposite-party judgment branch apply?
+factual_forks:
+  - The judge may let the trial proceed subject to later proof on directed terms.
+  - In a jury case, the judge may direct a verdict as though proof had been made.
+  - That verdict takes effect when later proof is completed as directed.
+  - Without later proof, the opposite party receives judgment unless otherwise directed.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.trial-and-evidence
+  - relation: affects
+    target_kind: issue
+    target_id: issue.trial-exhibits
+  - relation: affects
+    target_kind: issue
+    target_id: issue.order-effect-and-endorsement
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-52.10
+completeness_items:
+  - Accident, mistake, other cause, materiality, fact, and document elements.
+  - Proceeding with trial, later proof, directed time, and directed terms.
+  - Jury direction, conditional effect, proof failure, judgment, and contrary direction.
+limits:
+  - >-
+    This room does not determine materiality, cause, whether proof failed,
+    whether later proof should be allowed, suitable terms, or proof sufficiency.
+  - >-
+    It does not introduce or assess evidence, direct a jury, make a verdict
+    effective, grant judgment, or decide the consequences of an omitted fact.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK507

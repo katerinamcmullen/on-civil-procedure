@@ -1,0 +1,29 @@
+issue_id: issue.ontario-civil-specialist-forms
+name: Ontario civil specialist forms
+scope: >-
+  Current official construction, solicitor-assessment, succession, Small
+  Claims, civil-procedure, human-trafficking, mortgage, estate-administration,
+  and interprovincial-summons forms and related documents.
+aliases:
+- Ontario specialist civil forms
+- construction mortgage estates and assessment forms
+stages:
+- form identification and source retrieval
+postures:
+- an official specialist civil form or its contents must be located
+entry_cues:
+- form number or title
+- governing specialist statute or regulation
+edges:
+- relation: part_of
+  target_kind: issue
+  target_id: issue.forms-and-filing
+completeness_items:
+- Every civil row selected from the nine official specialist catalogues.
+limits:
+- This room retrieves official forms; it does not select, complete, serve, or file them.
+coverage: reviewed
+as_of_date: 2026-09-03
+verified_on: 2026-09-03
+verification_status: verified
+official_source: https://ontariocourtforms.on.ca/en/

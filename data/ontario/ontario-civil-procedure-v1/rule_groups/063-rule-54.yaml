@@ -1,0 +1,574 @@
+rule_group_id: rule-group.rules-54
+authority_id: authority.rules-of-civil-procedure
+number: '54'
+title: DIRECTING A REFERENCE
+order: 63
+status: in_force
+official_locator: https://www.ontario.ca/laws/regulation/900194#BK520
+provisions:
+- number: '54.01'
+  title: Application of Rules 54 and 55
+  order: 458
+  status: in_force
+  text: |-
+    54.01 Rules 54 and 55 apply to references directed,
+    (a) under rule 54.02 or any other rule; and
+    (b) under a statute, subject to the provisions of the statute. R.R.O. 1990, Reg. 194, r. 54.01.
+  text_sha256: 68a1c3ff026fc2f236b31a5ac40b755b0d3836079f2392d4458a21e1863ace5f
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK521
+  root_source_lines:
+  - 1
+  passages:
+  - key: clause-a
+    kind: clause
+    label: (a)
+    pinpoint: rule 54.01 (a)
+    text: (a) under rule 54.02 or any other rule; and
+    text_sha256: 96f828b6f5e4176f3d3b1b90ef8006a4383c576d0cc950c47bfdb374438cb6ff
+    source_lines:
+    - 2
+  - key: clause-b
+    kind: clause
+    label: (b)
+    pinpoint: rule 54.01 (b)
+    text: (b) under a statute, subject to the provisions of the statute. R.R.O. 1990, Reg. 194, r. 54.01.
+    text_sha256: 0242fbd4cbe8a0d7698ba0987c79ea5bbd5a85a3138a7596685f37f5897b25a9
+    source_lines:
+    - 3
+- number: '54.02'
+  title: Where Reference may be Directed
+  order: 459
+  status: in_force
+  text: |-
+    Reference of Whole Proceeding or Issue
+    54.02 (1) Subject to any right to have an issue tried by a jury, a judge may at any time in a proceeding direct a reference of the whole proceeding or a reference to determine an issue where,
+    (a) all affected parties consent;
+    (b) a prolonged examination of documents or an investigation is required that, in the opinion of the judge, cannot conveniently be made at trial; or
+    (c) a substantial issue in dispute requires the taking of accounts. R.R.O. 1990, Reg. 194, r. 54.02 (1).
+    Reference of Issue
+    (2) Subject to any right to have an issue tried by a jury, a judge may at any time in a proceeding direct a reference to determine an issue relating to,
+    (a) the taking of accounts;
+    (b) the conduct of a sale;
+    (c) the appointment by the court of a guardian or receiver, or the appointment by a person of an attorney under a power of attorney;
+    (d) the conduct of a guardianship or receivership or the exercise of the authority of an attorney acting under a power of attorney; or
+    (e) the enforcement of an order. R.R.O. 1990, Reg. 194, r. 54.02 (2); O. Reg. 69/95, s. 7.
+  text_sha256: 409d252deb2d82b981612cc5ca59a8c59c36c1d3096b7d2e3ede9ac92ba35023
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK522
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 54.02 (1)
+    heading: Reference of Whole Proceeding or Issue
+    heading_source_line: 1
+    text: 54.02 (1) Subject to any right to have an issue tried by a jury, a judge may at any time in
+      a proceeding direct a reference of the whole proceeding or a reference to determine an issue where,
+    text_sha256: ceaab7566d8eb0dc736b093c520dd7fce40fb123638b25a34b4decc3c304eda7
+    source_lines:
+    - 2
+  - key: subrule-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1
+    pinpoint: rule 54.02 (1) (a)
+    text: (a) all affected parties consent;
+    text_sha256: ca65d2b0654ad70b5185091c886c92cdc1cba58e87b1ba3aad56ddc1b49bcea5
+    source_lines:
+    - 3
+  - key: subrule-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1
+    pinpoint: rule 54.02 (1) (b)
+    text: (b) a prolonged examination of documents or an investigation is required that, in the opinion
+      of the judge, cannot conveniently be made at trial; or
+    text_sha256: 8c5c12ae3a2602545bcf38d976f387bd41854142b4edb7ecb9636736c82852ff
+    source_lines:
+    - 4
+  - key: subrule-1.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-1
+    pinpoint: rule 54.02 (1) (c)
+    text: (c) a substantial issue in dispute requires the taking of accounts. R.R.O. 1990, Reg. 194, r.
+      54.02 (1).
+    text_sha256: f7dfcabcb7167469fca21e5744883d4b9ac028df68cf642597f19f4e4abb7f03
+    source_lines:
+    - 5
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 54.02 (2)
+    heading: Reference of Issue
+    heading_source_line: 6
+    text: (2) Subject to any right to have an issue tried by a jury, a judge may at any time in a proceeding
+      direct a reference to determine an issue relating to,
+    text_sha256: 61e3d14b76443e86be0095fbfb60470fe52b93ab20a765bb39ced3ab15cc42d6
+    source_lines:
+    - 7
+  - key: subrule-2.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-2
+    pinpoint: rule 54.02 (2) (a)
+    text: (a) the taking of accounts;
+    text_sha256: be738341cfaeedbc80226a67dd847f22d4910901487f877e1d9f2502591972ef
+    source_lines:
+    - 8
+  - key: subrule-2.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-2
+    pinpoint: rule 54.02 (2) (b)
+    text: (b) the conduct of a sale;
+    text_sha256: 2063ceada60c4df75af3eef8f7576bbb7c50812afdf5380671be552acdb8261f
+    source_lines:
+    - 9
+  - key: subrule-2.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-2
+    pinpoint: rule 54.02 (2) (c)
+    text: (c) the appointment by the court of a guardian or receiver, or the appointment by a person of
+      an attorney under a power of attorney;
+    text_sha256: b38c583c3e1a1a5c18908ba87e487d4f79b37b4223d0363b673fc057807c6b02
+    source_lines:
+    - 10
+  - key: subrule-2.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-2
+    pinpoint: rule 54.02 (2) (d)
+    text: (d) the conduct of a guardianship or receivership or the exercise of the authority of an attorney
+      acting under a power of attorney; or
+    text_sha256: 393e6a3d6dd80a4cf4e8310d4929ae10f43452046d56f8e3015d214b13e5c128
+    source_lines:
+    - 11
+  - key: subrule-2.clause-e
+    kind: clause
+    label: (e)
+    parent_key: subrule-2
+    pinpoint: rule 54.02 (2) (e)
+    text: (e) the enforcement of an order. R.R.O. 1990, Reg. 194, r. 54.02 (2); O. Reg. 69/95, s. 7.
+    text_sha256: 5ed18222fca5ede3040adf0925c2c8186dbb856e7770a6da404902464157bbcf
+    source_lines:
+    - 12
+- number: '54.03'
+  title: To Whom Reference may be Directed
+  order: 460
+  status: in_force
+  text: |-
+    Judge or Officer
+    54.03 (1) A reference may be directed to the referring judge, to another judge with that judge’s consent, to a registrar or other officer of the court or to a person agreed on by the parties. O. Reg. 570/98, s. 4.
+    Person Agreed on by Parties
+    (2) Where a reference is directed to a person agreed on by the parties, the person is, for the purposes of the reference, an officer of the court directing the reference. R.R.O. 1990, Reg. 194, r. 54.03 (2).
+    (3) The judge directing a reference to a person agreed on by the parties may,
+    (a) determine his or her remuneration and the liability of the parties for its payment;
+    (b) refer that issue to the person to whom the reference is directed; or
+    (c) reserve that issue until the report on the reference is confirmed. R.R.O. 1990, Reg. 194, r. 54.03 (3).
+  text_sha256: 7d335107bf50440b0a3cb7fafb36efc9f4f30da51917f96df18fec56eb4b4831
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK523
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 54.03 (1)
+    heading: Judge or Officer
+    heading_source_line: 1
+    text: 54.03 (1) A reference may be directed to the referring judge, to another judge with that judge’s
+      consent, to a registrar or other officer of the court or to a person agreed on by the parties. O.
+      Reg. 570/98, s. 4.
+    text_sha256: 6649df809382893018a7dac78d83c6f383f91f6e3a1eb66f73023f46326b7100
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 54.03 (2)
+    heading: Person Agreed on by Parties
+    heading_source_line: 3
+    text: (2) Where a reference is directed to a person agreed on by the parties, the person is, for the
+      purposes of the reference, an officer of the court directing the reference. R.R.O. 1990, Reg. 194,
+      r. 54.03 (2).
+    text_sha256: 515a51d734a11d71552dfc3963d4b0e70e9eba2e3d0f0a77a744b95e43b21bbc
+    source_lines:
+    - 4
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 54.03 (3)
+    text: (3) The judge directing a reference to a person agreed on by the parties may,
+    text_sha256: 398a086397f2a197246269f7f56ef80e1f5a85f58dd1d5427c364542ce7e0ac2
+    source_lines:
+    - 5
+  - key: subrule-3.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-3
+    pinpoint: rule 54.03 (3) (a)
+    text: (a) determine his or her remuneration and the liability of the parties for its payment;
+    text_sha256: a2f9891a7f23f46302abb3ab937d926dd556c85b75665f2dcf638d9f76b0fcca
+    source_lines:
+    - 6
+  - key: subrule-3.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-3
+    pinpoint: rule 54.03 (3) (b)
+    text: (b) refer that issue to the person to whom the reference is directed; or
+    text_sha256: fef12f304c298c962beb715d44fb0d14ba86b226aeceb50644dd8694879cfd51
+    source_lines:
+    - 7
+  - key: subrule-3.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-3
+    pinpoint: rule 54.03 (3) (c)
+    text: (c) reserve that issue until the report on the reference is confirmed. R.R.O. 1990, Reg. 194,
+      r. 54.03 (3).
+    text_sha256: 603d88f889739c1c18a59055e893498e938fcbb01fb346e9b0aec3a8fa3a2dc4
+    source_lines:
+    - 8
+- number: '54.04'
+  title: Order Directing a Reference
+  order: 461
+  status: in_force
+  text: |-
+    54.04 (1) An order directing a reference shall specify the nature and subject matter of the reference and who is to conduct it and may,
+    (a) direct in general terms that all necessary inquiries be made, accounts taken and costs assessed;
+    (b) contain directions for the conduct of the reference; and
+    (c) designate which party is to have carriage of the reference. R.R.O. 1990, Reg. 194, r. 54.04 (1).
+    (2) An order of an associate judge or registrar directing a reference shall not require a report back, and the report or an interim report on the reference shall be confirmed under rule 54.09 (confirmation by passage of time). R.R.O. 1990, Reg. 194, r. 54.04 (2); O. Reg. 711/20, s. 7; O. Reg. 383/21, s. 15.
+    (3) A referee has, subject to the order directing the reference, all the powers these rules give to a referee. R.R.O. 1990, Reg. 194, r. 54.04 (3).
+  text_sha256: 814eefaa98637fa71b7eb26c283b9b718a6dccdfe9d0ee467c30052f6b2cb1f6
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK524
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 54.04 (1)
+    text: 54.04 (1) An order directing a reference shall specify the nature and subject matter of the
+      reference and who is to conduct it and may,
+    text_sha256: c6ec75b4ca7c7be8a1e605dc653e244903c79ac28c000d174f8a31c111af8216
+    source_lines:
+    - 1
+  - key: subrule-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1
+    pinpoint: rule 54.04 (1) (a)
+    text: (a) direct in general terms that all necessary inquiries be made, accounts taken and costs assessed;
+    text_sha256: b1d8cd5fff81aaf54361b8f2e56a75d99872c306cb49b194ff293222ac2ded03
+    source_lines:
+    - 2
+  - key: subrule-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1
+    pinpoint: rule 54.04 (1) (b)
+    text: (b) contain directions for the conduct of the reference; and
+    text_sha256: 0bb2376d663bdbd7ac3a817c85f34532f5f39a24b3e5d8e2fca3a3c9b36ca56c
+    source_lines:
+    - 3
+  - key: subrule-1.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-1
+    pinpoint: rule 54.04 (1) (c)
+    text: (c) designate which party is to have carriage of the reference. R.R.O. 1990, Reg. 194, r. 54.04
+      (1).
+    text_sha256: 42e50782f7319f355508163bbbe89312d14f7e9116fdc290455c636901032c27
+    source_lines:
+    - 4
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 54.04 (2)
+    text: (2) An order of an associate judge or registrar directing a reference shall not require a report
+      back, and the report or an interim report on the reference shall be confirmed under rule 54.09 (confirmation
+      by passage of time). R.R.O. 1990, Reg. 194, r. 54.04 (2); O. Reg. 711/20, s. 7; O. Reg. 383/21,
+      s. 15.
+    text_sha256: 685c7a62fdb8402b197891a28da757c9b30fb2d2e20f7aaec4808eb501661adf
+    source_lines:
+    - 5
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 54.04 (3)
+    text: (3) A referee has, subject to the order directing the reference, all the powers these rules
+      give to a referee. R.R.O. 1990, Reg. 194, r. 54.04 (3).
+    text_sha256: 0dce0109fc0146d6545017197fe4c0119920c751b2547b17dc20ebee2889c8f7
+    source_lines:
+    - 6
+- number: '54.05'
+  title: Motions on a Reference
+  order: 462
+  status: in_force
+  text: |-
+    54.05 (1) A referee shall hear and dispose of any motion made in connection with the reference, but in the absence of or with the consent of the referee, a motion may be heard and disposed of by a judge or associate judge. R.R.O. 1990, Reg. 194, r. 54.05 (1); O. Reg. 219/91, s. 7; O. Reg. 711/20, s. 7; O. Reg. 383/21, s. 15.
+    (2) Rule 37.03 (where motions to be brought) does not apply to a motion made in connection with a reference and heard by the referee. R.R.O. 1990, Reg. 194, r. 54.05 (2); O. Reg. 689/20, s. 36.
+    (3) Where a referee has made an order on a motion in the reference, a person who is affected by the order may make a motion to a judge to set aside or vary the order by a notice of motion served within seven days after the order is made and naming the first available hearing date that is at least three days after service of the notice of motion. R.R.O. 1990, Reg. 194, r. 54.05 (3).
+  text_sha256: f9acc257c92a86545e2e3ddfffe32a26d2850fffa9ad2826e0145f6aa5f7ec88
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK525
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 54.05 (1)
+    text: 54.05 (1) A referee shall hear and dispose of any motion made in connection with the reference,
+      but in the absence of or with the consent of the referee, a motion may be heard and disposed of
+      by a judge or associate judge. R.R.O. 1990, Reg. 194, r. 54.05 (1); O. Reg. 219/91, s. 7; O. Reg.
+      711/20, s. 7; O. Reg. 383/21, s. 15.
+    text_sha256: a21af6463f6e0b37d531060058aeb1f78223c7b7a7bd159ca4f1ee15db3ab6f6
+    source_lines:
+    - 1
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 54.05 (2)
+    text: (2) Rule 37.03 (where motions to be brought) does not apply to a motion made in connection with
+      a reference and heard by the referee. R.R.O. 1990, Reg. 194, r. 54.05 (2); O. Reg. 689/20, s. 36.
+    text_sha256: c64153d80210f8a397268bd158b46cb331ab3ac9c46d3497f64f18d073df61d7
+    source_lines:
+    - 2
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 54.05 (3)
+    text: (3) Where a referee has made an order on a motion in the reference, a person who is affected
+      by the order may make a motion to a judge to set aside or vary the order by a notice of motion served
+      within seven days after the order is made and naming the first available hearing date that is at
+      least three days after service of the notice of motion. R.R.O. 1990, Reg. 194, r. 54.05 (3).
+    text_sha256: ba4633a4e4db1f64c562f8bb210ac9389fc44e0830f8dfc7fef6d2ed38151c72
+    source_lines:
+    - 3
+- number: '54.06'
+  title: Report on Reference
+  order: 463
+  status: in_force
+  text: 54.06 A referee shall make a report that contains his or her findings and conclusions. R.R.O.
+    1990, Reg. 194, r. 54.06.
+  text_sha256: 0e0c8a3965292293de66dc4ebc5ae60350c7b3beadf9e35caf4f9f020310d18e
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK526
+- number: '54.07'
+  title: Report must be Confirmed
+  order: 464
+  status: in_force
+  text: |-
+    54.07 (1) A report has no effect until it has been confirmed. R.R.O. 1990, Reg. 194, r. 54.07.
+    (2) A report shall be entered immediately after it has been confirmed and rule 59.05 (entry of order) applies, with necessary modifications. O. Reg. 396/91, s. 9.
+  text_sha256: 46a45ac74534646f42d55dda1bd5dc8d20f944d253ce51978805e61c05c80de8
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK527
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 54.07 (1)
+    text: 54.07 (1) A report has no effect until it has been confirmed. R.R.O. 1990, Reg. 194, r. 54.07.
+    text_sha256: 5bc257aa60814b8ac528930bc87d6a170235c13f9465e26273f984c94946f1e4
+    source_lines:
+    - 1
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 54.07 (2)
+    text: (2) A report shall be entered immediately after it has been confirmed and rule 59.05 (entry
+      of order) applies, with necessary modifications. O. Reg. 396/91, s. 9.
+    text_sha256: 54e00b41a8da75b9b47d95722c3e5786655a986e41f5d0f998078b93e9f67bd6
+    source_lines:
+    - 2
+- number: '54.08'
+  title: Confirmation on Motion where Report back Required
+  order: 465
+  status: in_force
+  text: |-
+    54.08 (1) Where the order directing a reference requires the referee to report back, the report or an interim report on the reference may be confirmed only on a motion to the judge who directed the reference on notice to every party who appeared on the reference, and the judge may require the referee to give reasons for his or her findings and conclusions and may confirm the report in whole or in part or make such other order as is just. R.R.O. 1990, Reg. 194, r. 54.08 (1); O. Reg. 288/99, s. 17.
+    (2) Where the judge who directed the reference is unable for any reason to hear a motion for confirmation, the motion may be made to another judge. R.R.O. 1990, Reg. 194, r. 54.08 (2).
+  text_sha256: b521a3020b5b9eff7479e3974bb0f2d98e3e9908bff8910c87612fd95bb97ae8
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK528
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 54.08 (1)
+    text: 54.08 (1) Where the order directing a reference requires the referee to report back, the report
+      or an interim report on the reference may be confirmed only on a motion to the judge who directed
+      the reference on notice to every party who appeared on the reference, and the judge may require
+      the referee to give reasons for his or her findings and conclusions and may confirm the report in
+      whole or in part or make such other order as is just. R.R.O. 1990, Reg. 194, r. 54.08 (1); O. Reg.
+      288/99, s. 17.
+    text_sha256: 7c33cf77a7b99d3f3a631a8b06630bac75fd0a46cee2f735208191a1a27d6cb5
+    source_lines:
+    - 1
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 54.08 (2)
+    text: (2) Where the judge who directed the reference is unable for any reason to hear a motion for
+      confirmation, the motion may be made to another judge. R.R.O. 1990, Reg. 194, r. 54.08 (2).
+    text_sha256: 7b0d3787cdeac6ee729fd86798d9925bd2183c450ee5cc811e39ec9f43b0d608
+    source_lines:
+    - 2
+- number: '54.09'
+  title: Confirmation by Passage of Time where Report back not Required
+  order: 466
+  status: in_force
+  text: |-
+    Fifteen-Day Period to Oppose Confirmation
+    54.09 (1) Where the order directing a reference does not require the referee to report back, the report or an interim report on the reference is confirmed,
+    (a) immediately on the filing of the consent of every party who appeared on the reference; or
+    (b) on the expiration of fifteen days after a copy, with proof of service on every party who appeared on the reference, has been filed in the office in which the proceeding was commenced, unless a notice of motion to oppose confirmation of a report is served within that time. O. Reg. 396/91, s. 10.
+    To Whom Motion to Oppose Confirmation Made
+    (2) A motion to oppose confirmation of a report shall be made to a judge other than the one who conducted the reference. R.R.O. 1990, Reg. 194, r. 54.09 (2).
+    Notice of Motion to Oppose Confirmation
+    (3) A notice of motion to oppose confirmation of a report shall,
+    (a) set out the grounds for opposing confirmation;
+    (b) be served within fifteen days after a copy of the report, with proof of service on every party who appeared on the reference, has been filed in the office in which the proceeding was commenced; and
+    (c) name the first available hearing date that is at least three days after service of the notice of motion. R.R.O. 1990, Reg. 194, r. 54.09 (3).
+    Motion for Immediate Confirmation
+    (4) A party who seeks confirmation before the expiration of the fifteen-day period prescribed in subrule (1) may make a motion to a judge for confirmation. R.R.O. 1990, Reg. 194, r. 54.09 (4).
+    Disposition of Motion
+    (5) A judge hearing a motion under subrule (2) or (4) may require the referee to give reasons for his or her findings and conclusions and may confirm the report in whole or in part or make such other order as is just. R.R.O. 1990, Reg. 194, r. 54.09 (5).
+  text_sha256: feee0cdd9cd452465a1cc00623914f63bc80bc524a455eb67281dc183b8659dd
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK529
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 54.09 (1)
+    heading: Fifteen-Day Period to Oppose Confirmation
+    heading_source_line: 1
+    text: 54.09 (1) Where the order directing a reference does not require the referee to report back,
+      the report or an interim report on the reference is confirmed,
+    text_sha256: 15daf5a598f299fbeeef09939ee75444ac6de71f6ca297d008430b16ddd5c6c4
+    source_lines:
+    - 2
+  - key: subrule-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1
+    pinpoint: rule 54.09 (1) (a)
+    text: (a) immediately on the filing of the consent of every party who appeared on the reference; or
+    text_sha256: c7aa1f71b44b641b633d8736f23f478f886fc5eec6b2d8be228e167d315e4d9d
+    source_lines:
+    - 3
+  - key: subrule-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1
+    pinpoint: rule 54.09 (1) (b)
+    text: (b) on the expiration of fifteen days after a copy, with proof of service on every party who
+      appeared on the reference, has been filed in the office in which the proceeding was commenced, unless
+      a notice of motion to oppose confirmation of a report is served within that time. O. Reg. 396/91,
+      s. 10.
+    text_sha256: 7840947f93c39f91577aa3b9e551986ed966a861b5f394bd24837e4a2f812643
+    source_lines:
+    - 4
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 54.09 (2)
+    heading: To Whom Motion to Oppose Confirmation Made
+    heading_source_line: 5
+    text: (2) A motion to oppose confirmation of a report shall be made to a judge other than the one
+      who conducted the reference. R.R.O. 1990, Reg. 194, r. 54.09 (2).
+    text_sha256: ed1bdb2d7fc49da7829d8a449ac0f71b0cbbb6a398df991d786bf538475cfa68
+    source_lines:
+    - 6
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 54.09 (3)
+    heading: Notice of Motion to Oppose Confirmation
+    heading_source_line: 7
+    text: (3) A notice of motion to oppose confirmation of a report shall,
+    text_sha256: b69997b25180624e5fdc0d4c255871764878a9b8cc55942be4cfb0c60f5f5800
+    source_lines:
+    - 8
+  - key: subrule-3.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-3
+    pinpoint: rule 54.09 (3) (a)
+    text: (a) set out the grounds for opposing confirmation;
+    text_sha256: 126d4b14f3f65b977d9c81dd48d1d471a9c649d2765d1c6ca036f96589a91cdc
+    source_lines:
+    - 9
+  - key: subrule-3.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-3
+    pinpoint: rule 54.09 (3) (b)
+    text: (b) be served within fifteen days after a copy of the report, with proof of service on every
+      party who appeared on the reference, has been filed in the office in which the proceeding was commenced;
+      and
+    text_sha256: 6579eddd254f45a47438a8d09998650814d21153457b6d0bfb6966f6b383dc0d
+    source_lines:
+    - 10
+  - key: subrule-3.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-3
+    pinpoint: rule 54.09 (3) (c)
+    text: (c) name the first available hearing date that is at least three days after service of the notice
+      of motion. R.R.O. 1990, Reg. 194, r. 54.09 (3).
+    text_sha256: cdcc5cab3b85db76724718400f55adda57e4de59cb3c320facee0f59cd94ecc5
+    source_lines:
+    - 11
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 54.09 (4)
+    heading: Motion for Immediate Confirmation
+    heading_source_line: 12
+    text: (4) A party who seeks confirmation before the expiration of the fifteen-day period prescribed
+      in subrule (1) may make a motion to a judge for confirmation. R.R.O. 1990, Reg. 194, r. 54.09 (4).
+    text_sha256: fc02535a692349a6409ef50d8db149b840cb099d038442a0a92d8c584d6d8c2e
+    source_lines:
+    - 13
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 54.09 (5)
+    heading: Disposition of Motion
+    heading_source_line: 14
+    text: (5) A judge hearing a motion under subrule (2) or (4) may require the referee to give reasons
+      for his or her findings and conclusions and may confirm the report in whole or in part or make such
+      other order as is just. R.R.O. 1990, Reg. 194, r. 54.09 (5).
+    text_sha256: 7ba50bb9be4b439d6d8a0f30e5042ac81652f8ccf0956390f5c7f76e9f0781b0
+    source_lines:
+    - 15
+- number: '54.10'
+  title: Referee Unable to Continue or Complete Reference
+  order: 467
+  status: in_force
+  text: |-
+    54.10 Where a referee is unable for any reason to continue or complete a reference,
+    (a) the parties to the reference may by consent appoint a new referee; or
+    (b) any party to the reference may make a motion to a judge for directions for continuation or completion of the reference. O. Reg. 536/96, s. 5.
+  text_sha256: f2551d16088ef76462f36646117163020202d0b4a061682a9d72e2d993bfb932
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK530
+  root_source_lines:
+  - 1
+  passages:
+  - key: clause-a
+    kind: clause
+    label: (a)
+    pinpoint: rule 54.10 (a)
+    text: (a) the parties to the reference may by consent appoint a new referee; or
+    text_sha256: 5d49708ec0092c6e3a0dd02ac32e5f4f9ef40753a6fd5cdc676143be70196ebd
+    source_lines:
+    - 2
+  - key: clause-b
+    kind: clause
+    label: (b)
+    pinpoint: rule 54.10 (b)
+    text: (b) any party to the reference may make a motion to a judge for directions for continuation
+      or completion of the reference. O. Reg. 536/96, s. 5.
+    text_sha256: f8331b0733daff7f2f1c318bbd68adb00a6f9c664af55d9112af310e54d1e047
+    source_lines:
+    - 3
+as_of_date: 2026-09-01
+verified_on: 2026-09-03
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK520

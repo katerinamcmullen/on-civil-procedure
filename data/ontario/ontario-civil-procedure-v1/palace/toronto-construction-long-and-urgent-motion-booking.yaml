@@ -1,0 +1,52 @@
+issue_id: issue.toronto-construction-long-and-urgent-motion-booking
+name: Toronto construction long and urgent motion booking
+scope: >-
+  More-than-two-hour classification, portal request, proposed dates, judicial
+  assignment, seized-judge identification, case-conference directions, and
+  urgency additions for a construction-lien appearance motion.
+stages:
+  - requesting a long, urgent, or time-sensitive construction-lien motion
+postures:
+  - the motion requires more than two hours
+  - a specific construction-lien associate judge may be seized
+  - a short or long motion is urgent or time-sensitive
+factual_forks:
+  - A long motion requires more than two hours and supplies proposed dates.
+  - An associate judge is assigned or the seized judge is identified.
+  - A typically required case conference fixes duration, timetable, and return date.
+  - Urgency adds an explanation, portal flag, and scheduling-address notice.
+  - An unavailable short-motion date is explained and may lead to triage.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.toronto-construction-motion-and-hearing-materials
+  - relation: affects
+    target_kind: issue
+    target_id: issue.ontario-courts-public-portal
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-construction-7-3-to-7-4-long-and-urgent-motion-booking
+completeness_items:
+  - More-than-two-hour boundary, request, dates, assignment, and seized judge.
+  - Typical case-conference requirement and subjects.
+  - Urgency explanation, portal flag, and email notice.
+  - Missing suitable short-motion date and possible triage conference.
+limits:
+  - >-
+    This room does not estimate duration, assess urgency, select dates or a
+    judge, decide conference or triage need, or set procedural directions.
+  - >-
+    It does not prepare, request, flag, email, assign, schedule, conference,
+    hear, or decide a motion.
+coverage: reviewed
+as_of_date: 2025-10-14
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-toronto-region/#J_Procedures_for_Actions_Governed_by_the_Construction_Act

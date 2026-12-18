@@ -1,0 +1,66 @@
+issue_id: issue.action-default-and-ordinary-or-simplified-procedure
+name: Action default and ordinary or simplified procedure
+scope: >-
+  Action as the default proceeding type and selection between mandatory or
+  optional Rule 76 simplified procedure and ordinary procedure under Rules
+  14.02 and 14.03.1.
+aliases:
+  - proceeding by action unless statute rules otherwise
+  - ordinary procedure versus simplified procedure
+  - Rule 76 must be used qualifying action
+  - simplified procedure optional other actions
+stages:
+  - selecting proceeding type and procedural track
+postures:
+  - no statute or rule expressly provides another proceeding type
+  - the action falls within a mandatory simplified-procedure category
+  - simplified procedure may be elected under the stated Rule 76 route
+  - ordinary procedure applies otherwise
+entry_cues:
+  - action is general rule
+  - application or another route expressly authorized
+  - simplified procedure required or permitted
+  - ordinary procedure for remaining proceedings
+governing_tests:
+  - Does a statute or rule provide for something other than an action?
+  - Does a mandatory Rule 76 simplified-procedure category apply?
+  - Is simplified procedure available by the optional Rule 76 route?
+  - If neither simplified route applies, is ordinary procedure being used?
+factual_forks:
+  - Action is the default proceeding type subject to an express exception.
+  - Rule 76 makes simplified procedure mandatory for some actions and optional for others.
+  - Ordinary procedure applies to all other proceedings.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.originating-process-commencement-exceptions-and-later-facts
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.statement-of-claim-and-notice-of-action-route
+  - relation: alternative_to
+    target_kind: issue
+    target_id: issue.application-originating-process-and-statutory-route
+  - relation: affects
+    target_kind: issue
+    target_id: issue.simplified-procedure-scope-and-other-rules
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-14.02
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-14.03.1
+completeness_items:
+  - Action default and express-exception boundary under Rule 14.02.
+  - Mandatory and optional simplified-procedure routes and ordinary default under Rule 14.03.1.
+limits:
+  - >-
+    This room does not interpret another enactment, classify a proceeding,
+    decide Rule 76 eligibility, select a track, or assess consequences.
+  - >-
+    It does not commence an action or application, elect a procedure, amend a
+    claim, file a document, or make an order.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK119

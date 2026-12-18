@@ -1,0 +1,70 @@
+issue_id: issue.lawyer-removal-proof-order-content-and-final-service
+name: Lawyer removal proof, order content, and final service
+scope: >-
+  Proof required before the hearing, mandatory removal-order contents, order
+  service, other-party delivery, and final proof filing under
+  Rule 15.04 (8) to (11).
+aliases:
+  - removal motion proof client service notice every party file
+  - removal order client address phone email post removal rule text
+  - serve removal order client disability recipients
+  - serve other parties order proof client service file proof
+stages:
+  - proving service and completing the lawyer-removal order
+postures:
+  - the motion materials and notice have been delivered
+  - a removal order is being settled or entered
+  - the order must be served and final proof filed
+entry_cues:
+  - proof of client and disability-recipient service
+  - proof of notice to every other party
+  - last known and service addresses
+  - category-specific post-removal rule text
+  - prompt order and proof service on other parties
+governing_tests:
+  - Has proof been filed for every required motion recipient and notice recipient?
+  - Does the order include every required address and contact detail?
+  - Does it reproduce the post-removal text for the client's category?
+  - Was the order served on the client and every disability recipient?
+  - Were the order and client-service proof served promptly on all other parties?
+  - Was all final proof filed?
+factual_forks:
+  - Pre-hearing proof distinguishes client service from other-party notice.
+  - Order text depends on the client's representation category.
+  - Final service proceeds from client recipients to every other party and filing.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.lawyer-removal-motion-notice-and-disability-prerequisite
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.post-removal-corporate-representation-and-noncompliance
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.post-removal-disability-or-representative-party-compliance
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.post-removal-other-client-choice-and-noncompliance
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.lawyer-of-record-continuing-duty-after-removal-motion
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-15.04
+completeness_items:
+  - Every proof component under subrule 15.04 (8).
+  - Every contact field and client-category text branch under subrule 15.04 (9).
+  - Client and disability-recipient order service under subrule 15.04 (10).
+  - Prompt other-party service and final proof filing under subrule 15.04 (11).
+limits:
+  - >-
+    This room does not validate proof, settle an order, classify a client,
+    locate recipients, assess promptness, or determine removal effectiveness.
+  - >-
+    It does not draft, enter, serve or file an order, transmit proof, update
+    lawyer-of-record status, or perform a court-file operation.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK133

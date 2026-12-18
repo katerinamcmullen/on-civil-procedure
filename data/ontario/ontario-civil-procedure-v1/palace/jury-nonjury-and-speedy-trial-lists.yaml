@@ -1,0 +1,62 @@
+issue_id: issue.jury-nonjury-and-speedy-trial-lists
+name: Jury, non-jury, and speedy trial lists
+scope: >-
+  Rules 48.08 and 48.09 on separate jury and non-jury lists, the outside-Toronto
+  next-sitting arrangement, and the separate speedy-trial list.
+aliases:
+  - Rules 48.08 and 48.09 separate trial lists
+  - jury action list and non-jury action list
+  - outside Toronto next jury sitting appends non-jury list
+  - separate speedy trial list ordered actions only
+stages:
+  - assigning an action to a trial list
+postures:
+  - an action will be tried with or without a jury
+  - the next sitting outside Toronto is for jury actions
+  - a speedy trial has been ordered
+entry_cues:
+  - separate jury and non-jury lists
+  - non-jury list at end of jury list outside Toronto
+  - registrar keeps separate speedy trial list
+governing_tests:
+  - Is the action to be tried with a jury or without one?
+  - Is the place outside Toronto and its next scheduled sitting for jury actions?
+  - Has a speedy trial been ordered for the action?
+factual_forks:
+  - Jury and non-jury actions ordinarily use separate lists.
+  - The next jury sitting outside Toronto appends the non-jury list.
+  - Only actions with a speedy-trial order belong on the separate speedy list.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.trial-and-evidence
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.trial-list-carryover-and-relisting-after-strike
+  - relation: affects
+    target_kind: issue
+    target_id: issue.jury-notice-delivery-and-trial-scope
+  - relation: affects
+    target_kind: issue
+    target_id: issue.motion-disposition-and-expedited-proceeding
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-48.08
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-48.09
+completeness_items:
+  - Both list assignments and the outside-Toronto arrangement in Rule 48.08.
+  - The registrar, separate-list, and qualifying-order requirements in Rule 48.09.
+limits:
+  - >-
+    This room does not determine trial mode, whether an order is operative,
+    sitting availability, list priority, or the date on which a trial will occur.
+  - >-
+    It does not select or maintain a list, make a speedy-trial order, schedule
+    a sitting, or apply regional listing directions.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK451

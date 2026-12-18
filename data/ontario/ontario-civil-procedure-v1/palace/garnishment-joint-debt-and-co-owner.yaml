@@ -1,0 +1,63 @@
+issue_id: issue.garnishment-joint-debt-and-co-owner
+name: Garnishment of joint debt and co-owner procedure
+scope: >-
+  Garnishable share of a jointly owned debt, the garnishee statement and
+  co-owner notice, hearing deadline, and sheriff-payment materials under
+  subrules 60.08 (1.1), (15) to (16.2), and (21) to (23).
+aliases:
+  - Rule 60.08 joint debt garnishment
+  - co-owner notice and hearing
+  - jointly owned debt payment to sheriff
+stages:
+  - identifying a jointly owned debt
+  - after a garnishee statement identifies co-owners
+  - after payment to the sheriff
+postures:
+  - a debt is payable to the debtor and one or more co-owners
+  - the garnishee pays less because of joint ownership
+  - a co-owner considers a garnishment hearing
+  - no hearing notice was delivered and the period expired
+entry_cues:
+  - one-half joint debt default
+  - garnishee statement and co-owner notice
+  - thirty-day co-owner hearing deadline
+  - proof of service and no-disability affidavit
+governing_tests:
+  - Is the debt payable jointly and has a court ordered a share other than one-half?
+  - Did the garnishee identify co-owners in a timely statement?
+  - Were the co-owners personally or alternatively served with the notice and statement?
+  - Was a hearing motion brought within thirty days?
+  - After no motion, did the creditor timely file service proof and the required disability-belief affidavit?
+factual_forks:
+  - One-half is the default garnishable share but a hearing order may set another amount.
+  - Co-owner service follows a stricter mode than ordinary garnishment-notice service.
+  - Missing the thirty-day motion bars the stated disputes.
+  - Missing the post-motion-period materials requires return of the money to the garnishee.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.enforcement
+  - relation: affects
+    target_kind: issue
+    target_id: issue.garnishment-hearing-default-and-termination
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-60.08
+completeness_items:
+  - Default and court-adjusted garnishable share under subrule 60.08 (1.1).
+  - Co-owned-debt statement and co-owner notice and service under subrules 60.08 (15) to (15.2).
+  - Thirty-day co-owner hearing requirement under subrule 60.08 (16.2).
+  - Post-payment proof, affidavit, information-and-belief, and return route under subrules 60.08 (21) to (23).
+limits:
+  - >-
+    This room does not determine ownership shares, disability, whether a
+    dispute is valid, whether affidavit grounds suffice, or how another
+    statute affects a payment.
+  - >-
+    It does not calculate either thirty-day period, prepare or serve notices,
+    bring a hearing motion, file proof or an affidavit, or distribute money.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK591

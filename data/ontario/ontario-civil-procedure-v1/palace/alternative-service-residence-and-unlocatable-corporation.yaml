@@ -1,0 +1,60 @@
+issue_id: issue.alternative-service-residence-and-unlocatable-corporation
+name: Alternative service at residence or on unlocatable corporation
+scope: >-
+  Two-step residential service after a failed personal attempt and mailing to
+  a corporation or Ontario attorney not found at the last officially recorded
+  address under Rule 16.03 (5) and (6).
+aliases:
+  - failed personal service residence adult household sealed envelope mail
+  - same day following day mail effective fifth day
+  - corporation office cannot found Ministry last address mail
+  - extra provincial corporation attorney service Ontario not found
+stages:
+  - using a location-based alternative to personal service
+postures:
+  - personal service failed at the person's residence
+  - an apparent adult household member is present
+  - a corporation or its Ontario attorney cannot be found at the official address
+entry_cues:
+  - failed residential personal-service attempt
+  - sealed addressed copy left with adult household member
+  - second copy mailed same or following day
+  - fifth day after mailing
+  - last Ministry-recorded corporate address
+governing_tests:
+  - Was personal service first attempted at the residence and unsuccessful?
+  - Was a sealed, addressed copy left with an apparent adult household member?
+  - Was another copy mailed there the same or following day?
+  - What is the fifth day after mailing?
+  - Which listed corporate office or Ontario attorney could not be found?
+  - Was the copy mailed to the last officially recorded address?
+factual_forks:
+  - Residential service requires both household delivery and timely mailing.
+  - Its effective date is the fifth day after the mailing step.
+  - Corporate mailing depends on failure to locate a listed office or attorney.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.alternative-service-lawyer-acceptance-and-mail-acknowledgement
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-16.03
+completeness_items:
+  - >-
+    Failed attempt, residence, envelope, recipient, second-copy timing, address,
+    and effective date under subrule 16.03 (5).
+  - >-
+    Every office and attorney category, official address, failure predicate,
+    addressee, and mailing route under subrule 16.03 (6).
+limits:
+  - >-
+    This room does not identify a residence or adult member, verify an attempt,
+    calculate a date, locate corporate offices, or validate recorded addresses.
+  - >-
+    It does not attempt or effect service, leave or mail a copy, query Ministry
+    records, calculate a calendar result, or make a factual finding.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK141

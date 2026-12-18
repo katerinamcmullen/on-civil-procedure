@@ -1,0 +1,42 @@
+issue_id: issue.hearing-calendar-and-absent-opposite-party
+name: Hearing calendar and absent opposite party
+scope: >-
+  Year-round hearing availability, holiday-period trial restriction, and the
+  fifteen-minute absent-party wait under Rule 3.03.
+aliases:
+  - civil proceedings heard throughout year
+  - no trial December 24 January 6 without consent or order
+  - opposite party absent wait fifteen minutes
+stages:
+  - scheduling or calling a hearing
+postures:
+  - an action trial would occur over the year-end period
+  - the opposite party is absent when a matter is called
+entry_cues:
+  - filed consent or court order for holiday-period trial
+  - motion reference examination costs assessment or other matter
+  - motion made without notice exception
+governing_tests:
+  - Is the event an action trial between December 24 and January 6?
+  - Was all-party consent filed or did the court order otherwise?
+  - Is the opposite party absent from a matter other than a without-notice motion?
+  - Have 15 minutes passed since the fixed time?
+factual_forks:
+  - Proceedings are generally hearable year-round, but action trials face the year-end restriction.
+  - The fifteen-minute wait does not apply to a motion made without notice.
+edges:
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-3.03
+completeness_items:
+  - General hearing availability and holiday-period trial rule under subrule 3.03 (1).
+  - Absent-party waiting rule and exception under subrule 3.03 (2).
+limits:
+  - >-
+    This room does not schedule a matter, establish consent or absence, measure
+    elapsed time, adjourn a matter, or determine whether an exception applies.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK31

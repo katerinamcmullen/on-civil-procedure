@@ -1,0 +1,62 @@
+issue_id: issue.cross-appeal-and-notice-amendment
+name: Cross-appeal and notice amendment
+scope: >-
+  Cross-appeal necessity, service, filing, leave, and pre-perfection amendment
+  and hearing limits under Rules 61.07 and 61.08.
+aliases:
+  - Rule 61.07 cross-appeal
+  - Rule 61.08 supplementary notice
+  - different appellate relief or disposition
+stages:
+  - after service of a notice of appeal
+  - before perfection
+  - at the appeal hearing
+postures:
+  - a respondent seeks to change the order or obtain different relief
+  - a party seeks to amend an appeal or cross-appeal notice
+  - a party seeks unstated grounds or relief at the hearing
+entry_cues:
+  - fifteen days to serve cross-appeal
+  - ten days to file cross-appeal
+  - supplementary notice before perfection
+  - grounds and relief limited to notices
+governing_tests:
+  - Does the respondent seek relief requiring a cross-appeal under subrule 61.07 (1)?
+  - Does the cross-appeal require statutory leave?
+  - Is a proposed amendment made before perfection and delivered by supplementary notice?
+  - Are the proposed hearing grounds and relief stated in a delivered notice?
+factual_forks:
+  - An appeal as of right or granted leave permits the Rule's no-separate-leave route, subject to any statutory leave requirement.
+  - Amendment before perfection may proceed without leave through a supplementary notice.
+  - Unstated grounds or relief require leave of the court hearing the appeal.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.appeals-and-review
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.respondent-factum-compendium-and-cross-appeal-response
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-61.07
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-61.08
+completeness_items:
+  - Cross-appeal trigger, service, and relief under subrule 61.07 (1).
+  - Leave routes under subrules 61.07 (1.1) to (1.2).
+  - Filing and consequence of no notice under subrules 61.07 (2) and (3).
+  - Pre-perfection amendment and hearing limits under Rule 61.08.
+limits:
+  - >-
+    This room does not decide whether requested relief legally requires a
+    cross-appeal, whether statutory leave is required, or whether hearing leave
+    should be granted.
+  - >-
+    It does not calculate dates, serve or file a notice, perfect an appeal, or
+    supply form content.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK612

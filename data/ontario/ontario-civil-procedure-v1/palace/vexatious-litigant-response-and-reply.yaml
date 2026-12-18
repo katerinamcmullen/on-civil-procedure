@@ -1,0 +1,50 @@
+issue_id: issue.vexatious-litigant-response-and-reply
+name: Vexatious litigant response and reply
+scope: >-
+  Response, conditional reply deadlines, recipients, and non-reply hearing
+  consequence under Rule 2.2.05.
+aliases:
+  - vexatious litigant response twenty days
+  - reply twenty days after response thirty days without response
+  - notified person no reply cannot be heard without leave
+stages:
+  - exchanging submissions before initial Rule 2.2 review
+postures:
+  - the potential subject received a Rule 2.2 notice
+  - a moving party applicant or notified person may reply
+  - a notified person did not reply
+entry_cues:
+  - response served on every notified person
+  - reply trigger depends on whether response was served
+  - hearing participation requires reply or leave
+  - order decisions and reasons remain available
+governing_tests:
+  - Was the potential subject's response served and filed within 20 days of receipt?
+  - Was a response served, selecting the 20-day reply trigger, or not, selecting the 30-day trigger?
+  - Was the reply served on every required recipient and filed with proof?
+  - Is a non-replying notified person seeking leave to be heard?
+factual_forks:
+  - Reply timing changes depending on whether a response is served.
+  - A notified person's non-reply restricts hearing participation but not access to orders, decisions, or reasons.
+edges:
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.vexatious-litigant-initial-review
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-2.2.05
+completeness_items:
+  - Response route under subrule 2.2.05 (1).
+  - Both reply triggers and all recipients under subrules 2.2.05 (2) and (3).
+  - Non-reply consequence and preserved access under subrules 2.2.05 (4) and (5).
+limits:
+  - >-
+    This room does not calculate a deadline, identify recipients, assess
+    content or service, grant leave, or determine hearing entitlement.
+  - >-
+    It does not prepare, serve, file, or obtain any response or reply.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK23

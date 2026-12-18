@@ -1,0 +1,65 @@
+issue_id: issue.judicial-review-statutory-leave-motion
+name: Judicial review statutory leave motion
+scope: >-
+  Leave required by a statute other than the Judicial Review Procedure Act,
+  the written motion, modified Rule 61.03.1 process, relevance limits, and
+  post-leave delivery under Rule 68.01 (3) to (6).
+aliases:
+  - Rule 68.01 judicial review leave
+  - written leave motion without attendance
+  - statutory leave for judicial review
+stages:
+  - before commencing judicial review
+  - written leave motion
+  - after leave is granted
+postures:
+  - another statute requires leave for judicial review
+  - the statute may prescribe a different leave procedure
+  - the parties prepare written leave factums and records
+  - leave has been granted
+entry_cues:
+  - statute other than Judicial Review Procedure Act requires leave
+  - motion heard in writing without attendance
+  - modified Rule 61.03.1 leave process
+  - relevant grounds materials and seven-day delivery
+governing_tests:
+  - Does another statute require leave from the Divisional Court or Superior Court?
+  - Does that statute provide its own procedure instead of Rule 68.01?
+  - Do the modified Rule 61.03.1 requirements apply to the written motion?
+  - Are each party's factum and record confined to material relevant to a leave ground and cross-referenced as required?
+  - If leave was granted, was the notice of application delivered within seven days?
+factual_forks:
+  - Rule 68.01 supplies the leave procedure only when the requiring statute does not provide another one.
+  - The motion proceeds in writing without attendance by parties or lawyers.
+  - Both moving and responding materials are restricted to facts, law, authorities, and documents relevant to a leave ground.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.appeals-and-review
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.judicial-review-commencement-and-regional-filing
+  - relation: affects
+    target_kind: issue
+    target_id: issue.court-of-appeal-leave-motion
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-68.01
+completeness_items:
+  - Applicability and other-procedure exception under subrule 68.01 (3).
+  - Written hearing without attendance under subrule 68.01 (4).
+  - Modified Rule 61.03.1 process and both parties' relevance restrictions under subrule 68.01 (5).
+  - Seven-day post-leave delivery requirement under subrule 68.01 (6).
+limits:
+  - >-
+    This room does not interpret the statute requiring leave, decide whether
+    leave is required or should be granted, identify the governing leave
+    grounds, or assess relevance.
+  - >-
+    It does not prepare motion materials, calculate dates, conduct the written
+    hearing, grant leave, or model the prescribed forms.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK652

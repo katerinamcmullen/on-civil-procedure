@@ -1,0 +1,212 @@
+rule_group_id: rule-group.rules-30.1
+authority_id: authority.rules-of-civil-procedure
+number: '30.1'
+title: DEEMED UNDERTAKING
+order: 39
+status: in_force
+official_locator: https://www.ontario.ca/laws/regulation/900194#BK306
+provisions:
+- number: 30.1.01
+  title: Application
+  order: 268
+  status: in_force
+  text: |-
+    30.1.01 (1) This Rule applies to,
+    (a) evidence obtained under,
+    (i) Rule 30 (documentary discovery),
+    (ii) Rule 31 (examination for discovery),
+    (iii) Rule 32 (inspection of property),
+    (iv) Rule 33 (medical examination),
+    (v) Rule 35 (examination for discovery by written questions); and
+    (b) information obtained from evidence referred to in clause (a). O. Reg. 61/96, s. 2; O. Reg. 627/98, s. 3.
+    (2) This Rule does not apply to evidence or information obtained otherwise than under the rules referred to in subrule (1). O. Reg. 61/96, s. 2.
+    Deemed Undertaking
+    (3) All parties and their lawyers are deemed to undertake not to use evidence or information to which this Rule applies for any purposes other than those of the proceeding in which the evidence was obtained. O. Reg. 61/96, s. 2; O. Reg. 575/07, s. 4.
+    Exceptions
+    (4) Subrule (3) does not prohibit a use to which the person who disclosed the evidence consents. O. Reg. 61/96, s. 2.
+    (5) Subrule (3) does not prohibit the use, for any purpose, of,
+    (a) evidence that is filed with the court;
+    (b) evidence that is given or referred to during a hearing;
+    (c) information obtained from evidence referred to in clause (a) or (b). O. Reg. 61/96, s. 2.
+    (6) Subrule (3) does not prohibit the use of evidence obtained in one proceeding, or information obtained from such evidence, to impeach the testimony of a witness in another proceeding. O. Reg. 61/96, s. 2.
+    (7) Subrule (3) does not prohibit the use of evidence or information in accordance with subrule 31.11 (8) (subsequent action). O. Reg. 61/96, s. 2.
+    Order that Undertaking does not Apply
+    (8) If satisfied that the interest of justice outweighs any prejudice that would result to a party who disclosed evidence, the court may order that subrule (3) does not apply to the evidence or to information obtained from it, and may impose such terms and give such directions as are just. O. Reg. 61/96, s. 2; O. Reg. 263/03, s. 3.
+  text_sha256: 70ac2221c65ef47b1be63eb277fbe619cad47a96ec2794c700ec23460d0ff3b4
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK307
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 30.1.01 (1)
+    text: 30.1.01 (1) This Rule applies to,
+    text_sha256: 6466016d047fa620e7e73fae63024def9f50f6363b07f08e9c6257f2d07ed1ee
+    source_lines:
+    - 1
+  - key: subrule-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1
+    pinpoint: rule 30.1.01 (1) (a)
+    text: (a) evidence obtained under,
+    text_sha256: c8d9466b669e34372d2f488a5277e811762c8953770b920e095fb98837ba1d36
+    source_lines:
+    - 2
+  - key: subrule-1.clause-a.subclause-i
+    kind: subclause
+    label: (i)
+    parent_key: subrule-1.clause-a
+    pinpoint: rule 30.1.01 (1) (a) (i)
+    text: (i) Rule 30 (documentary discovery),
+    text_sha256: 33cb6800a64834868ad9637c8463a69eb78bea1d4d865e2410a441ff21e31cb2
+    source_lines:
+    - 3
+  - key: subrule-1.clause-a.subclause-ii
+    kind: subclause
+    label: (ii)
+    parent_key: subrule-1.clause-a
+    pinpoint: rule 30.1.01 (1) (a) (ii)
+    text: (ii) Rule 31 (examination for discovery),
+    text_sha256: bd3ad9b2f32ab439882b3c8e88a5a0cdaddc688b77be2828fdc4f4a0d76c92ee
+    source_lines:
+    - 4
+  - key: subrule-1.clause-a.subclause-iii
+    kind: subclause
+    label: (iii)
+    parent_key: subrule-1.clause-a
+    pinpoint: rule 30.1.01 (1) (a) (iii)
+    text: (iii) Rule 32 (inspection of property),
+    text_sha256: 19a2cbd2677da8f39fd7b2b44bf076fb79f22708d64087849732e7debd848a5b
+    source_lines:
+    - 5
+  - key: subrule-1.clause-a.subclause-iv
+    kind: subclause
+    label: (iv)
+    parent_key: subrule-1.clause-a
+    pinpoint: rule 30.1.01 (1) (a) (iv)
+    text: (iv) Rule 33 (medical examination),
+    text_sha256: ac74c6ee1643fadec6058dade1a936a9f43422fabfebc26a2d4271a9d3d3ca5f
+    source_lines:
+    - 6
+  - key: subrule-1.clause-a.subclause-v
+    kind: subclause
+    label: (v)
+    parent_key: subrule-1.clause-a
+    pinpoint: rule 30.1.01 (1) (a) (v)
+    text: (v) Rule 35 (examination for discovery by written questions); and
+    text_sha256: 519307de52fd73a137fc7606671fcc5ce3745634e42bb5241aa30b0aace02cb5
+    source_lines:
+    - 7
+  - key: subrule-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1
+    pinpoint: rule 30.1.01 (1) (b)
+    text: (b) information obtained from evidence referred to in clause (a). O. Reg. 61/96, s. 2; O. Reg.
+      627/98, s. 3.
+    text_sha256: a7bb5d0518d4fb63dbe8151b146f111f3b91f084aa4178a5caf78dd5fd2802c2
+    source_lines:
+    - 8
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 30.1.01 (2)
+    text: (2) This Rule does not apply to evidence or information obtained otherwise than under the rules
+      referred to in subrule (1). O. Reg. 61/96, s. 2.
+    text_sha256: 5c33a000a90f7ff9991f63054914614acf16d0b70086142756a1d27e3f8bcb12
+    source_lines:
+    - 9
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 30.1.01 (3)
+    heading: Deemed Undertaking
+    heading_source_line: 10
+    text: (3) All parties and their lawyers are deemed to undertake not to use evidence or information
+      to which this Rule applies for any purposes other than those of the proceeding in which the evidence
+      was obtained. O. Reg. 61/96, s. 2; O. Reg. 575/07, s. 4.
+    text_sha256: 413df3268270f2e0dc2043848c5cff6f5d9a7709453a2849cad63f274ffebc25
+    source_lines:
+    - 11
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 30.1.01 (4)
+    heading: Exceptions
+    heading_source_line: 12
+    text: (4) Subrule (3) does not prohibit a use to which the person who disclosed the evidence consents.
+      O. Reg. 61/96, s. 2.
+    text_sha256: 6e41186c01b8065018e734e59a76777cd4885839230b59a1264d8795854bb6b2
+    source_lines:
+    - 13
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 30.1.01 (5)
+    text: (5) Subrule (3) does not prohibit the use, for any purpose, of,
+    text_sha256: f4ecb8cd79998744fb9d9ccc460683190683405a40cc6bf66e648da0e5e7212c
+    source_lines:
+    - 14
+  - key: subrule-5.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-5
+    pinpoint: rule 30.1.01 (5) (a)
+    text: (a) evidence that is filed with the court;
+    text_sha256: dd85e15a6509d934746faca441e750f9a623b5e6ac38fc5e362e6f10b8bccc65
+    source_lines:
+    - 15
+  - key: subrule-5.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-5
+    pinpoint: rule 30.1.01 (5) (b)
+    text: (b) evidence that is given or referred to during a hearing;
+    text_sha256: 974e764d271187cd9a39c9c7413707814c0563d7cc8068eaebf4b20056b99c3d
+    source_lines:
+    - 16
+  - key: subrule-5.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-5
+    pinpoint: rule 30.1.01 (5) (c)
+    text: (c) information obtained from evidence referred to in clause (a) or (b). O. Reg. 61/96, s. 2.
+    text_sha256: ed4d16268b1e40f1109f9d695fb8f82d121671e5282d30345c7356e0cc18f8f4
+    source_lines:
+    - 17
+  - key: subrule-6
+    kind: subrule
+    label: (6)
+    pinpoint: rule 30.1.01 (6)
+    text: (6) Subrule (3) does not prohibit the use of evidence obtained in one proceeding, or information
+      obtained from such evidence, to impeach the testimony of a witness in another proceeding. O. Reg.
+      61/96, s. 2.
+    text_sha256: b0eabdea8060dce32610275eecaac924451f323ec3eccbdd078b6baef881a731
+    source_lines:
+    - 18
+  - key: subrule-7
+    kind: subrule
+    label: (7)
+    pinpoint: rule 30.1.01 (7)
+    text: (7) Subrule (3) does not prohibit the use of evidence or information in accordance with subrule
+      31.11 (8) (subsequent action). O. Reg. 61/96, s. 2.
+    text_sha256: 101dc740ecd5ba0827e6be4dbddcc4dfdfb68aab2b3f288c28754f382fc8fe2e
+    source_lines:
+    - 19
+  - key: subrule-8
+    kind: subrule
+    label: (8)
+    pinpoint: rule 30.1.01 (8)
+    heading: Order that Undertaking does not Apply
+    heading_source_line: 20
+    text: (8) If satisfied that the interest of justice outweighs any prejudice that would result to a
+      party who disclosed evidence, the court may order that subrule (3) does not apply to the evidence
+      or to information obtained from it, and may impose such terms and give such directions as are just.
+      O. Reg. 61/96, s. 2; O. Reg. 263/03, s. 3.
+    text_sha256: 54321736ffc760f6b61b199f8a147f2a216643f7cb93e723e1ef3d18a4fd30de
+    source_lines:
+    - 21
+as_of_date: 2026-09-01
+verified_on: 2026-09-03
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK306

@@ -1,0 +1,60 @@
+issue_id: issue.failure-to-continue-after-plaintiff-interest-transfer
+name: Failure to continue after plaintiff interest transfer
+scope: >-
+  Defendant's dismissal-for-delay motion when a plaintiff's transferred or
+  transmitted interest is not followed by an order to continue within a
+  reasonable time under Rule 11.03.
+aliases:
+  - plaintiff interest transfer no continuation order reasonable time
+  - defendant motion dismiss action for delay
+  - transmission claimant interest stalled action
+  - rules 24.02 to 24.05 necessary modifications
+stages:
+  - responding to delay after a plaintiff-interest transfer
+postures:
+  - a plaintiff's interest transferred or transmitted while an action was pending
+  - no order to continue was obtained within a reasonable time
+  - a defendant seeks dismissal for delay
+entry_cues:
+  - failure to obtain continuation order
+  - reasonable-time assessment
+  - defendant moves to dismiss action
+  - dismissal-for-delay rules apply with necessary modifications
+governing_tests:
+  - Was it the plaintiff's interest that transferred or transmitted?
+  - Did the change occur while an action was pending?
+  - Was an order to continue obtained within a reasonable time?
+  - Is a defendant moving to dismiss the action for delay?
+  - How do Rules 24.02 to 24.05 apply with necessary modifications?
+factual_forks:
+  - Rule 11.03 is specific to transfer or transmission of a plaintiff's interest.
+  - The motion becomes available only after no continuation order within a reasonable time.
+  - The referenced dismissal-for-delay procedure applies with necessary modifications.
+edges:
+  - relation: remedy_for
+    target_kind: issue
+    target_id: issue.order-to-continue-after-interest-transfer-or-transmission
+  - relation: affects
+    target_kind: issue
+    target_id: issue.action-delay-dismissal-availability-and-mandatory-threshold
+  - relation: affects
+    target_kind: issue
+    target_id: issue.remedies-and-discretionary-relief
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-11.03
+completeness_items:
+  - Plaintiff-interest, pending-action, and reasonable-time triggers under Rule 11.03.
+  - Defendant motion route and application of Rules 24.02 to 24.05 with modifications.
+limits:
+  - >-
+    This room does not determine transfer, reasonable time, delay, prejudice,
+    dismissal entitlement, appropriate modifications, or outcome.
+  - >-
+    It does not calculate time, move, dismiss an action, continue a proceeding,
+    or make an order.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK98

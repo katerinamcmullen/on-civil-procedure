@@ -1,0 +1,44 @@
+issue_id: issue.pleadings-and-default
+name: Pleadings and default
+scope: >-
+  Questions about claims and responses pleaded in an Ontario Superior Court
+  civil proceeding, missed responses, noting default, routes to default
+  judgment, and requests for relief from default.
+aliases:
+  - statement of claim and defence
+  - the other side did not answer the claim
+  - noted in default
+  - default judgment
+stages:
+  - pleadings
+  - after a missed response
+postures:
+  - claim, defence, or reply under consideration
+  - response not delivered
+  - default step contemplated or already taken
+entry_cues:
+  - what belongs in a claim or defence
+  - the other side has not responded
+  - whether a party has been noted in default
+  - default judgment is being considered
+  - relief from default is being considered
+rule_groups:
+  - "18"
+  - "19"
+  - "25"
+  - "26"
+  - "27"
+  - "28"
+  - "29"
+limits:
+  - >-
+    This room does not calculate a pleading deadline or decide whether noting
+    default, default judgment, or relief from default is available.
+  - >-
+    It does not determine deemed admissions, the appropriate judgment route,
+    the merits of a pleading, damages, costs, or discretionary relief.
+coverage: skeleton
+as_of_date: 2026-07-30
+verified_on: 2026-08-04
+verification_status: needs_review
+official_source: https://www.ontario.ca/laws/regulation/900194

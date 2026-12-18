@@ -1,0 +1,109 @@
+rule_group_id: rule-group.family-rules-20.1
+authority_id: authority.family-law-rules
+number: '20.1'
+title: DUTY OF EXPERTS
+order: 26
+status: in_force
+official_locator: https://www.ontario.ca/laws/regulation/990114#BK50
+provisions:
+- number: '20.1'
+  title: Duty of experts
+  order: 26
+  status: in_force
+  text: |-
+    Application
+    20.1 (1) This rule applies to,
+    (a) a person who is a litigation expert within the meaning of rule 20.2; and
+    (b) an expert who is appointed by the court under rule 20.3. O. Reg. 250/19, s. 8.
+    Duty of expert
+    (2) It is the duty of every expert to whom this rule applies to,
+    (a) provide opinion evidence that is fair, objective and non-partisan;
+    (b) provide opinion evidence that is related only to matters that are within the expert’s area of expertise; and
+    (c) provide such additional assistance as the court may reasonably require to determine a matter in issue. O. Reg. 250/19, s. 8.
+    Duty prevails
+    (3) In the case of a litigation expert, the duty in subrule (2) prevails over any obligation owed by the expert to a party. O. Reg. 250/19, s. 8.
+  text_sha256: 1867d541c9bdb312f40968c2d671d358532ee92fd0825bf14c5243d4f6bd46c8
+  official_locator: https://www.ontario.ca/laws/regulation/990114#BK51
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 20.1 (1)
+    heading: Application
+    heading_source_line: 1
+    text: 20.1 (1) This rule applies to,
+    text_sha256: a03743e83274f93b0ff0193c3614da43d99ccee350711197447e334be0f153e8
+    source_lines:
+    - 2
+  - key: subrule-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1
+    pinpoint: rule 20.1 (1) (a)
+    text: (a) a person who is a litigation expert within the meaning of rule 20.2; and
+    text_sha256: a02c1a8644ac9b381f404064b41881e6b52f46485ff2328d4faec378efd3ae7a
+    source_lines:
+    - 3
+  - key: subrule-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1
+    pinpoint: rule 20.1 (1) (b)
+    text: (b) an expert who is appointed by the court under rule 20.3. O. Reg. 250/19, s. 8.
+    text_sha256: 0573b287ea256e54bd52ac2092cb43424dc4a58bf212c5bf22c4552b4f53ec8f
+    source_lines:
+    - 4
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 20.1 (2)
+    heading: Duty of expert
+    heading_source_line: 5
+    text: (2) It is the duty of every expert to whom this rule applies to,
+    text_sha256: 653155429b70971b50c7d28735700cbcd8eb810fdf4b5aa263b57b0d5d951c0c
+    source_lines:
+    - 6
+  - key: subrule-2.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-2
+    pinpoint: rule 20.1 (2) (a)
+    text: (a) provide opinion evidence that is fair, objective and non-partisan;
+    text_sha256: bb2a252b04cceec396d7f39752ce22306966e3850aa17ca5c53349d4b5b03dc4
+    source_lines:
+    - 7
+  - key: subrule-2.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-2
+    pinpoint: rule 20.1 (2) (b)
+    text: (b) provide opinion evidence that is related only to matters that are within the expert’s area
+      of expertise; and
+    text_sha256: b2d1bcc32ed351a04ef92bcea7f9052baf110b6e682f65ec22eaec3b332f6f6f
+    source_lines:
+    - 8
+  - key: subrule-2.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-2
+    pinpoint: rule 20.1 (2) (c)
+    text: (c) provide such additional assistance as the court may reasonably require to determine a matter
+      in issue. O. Reg. 250/19, s. 8.
+    text_sha256: f275a653792d83235b30fd021e8f45f13ea02b4418d65b2d81d747c2e4964c18
+    source_lines:
+    - 9
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 20.1 (3)
+    heading: Duty prevails
+    heading_source_line: 10
+    text: (3) In the case of a litigation expert, the duty in subrule (2) prevails over any obligation
+      owed by the expert to a party. O. Reg. 250/19, s. 8.
+    text_sha256: b163e629bd19997313c145db1e4e2d3613966f53532f9f6d2a25e3d95cd18013
+    source_lines:
+    - 11
+as_of_date: 2026-08-26
+verified_on: 2026-08-30
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/990114#BK50

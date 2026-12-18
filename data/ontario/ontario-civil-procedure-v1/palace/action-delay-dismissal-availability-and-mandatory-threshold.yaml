@@ -1,0 +1,67 @@
+issue_id: issue.action-delay-dismissal-availability-and-mandatory-threshold
+name: Action delay-dismissal availability and mandatory threshold
+scope: >-
+  A non-defaulting defendant's four motion grounds and the mandatory
+  Rule 48.14 threshold route, subject to disability and injustice safeguards,
+  under Rule 24.01.
+aliases:
+  - defendant motion dismiss action for delay
+  - unserved defendant default not noted pleadings closed trial
+  - struck off trial list restore leave
+  - five year two year dismissal unjust
+stages:
+  - assessing whether an action may or must be dismissed for delay
+postures:
+  - a non-defaulting defendant seeks dismissal for a plaintiff's omission
+  - a Rule 48.14 delay threshold applies
+entry_cues:
+  - defendant not in default
+  - four plaintiff delay omissions
+  - fifth anniversary or second anniversary after strike-off
+  - plaintiff says dismissal would be unjust
+governing_tests:
+  - Is the moving defendant free from default under the Rules or a court order?
+  - Which of the four plaintiff omissions is relied on?
+  - Does either incorporated Rule 48.14 delay circumstance apply?
+  - Does the disability safeguard in subrule 24.02 (2) constrain dismissal?
+  - Has the plaintiff demonstrated that dismissal would be unjust?
+factual_forks:
+  - A qualifying defendant may move on any one of four stated omissions.
+  - The incorporated long-delay circumstances ordinarily require dismissal.
+  - Disability confirmation and demonstrated injustice can prevent dismissal.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.pleadings-and-default
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.delay-dismissal-disability-notice-and-confirmation
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.delay-dismissal-order-service-on-crossclaiming-defendants
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.counterclaim-election-after-action-delay-dismissal
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.delay-dismissal-subsequent-action-and-unpaid-costs-stay
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-24.01
+completeness_items:
+  - Defendant status and every service, default, trial, and restoration omission.
+  - >-
+    Both incorporated long-delay circumstances, mandatory disposition,
+    disability safeguard, plaintiff burden, and injustice exception.
+limits:
+  - >-
+    This room does not determine default, prescribed time, pleading closure,
+    delay, restoration, Rule 48.14 status, disability, or injustice.
+  - >-
+    It does not calculate a period, serve or file material, set an action down,
+    restore a listing, bring or decide a motion, dismiss an action, or order relief.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK200

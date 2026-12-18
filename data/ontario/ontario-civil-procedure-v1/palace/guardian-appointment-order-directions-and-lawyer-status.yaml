@@ -1,0 +1,66 @@
+issue_id: issue.guardian-appointment-order-directions-and-lawyer-status
+name: Guardian appointment order, directions, and lawyer status
+scope: >-
+  Motion step freeze, directions, appointment hierarchy, order service, and the
+  affected party's lawyer-of-record status under Rule 7.03.1 (11) to (16).
+aliases:
+  - guardian appointment motion freezes further steps leave
+  - guardian appointment title directions extend pleadings time
+  - appoint consenting person Children's Lawyer Public Guardian
+  - lawyer remains record until guardian appointed removal without motion
+stages:
+  - awaiting and implementing a guardian-appointment decision
+postures:
+  - an appointment motion has been made
+  - the court finds the party under disability
+  - a consenting private person may be appropriate
+  - no proper private person is willing and able
+  - the affected party already has a lawyer of record
+entry_cues:
+  - no further step without leave before hearing
+  - amended title and extended document time
+  - minor or externally defined mental incapacity
+  - appointment on notice to public office
+  - order served on every party and guardian
+governing_tests:
+  - Has an appointment motion triggered the step freeze, or has leave been granted?
+  - What title or pleading-time directions are appropriate?
+  - Is a consenting private person appropriate to appoint?
+  - If none is proper, willing, and able, which public office does the Rules hierarchy select?
+  - Was the order served on every party and any separately appointed guardian?
+  - Must the existing lawyer remain on record, or should the court remove that lawyer?
+factual_forks:
+  - The step freeze begins when the motion is made and is subject to court leave.
+  - A suitable consenting person precedes the public-office fallback.
+  - >-
+    A minor and a person within the external incapacity definitions lead to
+    different or overlapping public-office choices.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.court-appointed-guardian-trigger-and-identification-request
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.ending-or-substituting-litigation-guardian
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-7.03.1
+completeness_items:
+  - Step freeze and leave exception under subrule 7.03.1 (11).
+  - Every available direction under subrule 7.03.1 (12).
+  - Private and public appointment hierarchy and notice under subrule 7.03.1 (13).
+  - Order service under subrule 7.03.1 (14).
+  - >-
+    Lawyer continuation, withdrawal-rule displacement, and removal under
+    subrules 7.03.1 (15) and (16).
+limits:
+  - >-
+    This room does not determine disability, suitability, willingness, authority,
+    external incapacity, appropriate directions, leave, notice, or lawyer removal.
+  - >-
+    It does not freeze steps, appoint, direct, extend, serve, retain, or remove a lawyer.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK72

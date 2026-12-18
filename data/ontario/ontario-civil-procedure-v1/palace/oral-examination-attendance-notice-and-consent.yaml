@@ -1,0 +1,74 @@
+issue_id: issue.oral-examination-attendance-notice-and-consent
+name: Oral-examination attendance, notice, and consent
+scope: >-
+  The Rules 34.04 to 34.06 routes for requiring attendance based on the
+  examinee's role, the Ontario two-day notice requirements, and consent to the
+  time, place, notice period, notice form, or dispensing with notice.
+aliases:
+  - Rule 34.04 notice of examination and witness summons
+  - Rule 34.05 two days notice of oral examination
+  - Rule 34.06 examination on consent
+  - attendance money and personal service for examinee
+stages:
+  - arranging attendance for an oral examination
+postures:
+  - a party representative deponent or other witness must attend
+  - notice must be given to the examinee and other parties
+  - the examinee and all parties propose agreed arrangements
+entry_cues:
+  - notice served on lawyer self-represented party or examinee
+  - personal service without an alternative method
+  - prescribed witness summons and attendance money
+  - examinee outside Ontario or in custody
+  - at least two days notice to examinee and every other party
+  - consent to vary or dispense with notice
+governing_tests:
+  - Which Rule 34.04 examinee role determines the attendance route?
+  - Who must receive the notice and by what stated service route?
+  - Is a witness summons accompanied by attendance money?
+  - Does the outside-Ontario or custody cross-reference apply?
+  - Were the two-day notice requirements met or displaced?
+  - Did the examinee and all parties provide the consent Rule 34.06 requires?
+factual_forks:
+  - Party, representative, deponent, other witness, outside, and custody routes differ.
+  - The court-order exception in Rule 34.05 applies to notice for the examinee.
+  - Consent may adjust notice or dispense with it entirely.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.oral-examination-rule-scope
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.oral-examination-oath-and-interpreter
+  - relation: affects
+    target_kind: issue
+    target_id: issue.method-of-attendance-and-objections
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-34.04
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-34.05
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-34.06
+completeness_items:
+  - The party, representative, deponent, and other-witness routes in subrules 34.04 (1) to (4).
+  - >-
+    Attendance money, blank summons, outside-Ontario, and custody rules in
+    subrules 34.04 (5) to (8).
+  - The two notice requirements in Rule 34.05.
+  - The agreed-arrangement and notice options in Rule 34.06.
+limits:
+  - >-
+    This room does not decide an examinee's role, residence, custody status,
+    sufficiency of service, consent, or whether attendance was compelled.
+  - >-
+    It does not calculate notice or attendance money, prepare or retrieve a
+    notice or summons, apply external legislation, schedule attendance, or
+    cover official forms.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK337

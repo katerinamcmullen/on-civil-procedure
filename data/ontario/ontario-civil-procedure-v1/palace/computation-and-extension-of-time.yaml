@@ -1,0 +1,67 @@
+issue_id: issue.computation-and-extension-of-time
+name: Computation and extension of time
+scope: >-
+  Day counting, holiday and after-hours effects, local time, and court or
+  consent-based extension and abridgment under Rules 3.01 and 3.02.
+aliases:
+  - procedural deadline or court date
+  - counting days
+  - extension or abridgment of time
+  - missed deadline
+stages:
+  - throughout the proceeding
+  - post-decision
+postures:
+  - the applicable period or starting event is uncertain
+  - service timing may affect a later step
+  - a date has passed or may need to change
+  - an appeal or review timing concern has arisen
+entry_cues:
+  - which event or document may start the period
+  - whether the timing or method of service matters to the next date
+  - how days and non-business days may be treated
+  - whether an order, agreement, or earlier extension changed the period
+  - whether more or less time may be requested
+  - whether an appeal or review step may be late
+rule_groups:
+  - "3"
+edges:
+  - relation: affects
+    target_kind: issue
+    target_id: issue.service
+  - relation: affects
+    target_kind: issue
+    target_id: issue.appeals-and-review
+  - relation: affects
+    target_kind: issue
+    target_id: issue.statement-of-defence-after-service
+  - relation: affects
+    target_kind: issue
+    target_id: issue.motions-and-reports-on-a-reference
+  - relation: affects
+    target_kind: issue
+    target_id: issue.confirming-and-continuing-a-reference
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-3.01
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-3.02
+completeness_items:
+  - Every computation rule and local-time rule in Rule 3.01.
+  - Court, expiry, appellate, and filed-consent routes in Rule 3.02.
+limits:
+  - >-
+    This room does not identify the applicable period, select its starting
+    event, calculate a date, determine when service is effective, or decide
+    whether a discretionary extension, abridgment, consent, or waiver is
+    available on particular facts.
+  - >-
+    It does not determine the consequence of a missed date, resolve a
+    limitation period or appeal route, supply a holiday calendar, or assess
+    urgency or discretionary relief.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK29

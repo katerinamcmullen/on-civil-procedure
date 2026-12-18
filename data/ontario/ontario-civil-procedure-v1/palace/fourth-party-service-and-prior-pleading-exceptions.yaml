@@ -1,0 +1,55 @@
+issue_id: issue.fourth-party-service-and-prior-pleading-exceptions
+name: Fourth party service and prior-pleading exceptions
+scope: >-
+  Personal-service and prior-pleading exceptions when a fourth party already
+  participates in the main action or a listed related claim under Rule 29.11.
+aliases:
+  - Rule 29 fourth party already main-action party service
+  - nonresponding main defendant fourth party personal service
+  - fourth party prior pleadings need not be served
+stages:
+  - serving a fourth party claim on an existing proceeding participant
+postures:
+  - the fourth party already belongs to the main action
+  - the fourth party is a nonresponding main-action defendant
+  - the fourth party already belongs to a main or listed related claim
+entry_cues:
+  - existing main party no personal service
+  - no intent notice or main defence
+  - protected service despite default
+  - existing related-claim party no duplicate prior pleadings
+governing_tests:
+  - Is the fourth party already a party to the main action?
+  - If a main-action defendant, did that party deliver an intent notice or defence?
+  - If not, was personal service or an authorized alternative used despite default?
+  - Does the fourth party already participate in any listed main or related claim?
+factual_forks:
+  - An existing main-action party ordinarily needs no personal service.
+  - >-
+    A nonresponding main-action defendant receives protected service whether or
+    not already noted in default.
+  - >-
+    An existing participant in a listed claim need not receive duplicate copies
+    of pleadings previously delivered in those claims.
+edges:
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-29.11
+completeness_items:
+  - >-
+    Fourth party, main-action party and defendant status, intent notice,
+    defence, personal service, authorized alternative, and default irrelevance.
+  - >-
+    Every listed existing-party route and no-duplicate-prior-pleadings consequence.
+limits:
+  - >-
+    This room does not determine party or response status, establish service or
+    pleading delivery, or validate a service method.
+  - >-
+    It does not serve a claim or pleading, select a service method, note default,
+    add a party, make an order, or update a proceeding.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK279

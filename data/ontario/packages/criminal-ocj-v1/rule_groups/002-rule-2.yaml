@@ -1,0 +1,503 @@
+rule_group_id: rule-group.ocj-criminal-rules-2
+authority_id: authority.ocj-criminal-rules
+number: '2'
+title: APPLICATIONS
+order: 2
+status: in_force
+official_locator: https://www.ontariocourts.ca/ocj/criminal-court/criminal-rules/
+provisions:
+- number: '2.1'
+  title: Application
+  order: 5
+  status: in_force
+  text: |-
+    2.1 (1) An application shall be commenced by serving an application in Form 1 on the opposing parties and any other affected parties and filing it with proof of service.
+    Contents of document
+    (2) The application in Form 1 shall include
+    (a) a concise statement of the subject of the application;
+    (b) a statement of the grounds to be argued; and
+    (c) a detailed statement of the factual basis for the application, specific to the individual proceeding.
+    Transcripts
+    (3) If determination of the application is likely to require a transcript, the applicant shall serve and file it with the application in Form 1.
+  text_sha256: 53f74d213b4d27c8e89e4ab86a5814a6f02ea9c21c6f2ab805035222e407721c
+  official_locator: https://www.ontariocourts.ca/ocj/criminal-court/criminal-rules/
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 2.1 (1)
+    text: 2.1 (1) An application shall be commenced by serving an application in Form 1 on the opposing
+      parties and any other affected parties and filing it with proof of service.
+    text_sha256: 4d0d7d30339bc0be4180992b6e08090e42c68fcf9c407d29966fd8912c68adfd
+    source_lines:
+    - 1
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 2.1 (2)
+    heading: Contents of document
+    heading_source_line: 2
+    text: (2) The application in Form 1 shall include
+    text_sha256: eb145a5ef4471a3d9ce3027a66f1de014a97a665c8b51c93232cf3105f5fcde2
+    source_lines:
+    - 3
+  - key: subrule-2.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-2
+    pinpoint: rule 2.1 (2) (a)
+    text: (a) a concise statement of the subject of the application;
+    text_sha256: 304377ba09f640175497a1a6e27a38efb27d8dab95a878e5a2517953e62a97c1
+    source_lines:
+    - 4
+  - key: subrule-2.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-2
+    pinpoint: rule 2.1 (2) (b)
+    text: (b) a statement of the grounds to be argued; and
+    text_sha256: 214d9829ead09ad33e3464b62ae7b4aa778763ce92c49bcc01d83d9d179e8e9d
+    source_lines:
+    - 5
+  - key: subrule-2.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-2
+    pinpoint: rule 2.1 (2) (c)
+    text: (c) a detailed statement of the factual basis for the application, specific to the individual
+      proceeding.
+    text_sha256: 9e15bf005b7e05d9e5c521916bf8a0ca3ee217930b774862ee435fe1b865175e
+    source_lines:
+    - 6
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 2.1 (3)
+    heading: Transcripts
+    heading_source_line: 7
+    text: (3) If determination of the application is likely to require a transcript, the applicant shall
+      serve and file it with the application in Form 1.
+    text_sha256: 726783a79366755a97c4a48f90d435f090df736d388110b529b570213d91fdad
+    source_lines:
+    - 8
+- number: '2.2'
+  title: Response
+  order: 6
+  status: in_force
+  text: |-
+    2.2 (1) A party responding to an application shall serve a response in Form 2 on the applicant and any other affected parties and file it with proof of service.
+    Contents of document
+    (2) The response in Form 2 shall include
+    (a) a concise statement of the party’s reasons for responding to the application;
+    (b) a response to the applicant’s grounds; and
+    (c) a detailed statement of the factual basis for the party’s position, specific to the individual proceeding.
+  text_sha256: cf94efa07ec45274865554bb762b015be07e1d741cb94aee9186bf9fbb794808
+  official_locator: https://www.ontariocourts.ca/ocj/criminal-court/criminal-rules/
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 2.2 (1)
+    text: 2.2 (1) A party responding to an application shall serve a response in Form 2 on the applicant
+      and any other affected parties and file it with proof of service.
+    text_sha256: 1cbdc7f104cacdd5c257347af268bf07e2010069a56161452b4226eb8d676549
+    source_lines:
+    - 1
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 2.2 (2)
+    heading: Contents of document
+    heading_source_line: 2
+    text: (2) The response in Form 2 shall include
+    text_sha256: bd59d23e658dc380a2548c1316f683c1c4c21c86b1651064822df83b9d5aeb3c
+    source_lines:
+    - 3
+  - key: subrule-2.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-2
+    pinpoint: rule 2.2 (2) (a)
+    text: (a) a concise statement of the party’s reasons for responding to the application;
+    text_sha256: 29df4a3f80c15f5b4aed8877d97254ceaeb22324cd43e876ee8f9520f2c55100
+    source_lines:
+    - 4
+  - key: subrule-2.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-2
+    pinpoint: rule 2.2 (2) (b)
+    text: (b) a response to the applicant’s grounds; and
+    text_sha256: 4baf7646440ef5f64e1fa29e89fa07c23c6fa9dbc47fa614c2529cf28351ac46
+    source_lines:
+    - 5
+  - key: subrule-2.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-2
+    pinpoint: rule 2.2 (2) (c)
+    text: (c) a detailed statement of the factual basis for the party’s position, specific to the individual
+      proceeding.
+    text_sha256: ec9c087915cc226fa302cb93a3aca422ce05bb4661ab5c51578825e5a8e9ca9f
+    source_lines:
+    - 6
+- number: '2.3'
+  title: Additional material
+  order: 7
+  status: in_force
+  text: |-
+    2.3 (1) If the application in Form 1 complies with subrules 2.1(2) and (3), no additional material need be served and filed unless required by an order of the Court.
+    (2) Applicants and responding parties may serve and file any additional factual and legal material that they consider appropriate and helpful to assist the Court, including
+    (a) a brief statement of the legal argument to be made;
+    (b) one or more affidavits;
+    (c) case law to be relied upon, other than well-known precedents; and
+    (d) an agreed statement of facts.
+  text_sha256: 5f8d28bb0e6d0959f30e2e17cb9427e181094a4613f8e6e96808b6b016375e6b
+  official_locator: https://www.ontariocourts.ca/ocj/criminal-court/criminal-rules/
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 2.3 (1)
+    text: 2.3 (1) If the application in Form 1 complies with subrules 2.1(2) and (3), no additional material
+      need be served and filed unless required by an order of the Court.
+    text_sha256: 8a2a22e0caccd34d3cf75ac4050361109404571a4b5f2b836835437cb9221aec
+    source_lines:
+    - 1
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 2.3 (2)
+    text: (2) Applicants and responding parties may serve and file any additional factual and legal material
+      that they consider appropriate and helpful to assist the Court, including
+    text_sha256: c4a76b258cef309fef9ed604ee7573814db6a6b93777ce7d8a9930e56b73706b
+    source_lines:
+    - 2
+  - key: subrule-2.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-2
+    pinpoint: rule 2.3 (2) (a)
+    text: (a) a brief statement of the legal argument to be made;
+    text_sha256: aca67923feadb971f5fc58048f1dea2da4a471eb9d714c578ef9c51a85242dd5
+    source_lines:
+    - 3
+  - key: subrule-2.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-2
+    pinpoint: rule 2.3 (2) (b)
+    text: (b) one or more affidavits;
+    text_sha256: 7df7b96f0bd4e3adef74f75c21f3737349029c3672f83d182aac90b38bc0f1b1
+    source_lines:
+    - 4
+  - key: subrule-2.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-2
+    pinpoint: rule 2.3 (2) (c)
+    text: (c) case law to be relied upon, other than well-known precedents; and
+    text_sha256: 2a73d22cd8dfae46527c9d82e07057ebd42a4a6fc8147ca1e90122bc6f13d6ae
+    source_lines:
+    - 5
+  - key: subrule-2.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-2
+    pinpoint: rule 2.3 (2) (d)
+    text: (d) an agreed statement of facts.
+    text_sha256: af852cc6eba57f48f32ffb9c3af8fa817f166328dfc3cbd59f11faf150edc81b
+    source_lines:
+    - 6
+- number: '2.4'
+  title: Time for pre-trial applications
+  order: 8
+  status: in_force
+  text: |-
+    2.4 (1) A pre-trial application shall be heard at least 60 days before trial, unless the Court orders otherwise.
+    (2) For the purposes of subrule (1), pre-trial applications include
+    (a) procedural applications, such as applications for adjournments or withdrawal of counsel of record;
+    (b) preparatory applications for matters that are necessary before proceeding to trial, such as disclosure, release of exhibits for testing or commission evidence;
+    (c) applications for severance and for particulars;
+    (d) applications for the appointment or removal of counsel; and
+    (e) applications for a stay of proceedings for unreasonable delay under paragraph 11(b) of the Charter.
+    (3) An application for a stay of proceedings for unreasonable delay under paragraph 11(b) of the Charter shall be brought before the assigned trial judge or a case management judge, as authorized under Part XVIII.1 of the Criminal Code.
+  text_sha256: 828142e1c90e991cbd7dc15cd399a7d250ef8555a022ac57a0833af41e95ba77
+  official_locator: https://www.ontariocourts.ca/ocj/criminal-court/criminal-rules/
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 2.4 (1)
+    text: 2.4 (1) A pre-trial application shall be heard at least 60 days before trial, unless the Court
+      orders otherwise.
+    text_sha256: c3a382061f0b188c0706637ae826d6e298c5c1934f84795ea388182de17c1fe8
+    source_lines:
+    - 1
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 2.4 (2)
+    text: (2) For the purposes of subrule (1), pre-trial applications include
+    text_sha256: 6152e1ae6a42e28194c3004e8988b5652fd5ecda74533379fbc2590d3bc8242d
+    source_lines:
+    - 2
+  - key: subrule-2.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-2
+    pinpoint: rule 2.4 (2) (a)
+    text: (a) procedural applications, such as applications for adjournments or withdrawal of counsel
+      of record;
+    text_sha256: 7252271dd33ff8102fd5786c62ce8003b17e85a2f34daae7dd3333d0fe0e8114
+    source_lines:
+    - 3
+  - key: subrule-2.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-2
+    pinpoint: rule 2.4 (2) (b)
+    text: (b) preparatory applications for matters that are necessary before proceeding to trial, such
+      as disclosure, release of exhibits for testing or commission evidence;
+    text_sha256: 2aa52f433fbf28df66aca36f9cbc17f39385a628f21ed8ac0e00bc50d540a2d7
+    source_lines:
+    - 4
+  - key: subrule-2.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-2
+    pinpoint: rule 2.4 (2) (c)
+    text: (c) applications for severance and for particulars;
+    text_sha256: 3cef39a631bff23ead9ffd5cf7577da7b7a0d5d75fc054e1a0a6034b6ee70491
+    source_lines:
+    - 5
+  - key: subrule-2.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-2
+    pinpoint: rule 2.4 (2) (d)
+    text: (d) applications for the appointment or removal of counsel; and
+    text_sha256: 2095e1c5576185782e93759a0b216d587f053149116328b78e64df0deaa6053b
+    source_lines:
+    - 6
+  - key: subrule-2.clause-e
+    kind: clause
+    label: (e)
+    parent_key: subrule-2
+    pinpoint: rule 2.4 (2) (e)
+    text: (e) applications for a stay of proceedings for unreasonable delay under paragraph 11(b) of the
+      Charter.
+    text_sha256: 2153617b74db24033945c1ed250ec73a60cc92765573620591951c16e2080db0
+    source_lines:
+    - 7
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 2.4 (3)
+    text: (3) An application for a stay of proceedings for unreasonable delay under paragraph 11(b) of
+      the Charter shall be brought before the assigned trial judge or a case management judge, as authorized
+      under Part XVIII.1 of the Criminal Code.
+    text_sha256: d4425d0fd0c0bbab69ce4842d1195e47ae23c2acc50029c3e91ae809651618a0
+    source_lines:
+    - 8
+- number: '2.5'
+  title: Time for trial applications
+  order: 9
+  status: in_force
+  text: |-
+    2.5 (1) A trial application shall be heard at the start of the trial or during the trial, unless the Court orders otherwise.
+    (2) For the purposes of subrule (1), trial applications include
+    (a) applications under the Charter, such as applications that
+    (i) challenge the constitutionality of legislation,
+    (ii) seek a stay of proceedings, except for unreasonable delay under paragraph 11(b) of the Charter, or
+    (iii) seek the exclusion of evidence;
+    (b) complex evidentiary applications, such as applications for the admission of
+    (i) similar act evidence,
+    (ii) evidence of a complainant’s prior sexual activity, or
+    (iii) hearsay evidence; and
+    (c) applications for access to records held by persons who are not parties to the proceeding.
+  text_sha256: 9ddb333640cfadee80c70b37c68fbf496f020e563e7ffc22302ab08d98cc5598
+  official_locator: https://www.ontariocourts.ca/ocj/criminal-court/criminal-rules/
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 2.5 (1)
+    text: 2.5 (1) A trial application shall be heard at the start of the trial or during the trial, unless
+      the Court orders otherwise.
+    text_sha256: bc7d54cfb7e272cca7e88633b0359a9e1bdbb6f51bf66987d513ea3c97d5d416
+    source_lines:
+    - 1
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 2.5 (2)
+    text: (2) For the purposes of subrule (1), trial applications include
+    text_sha256: 0ec055beefab83b95bcb39974a8c8938164c410a503e5d687131ff48c50291b2
+    source_lines:
+    - 2
+  - key: subrule-2.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-2
+    pinpoint: rule 2.5 (2) (a)
+    text: (a) applications under the Charter, such as applications that
+    text_sha256: d02095eda18b0e9204239fa2d999a28c1085ea57b8daceea51b0ecd1becbcc94
+    source_lines:
+    - 3
+  - key: subrule-2.clause-a.subclause-i
+    kind: subclause
+    label: (i)
+    parent_key: subrule-2.clause-a
+    pinpoint: rule 2.5 (2) (a) (i)
+    text: (i) challenge the constitutionality of legislation,
+    text_sha256: ea56256a77efd20c2315158b10fb3f4c2aec80b0ca9090ada8f6493e21499bfa
+    source_lines:
+    - 4
+  - key: subrule-2.clause-a.subclause-ii
+    kind: subclause
+    label: (ii)
+    parent_key: subrule-2.clause-a
+    pinpoint: rule 2.5 (2) (a) (ii)
+    text: (ii) seek a stay of proceedings, except for unreasonable delay under paragraph 11(b) of the
+      Charter, or
+    text_sha256: 40531a17004d37d12d7c3d85069582ddca19c50098a89193865da8f848b1c511
+    source_lines:
+    - 5
+  - key: subrule-2.clause-a.subclause-iii
+    kind: subclause
+    label: (iii)
+    parent_key: subrule-2.clause-a
+    pinpoint: rule 2.5 (2) (a) (iii)
+    text: (iii) seek the exclusion of evidence;
+    text_sha256: ed2ced12d9102834280149e1b359c7a6c0269f75db2f33eaf660349101257216
+    source_lines:
+    - 6
+  - key: subrule-2.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-2
+    pinpoint: rule 2.5 (2) (b)
+    text: (b) complex evidentiary applications, such as applications for the admission of
+    text_sha256: c6a47573e8e33bfb4564631c0e376d9c8bc45a1db4e6b8d9c889d38ee956f35b
+    source_lines:
+    - 7
+  - key: subrule-2.clause-b.subclause-i
+    kind: subclause
+    label: (i)
+    parent_key: subrule-2.clause-b
+    pinpoint: rule 2.5 (2) (b) (i)
+    text: (i) similar act evidence,
+    text_sha256: baa94e0dbc3e5cc8be5fd87c14309af77bdc75cbdd4dc91d0bfc9594887c2189
+    source_lines:
+    - 8
+  - key: subrule-2.clause-b.subclause-ii
+    kind: subclause
+    label: (ii)
+    parent_key: subrule-2.clause-b
+    pinpoint: rule 2.5 (2) (b) (ii)
+    text: (ii) evidence of a complainant’s prior sexual activity, or
+    text_sha256: c48106a2cc4e6eb668e58259673639fff0c49667013827eed32417bf4ab87d0e
+    source_lines:
+    - 9
+  - key: subrule-2.clause-b.subclause-iii
+    kind: subclause
+    label: (iii)
+    parent_key: subrule-2.clause-b
+    pinpoint: rule 2.5 (2) (b) (iii)
+    text: (iii) hearsay evidence; and
+    text_sha256: 45715dacff57a5bd72d309d2751c84e213c6060459e8290bb1f606f820881e79
+    source_lines:
+    - 10
+  - key: subrule-2.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-2
+    pinpoint: rule 2.5 (2) (c)
+    text: (c) applications for access to records held by persons who are not parties to the proceeding.
+    text_sha256: ccaa1771b1a8ba626c02c61912a81738c79927096888ac63982d74195f36eb25
+    source_lines:
+    - 11
+- number: '2.6'
+  title: Time for other applications
+  order: 10
+  status: in_force
+  text: 2.6 An application to which neither rule 2.4 nor rule 2.5 applies, such as an application made
+    by a witness or by the media, shall be heard at least 30 days before the trial, unless the Court orders
+    otherwise.
+  text_sha256: 1a08fbda77a160bec21d2332b08b9e02eca06faf6406fabfa47fc8c0190ffff9
+  official_locator: https://www.ontariocourts.ca/ocj/criminal-court/criminal-rules/
+- number: '2.7'
+  title: Applications on consent
+  order: 11
+  status: in_force
+  text: |-
+    2.7 (1) Subject to subrule (2), an application in which all the parties are represented by counsel or by licensed paralegals may be dealt with on consent, without a hearing, if a party files a consent in Form 3.
+    (2) If the Court is of the opinion that the application requires a hearing, a hearing date shall be ordered.
+    (3) An application in which a party is not represented by counsel or by a licensed paralegal may be dealt with on consent if
+    (a) a party files a consent in Form 3;
+    (b) the self-represented party appears before the Court; and
+    (c) the Court is satisfied that the party understands the nature of the consent and the consequences of giving it.
+  text_sha256: bc3e391ca57d44a63d7e5ac129907e45e0039e9e75c0ca3ac17032986110a754
+  official_locator: https://www.ontariocourts.ca/ocj/criminal-court/criminal-rules/
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 2.7 (1)
+    text: 2.7 (1) Subject to subrule (2), an application in which all the parties are represented by counsel
+      or by licensed paralegals may be dealt with on consent, without a hearing, if a party files a consent
+      in Form 3.
+    text_sha256: 8a6d90568c6c03b9bff3733b8e68032fa21ff024e867e40d8c855ed609f8bff3
+    source_lines:
+    - 1
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 2.7 (2)
+    text: (2) If the Court is of the opinion that the application requires a hearing, a hearing date shall
+      be ordered.
+    text_sha256: 690e64b91c35c906e28a9ec7f850c47519dc72feda0b8eac0eea9efb707a0a74
+    source_lines:
+    - 2
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 2.7 (3)
+    text: (3) An application in which a party is not represented by counsel or by a licensed paralegal
+      may be dealt with on consent if
+    text_sha256: d1a3097919f0196e2eae9a8df9c8f68b262675e1ce84f1407e8e3597e53990c0
+    source_lines:
+    - 3
+  - key: subrule-3.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-3
+    pinpoint: rule 2.7 (3) (a)
+    text: (a) a party files a consent in Form 3;
+    text_sha256: ae491a6e5f54d5797d4e7a7eb627001d310ff969c0a1dcdabfd797d878ae6721
+    source_lines:
+    - 4
+  - key: subrule-3.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-3
+    pinpoint: rule 2.7 (3) (b)
+    text: (b) the self-represented party appears before the Court; and
+    text_sha256: b0c231cd9180c481d1e7fc0f613d932d93412bfc40210543a392047406e93b19
+    source_lines:
+    - 5
+  - key: subrule-3.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-3
+    pinpoint: rule 2.7 (3) (c)
+    text: (c) the Court is satisfied that the party understands the nature of the consent and the consequences
+      of giving it.
+    text_sha256: 2a70d2f83da2e4bc1273bdbebfa461292439d820ecefafb004c4ed42446601e6
+    source_lines:
+    - 6
+as_of_date: &id001 2026-09-01
+verified_on: *id001
+verification_status: verified
+official_source: https://www.ontariocourts.ca/ocj/criminal-court/criminal-rules/

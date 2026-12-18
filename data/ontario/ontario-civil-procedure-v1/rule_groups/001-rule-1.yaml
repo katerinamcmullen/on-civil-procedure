@@ -1,0 +1,1534 @@
+rule_group_id: rule-group.rules-1
+authority_id: authority.rules-of-civil-procedure
+number: '1'
+title: CITATION, APPLICATION AND INTERPRETATION
+order: 1
+status: in_force
+official_locator: https://www.ontario.ca/laws/regulation/900194#BK1
+provisions:
+- number: '1.01'
+  title: Citation
+  order: 1
+  status: in_force
+  text: |-
+    Title
+    1.01 (1) These rules may be cited as the Rules of Civil Procedure. O. Reg. 575/07, s. 6 (1).
+    Subdivision
+    (2) In these rules,
+    (a) all the provisions identified by the same number to the left of the decimal point comprise a Rule (for example, Rule 1, which consists of rules 1.01 to 1.09);
+    (b) a provision identified by a number with a decimal point is a rule (for example, rule 1.01); and
+    (c) a rule may be subdivided into,
+    (i) subrules (for example, subrule 1.01 (2)),
+    (ii) clauses (for example, clause 1.01 (2) (c) or 2.02 (a)),
+    (iii) subclauses (for example, subclause 1.01 (2) (c) (iii) or 7.01 (c) (i)),
+    (iv) paragraphs (for example, paragraph 1 of subrule 52.07 (1)), and
+    (v) definitions (for example, the definition of “action” in rule 1.03). R.R.O. 1990, Reg. 194, r. 1.01 (2); O. Reg. 284/01, s. 1; O. Reg. 575/07, s. 6 (2).
+    Alternative Method of Referring to Rules
+    (3) In a proceeding in a court, it is sufficient to refer to a rule or subdivision of a rule as “rule” followed by the number of the rule, subrule, clause, subclause or paragraph (for example, rule 1.01, rule 1.01 (2), rule 1.01 (2) (c), rule 1.01 (2) (c) (iii) or rule 52.07 (1) 1). R.R.O. 1990, Reg. 194, r. 1.01 (3).
+  text_sha256: d338904e8a75a5080b7b29601c9dc2421332073c06d0928c252dff33642b0b22
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK2
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 1.01 (1)
+    heading: Title
+    heading_source_line: 1
+    text: 1.01 (1) These rules may be cited as the Rules of Civil Procedure. O. Reg. 575/07, s. 6 (1).
+    text_sha256: a2507ff066bb4a86c908f755f0928f99faa7cf5bbf9fee421d46b9ec1a801f48
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 1.01 (2)
+    heading: Subdivision
+    heading_source_line: 3
+    text: (2) In these rules,
+    text_sha256: 053bde6b0dec6b96c7a33f26083b905b4fa2d88ca1d3a0ba6fbec85ea6492914
+    source_lines:
+    - 4
+  - key: subrule-2.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-2
+    pinpoint: rule 1.01 (2) (a)
+    text: (a) all the provisions identified by the same number to the left of the decimal point comprise
+      a Rule (for example, Rule 1, which consists of rules 1.01 to 1.09);
+    text_sha256: 73cbcd140725ce11bd9e119b43f591ed57314287623425895b2d7be57f1bb9fd
+    source_lines:
+    - 5
+  - key: subrule-2.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-2
+    pinpoint: rule 1.01 (2) (b)
+    text: (b) a provision identified by a number with a decimal point is a rule (for example, rule 1.01);
+      and
+    text_sha256: 3fdba026b931b425afc872a68e68380060984661edee15110b23f7d143d61800
+    source_lines:
+    - 6
+  - key: subrule-2.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-2
+    pinpoint: rule 1.01 (2) (c)
+    text: (c) a rule may be subdivided into,
+    text_sha256: 69c1105cc4c35944c4390e79935c1d4f30267acc60b509662404c7aec96b3989
+    source_lines:
+    - 7
+  - key: subrule-2.clause-c.subclause-i
+    kind: subclause
+    label: (i)
+    parent_key: subrule-2.clause-c
+    pinpoint: rule 1.01 (2) (c) (i)
+    text: (i) subrules (for example, subrule 1.01 (2)),
+    text_sha256: 718f856a968f9d997c4b35c69b46899d24c2832f64f996fa811a3b0533b6cff1
+    source_lines:
+    - 8
+  - key: subrule-2.clause-c.subclause-ii
+    kind: subclause
+    label: (ii)
+    parent_key: subrule-2.clause-c
+    pinpoint: rule 1.01 (2) (c) (ii)
+    text: (ii) clauses (for example, clause 1.01 (2) (c) or 2.02 (a)),
+    text_sha256: 922425f36d82810a80ffc8d294471098a49c9e51cea3b2bb9a05383e80c19492
+    source_lines:
+    - 9
+  - key: subrule-2.clause-c.subclause-iii
+    kind: subclause
+    label: (iii)
+    parent_key: subrule-2.clause-c
+    pinpoint: rule 1.01 (2) (c) (iii)
+    text: (iii) subclauses (for example, subclause 1.01 (2) (c) (iii) or 7.01 (c) (i)),
+    text_sha256: d722eab68e2cb37dd32996023278bff19ca0fe25f01228452af57f6f010da25b
+    source_lines:
+    - 10
+  - key: subrule-2.clause-c.subclause-iv
+    kind: subclause
+    label: (iv)
+    parent_key: subrule-2.clause-c
+    pinpoint: rule 1.01 (2) (c) (iv)
+    text: (iv) paragraphs (for example, paragraph 1 of subrule 52.07 (1)), and
+    text_sha256: 092e14fd5875a45085969771193f64ab00b1cca93e8277b71f3a2c1265fefcac
+    source_lines:
+    - 11
+  - key: subrule-2.clause-c.subclause-v
+    kind: subclause
+    label: (v)
+    parent_key: subrule-2.clause-c
+    pinpoint: rule 1.01 (2) (c) (v)
+    text: (v) definitions (for example, the definition of “action” in rule 1.03). R.R.O. 1990, Reg. 194,
+      r. 1.01 (2); O. Reg. 284/01, s. 1; O. Reg. 575/07, s. 6 (2).
+    text_sha256: 83707fb276825491380844633fa687e41ee9df8e43a35d230c566d7d90462d23
+    source_lines:
+    - 12
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 1.01 (3)
+    heading: Alternative Method of Referring to Rules
+    heading_source_line: 13
+    text: (3) In a proceeding in a court, it is sufficient to refer to a rule or subdivision of a rule
+      as “rule” followed by the number of the rule, subrule, clause, subclause or paragraph (for example,
+      rule 1.01, rule 1.01 (2), rule 1.01 (2) (c), rule 1.01 (2) (c) (iii) or rule 52.07 (1) 1). R.R.O.
+      1990, Reg. 194, r. 1.01 (3).
+    text_sha256: f6e0012f23ac3b991d5c4530ddbe0a5411d72af3efcdee7290e39860949de953
+    source_lines:
+    - 14
+- number: '1.02'
+  title: Application of Rules
+  order: 2
+  status: in_force
+  text: |-
+    Court of Appeal and Superior Court of Justice
+    1.02 (1) These rules apply to all civil proceedings in the Court of Appeal and in the Superior Court of Justice, subject to the following exceptions:
+    1. They do not apply to proceedings in the Small Claims Court, which are governed by Ontario Regulation 258/98 (Rules of the Small Claims Court).
+    2. They do not apply to proceedings governed by Ontario Regulation 114/99 (Family Law Rules), except as provided in those rules.
+    3. They do not apply if a statute provides for a different procedure. R.R.O. 1990, Reg. 194, r. 1.02 (1); O. Reg. 484/94, s. 1; O. Reg. 288/99, s. 1 (1, 2); O. Reg. 292/99, s. 1 (1, 2); O. Reg. 131/04, s. 1 (1, 2); O. Reg. 394/09, s. 1.
+    Combined Proceeding in Family Court of Superior Court of Justice
+    (1.1) Where a proceeding combines a matter to which the Family Law Rules apply with a matter to which these rules would ordinarily apply, the parties may agree, or the court on motion may order, that the Family Law Rules apply to the combined proceeding or part of it. O. Reg. 131/04, s. 1 (3).
+    (2)-(4) Revoked: O. Reg. 504/00, s. 1.
+  text_sha256: 79358216e55b910f1815a7afc090b49364045aa0781bc6f02bb3cd206ec5c05b
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK3
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 1.02 (1)
+    heading: Court of Appeal and Superior Court of Justice
+    heading_source_line: 1
+    text: '1.02 (1) These rules apply to all civil proceedings in the Court of Appeal and in the Superior
+      Court of Justice, subject to the following exceptions:'
+    text_sha256: 746eda40ebb0966963d0299df09642190c91f8df23feeb95c9147239b490f857
+    source_lines:
+    - 2
+  - key: subrule-1.paragraph-1
+    kind: paragraph
+    label: '1.'
+    parent_key: subrule-1
+    pinpoint: rule 1.02 (1), paragraph 1
+    text: 1. They do not apply to proceedings in the Small Claims Court, which are governed by Ontario
+      Regulation 258/98 (Rules of the Small Claims Court).
+    text_sha256: 3d9fe4cadf173dcb1fb8519d8ebb09979cbe74c1349c660d8afb2fafec05ef86
+    source_lines:
+    - 3
+  - key: subrule-1.paragraph-2
+    kind: paragraph
+    label: '2.'
+    parent_key: subrule-1
+    pinpoint: rule 1.02 (1), paragraph 2
+    text: 2. They do not apply to proceedings governed by Ontario Regulation 114/99 (Family Law Rules),
+      except as provided in those rules.
+    text_sha256: 6a62a3a7f44b335961fe825d41db6da2d5c75f5367924074d4386814ccf104a1
+    source_lines:
+    - 4
+  - key: subrule-1.paragraph-3
+    kind: paragraph
+    label: '3.'
+    parent_key: subrule-1
+    pinpoint: rule 1.02 (1), paragraph 3
+    text: 3. They do not apply if a statute provides for a different procedure. R.R.O. 1990, Reg. 194,
+      r. 1.02 (1); O. Reg. 484/94, s. 1; O. Reg. 288/99, s. 1 (1, 2); O. Reg. 292/99, s. 1 (1, 2); O.
+      Reg. 131/04, s. 1 (1, 2); O. Reg. 394/09, s. 1.
+    text_sha256: 66b674f50e056ca7ce6cf03ba8ce8271075c025ea93ca07fefb67287e7c22993
+    source_lines:
+    - 5
+  - key: subrule-1-1
+    kind: subrule
+    label: (1.1)
+    pinpoint: rule 1.02 (1.1)
+    heading: Combined Proceeding in Family Court of Superior Court of Justice
+    heading_source_line: 6
+    text: (1.1) Where a proceeding combines a matter to which the Family Law Rules apply with a matter
+      to which these rules would ordinarily apply, the parties may agree, or the court on motion may order,
+      that the Family Law Rules apply to the combined proceeding or part of it. O. Reg. 131/04, s. 1 (3).
+    text_sha256: 630a38db95dd0a236cee509b506b22230ec3425f0451ea8aa065b0d44ad264d4
+    source_lines:
+    - 7
+  - key: subrule-2-to-4
+    kind: subrule
+    label: (2)-(4)
+    pinpoint: rule 1.02 (2)-(4)
+    text: '(2)-(4) Revoked: O. Reg. 504/00, s. 1.'
+    text_sha256: 082f79b746e981ffa54d715d5f8077d7734ced4d4a2a7a8426eac268f4dc7809
+    source_lines:
+    - 8
+- number: '1.03'
+  title: Definitions
+  order: 3
+  status: in_force
+  text: |-
+    1.03 (1) In these rules, unless the context requires otherwise,
+    “action” means a proceeding that is not an application and includes a proceeding commenced by,
+    (a) statement of claim,
+    (b) notice of action,
+    (c) counterclaim,
+    (d) crossclaim, or
+    (e) third or subsequent party claim; (“action”)
+    “appellant” means a person who brings an appeal; (“appelant”)
+    “appellate court” means the Court of Appeal or the Divisional Court, as the circumstances require; (“tribunal d’appel”)
+    “applicant” means a person who makes an application; (“requérant”)
+    “application” means a proceeding commenced by notice of application; (“requête”)
+    “certificate of appointment of estate trustee” means letters probate, letters of administration or letters of administration with the will annexed, and includes a small estate certificate or amended small estate certificate (74C, 74.1C or 74.1F); (“certificat de nomination à titre de fiduciaire de la succession”)
+    “county” includes a district, a regional or district municipality, and the City of Toronto; (“comté”)
+    “court” means the court in which a proceeding is pending and, in the case of a proceeding in the Superior Court of Justice, includes an associate judge; (“tribunal”)
+    “defendant” means a person against whom an action is commenced; (“défendeur”)
+    “deliver” means serve and file with proof of service, and “delivery” has a corresponding meaning; (“remettre”, “remise”)
+    “disability”, where used in respect of a person, means that the person is,
+    (a) a minor,
+    (b) mentally incapable within the meaning of section 6 or 45 of the Substitute Decisions Act, 1992 in respect of an issue in the proceeding, whether the person has a guardian or not, or
+    (c) an absentee within the meaning of the Absentees Act; (“incapable”, “incapacité”)
+    “discovery” means discovery of documents, examination for discovery, inspection of property and medical examination of a party as provided under Rules 30 to 33; (“enquête préalable”)
+    “document” includes data and information in electronic form; (“document”)
+    “electronic” includes created, recorded, transmitted or stored in digital form or in other intangible form by electronic, magnetic or optical means or by any other means that has capabilities for creation, recording, transmission or storage similar to those means, and “electronically” has a corresponding meaning; (“électronique”, “par voie électronique”)
+    “factum” includes a book of authorities, if one is required by rule 4.06.1; (“mémoire”)
+    “hearing” means the hearing of an application, motion, reference, appeal or assessment of costs, or a trial; (“audience”)
+    “holiday” means,
+    (a) any Saturday or Sunday,
+    (b) New Year’s Day,
+    (b.1) Family Day,
+    (c) Good Friday,
+    (d) Easter Monday,
+    (e) Victoria Day,
+    (f) Canada Day,
+    (g) Civic Holiday,
+    (h) Labour Day,
+    (i) Thanksgiving Day,
+    (j) Remembrance Day,
+    (k) Christmas Day,
+    (l) Boxing Day, and
+    (m) any special holiday proclaimed by the Governor General or the Lieutenant Governor,
+    and where New Year’s Day, Canada Day or Remembrance Day falls on a Saturday or Sunday, the following Monday is a holiday, and where Christmas Day falls on a Saturday or Sunday, the following Monday and Tuesday are holidays, and where Christmas Day falls on a Friday, the following Monday is a holiday; (“jour férié”)
+    “judge” means a judge of the court but does not include an associate judge; (“juge”)
+    “judgment” means a decision that finally disposes of an application or action on its merits and includes a judgment entered in consequence of the default of a party; (“jugement”)
+    “lawyer” means a person authorized under the Law Society Act to practise law in Ontario; (“avocat”)
+    “lawyer’s office” means the office of the lawyer of record as set out in the last document filed by him or her; (“bureau de l’avocat”)
+    “limited scope retainer” means the provision of legal services by a lawyer for part, but not all, of a client’s legal matter by agreement between the lawyer and the client; (“mandat à portée limitée”)
+    “motion” means a motion in a proceeding or an intended proceeding; (“motion”)
+    “moving party” means a person who makes a motion; (“auteur de la motion”)
+    “order” includes a judgment; (“ordonnance”)
+    “originating process” means a document that commences a proceeding under these rules, and includes,
+    (a) a statement of claim,
+    (b) a notice of action,
+    (c) a notice of application,
+    (d) an application for a certificate of appointment of estate trustee, a small estate certificate or an amended small estate certificate,
+    (e) a counterclaim against a person who is not already a party to the main action, and
+    (f) a third or subsequent party claim,
+    but does not include a counterclaim that is only against persons who are parties to the main action, a crossclaim or a notice of motion; (“acte introductif d’instance”)
+    “partial indemnity costs” mean costs awarded in accordance with Part I of Tariff A, and “on a partial indemnity basis” has a corresponding meaning; (“dépens d’indemnisation partielle”)
+    “person” includes a party to a proceeding; (“personne”)
+    “plaintiff” means a person who commences an action; (“demandeur”)
+    “proceeding” means an action or application; (“instance”)
+    “referee” means the person to whom a reference in a proceeding is directed; (“arbitre”)
+    “registrar” means the Registrar of the Divisional Court or Court of Appeal, or a local registrar of the Superior Court of Justice, as the circumstances require; (“greffier”)
+    “respondent” means a person against whom an application is made or an appeal is brought, as the circumstances require; (“intimé”)
+    “responding party” means a person against whom a motion is made; (“partie intimée”)
+    “statute” includes a statute passed by the Parliament of Canada; (“loi”)
+    “substantial indemnity costs” mean costs awarded in an amount that is 1.5 times what would otherwise be awarded in accordance with Part I of Tariff A, and “on a substantial indemnity basis” has a corresponding meaning; (“dépens d’indemnisation substantielle”)
+    “timetable” means a schedule for the completion of one or more steps required to advance the proceeding (including delivery of affidavits of documents, examinations under oath, where available, or motions), established by order of the court or by written agreement of the parties that is not contrary to an order; (“calendrier”)
+    “will” includes any testamentary instrument of which probate or administration may be granted. (“testament”)
+    R.R.O. 1990, Reg. 194, r. 1.03; O. Reg. 535/92, s. 2; O. Reg. 484/94, s. 2; O. Reg. 69/95, s. 1; O. Reg. 442/97, s. 1; O. Reg. 570/98, s. 1; O. Reg. 292/99, s. 1 (2); O. Reg. 427/01, s. 1 (1); O. Reg. 284/01, s. 2; O. Reg. 14/04, s. 1 (1); O. Reg. 131/04, s. 2; O. Reg. 42/05, s. 1; O. Reg. 260/05, s. 1; O. Reg. 575/07, s. 7; O. Reg. 438/08, ss. 1, 66; O. Reg. 231/13, s. 1; O. Reg. 711/20, s. 1; O. Reg. 383/21, s. 1, 15; O. Reg. 709/21, s. 1; O. Reg. 300/24, s. 1.
+    (2) Revoked: O. Reg. 14/04, s. 1 (2).
+  text_sha256: e0f8e5c4aaae91a35edf16f6cbfa622ebe2f8d8173a5d7b725ebf61c473b947d
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK4
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 1.03 (1)
+    text: |-
+      1.03 (1) In these rules, unless the context requires otherwise,
+      R.R.O. 1990, Reg. 194, r. 1.03; O. Reg. 535/92, s. 2; O. Reg. 484/94, s. 2; O. Reg. 69/95, s. 1; O. Reg. 442/97, s. 1; O. Reg. 570/98, s. 1; O. Reg. 292/99, s. 1 (2); O. Reg. 427/01, s. 1 (1); O. Reg. 284/01, s. 2; O. Reg. 14/04, s. 1 (1); O. Reg. 131/04, s. 2; O. Reg. 42/05, s. 1; O. Reg. 260/05, s. 1; O. Reg. 575/07, s. 7; O. Reg. 438/08, ss. 1, 66; O. Reg. 231/13, s. 1; O. Reg. 711/20, s. 1; O. Reg. 383/21, s. 1, 15; O. Reg. 709/21, s. 1; O. Reg. 300/24, s. 1.
+    text_sha256: 9101ab858966229bbe2cbe8442a2805aa85a1a6e9447206c86e64d74248d5fdd
+    source_lines:
+    - 1
+    - 70
+  - key: subrule-1.definition-action
+    kind: definition
+    label: action
+    parent_key: subrule-1
+    pinpoint: rule 1.03 (1), definition “action”
+    text: “action” means a proceeding that is not an application and includes a proceeding commenced by,
+    text_sha256: fe3e1ced0ee3cf5155a57838700a965f609b494442da2383036bdfd8520ca269
+    source_lines:
+    - 2
+  - key: subrule-1.definition-action.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1.definition-action
+    pinpoint: rule 1.03 (1), definition “action” (a)
+    text: (a) statement of claim,
+    text_sha256: 4307d0d21300c55655ab3bdd7d92679dbeb4b5e946b235ed57bcaae22f560656
+    source_lines:
+    - 3
+  - key: subrule-1.definition-action.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1.definition-action
+    pinpoint: rule 1.03 (1), definition “action” (b)
+    text: (b) notice of action,
+    text_sha256: 8cd653e50b74a09aeb0581595bba122569c5ed7e0cb62014aff5785f8315013c
+    source_lines:
+    - 4
+  - key: subrule-1.definition-action.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-1.definition-action
+    pinpoint: rule 1.03 (1), definition “action” (c)
+    text: (c) counterclaim,
+    text_sha256: 31e3d0c05941c7c7c2b8970fb0857be727b1004e8ece423e2602d993b665624c
+    source_lines:
+    - 5
+  - key: subrule-1.definition-action.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-1.definition-action
+    pinpoint: rule 1.03 (1), definition “action” (d)
+    text: (d) crossclaim, or
+    text_sha256: 1086e0d9c1048f7b0ca697dc0a6206bfcd74bdcdd33167d00cecd60f48f1976a
+    source_lines:
+    - 6
+  - key: subrule-1.definition-action.clause-e
+    kind: clause
+    label: (e)
+    parent_key: subrule-1.definition-action
+    pinpoint: rule 1.03 (1), definition “action” (e)
+    text: (e) third or subsequent party claim; (“action”)
+    text_sha256: 8e428bdd117f600b6bbdbc3d0353d0e13f7d29ceddf03c4fd5a2c29d0d2e6597
+    source_lines:
+    - 7
+  - key: subrule-1.definition-appellant
+    kind: definition
+    label: appellant
+    parent_key: subrule-1
+    pinpoint: rule 1.03 (1), definition “appellant”
+    text: “appellant” means a person who brings an appeal; (“appelant”)
+    text_sha256: 8f40be7eb442f6c8e1b123dd1faed0f1a31ba46b93199d0f6f8cd431fc95662e
+    source_lines:
+    - 8
+  - key: subrule-1.definition-appellate-court
+    kind: definition
+    label: appellate court
+    parent_key: subrule-1
+    pinpoint: rule 1.03 (1), definition “appellate court”
+    text: “appellate court” means the Court of Appeal or the Divisional Court, as the circumstances require;
+      (“tribunal d’appel”)
+    text_sha256: 9e61608106e28de2fac493b3bfa60308ad909e5ab87f659fe8df729a3e8a6421
+    source_lines:
+    - 9
+  - key: subrule-1.definition-applicant
+    kind: definition
+    label: applicant
+    parent_key: subrule-1
+    pinpoint: rule 1.03 (1), definition “applicant”
+    text: “applicant” means a person who makes an application; (“requérant”)
+    text_sha256: 822764ff469b1ab26d797404fb02ad0415549b7e4081722fe71b502322fd3044
+    source_lines:
+    - 10
+  - key: subrule-1.definition-application
+    kind: definition
+    label: application
+    parent_key: subrule-1
+    pinpoint: rule 1.03 (1), definition “application”
+    text: “application” means a proceeding commenced by notice of application; (“requête”)
+    text_sha256: f55c3431f80acbb828c9ffa6e4167df03de8e3df90f08e7507fd533c8748dad3
+    source_lines:
+    - 11
+  - key: subrule-1.definition-certificate-of-appointment-of-estate-trustee
+    kind: definition
+    label: certificate of appointment of estate trustee
+    parent_key: subrule-1
+    pinpoint: rule 1.03 (1), definition “certificate of appointment of estate trustee”
+    text: “certificate of appointment of estate trustee” means letters probate, letters of administration
+      or letters of administration with the will annexed, and includes a small estate certificate or amended
+      small estate certificate (74C, 74.1C or 74.1F); (“certificat de nomination à titre de fiduciaire
+      de la succession”)
+    text_sha256: 3ea1f9cf00c216dd63eb512324e90c0882e1a2ddeb5ce4d1814ead2c08f31ca0
+    source_lines:
+    - 12
+  - key: subrule-1.definition-county
+    kind: definition
+    label: county
+    parent_key: subrule-1
+    pinpoint: rule 1.03 (1), definition “county”
+    text: “county” includes a district, a regional or district municipality, and the City of Toronto;
+      (“comté”)
+    text_sha256: 90d14425b028aadcf81a89356ea03269e9fb879bd680b936d63c804048f9285e
+    source_lines:
+    - 13
+  - key: subrule-1.definition-court
+    kind: definition
+    label: court
+    parent_key: subrule-1
+    pinpoint: rule 1.03 (1), definition “court”
+    text: “court” means the court in which a proceeding is pending and, in the case of a proceeding in
+      the Superior Court of Justice, includes an associate judge; (“tribunal”)
+    text_sha256: 3e15f44d3767acd7faffe0fc306968442670871f69e1dc98900580aaee52b3e2
+    source_lines:
+    - 14
+  - key: subrule-1.definition-defendant
+    kind: definition
+    label: defendant
+    parent_key: subrule-1
+    pinpoint: rule 1.03 (1), definition “defendant”
+    text: “defendant” means a person against whom an action is commenced; (“défendeur”)
+    text_sha256: 7422031ffc92e1845dded3481b6f481e41441721669348d69cf79f33c096cbde
+    source_lines:
+    - 15
+  - key: subrule-1.definition-deliver
+    kind: definition
+    label: deliver
+    parent_key: subrule-1
+    pinpoint: rule 1.03 (1), definition “deliver”
+    text: “deliver” means serve and file with proof of service, and “delivery” has a corresponding meaning;
+      (“remettre”, “remise”)
+    text_sha256: 5f4387d821454ea9005ab55fef9c216b0ded1b8bb788b1c2c2733d30f58d34d5
+    source_lines:
+    - 16
+  - key: subrule-1.definition-disability
+    kind: definition
+    label: disability
+    parent_key: subrule-1
+    pinpoint: rule 1.03 (1), definition “disability”
+    text: “disability”, where used in respect of a person, means that the person is,
+    text_sha256: 1ad7d66875527af907e4a948a7e2d50fb52cd7471352b687ec57b9839b409a65
+    source_lines:
+    - 17
+  - key: subrule-1.definition-disability.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1.definition-disability
+    pinpoint: rule 1.03 (1), definition “disability” (a)
+    text: (a) a minor,
+    text_sha256: 6fa86330474e3b41a443b1017f1df451b847422e366d3665a25a1fcd4a697138
+    source_lines:
+    - 18
+  - key: subrule-1.definition-disability.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1.definition-disability
+    pinpoint: rule 1.03 (1), definition “disability” (b)
+    text: (b) mentally incapable within the meaning of section 6 or 45 of the Substitute Decisions Act,
+      1992 in respect of an issue in the proceeding, whether the person has a guardian or not, or
+    text_sha256: 3535a65d38657f7c7f1703a00db4cbdacabe3ea27efdbe2e72f2c506858a2866
+    source_lines:
+    - 19
+  - key: subrule-1.definition-disability.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-1.definition-disability
+    pinpoint: rule 1.03 (1), definition “disability” (c)
+    text: (c) an absentee within the meaning of the Absentees Act; (“incapable”, “incapacité”)
+    text_sha256: fc157c91491d5451e815090bf989b9f3fbbc381027be79f5fee124e0350b7cda
+    source_lines:
+    - 20
+  - key: subrule-1.definition-discovery
+    kind: definition
+    label: discovery
+    parent_key: subrule-1
+    pinpoint: rule 1.03 (1), definition “discovery”
+    text: “discovery” means discovery of documents, examination for discovery, inspection of property
+      and medical examination of a party as provided under Rules 30 to 33; (“enquête préalable”)
+    text_sha256: 8f6f8720845894e262563558305c62e9ea01ee53d3a8c9d98868a2e74929b43a
+    source_lines:
+    - 21
+  - key: subrule-1.definition-document
+    kind: definition
+    label: document
+    parent_key: subrule-1
+    pinpoint: rule 1.03 (1), definition “document”
+    text: “document” includes data and information in electronic form; (“document”)
+    text_sha256: dc78ae0eb58a56622b9172c9aafd4708a78a5472f2425c96bd339f9b5ce077c7
+    source_lines:
+    - 22
+  - key: subrule-1.definition-electronic
+    kind: definition
+    label: electronic
+    parent_key: subrule-1
+    pinpoint: rule 1.03 (1), definition “electronic”
+    text: “electronic” includes created, recorded, transmitted or stored in digital form or in other intangible
+      form by electronic, magnetic or optical means or by any other means that has capabilities for creation,
+      recording, transmission or storage similar to those means, and “electronically” has a corresponding
+      meaning; (“électronique”, “par voie électronique”)
+    text_sha256: 3d3962549f070c17626a1297b5ad7ba5a4bb563dc6cc8509f38d01735e5453bc
+    source_lines:
+    - 23
+  - key: subrule-1.definition-factum
+    kind: definition
+    label: factum
+    parent_key: subrule-1
+    pinpoint: rule 1.03 (1), definition “factum”
+    text: “factum” includes a book of authorities, if one is required by rule 4.06.1; (“mémoire”)
+    text_sha256: 352cd23696199f1f331c0b55a65aaa9f6a55ccec2a10230a045ca570cd9d767d
+    source_lines:
+    - 24
+  - key: subrule-1.definition-hearing
+    kind: definition
+    label: hearing
+    parent_key: subrule-1
+    pinpoint: rule 1.03 (1), definition “hearing”
+    text: “hearing” means the hearing of an application, motion, reference, appeal or assessment of costs,
+      or a trial; (“audience”)
+    text_sha256: b4805f4ce59e63a681f9511209cba4e7e7e1ab11a3eb22d0d0b6a4055178e96f
+    source_lines:
+    - 25
+  - key: subrule-1.definition-holiday
+    kind: definition
+    label: holiday
+    parent_key: subrule-1
+    pinpoint: rule 1.03 (1), definition “holiday”
+    text: |-
+      “holiday” means,
+      and where New Year’s Day, Canada Day or Remembrance Day falls on a Saturday or Sunday, the following Monday is a holiday, and where Christmas Day falls on a Saturday or Sunday, the following Monday and Tuesday are holidays, and where Christmas Day falls on a Friday, the following Monday is a holiday; (“jour férié”)
+    text_sha256: db2abcad2044092cf5c81bd36e6995848d46d3c783b901e8422f716cf461df72
+    source_lines:
+    - 26
+    - 41
+  - key: subrule-1.definition-holiday.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1.definition-holiday
+    pinpoint: rule 1.03 (1), definition “holiday” (a)
+    text: (a) any Saturday or Sunday,
+    text_sha256: 335f402a45dff9e359eff6bda7546146633d7df39330f03e95bdda5bfd157e0a
+    source_lines:
+    - 27
+  - key: subrule-1.definition-holiday.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1.definition-holiday
+    pinpoint: rule 1.03 (1), definition “holiday” (b)
+    text: (b) New Year’s Day,
+    text_sha256: 63fc76ab224cf332db038eab004aa6c9a69e591a00466a089a3f5982244947b0
+    source_lines:
+    - 28
+  - key: subrule-1.definition-holiday.clause-b-1
+    kind: clause
+    label: (b.1)
+    parent_key: subrule-1.definition-holiday
+    pinpoint: rule 1.03 (1), definition “holiday” (b.1)
+    text: (b.1) Family Day,
+    text_sha256: edfbf67aeea8ddf46da3b73c5733c9a1cbdcc21268b705b29194d44e11765a51
+    source_lines:
+    - 29
+  - key: subrule-1.definition-holiday.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-1.definition-holiday
+    pinpoint: rule 1.03 (1), definition “holiday” (c)
+    text: (c) Good Friday,
+    text_sha256: f7de072df3d86a45b3496af20d022e36e03d5e5dd874cc11ce78c29b20a6a25a
+    source_lines:
+    - 30
+  - key: subrule-1.definition-holiday.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-1.definition-holiday
+    pinpoint: rule 1.03 (1), definition “holiday” (d)
+    text: (d) Easter Monday,
+    text_sha256: b9a8871bf354b62673cf4b067448784a6c0cb435a17fa78512a1d1a957d4d7b5
+    source_lines:
+    - 31
+  - key: subrule-1.definition-holiday.clause-e
+    kind: clause
+    label: (e)
+    parent_key: subrule-1.definition-holiday
+    pinpoint: rule 1.03 (1), definition “holiday” (e)
+    text: (e) Victoria Day,
+    text_sha256: 92448dc7170b24bcbe76f139168c3666ece011af956290a68c8754a0a6706ec9
+    source_lines:
+    - 32
+  - key: subrule-1.definition-holiday.clause-f
+    kind: clause
+    label: (f)
+    parent_key: subrule-1.definition-holiday
+    pinpoint: rule 1.03 (1), definition “holiday” (f)
+    text: (f) Canada Day,
+    text_sha256: 58e72620159ff37be18601868d8f68149ce260a58143d6417f372792e9330e82
+    source_lines:
+    - 33
+  - key: subrule-1.definition-holiday.clause-g
+    kind: clause
+    label: (g)
+    parent_key: subrule-1.definition-holiday
+    pinpoint: rule 1.03 (1), definition “holiday” (g)
+    text: (g) Civic Holiday,
+    text_sha256: 25936e209110a708dd2ee4252beeaf2233ab4027f81dcd7244f2384d99f72bdd
+    source_lines:
+    - 34
+  - key: subrule-1.definition-holiday.clause-h
+    kind: clause
+    label: (h)
+    parent_key: subrule-1.definition-holiday
+    pinpoint: rule 1.03 (1), definition “holiday” (h)
+    text: (h) Labour Day,
+    text_sha256: 7d5007fe5797b559b0662da398131411284857647689a6d8336aa6ab95175d55
+    source_lines:
+    - 35
+  - key: subrule-1.definition-holiday.clause-i
+    kind: clause
+    label: (i)
+    parent_key: subrule-1.definition-holiday
+    pinpoint: rule 1.03 (1), definition “holiday” (i)
+    text: (i) Thanksgiving Day,
+    text_sha256: 58b32b41a431f086713736b82f505901833a14a2578085e81f51114ae28fbcec
+    source_lines:
+    - 36
+  - key: subrule-1.definition-holiday.clause-j
+    kind: clause
+    label: (j)
+    parent_key: subrule-1.definition-holiday
+    pinpoint: rule 1.03 (1), definition “holiday” (j)
+    text: (j) Remembrance Day,
+    text_sha256: e9f6e81baa6bfc86bca1426c5e9e041ae701e2bca68795688d8a3e774694d023
+    source_lines:
+    - 37
+  - key: subrule-1.definition-holiday.clause-k
+    kind: clause
+    label: (k)
+    parent_key: subrule-1.definition-holiday
+    pinpoint: rule 1.03 (1), definition “holiday” (k)
+    text: (k) Christmas Day,
+    text_sha256: e9c6c40c580b3d44a8eabf994996dce03422d753f8b32165895f68c810a341cc
+    source_lines:
+    - 38
+  - key: subrule-1.definition-holiday.clause-l
+    kind: clause
+    label: (l)
+    parent_key: subrule-1.definition-holiday
+    pinpoint: rule 1.03 (1), definition “holiday” (l)
+    text: (l) Boxing Day, and
+    text_sha256: b2b8d199a95bce4ba970e5af83ab279f73876580ea1b3f68bb851ae99c11da00
+    source_lines:
+    - 39
+  - key: subrule-1.definition-holiday.clause-m
+    kind: clause
+    label: (m)
+    parent_key: subrule-1.definition-holiday
+    pinpoint: rule 1.03 (1), definition “holiday” (m)
+    text: (m) any special holiday proclaimed by the Governor General or the Lieutenant Governor,
+    text_sha256: a48a626df09828b095e4048cdb9d86a47390d20fa39efa6ea33ca46dece796eb
+    source_lines:
+    - 40
+  - key: subrule-1.definition-judge
+    kind: definition
+    label: judge
+    parent_key: subrule-1
+    pinpoint: rule 1.03 (1), definition “judge”
+    text: “judge” means a judge of the court but does not include an associate judge; (“juge”)
+    text_sha256: 89e528855a1408ff87ba6ab0d8db9d1a10767838e94891cb58b63cd8c503ada4
+    source_lines:
+    - 42
+  - key: subrule-1.definition-judgment
+    kind: definition
+    label: judgment
+    parent_key: subrule-1
+    pinpoint: rule 1.03 (1), definition “judgment”
+    text: “judgment” means a decision that finally disposes of an application or action on its merits
+      and includes a judgment entered in consequence of the default of a party; (“jugement”)
+    text_sha256: d3df42df7914c8a4cd84a86bf061d16815ceedf613973e275475508020f96d87
+    source_lines:
+    - 43
+  - key: subrule-1.definition-lawyer
+    kind: definition
+    label: lawyer
+    parent_key: subrule-1
+    pinpoint: rule 1.03 (1), definition “lawyer”
+    text: “lawyer” means a person authorized under the Law Society Act to practise law in Ontario; (“avocat”)
+    text_sha256: 052abd5924af20badd88110ccc6d0fb654982f54a34933bf518c28ca043da1f4
+    source_lines:
+    - 44
+  - key: subrule-1.definition-lawyers-office
+    kind: definition
+    label: lawyer’s office
+    parent_key: subrule-1
+    pinpoint: rule 1.03 (1), definition “lawyer’s office”
+    text: “lawyer’s office” means the office of the lawyer of record as set out in the last document filed
+      by him or her; (“bureau de l’avocat”)
+    text_sha256: eb2bda5f4bbc4f71eb250cafe5f0d375fa1de49378a05f17d089ffd2f0befdf9
+    source_lines:
+    - 45
+  - key: subrule-1.definition-limited-scope-retainer
+    kind: definition
+    label: limited scope retainer
+    parent_key: subrule-1
+    pinpoint: rule 1.03 (1), definition “limited scope retainer”
+    text: “limited scope retainer” means the provision of legal services by a lawyer for part, but not
+      all, of a client’s legal matter by agreement between the lawyer and the client; (“mandat à portée
+      limitée”)
+    text_sha256: 354e5a707ee1eb03c217f8b931d3131c33344f908b5ed113259a998fcd560ab1
+    source_lines:
+    - 46
+  - key: subrule-1.definition-motion
+    kind: definition
+    label: motion
+    parent_key: subrule-1
+    pinpoint: rule 1.03 (1), definition “motion”
+    text: “motion” means a motion in a proceeding or an intended proceeding; (“motion”)
+    text_sha256: 2fde87643a8fb75cb107e74b9c2557efbaec6324904fbcee4b17686f103d2b94
+    source_lines:
+    - 47
+  - key: subrule-1.definition-moving-party
+    kind: definition
+    label: moving party
+    parent_key: subrule-1
+    pinpoint: rule 1.03 (1), definition “moving party”
+    text: “moving party” means a person who makes a motion; (“auteur de la motion”)
+    text_sha256: d2b5afac656f156609820f684947b4670a7cef0fc9964d97f25eca8cc7f1e60c
+    source_lines:
+    - 48
+  - key: subrule-1.definition-order
+    kind: definition
+    label: order
+    parent_key: subrule-1
+    pinpoint: rule 1.03 (1), definition “order”
+    text: “order” includes a judgment; (“ordonnance”)
+    text_sha256: 0d17dbe8d4f946089cb89a8e91960ea50cce1dc5f45760b531f3f48b8f655852
+    source_lines:
+    - 49
+  - key: subrule-1.definition-originating-process
+    kind: definition
+    label: originating process
+    parent_key: subrule-1
+    pinpoint: rule 1.03 (1), definition “originating process”
+    text: |-
+      “originating process” means a document that commences a proceeding under these rules, and includes,
+      but does not include a counterclaim that is only against persons who are parties to the main action, a crossclaim or a notice of motion; (“acte introductif d’instance”)
+    text_sha256: 58479d1a39262ba57bafa67c1f0d6d2596400de0f7fb19434200ad760a764201
+    source_lines:
+    - 50
+    - 57
+  - key: subrule-1.definition-originating-process.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1.definition-originating-process
+    pinpoint: rule 1.03 (1), definition “originating process” (a)
+    text: (a) a statement of claim,
+    text_sha256: 22180f9f4c81395398d56b578fa2a57478a938ec079ce6603bf8531f55f58fb2
+    source_lines:
+    - 51
+  - key: subrule-1.definition-originating-process.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1.definition-originating-process
+    pinpoint: rule 1.03 (1), definition “originating process” (b)
+    text: (b) a notice of action,
+    text_sha256: 1d768f1ca0110241704449a760c66257ba92474fc73906b8a1b8724d5e2cf2c6
+    source_lines:
+    - 52
+  - key: subrule-1.definition-originating-process.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-1.definition-originating-process
+    pinpoint: rule 1.03 (1), definition “originating process” (c)
+    text: (c) a notice of application,
+    text_sha256: f65418a44a2fda9a75be3e4799a9242d36c6703983c72b800a21dcbc0d5391c2
+    source_lines:
+    - 53
+  - key: subrule-1.definition-originating-process.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-1.definition-originating-process
+    pinpoint: rule 1.03 (1), definition “originating process” (d)
+    text: (d) an application for a certificate of appointment of estate trustee, a small estate certificate
+      or an amended small estate certificate,
+    text_sha256: c9ba43553e07366922bf46e764af95ab3d34f59448b2b28b117ee32db86cab39
+    source_lines:
+    - 54
+  - key: subrule-1.definition-originating-process.clause-e
+    kind: clause
+    label: (e)
+    parent_key: subrule-1.definition-originating-process
+    pinpoint: rule 1.03 (1), definition “originating process” (e)
+    text: (e) a counterclaim against a person who is not already a party to the main action, and
+    text_sha256: aa39660aac4648123e3c1872dd48bf0cf7a05d8c5f0c5ceb817e4da03a1a4266
+    source_lines:
+    - 55
+  - key: subrule-1.definition-originating-process.clause-f
+    kind: clause
+    label: (f)
+    parent_key: subrule-1.definition-originating-process
+    pinpoint: rule 1.03 (1), definition “originating process” (f)
+    text: (f) a third or subsequent party claim,
+    text_sha256: cb3b05814269c7dfb867950e93d5c30b5b6480444218c0a02dbea99dc79794e7
+    source_lines:
+    - 56
+  - key: subrule-1.definition-partial-indemnity-costs
+    kind: definition
+    label: partial indemnity costs
+    parent_key: subrule-1
+    pinpoint: rule 1.03 (1), definition “partial indemnity costs”
+    text: “partial indemnity costs” mean costs awarded in accordance with Part I of Tariff A, and “on
+      a partial indemnity basis” has a corresponding meaning; (“dépens d’indemnisation partielle”)
+    text_sha256: 1140466a9dad5eb951512d29cd5e60d121a73a0452ac82014458682191c79600
+    source_lines:
+    - 58
+  - key: subrule-1.definition-person
+    kind: definition
+    label: person
+    parent_key: subrule-1
+    pinpoint: rule 1.03 (1), definition “person”
+    text: “person” includes a party to a proceeding; (“personne”)
+    text_sha256: b7b54979115e1a22451469d9108bbff89e33fcc219b40087982658b6f8c5e18f
+    source_lines:
+    - 59
+  - key: subrule-1.definition-plaintiff
+    kind: definition
+    label: plaintiff
+    parent_key: subrule-1
+    pinpoint: rule 1.03 (1), definition “plaintiff”
+    text: “plaintiff” means a person who commences an action; (“demandeur”)
+    text_sha256: b377bdb9ac3e8392f8fcc8ed796750659b9eb749484be82dcf7df86745eca35e
+    source_lines:
+    - 60
+  - key: subrule-1.definition-proceeding
+    kind: definition
+    label: proceeding
+    parent_key: subrule-1
+    pinpoint: rule 1.03 (1), definition “proceeding”
+    text: “proceeding” means an action or application; (“instance”)
+    text_sha256: e399bf6c4d9c629737a194556702a24ff54570949b41d45608c63df11c87fbb1
+    source_lines:
+    - 61
+  - key: subrule-1.definition-referee
+    kind: definition
+    label: referee
+    parent_key: subrule-1
+    pinpoint: rule 1.03 (1), definition “referee”
+    text: “referee” means the person to whom a reference in a proceeding is directed; (“arbitre”)
+    text_sha256: 7f695061c87363c2ee9665d17c5d4da92f4e052fcb66646ce136535861252d19
+    source_lines:
+    - 62
+  - key: subrule-1.definition-registrar
+    kind: definition
+    label: registrar
+    parent_key: subrule-1
+    pinpoint: rule 1.03 (1), definition “registrar”
+    text: “registrar” means the Registrar of the Divisional Court or Court of Appeal, or a local registrar
+      of the Superior Court of Justice, as the circumstances require; (“greffier”)
+    text_sha256: 4b9ec9f7756344ad00465164b652f188229a2ca62272bc61cf8e6d09f5fde00f
+    source_lines:
+    - 63
+  - key: subrule-1.definition-respondent
+    kind: definition
+    label: respondent
+    parent_key: subrule-1
+    pinpoint: rule 1.03 (1), definition “respondent”
+    text: “respondent” means a person against whom an application is made or an appeal is brought, as
+      the circumstances require; (“intimé”)
+    text_sha256: 54c14c0a33e3ae03d80884d12e6298da7a6c6eaab7db5e01ad5aae16ad82a37f
+    source_lines:
+    - 64
+  - key: subrule-1.definition-responding-party
+    kind: definition
+    label: responding party
+    parent_key: subrule-1
+    pinpoint: rule 1.03 (1), definition “responding party”
+    text: “responding party” means a person against whom a motion is made; (“partie intimée”)
+    text_sha256: d6897bfddf64fce395b72793a8e675bb225c14a9bd91c8f3767814ae29ec0949
+    source_lines:
+    - 65
+  - key: subrule-1.definition-statute
+    kind: definition
+    label: statute
+    parent_key: subrule-1
+    pinpoint: rule 1.03 (1), definition “statute”
+    text: “statute” includes a statute passed by the Parliament of Canada; (“loi”)
+    text_sha256: 0ae3ca9dd672a620d08cd10982d9b3604fe378102665424ff3941a2c95298f99
+    source_lines:
+    - 66
+  - key: subrule-1.definition-substantial-indemnity-costs
+    kind: definition
+    label: substantial indemnity costs
+    parent_key: subrule-1
+    pinpoint: rule 1.03 (1), definition “substantial indemnity costs”
+    text: “substantial indemnity costs” mean costs awarded in an amount that is 1.5 times what would otherwise
+      be awarded in accordance with Part I of Tariff A, and “on a substantial indemnity basis” has a corresponding
+      meaning; (“dépens d’indemnisation substantielle”)
+    text_sha256: e8691a7ab931262777de15e8ed84a0cc5935f2ec84d669769178a9097bafa222
+    source_lines:
+    - 67
+  - key: subrule-1.definition-timetable
+    kind: definition
+    label: timetable
+    parent_key: subrule-1
+    pinpoint: rule 1.03 (1), definition “timetable”
+    text: “timetable” means a schedule for the completion of one or more steps required to advance the
+      proceeding (including delivery of affidavits of documents, examinations under oath, where available,
+      or motions), established by order of the court or by written agreement of the parties that is not
+      contrary to an order; (“calendrier”)
+    text_sha256: 8eb12dd3094cd3295db4560c4f192ac0f92a8515a3ac8b81b71613a3b06d5f8d
+    source_lines:
+    - 68
+  - key: subrule-1.definition-will
+    kind: definition
+    label: will
+    parent_key: subrule-1
+    pinpoint: rule 1.03 (1), definition “will”
+    text: “will” includes any testamentary instrument of which probate or administration may be granted.
+      (“testament”)
+    text_sha256: 9137352ecccf330dc3a7d1ec7b8270c4f227c1ac5c027f462ccee7c873bb5f29
+    source_lines:
+    - 69
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 1.03 (2)
+    text: '(2) Revoked: O. Reg. 14/04, s. 1 (2).'
+    text_sha256: 2463400f0ff932bf6d0b96759eeeb1666dfce478786ffc80cf9191cf6023493a
+    source_lines:
+    - 71
+- number: '1.04'
+  title: Interpretation
+  order: 4
+  status: in_force
+  text: |-
+    General Principle
+    1.04 (1) These rules shall be liberally construed to secure the just, most expeditious and least expensive determination of every civil proceeding on its merits. R.R.O. 1990, Reg. 194, r. 1.04 (1).
+    Proportionality
+    (1.1) In applying these rules, the court shall make orders and give directions that are proportionate to the importance and complexity of the issues, and to the amount involved, in the proceeding. O. Reg. 438/08, s. 2.
+    Matters Not Provided For
+    (2) Where matters are not provided for in these rules, the practice shall be determined by analogy to them. R.R.O. 1990, Reg. 194, r. 1.04 (2).
+    (3) Revoked: O. Reg. 231/13, s. 2.
+    “Party and Party” Costs
+    (4) If a statute, regulation or other document refers to party and party costs, these rules apply as if the reference were to partial indemnity costs. O. Reg. 284/01, s. 3.
+    “Solicitor and Client” Costs
+    (5) If a statute, regulation or other document refers to solicitor and client costs, these rules apply as if the reference were to substantial indemnity costs. O. Reg. 284/01, s. 3.
+  text_sha256: 6ac88935d29195e4eb96ed843e5a43b708b2e07eed8b5ea143cc7b343f24d7db
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK5
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 1.04 (1)
+    heading: General Principle
+    heading_source_line: 1
+    text: 1.04 (1) These rules shall be liberally construed to secure the just, most expeditious and least
+      expensive determination of every civil proceeding on its merits. R.R.O. 1990, Reg. 194, r. 1.04
+      (1).
+    text_sha256: 9e6f3acb73a2ec4214e684d18405ae2d718894ab0d454bd7422ef55b48df3e0c
+    source_lines:
+    - 2
+  - key: subrule-1-1
+    kind: subrule
+    label: (1.1)
+    pinpoint: rule 1.04 (1.1)
+    heading: Proportionality
+    heading_source_line: 3
+    text: (1.1) In applying these rules, the court shall make orders and give directions that are proportionate
+      to the importance and complexity of the issues, and to the amount involved, in the proceeding. O.
+      Reg. 438/08, s. 2.
+    text_sha256: 670b3777d61b70dc6e75ea2f194816f76271a82749cd237dae55f9fd45225afb
+    source_lines:
+    - 4
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 1.04 (2)
+    heading: Matters Not Provided For
+    heading_source_line: 5
+    text: (2) Where matters are not provided for in these rules, the practice shall be determined by analogy
+      to them. R.R.O. 1990, Reg. 194, r. 1.04 (2).
+    text_sha256: 3bc5b2eac2c1de0af97474bd28b06c99fc130cb546445290ed70f56af8f97e17
+    source_lines:
+    - 6
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 1.04 (3)
+    text: '(3) Revoked: O. Reg. 231/13, s. 2.'
+    text_sha256: 5cc68e72836ee34245692fff08b26ec9c37c08a51ee9c4b40f70a886cb3c9e81
+    source_lines:
+    - 7
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 1.04 (4)
+    heading: “Party and Party” Costs
+    heading_source_line: 8
+    text: (4) If a statute, regulation or other document refers to party and party costs, these rules
+      apply as if the reference were to partial indemnity costs. O. Reg. 284/01, s. 3.
+    text_sha256: d790b756ec8761a565e91f231154e87c9c3f5b7d983ebc25b5ad84a937c531e7
+    source_lines:
+    - 9
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 1.04 (5)
+    heading: “Solicitor and Client” Costs
+    heading_source_line: 10
+    text: (5) If a statute, regulation or other document refers to solicitor and client costs, these rules
+      apply as if the reference were to substantial indemnity costs. O. Reg. 284/01, s. 3.
+    text_sha256: 59b52380d5a535421ee38d0fc40f7a1a5982ea822f5aff92cea29f695e771fc7
+    source_lines:
+    - 11
+- number: '1.05'
+  title: Orders on Terms
+  order: 5
+  status: in_force
+  text: 1.05 When making an order under these rules the court may impose such terms and give such directions
+    as are just. R.R.O. 1990, Reg. 194, r. 1.05.
+  text_sha256: f72777b4f28aa093c8fe4fbc2c953ff16f7bfc9fd1347c04d67d15ce7b974f9a
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK6
+- number: '1.06'
+  title: Forms
+  order: 6
+  status: in_force
+  text: |-
+    Use of Forms
+    1.06 (1) The forms prescribed by these rules shall be used where applicable and with such variations as the circumstances require. O. Reg. 77/06, s. 1.
+    Table of Forms
+    (2) In these rules, when a form is referred to by number, the reference is to the form with that number that is described in the Table of Forms at the end of these rules and is available on the Internet through www.ontariocourtforms.on.ca. O. Reg. 77/06, s. 1.
+    (3) Revoked: O. Reg. 188/23, s. 1 (2).
+  text_sha256: b79fa98f7fcc8eca469b91af730475859f3ff6414d9d0817f05ece3715b4a08a
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK7
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 1.06 (1)
+    heading: Use of Forms
+    heading_source_line: 1
+    text: 1.06 (1) The forms prescribed by these rules shall be used where applicable and with such variations
+      as the circumstances require. O. Reg. 77/06, s. 1.
+    text_sha256: 7a0c63215c99017161531cb64d3cd1c1cbc4e752089c6bd4d7a5128b84497c36
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 1.06 (2)
+    heading: Table of Forms
+    heading_source_line: 3
+    text: (2) In these rules, when a form is referred to by number, the reference is to the form with
+      that number that is described in the Table of Forms at the end of these rules and is available on
+      the Internet through www.ontariocourtforms.on.ca. O. Reg. 77/06, s. 1.
+    text_sha256: 467000c51165ff7cadd680a3a5625214b2d6154a119fb94ee6d4862394887cad
+    source_lines:
+    - 4
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 1.06 (3)
+    text: '(3) Revoked: O. Reg. 188/23, s. 1 (2).'
+    text_sha256: b20ee13da1b617c656d01404797c815d411670569a3782b9fd36c580bd108c3f
+    source_lines:
+    - 5
+- number: '1.07'
+  title: Practice Directions
+  order: 7
+  status: in_force
+  text: |-
+    Definition
+    1.07 (1) In this rule,
+    “practice direction” means a direction, notice, guide or similar publication for the purpose of governing, subject to these rules, the practice for proceedings. O. Reg. 132/04, s. 1.
+    Court of Appeal
+    (2) A practice direction for proceedings in the Court of Appeal shall be signed by the Chief Justice of Ontario. O. Reg. 132/04, s. 1.
+    Superior Court of Justice
+    (3) A practice direction for proceedings in the Superior Court of Justice throughout Ontario shall be signed by the Chief Justice of the Superior Court of Justice. O. Reg. 132/04, s. 1.
+    (4) A practice direction for proceedings in the Superior Court of Justice in a region shall be signed by the regional senior judge and countersigned by the Chief Justice of the Superior Court of Justice. O. Reg. 132/04, s. 1.
+    Filing and Publication
+    (5) A practice direction shall be filed with the secretary of the Civil Rules Committee and published on the Ontario Courts website. O. Reg. 537/18, s. 1.
+    Effective Date
+    (6) A practice direction does not come into effect before it is filed and published in accordance with subrule (5). O. Reg. 537/18, s. 1.
+  text_sha256: 53ed2f576191afaa07e33ae81c3d1334d7600548e69d73d11db8c6d5e6f50157
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK8
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 1.07 (1)
+    heading: Definition
+    heading_source_line: 1
+    text: 1.07 (1) In this rule,
+    text_sha256: 5446e85f39a21420fa1dd7aece4d6d9fec64d8faec29b5b3584243f5dcc77391
+    source_lines:
+    - 2
+  - key: subrule-1.definition-practice-direction
+    kind: definition
+    label: practice direction
+    parent_key: subrule-1
+    pinpoint: rule 1.07 (1), definition “practice direction”
+    text: “practice direction” means a direction, notice, guide or similar publication for the purpose
+      of governing, subject to these rules, the practice for proceedings. O. Reg. 132/04, s. 1.
+    text_sha256: 799ff5ab2cc7818ef042a62d08e8f26d27769009063c3dc49f0849b892220896
+    source_lines:
+    - 3
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 1.07 (2)
+    heading: Court of Appeal
+    heading_source_line: 4
+    text: (2) A practice direction for proceedings in the Court of Appeal shall be signed by the Chief
+      Justice of Ontario. O. Reg. 132/04, s. 1.
+    text_sha256: b679f6a67ca3044ad7628386c9289d81ae1e468ed188da4d6d9514b4358cc1ac
+    source_lines:
+    - 5
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 1.07 (3)
+    heading: Superior Court of Justice
+    heading_source_line: 6
+    text: (3) A practice direction for proceedings in the Superior Court of Justice throughout Ontario
+      shall be signed by the Chief Justice of the Superior Court of Justice. O. Reg. 132/04, s. 1.
+    text_sha256: 22022054298c2bfc73188fe51e94379b1c6d0ce69578744b63c919972e80f92c
+    source_lines:
+    - 7
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 1.07 (4)
+    text: (4) A practice direction for proceedings in the Superior Court of Justice in a region shall
+      be signed by the regional senior judge and countersigned by the Chief Justice of the Superior Court
+      of Justice. O. Reg. 132/04, s. 1.
+    text_sha256: f090796021ca0e75388ec2896f228ef5058b37b3f8ae737bb9adf90d269197df
+    source_lines:
+    - 8
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 1.07 (5)
+    heading: Filing and Publication
+    heading_source_line: 9
+    text: (5) A practice direction shall be filed with the secretary of the Civil Rules Committee and
+      published on the Ontario Courts website. O. Reg. 537/18, s. 1.
+    text_sha256: e7b65380d58e8849cbcefff335c45081edae4615fd2703ff0b4bed1a14597fde
+    source_lines:
+    - 10
+  - key: subrule-6
+    kind: subrule
+    label: (6)
+    pinpoint: rule 1.07 (6)
+    heading: Effective Date
+    heading_source_line: 11
+    text: (6) A practice direction does not come into effect before it is filed and published in accordance
+      with subrule (5). O. Reg. 537/18, s. 1.
+    text_sha256: 637c5e4799342100d1e92b0d5989105ad5d816e1c852a214df719166042282ee
+    source_lines:
+    - 12
+- number: '1.08'
+  title: Method of Attendance at Hearings, etc.
+  order: 8
+  status: in_force
+  text: |-
+    Attendance Before the Court
+    1.08 (1) A party seeking a hearing or other step in a proceeding that permits or requires the attendance of parties before the court shall, in the forms or other documents required under these rules to be filed in advance of the hearing or step, specify by which of the following methods the party proposes that the parties attend at the hearing or step:
+    1. In person.
+    2. By telephone conference.
+    3. By video conference. O. Reg. 689/20, s. 1; O. Reg. 526/21, s. 1 (1).
+    Exception, Court of Appeal
+    (2) This rule does not apply with respect to proceedings in the Court of Appeal, which may be heard as directed by the court. O. Reg. 689/20, s. 1.
+    Exception, Case Conferences
+    (3) This rule does not apply with respect to case conferences, which shall be held by telephone conference unless the court specifies a different method of attendance. O. Reg. 689/20, s. 1.
+    Objection
+    (4) A party who wishes to oppose the proposed method of attendance shall deliver a notice of objection in Form 1A before the earlier of,
+    (a) 10 days after the document specifying the proposed method of attendance was served on the party; and
+    (b) seven days before the hearing or step. O. Reg. 689/20, s. 1.
+    Objection to be Dealt with at Case Conference
+    (5) If a notice of objection is delivered, the court shall order a case conference under rule 50.13 to deal with the objection. O. Reg. 689/20, s. 1; O. Reg. 526/21, s. 1 (2).
+    Method to be Determined by Order
+    (6) At the case conference referred to in subrule (5), the court shall make an order directing the method of attendance at the hearing or step and, in doing so, the court shall consider, as applicable,
+    (a) the availability of telephone conference or video conference facilities;
+    (b) the general principle that evidence and argument should be presented orally in open court;
+    (c) the importance of the evidence to the determination of the issues in the case;
+    (d) the effect of a telephone conference or video conference on the court’s ability to make findings, including determinations about the credibility of witnesses;
+    (e) the importance in the circumstances of the case of observing the demeanour of a witness;
+    (f) whether a party, witness or lawyer for a party is unable to attend by a method because of infirmity, illness or any other reason;
+    (g) the balance of convenience between any party wishing the telephone conference or video conference and any party or parties opposing; and
+    (h) any other relevant matter. O. Reg. 689/20, s. 1; O. Reg. 526/21, s. 1 (3, 4).
+    No Objection
+    (7) If no notice of objection is filed, the parties are deemed to have agreed to attendance by the proposed method and, unless the court directs otherwise, the hearing or step shall proceed by that method. O. Reg. 689/20, s. 1.
+    Attendance at Mediations, Oral Examinations
+    (8) In the case of a mediation under Rule 24.1, 75.1 or 75.2 or of any step to which Rule 34 applies, the mediation or step shall be held by a method of attendance referred to in subrule (1) determined in accordance with the following rules:
+    1. If the parties and any other person who is required to attend the mediation or step agree on the method of attendance, the mediation or step shall be held by that method.
+    2. If the parties and any other person who is required to attend the mediation or step fail to agree on the method of attendance,
+    i. in the case of a mediation to be held under Rule 24.1 or a step to which Rule 34 applies, one of the parties shall request a case conference under rule 50.13 for an order directing the method of attendance, or
+    ii. in the case of a mediation to be held under Rule 75.1 or 75.2, the court shall, on the motion for directions under rule 75.1.05 or 75.2.03, as the case may be, make an order directing the method of attendance.
+    3. In making an order directing the method of attendance, the court shall consider any applicable factors listed in subrule (6). O. Reg. 526/21, s. 1 (5).
+    Transition, References under the Solicitors Act
+    (9) Rule 1.08.1, as it read immediately before it was revoked, continues to apply with respect to a reference under the Solicitors Act of a lawyer’s bill for assessment, if a party to the reference made a request under that rule before the day section 1 of Ontario Regulation 689/20 came into force. O. Reg. 689/20, s. 1.
+  text_sha256: 5acce265de9f1369bd5b7fbc9af3ec33b0f4391a2f595e78c838354fd161bcd9
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK9
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 1.08 (1)
+    heading: Attendance Before the Court
+    heading_source_line: 1
+    text: '1.08 (1) A party seeking a hearing or other step in a proceeding that permits or requires the
+      attendance of parties before the court shall, in the forms or other documents required under these
+      rules to be filed in advance of the hearing or step, specify by which of the following methods the
+      party proposes that the parties attend at the hearing or step:'
+    text_sha256: 5534f229d248436b7dd39865af7517b47d3e1f7dde844008068031f68b681b0b
+    source_lines:
+    - 2
+  - key: subrule-1.paragraph-1
+    kind: paragraph
+    label: '1.'
+    parent_key: subrule-1
+    pinpoint: rule 1.08 (1), paragraph 1
+    text: 1. In person.
+    text_sha256: 9bdef430f9efbe38362187d80e47f0cf29d4e3f9f46f052d2e7d2e52a272d64b
+    source_lines:
+    - 3
+  - key: subrule-1.paragraph-2
+    kind: paragraph
+    label: '2.'
+    parent_key: subrule-1
+    pinpoint: rule 1.08 (1), paragraph 2
+    text: 2. By telephone conference.
+    text_sha256: 0b4ee7828c811291fef7f92030036635d8300d28eed427fecd9a0faf1375d1d8
+    source_lines:
+    - 4
+  - key: subrule-1.paragraph-3
+    kind: paragraph
+    label: '3.'
+    parent_key: subrule-1
+    pinpoint: rule 1.08 (1), paragraph 3
+    text: 3. By video conference. O. Reg. 689/20, s. 1; O. Reg. 526/21, s. 1 (1).
+    text_sha256: e0e6fb466fc502360c23f93f14ec7a0656e1ff14871259b3776f2d8489811073
+    source_lines:
+    - 5
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 1.08 (2)
+    heading: Exception, Court of Appeal
+    heading_source_line: 6
+    text: (2) This rule does not apply with respect to proceedings in the Court of Appeal, which may be
+      heard as directed by the court. O. Reg. 689/20, s. 1.
+    text_sha256: 05ffc0eedbd5864c40c633a6663db3ef7d295c42ef86d4de85e6cb89055aff5c
+    source_lines:
+    - 7
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 1.08 (3)
+    heading: Exception, Case Conferences
+    heading_source_line: 8
+    text: (3) This rule does not apply with respect to case conferences, which shall be held by telephone
+      conference unless the court specifies a different method of attendance. O. Reg. 689/20, s. 1.
+    text_sha256: e768a6699b75fb6d12bbe783980ef6ccd1ec957bd872181589d4d90ba0556c31
+    source_lines:
+    - 9
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 1.08 (4)
+    heading: Objection
+    heading_source_line: 10
+    text: (4) A party who wishes to oppose the proposed method of attendance shall deliver a notice of
+      objection in Form 1A before the earlier of,
+    text_sha256: 96aef2f50afe6255923368feb027c8278a018d6afe5c822371c714342fe9de67
+    source_lines:
+    - 11
+  - key: subrule-4.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-4
+    pinpoint: rule 1.08 (4) (a)
+    text: (a) 10 days after the document specifying the proposed method of attendance was served on the
+      party; and
+    text_sha256: 0226dcad8f5232f96e997492d8d37de626aaefcbaf7be4db876b4b14a0a5949c
+    source_lines:
+    - 12
+  - key: subrule-4.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-4
+    pinpoint: rule 1.08 (4) (b)
+    text: (b) seven days before the hearing or step. O. Reg. 689/20, s. 1.
+    text_sha256: 7e3930693db28f0b92ed1e19ece9bf9811f4eb8a0bf7a3aa620ab417a476c350
+    source_lines:
+    - 13
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 1.08 (5)
+    heading: Objection to be Dealt with at Case Conference
+    heading_source_line: 14
+    text: (5) If a notice of objection is delivered, the court shall order a case conference under rule
+      50.13 to deal with the objection. O. Reg. 689/20, s. 1; O. Reg. 526/21, s. 1 (2).
+    text_sha256: f440bfb90e014656179a57a0d77b61cb540ef77e48fe3befceb762911f6fe149
+    source_lines:
+    - 15
+  - key: subrule-6
+    kind: subrule
+    label: (6)
+    pinpoint: rule 1.08 (6)
+    heading: Method to be Determined by Order
+    heading_source_line: 16
+    text: (6) At the case conference referred to in subrule (5), the court shall make an order directing
+      the method of attendance at the hearing or step and, in doing so, the court shall consider, as applicable,
+    text_sha256: 26a81d2b580237bec3dc4ec26f1cc6d7459f2bebb21c883a29a9bf65924f62ce
+    source_lines:
+    - 17
+  - key: subrule-6.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-6
+    pinpoint: rule 1.08 (6) (a)
+    text: (a) the availability of telephone conference or video conference facilities;
+    text_sha256: a4489989d11dee1f34fb7a099bb9746c20ebdfac5f61ef6a5b1a0fa0130d055b
+    source_lines:
+    - 18
+  - key: subrule-6.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-6
+    pinpoint: rule 1.08 (6) (b)
+    text: (b) the general principle that evidence and argument should be presented orally in open court;
+    text_sha256: 73f1d034afc483e2df4161d1b6b36890f042698330fa3a89605a11296f06ceef
+    source_lines:
+    - 19
+  - key: subrule-6.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-6
+    pinpoint: rule 1.08 (6) (c)
+    text: (c) the importance of the evidence to the determination of the issues in the case;
+    text_sha256: 65ba2cee18ca7d42643ed4ed299f18b04d4e71268c5e3e4b0d97bc1cd80a1d89
+    source_lines:
+    - 20
+  - key: subrule-6.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-6
+    pinpoint: rule 1.08 (6) (d)
+    text: (d) the effect of a telephone conference or video conference on the court’s ability to make
+      findings, including determinations about the credibility of witnesses;
+    text_sha256: 0bc343234c40d198c0b12b666884081d560c1bf3347841d398839b5285ad22c9
+    source_lines:
+    - 21
+  - key: subrule-6.clause-e
+    kind: clause
+    label: (e)
+    parent_key: subrule-6
+    pinpoint: rule 1.08 (6) (e)
+    text: (e) the importance in the circumstances of the case of observing the demeanour of a witness;
+    text_sha256: e8d4be5dd8494df7710b7c81e8fe47895bf56ea1e5354d5af352715240e7365a
+    source_lines:
+    - 22
+  - key: subrule-6.clause-f
+    kind: clause
+    label: (f)
+    parent_key: subrule-6
+    pinpoint: rule 1.08 (6) (f)
+    text: (f) whether a party, witness or lawyer for a party is unable to attend by a method because of
+      infirmity, illness or any other reason;
+    text_sha256: 1c0a18476d5602c87e08f5f3f1a95bdedb7ef32b6b167807d0807b85ea96299b
+    source_lines:
+    - 23
+  - key: subrule-6.clause-g
+    kind: clause
+    label: (g)
+    parent_key: subrule-6
+    pinpoint: rule 1.08 (6) (g)
+    text: (g) the balance of convenience between any party wishing the telephone conference or video conference
+      and any party or parties opposing; and
+    text_sha256: b9857a8c3e65ff3b28af6fc15eae589b6d8fdb846e55d3ac236531b46622852d
+    source_lines:
+    - 24
+  - key: subrule-6.clause-h
+    kind: clause
+    label: (h)
+    parent_key: subrule-6
+    pinpoint: rule 1.08 (6) (h)
+    text: (h) any other relevant matter. O. Reg. 689/20, s. 1; O. Reg. 526/21, s. 1 (3, 4).
+    text_sha256: e3cad5bbad26b0db1653e2c1eed40ad4eb8543b3cf219b0d000f3a936fe5f175
+    source_lines:
+    - 25
+  - key: subrule-7
+    kind: subrule
+    label: (7)
+    pinpoint: rule 1.08 (7)
+    heading: No Objection
+    heading_source_line: 26
+    text: (7) If no notice of objection is filed, the parties are deemed to have agreed to attendance
+      by the proposed method and, unless the court directs otherwise, the hearing or step shall proceed
+      by that method. O. Reg. 689/20, s. 1.
+    text_sha256: 26703a4e5b57d996c288c28182294f5d856d2147942eca25ddc4bdfc039601da
+    source_lines:
+    - 27
+  - key: subrule-8
+    kind: subrule
+    label: (8)
+    pinpoint: rule 1.08 (8)
+    heading: Attendance at Mediations, Oral Examinations
+    heading_source_line: 28
+    text: '(8) In the case of a mediation under Rule 24.1, 75.1 or 75.2 or of any step to which Rule 34
+      applies, the mediation or step shall be held by a method of attendance referred to in subrule (1)
+      determined in accordance with the following rules:'
+    text_sha256: 760c047fec7c5bdf9512ccb4c9c7a6ce754881b205a975f00e4691810f41e472
+    source_lines:
+    - 29
+  - key: subrule-8.paragraph-1
+    kind: paragraph
+    label: '1.'
+    parent_key: subrule-8
+    pinpoint: rule 1.08 (8), paragraph 1
+    text: 1. If the parties and any other person who is required to attend the mediation or step agree
+      on the method of attendance, the mediation or step shall be held by that method.
+    text_sha256: 17057075120ad1d26e917896ee4f49aa3d9fab762982372ba07060a9d6295e8c
+    source_lines:
+    - 30
+  - key: subrule-8.paragraph-2
+    kind: paragraph
+    label: '2.'
+    parent_key: subrule-8
+    pinpoint: rule 1.08 (8), paragraph 2
+    text: 2. If the parties and any other person who is required to attend the mediation or step fail
+      to agree on the method of attendance,
+    text_sha256: 41ab1120120466496677bbfaa8de3fb084bf2426ff3eaddc84eb20e984331871
+    source_lines:
+    - 31
+  - key: subrule-8.paragraph-2.paragraph-i
+    kind: paragraph
+    label: i.
+    parent_key: subrule-8.paragraph-2
+    pinpoint: rule 1.08 (8), paragraph 2/i
+    text: i. in the case of a mediation to be held under Rule 24.1 or a step to which Rule 34 applies,
+      one of the parties shall request a case conference under rule 50.13 for an order directing the method
+      of attendance, or
+    text_sha256: 743556cf9e1c1f7aa3cd567e53c4da48e2499deda7891583a04aee8f15256afd
+    source_lines:
+    - 32
+  - key: subrule-8.paragraph-2.paragraph-ii
+    kind: paragraph
+    label: ii.
+    parent_key: subrule-8.paragraph-2
+    pinpoint: rule 1.08 (8), paragraph 2/ii
+    text: ii. in the case of a mediation to be held under Rule 75.1 or 75.2, the court shall, on the motion
+      for directions under rule 75.1.05 or 75.2.03, as the case may be, make an order directing the method
+      of attendance.
+    text_sha256: 822e2acdd64d621a9fd12297e3a10cd1cda1d0306e55e45c8adb1772639be064
+    source_lines:
+    - 33
+  - key: subrule-8.paragraph-3
+    kind: paragraph
+    label: '3.'
+    parent_key: subrule-8
+    pinpoint: rule 1.08 (8), paragraph 3
+    text: 3. In making an order directing the method of attendance, the court shall consider any applicable
+      factors listed in subrule (6). O. Reg. 526/21, s. 1 (5).
+    text_sha256: 89b6a97b69b0d496c1a22c3252dfdbca73317256fc3bfa92889354665468c426
+    source_lines:
+    - 34
+  - key: subrule-9
+    kind: subrule
+    label: (9)
+    pinpoint: rule 1.08 (9)
+    heading: Transition, References under the Solicitors Act
+    heading_source_line: 35
+    text: (9) Rule 1.08.1, as it read immediately before it was revoked, continues to apply with respect
+      to a reference under the Solicitors Act of a lawyer’s bill for assessment, if a party to the reference
+      made a request under that rule before the day section 1 of Ontario Regulation 689/20 came into force.
+      O. Reg. 689/20, s. 1.
+    text_sha256: 49388fac3bcb5cec6f02e714f7bc2081c9e734a2349f22d26e1b283ff29644f1
+    source_lines:
+    - 36
+- number: 1.08.1
+  title: Revoked
+  order: 9
+  status: revoked
+  text: '1.08.1 Revoked: O. Reg. 689/20, s. 1.'
+  text_sha256: 1471bb516aa71b0bccbc129a06ab240c904b14ad307e6565561b56f9aebf21bc
+  official_locator: https://www.ontario.ca/laws/regulation/900194
+- number: '1.09'
+  title: Communications out of Court
+  order: 10
+  status: in_force
+  text: |-
+    1.09 When a proceeding is pending before the court, no party to the proceeding and no party’s lawyer shall communicate about the proceeding with a judge or associate judge out of court, directly or indirectly, unless,
+    (a) all the parties consent, in advance, to the out-of-court communication; or
+    (b) the court directs otherwise. O. Reg. 132/04, s. 2; O. Reg. 438/08, s. 66; O. Reg. 711/20, s. 2; O. Reg. 383/21, s. 15.
+  text_sha256: 5de07f1543cfcd8e49cd98fdeb401898ebf019f15405ef452ccd8fb79b79ae23
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK10
+  root_source_lines:
+  - 1
+  passages:
+  - key: clause-a
+    kind: clause
+    label: (a)
+    pinpoint: rule 1.09 (a)
+    text: (a) all the parties consent, in advance, to the out-of-court communication; or
+    text_sha256: 54ee2c9a2d2490bf9d663242586d0bd10e3b0426fc919065fd936c14030c341f
+    source_lines:
+    - 2
+  - key: clause-b
+    kind: clause
+    label: (b)
+    pinpoint: rule 1.09 (b)
+    text: (b) the court directs otherwise. O. Reg. 132/04, s. 2; O. Reg. 438/08, s. 66; O. Reg. 711/20,
+      s. 2; O. Reg. 383/21, s. 15.
+    text_sha256: cab715b4d7c7069eab376579078508b7aaadc009c0e0c28877dcd0de499f9e55
+    source_lines:
+    - 3
+as_of_date: 2026-09-01
+verified_on: 2026-09-03
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK1

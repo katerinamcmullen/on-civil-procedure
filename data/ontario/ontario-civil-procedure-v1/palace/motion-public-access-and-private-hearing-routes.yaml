@@ -1,0 +1,64 @@
+issue_id: issue.motion-public-access-and-private-hearing-routes
+name: Motion public access and private-hearing routes
+scope: >-
+  The Rule 37.11 categories permitting a motion hearing without the public,
+  the ordinary open-hearing rule, and the required record when the Rule's
+  incorporated external exception applies.
+aliases:
+  - Rule 37.11 motion heard without public
+  - motion hearing open to public
+  - written urgent remote conference or single appellate judge motion
+  - private motion hearing leave endorsement
+stages:
+  - determining motion hearing access
+postures:
+  - a motion may be determined without oral argument
+  - urgency makes a public hearing impractical
+  - a remote conference or pre-trial conference is used
+  - a motion is before one appellate judge
+  - an external open-court exception may apply
+entry_cues:
+  - five without-public motion categories
+  - all other motions open to public
+  - leave recorded on motion notice
+  - separate Rule 59.02 endorsement document
+governing_tests:
+  - Does the motion fit one of the five stated without-public categories?
+  - If not, does the external exception incorporated by Rule 37.11 apply?
+  - Was leave recorded on the notice or in a Rule 59.02-compliant document?
+factual_forks:
+  - Any one of five Rule 37.11 categories permits absence of the public.
+  - Other motions remain public unless the incorporated external exception applies.
+  - An exception requires the presiding decision-maker to record leave by one of two routes.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.motions-and-applications
+  - relation: affects
+    target_kind: issue
+    target_id: issue.written-motion-routes-and-response
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.motion-disposition-and-expedited-proceeding
+  - relation: affects
+    target_kind: issue
+    target_id: issue.order-effect-and-endorsement
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-37.11
+completeness_items:
+  - All five without-public categories in subrule 37.11 (1).
+  - The default public-hearing rule and incorporated external exception in subrule 37.11 (2).
+  - Both permitted routes for recording leave under subrule 37.11 (2).
+limits:
+  - >-
+    This room does not determine urgency, practicality, hearing mode, public
+    access, the incorporated external exception, or endorsement compliance.
+  - >-
+    It does not close a hearing, grant leave, prepare an endorsement, apply
+    external law or court rules, or predict a hearing-access decision.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK377

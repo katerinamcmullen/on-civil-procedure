@@ -1,0 +1,69 @@
+issue_id: issue.interpleader-property-claimants-and-availability
+name: Interpleader property, claimants, and availability
+scope: >-
+  Rules 43.01 and 43.02 defining property and claimants for interpleader and
+  identifying the ordinary adverse-claim and Rule 60.13 eligibility routes.
+aliases:
+  - Rule 43 interpleader availability
+  - interpleader personal property or debt
+  - adverse claims no beneficial interest
+  - enforcement interpleader claimants
+stages:
+  - identifying an interpleader route
+postures:
+  - two or more people make adverse claims to property
+  - a neutral holder has only a lien for costs fees or expenses
+  - an eligible Rule 60.13 claimant seeks an interpleader order
+entry_cues:
+  - property includes personal property and debt
+  - ordinary or enforcement claimants
+  - two or more adverse claims
+  - no beneficial interest other than permitted lien
+  - willing to deposit property or follow court disposition
+governing_tests:
+  - Is the subject personal property or a debt within Rule 43?
+  - Which claimant definition applies to the proposed route?
+  - Have at least two other persons made adverse claims to the property?
+  - Does the holder lack beneficial interest other than a permitted lien?
+  - Is the holder willing to deposit or dispose of the property as directed?
+  - Is the person eligible under the Rule 60.13 route?
+factual_forks:
+  - Rule 43 property includes a debt.
+  - Ordinary interpleader claimants are each person claiming the property.
+  - Enforcement interpleader adds the debtor and every creditor with filed process.
+  - General holder eligibility and Rule 60.13 claimant eligibility are distinct routes.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.remedies-and-discretionary-relief
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.interpleader-application-motion-and-evidence
+  - relation: affects
+    target_kind: issue
+    target_id: issue.sheriff-property-claim-interpleader-route
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-43.01
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-43.02
+completeness_items:
+  - The personal-property and debt definition in subrule 43.01 (1).
+  - Every ordinary- and enforcement-route claimant category in subrule 43.01 (2).
+  - >-
+    Adverse claims, limited beneficial interest, permitted lien, deposit, and
+    court-directed disposition requirements in subrule 43.02 (1).
+  - The Rule 60.13 eligibility route in subrule 43.02 (2).
+limits:
+  - >-
+    This room does not determine ownership, adverse claims, beneficial interest,
+    lien validity, willingness, Rule 60.13 entitlement, or eligibility for relief.
+  - >-
+    It does not identify all claimants, hold or dispose of property, obtain an
+    order, decide competing rights, apply external law, or link forms.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK420

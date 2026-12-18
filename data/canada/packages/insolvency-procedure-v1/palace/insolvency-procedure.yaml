@@ -1,0 +1,29 @@
+issue_id: issue.canada-insolvency-procedure
+name: Canadian insolvency procedure
+scope: >-
+  Federal bankruptcy, insolvency, restructuring and winding-up legislation;
+  current OSB forms; and Ontario Commercial List and Toronto bankruptcy
+  procedural material.
+aliases:
+- bankruptcy and insolvency procedure
+- CCAA and Commercial List procedure
+stages:
+- identifying the governing insolvency procedure or official form
+postures:
+- federal insolvency legislation, a prescribed form, or Ontario court procedure must be located
+entry_cues:
+- BIA, CCAA, WURA, Commercial List, bankruptcy registrar, or OSB form
+edges:
+- relation: part_of
+  target_kind: issue
+  target_id: issue.forms-and-filing
+completeness_items:
+- Current official federal authorities, OSB forms, and Ontario Commercial List and bankruptcy materials included in this package.
+limits:
+- This room retrieves official procedural material; it does not select, complete, serve, file, or apply a form.
+- It does not include insolvency caselaw or decide substantive entitlement or outcome.
+coverage: reviewed
+as_of_date: 2026-08-31
+verified_on: 2026-08-31
+verification_status: verified
+official_source: https://laws-lois.justice.gc.ca/eng/acts/B-3/

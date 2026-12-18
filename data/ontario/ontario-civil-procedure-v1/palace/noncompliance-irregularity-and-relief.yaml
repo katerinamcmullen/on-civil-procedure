@@ -1,0 +1,48 @@
+issue_id: issue.noncompliance-irregularity-and-relief
+name: Non-compliance irregularity and relief
+scope: >-
+  Effect of Rules non-compliance, amendment or relief, restricted setting aside,
+  and protection against wrong-originating-process nullity under Rule 2.01.
+aliases:
+  - procedural irregularity not nullity
+  - amend or cure noncompliance just terms
+  - set aside step document order interest of justice
+  - wrong originating process cannot be set aside
+stages:
+  - responding to non-compliance with the Rules
+postures:
+  - a proceeding step document or order did not comply
+  - the wrong kind of originating process was used
+entry_cues:
+  - irregularity rather than nullity
+  - necessary amendment or other relief
+  - setting aside only where necessary in interest of justice
+governing_tests:
+  - What proceeding, step, document, or order failed to comply?
+  - What amendment or relief would secure a just determination of the real dispute?
+  - Is setting aside necessary in the interest of justice, and to what extent?
+  - Is the attack based only on using the wrong originating process?
+factual_forks:
+  - Non-compliance ordinarily creates an irregularity rather than automatic nullity.
+  - A wrong choice among originating processes cannot itself justify setting that process aside.
+edges:
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.attacking-irregularity-and-dispensing-with-compliance
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-2.01
+completeness_items:
+  - Irregularity, relief, and restricted setting-aside powers under subrule 2.01 (1).
+  - Wrong-originating-process protection under subrule 2.01 (2).
+limits:
+  - >-
+    This room does not determine non-compliance, prejudice, just terms, the
+    interest of justice, or whether relief should be granted.
+  - >-
+    It does not amend, cure, validate, or set aside anything.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK12

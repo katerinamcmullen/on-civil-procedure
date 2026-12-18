@@ -1,0 +1,67 @@
+issue_id: issue.trial-witness-attendance
+name: Trial witness attendance
+scope: >-
+  Summonsing an Ontario trial witness, the distinct interprovincial subpoena
+  form, and an attendance order for a material witness in custody under Rules
+  53.04, 53.05, and 53.06.
+aliases:
+  - Rule 53.04 Compelling Attendance at Trial
+  - Rule 53.05 Interprovincial Subpoena
+  - Rule 53.06 Witness in Custody
+stages:
+  - trial preparation
+  - trial
+postures:
+  - a person in Ontario is required as a trial witness
+  - a trial witness may be required to produce specified material
+  - a witness is outside Ontario
+  - a material witness is in custody
+  - a properly summoned witness fails to attend or remain
+entry_cues:
+  - Rule 53.04 summons to witness
+  - Rule 53.05 interprovincial subpoena
+  - Rule 53.06 witness in custody
+governing_tests:
+  - Is the proposed witness in Ontario, outside Ontario, or in custody?
+  - Does the summons require attendance alone or also specified material?
+  - Was personal service accompanied by payment or tender of attendance money?
+  - Is an original record being demanded where a certified copy can prove it?
+  - Did a properly summoned material witness fail to attend or remain?
+factual_forks:
+  - A witness in Ontario may be served with a summons to attend and produce specified material.
+  - An original provable by certified copy engages a leave requirement.
+  - Personal service and simultaneous attendance money are required for the Ontario summons route.
+  - An outside-Ontario witness and a witness in custody have distinct Rule 53 routes.
+  - Failure by a properly summoned material witness engages presiding-judge powers.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.trial-and-evidence
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-53.04
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-53.05
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-53.06
+completeness_items:
+  - Ontario summons content, issuance, service, proof, duration, and sanctions under Rule 53.04.
+  - The interprovincial subpoena form specified by Rule 53.05.
+  - The attendance order for a material witness in custody under Rule 53.06.
+limits:
+  - >-
+    This room does not decide whether evidence is material, whether demanded
+    material relates to the action, whether a certified copy can prove a
+    record, or whether an arrest, detention, release, or costs order should be
+    made.
+  - >-
+    It does not supply Forms 53A to 53D, calculate attendance money or fees,
+    or state the requirements of the Interprovincial Summonses Act or the
+    Administration of Justice Act.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK512

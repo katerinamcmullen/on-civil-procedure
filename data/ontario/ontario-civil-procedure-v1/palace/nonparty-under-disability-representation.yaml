@@ -1,0 +1,51 @@
+issue_id: issue.nonparty-under-disability-representation
+name: Non-party under disability representation
+scope: >-
+  Court-authorized separate representation for a minor non-party and appointment
+  of a litigation guardian for another incapable non-party under Rule 7.04.
+aliases:
+  - minor nonparty separate legal representative
+  - Children's Lawyer proper person willing able
+  - incapable adult nonparty litigation guardian
+  - Public Guardian and Trustee nonparty representation
+stages:
+  - considering representation of an affected non-party
+postures:
+  - a minor non-party's interests may require separate representation
+  - another mentally incapable non-party's interests may require representation
+entry_cues:
+  - court opinion that interests require separate representation
+  - Children's Lawyer requested and authorized
+  - proper person willing and able
+  - Public Guardian and Trustee appointed as litigation guardian
+governing_tests:
+  - Is the affected non-party a minor or another mentally incapable person?
+  - In the court's opinion, do the person's interests require separate representation?
+  - Is the public office or another proper person willing and able to act?
+  - >-
+    Does the route require authorization as legal representative or appointment
+    as litigation guardian?
+factual_forks:
+  - A minor non-party receives a legal representative through request and authorization.
+  - Another incapable non-party receives an appointed litigation guardian.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.parties-and-joinder
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-7.04
+completeness_items:
+  - Minor non-party representation trigger and both representative choices under subrule 7.04 (2).
+  - Other incapable non-party trigger and both guardian choices under subrule 7.04 (3).
+limits:
+  - >-
+    This room does not determine age, capacity, interests, need for separate
+    representation, fitness, willingness, ability, or which representative to use.
+  - >-
+    It does not request, authorize, appoint, retain, instruct, or represent a non-party.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK73

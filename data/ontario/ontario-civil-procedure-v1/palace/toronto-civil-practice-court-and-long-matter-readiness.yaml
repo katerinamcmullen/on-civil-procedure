@@ -1,0 +1,73 @@
+issue_id: issue.toronto-civil-practice-court-and-long-matter-readiness
+name: Toronto Civil Practice Court and long-matter readiness
+scope: >-
+  Matters routed through Civil Practice Court, pre-hearing timetable and
+  completion requirements, and long-matter status, confirmation, and readiness.
+stages:
+  - scheduling a long, summary-judgment, board-appeal, or urgent judge matter
+  - confirming and checking readiness before its hearing
+postures:
+  - the matter is within a mandatory CPC category
+  - pre-hearing steps are not yet complete
+  - a long-matter status or confirmation date is approaching
+  - the court or parties identify that the matter is not ready
+factual_forks:
+  - The listed matter categories use CPC.
+  - Parties seek an agreed timetable before the CPC attendance.
+  - A hearing date follows completion of preceding steps, including factums.
+  - Long-matter status is reported 30 calendar days before the hearing.
+  - Confirmation and contact details are due 10 business days before the hearing.
+  - An unready matter may receive further scheduling directions.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.toronto-motion-and-application-date-security
+  - relation: affects
+    target_kind: issue
+    target_id: issue.toronto-motion-confirmation-timing
+  - relation: affects
+    target_kind: issue
+    target_id: issue.toronto-time-sensitive-filing-and-urgent-judge-request
+  - relation: affects
+    target_kind: issue
+    target_id: issue.summary-judgment-movants-timing-and-scope
+  - relation: affects
+    target_kind: issue
+    target_id: issue.motion-county-and-hearing-date
+  - relation: affects
+    target_kind: issue
+    target_id: issue.application-place-date-and-counterapplication
+  - relation: affects
+    target_kind: issue
+    target_id: issue.case-management-conferences
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-civil-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-civil-30-to-31-cpc-and-long-matters
+completeness_items:
+  - CPC matter categories, purposes, sitting schedule, and remote mode.
+  - Consent effort, Calendly request, shared notice, and agreed timetable.
+  - Second-attendance hearing-date completion gate.
+  - Thirty-calendar-day status report and 10-business-day confirmation package.
+  - One-week court readiness check and possible scheduling directions.
+limits:
+  - >-
+    This room does not classify a matter, calculate a date, assess readiness,
+    approve a timetable, assign a judge, or decide scheduling directions.
+  - >-
+    It does not request, schedule, report, confirm, contact, attend, manage, hear,
+    or decide a matter.
+coverage: reviewed
+as_of_date: 2025-10-14
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-toronto-region/#D2_Civil_Matters_before_a_Judge

@@ -1,0 +1,66 @@
+issue_id: issue.evidence-by-witnesses-and-affidavit
+name: Evidence by witnesses and affidavit
+scope: >-
+  The ordinary mode of witness examination at trial, the trial judge's control
+  over questioning, witness interpreters, and the affidavit-evidence route in
+  Rules 53.01 and 53.02.
+aliases:
+  - Rule 53.01 Evidence by Witnesses
+  - Rule 53.02 Evidence by Affidavit
+  - Rule 53.01 interpreter
+stages:
+  - trial preparation
+  - trial
+postures:
+  - a witness is expected to give evidence at trial
+  - the mode of witness questioning is in issue
+  - a witness requires an interpreter
+  - evidence of a witness or proof of a fact or document may be given by affidavit
+  - an adverse party requires the deponent to attend for cross-examination
+entry_cues:
+  - Rule 53.01 oral examination and questioning
+  - Rule 53.01 witness interpreter requirements
+  - Rule 53.02 affidavit evidence
+  - attendance of an affidavit deponent for cross-examination
+governing_tests:
+  - Do the Rules provide an alternative to oral examination in court?
+  - Does the witness appear unwilling or unable to give responsive answers?
+  - Does the witness require an interpreter under subrule 53.01 (5)?
+  - Does an adverse party reasonably require the deponent to attend trial for cross-examination?
+  - Was the affidavit-evidence order made before trial?
+factual_forks:
+  - Oral examination in court is the ordinary mode unless the Rules provide otherwise.
+  - The trial judge has the stated controls over questioning, recall, and leading questions.
+  - The calling party ordinarily provides a required interpreter.
+  - A reasonable requirement for cross-examination limits the affidavit-evidence route.
+  - The trial judge may revisit a pretrial affidavit-evidence order in the interest of justice.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.trial-and-evidence
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-53.01
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-53.02
+completeness_items:
+  - Oral examination, trial-judge control, recall, leading questions, and interpreter requirements under Rule 53.01.
+  - The affidavit-evidence order, cross-examination limit, and trial-judge review under Rule 53.02.
+limits:
+  - >-
+    This room does not decide whether a question is vexatious or irrelevant,
+    whether a witness is unwilling or unable to answer, or whether an
+    interpreter is competent or independent.
+  - >-
+    It does not decide whether attendance for cross-examination is reasonably
+    required, whether the interest of justice requires varying an order, or
+    whether evidence is otherwise admissible.
+  - >-
+    It does not predict a ruling, conduct witness preparation, or cover expert
+    evidence, summonses, attendance money, other evidence law, or forms.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK509

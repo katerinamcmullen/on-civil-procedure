@@ -1,0 +1,45 @@
+issue_id: issue.trial-and-evidence
+name: Trial and evidence
+scope: >-
+  Questions about preparing for and conducting a trial in an Ontario Superior
+  Court civil proceeding, including the trial stream, witnesses, exhibits,
+  expert evidence, evidentiary objections, and jury or non-jury procedure.
+aliases:
+  - civil trial procedure
+  - witnesses and exhibits
+  - expert evidence
+  - jury or non-jury trial
+stages:
+  - trial preparation
+  - trial
+postures:
+  - an action has been or may be set down for trial
+  - witnesses or exhibits are being prepared
+  - expert or other opinion evidence is contemplated
+  - an evidentiary or trial-procedure question has arisen
+entry_cues:
+  - what trial stream or hearing format is contemplated
+  - which witnesses, exhibits, or expert materials may be used
+  - whether an objection or request for a ruling is anticipated
+  - whether a jury-related question is involved
+  - how an item of evidence is being treated procedurally
+rule_groups:
+  - "46"
+  - "47"
+  - "48"
+  - "52"
+  - "53"
+  - "76"
+limits:
+  - >-
+    This room does not decide admissibility, relevance, privilege, a burden or
+    standard of proof, witness compellability or credibility, expert
+    qualification, jury availability, or the order of trial.
+  - >-
+    It does not determine facts, assess the merits, prepare evidence, predict a
+    ruling or outcome, or resolve trial scheduling and regional directions.
+coverage: skeleton
+as_of_date: 2026-07-30
+verified_on: 2026-08-04
+verification_status: needs_review
+official_source: https://www.ontario.ca/laws/regulation/900194

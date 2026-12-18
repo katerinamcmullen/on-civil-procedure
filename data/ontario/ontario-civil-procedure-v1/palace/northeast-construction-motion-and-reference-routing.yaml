@@ -1,0 +1,54 @@
+issue_id: issue.northeast-construction-motion-and-reference-routing
+name: Northeast construction motion and reference routing
+scope: >-
+  Sudbury construction-lien motion routing before a reference and the
+  region-wide associate-judge route after a reference has been ordered.
+stages:
+  - routing a Northeast construction-lien motion or hearing
+postures:
+  - the action is in Sudbury and no reference has been ordered
+  - relief may be exclusive to a judge under the Construction Act
+  - a matter may proceed without notice by payment into court
+  - a reference to an associate judge has been ordered anywhere in the region
+factual_forks:
+  - Sudbury pre-reference motions go to an associate judge unless jurisdiction is judge-exclusive.
+  - A without-notice motion to vacate a lien by payment into court is an example of the Sudbury route.
+  - After an associate-judge reference, every motion and hearing in the action goes to an associate judge.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.northeast-construction-first-pretrial-and-readiness-order
+  - relation: affects
+    target_kind: issue
+    target_id: issue.motion-adjudicator-jurisdiction
+  - relation: affects
+    target_kind: issue
+    target_id: issue.directing-a-reference
+  - relation: affects
+    target_kind: issue
+    target_id: issue.motion-notice-service-and-without-notice-orders
+  - relation: affects
+    target_kind: issue
+    target_id: issue.payment-into-court-documents-direction-and-receipt
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-northeast-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-northeast-pd-16-to-17-construction-routing
+completeness_items:
+  - Sudbury, no-reference, and judge-exclusive branches.
+  - Without-notice payment-into-court example.
+  - Region-wide post-reference motion and hearing route.
+limits:
+  - This room does not determine Construction Act jurisdiction, notice, security, or reference status.
+  - It does not bring, route, refer, vacate, hear, or decide a matter.
+coverage: reviewed
+as_of_date: 2026-05-01
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-for-the-northeast-region/#E_Construction_Liens

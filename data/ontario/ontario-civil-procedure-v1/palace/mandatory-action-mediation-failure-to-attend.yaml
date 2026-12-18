@@ -1,0 +1,49 @@
+issue_id: issue.mandatory-action-mediation-failure-to-attend
+name: Mandatory action-mediation failure to attend
+scope: >-
+  Cancellation and immediate coordinator filing when a party's first-30-minute
+  absence makes the scheduled mediation impractical under Rule 24.1.12.
+aliases:
+  - Rule 24.1 party fails attend first 30 minutes
+  - impractical scheduled mediation cancel
+  - certificate non-compliance filed coordinator
+stages:
+  - responding to non-attendance at the scheduled session
+postures:
+  - a party did not attend within the first thirty minutes
+entry_cues:
+  - appointed session start time
+  - impracticality from party absence
+  - cancellation and immediate certificate
+governing_tests:
+  - Did a party fail to attend within the first thirty minutes after the appointed start?
+  - Did that absence make conducting the scheduled session impractical?
+  - Did the mediator cancel and immediately file the prescribed certificate with the coordinator?
+factual_forks:
+  - Absence alone is not enough; it must make the scheduled mediation impractical.
+  - Once both conditions hold, cancellation and immediate filing follow.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.mandatory-action-mediation-attendance-insurer-and-settlement-authority
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.mandatory-action-mediation-noncompliance-referral-and-remedies
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-24.1.12
+completeness_items:
+  - Scheduled session, party, absence, appointed start, first thirty minutes, and impracticality.
+  - Mediator, cancellation, immediacy, prescribed certificate, filing, and coordinator.
+limits:
+  - >-
+    This room does not calculate the interval, establish attendance or
+    impracticality, validate a certificate, or determine later relief.
+  - >-
+    It does not attend or cancel a session, calculate time, prepare or file a
+    certificate, refer a matter, update a proceeding, or make an order.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK220

@@ -1,0 +1,51 @@
+issue_id: issue.central-west-short-motion-confirmation-and-resolution
+name: Central West short-motion confirmation and resolution
+scope: >-
+  Short civil motion confirmation timing, consultation, live-issue and
+  material identification, time estimates, leave requests, and upload.
+stages:
+  - consulting and confirming a Central West short civil motion
+postures:
+  - the moving or responding party will file a confirmation
+  - the parties must identify live issues and material
+  - late or nonconforming material requires leave
+  - no party files a confirmation
+factual_forks:
+  - The moving party confirms by 2 p.m. five business days before the hearing and the responding party by 10 a.m. three business days before.
+  - Pre-filing consultation covers hearing logistics and possible resolution unless a court order prohibits a self-represented party from communicating with another party.
+  - Only specific live issues and pinpointed review material belong in the confirmation.
+  - Total time includes the other party's argument.
+  - An unargued issue may be treated as abandoned.
+  - At least one accepted confirmation preserves the date and is then uploaded.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: affects
+    target_kind: issue
+    target_id: issue.noticed-motion-confirmation-and-consequences
+  - relation: affects
+    target_kind: issue
+    target_id: issue.application-confirmation-and-no-hearing-consequence
+  - relation: affects
+    target_kind: issue
+    target_id: issue.case-center-scope-uploads-and-deadlines
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-west-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-west-pd-44-to-52-civil-short-confirmation
+completeness_items:
+  - Moving-party and responding-party deadlines and missing-confirmation consequence.
+  - Consultation, issue, material, time, abandonment, and leave-request content.
+  - Accepted-confirmation Case Center upload.
+limits:
+  - This room does not calculate a deadline or decide abandonment, leave, or costs.
+  - It does not consult, confirm, vacate, file, or upload.
+coverage: reviewed
+as_of_date: 2026-06-01
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-for-the-central-west-region/#Confirmation_Forms

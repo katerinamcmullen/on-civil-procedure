@@ -1,0 +1,2818 @@
+rule_group_id: rule-group.scj-criminal-rules-40
+authority_id: authority.scj-criminal-rules
+number: '40'
+title: Summary Conviction Appeals
+order: 28
+status: in_force
+official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+provisions:
+- number: '40.01'
+  title: Definitions
+  order: 149
+  status: in_force
+  text: |-
+    40.01 In this rule, and in rules 41 and 42, unless the context requires otherwise,
+    accused means the accused before the appeal court; (l’accusé)
+    adjudication means
+    (a) in appeals under paragraph 813(a) of the Criminal Code,
+    (i) a conviction or order made against a defendant,
+    (ii) a sentence passed on a defendant, or
+    (iii) a verdict of unfit to stand trial or not criminally responsible on account of mental disorder;
+    (b) in appeals under paragraph 813(b) of the Criminal Code,
+    (i) an order that stays proceedings on an information or dismisses an information,
+    (ii) a sentence passed upon a defendant, or
+    (iii) a verdict of not criminally responsible on account of mental disorder or unfit to stand trial; and
+    (c) in appeals under subsection 830(1) of the Criminal Code, a conviction, judgment, verdict of acquittal, or verdict of not criminally responsible on account of mental disorder or of unfit to stand trial, or other final order or determination of a summary conviction court; (décision)
+    appeal means an appeal from a decision of a summary conviction court under Part XXVII of the Criminal Code; (appel)
+    appeal court means the Superior Court of Justice, and in the case of appeals under section 813 of the Criminal Code, means the Superior Court of Justice in the place where the adjudication under appeal was made; (cour d’appel)
+    appellant means
+    (a) in appeals under paragraph 813(a) of the Criminal Code, the defendant,
+    (b) in appeals under paragraph 813(b) of the Criminal Code, the informant, the Attorney General or the Attorney General’s agent;
+    (c) in appeals under subsection 830(1) of the Criminal Code, the person who has filed the appeal. (appellant)
+    Attorney General means either the Attorney General for the Province of Ontario where the prosecution was initiated or conducted by the Attorney General of Ontario, or, where the prosecution was initiated or conducted at the instance of the Government of Canada, the Attorney General of Canada, or the Director of Public Prosecutions appointed under subsection 3(1) of the Director of Public Prosecutions Act; (procureur général)
+    clerk of the appeal court means a clerk of the Superior Court of Justice and includes the Registrar and local registrars of the Superior Court of Justice;
+    convicted person includes a person who has been granted a discharge under section 730 of the Criminal Code; (personne condamnée)
+    counsel or counsel of record means a lawyer who is authorized to represent a party in relation to any legal proceedings, including a party to an appeal; (avocat ou avocat au dossier)
+    file means to file electronically with the court office; (déposer)
+    inmate appeal means an appeal by a person who is in custody at the time the notice of appeal is given and is not represented by counsel for the appeal; (appel d’un détenu)
+    judge means a judge of the appeal court; (juge)
+    summary conviction court means a court that has jurisdiction in the place where the proceedings under Part XXVII of the Criminal Code have arisen and is given jurisdiction over the proceedings by an enactment; (cour des poursuites sommaires)
+    trial court means the summary conviction court from or against whose adjudication an appeal is being taken; (tribunal de première instance)
+    upload means to upload to CaseLines or such other online platform directed to be used by the Court.
+  text_sha256: 871702b102cab5e903e48ec3c3e6098b30f0a3d50e2943bbff005c603d3045dd
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+  root_source_lines:
+  - 1
+  passages:
+  - key: definition-accused
+    kind: definition
+    label: accused
+    pinpoint: rule 40.01, definition “accused”
+    text: accused means the accused before the appeal court; (l’accusé)
+    text_sha256: b5e7f2e0a6120fe023b8b361c0a9439cb243cb2d118314e2666ea2ec14bb4bed
+    source_lines:
+    - 2
+  - key: definition-adjudication
+    kind: definition
+    label: adjudication
+    pinpoint: rule 40.01, definition “adjudication”
+    text: adjudication means
+    text_sha256: 2ea396b75f02c4b4e6edcfad33e9656516fdc7b16089c20257d209eae7e311d9
+    source_lines:
+    - 3
+  - key: definition-adjudication.clause-a
+    kind: clause
+    label: (a)
+    parent_key: definition-adjudication
+    pinpoint: rule 40.01, definition “adjudication” (a)
+    text: (a) in appeals under paragraph 813(a) of the Criminal Code,
+    text_sha256: d2a0b046f5c687e70ab62a94f134f1328d3543f2874d4062213a0f792c075de9
+    source_lines:
+    - 4
+  - key: definition-adjudication.clause-a.subclause-i
+    kind: subclause
+    label: (i)
+    parent_key: definition-adjudication.clause-a
+    pinpoint: rule 40.01, definition “adjudication” (a) (i)
+    text: (i) a conviction or order made against a defendant,
+    text_sha256: c4abb1631f8d800a2aca0dd702e3dfcab0fea9c638b33bcf21902a81cb6650c0
+    source_lines:
+    - 5
+  - key: definition-adjudication.clause-a.subclause-ii
+    kind: subclause
+    label: (ii)
+    parent_key: definition-adjudication.clause-a
+    pinpoint: rule 40.01, definition “adjudication” (a) (ii)
+    text: (ii) a sentence passed on a defendant, or
+    text_sha256: ea752add53d7bf6ef8ad490d0ceccf86a90b80e6a56bae148f8c6826e7e3c830
+    source_lines:
+    - 6
+  - key: definition-adjudication.clause-a.subclause-iii
+    kind: subclause
+    label: (iii)
+    parent_key: definition-adjudication.clause-a
+    pinpoint: rule 40.01, definition “adjudication” (a) (iii)
+    text: (iii) a verdict of unfit to stand trial or not criminally responsible on account of mental disorder;
+    text_sha256: 0defce8ac0c664d5b31909f0b55cdc1364996106f457d1d74eccf0eea5a20285
+    source_lines:
+    - 7
+  - key: definition-adjudication.clause-b
+    kind: clause
+    label: (b)
+    parent_key: definition-adjudication
+    pinpoint: rule 40.01, definition “adjudication” (b)
+    text: (b) in appeals under paragraph 813(b) of the Criminal Code,
+    text_sha256: a86071a5936d70a6021ab39b3a90b2505270ade026321905506ce0fdbbddc7c1
+    source_lines:
+    - 8
+  - key: definition-adjudication.clause-b.subclause-i
+    kind: subclause
+    label: (i)
+    parent_key: definition-adjudication.clause-b
+    pinpoint: rule 40.01, definition “adjudication” (b) (i)
+    text: (i) an order that stays proceedings on an information or dismisses an information,
+    text_sha256: ebd8ed6daaa9f3edb8a7c014ba59d577cbadc57e705ed9806774b576d3dd90bf
+    source_lines:
+    - 9
+  - key: definition-adjudication.clause-b.subclause-ii
+    kind: subclause
+    label: (ii)
+    parent_key: definition-adjudication.clause-b
+    pinpoint: rule 40.01, definition “adjudication” (b) (ii)
+    text: (ii) a sentence passed upon a defendant, or
+    text_sha256: 12294eb0741a1bd38e0f0e99bc66eddb9b2c1c5706e782f76b3b3d2331b1172e
+    source_lines:
+    - 10
+  - key: definition-adjudication.clause-b.subclause-iii
+    kind: subclause
+    label: (iii)
+    parent_key: definition-adjudication.clause-b
+    pinpoint: rule 40.01, definition “adjudication” (b) (iii)
+    text: (iii) a verdict of not criminally responsible on account of mental disorder or unfit to stand
+      trial; and
+    text_sha256: df58b9cf4a051f44876454ff2ecef12f4dd3d3637cd4de4afdad6a02b815ef81
+    source_lines:
+    - 11
+  - key: definition-adjudication.clause-c
+    kind: clause
+    label: (c)
+    parent_key: definition-adjudication
+    pinpoint: rule 40.01, definition “adjudication” (c)
+    text: (c) in appeals under subsection 830(1) of the Criminal Code, a conviction, judgment, verdict
+      of acquittal, or verdict of not criminally responsible on account of mental disorder or of unfit
+      to stand trial, or other final order or determination of a summary conviction court; (décision)
+    text_sha256: 0da1776e4f6de774a0726366df33476f7cb74fc08f22cc2e051c693fc3789a78
+    source_lines:
+    - 12
+  - key: definition-appeal
+    kind: definition
+    label: appeal
+    pinpoint: rule 40.01, definition “appeal”
+    text: appeal means an appeal from a decision of a summary conviction court under Part XXVII of the
+      Criminal Code; (appel)
+    text_sha256: a82cd27b4b3d11989219d9049d405cafcf437bcb17fd00ea51340991c11e75d4
+    source_lines:
+    - 13
+  - key: definition-appeal-court
+    kind: definition
+    label: appeal court
+    pinpoint: rule 40.01, definition “appeal court”
+    text: appeal court means the Superior Court of Justice, and in the case of appeals under section 813
+      of the Criminal Code, means the Superior Court of Justice in the place where the adjudication under
+      appeal was made; (cour d’appel)
+    text_sha256: a89ec198c161cf17f2ca951d1e7e8f889d1bba421bccebac44a0c4bff99616f1
+    source_lines:
+    - 14
+  - key: definition-appellant
+    kind: definition
+    label: appellant
+    pinpoint: rule 40.01, definition “appellant”
+    text: appellant means
+    text_sha256: aec9839e5b6b42aef20af9a3519595cfb4b1ab66a376c79e1c3a22473f30ee6c
+    source_lines:
+    - 15
+  - key: definition-appellant.clause-a
+    kind: clause
+    label: (a)
+    parent_key: definition-appellant
+    pinpoint: rule 40.01, definition “appellant” (a)
+    text: (a) in appeals under paragraph 813(a) of the Criminal Code, the defendant,
+    text_sha256: d69348341035ed2c5475512ae998cb93452f68d13eb7de3503f2a32951345555
+    source_lines:
+    - 16
+  - key: definition-appellant.clause-b
+    kind: clause
+    label: (b)
+    parent_key: definition-appellant
+    pinpoint: rule 40.01, definition “appellant” (b)
+    text: (b) in appeals under paragraph 813(b) of the Criminal Code, the informant, the Attorney General
+      or the Attorney General’s agent;
+    text_sha256: 34bebeb12103a7d682997aedc8e171cca3dbeebdf29081667a89fcc4746f369c
+    source_lines:
+    - 17
+  - key: definition-appellant.clause-c
+    kind: clause
+    label: (c)
+    parent_key: definition-appellant
+    pinpoint: rule 40.01, definition “appellant” (c)
+    text: (c) in appeals under subsection 830(1) of the Criminal Code, the person who has filed the appeal.
+      (appellant)
+    text_sha256: 789f3e831684fcbc4b3cd48d3fb2af42c5a37be2efb9f65656a6a5308ab373bd
+    source_lines:
+    - 18
+  - key: definition-attorney-general
+    kind: definition
+    label: Attorney General
+    pinpoint: rule 40.01, definition “Attorney General”
+    text: Attorney General means either the Attorney General for the Province of Ontario where the prosecution
+      was initiated or conducted by the Attorney General of Ontario, or, where the prosecution was initiated
+      or conducted at the instance of the Government of Canada, the Attorney General of Canada, or the
+      Director of Public Prosecutions appointed under subsection 3(1) of the Director of Public Prosecutions
+      Act; (procureur général)
+    text_sha256: 9e14d0bac852e258d768dbca983357fb786355442b17276c04909cf54ed7b929
+    source_lines:
+    - 19
+  - key: definition-clerk-of-the-appeal-court
+    kind: definition
+    label: clerk of the appeal court
+    pinpoint: rule 40.01, definition “clerk of the appeal court”
+    text: clerk of the appeal court means a clerk of the Superior Court of Justice and includes the Registrar
+      and local registrars of the Superior Court of Justice;
+    text_sha256: 01a2ef7f51b29107ed00694786f78a05991c552111ee5aa8c7fe2f8f341c93af
+    source_lines:
+    - 20
+  - key: definition-convicted-person
+    kind: definition
+    label: convicted person
+    pinpoint: rule 40.01, definition “convicted person”
+    text: convicted person includes a person who has been granted a discharge under section 730 of the
+      Criminal Code; (personne condamnée)
+    text_sha256: 424818f10de71f57b1709165d358ba9ae212e29255b45e645c3f8d1236ec6ab1
+    source_lines:
+    - 21
+  - key: definition-counsel-or-counsel-of-record
+    kind: definition
+    label: counsel or counsel of record
+    pinpoint: rule 40.01, definition “counsel or counsel of record”
+    text: counsel or counsel of record means a lawyer who is authorized to represent a party in relation
+      to any legal proceedings, including a party to an appeal; (avocat ou avocat au dossier)
+    text_sha256: b38da7dd736934531477d32cc7efb1fd688ffd02c35fb3f1d939bf9c7f108bfe
+    source_lines:
+    - 22
+  - key: definition-file
+    kind: definition
+    label: file
+    pinpoint: rule 40.01, definition “file”
+    text: file means to file electronically with the court office; (déposer)
+    text_sha256: 81677666fd82d443e449eb66fe0e244d01562f4cd8df01e5e281c4cc86709fcf
+    source_lines:
+    - 23
+  - key: definition-inmate-appeal
+    kind: definition
+    label: inmate appeal
+    pinpoint: rule 40.01, definition “inmate appeal”
+    text: inmate appeal means an appeal by a person who is in custody at the time the notice of appeal
+      is given and is not represented by counsel for the appeal; (appel d’un détenu)
+    text_sha256: c699b81e301bba68e22e21cbbc28574996f41c75a5c3ef5284ce07c57bc091ad
+    source_lines:
+    - 24
+  - key: definition-judge
+    kind: definition
+    label: judge
+    pinpoint: rule 40.01, definition “judge”
+    text: judge means a judge of the appeal court; (juge)
+    text_sha256: a439432328ec31a1ccf66ef85f28630712c87e12e39a4649815646de4a71fa62
+    source_lines:
+    - 25
+  - key: definition-summary-conviction-court
+    kind: definition
+    label: summary conviction court
+    pinpoint: rule 40.01, definition “summary conviction court”
+    text: summary conviction court means a court that has jurisdiction in the place where the proceedings
+      under Part XXVII of the Criminal Code have arisen and is given jurisdiction over the proceedings
+      by an enactment; (cour des poursuites sommaires)
+    text_sha256: 2699fdf47d6047eac1c91123586dd47d9214d85d3d9bae00d29596ad54637e5e
+    source_lines:
+    - 26
+  - key: definition-trial-court
+    kind: definition
+    label: trial court
+    pinpoint: rule 40.01, definition “trial court”
+    text: trial court means the summary conviction court from or against whose adjudication an appeal
+      is being taken; (tribunal de première instance)
+    text_sha256: 39b4d6717bf5cebe2edf7d6507e5929360ca71ee2ce22fd84ea5e566fb2805cf
+    source_lines:
+    - 27
+  - key: definition-upload
+    kind: definition
+    label: upload
+    pinpoint: rule 40.01, definition “upload”
+    text: upload means to upload to CaseLines or such other online platform directed to be used by the
+      Court.
+    text_sha256: acfaadb3f8035fa4495191e4f6546964c5547fe5503219eb30c6806d58e67b86
+    source_lines:
+    - 28
+- number: '40.02'
+  title: Application of the Rule
+  order: 150
+  status: in_force
+  text: 40.02 This rule applies to appeals as defined in rule 40.01 except otherwise provided by the Criminal
+    Code, any other Act of the Parliament of Canada or enactment made thereunder.
+  text_sha256: d417f6d02a4fbaba48162b27b140cac69a7372665425ba01e3378aafa1c125f4
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+- number: '40.03'
+  title: Extension or Abridgment of Time, Applications for Directions, and Orders without the Attendance
+    of Counsel
+  order: 151
+  status: in_force
+  text: |-
+    40.03 (1) Any time limited by this rule may be extended or abridged by a judge, in accordance with rule 3.02, except for the time limited by subrule 40.18(1) for a trial de novo where the time limit shall not be extended.
+    Factors Considered
+    (2) Factors the appeal court may consider for an extension or abridgement of time include, but are not limited to:
+    (a) whether the applicant has shown a bona fide intention to appeal within the appeal period;
+    (b) whether the applicant has accounted for or explained the delay;
+    (c) whether there is merit to the proposed appeal; and/or
+    (d) any other factors the appeal court considers relevant.
+    (3) Any party to an appeal or the clerk of the appeal court may apply to a judge for directions regarding the appeal, on notice to every other party.
+    Notice of Application
+    (4) Except in an inmate appeal, notice of an application to extend or abridge the time limit or for directions, unless on consent or otherwise directed by the appeal court, shall be served on every other party or as otherwise specified by this rule.
+    (5) Where an extension or abridgement of time relating to an inmate appeal is granted by a judge, the endorsement to that effect shall constitute an order extending or abridging the time.
+    (6) Except for an order for release from custody under section 816 of the Criminal Code, any order provided for in rules 40 to 42 may be made with the consent in writing of the parties, without the attendance of counsel.
+  text_sha256: 26f723eadeb9845132485705d2839d066b984e697227882a8d463a2019be2ca8
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 40.03 (1)
+    text: 40.03 (1) Any time limited by this rule may be extended or abridged by a judge, in accordance
+      with rule 3.02, except for the time limited by subrule 40.18(1) for a trial de novo where the time
+      limit shall not be extended.
+    text_sha256: 14a67ebe1c76c8af0ddaf7691b9d84fcf9638a71b018be3602181f3b0042878e
+    source_lines:
+    - 1
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 40.03 (2)
+    heading: Factors Considered
+    heading_source_line: 2
+    text: '(2) Factors the appeal court may consider for an extension or abridgement of time include,
+      but are not limited to:'
+    text_sha256: d5652c9a4178209e38c0bcecb53c0ee8e43c1e95f2187c22217df4516d577a4d
+    source_lines:
+    - 3
+  - key: subrule-2.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-2
+    pinpoint: rule 40.03 (2) (a)
+    text: (a) whether the applicant has shown a bona fide intention to appeal within the appeal period;
+    text_sha256: 2b8f463f26b833fff1253279856d68183aceabad1a1f994b9702a0a031e47ba4
+    source_lines:
+    - 4
+  - key: subrule-2.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-2
+    pinpoint: rule 40.03 (2) (b)
+    text: (b) whether the applicant has accounted for or explained the delay;
+    text_sha256: f3dbb7f0d790a87aea78df771e4f645608ce48807f4220ffbef76be8d57bc37f
+    source_lines:
+    - 5
+  - key: subrule-2.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-2
+    pinpoint: rule 40.03 (2) (c)
+    text: (c) whether there is merit to the proposed appeal; and/or
+    text_sha256: 330280b1eb1dafcf881efcd1fb94f8c47167447881462f5c7a0a1ae99eaf42d5
+    source_lines:
+    - 6
+  - key: subrule-2.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-2
+    pinpoint: rule 40.03 (2) (d)
+    text: (d) any other factors the appeal court considers relevant.
+    text_sha256: f807cb4e2de6818abfd71a58bf044ab0c2295be1186591d10f29329214bd4e52
+    source_lines:
+    - 7
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 40.03 (3)
+    text: (3) Any party to an appeal or the clerk of the appeal court may apply to a judge for directions
+      regarding the appeal, on notice to every other party.
+    text_sha256: c4046017e8a947df0dc1563615b2cef533de23734959e1d04b55cf64992e5380
+    source_lines:
+    - 8
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 40.03 (4)
+    heading: Notice of Application
+    heading_source_line: 9
+    text: (4) Except in an inmate appeal, notice of an application to extend or abridge the time limit
+      or for directions, unless on consent or otherwise directed by the appeal court, shall be served
+      on every other party or as otherwise specified by this rule.
+    text_sha256: 452f55cefdd1a9c6c07b1ade6217921f8960b673ae00462e4d713d86703be614
+    source_lines:
+    - 10
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 40.03 (5)
+    text: (5) Where an extension or abridgement of time relating to an inmate appeal is granted by a judge,
+      the endorsement to that effect shall constitute an order extending or abridging the time.
+    text_sha256: 1c859fc881c7b9e5c6fcb1ec0f7296ff23abef2406fd3e11f3ed87731eb66425
+    source_lines:
+    - 11
+  - key: subrule-6
+    kind: subrule
+    label: (6)
+    pinpoint: rule 40.03 (6)
+    text: (6) Except for an order for release from custody under section 816 of the Criminal Code, any
+      order provided for in rules 40 to 42 may be made with the consent in writing of the parties, without
+      the attendance of counsel.
+    text_sha256: 6554c020334307fc5a071461c1cca9f0c82a87d6a564a4f5651072d0d43c2ee1
+    source_lines:
+    - 12
+- number: '40.04'
+  title: Form of Appeal
+  order: 152
+  status: in_force
+  text: |-
+    40.04 (1) The notice of appeal shall be in the following forms:
+    (a) The notice of appeal in an inmate appeal shall be in Form 20 to the Criminal Appeal Rules of the Court of Appeal for Ontario, with necessary modifications.
+    (b) The notice of appeal in any other appeal by a convicted person shall be in Form 2 to the Criminal Proceeding Rules.
+    (c) A notice of appeal by the Attorney General shall be in Form 2 to the Criminal Proceeding Rules, with necessary modifications.
+    Notice of Appeal Contents
+    (2) All notices of appeal shall be:
+    (a) dated and signed by the appellant, or the counsel of record of the appellant, and
+    (b) directed to the clerk of the appeal court.
+    Constitutional Question
+    (3) Where a notice of appeal raises a constitutional question as set out in section 109 of the Courts of Justice Act, the notice shall be titled “Notice of Appeal and Constitutional Question” and shall be served and filed in accordance with rule 40.06.
+  text_sha256: 6850237fb0b7013e861c867c46a8ae1fb3162f7b7d95a10dac181112b321d4f3
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 40.04 (1)
+    text: '40.04 (1) The notice of appeal shall be in the following forms:'
+    text_sha256: 0345f3c11d0fb64620df0dd6239de4105de38dfba82cfc6ebd73ccbd587eda27
+    source_lines:
+    - 1
+  - key: subrule-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1
+    pinpoint: rule 40.04 (1) (a)
+    text: (a) The notice of appeal in an inmate appeal shall be in Form 20 to the Criminal Appeal Rules
+      of the Court of Appeal for Ontario, with necessary modifications.
+    text_sha256: 97f772b59ecf8d9d43e165449cc044924b86d3058fcca23bc4b6d9c6e2e48d7c
+    source_lines:
+    - 2
+  - key: subrule-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1
+    pinpoint: rule 40.04 (1) (b)
+    text: (b) The notice of appeal in any other appeal by a convicted person shall be in Form 2 to the
+      Criminal Proceeding Rules.
+    text_sha256: cd883002e88c5d26c2d282e7e11a7c95da6631422eb322963dab729368d614c1
+    source_lines:
+    - 3
+  - key: subrule-1.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-1
+    pinpoint: rule 40.04 (1) (c)
+    text: (c) A notice of appeal by the Attorney General shall be in Form 2 to the Criminal Proceeding
+      Rules, with necessary modifications.
+    text_sha256: 6d5e9f1d64b61fba4caf1f9b77166ec9849b18a2e7aa0ec618bf75bf4f8e256c
+    source_lines:
+    - 4
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 40.04 (2)
+    heading: Notice of Appeal Contents
+    heading_source_line: 5
+    text: '(2) All notices of appeal shall be:'
+    text_sha256: 7770c7296274b5095c828b9c844060a7405ec4bb18bbd7c72c9f5b4517a56d99
+    source_lines:
+    - 6
+  - key: subrule-2.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-2
+    pinpoint: rule 40.04 (2) (a)
+    text: (a) dated and signed by the appellant, or the counsel of record of the appellant, and
+    text_sha256: c89c3de9bef071f65adc885eff1e6f5155074ded230029c1543f0ad17336094b
+    source_lines:
+    - 7
+  - key: subrule-2.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-2
+    pinpoint: rule 40.04 (2) (b)
+    text: (b) directed to the clerk of the appeal court.
+    text_sha256: c198f8916ff8a604b034d53c44deda576b6660fce18b069f0da2b724e1151d7d
+    source_lines:
+    - 8
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 40.04 (3)
+    heading: Constitutional Question
+    heading_source_line: 9
+    text: (3) Where a notice of appeal raises a constitutional question as set out in section 109 of the
+      Courts of Justice Act, the notice shall be titled “Notice of Appeal and Constitutional Question”
+      and shall be served and filed in accordance with rule 40.06.
+    text_sha256: 782543f1da56f6eaeafbc97ebf27808c83d22bc922280d23c45e3b16a4ccbfb5
+    source_lines:
+    - 10
+- number: '40.05'
+  title: Times for Service and Filing
+  order: 153
+  status: in_force
+  text: |-
+    40.05 An appellant shall serve and file the notice of appeal,
+    (a) where the appeal is from a conviction or sentence or both, within 30 days after the day on which the sentence was imposed; or,
+    (b) in any other case, within 30 days after the day on which the adjudication under appeal was made.
+  text_sha256: 878d9ef2a9d975fbedd3c8ed092bc310e950a306955877aba2043d256860360d
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+  root_source_lines:
+  - 1
+  passages:
+  - key: clause-a
+    kind: clause
+    label: (a)
+    pinpoint: rule 40.05 (a)
+    text: (a) where the appeal is from a conviction or sentence or both, within 30 days after the day
+      on which the sentence was imposed; or,
+    text_sha256: 33bf4663b08e7f7229187aed237221bedb24397e9a615ab708fa82f840446647
+    source_lines:
+    - 2
+  - key: clause-b
+    kind: clause
+    label: (b)
+    pinpoint: rule 40.05 (b)
+    text: (b) in any other case, within 30 days after the day on which the adjudication under appeal was
+      made.
+    text_sha256: 145e91f580cb33a8c9812c47f140e675941e62c3793550cc1f579730dd45def5
+    source_lines:
+    - 3
+- number: '40.06'
+  title: Service and Filing
+  order: 154
+  status: in_force
+  text: |-
+    40.06 (1) In an inmate appeal, a notice of appeal shall be given by providing the notice to the senior official of the institution where the appellant is confined.
+    (2) After receiving the notice of appeal, the senior official of the institution shall provide the notice to the clerk of the appeal court in the place where the proceeding appealed from was held.
+    (3) Where documents are sent to the inmate by the clerk of the appeal court, the senior official of the institution shall forthwith give the documents to the inmate and shall inform the clerk of the appeal court in writing of doing so.
+    (4) In an appeal other than an inmate appeal, a notice of appeal shall be given:
+    (a) Where the appeal is by the defendant, by serving and filing with the clerk of the appeal court in the place where the proceeding appealed from was held a copy of the notice of appeal with proof of service, if required, on the Attorney General, at the office designated for service of notice of summary conviction appeals in the place in which the trial was held.
+    (b) Where the appeal is by the Attorney General, by filing with the clerk of the appeal court in the jurisdiction where the proceeding appealed from was held a copy of the notice of appeal with proof of service, if required, on each respondent to the appeal.
+    (5) A notice of appeal shall be served on the parties and the appeal court by email, or any electronic means provided by the appeal court. Where a party is unable to serve the notice electronically, personal service will be permitted.
+    (6) Where the notice of appeal raises a constitutional question as set out in section 109 of the Courts of Justice Act, by also serving:
+    (a) The Civil Law Division, Constitutional Law Branch of the Ministry of the Attorney General; and,
+    (b) The Attorney General of Canada at the Regional Office of the Public Prosecution Service of Canada at Toronto or at Ottawa.
+    Proof of Service
+    (7) When a notice of appeal is served by email and is being filed electronically, a formal affidavit of service is not required to be filed but shall be produced if requested by the appeal court.
+    (8) Unless otherwise directed by the appeal court, where a notice of appeal is not served by email or is not filed electronically, the party serving a notice of appeal shall file and upload proof of service within the time specified in rule 40.05, by affidavit of the person who served it, or by a counsel of record’s written and dated admission or acceptance of service.
+    Substituted Service
+    (9) Where a respondent cannot be found after reasonable efforts have been made to serve the notice of appeal, the appellant may apply for directions pursuant to subrule 40.03(3) without notice to effect substituted service in the manner directed and within the period directed by a judge, pursuant to section 678.1 of the Criminal Code.
+  text_sha256: 3ce6f38a05664f72386fa40c50b422b7f5e62f2fb21b92479918a9e06ad16add
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 40.06 (1)
+    text: 40.06 (1) In an inmate appeal, a notice of appeal shall be given by providing the notice to
+      the senior official of the institution where the appellant is confined.
+    text_sha256: a9072ced1449bfc941b1c1228907a9e90bea9753cbe4d9a81c759903e9326d31
+    source_lines:
+    - 1
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 40.06 (2)
+    text: (2) After receiving the notice of appeal, the senior official of the institution shall provide
+      the notice to the clerk of the appeal court in the place where the proceeding appealed from was
+      held.
+    text_sha256: f93f9ebece15e878bf5d7069998638def7774517b6bfd1b65ff2677e480c6171
+    source_lines:
+    - 2
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 40.06 (3)
+    text: (3) Where documents are sent to the inmate by the clerk of the appeal court, the senior official
+      of the institution shall forthwith give the documents to the inmate and shall inform the clerk of
+      the appeal court in writing of doing so.
+    text_sha256: ed935c3154738bc66e528b95cc75b83dde262bc45eba339b6b5bddf33383756f
+    source_lines:
+    - 3
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 40.06 (4)
+    text: '(4) In an appeal other than an inmate appeal, a notice of appeal shall be given:'
+    text_sha256: 56c1e9b4aa443efebf7d8b204fcad01111de588b867f7cd587ba6a62f48f437e
+    source_lines:
+    - 4
+  - key: subrule-4.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-4
+    pinpoint: rule 40.06 (4) (a)
+    text: (a) Where the appeal is by the defendant, by serving and filing with the clerk of the appeal
+      court in the place where the proceeding appealed from was held a copy of the notice of appeal with
+      proof of service, if required, on the Attorney General, at the office designated for service of
+      notice of summary conviction appeals in the place in which the trial was held.
+    text_sha256: 3064a9fe0f2c3c208034d0d434048f1d5f4d6e38c80ce790965d1d18290c8aa9
+    source_lines:
+    - 5
+  - key: subrule-4.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-4
+    pinpoint: rule 40.06 (4) (b)
+    text: (b) Where the appeal is by the Attorney General, by filing with the clerk of the appeal court
+      in the jurisdiction where the proceeding appealed from was held a copy of the notice of appeal with
+      proof of service, if required, on each respondent to the appeal.
+    text_sha256: 50c7b830aa294295f0a874c2c0868ec69135d183c10447d462c1217e2c670738
+    source_lines:
+    - 6
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 40.06 (5)
+    text: (5) A notice of appeal shall be served on the parties and the appeal court by email, or any
+      electronic means provided by the appeal court. Where a party is unable to serve the notice electronically,
+      personal service will be permitted.
+    text_sha256: 32cc59485c1bbd91cb9561bef077fe6fd63a5566ab47267c26c1e4b1d3ec7fd1
+    source_lines:
+    - 7
+  - key: subrule-6
+    kind: subrule
+    label: (6)
+    pinpoint: rule 40.06 (6)
+    text: '(6) Where the notice of appeal raises a constitutional question as set out in section 109 of
+      the Courts of Justice Act, by also serving:'
+    text_sha256: b47e666cd4de0014b64a34247ec5415f514f13b902de17e21aca11d1c1c7105e
+    source_lines:
+    - 8
+  - key: subrule-6.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-6
+    pinpoint: rule 40.06 (6) (a)
+    text: (a) The Civil Law Division, Constitutional Law Branch of the Ministry of the Attorney General;
+      and,
+    text_sha256: 0bb8844a8916f1486d3e9202d6dc736f8fb5a9c1e6ec6c9bfd1363a38dc9e101
+    source_lines:
+    - 9
+  - key: subrule-6.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-6
+    pinpoint: rule 40.06 (6) (b)
+    text: (b) The Attorney General of Canada at the Regional Office of the Public Prosecution Service
+      of Canada at Toronto or at Ottawa.
+    text_sha256: 235b9af8505e6449d3641ae5b602f8418bd7868ef107403d32a0dd69d46deb58
+    source_lines:
+    - 10
+  - key: subrule-7
+    kind: subrule
+    label: (7)
+    pinpoint: rule 40.06 (7)
+    heading: Proof of Service
+    heading_source_line: 11
+    text: (7) When a notice of appeal is served by email and is being filed electronically, a formal affidavit
+      of service is not required to be filed but shall be produced if requested by the appeal court.
+    text_sha256: a55d0f55a50889587976f3e5eab7e34d4005b01049f4c3dcf541fd3dc2a6e880
+    source_lines:
+    - 12
+  - key: subrule-8
+    kind: subrule
+    label: (8)
+    pinpoint: rule 40.06 (8)
+    text: (8) Unless otherwise directed by the appeal court, where a notice of appeal is not served by
+      email or is not filed electronically, the party serving a notice of appeal shall file and upload
+      proof of service within the time specified in rule 40.05, by affidavit of the person who served
+      it, or by a counsel of record’s written and dated admission or acceptance of service.
+    text_sha256: 0ce5baaa062ff9915adbc4049ad792de3a3040bf4f55c326bacc5ae8f3db4f97
+    source_lines:
+    - 13
+  - key: subrule-9
+    kind: subrule
+    label: (9)
+    pinpoint: rule 40.06 (9)
+    heading: Substituted Service
+    heading_source_line: 14
+    text: (9) Where a respondent cannot be found after reasonable efforts have been made to serve the
+      notice of appeal, the appellant may apply for directions pursuant to subrule 40.03(3) without notice
+      to effect substituted service in the manner directed and within the period directed by a judge,
+      pursuant to section 678.1 of the Criminal Code.
+    text_sha256: 5bd71fc7934ee7684483d0ad83c01e0f7d38f7b5d1800cdc3d620e3a37cacd81
+    source_lines:
+    - 15
+- number: '40.07'
+  title: Processing Appeals
+  order: 155
+  status: in_force
+  text: |-
+    40.07 (1) Upon receipt of a notice of appeal, the clerk of the appeal court shall forthwith provide a copy to the clerk of the trial court in the place in which adjudication was made.
+    Transmission of Exhibits and Documents
+    (2) Upon receipt of a notice of appeal, the clerk of the trial court, unless otherwise directed by the appeal court, shall forthwith provide to the clerk of the appeal court all documents and exhibits which were before the trial court, including the information, all notices of motion or applications, motion records, and factums.
+    (3) Notwithstanding subrule 40.07(2), currency, valuable securities, jewellery, narcotics, and exhibits which are inherently dangerous (for example, explosives) shall not be provided to the clerk of the appeal court unless otherwise directed by the appeal court.
+    Transmission of Copy
+    (4) It shall be sufficient under subrule 40.07(2) for the clerk of the trial court to provide the clerk of the appeal court with a certified copy of the information upon which trial proceedings took place, unless otherwise directed by the appeal court.
+    (5) Upon receipt of the documents and exhibits from the trial court, the clerk of the appeal court shall make a copy of all the documents and exhibits that are capable of reproduction, and notify the appellant that they are available.
+    (6) Where the exhibits transmitted are voluminous, the clerk of the appeal court may notify the parties to the appeal that an application for directions will be made to a judge regarding the exhibits, pursuant to subrule 40.03(3).
+  text_sha256: 387d32075b7a456f08a59bef5554f39e08ef712e45223dddde721607d0a8aa68
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 40.07 (1)
+    text: 40.07 (1) Upon receipt of a notice of appeal, the clerk of the appeal court shall forthwith
+      provide a copy to the clerk of the trial court in the place in which adjudication was made.
+    text_sha256: 26641a362bdd0719f48463653389ee76b02d85001348a2b163f082b1c8e0324a
+    source_lines:
+    - 1
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 40.07 (2)
+    heading: Transmission of Exhibits and Documents
+    heading_source_line: 2
+    text: (2) Upon receipt of a notice of appeal, the clerk of the trial court, unless otherwise directed
+      by the appeal court, shall forthwith provide to the clerk of the appeal court all documents and
+      exhibits which were before the trial court, including the information, all notices of motion or
+      applications, motion records, and factums.
+    text_sha256: 66ecef739074e3448cd88586e59b62318a17312bb5ccc0aca1654d2aad0a32b7
+    source_lines:
+    - 3
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 40.07 (3)
+    text: (3) Notwithstanding subrule 40.07(2), currency, valuable securities, jewellery, narcotics, and
+      exhibits which are inherently dangerous (for example, explosives) shall not be provided to the clerk
+      of the appeal court unless otherwise directed by the appeal court.
+    text_sha256: 0f153161050933f852855eefb85b50e7eafc9fc5fa115ffe97860fd05ae4aecb
+    source_lines:
+    - 4
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 40.07 (4)
+    heading: Transmission of Copy
+    heading_source_line: 5
+    text: (4) It shall be sufficient under subrule 40.07(2) for the clerk of the trial court to provide
+      the clerk of the appeal court with a certified copy of the information upon which trial proceedings
+      took place, unless otherwise directed by the appeal court.
+    text_sha256: b6db45572a05bf6e18d620df39b2f9c8602ad478b991c0660e944080b2beb364
+    source_lines:
+    - 6
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 40.07 (5)
+    text: (5) Upon receipt of the documents and exhibits from the trial court, the clerk of the appeal
+      court shall make a copy of all the documents and exhibits that are capable of reproduction, and
+      notify the appellant that they are available.
+    text_sha256: b05a4482a7b133a83a981501362889642dea0d2a6069e22b70443061756c8208
+    source_lines:
+    - 7
+  - key: subrule-6
+    kind: subrule
+    label: (6)
+    pinpoint: rule 40.07 (6)
+    text: (6) Where the exhibits transmitted are voluminous, the clerk of the appeal court may notify
+      the parties to the appeal that an application for directions will be made to a judge regarding the
+      exhibits, pursuant to subrule 40.03(3).
+    text_sha256: 8e8300e50b1d72e06b2083b5fe795986f5108367194437f5bf3d17fbb1e0ce8c
+    source_lines:
+    - 8
+- number: '40.08'
+  title: Transcripts and Agreements Respecting Evidence
+  order: 156
+  status: in_force
+  text: |-
+    Transcript of Evidence
+    40.08 (1) Unless otherwise directed by the appeal court, the appellant is responsible for providing all transcripts of the trial proceedings to the appeal court and the respondent for use on the appeal.
+    Exception
+    (2) Where the appellant and respondent are filing an agreed statement of facts pursuant to subrule 40.08(7) or 40.08(8), the agreed statement of facts may take the place of the transcripts of the evidence and the appellant need only file and upload transcripts of:
+    (a) the reasons for judgment;
+    (b) reasons for sentence;
+    (c) submissions and closing arguments;
+    (d) any ruling pertaining to the issues under appeal; and,
+    (e) if there is an appeal of the sentence, submissions and evidence called at the sentencing hearing.
+    Certificate Respecting Evidence
+    (3) At the time the notice of appeal is filed, the appellant shall also file Form 2C certificates from each authorized court transcriptionist who are transcribing the trial proceedings stating that copies of the transcript as required by these rules have been ordered.
+    (4) Where the appellant is unable to obtain a certificate in Form 2C from each authorized court transcriptionist by the time of filing the notice of appeal, the appellant may file the notice of appeal, the certificates in Form 2C that have been obtained and written confirmation that all other transcripts have been ordered. Where all certificates in Form 2C are not filed at the time the notice of appeal is filed, the appellant shall file the outstanding certificates in Form 2C within 30 days of filing the notice of appeal.
+    (5) Where an appellant has applied for legal aid and is waiting for a determination on whether they qualify for legal aid, the notice of appeal may be filed without ordering the transcripts where the appellant files, at the time of filing the notice of appeal, proof of their legal aid application.
+    (6) Unless otherwise directed by the appeal court, where the appellant has filed a notice of appeal without ordering transcripts subject to subrule 40.08(5) the appellant shall file the outstanding certificates in Form 2C within 15 days of receiving the decision on whether they have been granted or refused legal aid.
+    Agreed Statement of Facts
+    (7) In appeals under section 813 of the Criminal Code where the facts are not in dispute, an agreed statement of facts served and filed within 30 days of the filing of the notice of appeal may take the place of the transcript of trial evidence.
+    (8) In appeals under section 830 of the Criminal Code, where the facts are not in dispute, an agreed statement of facts served and filed within 15 days of the filing of the notice of appeal pursuant to subsection 830(2) of the Criminal Code may take the place of the transcript of trial evidence.
+    (9) Where the appellant intends to file an agreed statement of facts, counsel may serve and file a written notification that they intend to do so at the time of filing the notice of appeal, without filing a certificate in Form 2C.
+    (10) Where the parties have not filed an agreed statement of facts within 45 days of filing the notice of appeal pursuant to section 813 of the Criminal Code, the appellant shall serve and file a certificate in Form 2C within 60 days of filing the notice of appeal unless otherwise directed by the appeal court.
+    (11) Where the parties have not filed an agreed statement of facts within 15 days of filing the notice of appeal pursuant to section 830 of the Criminal Code, the appellant shall serve and file a certificate in Form 2C within 30 days of filing the notice of appeal unless otherwise directed by the appeal court.
+    (12) Where the appellant cannot comply with the 15-day period mentioned in subrule 40.08(8), and applies for an extension of time under rule 3.02, the judge hearing the application or determining the application in chambers on consent shall consider whether the 15-day period is reasonable in the circumstances, and whether this period shall be extended.
+    Contents of Transcripts for Conviction Appeals
+    (13) Unless requested by a party to the proceedings, all transcripts shall omit:
+    (a) opening remarks by the prosecutor, unless the circumstances in subrule 40.08(15)(a) apply;
+    (b) argument on pre-trial motions or applications made at trial with the exception of a notation that an application or motion was made (the ruling of the summary conviction court shall be transcribed), unless a ground of appeal to be argued relates to the pre-trial motion or application, in which case the transcript of the argument shall be included in the transcript; and,
+    (c) objections to the admissibility of evidence, with the exception of a notation that the objection was made (the ruling of the summary conviction court shall be transcribed), unless a ground of appeal to be argued relates to the ruling on the admissibility of evidence, in which case the transcript of the argument shall be included in the transcript.
+    Additional Portions of Transcript
+    (14) Everything that occurred following a finding of guilt shall be transcribed for use on the hearing of the appeal whether the appeal is against the finding of guilt or conviction and sentence or is against the sentence only.
+    Contents of Transcripts for Appeals Against Sentence
+    (15) With respect to appeals as to sentence only:
+    (a) where there was a plea of guilty at the opening of trial before any evidence was taken, the transcript shall include the entire proceedings before the Court, including the statement of the prosecutor, any evidence as to the facts, any submissions of the prosecutor for the Crown or the counsel for defence, and the reasons of the summary conviction court as to sentence;
+    (b) where the original plea was one of not guilty, and was followed by the adducing of evidence, the parties shall make every effort to agree on a statement of facts in accordance with subrules 40.08(7) or (8) as the case may be, unless otherwise directed by the appeal court. Where the appellant cannot comply with the time limits required by subrules (7) or (8), the appellant may seek an extension of the time pursuant to rule 3.02; and
+    (c) in the event of difficulty in settling the statement of facts, counsel for either party may, on notice, attend upon a judge in chambers for assistance. In the event of a failure to agree as to the facts, the provisions of subrules 40.08(1), 40.08(3), and 40.08(10) to 40.08(12) apply.
+    Completion of Transcripts
+    (16) Upon signing a certificate, each authorized court transcriptionist shall proceed with reasonable diligence to prepare and certify the transcript. All transcripts shall be prepared no longer than 90 days after the date the transcript was ordered.
+    (17) If the transcript has not been completed within 90 days from the date the transcript was ordered, the authorized court transcriptionist shall notify the parties to the appeal and the clerk of the appeal court, in writing, of the reason for the delay, and the date upon which the transcript will be prepared forthwith.
+    (18) Upon completion of the transcript, the authorized court transcriptionist shall forthwith notify the parties to the appeal and the clerk of the appeal court, in writing, that the transcript has been completed, by filing a certificate in Form 2D, which shall include the date(s) to which the transcript relates.
+    (19) The appellant shall serve on the respondent and all other parties to the appeal, and file and upload together with proof thereof, a copy of the transcript within 30 days of receipt of a certificate in Form 2D from each authorized court transcriptionist responsible for preparing a portion of the transcript.
+    (20) Unless an appeal has been wholly abandoned, after a transcript has been ordered, the completion of the transcript shall not be suspended nor the order countermanded except pursuant to an order of a judge made in accordance with rule 2.01.
+    Costs Sanction for Unnecessary Evidence
+    (21) In considering whether to award costs on an appeal under section 826 or subsection 834(1) of the Criminal Code, a judge may consider whether evidence has been transcribed or exhibits reproduced unnecessarily.
+  text_sha256: 4287c3849cb0eee50f9bb0a6210c457133360088c1ffb6658d3af6ccbb20ba97
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 40.08 (1)
+    heading: Transcript of Evidence
+    heading_source_line: 1
+    text: 40.08 (1) Unless otherwise directed by the appeal court, the appellant is responsible for providing
+      all transcripts of the trial proceedings to the appeal court and the respondent for use on the appeal.
+    text_sha256: 2c0b2e85f72f1ee83c1d57d494154b86e6e5729cc2fdc28c8614559cd4f1c6c3
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 40.08 (2)
+    heading: Exception
+    heading_source_line: 3
+    text: '(2) Where the appellant and respondent are filing an agreed statement of facts pursuant to
+      subrule 40.08(7) or 40.08(8), the agreed statement of facts may take the place of the transcripts
+      of the evidence and the appellant need only file and upload transcripts of:'
+    text_sha256: de83d2590c4247d979dbf0b8cf8f776a7281a5916647a91ba93023740a5a2a1f
+    source_lines:
+    - 4
+  - key: subrule-2.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-2
+    pinpoint: rule 40.08 (2) (a)
+    text: (a) the reasons for judgment;
+    text_sha256: 58d63d3945295a14ef0fc339e85b591499a9bcf4b16b76cdc912ad1acb65ba77
+    source_lines:
+    - 5
+  - key: subrule-2.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-2
+    pinpoint: rule 40.08 (2) (b)
+    text: (b) reasons for sentence;
+    text_sha256: 7e0beaa4e2e2fe766bbd1b57758f53abf4f7f67968388f825c501cd257b45b04
+    source_lines:
+    - 6
+  - key: subrule-2.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-2
+    pinpoint: rule 40.08 (2) (c)
+    text: (c) submissions and closing arguments;
+    text_sha256: effa1d39b8a9ea213c329666896074669c8fba74e6208523d7f1c8bf1000c12d
+    source_lines:
+    - 7
+  - key: subrule-2.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-2
+    pinpoint: rule 40.08 (2) (d)
+    text: (d) any ruling pertaining to the issues under appeal; and,
+    text_sha256: f921000ea3dd77e734a438daa5fb6ccf8a6f29bd4cc32e13e545e36e4eff1a83
+    source_lines:
+    - 8
+  - key: subrule-2.clause-e
+    kind: clause
+    label: (e)
+    parent_key: subrule-2
+    pinpoint: rule 40.08 (2) (e)
+    text: (e) if there is an appeal of the sentence, submissions and evidence called at the sentencing
+      hearing.
+    text_sha256: 0d6add482a8e7a411b6ec901e5a7356c2dec85ed814c55891f90bfc8d3e70f32
+    source_lines:
+    - 9
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 40.08 (3)
+    heading: Certificate Respecting Evidence
+    heading_source_line: 10
+    text: (3) At the time the notice of appeal is filed, the appellant shall also file Form 2C certificates
+      from each authorized court transcriptionist who are transcribing the trial proceedings stating that
+      copies of the transcript as required by these rules have been ordered.
+    text_sha256: 3659b28418973a2a2b011ced029cb5b08601bf6ac3cf0242afcf392ddffef0a2
+    source_lines:
+    - 11
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 40.08 (4)
+    text: (4) Where the appellant is unable to obtain a certificate in Form 2C from each authorized court
+      transcriptionist by the time of filing the notice of appeal, the appellant may file the notice of
+      appeal, the certificates in Form 2C that have been obtained and written confirmation that all other
+      transcripts have been ordered. Where all certificates in Form 2C are not filed at the time the notice
+      of appeal is filed, the appellant shall file the outstanding certificates in Form 2C within 30 days
+      of filing the notice of appeal.
+    text_sha256: 24d51bf4f3a18af06b6c111883c9799ec917f3a314e96fa6979c5460cdabd796
+    source_lines:
+    - 12
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 40.08 (5)
+    text: (5) Where an appellant has applied for legal aid and is waiting for a determination on whether
+      they qualify for legal aid, the notice of appeal may be filed without ordering the transcripts where
+      the appellant files, at the time of filing the notice of appeal, proof of their legal aid application.
+    text_sha256: 492a5f23e4a00506bcef71aa42a6d8060d70e72c1592e76b95bc6c3e40dbf637
+    source_lines:
+    - 13
+  - key: subrule-6
+    kind: subrule
+    label: (6)
+    pinpoint: rule 40.08 (6)
+    text: (6) Unless otherwise directed by the appeal court, where the appellant has filed a notice of
+      appeal without ordering transcripts subject to subrule 40.08(5) the appellant shall file the outstanding
+      certificates in Form 2C within 15 days of receiving the decision on whether they have been granted
+      or refused legal aid.
+    text_sha256: 7f5ae1a327956de176389920439217dcb1ae68f9097cee1103527745d127958c
+    source_lines:
+    - 14
+  - key: subrule-7
+    kind: subrule
+    label: (7)
+    pinpoint: rule 40.08 (7)
+    heading: Agreed Statement of Facts
+    heading_source_line: 15
+    text: (7) In appeals under section 813 of the Criminal Code where the facts are not in dispute, an
+      agreed statement of facts served and filed within 30 days of the filing of the notice of appeal
+      may take the place of the transcript of trial evidence.
+    text_sha256: 908a5d6a4d59217a0146498b56f492014544831e275d62103107e1b033ddb750
+    source_lines:
+    - 16
+  - key: subrule-8
+    kind: subrule
+    label: (8)
+    pinpoint: rule 40.08 (8)
+    text: (8) In appeals under section 830 of the Criminal Code, where the facts are not in dispute, an
+      agreed statement of facts served and filed within 15 days of the filing of the notice of appeal
+      pursuant to subsection 830(2) of the Criminal Code may take the place of the transcript of trial
+      evidence.
+    text_sha256: 0d8cee1fa5ee93720003fdc4e798fc27060c2846e64bbc325aacde3ab174a33e
+    source_lines:
+    - 17
+  - key: subrule-9
+    kind: subrule
+    label: (9)
+    pinpoint: rule 40.08 (9)
+    text: (9) Where the appellant intends to file an agreed statement of facts, counsel may serve and
+      file a written notification that they intend to do so at the time of filing the notice of appeal,
+      without filing a certificate in Form 2C.
+    text_sha256: 309739f4670896b887f06299c882331763368a1d4c9c619b5832b4e12edd25e5
+    source_lines:
+    - 18
+  - key: subrule-10
+    kind: subrule
+    label: (10)
+    pinpoint: rule 40.08 (10)
+    text: (10) Where the parties have not filed an agreed statement of facts within 45 days of filing
+      the notice of appeal pursuant to section 813 of the Criminal Code, the appellant shall serve and
+      file a certificate in Form 2C within 60 days of filing the notice of appeal unless otherwise directed
+      by the appeal court.
+    text_sha256: f88c582d17a20cd6d9b868e32d62fb616a103bdad2a2d4d43b402095c7b0c376
+    source_lines:
+    - 19
+  - key: subrule-11
+    kind: subrule
+    label: (11)
+    pinpoint: rule 40.08 (11)
+    text: (11) Where the parties have not filed an agreed statement of facts within 15 days of filing
+      the notice of appeal pursuant to section 830 of the Criminal Code, the appellant shall serve and
+      file a certificate in Form 2C within 30 days of filing the notice of appeal unless otherwise directed
+      by the appeal court.
+    text_sha256: 610aaaeb476ce82ca0268204445ae4b61752b3355c4761a12322707dd8c62d83
+    source_lines:
+    - 20
+  - key: subrule-12
+    kind: subrule
+    label: (12)
+    pinpoint: rule 40.08 (12)
+    text: (12) Where the appellant cannot comply with the 15-day period mentioned in subrule 40.08(8),
+      and applies for an extension of time under rule 3.02, the judge hearing the application or determining
+      the application in chambers on consent shall consider whether the 15-day period is reasonable in
+      the circumstances, and whether this period shall be extended.
+    text_sha256: e11d5be905551d2b40d548ad6c37c3ab77a3a18b379f667432a2be1a5bf41ed4
+    source_lines:
+    - 21
+  - key: subrule-13
+    kind: subrule
+    label: (13)
+    pinpoint: rule 40.08 (13)
+    heading: Contents of Transcripts for Conviction Appeals
+    heading_source_line: 22
+    text: '(13) Unless requested by a party to the proceedings, all transcripts shall omit:'
+    text_sha256: c9ba94c9538fd82fcbc9b6c08e5ddca86ab94f657c68d932aac2adc7a8f0900d
+    source_lines:
+    - 23
+  - key: subrule-13.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-13
+    pinpoint: rule 40.08 (13) (a)
+    text: (a) opening remarks by the prosecutor, unless the circumstances in subrule 40.08(15)(a) apply;
+    text_sha256: 1d5c6dd0399032d399f50f0e9536b8288aa7774bfdc889935b79ea7aa38712e3
+    source_lines:
+    - 24
+  - key: subrule-13.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-13
+    pinpoint: rule 40.08 (13) (b)
+    text: (b) argument on pre-trial motions or applications made at trial with the exception of a notation
+      that an application or motion was made (the ruling of the summary conviction court shall be transcribed),
+      unless a ground of appeal to be argued relates to the pre-trial motion or application, in which
+      case the transcript of the argument shall be included in the transcript; and,
+    text_sha256: d5720fe1631c4459f3c5566d40652db7fe6369a5996035f287c5087c655c4736
+    source_lines:
+    - 25
+  - key: subrule-13.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-13
+    pinpoint: rule 40.08 (13) (c)
+    text: (c) objections to the admissibility of evidence, with the exception of a notation that the objection
+      was made (the ruling of the summary conviction court shall be transcribed), unless a ground of appeal
+      to be argued relates to the ruling on the admissibility of evidence, in which case the transcript
+      of the argument shall be included in the transcript.
+    text_sha256: 7bb0c1e87c380df68bc6813acce6186dd32d9b5511a8713ae3514827d96dbc1b
+    source_lines:
+    - 26
+  - key: subrule-14
+    kind: subrule
+    label: (14)
+    pinpoint: rule 40.08 (14)
+    heading: Additional Portions of Transcript
+    heading_source_line: 27
+    text: (14) Everything that occurred following a finding of guilt shall be transcribed for use on the
+      hearing of the appeal whether the appeal is against the finding of guilt or conviction and sentence
+      or is against the sentence only.
+    text_sha256: dff6e29694bc9fc1b0c66cd79e7071ef8d2999debb00f8cac263d1af830780f5
+    source_lines:
+    - 28
+  - key: subrule-15
+    kind: subrule
+    label: (15)
+    pinpoint: rule 40.08 (15)
+    heading: Contents of Transcripts for Appeals Against Sentence
+    heading_source_line: 29
+    text: '(15) With respect to appeals as to sentence only:'
+    text_sha256: 00c088a93528bc587a478c7e361f7d611fc52fdc2dbb47a48432a8696393be92
+    source_lines:
+    - 30
+  - key: subrule-15.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-15
+    pinpoint: rule 40.08 (15) (a)
+    text: (a) where there was a plea of guilty at the opening of trial before any evidence was taken,
+      the transcript shall include the entire proceedings before the Court, including the statement of
+      the prosecutor, any evidence as to the facts, any submissions of the prosecutor for the Crown or
+      the counsel for defence, and the reasons of the summary conviction court as to sentence;
+    text_sha256: 37f276d1cbdf30dc9a9f26936c21f63db372ef8178cb196f9365fa27cda6673d
+    source_lines:
+    - 31
+  - key: subrule-15.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-15
+    pinpoint: rule 40.08 (15) (b)
+    text: (b) where the original plea was one of not guilty, and was followed by the adducing of evidence,
+      the parties shall make every effort to agree on a statement of facts in accordance with subrules
+      40.08(7) or (8) as the case may be, unless otherwise directed by the appeal court. Where the appellant
+      cannot comply with the time limits required by subrules (7) or (8), the appellant may seek an extension
+      of the time pursuant to rule 3.02; and
+    text_sha256: 08e237dc120c6166d991e5e9fcdcd2b96ab43d9b83b9ac3d5b12fa71e8898b6b
+    source_lines:
+    - 32
+  - key: subrule-15.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-15
+    pinpoint: rule 40.08 (15) (c)
+    text: (c) in the event of difficulty in settling the statement of facts, counsel for either party
+      may, on notice, attend upon a judge in chambers for assistance. In the event of a failure to agree
+      as to the facts, the provisions of subrules 40.08(1), 40.08(3), and 40.08(10) to 40.08(12) apply.
+    text_sha256: e9d991968a8794785bfff43ae32f344c25ad295cd61e245ffcf3bea4ecdb71da
+    source_lines:
+    - 33
+  - key: subrule-16
+    kind: subrule
+    label: (16)
+    pinpoint: rule 40.08 (16)
+    heading: Completion of Transcripts
+    heading_source_line: 34
+    text: (16) Upon signing a certificate, each authorized court transcriptionist shall proceed with reasonable
+      diligence to prepare and certify the transcript. All transcripts shall be prepared no longer than
+      90 days after the date the transcript was ordered.
+    text_sha256: 77a5815283c00e45af6ec99063d96ea9cf6419d10f271f8ccb0c972935d12922
+    source_lines:
+    - 35
+  - key: subrule-17
+    kind: subrule
+    label: (17)
+    pinpoint: rule 40.08 (17)
+    text: (17) If the transcript has not been completed within 90 days from the date the transcript was
+      ordered, the authorized court transcriptionist shall notify the parties to the appeal and the clerk
+      of the appeal court, in writing, of the reason for the delay, and the date upon which the transcript
+      will be prepared forthwith.
+    text_sha256: 94c4f399d643c1ece39eee4cbf30f078c3c60250e80d3ae748e6a7d967837580
+    source_lines:
+    - 36
+  - key: subrule-18
+    kind: subrule
+    label: (18)
+    pinpoint: rule 40.08 (18)
+    text: (18) Upon completion of the transcript, the authorized court transcriptionist shall forthwith
+      notify the parties to the appeal and the clerk of the appeal court, in writing, that the transcript
+      has been completed, by filing a certificate in Form 2D, which shall include the date(s) to which
+      the transcript relates.
+    text_sha256: dcb3410b0abb52c369c8818a67f965ab0960531e1277abba2dd78b3b01fe80ad
+    source_lines:
+    - 37
+  - key: subrule-19
+    kind: subrule
+    label: (19)
+    pinpoint: rule 40.08 (19)
+    text: (19) The appellant shall serve on the respondent and all other parties to the appeal, and file
+      and upload together with proof thereof, a copy of the transcript within 30 days of receipt of a
+      certificate in Form 2D from each authorized court transcriptionist responsible for preparing a portion
+      of the transcript.
+    text_sha256: 89129d5809de8fce547e540e640f9758bedf3b8ec559c2e45949528b6f2f57b3
+    source_lines:
+    - 38
+  - key: subrule-20
+    kind: subrule
+    label: (20)
+    pinpoint: rule 40.08 (20)
+    text: (20) Unless an appeal has been wholly abandoned, after a transcript has been ordered, the completion
+      of the transcript shall not be suspended nor the order countermanded except pursuant to an order
+      of a judge made in accordance with rule 2.01.
+    text_sha256: bbb373994f71d7209684df2aba05c7cbbb4bb60a7bb7b2c9c97b698dfbf9cef2
+    source_lines:
+    - 39
+  - key: subrule-21
+    kind: subrule
+    label: (21)
+    pinpoint: rule 40.08 (21)
+    heading: Costs Sanction for Unnecessary Evidence
+    heading_source_line: 40
+    text: (21) In considering whether to award costs on an appeal under section 826 or subsection 834(1)
+      of the Criminal Code, a judge may consider whether evidence has been transcribed or exhibits reproduced
+      unnecessarily.
+    text_sha256: a0857d2562a0be9b077060c97f48f1a8c7e0616d27e675334bbb5c724aa54f75
+    source_lines:
+    - 41
+- number: '40.09'
+  title: Amendment of Notice of Appeal
+  order: 157
+  status: in_force
+  text: |-
+    Supplementary Notice to be Served and Filed
+    40.09 (1) The grounds stated and the relief sought in a notice of appeal may be amended without leave before the appellant’s factum has been filed by serving the party or parties upon whom the notice was served a supplementary notice of appeal in Form 2A and filing it with proof of service.
+    Argument Limited to Grounds Stated
+    (2) No grounds other than those stated in the notice of appeal or supplementary notice of appeal may be relied upon at the hearing of the appeal, except with leave of the judge hearing the appeal.
+    Relief Limited
+    (3) No relief other than that sought in the notice of appeal or supplementary notice of appeal may be sought at the hearing, except with the leave of the judge hearing the appeal.
+  text_sha256: fc5f9d9ed8756e27dd20e0e6a64199effaf25212fc67ec4bf89b75dc097efd4a
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 40.09 (1)
+    heading: Supplementary Notice to be Served and Filed
+    heading_source_line: 1
+    text: 40.09 (1) The grounds stated and the relief sought in a notice of appeal may be amended without
+      leave before the appellant’s factum has been filed by serving the party or parties upon whom the
+      notice was served a supplementary notice of appeal in Form 2A and filing it with proof of service.
+    text_sha256: 401420bf0ba5f6d6fcf882761bbf2d0257eb547e326a52d294547b10384fda64
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 40.09 (2)
+    heading: Argument Limited to Grounds Stated
+    heading_source_line: 3
+    text: (2) No grounds other than those stated in the notice of appeal or supplementary notice of appeal
+      may be relied upon at the hearing of the appeal, except with leave of the judge hearing the appeal.
+    text_sha256: e3edea2f852b9a9e3305e05dfddbe5ccb0fdc1a61fdd1ade3fe39f324b8655ac
+    source_lines:
+    - 4
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 40.09 (3)
+    heading: Relief Limited
+    heading_source_line: 5
+    text: (3) No relief other than that sought in the notice of appeal or supplementary notice of appeal
+      may be sought at the hearing, except with the leave of the judge hearing the appeal.
+    text_sha256: 77760eeb4ac14cd4a31fb8197fdbc16fc64cd7b89d0411f759952bc32a722b7f
+    source_lines:
+    - 6
+- number: '40.10'
+  title: Appeal Books
+  order: 158
+  status: in_force
+  text: |-
+    Service and Filing of Appeal Books
+    40.10 (1) Unless otherwise directed by the appeal court, the appellant shall
+    (a) serve on the respondent and any person entitled by order of the judge,
+    (b) file with the court office in the place where the appeal is to be heard, and
+    (c) upload to the Court’s online platform
+    a copy of the appellant’s appeal book within 15 days after receiving notice that the transcript of evidence is ready, or where a transcript of evidence is not required on appeal, within 30 days after filing the notice of appeal.
+    Where the Appellant is not Represented by Counsel
+    (2) Where the appellant is not represented by counsel, a judge may require the respondent to prepare the appeal book.
+    Contents of Appeal Book
+    (3) The appeal book shall contain, in consecutively numbered pages arranged in the following order, a copy of:
+    (a) a table of contents describing each document, including each exhibit, by its nature and date and, in the case of an exhibit, by exhibit number or letter;
+    (b) the notice of appeal and any supplementary notice of appeal;
+    (c) any direction or order made with reference to the appeal;
+    (d) the information, including all endorsements thereon or as adjuncts thereto;
+    (e) the formal order or decision appealed from, as signed and entered, if any;
+    (f) the reasons for judgment, if not included in the transcript of proceedings;
+    (g) any order for release from custody pending appeal;
+    (h) All documentary exhibits filed at the trial that the parties have not agreed to omit, arranged in order by date or, where there are documents having common characteristics, arranged in separate groups in order by date;
+    (i) all notices of application filed at or before the trial;
+    (j) all maps, plans, photographs, drawings and charges that were before the summary conviction court and are capable of reproduction that the parties have not agreed to omit;
+    (k) the agreed statement of facts, if any;
+    (l) where there is an appeal as to sentence, any pre-sentence report, the criminal record of the appellant (if any), and any exhibits filed on the sentencing proceedings that are relevant to an issue on the appeal;
+    (m) the certificates respecting evidence referred to in subrule 40.08(3).
+    (n) a copy of any notice of constitutional question served in accordance with section 109 of the Courts of Justice Act, R.S.O. 1990, c. C.43, and rule 27 and proof of service of the notice upon the Attorney General of Ontario and the Attorney General of Canada;
+    Non-Compliance
+    (4) Unless otherwise directed by the appeal court, an appeal book which does not comply with this rule may not be accepted by the judge.
+    Relief from Compliance
+    (5) Where compliance with this rule would cause undue expense or delay, a judge may give special directions.
+  text_sha256: ba04789ef17f1568bf9b8063c1a2201ccc3ebc8da66515961f6b28525e5b55d3
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 40.10 (1)
+    heading: Service and Filing of Appeal Books
+    heading_source_line: 1
+    text: |-
+      40.10 (1) Unless otherwise directed by the appeal court, the appellant shall
+      a copy of the appellant’s appeal book within 15 days after receiving notice that the transcript of evidence is ready, or where a transcript of evidence is not required on appeal, within 30 days after filing the notice of appeal.
+    text_sha256: 2bfe9cdb1fd94a326773219cd743717d6b999dcb5176cd11b347dcdde984a480
+    source_lines:
+    - 2
+    - 6
+  - key: subrule-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1
+    pinpoint: rule 40.10 (1) (a)
+    text: (a) serve on the respondent and any person entitled by order of the judge,
+    text_sha256: 3f2f9f80b41c11b7149c6e69f35b60a5f9e059b876da3b2aedd9e15c7187d45e
+    source_lines:
+    - 3
+  - key: subrule-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1
+    pinpoint: rule 40.10 (1) (b)
+    text: (b) file with the court office in the place where the appeal is to be heard, and
+    text_sha256: b1427e91fa8d26f573a22a8022f313d70c1669e17e69acd2d07c352c558e67a4
+    source_lines:
+    - 4
+  - key: subrule-1.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-1
+    pinpoint: rule 40.10 (1) (c)
+    text: (c) upload to the Court’s online platform
+    text_sha256: e02ec11c8d2dd3ac8e63ba83f4f379b409468744b29d05176e5b1e53165586de
+    source_lines:
+    - 5
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 40.10 (2)
+    heading: Where the Appellant is not Represented by Counsel
+    heading_source_line: 7
+    text: (2) Where the appellant is not represented by counsel, a judge may require the respondent to
+      prepare the appeal book.
+    text_sha256: 22f67375c45559836b7c4429315fcd1b8ae596b6ec5edabe6cbc0df55a5dcdf0
+    source_lines:
+    - 8
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 40.10 (3)
+    heading: Contents of Appeal Book
+    heading_source_line: 9
+    text: '(3) The appeal book shall contain, in consecutively numbered pages arranged in the following
+      order, a copy of:'
+    text_sha256: 5d49d445a1a59bfa71034357051a5154ad6db0d41e73450bee67b0776041c17c
+    source_lines:
+    - 10
+  - key: subrule-3.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-3
+    pinpoint: rule 40.10 (3) (a)
+    text: (a) a table of contents describing each document, including each exhibit, by its nature and
+      date and, in the case of an exhibit, by exhibit number or letter;
+    text_sha256: 45f892c1fc377f3dab3869d28167ff5d5264780d32bcc5d26c72106f10240c12
+    source_lines:
+    - 11
+  - key: subrule-3.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-3
+    pinpoint: rule 40.10 (3) (b)
+    text: (b) the notice of appeal and any supplementary notice of appeal;
+    text_sha256: 0a60009dd4d3fb5929768b44bb96e03cddfc49edd79e2efdfc32a6de5cc038de
+    source_lines:
+    - 12
+  - key: subrule-3.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-3
+    pinpoint: rule 40.10 (3) (c)
+    text: (c) any direction or order made with reference to the appeal;
+    text_sha256: 1222b01b1e5c70284992fe47a5a118983fce3a939aee51bc8d03a3b8c12a9f44
+    source_lines:
+    - 13
+  - key: subrule-3.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-3
+    pinpoint: rule 40.10 (3) (d)
+    text: (d) the information, including all endorsements thereon or as adjuncts thereto;
+    text_sha256: 95b923ed12c2237dbe0ff65a240859474b9bb2f435b23c0778c817469d8dc01d
+    source_lines:
+    - 14
+  - key: subrule-3.clause-e
+    kind: clause
+    label: (e)
+    parent_key: subrule-3
+    pinpoint: rule 40.10 (3) (e)
+    text: (e) the formal order or decision appealed from, as signed and entered, if any;
+    text_sha256: 7f98792bfac4656e3ac0caae62feaa65c709cf8363c44c522f51fda48a01943f
+    source_lines:
+    - 15
+  - key: subrule-3.clause-f
+    kind: clause
+    label: (f)
+    parent_key: subrule-3
+    pinpoint: rule 40.10 (3) (f)
+    text: (f) the reasons for judgment, if not included in the transcript of proceedings;
+    text_sha256: bec9d8aad02653d81f468cd05aa3376241ea5f4f20fa33dfadaea7be48786872
+    source_lines:
+    - 16
+  - key: subrule-3.clause-g
+    kind: clause
+    label: (g)
+    parent_key: subrule-3
+    pinpoint: rule 40.10 (3) (g)
+    text: (g) any order for release from custody pending appeal;
+    text_sha256: 0495346120bb530b4c1a51333993c58e19c3a183c76dc7c07be3d5b62d0adbdf
+    source_lines:
+    - 17
+  - key: subrule-3.clause-h
+    kind: clause
+    label: (h)
+    parent_key: subrule-3
+    pinpoint: rule 40.10 (3) (h)
+    text: (h) All documentary exhibits filed at the trial that the parties have not agreed to omit, arranged
+      in order by date or, where there are documents having common characteristics, arranged in separate
+      groups in order by date;
+    text_sha256: 926594cdb86b27d7cd7c5f4d7c3d090a354e70f60e45aab496f37d2c5649333c
+    source_lines:
+    - 18
+  - key: subrule-3.clause-i
+    kind: clause
+    label: (i)
+    parent_key: subrule-3
+    pinpoint: rule 40.10 (3) (i)
+    text: (i) all notices of application filed at or before the trial;
+    text_sha256: 488358d6f33d9cb9a8fe29defdabc2d5e5d045658240708ce14f1ad9198839bf
+    source_lines:
+    - 19
+  - key: subrule-3.clause-j
+    kind: clause
+    label: (j)
+    parent_key: subrule-3
+    pinpoint: rule 40.10 (3) (j)
+    text: (j) all maps, plans, photographs, drawings and charges that were before the summary conviction
+      court and are capable of reproduction that the parties have not agreed to omit;
+    text_sha256: b79304f72e7cde05b9bf0475ed08d863cbc2ec6973fd6263519f59068858e770
+    source_lines:
+    - 20
+  - key: subrule-3.clause-k
+    kind: clause
+    label: (k)
+    parent_key: subrule-3
+    pinpoint: rule 40.10 (3) (k)
+    text: (k) the agreed statement of facts, if any;
+    text_sha256: 3e204faf6f310949d17e36a339b818c4fadbdcd8a50a5d71c28d77b17ff4118c
+    source_lines:
+    - 21
+  - key: subrule-3.clause-l
+    kind: clause
+    label: (l)
+    parent_key: subrule-3
+    pinpoint: rule 40.10 (3) (l)
+    text: (l) where there is an appeal as to sentence, any pre-sentence report, the criminal record of
+      the appellant (if any), and any exhibits filed on the sentencing proceedings that are relevant to
+      an issue on the appeal;
+    text_sha256: 08be2e2dde0883947d27a821e1d999e31b2bed71b7289012a206b47b677ca564
+    source_lines:
+    - 22
+  - key: subrule-3.clause-m
+    kind: clause
+    label: (m)
+    parent_key: subrule-3
+    pinpoint: rule 40.10 (3) (m)
+    text: (m) the certificates respecting evidence referred to in subrule 40.08(3).
+    text_sha256: 96fb5bb7304a3fba58a1cef55d3c3415b5e2dd9d6afdbe1d8cb7e9acbfe30851
+    source_lines:
+    - 23
+  - key: subrule-3.clause-n
+    kind: clause
+    label: (n)
+    parent_key: subrule-3
+    pinpoint: rule 40.10 (3) (n)
+    text: (n) a copy of any notice of constitutional question served in accordance with section 109 of
+      the Courts of Justice Act, R.S.O. 1990, c. C.43, and rule 27 and proof of service of the notice
+      upon the Attorney General of Ontario and the Attorney General of Canada;
+    text_sha256: 80ce7f1196f714b84d533611102728f8889cf950d673c17a5c0c09f98e45202f
+    source_lines:
+    - 24
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 40.10 (4)
+    heading: Non-Compliance
+    heading_source_line: 25
+    text: (4) Unless otherwise directed by the appeal court, an appeal book which does not comply with
+      this rule may not be accepted by the judge.
+    text_sha256: e754de98bc08a660ded54528633a282ea64dd32c25445ccbcc2eeeca833dc6e1
+    source_lines:
+    - 26
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 40.10 (5)
+    heading: Relief from Compliance
+    heading_source_line: 27
+    text: (5) Where compliance with this rule would cause undue expense or delay, a judge may give special
+      directions.
+    text_sha256: fc1c155212380521ff01e2faa8266a605eb974b01011bcca489ef60c0b000e25
+    source_lines:
+    - 28
+- number: '40.11'
+  title: Factums
+  order: 159
+  status: in_force
+  text: |-
+    General Requirement
+    40.11 (1) Factums are required from each party to the appeal and from all persons who have been granted the right to be heard and shall be served, filed, and uploaded in accordance with rule 5 and rule 40, unless otherwise directed by these rules or the Court.
+    Service and Filing of Factums
+    (2) Factums shall be served, filed, and uploaded:
+    (a) by the appellant not later than 60 days before the date fixed for the hearing, unless it is for an extraordinary remedy application, in which case the appellant shall serve, file, and upload their factum not later than 30 days before the day first scheduled for the hearing;
+    (b) by the respondent not later than 20 days before the date fixed for the hearing, unless it is for an extraordinary remedy application, in which case the respondent shall serve, file, and upload their factum not later than 10 days before the day first scheduled for the hearing; and,
+    (c) by an intervener, if any, not later than 10 days before the date fixed for the hearing, unless it is for an extraordinary remedy application, in which case the intervener shall serve, file, and upload their factum not later than 5 days before the day first scheduled for the hearing.
+    Factum to be Signed and Dated
+    (3) A factum shall be signed by counsel of record or on counsel’s behalf by someone specifically authorized to do so, or by the appellant or respondent, if self-represented, and the signature shall be followed by the typed name of the party who signed the factum, along with the date the factum was signed.
+    Contents of Appellant’s Factum
+    (4) Except in appeals from sentence only, the appellant’s factum shall consist of the following parts, in consecutively numbered paragraphs, with references to authorities hyperlinked throughout the factum:
+    (a) Part I, with the caption, “Statement of the Case”, containing a statement identifying the appellant, the court in which the proceedings arose, the nature of the charge or charges, the result in that court and the nature of each order to which the appeal relates;
+    (b) Part II, with the caption, “Summary of the Facts”, containing a concise summary of the facts relevant to the issues on the appeal, with references to the transcript evidence by page and line, or paragraph, as the case may be;
+    (c) Part III, with the caption, “Issues and the Law”, containing a statement of each issue raised, immediately followed by a concise statement of the law and any authorities relating to that issue;
+    (d) Part IV, with the caption, “Order Requested”, containing a statement of the order that the Court will be asked to make;
+    (e) Part V, with the caption, “Time Limits for Oral Argument”, containing a statement whether the appellant’s oral argument will be in accordance with subrule 40.21(1) or whether additional time for oral argument will be requested, including the total amount of time being requested.
+    (f) Schedule A, with the caption, “Authorities to be Cited”, containing a list of the authorities (with citations) to which reference was made in Part III and in the order in which they there appear in consecutively numbered paragraphs throughout the factum.
+    (g) Schedule B, with the caption, “Relevant Legislative Provisions”, containing the text of all relevant statutes, except any provisions of the Constitution Act, Criminal Code, and Youth Criminal Justice Act.
+    Contents of Respondent's Factum
+    (5) Except in appeals from sentence only, the respondent’s factum shall consist of the following parts in consecutively numbered paragraphs with references to authorities hyperlinked throughout the factum:
+    (a) Part I, with the caption, “Respondent’s Statement as to Facts”, containing a statement of the facts in Part II of the appellant’s factum that the respondent accepts as correct and those facts with which the respondent disagrees and a concise summary of any additional facts relied on, with such reference to the transcript evidence by page and line or paragraph, as the case may be;
+    (b) Part II, with the caption, “Response to Appellant’s Issues”, containing the position of the respondent with respect to each issue raised by the appellant, immediately followed by a concise statement of the law and the authorities relating to that issue;
+    (c) Part III, with the caption, “Additional Issues”, containing a statement of any additional issues raised by the respondent, immediately followed by a concise statement of the law and the authorities relating to that issue;
+    (d) Part IV, with the caption, “Order Requested”, containing a statement of the order that the Court will be asked to make;
+    (e) Part V, with the caption, “Time Limits for Oral Argument”, containing a statement whether the respondent’s oral argument will be in accordance with subrule 40.21(1) or whether additional time for oral argument will be requested, including the total amount of time being requested.
+    (f) Schedule A, with the caption, “Authorities to be Cited”, containing a list of the authorities (with citations) referred to in the order in which they appear in Parts II and III in consecutively numbered paragraphs throughout the factum.
+    (g) Schedule B, with the caption “Relevant Legislative Provisions”, containing the text of all relevant statutes except any provisions of the Constitution Act, Criminal Code, and Youth Criminal Justice Act.
+    Contents of Intervener’s Factum
+    (6) Every intervener shall prepare, file, and upload an “Intervener’s Factum” that shall consist of the following parts in consecutively numbered paragraphs, with authorities hyperlinked, throughout the factum:
+    (a) Part I, with the caption, “Intervener’s Status”, containing the wording of the order granting intervener status;
+    (b) Part II, with the caption, “Response to Appellant’s Issues”, containing the intervener’s position on each issue raised by the appellant immediately followed by a concise statement of the law and the authorities relating to that issue;
+    (c) Part III, with the caption, “Additional Issues”, containing a statement of any additional issues raised by the intervener, immediately followed by a concise statement of the law and the authorities relating to that issue;
+    (d) Part IV, with the caption, “Order Requested”, containing a statement of the order that the intervener will ask the Court to make;
+    (e) Schedule A, with the caption, “Authorities to be Cited”, containing a list of the authorities referred to in the factum, together with citations in the order in which they appear in Parts II and Part III, or in alphabetical order; and
+    (f) Schedule B, with the caption, “Relevant Legislative Provisions”, containing the text of all relevant statutes, except any provisions of the Constitution Act, Criminal Code, and Youth Criminal Justice Act.
+    Title of Factums
+    (7) A factum filed by the appellant shall be titled “Appellant’s Factum”; a factum filed by the respondent shall be titled “Respondent’s Factum”; and a factum filed by an intervener shall be titled “Intervener’s Factum”.
+    Authorities Included
+    (8) Unless directed otherwise by the Court, all caselaw and other source materials referenced in the factum shall be hyperlinked to a publicly available free website.
+    (9) Where caselaw and other source materials are not available on a free public website, or where the factum references an unreported decision or excerpt from a textbook, the authority being relied on shall be filed and uploaded in an abbreviated book of authorities in compliance with subrules 40.13(5) and 40.13(6).
+    (10) Only authorities being referred to in oral argument shall be included in a factum.
+    (11) A factum shall not include multiple authorities for the same legal argument or principle.
+    Form and Length of Factum
+    (12) All factums shall be filed and uploaded in PDF format.
+    (13) The appellant and respondent’s factum shall not exceed 20 pages in length (excluding any schedules) and an intervener’s factum shall not exceed 5 pages in length (excluding any schedules), unless directed otherwise by the Court.
+    Document Standards
+    (14) Factums shall comply with the following document standards unless directed otherwise by the Court:
+    (a) be typed and have double spaces between the lines, except for quotations longer than four lines and footnotes;
+    (b) have a margin of approximately 25 millimetres on all sides;
+    (c) be in 12-point or larger font size in Times New Roman font style; and
+    (d) be divided into a single series of consecutively numbered paragraphs.
+    Non-Compliance
+    (15) Factums that do not comply with this rule may not be accepted unless directed otherwise by a judge.
+    Practice Directions
+    (16) The Court may provide further direction regarding the format of factums through its practice directions.
+  text_sha256: fa80f92419734ce332626943f659ed8038087b9fbd12c510e5b8336858266fdb
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 40.11 (1)
+    heading: General Requirement
+    heading_source_line: 1
+    text: 40.11 (1) Factums are required from each party to the appeal and from all persons who have been
+      granted the right to be heard and shall be served, filed, and uploaded in accordance with rule 5
+      and rule 40, unless otherwise directed by these rules or the Court.
+    text_sha256: 55a630f1faeb2f3308441b8c909e0786b0575441e179d296a029de6b217dd1d6
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 40.11 (2)
+    heading: Service and Filing of Factums
+    heading_source_line: 3
+    text: '(2) Factums shall be served, filed, and uploaded:'
+    text_sha256: 0700deb8297609ffbc75312386272b5c6c98e55d78bd0d85816df20722660823
+    source_lines:
+    - 4
+  - key: subrule-2.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-2
+    pinpoint: rule 40.11 (2) (a)
+    text: (a) by the appellant not later than 60 days before the date fixed for the hearing, unless it
+      is for an extraordinary remedy application, in which case the appellant shall serve, file, and upload
+      their factum not later than 30 days before the day first scheduled for the hearing;
+    text_sha256: 17a93481f080cc0c740f98050b078198f05db02f2d9a3a200ab19d16f5235032
+    source_lines:
+    - 5
+  - key: subrule-2.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-2
+    pinpoint: rule 40.11 (2) (b)
+    text: (b) by the respondent not later than 20 days before the date fixed for the hearing, unless it
+      is for an extraordinary remedy application, in which case the respondent shall serve, file, and
+      upload their factum not later than 10 days before the day first scheduled for the hearing; and,
+    text_sha256: 437b109ad2d4eb039147c68a9ff36b113d92e02b8b78b06e3a06a48203ff0f39
+    source_lines:
+    - 6
+  - key: subrule-2.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-2
+    pinpoint: rule 40.11 (2) (c)
+    text: (c) by an intervener, if any, not later than 10 days before the date fixed for the hearing,
+      unless it is for an extraordinary remedy application, in which case the intervener shall serve,
+      file, and upload their factum not later than 5 days before the day first scheduled for the hearing.
+    text_sha256: f7d2e68ca48346a4bf683f57dc09eb79ec55b76e67ea58a2901d27ac2254cb3d
+    source_lines:
+    - 7
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 40.11 (3)
+    heading: Factum to be Signed and Dated
+    heading_source_line: 8
+    text: (3) A factum shall be signed by counsel of record or on counsel’s behalf by someone specifically
+      authorized to do so, or by the appellant or respondent, if self-represented, and the signature shall
+      be followed by the typed name of the party who signed the factum, along with the date the factum
+      was signed.
+    text_sha256: aab66c37304ad90e704333f04f66a9c3bb278ba9dc75081f0cd8233ec5927604
+    source_lines:
+    - 9
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 40.11 (4)
+    heading: Contents of Appellant’s Factum
+    heading_source_line: 10
+    text: '(4) Except in appeals from sentence only, the appellant’s factum shall consist of the following
+      parts, in consecutively numbered paragraphs, with references to authorities hyperlinked throughout
+      the factum:'
+    text_sha256: 32aa140bc5509fbb7ff948c5e20e5615d3edc4bb282056928911e5cffdb324ec
+    source_lines:
+    - 11
+  - key: subrule-4.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-4
+    pinpoint: rule 40.11 (4) (a)
+    text: (a) Part I, with the caption, “Statement of the Case”, containing a statement identifying the
+      appellant, the court in which the proceedings arose, the nature of the charge or charges, the result
+      in that court and the nature of each order to which the appeal relates;
+    text_sha256: 01c194350da0a80c0d474f8e000849e096652d3192ccda5166154456a6d2b1b7
+    source_lines:
+    - 12
+  - key: subrule-4.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-4
+    pinpoint: rule 40.11 (4) (b)
+    text: (b) Part II, with the caption, “Summary of the Facts”, containing a concise summary of the facts
+      relevant to the issues on the appeal, with references to the transcript evidence by page and line,
+      or paragraph, as the case may be;
+    text_sha256: 67c05e490866f380266040890524d7204f916902628a09bf73cda1812a98e666
+    source_lines:
+    - 13
+  - key: subrule-4.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-4
+    pinpoint: rule 40.11 (4) (c)
+    text: (c) Part III, with the caption, “Issues and the Law”, containing a statement of each issue raised,
+      immediately followed by a concise statement of the law and any authorities relating to that issue;
+    text_sha256: e1f91a4a9d182c0113b5639bfc0bd7311436f5876bd9e6de7790baf9722fc070
+    source_lines:
+    - 14
+  - key: subrule-4.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-4
+    pinpoint: rule 40.11 (4) (d)
+    text: (d) Part IV, with the caption, “Order Requested”, containing a statement of the order that the
+      Court will be asked to make;
+    text_sha256: 41e39b14e1e2d4c136cfb1c51d1cde297158aafaa754c156191765b65f10cb5b
+    source_lines:
+    - 15
+  - key: subrule-4.clause-e
+    kind: clause
+    label: (e)
+    parent_key: subrule-4
+    pinpoint: rule 40.11 (4) (e)
+    text: (e) Part V, with the caption, “Time Limits for Oral Argument”, containing a statement whether
+      the appellant’s oral argument will be in accordance with subrule 40.21(1) or whether additional
+      time for oral argument will be requested, including the total amount of time being requested.
+    text_sha256: fd232ab5929227879450218e5dce0ca93d19122513556f13cf6ef71b1332bdb5
+    source_lines:
+    - 16
+  - key: subrule-4.clause-f
+    kind: clause
+    label: (f)
+    parent_key: subrule-4
+    pinpoint: rule 40.11 (4) (f)
+    text: (f) Schedule A, with the caption, “Authorities to be Cited”, containing a list of the authorities
+      (with citations) to which reference was made in Part III and in the order in which they there appear
+      in consecutively numbered paragraphs throughout the factum.
+    text_sha256: d04eab4361035347d7847d3b1cef8a6ca3ee6dae28dd8465d32c375d71ebdc9e
+    source_lines:
+    - 17
+  - key: subrule-4.clause-g
+    kind: clause
+    label: (g)
+    parent_key: subrule-4
+    pinpoint: rule 40.11 (4) (g)
+    text: (g) Schedule B, with the caption, “Relevant Legislative Provisions”, containing the text of
+      all relevant statutes, except any provisions of the Constitution Act, Criminal Code, and Youth Criminal
+      Justice Act.
+    text_sha256: a603b68904199e4b407ebe10d313d869a97f8348e671c9f6517bae2279bc2be5
+    source_lines:
+    - 18
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 40.11 (5)
+    heading: Contents of Respondent's Factum
+    heading_source_line: 19
+    text: '(5) Except in appeals from sentence only, the respondent’s factum shall consist of the following
+      parts in consecutively numbered paragraphs with references to authorities hyperlinked throughout
+      the factum:'
+    text_sha256: f01e9b346fd6c9bf3922599e4385ef5236e90cd0b269457c9743f93209de6cdb
+    source_lines:
+    - 20
+  - key: subrule-5.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-5
+    pinpoint: rule 40.11 (5) (a)
+    text: (a) Part I, with the caption, “Respondent’s Statement as to Facts”, containing a statement of
+      the facts in Part II of the appellant’s factum that the respondent accepts as correct and those
+      facts with which the respondent disagrees and a concise summary of any additional facts relied on,
+      with such reference to the transcript evidence by page and line or paragraph, as the case may be;
+    text_sha256: a6651565cb8a8ca4a3beb70a92028ae74e3b780087a5fb902c9adb671af1ffb9
+    source_lines:
+    - 21
+  - key: subrule-5.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-5
+    pinpoint: rule 40.11 (5) (b)
+    text: (b) Part II, with the caption, “Response to Appellant’s Issues”, containing the position of
+      the respondent with respect to each issue raised by the appellant, immediately followed by a concise
+      statement of the law and the authorities relating to that issue;
+    text_sha256: 2e6f3676b62368ca1d36a3fbceabdace90ea8e902fa0bf399aee89c0d069b39f
+    source_lines:
+    - 22
+  - key: subrule-5.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-5
+    pinpoint: rule 40.11 (5) (c)
+    text: (c) Part III, with the caption, “Additional Issues”, containing a statement of any additional
+      issues raised by the respondent, immediately followed by a concise statement of the law and the
+      authorities relating to that issue;
+    text_sha256: a73bbb9efdffef9255baccc6837c647a2924e2ec118ef88009f31428e95f3cc3
+    source_lines:
+    - 23
+  - key: subrule-5.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-5
+    pinpoint: rule 40.11 (5) (d)
+    text: (d) Part IV, with the caption, “Order Requested”, containing a statement of the order that the
+      Court will be asked to make;
+    text_sha256: 41e39b14e1e2d4c136cfb1c51d1cde297158aafaa754c156191765b65f10cb5b
+    source_lines:
+    - 24
+  - key: subrule-5.clause-e
+    kind: clause
+    label: (e)
+    parent_key: subrule-5
+    pinpoint: rule 40.11 (5) (e)
+    text: (e) Part V, with the caption, “Time Limits for Oral Argument”, containing a statement whether
+      the respondent’s oral argument will be in accordance with subrule 40.21(1) or whether additional
+      time for oral argument will be requested, including the total amount of time being requested.
+    text_sha256: caf5bbfb84bf23afacbef621101e993a9915c494af2daae5d4af413c36142457
+    source_lines:
+    - 25
+  - key: subrule-5.clause-f
+    kind: clause
+    label: (f)
+    parent_key: subrule-5
+    pinpoint: rule 40.11 (5) (f)
+    text: (f) Schedule A, with the caption, “Authorities to be Cited”, containing a list of the authorities
+      (with citations) referred to in the order in which they appear in Parts II and III in consecutively
+      numbered paragraphs throughout the factum.
+    text_sha256: 639bcbcb4adeaa9f274bfa162e544726d352717e0de4af24b60e17d976ee2399
+    source_lines:
+    - 26
+  - key: subrule-5.clause-g
+    kind: clause
+    label: (g)
+    parent_key: subrule-5
+    pinpoint: rule 40.11 (5) (g)
+    text: (g) Schedule B, with the caption “Relevant Legislative Provisions”, containing the text of all
+      relevant statutes except any provisions of the Constitution Act, Criminal Code, and Youth Criminal
+      Justice Act.
+    text_sha256: c2524c4bf9eb428d72b1ac705a24b7b0339458a9e03495b29ceef8c59f7a03e8
+    source_lines:
+    - 27
+  - key: subrule-6
+    kind: subrule
+    label: (6)
+    pinpoint: rule 40.11 (6)
+    heading: Contents of Intervener’s Factum
+    heading_source_line: 28
+    text: '(6) Every intervener shall prepare, file, and upload an “Intervener’s Factum” that shall consist
+      of the following parts in consecutively numbered paragraphs, with authorities hyperlinked, throughout
+      the factum:'
+    text_sha256: c3cac1105de7b9bb2399d85382450f937c95a1bc847f39fc25b0d682e4a3ff5d
+    source_lines:
+    - 29
+  - key: subrule-6.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-6
+    pinpoint: rule 40.11 (6) (a)
+    text: (a) Part I, with the caption, “Intervener’s Status”, containing the wording of the order granting
+      intervener status;
+    text_sha256: fc9db6e4dd28fb33d2b28b1ead3d272152e4521d91859286ce0199d44c55ffff
+    source_lines:
+    - 30
+  - key: subrule-6.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-6
+    pinpoint: rule 40.11 (6) (b)
+    text: (b) Part II, with the caption, “Response to Appellant’s Issues”, containing the intervener’s
+      position on each issue raised by the appellant immediately followed by a concise statement of the
+      law and the authorities relating to that issue;
+    text_sha256: 7ece9bff54702ecb30fc60c76066e4600ed2003530fd6e618ee165672889ee2a
+    source_lines:
+    - 31
+  - key: subrule-6.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-6
+    pinpoint: rule 40.11 (6) (c)
+    text: (c) Part III, with the caption, “Additional Issues”, containing a statement of any additional
+      issues raised by the intervener, immediately followed by a concise statement of the law and the
+      authorities relating to that issue;
+    text_sha256: c032e84e48019431a3b6f0771ca09bc8e35878357393c9a8cfd5a5223e73ff01
+    source_lines:
+    - 32
+  - key: subrule-6.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-6
+    pinpoint: rule 40.11 (6) (d)
+    text: (d) Part IV, with the caption, “Order Requested”, containing a statement of the order that the
+      intervener will ask the Court to make;
+    text_sha256: efceb0b146a9e5b532d988f34eb017bb7b78b611b5c7d2fecc99d3a23b5d4eb6
+    source_lines:
+    - 33
+  - key: subrule-6.clause-e
+    kind: clause
+    label: (e)
+    parent_key: subrule-6
+    pinpoint: rule 40.11 (6) (e)
+    text: (e) Schedule A, with the caption, “Authorities to be Cited”, containing a list of the authorities
+      referred to in the factum, together with citations in the order in which they appear in Parts II
+      and Part III, or in alphabetical order; and
+    text_sha256: 298004a42cfc61f766675bbb7caa55cdc7de535bf418183537883d6860446555
+    source_lines:
+    - 34
+  - key: subrule-6.clause-f
+    kind: clause
+    label: (f)
+    parent_key: subrule-6
+    pinpoint: rule 40.11 (6) (f)
+    text: (f) Schedule B, with the caption, “Relevant Legislative Provisions”, containing the text of
+      all relevant statutes, except any provisions of the Constitution Act, Criminal Code, and Youth Criminal
+      Justice Act.
+    text_sha256: 93d660e53c92cf36f46cb0393ceb690ac01676e24b7f39c44cef5067d8bae0dc
+    source_lines:
+    - 35
+  - key: subrule-7
+    kind: subrule
+    label: (7)
+    pinpoint: rule 40.11 (7)
+    heading: Title of Factums
+    heading_source_line: 36
+    text: (7) A factum filed by the appellant shall be titled “Appellant’s Factum”; a factum filed by
+      the respondent shall be titled “Respondent’s Factum”; and a factum filed by an intervener shall
+      be titled “Intervener’s Factum”.
+    text_sha256: ddb7f85c929c462e071aacf6ab2fabe6a704ef6fc88ab30724f31ba8ebc1cb33
+    source_lines:
+    - 37
+  - key: subrule-8
+    kind: subrule
+    label: (8)
+    pinpoint: rule 40.11 (8)
+    heading: Authorities Included
+    heading_source_line: 38
+    text: (8) Unless directed otherwise by the Court, all caselaw and other source materials referenced
+      in the factum shall be hyperlinked to a publicly available free website.
+    text_sha256: a033555377592c3c73ad1844054bf2acfabec4ffcf6a76afbc5f5c7544cbadca
+    source_lines:
+    - 39
+  - key: subrule-9
+    kind: subrule
+    label: (9)
+    pinpoint: rule 40.11 (9)
+    text: (9) Where caselaw and other source materials are not available on a free public website, or
+      where the factum references an unreported decision or excerpt from a textbook, the authority being
+      relied on shall be filed and uploaded in an abbreviated book of authorities in compliance with subrules
+      40.13(5) and 40.13(6).
+    text_sha256: ba2f97743e1ab1b5186969231a4177faac010eabea22ad8fea6831e6aa02f99b
+    source_lines:
+    - 40
+  - key: subrule-10
+    kind: subrule
+    label: (10)
+    pinpoint: rule 40.11 (10)
+    text: (10) Only authorities being referred to in oral argument shall be included in a factum.
+    text_sha256: 49d58b1c630d68886db0c4243ba32cb07b5ee7c26c2772cfc1a1651d0002915d
+    source_lines:
+    - 41
+  - key: subrule-11
+    kind: subrule
+    label: (11)
+    pinpoint: rule 40.11 (11)
+    text: (11) A factum shall not include multiple authorities for the same legal argument or principle.
+    text_sha256: 63f11c067447b330cc559bc7da60e4e66b7169d41750b0bbb5e159a5fce602fb
+    source_lines:
+    - 42
+  - key: subrule-12
+    kind: subrule
+    label: (12)
+    pinpoint: rule 40.11 (12)
+    heading: Form and Length of Factum
+    heading_source_line: 43
+    text: (12) All factums shall be filed and uploaded in PDF format.
+    text_sha256: 49a3138ec5f78f21da212529f100dc5e5053e18760129558f5d66e501622e3e9
+    source_lines:
+    - 44
+  - key: subrule-13
+    kind: subrule
+    label: (13)
+    pinpoint: rule 40.11 (13)
+    text: (13) The appellant and respondent’s factum shall not exceed 20 pages in length (excluding any
+      schedules) and an intervener’s factum shall not exceed 5 pages in length (excluding any schedules),
+      unless directed otherwise by the Court.
+    text_sha256: b2c580807c4a84141bbdbcf1110adc78b7831a1ae2980f62ac59610a525d7575
+    source_lines:
+    - 45
+  - key: subrule-14
+    kind: subrule
+    label: (14)
+    pinpoint: rule 40.11 (14)
+    heading: Document Standards
+    heading_source_line: 46
+    text: '(14) Factums shall comply with the following document standards unless directed otherwise by
+      the Court:'
+    text_sha256: a928eb4366785cd5025f03158d2ef5c1b9faca7b39af13e5a1e7b4168f869105
+    source_lines:
+    - 47
+  - key: subrule-14.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-14
+    pinpoint: rule 40.11 (14) (a)
+    text: (a) be typed and have double spaces between the lines, except for quotations longer than four
+      lines and footnotes;
+    text_sha256: c5eadca23791e7d44e902e3af1f2dca057b3e4019e308af869ca419f5c5c6844
+    source_lines:
+    - 48
+  - key: subrule-14.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-14
+    pinpoint: rule 40.11 (14) (b)
+    text: (b) have a margin of approximately 25 millimetres on all sides;
+    text_sha256: 8b7967e65d0c82361dc763fb54c9803f58ea7d1c13c5d0f6bf6c6d3392a861ef
+    source_lines:
+    - 49
+  - key: subrule-14.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-14
+    pinpoint: rule 40.11 (14) (c)
+    text: (c) be in 12-point or larger font size in Times New Roman font style; and
+    text_sha256: 9fd0a3d8bd92a62f0db5d531783b2ff278fc3567cfa1414f935888fd057cb083
+    source_lines:
+    - 50
+  - key: subrule-14.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-14
+    pinpoint: rule 40.11 (14) (d)
+    text: (d) be divided into a single series of consecutively numbered paragraphs.
+    text_sha256: ced5371e9ba20eebd980661d222c261fa1df19a458ec72213ae9c28f0960d27e
+    source_lines:
+    - 51
+  - key: subrule-15
+    kind: subrule
+    label: (15)
+    pinpoint: rule 40.11 (15)
+    heading: Non-Compliance
+    heading_source_line: 52
+    text: (15) Factums that do not comply with this rule may not be accepted unless directed otherwise
+      by a judge.
+    text_sha256: b802d032f983177bf6181ac03ca8a0e19f6258ef47460679e4083b6605a2e317
+    source_lines:
+    - 53
+  - key: subrule-16
+    kind: subrule
+    label: (16)
+    pinpoint: rule 40.11 (16)
+    heading: Practice Directions
+    heading_source_line: 54
+    text: (16) The Court may provide further direction regarding the format of factums through its practice
+      directions.
+    text_sha256: 7edca751840de810e92589263dc91668dcb4e48433c4679d45aa5c9a3bd2f9dc
+    source_lines:
+    - 55
+- number: '40.12'
+  title: Appeals from Sentence Only
+  order: 160
+  status: in_force
+  text: |-
+    40.12 (1) For an appeal from sentence only, the factum submitted by the appellant (other than the Attorney General) shall be in Form 19.
+    (2) Where the Attorney General is the appellant, such changes shall be made in the form of the factum as may be required.
+  text_sha256: cec9c7ca2b4e47a5cee23d5003bf9b7d3f2c0960c2f6272626b4aa1a79718703
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 40.12 (1)
+    text: 40.12 (1) For an appeal from sentence only, the factum submitted by the appellant (other than
+      the Attorney General) shall be in Form 19.
+    text_sha256: 6af2f385632b2dc81c83317dd9c76439ae10031080e1ed20f578c48bf1ea9146
+    source_lines:
+    - 1
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 40.12 (2)
+    text: (2) Where the Attorney General is the appellant, such changes shall be made in the form of the
+      factum as may be required.
+    text_sha256: d0d665fbd59acfc95d901b9e64e150e574eaa8ce41233974242e2a9adfcb31c4
+    source_lines:
+    - 2
+- number: '40.13'
+  title: Books of Authorities
+  order: 161
+  status: in_force
+  text: |-
+    40.13 (1) Books of authorities shall be served, filed, and uploaded by the appellant at the time of filing the appellant’s factum.
+    (2) Books of authorities shall be served, filed, and uploaded by the respondent and other parties to the appeal at the time of filing the respondent’s or other party’s factum and shall not contain any authorities in the appellant’s book of authorities.
+    Authorities Included
+    (3) Unless directed otherwise by the appeal court, where a factum contains hyperlinks of the authorities being relied on, a book of authorities is not required to be filed or uploaded.
+    (4) Only authorities being referred to in oral argument shall be included in a book of authorities.
+    Marking of Authorities
+    (5) Unless directed otherwise by the Court, where authorities being relied upon are not available on free public websites and cannot be hyperlinked in a factum, an abbreviated book of authorities shall be filed and uploaded in PDF format.
+    (6) Abbreviated books of authorities filed electronically shall include a table of contents with internal hyperlinks to the cases and textbook excerpts contained within it.
+    (7) The portions of the authorities to which reference may be made in oral argument shall be highlighted or sidebarred.
+  text_sha256: 679af3d7f052a2503f1259ad16840c6be1b0eeed0bdb84a97b44bf8daf42675d
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 40.13 (1)
+    text: 40.13 (1) Books of authorities shall be served, filed, and uploaded by the appellant at the
+      time of filing the appellant’s factum.
+    text_sha256: 0ff393cf80ce3ed4d6bee414c3009e6a54702aca9385658660a4b4fd23f66296
+    source_lines:
+    - 1
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 40.13 (2)
+    text: (2) Books of authorities shall be served, filed, and uploaded by the respondent and other parties
+      to the appeal at the time of filing the respondent’s or other party’s factum and shall not contain
+      any authorities in the appellant’s book of authorities.
+    text_sha256: f2fc3e5ff888194d31bd2418169a2c310e17d4fd9526292e71f35d04756cd909
+    source_lines:
+    - 2
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 40.13 (3)
+    heading: Authorities Included
+    heading_source_line: 3
+    text: (3) Unless directed otherwise by the appeal court, where a factum contains hyperlinks of the
+      authorities being relied on, a book of authorities is not required to be filed or uploaded.
+    text_sha256: 377a1a3b76c2009033e7908f49edfe919001792a827da677404f53301a5e06a0
+    source_lines:
+    - 4
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 40.13 (4)
+    text: (4) Only authorities being referred to in oral argument shall be included in a book of authorities.
+    text_sha256: 68ec428e831a8f311c8d054f659b4af14fb59ed51eba4ce874570aa515020fe3
+    source_lines:
+    - 5
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 40.13 (5)
+    heading: Marking of Authorities
+    heading_source_line: 6
+    text: (5) Unless directed otherwise by the Court, where authorities being relied upon are not available
+      on free public websites and cannot be hyperlinked in a factum, an abbreviated book of authorities
+      shall be filed and uploaded in PDF format.
+    text_sha256: d957a67985314984d35efe87b6692f46cd1eaaa46ee29aaf9a57ae96ec0c544e
+    source_lines:
+    - 7
+  - key: subrule-6
+    kind: subrule
+    label: (6)
+    pinpoint: rule 40.13 (6)
+    text: (6) Abbreviated books of authorities filed electronically shall include a table of contents
+      with internal hyperlinks to the cases and textbook excerpts contained within it.
+    text_sha256: 92efc614d249252adb29333e3cefad505d4b03b52a1d5d99b14e220ee89682a1
+    source_lines:
+    - 8
+  - key: subrule-7
+    kind: subrule
+    label: (7)
+    pinpoint: rule 40.13 (7)
+    text: (7) The portions of the authorities to which reference may be made in oral argument shall be
+      highlighted or sidebarred.
+    text_sha256: 1b109fb1824d871d19043104df6b323472481f8418113a05165969ef5b452547
+    source_lines:
+    - 9
+- number: '40.14'
+  title: Perfecting Appeals
+  order: 162
+  status: in_force
+  text: |-
+    40.14 (1) An appeal is perfected when:
+    (a) the material described in subsection 821(1) of the Criminal Code and in subrule 40.07(2) has been received by the clerk of the appeal court;
+    (b) a copy of the transcript, agreed statement of facts, if any, and appeal book have been received by the clerk of the appeal court, or a judge has made an order dispensing with the filing thereof;
+    (c) any application made under subsection 822(4) of the Criminal Code and subrule 40.18 has been dismissed; and,
+    (d) the appellant's factum has been filed.
+    Consequences of Perfecting Appeal
+    (2) When an appeal is perfected, it is ready for hearing and may be entered on a list for hearing.
+  text_sha256: 851ae43daa1df34d44666c3d9e09e9c1673f102f29bc9c185bb6e42084f6fd9d
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 40.14 (1)
+    text: '40.14 (1) An appeal is perfected when:'
+    text_sha256: 9ea89d4ce36d73180b0f998d1c51556ecebce59fe34b7a9eaf6c346d5dc3c0eb
+    source_lines:
+    - 1
+  - key: subrule-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1
+    pinpoint: rule 40.14 (1) (a)
+    text: (a) the material described in subsection 821(1) of the Criminal Code and in subrule 40.07(2)
+      has been received by the clerk of the appeal court;
+    text_sha256: 8ef3b2f3da4380d225e8dbebeee698f0c381f663213b748ece2f7c969a03ab4c
+    source_lines:
+    - 2
+  - key: subrule-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1
+    pinpoint: rule 40.14 (1) (b)
+    text: (b) a copy of the transcript, agreed statement of facts, if any, and appeal book have been received
+      by the clerk of the appeal court, or a judge has made an order dispensing with the filing thereof;
+    text_sha256: da2569423350752f861c28b189268c238807d09376486e2bb6173b0f9cead6f2
+    source_lines:
+    - 3
+  - key: subrule-1.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-1
+    pinpoint: rule 40.14 (1) (c)
+    text: (c) any application made under subsection 822(4) of the Criminal Code and subrule 40.18 has
+      been dismissed; and,
+    text_sha256: e07bcc67c2f43c68c4d9f967d5ccaf09fb8566ddc28dad31b9e36b20a0f3e15b
+    source_lines:
+    - 4
+  - key: subrule-1.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-1
+    pinpoint: rule 40.14 (1) (d)
+    text: (d) the appellant's factum has been filed.
+    text_sha256: e61926912edea723550cf759e607eaf38b7ef58f3e8425c4510eb9d03901d5b5
+    source_lines:
+    - 5
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 40.14 (2)
+    heading: Consequences of Perfecting Appeal
+    heading_source_line: 6
+    text: (2) When an appeal is perfected, it is ready for hearing and may be entered on a list for hearing.
+    text_sha256: f5cecd35274bc13e3a1db4bd735d65ed4e320b14ec8fa69d26f3db1952dd5b1d
+    source_lines:
+    - 7
+- number: '40.15'
+  title: Failure to Perfect Appeal and Supervision Hearings
+  order: 163
+  status: in_force
+  text: |-
+    40.15 (1) Where an appellant fails to comply with any provision of subrule 40.14, the appeal court, on notice to both parties, may require a supervision hearing or place the appeal before the Court to dismiss the appeal as abandoned.
+    (2) Unless directed otherwise by the appeal court, a supervision hearing will take place before a judge at a time and place specified in the notice.
+    (3) Counsel of record for the appellant and respondent, or counsel on their behalf fully instructed and fully authorized to deal with the matter, shall appear at any supervision hearing required by the Court.
+    (4) After hearing from counsel of record or counsel appearing on their behalf, or if no one appears on behalf of the appellant, the judge may make any order concerning the appeal, including dismissing the appeal as abandoned.
+  text_sha256: ea8bbaf57c20d11a6db904d8370c83ed2eac6828e7eaff116eabf965e98e8cdf
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 40.15 (1)
+    text: 40.15 (1) Where an appellant fails to comply with any provision of subrule 40.14, the appeal
+      court, on notice to both parties, may require a supervision hearing or place the appeal before the
+      Court to dismiss the appeal as abandoned.
+    text_sha256: d643f71c9df1e2a7b54f0845b67b390a07ca8d4c4b9a8b57b881254166fbf701
+    source_lines:
+    - 1
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 40.15 (2)
+    text: (2) Unless directed otherwise by the appeal court, a supervision hearing will take place before
+      a judge at a time and place specified in the notice.
+    text_sha256: 21867fce3a4cad78f9b95f70c3721b57f9018c34f72db4b3eb5f42a048e1de42
+    source_lines:
+    - 2
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 40.15 (3)
+    text: (3) Counsel of record for the appellant and respondent, or counsel on their behalf fully instructed
+      and fully authorized to deal with the matter, shall appear at any supervision hearing required by
+      the Court.
+    text_sha256: 606db49f662a2d45bde0bfe23eff9cb7ad0b015684cd5313664f17d2a2c0a564
+    source_lines:
+    - 3
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 40.15 (4)
+    text: (4) After hearing from counsel of record or counsel appearing on their behalf, or if no one
+      appears on behalf of the appellant, the judge may make any order concerning the appeal, including
+      dismissing the appeal as abandoned.
+    text_sha256: 04ca83cf065aac9681946b6e5a891711ca39598b1e7433bf9b5a481eae65c660
+    source_lines:
+    - 4
+- number: '40.16'
+  title: Fixing Date for Hearing
+  order: 164
+  status: in_force
+  text: 40.16 When an appeal is listed for hearing, the clerk of the appeal court shall contact the parties
+    and fix the date for the hearing of the appeal, or where dates are not so fixed, shall give notice
+    to the parties of a date at which the parties shall appear before a judge, for the purpose of scheduling
+    a date for the hearing of the appeal.
+  text_sha256: 6768d462f91e46a0439bbc3e477982c357739dc071930e568cf6109beb98c383
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+- number: '40.17'
+  title: Appeals in Writing
+  order: 165
+  status: in_force
+  text: |-
+    Notice of Intention
+    40.17 (1) Where an appellant in an appeal wishes to present their case on appeal and argument in writing, the appellant shall give notice of such intention in Form 2B within the time and in the manner prescribed in subrule 40.10(1) respecting appeal books.
+    Materials to be Filed
+    (2) On an appeal in writing, the appellant shall serve, file, and upload transcripts of evidence (if any), appeal books and all other material, except factums, within such time and within such manner as would be required if the appeal were to be heard with oral argument and shall further serve, file, and upload their written argument within 90 days of the appeal being perfected.
+    Consideration of Materials Filed
+    (3) The material on the appeal in writing shall be considered by a judge in chambers who may give directions as to whether the respondent should be requested to serve, file, and upload written argument and prescribe the times for doing so as well as for the service and filing of any reply in writing by the appellant.
+    (4) Where the judge in chambers considers that no written argument from the respondent is required, the judge shall prepare written reasons for dismissing the appeal.
+    (5) Where the judge in chambers directs that the respondent provide written argument and the appellant provide written argument in reply, the appeal shall be considered by the judge in chambers who required argument, or any other judge, who shall give written reasons for their decision.
+    (6) The reasons described in subrules 40.17(4) and 40.17(5) shall be dealt with as if they were a reserved judgment.
+  text_sha256: a2135f1cd2441e70f4470a01010795d7278364e1edc7fb52d5d08566f4863515
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 40.17 (1)
+    heading: Notice of Intention
+    heading_source_line: 1
+    text: 40.17 (1) Where an appellant in an appeal wishes to present their case on appeal and argument
+      in writing, the appellant shall give notice of such intention in Form 2B within the time and in
+      the manner prescribed in subrule 40.10(1) respecting appeal books.
+    text_sha256: af4ba00ed23adb4d96983f08e85f8efda834e89961dd15f161eb38532d2621a8
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 40.17 (2)
+    heading: Materials to be Filed
+    heading_source_line: 3
+    text: (2) On an appeal in writing, the appellant shall serve, file, and upload transcripts of evidence
+      (if any), appeal books and all other material, except factums, within such time and within such
+      manner as would be required if the appeal were to be heard with oral argument and shall further
+      serve, file, and upload their written argument within 90 days of the appeal being perfected.
+    text_sha256: 5648f604fd6f6bd6b58c0ea4422652a39ee96ffe12ac07258fba22fa49580002
+    source_lines:
+    - 4
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 40.17 (3)
+    heading: Consideration of Materials Filed
+    heading_source_line: 5
+    text: (3) The material on the appeal in writing shall be considered by a judge in chambers who may
+      give directions as to whether the respondent should be requested to serve, file, and upload written
+      argument and prescribe the times for doing so as well as for the service and filing of any reply
+      in writing by the appellant.
+    text_sha256: 469bc483be735a53b7de8c42d5bf8411811a2ea6ea36c456aa70a487a4f86072
+    source_lines:
+    - 6
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 40.17 (4)
+    text: (4) Where the judge in chambers considers that no written argument from the respondent is required,
+      the judge shall prepare written reasons for dismissing the appeal.
+    text_sha256: db6b2a653030dd990771ba2c115dc52f5da1fc74b824f70c1f76492fd87a0b77
+    source_lines:
+    - 7
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 40.17 (5)
+    text: (5) Where the judge in chambers directs that the respondent provide written argument and the
+      appellant provide written argument in reply, the appeal shall be considered by the judge in chambers
+      who required argument, or any other judge, who shall give written reasons for their decision.
+    text_sha256: 42e80e6ba46531d05ccfb5db564a42a9786120d60ad20adf6662643135e9e290
+    source_lines:
+    - 8
+  - key: subrule-6
+    kind: subrule
+    label: (6)
+    pinpoint: rule 40.17 (6)
+    text: (6) The reasons described in subrules 40.17(4) and 40.17(5) shall be dealt with as if they were
+      a reserved judgment.
+    text_sha256: fe09319c2965a5d6268602e7cd60733d80ce1726f92cdcd0b0630032320fb54d
+    source_lines:
+    - 9
+- number: '40.18'
+  title: Trials De Novo
+  order: 166
+  status: in_force
+  text: |-
+    Notice of Application
+    40.18 (1) An application under subsection 822(4) of the Criminal Code for a trial de novo shall be made by notice of an application before a date has been fixed for hearing the appeal under rule 40.16.
+    Service of Notice
+    (2) Notice of an application for a trial de novo shall be served on every other party at least 7 days in advance, except that, if the notice is filed with the notice of appeal, it shall be served with the notice of appeal in accordance with subrules 40.06(1) to 40.06(6).
+    Date for Hearing of Application
+    (3) Upon receipt of an application under subrule 40.18(1), the clerk of the appeal court shall enter the application for hearing on a date fixed by a judge or, where hearing dates are not so fixed, enter the application on a list of applications to be heard at a regular or special sitting of the appeal court.
+    Notice of Hearing Date
+    (4) Unless directed otherwise by the Court, the clerk of the appeal court shall serve each party with a notice of the date on which the application is to be heard.
+  text_sha256: a59f707878c5b89eb905bca004350c008190455ad55f46542afd31021012b401
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 40.18 (1)
+    heading: Notice of Application
+    heading_source_line: 1
+    text: 40.18 (1) An application under subsection 822(4) of the Criminal Code for a trial de novo shall
+      be made by notice of an application before a date has been fixed for hearing the appeal under rule
+      40.16.
+    text_sha256: 5f74e7f9477623f0806b3120206098daa37d753108e9d397c371828262310447
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 40.18 (2)
+    heading: Service of Notice
+    heading_source_line: 3
+    text: (2) Notice of an application for a trial de novo shall be served on every other party at least
+      7 days in advance, except that, if the notice is filed with the notice of appeal, it shall be served
+      with the notice of appeal in accordance with subrules 40.06(1) to 40.06(6).
+    text_sha256: f7f78a0d4c02f89a540ecb259417543a1cad6761bcebe1f3f9ac78ce3384c7ef
+    source_lines:
+    - 4
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 40.18 (3)
+    heading: Date for Hearing of Application
+    heading_source_line: 5
+    text: (3) Upon receipt of an application under subrule 40.18(1), the clerk of the appeal court shall
+      enter the application for hearing on a date fixed by a judge or, where hearing dates are not so
+      fixed, enter the application on a list of applications to be heard at a regular or special sitting
+      of the appeal court.
+    text_sha256: e75e91e7c6862a6889ea1ed74432596a7385ae78cc24b4b4a2083b38a153e10e
+    source_lines:
+    - 6
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 40.18 (4)
+    heading: Notice of Hearing Date
+    heading_source_line: 7
+    text: (4) Unless directed otherwise by the Court, the clerk of the appeal court shall serve each party
+      with a notice of the date on which the application is to be heard.
+    text_sha256: 3d02fbafee397d75c8e151b590c6f8527734f3a6f2a33e53a3b5a36d668cef40
+    source_lines:
+    - 8
+- number: '40.19'
+  title: Abandonment of Appeals
+  order: 167
+  status: in_force
+  text: |-
+    Notice of Abandonment
+    40.19 (1) Where an appellant wishes to abandon their appeal, in whole or in part, they shall serve on the respondent, in the manner provided in rule 5, a notice of abandonment in Form 9, signed by the counsel of record in the appeal, or by the appellant.
+    Dismissal as Abandoned
+    (2) A judge in chambers may thereupon dismiss the appeal as an abandoned appeal, without the attendance of the counsel of record or the appellant.
+  text_sha256: d928c22a190f0dafefec079beddb774580f81a1e2f4282b2cf0f5a469634a7ea
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 40.19 (1)
+    heading: Notice of Abandonment
+    heading_source_line: 1
+    text: 40.19 (1) Where an appellant wishes to abandon their appeal, in whole or in part, they shall
+      serve on the respondent, in the manner provided in rule 5, a notice of abandonment in Form 9, signed
+      by the counsel of record in the appeal, or by the appellant.
+    text_sha256: e4044eb2581cb96ab4501d72248515f2d3ae407d09a842b2296f34ae3741f103
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 40.19 (2)
+    heading: Dismissal as Abandoned
+    heading_source_line: 3
+    text: (2) A judge in chambers may thereupon dismiss the appeal as an abandoned appeal, without the
+      attendance of the counsel of record or the appellant.
+    text_sha256: 78819a9e3c90fe6146a2943bae1ceb2313854d2b0eb294c43ebb2310ddf784aa
+    source_lines:
+    - 4
+- number: '40.20'
+  title: Appeals Alleging Ineffective Assistance or Incompetence of Counsel
+  order: 168
+  status: in_force
+  text: |-
+    40.20 (1) Where a notice of appeal, factum, or appeal in writing includes a direct or indirect allegation that the appellant’s trial counsel was incompetent or for any other reason provided ineffective assistance, both the counsel filing the notice of appeal, factum or appeal in writing and the respondent shall notify the clerk of the appeal court forthwith of the allegation.
+    (2) Upon being notified in accordance with subrule 40.20(1), the clerk of the appeal court shall set a date for the attendance of the parties for directions by a judge.
+    (3) Where a notice of appeal directly or indirectly raises the issue of incompetence or ineffective assistance of counsel at trial, the parties to the appeal shall comply with the Superior Court of Justice Protocol – Allegations of Incompetence (Schedule 1).
+  text_sha256: e023bb08c6639fdf80a35ebfd2ffec169b6d6c7bd54a6fb18dd3a07b0e09de3d
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 40.20 (1)
+    text: 40.20 (1) Where a notice of appeal, factum, or appeal in writing includes a direct or indirect
+      allegation that the appellant’s trial counsel was incompetent or for any other reason provided ineffective
+      assistance, both the counsel filing the notice of appeal, factum or appeal in writing and the respondent
+      shall notify the clerk of the appeal court forthwith of the allegation.
+    text_sha256: db1a7634107e81c2a40e7d4396eba3622d4288ca75abc7ab4a3d40d9888c4e77
+    source_lines:
+    - 1
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 40.20 (2)
+    text: (2) Upon being notified in accordance with subrule 40.20(1), the clerk of the appeal court shall
+      set a date for the attendance of the parties for directions by a judge.
+    text_sha256: 2eb5d385882c4ede019c17a1a07f56a133a83eeef09d85ba245579ce5ff40dd8
+    source_lines:
+    - 2
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 40.20 (3)
+    text: (3) Where a notice of appeal directly or indirectly raises the issue of incompetence or ineffective
+      assistance of counsel at trial, the parties to the appeal shall comply with the Superior Court of
+      Justice Protocol – Allegations of Incompetence (Schedule 1).
+    text_sha256: 8022492c1ace856cff4c60bbc1b0e5107b47a368dbfadfd450750247982f7c06
+    source_lines:
+    - 3
+- number: '40.21'
+  title: Time Limits for Oral Hearings
+  order: 169
+  status: in_force
+  text: |-
+    40.21 (1) Unless otherwise directed or ordered by a practice direction, the Court or a judge, oral arguments shall be limited to:
+    (a) In a summary conviction appeal,
+    (i) 30 minutes for the appellant;
+    (ii) 20 minutes for the respondent; and,
+    (iii) 5 minutes reply for the appellant.
+    (b) In a sentence appeal,
+    (i) 15 minutes for the appellant;
+    (ii) 10 minutes for the respondent; and,
+    (iii) 5 minutes reply for the appellant.
+    (c) In a summary conviction and sentence appeal,
+    (i) 40 minutes for the appellant;
+    (ii) 25 minutes for the respondent; and,
+    (iii) 5 minutes reply for the appellant.
+    (2) In cases of complexity, a party may request additional time for oral argument by:
+    (a) making the request in their factum; and
+    (b) filing a separate notice of application, in Form 1, at the time of filing the factum.
+    (3) The application for additional time for oral argument shall be decided by:
+    (a) a judge assigned to review the application in chambers; or,
+    (b) where directed by the Court, a judge sitting in practice court, assignment court, or criminal motions court.
+    (4) Where a judge is assigned to review the application in chambers, the appeal court, or the clerk of the appeal court, shall notify the parties, in writing, of the judge’s decision.
+    (5) Unless otherwise directed by the judge presiding over the hearing of the appeal, the parties shall adhere to the time assigned for oral argument.
+  text_sha256: 168b309e64251062a7674c828b11932d749cf4bd401b1fb4c48a4f2cd2c0bba4
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 40.21 (1)
+    text: '40.21 (1) Unless otherwise directed or ordered by a practice direction, the Court or a judge,
+      oral arguments shall be limited to:'
+    text_sha256: 4272e9ae59652288f695c4347d56bc80438f6643003a80a80afbbc3686fe182c
+    source_lines:
+    - 1
+  - key: subrule-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1
+    pinpoint: rule 40.21 (1) (a)
+    text: (a) In a summary conviction appeal,
+    text_sha256: f03357eda945a3a9b1f3b8c155279bc7bd8de83e6e4dbd5e8acbea3bf4f469de
+    source_lines:
+    - 2
+  - key: subrule-1.clause-a.subclause-i
+    kind: subclause
+    label: (i)
+    parent_key: subrule-1.clause-a
+    pinpoint: rule 40.21 (1) (a) (i)
+    text: (i) 30 minutes for the appellant;
+    text_sha256: 07aa3ebd0a0a26dd629c60e0f6da81a8283c52b66d02cd4d300686eabf115bfa
+    source_lines:
+    - 3
+  - key: subrule-1.clause-a.subclause-ii
+    kind: subclause
+    label: (ii)
+    parent_key: subrule-1.clause-a
+    pinpoint: rule 40.21 (1) (a) (ii)
+    text: (ii) 20 minutes for the respondent; and,
+    text_sha256: 69239d181c585261c5cf363f19d21f1bd4f6439bf9300fb85fbc07c6573c37bb
+    source_lines:
+    - 4
+  - key: subrule-1.clause-a.subclause-iii
+    kind: subclause
+    label: (iii)
+    parent_key: subrule-1.clause-a
+    pinpoint: rule 40.21 (1) (a) (iii)
+    text: (iii) 5 minutes reply for the appellant.
+    text_sha256: fdc7144c41fa5b5583f1ada64e6104c0a5771d12b803f97339adf5286561a3b4
+    source_lines:
+    - 5
+  - key: subrule-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1
+    pinpoint: rule 40.21 (1) (b)
+    text: (b) In a sentence appeal,
+    text_sha256: 35a93763bb4806c56f1fda8f33b694105c9ae6d365477c56991e331dc693a4f3
+    source_lines:
+    - 6
+  - key: subrule-1.clause-b.subclause-i
+    kind: subclause
+    label: (i)
+    parent_key: subrule-1.clause-b
+    pinpoint: rule 40.21 (1) (b) (i)
+    text: (i) 15 minutes for the appellant;
+    text_sha256: 12c0149db40263d19827832b2535dffcd9bc750100739e0cb6f6f2edd27db21e
+    source_lines:
+    - 7
+  - key: subrule-1.clause-b.subclause-ii
+    kind: subclause
+    label: (ii)
+    parent_key: subrule-1.clause-b
+    pinpoint: rule 40.21 (1) (b) (ii)
+    text: (ii) 10 minutes for the respondent; and,
+    text_sha256: 7677b45129de821afa4f188096a4247e244f2fc7e41f69a8e02bffc8e6f18041
+    source_lines:
+    - 8
+  - key: subrule-1.clause-b.subclause-iii
+    kind: subclause
+    label: (iii)
+    parent_key: subrule-1.clause-b
+    pinpoint: rule 40.21 (1) (b) (iii)
+    text: (iii) 5 minutes reply for the appellant.
+    text_sha256: fdc7144c41fa5b5583f1ada64e6104c0a5771d12b803f97339adf5286561a3b4
+    source_lines:
+    - 9
+  - key: subrule-1.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-1
+    pinpoint: rule 40.21 (1) (c)
+    text: (c) In a summary conviction and sentence appeal,
+    text_sha256: ba26d6d5bcf1ea7bea040eb0c8088567489a9d794f626c0b13411d91ab46ebdc
+    source_lines:
+    - 10
+  - key: subrule-1.clause-c.subclause-i
+    kind: subclause
+    label: (i)
+    parent_key: subrule-1.clause-c
+    pinpoint: rule 40.21 (1) (c) (i)
+    text: (i) 40 minutes for the appellant;
+    text_sha256: 28c03c4780b5ac26dde0374ffbb71499b0ce002163ee28577876a0c7d822ff09
+    source_lines:
+    - 11
+  - key: subrule-1.clause-c.subclause-ii
+    kind: subclause
+    label: (ii)
+    parent_key: subrule-1.clause-c
+    pinpoint: rule 40.21 (1) (c) (ii)
+    text: (ii) 25 minutes for the respondent; and,
+    text_sha256: 876ba865c49e63f108ea5e10217c47f3f6933deee9f5436a6bb02a055ec3350d
+    source_lines:
+    - 12
+  - key: subrule-1.clause-c.subclause-iii
+    kind: subclause
+    label: (iii)
+    parent_key: subrule-1.clause-c
+    pinpoint: rule 40.21 (1) (c) (iii)
+    text: (iii) 5 minutes reply for the appellant.
+    text_sha256: fdc7144c41fa5b5583f1ada64e6104c0a5771d12b803f97339adf5286561a3b4
+    source_lines:
+    - 13
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 40.21 (2)
+    text: '(2) In cases of complexity, a party may request additional time for oral argument by:'
+    text_sha256: 3b4659c11b1f8643319fb8ccdc56910091e571ddac11723aee90ce653a7691af
+    source_lines:
+    - 14
+  - key: subrule-2.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-2
+    pinpoint: rule 40.21 (2) (a)
+    text: (a) making the request in their factum; and
+    text_sha256: 850f4c64e9a32a875be4f5f7e189c8f62158016ad8d2dc3030aca60425dce85b
+    source_lines:
+    - 15
+  - key: subrule-2.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-2
+    pinpoint: rule 40.21 (2) (b)
+    text: (b) filing a separate notice of application, in Form 1, at the time of filing the factum.
+    text_sha256: 7b8eea87e1bc47e13f81d378b50961d552adb3a504b94505573273c4d909672f
+    source_lines:
+    - 16
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 40.21 (3)
+    text: '(3) The application for additional time for oral argument shall be decided by:'
+    text_sha256: 5451e20a5f2f0ae934db6fcdb457ac1cc2046db2f0a9533ccf4fa0091a3e204e
+    source_lines:
+    - 17
+  - key: subrule-3.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-3
+    pinpoint: rule 40.21 (3) (a)
+    text: (a) a judge assigned to review the application in chambers; or,
+    text_sha256: 9f6826adbfa4d197066bae84d0cd0ee1bc90afc35b981834acc65bdc331876c1
+    source_lines:
+    - 18
+  - key: subrule-3.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-3
+    pinpoint: rule 40.21 (3) (b)
+    text: (b) where directed by the Court, a judge sitting in practice court, assignment court, or criminal
+      motions court.
+    text_sha256: 41c1025cf8e9403ca8f26c8ec1ab1de3b2e8193dd807ead1906d28484161970f
+    source_lines:
+    - 19
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 40.21 (4)
+    text: (4) Where a judge is assigned to review the application in chambers, the appeal court, or the
+      clerk of the appeal court, shall notify the parties, in writing, of the judge’s decision.
+    text_sha256: a088112298d92df74b2cd5f6f0655b33f34a1bf0458f7de2f0673e1b68ba3ec3
+    source_lines:
+    - 20
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 40.21 (5)
+    text: (5) Unless otherwise directed by the judge presiding over the hearing of the appeal, the parties
+      shall adhere to the time assigned for oral argument.
+    text_sha256: 2fef1bec449de9ff211b19bdb58c7e3f3c6036c5f336f7709005acc933c0da8b
+    source_lines:
+    - 21
+- number: '40.22'
+  title: Failure to Appear for the Hearing of the Appeal
+  order: 170
+  status: in_force
+  text: |-
+    Failure to Appear
+    40.22 (1) Where an appellant fails to appear personally or by counsel of record on the date and at the time fixed for the hearing a judge may, on proof that notice of hearing of the appeal has been given, dismiss the appeal for want of prosecution.
+    (2) Where a respondent fails to appear personally or by counsel of record on the date and at the time fixed for the hearing of the appeal a judge may, upon being satisfied that the appellant has not also defaulted under subrule 40.22(1), determine the appeal in the absence of the respondent or argument from the respondent, as the case may be.
+  text_sha256: 3e34ef909cb5d99a46c4366cd0cc13dd15c93c914be13ba5682987cf34344316
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 40.22 (1)
+    heading: Failure to Appear
+    heading_source_line: 1
+    text: 40.22 (1) Where an appellant fails to appear personally or by counsel of record on the date
+      and at the time fixed for the hearing a judge may, on proof that notice of hearing of the appeal
+      has been given, dismiss the appeal for want of prosecution.
+    text_sha256: 7c39460ac1e01e6a27af256d13a1027427ff6b373b681f5237ca7b1389b66ef2
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 40.22 (2)
+    text: (2) Where a respondent fails to appear personally or by counsel of record on the date and at
+      the time fixed for the hearing of the appeal a judge may, upon being satisfied that the appellant
+      has not also defaulted under subrule 40.22(1), determine the appeal in the absence of the respondent
+      or argument from the respondent, as the case may be.
+    text_sha256: b604c5dae9636d0d86cac97fadf40ae19d961607cca67fb1fd04b765f6a120e4
+    source_lines:
+    - 3
+- number: '40.23'
+  title: Reasons for Judgment
+  order: 171
+  status: in_force
+  text: |-
+    Where Reasons in or Reduced to Writing
+    40.23 (1) In every appeal where reasons are given in writing or given orally and later reduced to writing, the clerk of the appeal court shall send a copy of the reasons:
+    (a) where an appellant or respondent has appeared in person, to the appellant or respondent, as the case may be,
+    (b) where the appellant or respondent has appeared by a counsel of record, to the counsel of record for the appellant or respondent, as the case may be,
+    (c) to the trial court from which the appeal was taken, and,
+    (d) to the Regional Senior Judge of the Ontario Court of Justice in the place where the proceedings arose.
+    (e) to any other party or persons who were given intervener status.
+    Where Reasons in Writing Not Given
+    (2) Where reasons in writing are not given, the clerk of the appeal court shall notify the trial court of the result of the appeal.
+  text_sha256: bd3c8ba915adaa37cc0d94409c1be3ba2606ada34ed66bf0de14472e55a35850
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 40.23 (1)
+    heading: Where Reasons in or Reduced to Writing
+    heading_source_line: 1
+    text: '40.23 (1) In every appeal where reasons are given in writing or given orally and later reduced
+      to writing, the clerk of the appeal court shall send a copy of the reasons:'
+    text_sha256: 52c66f84936887365dab41ff6a28880426cd233fd35dbe5b40f83c3d93a5a78f
+    source_lines:
+    - 2
+  - key: subrule-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1
+    pinpoint: rule 40.23 (1) (a)
+    text: (a) where an appellant or respondent has appeared in person, to the appellant or respondent,
+      as the case may be,
+    text_sha256: 0bb5f4892c34f6fd248ec229f47f0f193e32733a60cf56a2ec9438d9c2135517
+    source_lines:
+    - 3
+  - key: subrule-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1
+    pinpoint: rule 40.23 (1) (b)
+    text: (b) where the appellant or respondent has appeared by a counsel of record, to the counsel of
+      record for the appellant or respondent, as the case may be,
+    text_sha256: 5eefda591f6c20bf5263bc3b9a6300736fb20d815beba562920a9bc3f7c8fb44
+    source_lines:
+    - 4
+  - key: subrule-1.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-1
+    pinpoint: rule 40.23 (1) (c)
+    text: (c) to the trial court from which the appeal was taken, and,
+    text_sha256: 70d01272f1848c4ad3824aced60e6a8d68c0372bd990e8bebe0fcef82f5583e7
+    source_lines:
+    - 5
+  - key: subrule-1.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-1
+    pinpoint: rule 40.23 (1) (d)
+    text: (d) to the Regional Senior Judge of the Ontario Court of Justice in the place where the proceedings
+      arose.
+    text_sha256: a4e7306923415eafae1cd5fc77180e67ed0d7a34e5a3a0c9d186f979050b5b8a
+    source_lines:
+    - 6
+  - key: subrule-1.clause-e
+    kind: clause
+    label: (e)
+    parent_key: subrule-1
+    pinpoint: rule 40.23 (1) (e)
+    text: (e) to any other party or persons who were given intervener status.
+    text_sha256: 1af16c0afe02d1e1ce79ee4160ece7efc9e2409552c116ae6ba5d38980cc08b7
+    source_lines:
+    - 7
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 40.23 (2)
+    heading: Where Reasons in Writing Not Given
+    heading_source_line: 8
+    text: (2) Where reasons in writing are not given, the clerk of the appeal court shall notify the trial
+      court of the result of the appeal.
+    text_sha256: 1788a4d366054b215c7590935e94d6789ea45c13d4c222de94458a1e6b5ccefd
+    source_lines:
+    - 9
+as_of_date: &id001 2026-09-01
+verified_on: *id001
+verification_status: verified
+official_source: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf

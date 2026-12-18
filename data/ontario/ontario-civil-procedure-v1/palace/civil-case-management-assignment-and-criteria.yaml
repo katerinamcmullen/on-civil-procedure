@@ -1,0 +1,55 @@
+issue_id: issue.civil-case-management-assignment-and-criteria
+name: Civil case management assignment and criteria
+scope: >-
+  Consent and non-consent assignment routes, joint management, and assignment
+  criteria under Rule 77.05.
+aliases:
+  - assign civil proceeding to Rule 77 case management
+  - case management consent first defence court initiative request motion
+  - complexity parties discovery experts delay assignment criteria
+stages:
+  - assigning eligible proceedings to case management
+postures:
+  - all parties consent to assignment
+  - the first defence has been filed and assignment is considered without consent
+  - related proceedings may be managed together
+entry_cues:
+  - regional senior judge assignment
+  - own initiative party request or required motion
+  - public importance complexity representation intervention discovery trial length delay
+governing_tests:
+  - Do all parties consent to assignment?
+  - If not, has the first defence been filed and which initiation route applies?
+  - Should multiple proceedings be managed together?
+  - Which relevant assignment circumstances carry weight?
+factual_forks:
+  - Consent permits assignment without waiting for the first defence.
+  - Without consent, assignment is available only on or after the first defence is filed.
+  - The ten listed considerations are non-exhaustive relevant circumstances.
+edges:
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.civil-case-management-powers
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.individual-judicial-case-management
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.case-management-conferences
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-77.05
+completeness_items:
+  - Consent and non-consent routes under subrules 77.05 (1) and (2).
+  - Joint management and all ten assignment considerations under subrules 77.05 (3) and (4).
+limits:
+  - >-
+    This room does not decide whether assignment is warranted, weigh the
+    criteria, infer consent, or determine whether the first defence was filed.
+  - >-
+    It does not request, move for, or order case management.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK753

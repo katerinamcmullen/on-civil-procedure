@@ -1,0 +1,58 @@
+issue_id: issue.lawyer-removal-motion-notice-and-disability-prerequisite
+name: Lawyer removal motion, notice, and disability prerequisite
+scope: >-
+  The lawyer's removal motion, notice recipients, other-party motion-record
+  exception, and litigation-guardian prerequisite under Rule 15.04 (1) to (3).
+aliases:
+  - lawyer move removal lawyer of record notice client
+  - notice every other party motion record need not serve
+  - client disability no litigation guardian removal restriction
+  - guardian appointment motion before lawyer removal
+stages:
+  - starting a lawyer-of-record removal motion
+postures:
+  - a lawyer seeks removal from the record
+  - the client and every other party require notice
+  - the client may be under disability without a litigation guardian
+entry_cues:
+  - lawyer removal motion
+  - notice to client and all parties
+  - motion record withheld from other parties
+  - guardian appointment prerequisite
+governing_tests:
+  - Is the moving person the client's lawyer of record?
+  - Did the lawyer give notice to the client and every other party?
+  - Is the motion record being withheld only from the other parties?
+  - Does the lawyer know or believe the client is under disability?
+  - If no guardian acts, has the lawyer brought the required appointment motion?
+factual_forks:
+  - Every party receives notice, but only the client must receive the record.
+  - >-
+    Known or believed disability without a guardian blocks this route until the
+    lawyer brings the specified guardian-appointment motion.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.party-changes-lawyer-or-elects-self-representation
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.lawyer-removal-confidential-materials-and-client-service
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-15.04
+completeness_items:
+  - Motion entitlement and client notice under subrule 15.04 (1).
+  - Other-party notice and motion-record exception under subrule 15.04 (2).
+  - Disability knowledge, absent guardian, and prerequisite under subrule 15.04 (3).
+limits:
+  - >-
+    This room does not determine disability, guardian status, professional
+    grounds, notice sufficiency, privilege, prejudice, or removal entitlement.
+  - >-
+    It does not appoint a guardian, prepare or serve materials, bring a motion,
+    remove a lawyer, disclose information, or make an order.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK133

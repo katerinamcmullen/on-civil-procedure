@@ -1,0 +1,70 @@
+issue_id: issue.oral-discovery-question-scope
+name: Scope of questions on oral discovery
+scope: >-
+  The Rule 31.06 scope of examination for discovery, including proper relevant
+  questions, identification of people with knowledge, expert information and
+  its litigation-only exception, and divided discovery where earlier
+  disclosure would cause serious prejudice.
+aliases:
+  - Rule 31.06 scope of examination for discovery
+  - proper questions on oral discovery
+  - people with knowledge of transactions or occurrences
+  - expert findings opinions conclusions name and address
+  - divided oral discovery for serious prejudice
+stages:
+  - examination for discovery
+postures:
+  - a question is asked on examination for discovery
+  - identities of people with relevant knowledge are sought
+  - an engaged expert's information or identity is sought
+  - a party seeks to withhold information until another issue is determined
+entry_cues:
+  - duty to answer a proper relevant question
+  - objections based on evidence or cross-examination
+  - names and addresses of people with knowledge
+  - expert findings opinions conclusions and identity
+  - litigation-only expert and undertaking not to call
+  - serious prejudice from disclosure before another issue is determined
+governing_tests:
+  - Is the question proper and relevant or expressly made discoverable?
+  - Is the objection one of the three objections rejected by subrule 31.06 (1)?
+  - Are people with knowledge or relevant expert information sought?
+  - Does the litigation-only expert exception apply in full?
+  - Are both later possible relevance and serious prejudice present?
+factual_forks:
+  - Questions directed solely to credibility retain distinct treatment.
+  - The court may order otherwise concerning disclosure of people with knowledge.
+  - The expert exception requires both a litigation-only purpose and a no-call undertaking.
+  - Divided discovery requires a motion and leave of the court.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.discovery-and-documentary-production
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.discovery-answer-follow-up
+  - relation: affects
+    target_kind: issue
+    target_id: issue.responding-insurance-disclosure-and-discovery
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-31.06
+completeness_items:
+  - The answer duty and rejected objections in subrule 31.06 (1).
+  - The people-with-knowledge route in subrule 31.06 (2).
+  - The expert-information rule and exception in subrule 31.06 (3).
+  - The divided-discovery route in subrule 31.06 (6).
+limits:
+  - >-
+    This room does not decide whether a question is proper, relevant, directed
+    solely to credibility, or answered to the required extent, whether someone
+    has knowledge, or whether an expert meets the exception.
+  - >-
+    It does not predict an order or leave decision, resolve privilege, determine
+    admissibility, govern objections or motions procedurally, calculate time,
+    or cover official forms.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK315

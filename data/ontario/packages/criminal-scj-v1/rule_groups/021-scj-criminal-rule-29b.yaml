@@ -1,0 +1,290 @@
+rule_group_id: rule-group.scj-criminal-rules-29b
+authority_id: authority.scj-criminal-rules
+number: 29B
+title: Appointment of a Judge to Determine Issues that Are to be Adjudicated in Related Trials
+order: 21
+status: in_force
+official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+provisions:
+- number: 29B.01
+  title: Application of the Rule
+  order: 121
+  status: in_force
+  text: 29B.01 Rules 29B.02 to 29B.08 apply to the appointment of judges to determine issues that are
+    to be adjudicated in related trials under section 551.7 of the Criminal Code.
+  text_sha256: 2b00f9d497909259231f10d346211b21312e337eae1f155906eac4dd077eec08
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+- number: 29B.02
+  title: Appointment by Notice of Application
+  order: 122
+  status: in_force
+  text: |-
+    29B.02 A party seeking the appointment of a judge to determine issues that are to be adjudicated in related trials pursuant to section 551.7 of the Criminal Code, shall serve, file, and upload a notice of application briefly setting out:
+    (a) why the appointment would be “in the best interests of the administration of justice, including ensuring consistent decisions”;
+    (b) the “common issues” that would be adjudicated by the judge;
+    (c) the related trials;
+    (d) the jurisdiction in which those prosecutions were commenced; and,
+    (e) whether there has been a committal for trial in related trials.
+  text_sha256: 4a8c87fd5526a2addc67e29fedb3ac1dd58ef918147b99545797a3e8619baa51
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+  root_source_lines:
+  - 1
+  passages:
+  - key: clause-a
+    kind: clause
+    label: (a)
+    pinpoint: rule 29B.02 (a)
+    text: (a) why the appointment would be “in the best interests of the administration of justice, including
+      ensuring consistent decisions”;
+    text_sha256: 0d73aac3a76179f406437edb0085d637b0993dfed0eaee5d4fc1227ffc586618
+    source_lines:
+    - 2
+  - key: clause-b
+    kind: clause
+    label: (b)
+    pinpoint: rule 29B.02 (b)
+    text: (b) the “common issues” that would be adjudicated by the judge;
+    text_sha256: cc1f12cd11776dbbbfc51ec44403dc35a18df5dfd9b660ce82ecf4979e6caa67
+    source_lines:
+    - 3
+  - key: clause-c
+    kind: clause
+    label: (c)
+    pinpoint: rule 29B.02 (c)
+    text: (c) the related trials;
+    text_sha256: d5a82e512ebb5330027487ff9f3ac7a20dc9996f74a531fcbb146643ac1275d9
+    source_lines:
+    - 4
+  - key: clause-d
+    kind: clause
+    label: (d)
+    pinpoint: rule 29B.02 (d)
+    text: (d) the jurisdiction in which those prosecutions were commenced; and,
+    text_sha256: 212215a0f7435cf002e0804d8a3678d54f401ebaba3115698fb5ed4902afe9b1
+    source_lines:
+    - 5
+  - key: clause-e
+    kind: clause
+    label: (e)
+    pinpoint: rule 29B.02 (e)
+    text: (e) whether there has been a committal for trial in related trials.
+    text_sha256: bfd69e40e7b6659c71e5bebf62777a775a8bce730abde66a76380e15ccf64ac3
+    source_lines:
+    - 6
+- number: 29B.03
+  title: Filing and Service of Notice
+  order: 123
+  status: in_force
+  text: |-
+    29B.03 (1) The notice of application shall be served on:
+    (a) counsel acting on behalf of all the parties in the case in which the application is being brought, and
+    (b) the accused, where the accused does not have counsel of record in the case in which the application is being brought,
+    and shall be filed with the court office, and uploaded, at least 5 days before the pre-trial conference or case supervision conference at which the issue of the appointment will be raised.
+    (2) The notice of application shall also be served on:
+    (a) all counsel in the related cases, and
+    (b) all accused where the accused does not have counsel of record in the related cases,
+    and shall be filed with the court office, and uploaded, at least 5 days before the pre-trial conference or the case supervision conference at which the issue of the appointment will be raised.
+  text_sha256: 0173ca9850cc4f915bd1203db82b415b1ca87cee363eef3fcbf4440062b66be5
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 29B.03 (1)
+    text: |-
+      29B.03 (1) The notice of application shall be served on:
+      and shall be filed with the court office, and uploaded, at least 5 days before the pre-trial conference or case supervision conference at which the issue of the appointment will be raised.
+    text_sha256: a9c9443ce977052d3cb2d70d40b49a7686a970881208535b3fcea02649a121ad
+    source_lines:
+    - 1
+    - 4
+  - key: subrule-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1
+    pinpoint: rule 29B.03 (1) (a)
+    text: (a) counsel acting on behalf of all the parties in the case in which the application is being
+      brought, and
+    text_sha256: 10439aa8d14ee961cf3498663d6404439cbd171bd02da475c7be8c27f23f7c07
+    source_lines:
+    - 2
+  - key: subrule-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1
+    pinpoint: rule 29B.03 (1) (b)
+    text: (b) the accused, where the accused does not have counsel of record in the case in which the
+      application is being brought,
+    text_sha256: 906d9084da0ee18de1add17b639fbb2086fc2748eb8d7c4f1a94f083b72cc0f8
+    source_lines:
+    - 3
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 29B.03 (2)
+    text: |-
+      (2) The notice of application shall also be served on:
+      and shall be filed with the court office, and uploaded, at least 5 days before the pre-trial conference or the case supervision conference at which the issue of the appointment will be raised.
+    text_sha256: 105dbc4acbc05973aae1da4daedd9671fbc8a343e5eb37736048093a895cb855
+    source_lines:
+    - 5
+    - 8
+  - key: subrule-2.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-2
+    pinpoint: rule 29B.03 (2) (a)
+    text: (a) all counsel in the related cases, and
+    text_sha256: 547ad092ac39fe80899552dc4e2a3ddb9b1a5731d4f8a1c1407b968d3815e5fd
+    source_lines:
+    - 6
+  - key: subrule-2.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-2
+    pinpoint: rule 29B.03 (2) (b)
+    text: (b) all accused where the accused does not have counsel of record in the related cases,
+    text_sha256: 1534d261de51913475647e519a731f14b8168907b9e413271f30d9d0a7de2a79
+    source_lines:
+    - 7
+- number: 29B.04
+  title: Judge May Require One Party to Prepare Application
+  order: 124
+  status: in_force
+  text: |-
+    29B.04 Where no notice of application has been filed and the pre-trial or case supervision judge or a party seek the appointment of a judge to adjudicate the issues in related trials, the judge may:
+    (a) require one party to prepare the notice of application, and,
+    (b) give directions with respect to service on counsel or any accused who do not have counsel of record in the related proceedings.
+  text_sha256: 49549d04972edcda48120a57d50cedc5f0b398dad30f43335afc1372e5e8f6b9
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+  root_source_lines:
+  - 1
+  passages:
+  - key: clause-a
+    kind: clause
+    label: (a)
+    pinpoint: rule 29B.04 (a)
+    text: (a) require one party to prepare the notice of application, and,
+    text_sha256: 29a6ab50bd177a37995d2a545860b563e2d359642b394a6f87b8472d180c1f1e
+    source_lines:
+    - 2
+  - key: clause-b
+    kind: clause
+    label: (b)
+    pinpoint: rule 29B.04 (b)
+    text: (b) give directions with respect to service on counsel or any accused who do not have counsel
+      of record in the related proceedings.
+    text_sha256: 34b8a826c83853be098caf7db5637840bcad991344f1a7d839297c86e00b8173
+    source_lines:
+    - 3
+- number: 29B.05
+  title: When the Related Trials Are in the Same Region
+  order: 125
+  status: in_force
+  text: 29B.05 Where all related trials are in the same region, the Regional Senior Judge or their designate
+    shall determine whether a judge should be appointed to adjudicate the issues in related trials.
+  text_sha256: 67ff20812c732d42298d6e412db3ebbf1825938805e6b810aeac2be53330bc50
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+- number: 29B.06
+  title: Where the Related Trials Are in Different Regions
+  order: 126
+  status: in_force
+  text: 29B.06 Where one or more of the related trials are in different regions, the application shall
+    be made to the Chief Justice or a judge designated by the Chief Justice to determine the issue.
+  text_sha256: 666bccf56108b54588586a1b6f824b68aeecbd890fa95e9131c49b66f2754e36
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+- number: 29B.07
+  title: Waiver of Notice of Application Requirement
+  order: 127
+  status: in_force
+  text: |-
+    29B.07 (1) Where no notice of application has been filed, the judge conducting the pre-trial conference or case supervision conference may waive compliance with the notice of application requirement where:
+    (a) all parties are represented at the pre-trial or case supervision conference,
+    (b) the judge is the Regional Senior Judge, or,
+    (c) the judge is the Regional Senior Judge’s designate for the appointment of judges to adjudicate the issues in related trials.
+    (2) Where subrule 29B.07(1) applies, the presiding judge shall endorse the indictment or prepare a separate endorsement setting out:
+    (a) why the appointment is “in the interests of justice, including ensuring consistent decisions”, and,
+    (b) the issues to be adjudicated by the appointed judge after receiving input from all parties in the related proceedings.
+  text_sha256: 23caf16af889e6d0e54901f3a29362292f2adc4c96823887a4c309ba22199c2f
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 29B.07 (1)
+    text: '29B.07 (1) Where no notice of application has been filed, the judge conducting the pre-trial
+      conference or case supervision conference may waive compliance with the notice of application requirement
+      where:'
+    text_sha256: 561e955add4b783bd35bb072655b8b863c648e828ff2a97a274ddf56291456c8
+    source_lines:
+    - 1
+  - key: subrule-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1
+    pinpoint: rule 29B.07 (1) (a)
+    text: (a) all parties are represented at the pre-trial or case supervision conference,
+    text_sha256: 29f2d2f88009da9796731aca0c51d7026e3550bbcd4043b6a6fd767113df2cea
+    source_lines:
+    - 2
+  - key: subrule-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1
+    pinpoint: rule 29B.07 (1) (b)
+    text: (b) the judge is the Regional Senior Judge, or,
+    text_sha256: 6d1b4875598caaf2a0f05e49411f5c04460fd3b0f03d171d73a0b1ca0fe05d75
+    source_lines:
+    - 3
+  - key: subrule-1.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-1
+    pinpoint: rule 29B.07 (1) (c)
+    text: (c) the judge is the Regional Senior Judge’s designate for the appointment of judges to adjudicate
+      the issues in related trials.
+    text_sha256: 9c39008b7809ebbe0b1182f491d6e565e0e3da45dbd81bad40467da9fa4e7cba
+    source_lines:
+    - 4
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 29B.07 (2)
+    text: '(2) Where subrule 29B.07(1) applies, the presiding judge shall endorse the indictment or prepare
+      a separate endorsement setting out:'
+    text_sha256: 49b35641dfd3ebae299bdd92e5a1d79b608c2ab51a535a8b18cc3a73f12cebe2
+    source_lines:
+    - 5
+  - key: subrule-2.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-2
+    pinpoint: rule 29B.07 (2) (a)
+    text: (a) why the appointment is “in the interests of justice, including ensuring consistent decisions”,
+      and,
+    text_sha256: 8596c10ad43f312de278522dfe8ce0f5d6596ee37298b75c6a9f5453cc6933f4
+    source_lines:
+    - 6
+  - key: subrule-2.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-2
+    pinpoint: rule 29B.07 (2) (b)
+    text: (b) the issues to be adjudicated by the appointed judge after receiving input from all parties
+      in the related proceedings.
+    text_sha256: 5bec66b905821d3f81255a3f8be6980ee45dce9a6e1fef135e789543abebb7e7
+    source_lines:
+    - 7
+- number: 29B.08
+  title: Service on Regional Manager of Judicial Services
+  order: 128
+  status: in_force
+  text: 29B.08 A copy of the notice of application, or a copy of the endorsement where subrule 29B.07(2)
+    applies, shall be provided by the pre-trial or case supervision judge to the Regional Manager of Judicial
+    Services.
+  text_sha256: 0eaaa7847e2ca197860a54494d62580c9669d5b57c90e8505a48877f7b009e1b
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+as_of_date: &id001 2026-09-01
+verified_on: *id001
+verification_status: verified
+official_source: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf

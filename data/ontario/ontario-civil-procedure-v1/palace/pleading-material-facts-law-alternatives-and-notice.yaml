@@ -1,0 +1,76 @@
+issue_id: issue.pleading-material-facts-law-alternatives-and-notice
+name: Pleading material facts, law, alternatives, and notice
+scope: >-
+  Material facts rather than evidence, pleading law and conditions precedent,
+  alternative and later allegations, notice, and concise treatment of
+  documents and conversations under Rule 25.06 (1) to (7).
+aliases:
+  - Rule 25 material facts not evidence
+  - legal conclusion needs supporting facts
+  - conditions precedent implied unless contested
+  - inconsistent pleading in the alternative
+  - amend previous pleading for new claim
+  - plead document effect without exact words
+stages:
+  - stating the basis of a claim or defence
+  - considering an inconsistent or later allegation
+postures:
+  - a party is choosing facts, law, or evidence for a pleading
+  - an opposite party contests a condition precedent
+  - notice, a document, or a conversation is material
+entry_cues:
+  - concise material facts
+  - evidence omitted from pleading
+  - point or conclusion of law
+  - performance or occurrence of condition precedent
+  - alternative allegations or new ground of claim
+  - notice as fact or precise term
+  - effect of document or purport of conversation
+governing_tests:
+  - Which material facts support the claim or defence, apart from their evidence?
+  - Do pleaded material facts support any conclusion of law?
+  - Is a condition precedent contested and specifically identified?
+  - Are inconsistent allegations clearly pleaded in the alternative?
+  - Does a later allegation conflict with an earlier pleading or raise a new claim ground?
+  - Is the form or a precise term of alleged notice material?
+  - Are the precise words of a document or conversation themselves material?
+factual_forks:
+  - Points of law may be raised, but legal conclusions require supporting facts.
+  - Conditions precedent are implied unless the opposite party contests one.
+  - >-
+    Alternative allegations may coexist; a later inconsistency or new claim
+    ground instead belongs in an amendment to the earlier pleading.
+  - Notice may be alleged as a fact unless its form or precise term is material.
+  - >-
+    A material document or conversation is ordinarily pleaded by effect or
+    purport rather than exact words.
+edges:
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.pleading-state-of-mind-relief-and-damages-particulars
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.defence-admissions-denials-versions-and-affirmative-matters
+  - relation: affects
+    target_kind: issue
+    target_id: issue.pretrial-pleading-question-of-law-determination
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-25.06
+completeness_items:
+  - Material facts, evidence, points and conclusions of law, and factual support.
+  - Every condition-precedent implication and contest requirement.
+  - Alternative pleading, later inconsistency, new claim ground, and amendment.
+  - Notice, form, precise term, document effect, conversation purport, and exact words.
+limits:
+  - >-
+    This room does not decide materiality, legal sufficiency, proof, whether a
+    condition occurred, whether allegations conflict, or whether notice exists.
+  - >-
+    It does not draft or amend a pleading, characterize evidence, interpret a
+    document or conversation, determine a claim, or rule on admissibility.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK232

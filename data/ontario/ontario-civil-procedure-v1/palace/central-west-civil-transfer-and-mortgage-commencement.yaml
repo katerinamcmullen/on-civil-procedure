@@ -1,0 +1,49 @@
+issue_id: issue.central-west-civil-transfer-and-mortgage-commencement
+name: Central West civil transfer and mortgage commencement
+scope: >-
+  Interregional civil-transfer grounding and the Central West courthouse map
+  for commencing a mortgage proceeding based on property location.
+stages:
+  - routing a transfer request or commencing a Central West mortgage proceeding
+postures:
+  - a civil proceeding may move between judicial regions
+  - mortgaged property is in Peel, Halton, Wellington, Dufferin, Grey, or Bruce
+factual_forks:
+  - Interregional transfer uses Rule 13.1.02 and the provincial direction.
+  - Peel maps to Brampton and Halton to Milton.
+  - Wellington maps to Guelph and Dufferin to Orangeville.
+  - Grey and Bruce map to Owen Sound.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: affects
+    target_kind: issue
+    target_id: issue.transfer-motion-location-and-in-person-hearing
+  - relation: affects
+    target_kind: issue
+    target_id: issue.party-motion-to-transfer-county
+  - relation: affects
+    target_kind: issue
+    target_id: issue.interest-of-justice-county-transfer-factors
+  - relation: affects
+    target_kind: issue
+    target_id: issue.mortgage-action-scope-and-default-reference
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-west-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-west-pd-97-to-98-civil-transfer-mortgage
+completeness_items:
+  - Interregional transfer source route.
+  - Six-county mortgage commencement map to five courthouses.
+limits:
+  - This room does not decide transfer, property location, county, or mortgage scope.
+  - It does not commence, transfer, file, schedule, or hear a proceeding.
+coverage: reviewed
+as_of_date: 2026-06-01
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-for-the-central-west-region/#Civil_Matters

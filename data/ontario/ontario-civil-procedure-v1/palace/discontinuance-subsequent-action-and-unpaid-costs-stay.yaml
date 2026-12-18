@@ -1,0 +1,55 @@
+issue_id: issue.discontinuance-subsequent-action-and-unpaid-costs-stay
+name: Discontinuance, subsequent action, and unpaid-costs stay
+scope: >-
+  The ordinary effect of discontinuance on a subsequent action and the
+  discretionary stay for unpaid discontinuance costs under Rule 23.04.
+aliases:
+  - discontinuance not defence subsequent action
+  - leave order or filed consent provides otherwise
+  - same subject matter parties unpaid costs stay
+stages:
+  - considering a subsequent action after discontinuance
+  - addressing unpaid costs from the discontinued action
+postures:
+  - discontinuance is asserted as a defence to a subsequent action
+  - a plaintiff liable for discontinuance costs brings a matched later action
+entry_cues:
+  - no-defence rule and order-or-consent exception
+  - unpaid costs from discontinued action
+  - stay of later action until payment
+governing_tests:
+  - Does the discontinuance order or filed consent alter the ordinary effect?
+  - Does the later action involve the same subject matter?
+  - Are the parties the same or their representatives or successors in interest?
+  - Was the plaintiff liable for costs that remained unpaid when the later action began?
+factual_forks:
+  - Discontinuance ordinarily does not defend against a later action.
+  - A leave order or filed consent can provide otherwise.
+  - A qualifying later action may be stayed until the earlier costs are paid.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.plaintiff-discontinuance-routes-and-disability-leave
+  - relation: affects
+    target_kind: issue
+    target_id: issue.stay-effect-and-enforcement
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-23.04
+completeness_items:
+  - Discontinuance scope, later action, defence effect, order, consent, and exception.
+  - >-
+    Plaintiff, costs liability, non-payment, subject matter, participants,
+    timing, court power, stay, and payment endpoint.
+limits:
+  - >-
+    This room does not determine the effect of an order or consent, identity of
+    subject matter or participants, costs liability, payment, or stay merits.
+  - >-
+    It does not commence or defend an action, interpret an order or consent,
+    calculate costs, seek or impose a stay, record payment, or make an order.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK195

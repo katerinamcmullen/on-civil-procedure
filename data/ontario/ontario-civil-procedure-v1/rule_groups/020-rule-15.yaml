@@ -1,0 +1,1025 @@
+rule_group_id: rule-group.rules-15
+authority_id: authority.rules-of-civil-procedure
+number: '15'
+title: REPRESENTATION BY LAWYER
+order: 20
+status: in_force
+official_locator: https://www.ontario.ca/laws/regulation/900194#BK128
+provisions:
+- number: '15.01'
+  title: Where Lawyer Is Required
+  order: 110
+  status: in_force
+  text: |-
+    15.01 (1) A party to a proceeding who is under disability or acts in a representative capacity shall be represented by a lawyer. R.R.O. 1990, Reg. 194, r. 15.01 (1); O. Reg. 575/07, s. 1.
+    (2) A party to a proceeding that is a corporation shall be represented by a lawyer, except with leave of the court. R.R.O. 1990, Reg. 194, r. 15.01 (2); O. Reg. 575/07, s. 1.
+    (3) Any other party to a proceeding may act in person or be represented by a lawyer. R.R.O. 1990, Reg. 194, r. 15.01 (3); O. Reg. 575/07, s. 1.
+    (4) Subrule (3) permits a party to be represented by a lawyer acting under a limited scope retainer, but a limited scope retainer does not, in itself, make a lawyer the lawyer of record for the party. O. Reg. 231/13, s. 3.
+  text_sha256: c1c14d8c5eabd377f2e4b2a6ce9052c1b145e048983a7bbc1ed93ee718b1ce97
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK129
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 15.01 (1)
+    text: 15.01 (1) A party to a proceeding who is under disability or acts in a representative capacity
+      shall be represented by a lawyer. R.R.O. 1990, Reg. 194, r. 15.01 (1); O. Reg. 575/07, s. 1.
+    text_sha256: ddce54949c6ca59d87a1c2fa3de0548bb56e0cd852454a5c8a73091bb8630f8f
+    source_lines:
+    - 1
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 15.01 (2)
+    text: (2) A party to a proceeding that is a corporation shall be represented by a lawyer, except with
+      leave of the court. R.R.O. 1990, Reg. 194, r. 15.01 (2); O. Reg. 575/07, s. 1.
+    text_sha256: 72462454c506de9f0b0db62ef3550830844885bd72f59ba182c4ebb106d654da
+    source_lines:
+    - 2
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 15.01 (3)
+    text: (3) Any other party to a proceeding may act in person or be represented by a lawyer. R.R.O.
+      1990, Reg. 194, r. 15.01 (3); O. Reg. 575/07, s. 1.
+    text_sha256: d0822a561ed594ffc26aff94c1e848954a09928ee170ef426c52a021c39c0e11
+    source_lines:
+    - 3
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 15.01 (4)
+    text: (4) Subrule (3) permits a party to be represented by a lawyer acting under a limited scope retainer,
+      but a limited scope retainer does not, in itself, make a lawyer the lawyer of record for the party.
+      O. Reg. 231/13, s. 3.
+    text_sha256: aeadde64db7de80ba2f9a1ebcb820026c416bb87e57aa24c2c9b99f41d8d34e0
+    source_lines:
+    - 4
+- number: 15.01.1
+  title: Interpretation
+  order: 111
+  status: in_force
+  text: |-
+    Party Acting in Person
+    15.01.1 (1) Where a party to a proceeding is not represented by a lawyer but acts in person, anything these rules require or permit a lawyer to do shall be done by the party. O. Reg. 231/13, s. 4.
+    Exception
+    (1.1) Subrule (1) does not apply with respect to the following provisions:
+    1. Subrule 16.09 (1.1).
+    2. Clause (a) of the definition of “authorized Teranet user” in subrule 60.07 (0.1). O. Reg. 520/22, s. 1; O. Reg. 221/25, s. 3.
+    Party Represented under Limited Scope Retainer
+    (2) A party who is represented by a lawyer acting under a limited scope retainer is considered for the purpose of these rules to be acting in person and without a lawyer, and, to that end,
+    (a) a reference in these rules to a party acting in person includes a reference to a party who is represented in this manner; and
+    (b) anything these rules require or permit a party to do shall be done by the party. O. Reg. 231/13, s. 4.
+    Exception, Lawyer of Record
+    (3) Subrule (2) does not apply if the lawyer acting under the limited scope retainer is the party’s lawyer of record. O. Reg. 231/13, s. 4.
+    Party under Disability
+    (4) Where a lawyer is acting for a party under disability, a reference in these rules to the lawyer’s client shall be read as a reference to the party under disability, represented by the party’s litigation guardian, unless the context requires otherwise. O. Reg. 173/25, s. 9.
+  text_sha256: b309116da4262cbef8c346f4eac7d932a237e3db6a328792860a40bee8170e27
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK130
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 15.01.1 (1)
+    heading: Party Acting in Person
+    heading_source_line: 1
+    text: 15.01.1 (1) Where a party to a proceeding is not represented by a lawyer but acts in person,
+      anything these rules require or permit a lawyer to do shall be done by the party. O. Reg. 231/13,
+      s. 4.
+    text_sha256: 2a8c951264ae12b0498e51d2bc86f9c08caa331a625c735866ac84494bb99ccb
+    source_lines:
+    - 2
+  - key: subrule-1-1
+    kind: subrule
+    label: (1.1)
+    pinpoint: rule 15.01.1 (1.1)
+    heading: Exception
+    heading_source_line: 3
+    text: '(1.1) Subrule (1) does not apply with respect to the following provisions:'
+    text_sha256: dd40c1b914c51359a859592b63c85e538c07ff275c6bf29256bd90e34a220ff1
+    source_lines:
+    - 4
+  - key: subrule-1-1.paragraph-1
+    kind: paragraph
+    label: '1.'
+    parent_key: subrule-1-1
+    pinpoint: rule 15.01.1 (1.1), paragraph 1
+    text: 1. Subrule 16.09 (1.1).
+    text_sha256: f8d91095e9f1eb785ab87b39a8f1413677387784e97e5a35f1424cfbc463d367
+    source_lines:
+    - 5
+  - key: subrule-1-1.paragraph-2
+    kind: paragraph
+    label: '2.'
+    parent_key: subrule-1-1
+    pinpoint: rule 15.01.1 (1.1), paragraph 2
+    text: 2. Clause (a) of the definition of “authorized Teranet user” in subrule 60.07 (0.1). O. Reg.
+      520/22, s. 1; O. Reg. 221/25, s. 3.
+    text_sha256: 60bc852a7474ae0a63e7e75aa2b971b1021fae7fbb360594478aad99fbdb24d7
+    source_lines:
+    - 6
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 15.01.1 (2)
+    heading: Party Represented under Limited Scope Retainer
+    heading_source_line: 7
+    text: (2) A party who is represented by a lawyer acting under a limited scope retainer is considered
+      for the purpose of these rules to be acting in person and without a lawyer, and, to that end,
+    text_sha256: ce8a24d91664a2ee29cc8de7e280a5a550d582cb26241b6d44d9d27f67c827f4
+    source_lines:
+    - 8
+  - key: subrule-2.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-2
+    pinpoint: rule 15.01.1 (2) (a)
+    text: (a) a reference in these rules to a party acting in person includes a reference to a party who
+      is represented in this manner; and
+    text_sha256: bb721772d136325a4bd4a3e5354c12e6aa50cd1ff7722cb2cef73874f45d7c7d
+    source_lines:
+    - 9
+  - key: subrule-2.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-2
+    pinpoint: rule 15.01.1 (2) (b)
+    text: (b) anything these rules require or permit a party to do shall be done by the party. O. Reg.
+      231/13, s. 4.
+    text_sha256: 8d6f017045f4b198dcc6219f856e20e3a58c0d1d517b089fa5e022e6c5dbc17c
+    source_lines:
+    - 10
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 15.01.1 (3)
+    heading: Exception, Lawyer of Record
+    heading_source_line: 11
+    text: (3) Subrule (2) does not apply if the lawyer acting under the limited scope retainer is the
+      party’s lawyer of record. O. Reg. 231/13, s. 4.
+    text_sha256: db8205d8c8a113b0b979704f54e0125fd3260f27de639f6abc52698e22f13e56
+    source_lines:
+    - 12
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 15.01.1 (4)
+    heading: Party under Disability
+    heading_source_line: 13
+    text: (4) Where a lawyer is acting for a party under disability, a reference in these rules to the
+      lawyer’s client shall be read as a reference to the party under disability, represented by the party’s
+      litigation guardian, unless the context requires otherwise. O. Reg. 173/25, s. 9.
+    text_sha256: c4f738bbad0b8bfa96918fbf2986191d9351b6fcefe6202bc43b07e5d9778d1a
+    source_lines:
+    - 14
+- number: '15.02'
+  title: Notice of Authority to Commence Proceeding
+  order: 112
+  status: in_force
+  text: |-
+    Request for Notice by Lawyer
+    15.02 (1) A person who is served with an originating process may deliver a request that the lawyer who is named in the originating process as the lawyer for the plaintiff or applicant deliver a notice declaring whether he or she commenced or authorized the commencement of the proceeding or whether his or her client authorized the commencement of the proceeding. O. Reg. 427/01, s. 9; O. Reg. 575/07, s. 1.
+    Power of Court
+    (2) If the lawyer fails to deliver a notice in accordance with the request, the court may,
+    (a) order the lawyer to do so;
+    (b) stay the proceeding; and
+    (c) order the lawyer to pay the costs of the proceeding. O. Reg. 427/01, s. 9; O. Reg. 575/07, s. 1.
+    Proceeding Commenced without Lawyer’s Authority
+    (3) If the lawyer declares that he or she did not commence or authorize the commencement of the proceeding, the court may, on motion without notice, stay or dismiss the proceeding. O. Reg. 427/01, s. 9; O. Reg. 575/07, s. 1.
+    Proceeding Commenced without Client’s Authority
+    (4) If a lawyer has commenced a proceeding without the authority of his or her client, the court may, on motion, stay or dismiss the proceeding and order the lawyer to pay the costs of the proceeding. O. Reg. 427/01, s. 9; O. Reg. 575/07, s. 1.
+    Effect of Stay
+    (5) If a proceeding is stayed under this rule, no further step may be taken without leave of the court. O. Reg. 427/01, s. 9.
+  text_sha256: ed6491b20eef5a9b5cf9c50d99518decb529aa3c0754479db71c1905cccf550f
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK131
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 15.02 (1)
+    heading: Request for Notice by Lawyer
+    heading_source_line: 1
+    text: 15.02 (1) A person who is served with an originating process may deliver a request that the
+      lawyer who is named in the originating process as the lawyer for the plaintiff or applicant deliver
+      a notice declaring whether he or she commenced or authorized the commencement of the proceeding
+      or whether his or her client authorized the commencement of the proceeding. O. Reg. 427/01, s. 9;
+      O. Reg. 575/07, s. 1.
+    text_sha256: a898f231f2813c79fd3cde743549a1f0fc734cde749eeb6f68feadf65a0b9df1
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 15.02 (2)
+    heading: Power of Court
+    heading_source_line: 3
+    text: (2) If the lawyer fails to deliver a notice in accordance with the request, the court may,
+    text_sha256: ccc9267af8755312760cac9f39969d7079c6499a00667f23e7a82a2fb7967b88
+    source_lines:
+    - 4
+  - key: subrule-2.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-2
+    pinpoint: rule 15.02 (2) (a)
+    text: (a) order the lawyer to do so;
+    text_sha256: 0c2e4c2dd875c322caa22fb0a498adc3170f27397e11b7a90d552f02e95ec4c1
+    source_lines:
+    - 5
+  - key: subrule-2.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-2
+    pinpoint: rule 15.02 (2) (b)
+    text: (b) stay the proceeding; and
+    text_sha256: 2e19cb47dc131e70dcd09af1518e8b73f49271c5b30f26feb2530cbda1786f97
+    source_lines:
+    - 6
+  - key: subrule-2.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-2
+    pinpoint: rule 15.02 (2) (c)
+    text: (c) order the lawyer to pay the costs of the proceeding. O. Reg. 427/01, s. 9; O. Reg. 575/07,
+      s. 1.
+    text_sha256: 0b9a6e39743d3096d6fa4be39926eb941505ee206cd833b5dcff9c4ee768f8ec
+    source_lines:
+    - 7
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 15.02 (3)
+    heading: Proceeding Commenced without Lawyer’s Authority
+    heading_source_line: 8
+    text: (3) If the lawyer declares that he or she did not commence or authorize the commencement of
+      the proceeding, the court may, on motion without notice, stay or dismiss the proceeding. O. Reg.
+      427/01, s. 9; O. Reg. 575/07, s. 1.
+    text_sha256: 527237582a3b38cc744fb4971b854079563241726b61edaa445fab29cb498b85
+    source_lines:
+    - 9
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 15.02 (4)
+    heading: Proceeding Commenced without Client’s Authority
+    heading_source_line: 10
+    text: (4) If a lawyer has commenced a proceeding without the authority of his or her client, the court
+      may, on motion, stay or dismiss the proceeding and order the lawyer to pay the costs of the proceeding.
+      O. Reg. 427/01, s. 9; O. Reg. 575/07, s. 1.
+    text_sha256: 6fd1d01683a1d1c3181825afc934cedd8b6f154526b969bbabcdad50a136cafd
+    source_lines:
+    - 11
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 15.02 (5)
+    heading: Effect of Stay
+    heading_source_line: 12
+    text: (5) If a proceeding is stayed under this rule, no further step may be taken without leave of
+      the court. O. Reg. 427/01, s. 9.
+    text_sha256: b6d5df93b9a7102be8cf6663399b22687fcb9abcc9de6bba5ff2afe5eccaf03b
+    source_lines:
+    - 13
+- number: '15.03'
+  title: Change in Representation by Party
+  order: 113
+  status: in_force
+  text: |-
+    Notice of Change of Lawyer
+    15.03 (1) A party who has a lawyer of record may change the lawyer of record by serving on the lawyer and every other party and filing, with proof of service, a notice of change of lawyer (Form 15A) giving the name, address and telephone number of the new lawyer. O. Reg. 575/07, s. 12.
+    Notice of Appointment of Lawyer
+    (2) A party acting in person may appoint a lawyer of record by serving on every other party and filing, with proof of service, a notice of appointment of lawyer (Form 15B) giving the name, address and telephone number of the lawyer of record. O. Reg. 575/07, s. 12.
+    Notice of Intention to Act in Person
+    (3) Subject to subrule 15.01 (1) or (2), a party who has a lawyer of record may elect to act in person by serving on the lawyer and every other party and filing, with proof of service, a notice of intention to act in person (Form 15C) that sets out the party’s address for service and telephone number. O. Reg. 575/07, s. 12; O. Reg. 248/21, s. 13.
+    Claim for Lawyer’s Lien
+    (4) A party may move, on notice to the party’s former lawyer of record, for an order determining whether and to what extent the lawyer has a right to a lawyer’s lien. O. Reg. 575/07, s. 12.
+    (5) In the order, the court may impose such terms as are just in connection with the lien and its discharge. O. Reg. 377/95, s. 3.
+  text_sha256: 4267ce62cd3b445e47b6834fe2a08b068a6c86e13937ed5a0061340ece5b0aeb
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK132
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 15.03 (1)
+    heading: Notice of Change of Lawyer
+    heading_source_line: 1
+    text: 15.03 (1) A party who has a lawyer of record may change the lawyer of record by serving on the
+      lawyer and every other party and filing, with proof of service, a notice of change of lawyer (Form
+      15A) giving the name, address and telephone number of the new lawyer. O. Reg. 575/07, s. 12.
+    text_sha256: 5671176f436f47be7fe4a4105c7d902989d895ac453ab80e5d60174b3f4106f4
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 15.03 (2)
+    heading: Notice of Appointment of Lawyer
+    heading_source_line: 3
+    text: (2) A party acting in person may appoint a lawyer of record by serving on every other party
+      and filing, with proof of service, a notice of appointment of lawyer (Form 15B) giving the name,
+      address and telephone number of the lawyer of record. O. Reg. 575/07, s. 12.
+    text_sha256: fd7ca95a2749ea9ef1e098c64034697cd54e83e6cbf87846bf9708711a6a3469
+    source_lines:
+    - 4
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 15.03 (3)
+    heading: Notice of Intention to Act in Person
+    heading_source_line: 5
+    text: (3) Subject to subrule 15.01 (1) or (2), a party who has a lawyer of record may elect to act
+      in person by serving on the lawyer and every other party and filing, with proof of service, a notice
+      of intention to act in person (Form 15C) that sets out the party’s address for service and telephone
+      number. O. Reg. 575/07, s. 12; O. Reg. 248/21, s. 13.
+    text_sha256: 81135fa4d4f4beb7e7ffc94c18c25981f13655ca732f36e085ad9e8ea48a4026
+    source_lines:
+    - 6
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 15.03 (4)
+    heading: Claim for Lawyer’s Lien
+    heading_source_line: 7
+    text: (4) A party may move, on notice to the party’s former lawyer of record, for an order determining
+      whether and to what extent the lawyer has a right to a lawyer’s lien. O. Reg. 575/07, s. 12.
+    text_sha256: 494668384ce95da462ade8a7eaed3975f3bb0b7d11de06225b38908cc6a379ff
+    source_lines:
+    - 8
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 15.03 (5)
+    text: (5) In the order, the court may impose such terms as are just in connection with the lien and
+      its discharge. O. Reg. 377/95, s. 3.
+    text_sha256: e1284cf2f363d4d82da9a90984488e1a5dd61e38c5258a291295988e1915d0f2
+    source_lines:
+    - 9
+- number: '15.04'
+  title: Motion by Lawyer for Removal as Lawyer of Record
+  order: 114
+  status: in_force
+  text: |-
+    Notice to Client
+    15.04 (1) A lawyer may, on notice to their client, move for an order removing themselves as lawyer of record. O. Reg. 173/25, s. 10.
+    Notice to Other Parties
+    (2) A motion under subrule (1) shall also be on notice to every other party, but a motion record need not be served on those other parties. O. Reg. 173/25, s. 10.
+    Restriction, Party under Disability
+    (3) If a lawyer knows or believes that their client is under disability and no one is acting as the client’s litigation guardian, subrule (1) does not apply unless the lawyer has made a motion under subrule 7.03.1 (1) to have a litigation guardian appointed for the client. O. Reg. 173/25, s. 10.
+    Requirements Respecting Privileged, Prejudicial Information
+    (4) The lawyer making the motion shall ensure that any information contained in the notice of motion or in the motion record that is subject to solicitor-client privilege or that could, if it were disclosed to another person, be prejudicial to the client, including the grounds for the motion, is redacted or omitted from the notice of motion or motion record before the following steps are taken:
+    1. Serving the notice of motion or, if applicable, motion record on a party other than the client.
+    2. Filing the notice of motion or motion record. O. Reg. 173/25, s. 10.
+    Unredacted Motion Materials
+    (5) The lawyer shall provide to the presiding judge or officer at the hearing the complete and unredacted versions of the notice of motion and motion record, which shall not form part of the court file. O. Reg. 173/25, s. 10.
+    Service of Motion Materials on Client
+    (6) The lawyer shall serve the notice of motion and motion record on the client,
+    (a) personally or by an alternative to personal service under rule 16.03; or
+    (b) by mailing a copy to the client at,
+    (i) the client’s last known address, and
+    (ii) another address, if any, where the lawyer believes the copy is likely to come to the client’s attention. O. Reg. 173/25, s. 10.
+    Party under Disability
+    (7) Where the party for whom the lawyer is acting is under disability, the complete and unredacted notice of motion and motion record, and any order removing the lawyer from the record, shall be served, by a method specified in subrule (6), on,
+    (a) the party, where practicable;
+    (b) the party’s litigation guardian; and,
+    (c) if the litigation guardian is not the Children’s Lawyer or the Public Guardian and Trustee,
+    (i) on the Children’s Lawyer, if the party is a minor, or
+    (ii) on the Public Guardian and Trustee, if the party is not a minor. O. Reg. 173/25, s. 10.
+    Proof of Service
+    (8) The lawyer shall file,
+    (a) proof of service of the notice of motion and motion record on,
+    (i) the client, and
+    (ii) if applicable, the persons required to be served under subrule (7); and
+    (b) proof that notice of the motion was given to every other party. O. Reg. 173/25, s. 10.
+    Contents of Order
+    (9) An order removing a lawyer from the record shall include,
+    (a) the client’s last known address, or the address for service if different;
+    (b) another address, if any, where the lawyer believes a copy of the order is likely to come to the client’s attention;
+    (c) the telephone number and any email address of the client;
+    (d) if the client is a corporation, the text of subrules (12) and (13);
+    (e) if the client is a party under disability or a party who acts in a representative capacity, the text of subrules (14), (15) and, if applicable, (17); and
+    (f) if the client is not a corporation, a party under disability or a party who acts in a representative capacity, the text of subrules (16) and (17). O. Reg. 173/25, s. 10.
+    Service of Order on Client
+    (10) The lawyer shall serve an order made on motion under subrule (1) by a method of service specified in subrule (6) on the client and, if applicable, the persons required to be served under subrule (7). O. Reg. 173/25, s. 10.
+    Requirements Following Service of Order on Client
+    (11) As soon as possible after the order is served on the client, the lawyer shall,
+    (a) serve proof of service of the order, together with a copy of the order, on every other party; and
+    (b) file proof of service under subrule (10) and clause (a). O. Reg. 173/25, s. 10.
+    Corporations
+    (12) If an order is made removing from the record a lawyer acting for a corporation, the corporation shall, within 30 days after being served with the order,
+    (a) appoint a new lawyer of record by serving a notice in Form 15B under subrule 15.03 (2); or
+    (b) obtain and serve on every other party an order under subrule 15.01 (2) granting it leave to be represented by a person other than a lawyer. O. Reg. 173/25, s. 10.
+    Same, Failure to Comply
+    (13) If the corporation fails to comply with subrule (12),
+    (a) the court may dismiss its proceeding or strike out its defence; and
+    (b) in an appeal,
+    (i) a judge of the appellate court may, on motion, dismiss the corporation’s appeal, or
+    (ii) the court hearing the appeal may deny it the right to be heard. O. Reg. 173/25, s. 10.
+    Representative Parties and Parties Under Disability
+    (14) If an order is made removing from the record a lawyer acting for a party who acts in a representative capacity or who is under disability, the party acting in a representative capacity or the litigation guardian of the party under disability shall, within 30 days after being served with the order, appoint a new lawyer of record by serving a notice in Form 15B under subrule 15.03 (2). O. Reg. 173/25, s. 10.
+    Same, Failure to Comply
+    (15) If a party or litigation guardian fails to comply with subrule (14),
+    (a) another party to the proceeding shall move for directions or request a case conference and no party may take any further step in the proceeding until the motion has been heard or the case conference has been held, unless the court orders otherwise; or
+    (b) if the proceeding is a claim commenced on behalf of a minor under section 61 of the Family Law Act, subrule (17) applies with necessary modifications. O. Reg. 173/25, s. 10.
+    Other Types of Clients
+    (16) If an order is made removing from the record a lawyer for a client to whom subrules (12) and (14) do not apply, the client shall, within 30 days after being served with the order,
+    (a) appoint a new lawyer of record by serving a notice in Form 15B under subrule 15.03 (2); or
+    (b) serve a notice of intention to act in person (Form 15C) under subrule 15.03 (3). O. Reg. 173/25, s. 10.
+    Same, Failure to Comply
+    (17) If a client to whom subrule (16) applies fails to comply with that subrule,
+    (a) the court may dismiss the client’s proceeding or strike out the client’s defence; and
+    (b) in an appeal,
+    (i) a judge of the appellate court may, on motion, dismiss the client’s appeal, or
+    (ii) the court hearing the appeal may deny the client the right to be heard. O. Reg. 173/25, s. 10.
+  text_sha256: 983266dce2c6871b16a675a7ec90d1dbb69981d4568022230e7c08f30988fc3c
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK133
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 15.04 (1)
+    heading: Notice to Client
+    heading_source_line: 1
+    text: 15.04 (1) A lawyer may, on notice to their client, move for an order removing themselves as
+      lawyer of record. O. Reg. 173/25, s. 10.
+    text_sha256: 8eb4aed05c4f7f26b194f4398848a096f93747b64cf6dd4719d1fb8cdf22a5a6
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 15.04 (2)
+    heading: Notice to Other Parties
+    heading_source_line: 3
+    text: (2) A motion under subrule (1) shall also be on notice to every other party, but a motion record
+      need not be served on those other parties. O. Reg. 173/25, s. 10.
+    text_sha256: 9a53d68e9885e197bcb5cecb7cbbb6941e9b24a7995a9e0402393526ff0dfc11
+    source_lines:
+    - 4
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 15.04 (3)
+    heading: Restriction, Party under Disability
+    heading_source_line: 5
+    text: (3) If a lawyer knows or believes that their client is under disability and no one is acting
+      as the client’s litigation guardian, subrule (1) does not apply unless the lawyer has made a motion
+      under subrule 7.03.1 (1) to have a litigation guardian appointed for the client. O. Reg. 173/25,
+      s. 10.
+    text_sha256: fe7244a1a3404ac07e2c636618a481991fde9785ffd8973290576194a9062c7b
+    source_lines:
+    - 6
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 15.04 (4)
+    heading: Requirements Respecting Privileged, Prejudicial Information
+    heading_source_line: 7
+    text: '(4) The lawyer making the motion shall ensure that any information contained in the notice
+      of motion or in the motion record that is subject to solicitor-client privilege or that could, if
+      it were disclosed to another person, be prejudicial to the client, including the grounds for the
+      motion, is redacted or omitted from the notice of motion or motion record before the following steps
+      are taken:'
+    text_sha256: 58db4b713e77fc4876f9e8819deca60954871037ac6339ac0e98f54ad677bbbc
+    source_lines:
+    - 8
+  - key: subrule-4.paragraph-1
+    kind: paragraph
+    label: '1.'
+    parent_key: subrule-4
+    pinpoint: rule 15.04 (4), paragraph 1
+    text: 1. Serving the notice of motion or, if applicable, motion record on a party other than the client.
+    text_sha256: 28d11548b08790be3fcf9a18f64567e6a8af3abf559dc7d77df569ae055f5044
+    source_lines:
+    - 9
+  - key: subrule-4.paragraph-2
+    kind: paragraph
+    label: '2.'
+    parent_key: subrule-4
+    pinpoint: rule 15.04 (4), paragraph 2
+    text: 2. Filing the notice of motion or motion record. O. Reg. 173/25, s. 10.
+    text_sha256: 7f10f3786953cf22d815e47cffde4e310fa4249fce61a8e226d9d0a08ffe820a
+    source_lines:
+    - 10
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 15.04 (5)
+    heading: Unredacted Motion Materials
+    heading_source_line: 11
+    text: (5) The lawyer shall provide to the presiding judge or officer at the hearing the complete and
+      unredacted versions of the notice of motion and motion record, which shall not form part of the
+      court file. O. Reg. 173/25, s. 10.
+    text_sha256: c7ed04c9dfdf4c39310e0a190aaf9251c9eb75072801baaf941df48b9708f6ac
+    source_lines:
+    - 12
+  - key: subrule-6
+    kind: subrule
+    label: (6)
+    pinpoint: rule 15.04 (6)
+    heading: Service of Motion Materials on Client
+    heading_source_line: 13
+    text: (6) The lawyer shall serve the notice of motion and motion record on the client,
+    text_sha256: 1a137faa5da7ea2a08b92ec768887702b1f13cdca2bb8d9c484ca848ebe9bd20
+    source_lines:
+    - 14
+  - key: subrule-6.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-6
+    pinpoint: rule 15.04 (6) (a)
+    text: (a) personally or by an alternative to personal service under rule 16.03; or
+    text_sha256: 21e7bea66fbc01695ea7b8338424502d936093da5ede8658b5478ca49e4a1fee
+    source_lines:
+    - 15
+  - key: subrule-6.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-6
+    pinpoint: rule 15.04 (6) (b)
+    text: (b) by mailing a copy to the client at,
+    text_sha256: f15060c6fc3d093379587dd9f235ce2c63c7264d228b115d1148db00f8b7ca47
+    source_lines:
+    - 16
+  - key: subrule-6.clause-b.subclause-i
+    kind: subclause
+    label: (i)
+    parent_key: subrule-6.clause-b
+    pinpoint: rule 15.04 (6) (b) (i)
+    text: (i) the client’s last known address, and
+    text_sha256: 2941e6d23c6c464cc8ea00d2d25e9e9ed14a554e2c86209f488eb1bf4481bbf6
+    source_lines:
+    - 17
+  - key: subrule-6.clause-b.subclause-ii
+    kind: subclause
+    label: (ii)
+    parent_key: subrule-6.clause-b
+    pinpoint: rule 15.04 (6) (b) (ii)
+    text: (ii) another address, if any, where the lawyer believes the copy is likely to come to the client’s
+      attention. O. Reg. 173/25, s. 10.
+    text_sha256: c34966f0e141b2fdd8f78e9ece84c0f3ac7b408909f29f4e55f137e97b5f9e71
+    source_lines:
+    - 18
+  - key: subrule-7
+    kind: subrule
+    label: (7)
+    pinpoint: rule 15.04 (7)
+    heading: Party under Disability
+    heading_source_line: 19
+    text: (7) Where the party for whom the lawyer is acting is under disability, the complete and unredacted
+      notice of motion and motion record, and any order removing the lawyer from the record, shall be
+      served, by a method specified in subrule (6), on,
+    text_sha256: 7393358f3ad8be965952eb66efeed28f93d50e4d317368401c8d4f1c2995c11f
+    source_lines:
+    - 20
+  - key: subrule-7.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-7
+    pinpoint: rule 15.04 (7) (a)
+    text: (a) the party, where practicable;
+    text_sha256: 4ab93f1faf80e26e2d73414b388c3f347c61f6111972cbe4daefe83525d1a5b0
+    source_lines:
+    - 21
+  - key: subrule-7.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-7
+    pinpoint: rule 15.04 (7) (b)
+    text: (b) the party’s litigation guardian; and,
+    text_sha256: 18f636bd0a073f52c86f5d5f631c76ee668c1fbc708a135896454fb44fb99d71
+    source_lines:
+    - 22
+  - key: subrule-7.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-7
+    pinpoint: rule 15.04 (7) (c)
+    text: (c) if the litigation guardian is not the Children’s Lawyer or the Public Guardian and Trustee,
+    text_sha256: fe38255b1c44cef0883f450b3ff0e6360e116ab2e81e1d032db27c6e2c167f67
+    source_lines:
+    - 23
+  - key: subrule-7.clause-c.subclause-i
+    kind: subclause
+    label: (i)
+    parent_key: subrule-7.clause-c
+    pinpoint: rule 15.04 (7) (c) (i)
+    text: (i) on the Children’s Lawyer, if the party is a minor, or
+    text_sha256: 31f87387a75d18fdb502fd57f508f45a73c078e177eb934beb60b193f6db1667
+    source_lines:
+    - 24
+  - key: subrule-7.clause-c.subclause-ii
+    kind: subclause
+    label: (ii)
+    parent_key: subrule-7.clause-c
+    pinpoint: rule 15.04 (7) (c) (ii)
+    text: (ii) on the Public Guardian and Trustee, if the party is not a minor. O. Reg. 173/25, s. 10.
+    text_sha256: a76f445b7442761c2d2131cccf38e86b6d7ef2a034d3f2c506d463c92ce1c4db
+    source_lines:
+    - 25
+  - key: subrule-8
+    kind: subrule
+    label: (8)
+    pinpoint: rule 15.04 (8)
+    heading: Proof of Service
+    heading_source_line: 26
+    text: (8) The lawyer shall file,
+    text_sha256: bb4bf86ca5aec3a58c4981e04525d7efaa0184edccf1fa3a48dc26f9438d6578
+    source_lines:
+    - 27
+  - key: subrule-8.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-8
+    pinpoint: rule 15.04 (8) (a)
+    text: (a) proof of service of the notice of motion and motion record on,
+    text_sha256: 7454a845a57f42e651adde34774c20ce963ad2c5cdc77ca406e85a10661821ae
+    source_lines:
+    - 28
+  - key: subrule-8.clause-a.subclause-i
+    kind: subclause
+    label: (i)
+    parent_key: subrule-8.clause-a
+    pinpoint: rule 15.04 (8) (a) (i)
+    text: (i) the client, and
+    text_sha256: 36fb84c112308fc1466fc0582df9b44859dcefbe43cac6d4378e9a3edb28d914
+    source_lines:
+    - 29
+  - key: subrule-8.clause-a.subclause-ii
+    kind: subclause
+    label: (ii)
+    parent_key: subrule-8.clause-a
+    pinpoint: rule 15.04 (8) (a) (ii)
+    text: (ii) if applicable, the persons required to be served under subrule (7); and
+    text_sha256: c2bac31a67dea42d3f235afbbf0c9b978f55261ac7dfd837a6fd846e6af2f5b9
+    source_lines:
+    - 30
+  - key: subrule-8.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-8
+    pinpoint: rule 15.04 (8) (b)
+    text: (b) proof that notice of the motion was given to every other party. O. Reg. 173/25, s. 10.
+    text_sha256: 4f215789fbed8341194aceb1cb95ca344a0b4db60bd11f05b8f71e49b5503a7f
+    source_lines:
+    - 31
+  - key: subrule-9
+    kind: subrule
+    label: (9)
+    pinpoint: rule 15.04 (9)
+    heading: Contents of Order
+    heading_source_line: 32
+    text: (9) An order removing a lawyer from the record shall include,
+    text_sha256: 253726c565fb72f24db4152474870300022b8c115cda8064eb540f77493d1640
+    source_lines:
+    - 33
+  - key: subrule-9.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-9
+    pinpoint: rule 15.04 (9) (a)
+    text: (a) the client’s last known address, or the address for service if different;
+    text_sha256: e8906eb635f9bd7ed4bfbfa616f46218b976e446ab962b180442e62891f7e9c6
+    source_lines:
+    - 34
+  - key: subrule-9.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-9
+    pinpoint: rule 15.04 (9) (b)
+    text: (b) another address, if any, where the lawyer believes a copy of the order is likely to come
+      to the client’s attention;
+    text_sha256: eb91322a203723fe364c2742b417c89f97f4bc2c482e4ca0f28c0b7d88f6f3b7
+    source_lines:
+    - 35
+  - key: subrule-9.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-9
+    pinpoint: rule 15.04 (9) (c)
+    text: (c) the telephone number and any email address of the client;
+    text_sha256: ae2ff2d5b432f7d201c247354aded258b665d3a7b151930d0e8296fc45c80724
+    source_lines:
+    - 36
+  - key: subrule-9.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-9
+    pinpoint: rule 15.04 (9) (d)
+    text: (d) if the client is a corporation, the text of subrules (12) and (13);
+    text_sha256: 6a873de0e6540762a5c64dc82f6329edd2614a1792d35a865004adb18c5b921d
+    source_lines:
+    - 37
+  - key: subrule-9.clause-e
+    kind: clause
+    label: (e)
+    parent_key: subrule-9
+    pinpoint: rule 15.04 (9) (e)
+    text: (e) if the client is a party under disability or a party who acts in a representative capacity,
+      the text of subrules (14), (15) and, if applicable, (17); and
+    text_sha256: 86149647b894ddf9cb0786f124276d3d099dd7c688b93e83042c0deaf8009886
+    source_lines:
+    - 38
+  - key: subrule-9.clause-f
+    kind: clause
+    label: (f)
+    parent_key: subrule-9
+    pinpoint: rule 15.04 (9) (f)
+    text: (f) if the client is not a corporation, a party under disability or a party who acts in a representative
+      capacity, the text of subrules (16) and (17). O. Reg. 173/25, s. 10.
+    text_sha256: c48b3404d952b6d19981569914531cfea6d3ca45bf5271bd6610c0e892a670b4
+    source_lines:
+    - 39
+  - key: subrule-10
+    kind: subrule
+    label: (10)
+    pinpoint: rule 15.04 (10)
+    heading: Service of Order on Client
+    heading_source_line: 40
+    text: (10) The lawyer shall serve an order made on motion under subrule (1) by a method of service
+      specified in subrule (6) on the client and, if applicable, the persons required to be served under
+      subrule (7). O. Reg. 173/25, s. 10.
+    text_sha256: b92567506cf259c7de9c0250bbef10ac72755558250ad12b277c7539c2279ee8
+    source_lines:
+    - 41
+  - key: subrule-11
+    kind: subrule
+    label: (11)
+    pinpoint: rule 15.04 (11)
+    heading: Requirements Following Service of Order on Client
+    heading_source_line: 42
+    text: (11) As soon as possible after the order is served on the client, the lawyer shall,
+    text_sha256: 50b92e12ddc50372e66964ae78583a832c421372e607c12f03a3144fd2f6590c
+    source_lines:
+    - 43
+  - key: subrule-11.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-11
+    pinpoint: rule 15.04 (11) (a)
+    text: (a) serve proof of service of the order, together with a copy of the order, on every other party;
+      and
+    text_sha256: a2f460615bf0fbad5b6a3b7a551f20af9ff143243586e79e48c2e209fd10e0e5
+    source_lines:
+    - 44
+  - key: subrule-11.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-11
+    pinpoint: rule 15.04 (11) (b)
+    text: (b) file proof of service under subrule (10) and clause (a). O. Reg. 173/25, s. 10.
+    text_sha256: 7e5e010cb5ec19f216613ed4be40f446bfabbf57775665ba126e43e03986dc64
+    source_lines:
+    - 45
+  - key: subrule-12
+    kind: subrule
+    label: (12)
+    pinpoint: rule 15.04 (12)
+    heading: Corporations
+    heading_source_line: 46
+    text: (12) If an order is made removing from the record a lawyer acting for a corporation, the corporation
+      shall, within 30 days after being served with the order,
+    text_sha256: 15b6d414b04dd1eaf313ad4e42621c237cf62f4d2abb038ab259a49fd6e41418
+    source_lines:
+    - 47
+  - key: subrule-12.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-12
+    pinpoint: rule 15.04 (12) (a)
+    text: (a) appoint a new lawyer of record by serving a notice in Form 15B under subrule 15.03 (2);
+      or
+    text_sha256: cb023d403b27dc03a1e727b2948872536365c5cd26d6a4b761cc65eaec8d1992
+    source_lines:
+    - 48
+  - key: subrule-12.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-12
+    pinpoint: rule 15.04 (12) (b)
+    text: (b) obtain and serve on every other party an order under subrule 15.01 (2) granting it leave
+      to be represented by a person other than a lawyer. O. Reg. 173/25, s. 10.
+    text_sha256: 857481b4facca3529c84acbf825274542895090cfb1db054d374d3e9c3f25677
+    source_lines:
+    - 49
+  - key: subrule-13
+    kind: subrule
+    label: (13)
+    pinpoint: rule 15.04 (13)
+    heading: Same, Failure to Comply
+    heading_source_line: 50
+    text: (13) If the corporation fails to comply with subrule (12),
+    text_sha256: 9f000f0162b3a8a3c1995b125eba23ff0728afc3d5e00b4461bc14f46e12d73e
+    source_lines:
+    - 51
+  - key: subrule-13.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-13
+    pinpoint: rule 15.04 (13) (a)
+    text: (a) the court may dismiss its proceeding or strike out its defence; and
+    text_sha256: c74bde4d0a152eef4c68ff35eedcfe13ae7cd0532d6f236208ba128794b32ae9
+    source_lines:
+    - 52
+  - key: subrule-13.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-13
+    pinpoint: rule 15.04 (13) (b)
+    text: (b) in an appeal,
+    text_sha256: b2dbd6332094831aa3fc887bd0a53be8b0221cb4a8303ef36166d6b2d380d206
+    source_lines:
+    - 53
+  - key: subrule-13.clause-b.subclause-i
+    kind: subclause
+    label: (i)
+    parent_key: subrule-13.clause-b
+    pinpoint: rule 15.04 (13) (b) (i)
+    text: (i) a judge of the appellate court may, on motion, dismiss the corporation’s appeal, or
+    text_sha256: 9c7321a5127bf24ca2fd61826d64267ddc99a7364e9b0e3108268c743c5a16ab
+    source_lines:
+    - 54
+  - key: subrule-13.clause-b.subclause-ii
+    kind: subclause
+    label: (ii)
+    parent_key: subrule-13.clause-b
+    pinpoint: rule 15.04 (13) (b) (ii)
+    text: (ii) the court hearing the appeal may deny it the right to be heard. O. Reg. 173/25, s. 10.
+    text_sha256: 958c278d6b39188315b85d20e8a67aed173e2140358b5f0d1f589416775c8711
+    source_lines:
+    - 55
+  - key: subrule-14
+    kind: subrule
+    label: (14)
+    pinpoint: rule 15.04 (14)
+    heading: Representative Parties and Parties Under Disability
+    heading_source_line: 56
+    text: (14) If an order is made removing from the record a lawyer acting for a party who acts in a
+      representative capacity or who is under disability, the party acting in a representative capacity
+      or the litigation guardian of the party under disability shall, within 30 days after being served
+      with the order, appoint a new lawyer of record by serving a notice in Form 15B under subrule 15.03
+      (2). O. Reg. 173/25, s. 10.
+    text_sha256: 08fa1a3a4e292b671535788b37b367ad8b2527ec7b8a9c68590e18c55861dcfd
+    source_lines:
+    - 57
+  - key: subrule-15
+    kind: subrule
+    label: (15)
+    pinpoint: rule 15.04 (15)
+    heading: Same, Failure to Comply
+    heading_source_line: 58
+    text: (15) If a party or litigation guardian fails to comply with subrule (14),
+    text_sha256: 303026ebe95e2ac3c529b37d606dd3e94c71dd4e94121ac382492fd89c77c6d8
+    source_lines:
+    - 59
+  - key: subrule-15.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-15
+    pinpoint: rule 15.04 (15) (a)
+    text: (a) another party to the proceeding shall move for directions or request a case conference and
+      no party may take any further step in the proceeding until the motion has been heard or the case
+      conference has been held, unless the court orders otherwise; or
+    text_sha256: 6d1ae967158611762336d53819ad665a3a49e3eddfbdc7ce896c00003fda4f4f
+    source_lines:
+    - 60
+  - key: subrule-15.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-15
+    pinpoint: rule 15.04 (15) (b)
+    text: (b) if the proceeding is a claim commenced on behalf of a minor under section 61 of the Family
+      Law Act, subrule (17) applies with necessary modifications. O. Reg. 173/25, s. 10.
+    text_sha256: 48f731f0f7578f5f0f520acbbcd8ac2a1f2cef5f6c885d68ac2a6bc454263792
+    source_lines:
+    - 61
+  - key: subrule-16
+    kind: subrule
+    label: (16)
+    pinpoint: rule 15.04 (16)
+    heading: Other Types of Clients
+    heading_source_line: 62
+    text: (16) If an order is made removing from the record a lawyer for a client to whom subrules (12)
+      and (14) do not apply, the client shall, within 30 days after being served with the order,
+    text_sha256: 74ba14f1c7eb1f6b22166ef371939b793eb8c4325c24ad2ec17536fe503fec53
+    source_lines:
+    - 63
+  - key: subrule-16.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-16
+    pinpoint: rule 15.04 (16) (a)
+    text: (a) appoint a new lawyer of record by serving a notice in Form 15B under subrule 15.03 (2);
+      or
+    text_sha256: cb023d403b27dc03a1e727b2948872536365c5cd26d6a4b761cc65eaec8d1992
+    source_lines:
+    - 64
+  - key: subrule-16.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-16
+    pinpoint: rule 15.04 (16) (b)
+    text: (b) serve a notice of intention to act in person (Form 15C) under subrule 15.03 (3). O. Reg.
+      173/25, s. 10.
+    text_sha256: 8b498d6eb7ffcdc630ab57fa38bbc4038816484c6b4b90250805de64e2584b6e
+    source_lines:
+    - 65
+  - key: subrule-17
+    kind: subrule
+    label: (17)
+    pinpoint: rule 15.04 (17)
+    heading: Same, Failure to Comply
+    heading_source_line: 66
+    text: (17) If a client to whom subrule (16) applies fails to comply with that subrule,
+    text_sha256: 2d165ff00114ab0cfa2dedb65bfb072e4d5c71cd55c158e2ddaf5bbdde083040
+    source_lines:
+    - 67
+  - key: subrule-17.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-17
+    pinpoint: rule 15.04 (17) (a)
+    text: (a) the court may dismiss the client’s proceeding or strike out the client’s defence; and
+    text_sha256: 1ba515ec4243eaa2d7a0c4c337b5142d2d7c8a9bee35b5603b5d3bea0633c317
+    source_lines:
+    - 68
+  - key: subrule-17.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-17
+    pinpoint: rule 15.04 (17) (b)
+    text: (b) in an appeal,
+    text_sha256: b2dbd6332094831aa3fc887bd0a53be8b0221cb4a8303ef36166d6b2d380d206
+    source_lines:
+    - 69
+  - key: subrule-17.clause-b.subclause-i
+    kind: subclause
+    label: (i)
+    parent_key: subrule-17.clause-b
+    pinpoint: rule 15.04 (17) (b) (i)
+    text: (i) a judge of the appellate court may, on motion, dismiss the client’s appeal, or
+    text_sha256: a85f479636703bf64db8b7118d2ad6df33e69754c6d43aeefd2ea7d5e9c277e7
+    source_lines:
+    - 70
+  - key: subrule-17.clause-b.subclause-ii
+    kind: subclause
+    label: (ii)
+    parent_key: subrule-17.clause-b
+    pinpoint: rule 15.04 (17) (b) (ii)
+    text: (ii) the court hearing the appeal may deny the client the right to be heard. O. Reg. 173/25,
+      s. 10.
+    text_sha256: b6673fdc82ed8419bbdd81c5c171502ee3346ea082d50ca2e6703398edffb6e0
+    source_lines:
+    - 71
+- number: '15.05'
+  title: Duty of Lawyer of Record
+  order: 115
+  status: in_force
+  text: |-
+    15.05 A lawyer of record shall act as and remains the lawyer of record for his or her client until,
+    (a) the client delivers a notice under rule 15.03; or
+    (b) an order removing the lawyer from the record has been entered and the lawyer has satisfied the service and filing requirements of subrules 15.04 (6), (7) (if applicable), (8), (10) and (11). O. Reg. 575/07, s. 14; O. Reg. 281/16, s. 5; O. Reg. 173/25, s. 11.
+  text_sha256: 0db008ef702f9a3649f460bc0e805d8cf4f4da4a3277517bf476c5cf620e1073
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK134
+  root_source_lines:
+  - 1
+  passages:
+  - key: clause-a
+    kind: clause
+    label: (a)
+    pinpoint: rule 15.05 (a)
+    text: (a) the client delivers a notice under rule 15.03; or
+    text_sha256: 3dd9724f9e85da3d15453ea3725b2e460d7646d20369732634a731d83ea78ccc
+    source_lines:
+    - 2
+  - key: clause-b
+    kind: clause
+    label: (b)
+    pinpoint: rule 15.05 (b)
+    text: (b) an order removing the lawyer from the record has been entered and the lawyer has satisfied
+      the service and filing requirements of subrules 15.04 (6), (7) (if applicable), (8), (10) and (11).
+      O. Reg. 575/07, s. 14; O. Reg. 281/16, s. 5; O. Reg. 173/25, s. 11.
+    text_sha256: 11e2318b97e4cef6524fde3e186d1f994701b4f5755883d7c4306110b875d9a4
+    source_lines:
+    - 3
+- number: '15.06'
+  title: Where a Lawyer of Record Has Ceased to Practise
+  order: 116
+  status: in_force
+  text: 15.06 Where the lawyer of record for a party has ceased to practise law, and the party for whom
+    the lawyer acted has not served a notice under rule 15.03, any other party may serve a document on
+    the party by mailing a copy to the party at the party’s last known address, or may move for directions.
+    O. Reg. 575/07, s. 14.
+  text_sha256: 3cac9973a329cd6782dc47e16bd19d72a1a5f509e076a8fdfe662112181922a8
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK135
+- number: '15.07'
+  title: Lawyer from Another Province
+  order: 117
+  status: in_force
+  text: 15.07 If a lawyer from another province represents a party to a proceeding, any party to the proceeding
+    may move for directions for the conduct of the proceeding. O. Reg. 575/07, s. 14.
+  text_sha256: 17f434b113d897c4fa296cf280f2af5df5937e84c26bf56d8662514437faea8d
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK136
+as_of_date: 2026-09-01
+verified_on: 2026-09-03
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK128

@@ -1,0 +1,418 @@
+rule_group_id: rule-group.family-rules-36
+authority_id: authority.family-law-rules
+number: '36'
+title: DIVORCE
+order: 47
+status: in_force
+official_locator: https://www.ontario.ca/laws/regulation/990114#BK92
+provisions:
+- number: '36'
+  title: Divorce
+  order: 47
+  status: in_force
+  text: |-
+    Application for divorce
+    36. (1) Either spouse may start a divorce case by,
+    (a) filing an application naming the other spouse as a respondent; or
+    (b) filing a joint application with no respondent. O. Reg. 114/99, r. 36 (1).
+    Joint application
+    (2) In a joint application, the divorce and any other order sought shall be made only with the consent of both spouses. O. Reg. 114/99, r. 36 (2).
+    Allegation of adultery
+    (3) In an application for divorce claiming that the other spouse committed adultery with another person, that person does not need to be named, but if named, shall be served with the application and has all the rights of a respondent in the case. O. Reg. 114/99, r. 36 (3).
+    Marriage certificate and central divorce registry certificate
+    (4) The court shall not grant a divorce until the following have been filed:
+    1. A marriage certificate or marriage registration certificate, unless the application states that it is impractical to obtain a certificate and explains why.
+    2. A report on earlier divorce cases started by either spouse, issued under the Central Registry of Divorce Proceedings Regulations (Canada). O. Reg. 114/99, r. 36 (4).
+    Divorce based on affidavit evidence
+    (5) An affidavit in Form 36 containing the following information shall be filed in accordance with subrule (5.1):
+    1. Confirmation that all the information in the application is correct, except as stated in the affidavit.
+    2. If no marriage certificate or marriage registration certificate has been filed, sufficient information to prove the marriage.
+    3. Proof of any previous divorce or the death of a party’s previous spouse, unless the marriage took place in Canada.
+    4. The information about arrangements for support of any children of the marriage required by paragraph 11 (1) (b) of the Divorce Act (Canada), and the income and financial information required by section 21 of the child support guidelines attached as exhibits.
+    5. Any other information necessary for the court to grant the divorce. O. Reg. 298/18, s. 19 (1).
+    When requirement applies
+    (5.1) The affidavit referred to in subrule (5) shall be filed,
+    (a) by the applicant, if the respondent files no answer or files an answer and later withdraws it; or
+    (b) in the case of a joint application, by the applicants. O. Reg. 298/18, s. 19 (1).
+    Draft divorce order
+    (6) The applicant shall file with the affidavit,
+    (a) three copies of a draft divorce order (Form 25A);
+    (b) a stamped envelope addressed to each party; and
+    (c) if the divorce order is to contain a support order,
+    (i) an extra copy of the draft divorce order for the clerk to file with the Director of the Family Responsibility Office, and
+    (ii) two copies of a draft support deduction order. O. Reg. 114/99, r. 36 (6).
+    (6.0.1)-(6.6) Revoked: O. Reg. 649/20, s. 5 (1).
+    Clerk to present papers to judge
+    (7) Once the requirements of subrules (4) to (6) have been met, the clerk shall prepare a certificate (Form 36A) and present the documents to a judge, who may,
+    (a) grant the divorce as set out in the draft order;
+    (b) have the clerk return the documents to the applicant to make any needed corrections; or
+    (c) grant the divorce but make changes to the draft order, or refuse to grant the divorce, after giving the applicant a chance to file an additional affidavit or come to court to explain why the order should be made without change. O. Reg. 114/99, r. 36 (7); O. Reg. 535/18, s. 10 (9).
+    Divorce certificate
+    (8) When a divorce takes effect, the clerk shall, on either party’s request,
+    (a) check the continuing record or, if there is no continuing record, the court file, to verify that,
+    (i) no appeal has been taken from the divorce order, or any appeal from it has been disposed of, and
+    (ii) no order has been made extending the time for an appeal, or any extended time has expired without an appeal; and
+    (b) if satisfied of those matters, issue a divorce certificate (Form 36B) and, unless the court orders otherwise,
+    (i) mail it to the parties if stamped envelopes have been filed, or
+    (ii) email it to the parties. O. Reg. 114/99, r. 36 (8); O. Reg. 298/18, s. 19 (3); O. Reg. 649/20, s. 5 (2).
+    (9) Revoked: O. Reg. 89/04, s. 12.
+  text_sha256: d6fe997d50299c24d654d593d6cd2b0804cb4b557fedef6c201f2c0c7363e482
+  official_locator: https://www.ontario.ca/laws/regulation/990114#BK93
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 36 (1)
+    heading: Application for divorce
+    heading_source_line: 1
+    text: 36. (1) Either spouse may start a divorce case by,
+    text_sha256: e30cd8816be609fb54b5c136caf8775d3b2b58e4acef102680a91c7a28a945e5
+    source_lines:
+    - 2
+  - key: subrule-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1
+    pinpoint: rule 36 (1) (a)
+    text: (a) filing an application naming the other spouse as a respondent; or
+    text_sha256: ccf52a95da7b39dd1823537aaa1df589e4e2224ef4b7ad6208228ebba9370be6
+    source_lines:
+    - 3
+  - key: subrule-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1
+    pinpoint: rule 36 (1) (b)
+    text: (b) filing a joint application with no respondent. O. Reg. 114/99, r. 36 (1).
+    text_sha256: 0586db9d7afda55c5f71bc6c7f82dab8e4a1fd15d8248b21cacb24490b62686a
+    source_lines:
+    - 4
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 36 (2)
+    heading: Joint application
+    heading_source_line: 5
+    text: (2) In a joint application, the divorce and any other order sought shall be made only with the
+      consent of both spouses. O. Reg. 114/99, r. 36 (2).
+    text_sha256: d4080da44d1ab40c3b688bc76c42e8f6b2c1cabfabf95cc4abd03e05a719f6e6
+    source_lines:
+    - 6
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 36 (3)
+    heading: Allegation of adultery
+    heading_source_line: 7
+    text: (3) In an application for divorce claiming that the other spouse committed adultery with another
+      person, that person does not need to be named, but if named, shall be served with the application
+      and has all the rights of a respondent in the case. O. Reg. 114/99, r. 36 (3).
+    text_sha256: 89a9761539fa9a222a2c6a750aeca9733c83fae3dcc7d2de420a9d0b31ac3796
+    source_lines:
+    - 8
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 36 (4)
+    heading: Marriage certificate and central divorce registry certificate
+    heading_source_line: 9
+    text: '(4) The court shall not grant a divorce until the following have been filed:'
+    text_sha256: 834f91a9bd2ae392d55cde669bd72f429b8a099251fe76418d6978a4dffbdfe6
+    source_lines:
+    - 10
+  - key: subrule-4.paragraph-1
+    kind: paragraph
+    label: '1.'
+    parent_key: subrule-4
+    pinpoint: rule 36 (4), paragraph 1
+    text: 1. A marriage certificate or marriage registration certificate, unless the application states
+      that it is impractical to obtain a certificate and explains why.
+    text_sha256: 0f526416723e543583f6641853dc8694c6564ede60165081374a1e3d22e07327
+    source_lines:
+    - 11
+  - key: subrule-4.paragraph-2
+    kind: paragraph
+    label: '2.'
+    parent_key: subrule-4
+    pinpoint: rule 36 (4), paragraph 2
+    text: 2. A report on earlier divorce cases started by either spouse, issued under the Central Registry
+      of Divorce Proceedings Regulations (Canada). O. Reg. 114/99, r. 36 (4).
+    text_sha256: 64e9697cc237b363347e885afc87afdd54e178dd20ee192117f267d27ff69a82
+    source_lines:
+    - 12
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 36 (5)
+    heading: Divorce based on affidavit evidence
+    heading_source_line: 13
+    text: '(5) An affidavit in Form 36 containing the following information shall be filed in accordance
+      with subrule (5.1):'
+    text_sha256: bd3e401b622188ad0e851218183eda2a857dedaf6ccba401ae2248118e6b2f42
+    source_lines:
+    - 14
+  - key: subrule-5.paragraph-1
+    kind: paragraph
+    label: '1.'
+    parent_key: subrule-5
+    pinpoint: rule 36 (5), paragraph 1
+    text: 1. Confirmation that all the information in the application is correct, except as stated in
+      the affidavit.
+    text_sha256: 888342823073ae03e9a00bdb475b8f29067267e053cda77a7689deb42ae8fe1c
+    source_lines:
+    - 15
+  - key: subrule-5.paragraph-2
+    kind: paragraph
+    label: '2.'
+    parent_key: subrule-5
+    pinpoint: rule 36 (5), paragraph 2
+    text: 2. If no marriage certificate or marriage registration certificate has been filed, sufficient
+      information to prove the marriage.
+    text_sha256: 8875614c8d5eead6c1a09a39f1a925d1a48d356a854d80b4d447abac2d78e190
+    source_lines:
+    - 16
+  - key: subrule-5.paragraph-3
+    kind: paragraph
+    label: '3.'
+    parent_key: subrule-5
+    pinpoint: rule 36 (5), paragraph 3
+    text: 3. Proof of any previous divorce or the death of a party’s previous spouse, unless the marriage
+      took place in Canada.
+    text_sha256: 5484d9d5b2c74a38bb9c6acbeb7b69bd5804dc62bec746329a3f1b9a556874c7
+    source_lines:
+    - 17
+  - key: subrule-5.paragraph-4
+    kind: paragraph
+    label: '4.'
+    parent_key: subrule-5
+    pinpoint: rule 36 (5), paragraph 4
+    text: 4. The information about arrangements for support of any children of the marriage required by
+      paragraph 11 (1) (b) of the Divorce Act (Canada), and the income and financial information required
+      by section 21 of the child support guidelines attached as exhibits.
+    text_sha256: 2da83fff36b4f84cf0204b5b1b21a9b012cdf79f03165bf95fe618606651ad72
+    source_lines:
+    - 18
+  - key: subrule-5.paragraph-5
+    kind: paragraph
+    label: '5.'
+    parent_key: subrule-5
+    pinpoint: rule 36 (5), paragraph 5
+    text: 5. Any other information necessary for the court to grant the divorce. O. Reg. 298/18, s. 19
+      (1).
+    text_sha256: a1bbae7db33139d3d9b6ea8e4ffba1df36a226fe4f9296b7a5461238a8cdbca8
+    source_lines:
+    - 19
+  - key: subrule-5-1
+    kind: subrule
+    label: (5.1)
+    pinpoint: rule 36 (5.1)
+    heading: When requirement applies
+    heading_source_line: 20
+    text: (5.1) The affidavit referred to in subrule (5) shall be filed,
+    text_sha256: b2ca91d0b78ce2e0c702bb1c7325744469655be6cd92decbf1a89ee79b3bae76
+    source_lines:
+    - 21
+  - key: subrule-5-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-5-1
+    pinpoint: rule 36 (5.1) (a)
+    text: (a) by the applicant, if the respondent files no answer or files an answer and later withdraws
+      it; or
+    text_sha256: a4e9edf9c86bd60cf91aa7f21a61f7fc5e2cfa7c47ef64501fdf0f73bd07b4b5
+    source_lines:
+    - 22
+  - key: subrule-5-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-5-1
+    pinpoint: rule 36 (5.1) (b)
+    text: (b) in the case of a joint application, by the applicants. O. Reg. 298/18, s. 19 (1).
+    text_sha256: 298a23e20e36edd1d37790e9cf62eca7f13a6692802499b0496b340fcf98d82e
+    source_lines:
+    - 23
+  - key: subrule-6
+    kind: subrule
+    label: (6)
+    pinpoint: rule 36 (6)
+    heading: Draft divorce order
+    heading_source_line: 24
+    text: (6) The applicant shall file with the affidavit,
+    text_sha256: 00ecb2df071a541a47c1a26ff64701e6e379762e54c603b19b99e9896c07d1d9
+    source_lines:
+    - 25
+  - key: subrule-6.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-6
+    pinpoint: rule 36 (6) (a)
+    text: (a) three copies of a draft divorce order (Form 25A);
+    text_sha256: 92393155579e90589b57c008e53784721d340680441b81202f1e5ccc992d6e60
+    source_lines:
+    - 26
+  - key: subrule-6.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-6
+    pinpoint: rule 36 (6) (b)
+    text: (b) a stamped envelope addressed to each party; and
+    text_sha256: 3a3ddadbe367b8ef326caa2abcf0573468c7f96b23b8726e25d1535747cc507d
+    source_lines:
+    - 27
+  - key: subrule-6.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-6
+    pinpoint: rule 36 (6) (c)
+    text: (c) if the divorce order is to contain a support order,
+    text_sha256: 2ee96493e57c853add02a77e8db31177befe6524cdac988a72a33549a1c445a0
+    source_lines:
+    - 28
+  - key: subrule-6.clause-c.subclause-i
+    kind: subclause
+    label: (i)
+    parent_key: subrule-6.clause-c
+    pinpoint: rule 36 (6) (c) (i)
+    text: (i) an extra copy of the draft divorce order for the clerk to file with the Director of the
+      Family Responsibility Office, and
+    text_sha256: 8c1534771ef5274caa697fd39fc8052faca27871ee1fc4c7abec9a8b7612b32e
+    source_lines:
+    - 29
+  - key: subrule-6.clause-c.subclause-ii
+    kind: subclause
+    label: (ii)
+    parent_key: subrule-6.clause-c
+    pinpoint: rule 36 (6) (c) (ii)
+    text: (ii) two copies of a draft support deduction order. O. Reg. 114/99, r. 36 (6).
+    text_sha256: a2edae01e57094ffaac60e5dbccf3eab788af93a4e5007a69308fab08171ec93
+    source_lines:
+    - 30
+  - key: subrule-6-0-1-to-6-6
+    kind: subrule
+    label: (6.0.1)-(6.6)
+    pinpoint: rule 36 (6.0.1)-(6.6)
+    text: '(6.0.1)-(6.6) Revoked: O. Reg. 649/20, s. 5 (1).'
+    text_sha256: 0079757d253dff423302e525c5e07b22c02e48ee0982c2e42bfdbb9d8e2f15f1
+    source_lines:
+    - 31
+  - key: subrule-7
+    kind: subrule
+    label: (7)
+    pinpoint: rule 36 (7)
+    heading: Clerk to present papers to judge
+    heading_source_line: 32
+    text: (7) Once the requirements of subrules (4) to (6) have been met, the clerk shall prepare a certificate
+      (Form 36A) and present the documents to a judge, who may,
+    text_sha256: a6f26b5d3c7cfaa62d5a0ca1d751215f46c9eb19b3051325a02d617d305f0773
+    source_lines:
+    - 33
+  - key: subrule-7.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-7
+    pinpoint: rule 36 (7) (a)
+    text: (a) grant the divorce as set out in the draft order;
+    text_sha256: cbb1c0bb1a300bc66deb122f4761e28cf49972734f98c362a1c8940926b89700
+    source_lines:
+    - 34
+  - key: subrule-7.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-7
+    pinpoint: rule 36 (7) (b)
+    text: (b) have the clerk return the documents to the applicant to make any needed corrections; or
+    text_sha256: 67541f394a43ee983d60fb9cbf5038f3cc304ee5b4ae892486a9c52ca3999a1a
+    source_lines:
+    - 35
+  - key: subrule-7.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-7
+    pinpoint: rule 36 (7) (c)
+    text: (c) grant the divorce but make changes to the draft order, or refuse to grant the divorce, after
+      giving the applicant a chance to file an additional affidavit or come to court to explain why the
+      order should be made without change. O. Reg. 114/99, r. 36 (7); O. Reg. 535/18, s. 10 (9).
+    text_sha256: 8261bc2c37e2220387a1a35475042267fe50d72563a41066cba8b7e1e64728cd
+    source_lines:
+    - 36
+  - key: subrule-8
+    kind: subrule
+    label: (8)
+    pinpoint: rule 36 (8)
+    heading: Divorce certificate
+    heading_source_line: 37
+    text: (8) When a divorce takes effect, the clerk shall, on either party’s request,
+    text_sha256: 1614802f5e5e93fe5fe2e615069489cfa51aaf423846410c6a619277a0561724
+    source_lines:
+    - 38
+  - key: subrule-8.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-8
+    pinpoint: rule 36 (8) (a)
+    text: (a) check the continuing record or, if there is no continuing record, the court file, to verify
+      that,
+    text_sha256: c66b37b090540fe796a974b6a480fa8b664e92b7c4feeb5cc26dd40545ad0cdd
+    source_lines:
+    - 39
+  - key: subrule-8.clause-a.subclause-i
+    kind: subclause
+    label: (i)
+    parent_key: subrule-8.clause-a
+    pinpoint: rule 36 (8) (a) (i)
+    text: (i) no appeal has been taken from the divorce order, or any appeal from it has been disposed
+      of, and
+    text_sha256: 186bda2278be253d9536e0c07b4fa419d494c208a8090ccc1d56c9bf63d1b520
+    source_lines:
+    - 40
+  - key: subrule-8.clause-a.subclause-ii
+    kind: subclause
+    label: (ii)
+    parent_key: subrule-8.clause-a
+    pinpoint: rule 36 (8) (a) (ii)
+    text: (ii) no order has been made extending the time for an appeal, or any extended time has expired
+      without an appeal; and
+    text_sha256: 0f436f36cc4409ce2a2b47d9d909be79db370edee667cdc50adc0ac74f08aafb
+    source_lines:
+    - 41
+  - key: subrule-8.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-8
+    pinpoint: rule 36 (8) (b)
+    text: (b) if satisfied of those matters, issue a divorce certificate (Form 36B) and, unless the court
+      orders otherwise,
+    text_sha256: 10e73aa4feb5ae16e44efe2da1cbddd189cc0a71451ba57a0848ddb0e01c3a7a
+    source_lines:
+    - 42
+  - key: subrule-8.clause-b.subclause-i
+    kind: subclause
+    label: (i)
+    parent_key: subrule-8.clause-b
+    pinpoint: rule 36 (8) (b) (i)
+    text: (i) mail it to the parties if stamped envelopes have been filed, or
+    text_sha256: b1c334005ef9404aef8bfaa94fb17d6ef81387ec3239d1e5415e6085c43e1455
+    source_lines:
+    - 43
+  - key: subrule-8.clause-b.subclause-ii
+    kind: subclause
+    label: (ii)
+    parent_key: subrule-8.clause-b
+    pinpoint: rule 36 (8) (b) (ii)
+    text: (ii) email it to the parties. O. Reg. 114/99, r. 36 (8); O. Reg. 298/18, s. 19 (3); O. Reg.
+      649/20, s. 5 (2).
+    text_sha256: ba88dd09209f1b6083c6f1d6b8f825d96122dafb3f2896773604e337d3fb797d
+    source_lines:
+    - 44
+  - key: subrule-9
+    kind: subrule
+    label: (9)
+    pinpoint: rule 36 (9)
+    text: '(9) Revoked: O. Reg. 89/04, s. 12.'
+    text_sha256: 182f93fff05baedef3b558b4e10b4ea840d6dab9bd5256c4366ebd8205eb4d9a
+    source_lines:
+    - 45
+as_of_date: 2026-08-26
+verified_on: 2026-08-30
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/990114#BK92

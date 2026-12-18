@@ -1,0 +1,60 @@
+issue_id: issue.interlocutory-injunction-or-mandatory-order-motion-route
+name: Interlocutory injunction or mandatory-order motion route
+scope: >-
+  Rule 40.01's procedural route for a party to a pending or intended proceeding
+  to seek an interlocutory injunction or mandatory order by motion to a judge.
+aliases:
+  - Rule 40.01 injunction motion
+  - interlocutory injunction by motion to judge
+  - mandatory order in pending or intended proceeding
+stages:
+  - before or during a proceeding
+  - seeking interim relief
+postures:
+  - a party considers an interlocutory injunction
+  - a party considers a mandatory order
+  - the proceeding is pending or intended
+entry_cues:
+  - interlocutory injunction or mandatory order
+  - motion to a judge
+  - party to pending proceeding
+  - party to intended proceeding
+governing_tests:
+  - Is the moving person a party to a pending or intended proceeding?
+  - Is an interlocutory injunction or mandatory order sought?
+  - Is the request made by motion to a judge?
+factual_forks:
+  - The procedural route is available in both pending and intended proceedings.
+  - Interlocutory injunction and mandatory-order relief share the motion route.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.motions-and-applications
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.without-notice-interlocutory-order-duration-and-extension
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.interlocutory-order-damages-undertaking
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.injunction-motion-factums-and-deadlines
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-40.01
+completeness_items:
+  - >-
+    Both relief types, party status, pending or intended posture, motion, and
+    judge route in Rule 40.01.
+limits:
+  - >-
+    This room does not determine standing, jurisdiction, entitlement, the
+    applicable legal test, the proper terms, or whether relief should issue.
+  - >-
+    It does not prepare or bring a motion, grant an injunction or mandatory
+    order, apply external substantive law, or predict an outcome.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK406

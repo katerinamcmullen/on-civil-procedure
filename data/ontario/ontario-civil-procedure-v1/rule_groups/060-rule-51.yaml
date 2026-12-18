@@ -1,0 +1,267 @@
+rule_group_id: rule-group.rules-51
+authority_id: authority.rules-of-civil-procedure
+number: '51'
+title: ADMISSIONS
+order: 60
+status: in_force
+official_locator: https://www.ontario.ca/laws/regulation/900194#BK489
+provisions:
+- number: '51.01'
+  title: Interpretation
+  order: 432
+  status: in_force
+  text: |-
+    51.01 In rules 51.02 to 51.06,
+    “authenticity” includes the fact that,
+    (a) a document that is said to be an original was printed, written, signed or executed as it purports to have been,
+    (b) a document that is said to be a copy is a true copy of the original, and
+    (c) where the document is a copy of a letter or email or other telecommunication, the original was sent as it purports to have been sent and received by the person to whom it is addressed. R.R.O. 1990, Reg. 194, r. 51.01; O. Reg. 689/20, s. 34.
+  text_sha256: ece17a7b0fe33aefe161273c2f0c8d761c0c8c7c93188e3a2d46568909d07ce0
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK490
+  root_source_lines:
+  - 1
+  passages:
+  - key: definition-authenticity
+    kind: definition
+    label: authenticity
+    pinpoint: rule 51.01, definition “authenticity”
+    text: “authenticity” includes the fact that,
+    text_sha256: 8cf854b4d766b0b401bb5182b026eec0ec4f05a05d40ca3e75af0869bb3d5d09
+    source_lines:
+    - 2
+  - key: definition-authenticity.clause-a
+    kind: clause
+    label: (a)
+    parent_key: definition-authenticity
+    pinpoint: rule 51.01, definition “authenticity” (a)
+    text: (a) a document that is said to be an original was printed, written, signed or executed as it
+      purports to have been,
+    text_sha256: 7657a012822478ac2c7009167ae41eb08b7fc7b81ba48dc3d20c3277b38067ff
+    source_lines:
+    - 3
+  - key: definition-authenticity.clause-b
+    kind: clause
+    label: (b)
+    parent_key: definition-authenticity
+    pinpoint: rule 51.01, definition “authenticity” (b)
+    text: (b) a document that is said to be a copy is a true copy of the original, and
+    text_sha256: 527c4834efc497e3b60198a322b7cc86d31283977386f78147636d6b151be26d
+    source_lines:
+    - 4
+  - key: definition-authenticity.clause-c
+    kind: clause
+    label: (c)
+    parent_key: definition-authenticity
+    pinpoint: rule 51.01, definition “authenticity” (c)
+    text: (c) where the document is a copy of a letter or email or other telecommunication, the original
+      was sent as it purports to have been sent and received by the person to whom it is addressed. R.R.O.
+      1990, Reg. 194, r. 51.01; O. Reg. 689/20, s. 34.
+    text_sha256: ecc8ad99c3a0ba46f5a2819826b90d90769a02e9e60fdd6f34421266975258f8
+    source_lines:
+    - 5
+- number: '51.02'
+  title: Request to Admit Fact or Document
+  order: 433
+  status: in_force
+  text: |-
+    51.02 (1) A party may at any time, by serving a request to admit (Form 51A), request any other party to admit, for the purposes of the proceeding only, the truth of a fact or the authenticity of a document. R.R.O. 1990, Reg. 194, r. 51.02 (1).
+    (2) A copy of any document mentioned in the request to admit shall, where practicable, be served with the request, unless a copy is already in the possession of the other party. R.R.O. 1990, Reg. 194, r. 51.02 (2).
+  text_sha256: 12c0ca3dee05ccf4a6b6d024221f8e8fdf1c3459062a4f69a94aa3f46849e89f
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK491
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 51.02 (1)
+    text: 51.02 (1) A party may at any time, by serving a request to admit (Form 51A), request any other
+      party to admit, for the purposes of the proceeding only, the truth of a fact or the authenticity
+      of a document. R.R.O. 1990, Reg. 194, r. 51.02 (1).
+    text_sha256: 7386a406b259eeb5226134a9a763901d27252a6450e483261eef63524b7d59d0
+    source_lines:
+    - 1
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 51.02 (2)
+    text: (2) A copy of any document mentioned in the request to admit shall, where practicable, be served
+      with the request, unless a copy is already in the possession of the other party. R.R.O. 1990, Reg.
+      194, r. 51.02 (2).
+    text_sha256: 4c5a6bde72f26531e3d8c1c46af76e9dfc9b19a21d24cbf5a4ff237dc131ebfe
+    source_lines:
+    - 2
+- number: '51.03'
+  title: Effect of Request to Admit
+  order: 434
+  status: in_force
+  text: |-
+    Response Required Within Twenty Days
+    51.03 (1) A party on whom a request to admit is served shall respond to it within twenty days after it is served by serving on the requesting party a response to request to admit (Form 51B). R.R.O. 1990, Reg. 194, r. 51.03 (1).
+    Deemed Admission Where No Response
+    (2) Where the party on whom the request is served fails to serve a response as required by subrule (1), the party shall be deemed, for the purposes of the proceeding only, to admit the truth of the facts or the authenticity of the documents mentioned in the request to admit. R.R.O. 1990, Reg. 194, r. 51.03 (2).
+    Deemed Admission Unless Response Contains Denial or Reason for Refusal to Admit
+    (3) A party shall also be deemed, for the purposes of the proceeding only, to admit the truth of the facts or the authenticity of the documents mentioned in the request, unless the party’s response,
+    (a) specifically denies the truth of a fact or the authenticity of a document mentioned in the request; or
+    (b) refuses to admit the truth of a fact or the authenticity of a document and sets out the reason for the refusal. R.R.O. 1990, Reg. 194, r. 51.03 (3).
+  text_sha256: ca09d9d1244648710238ac071c69e1f3ae9064bdd5bc3dff22706eb8fd29ce38
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK492
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 51.03 (1)
+    heading: Response Required Within Twenty Days
+    heading_source_line: 1
+    text: 51.03 (1) A party on whom a request to admit is served shall respond to it within twenty days
+      after it is served by serving on the requesting party a response to request to admit (Form 51B).
+      R.R.O. 1990, Reg. 194, r. 51.03 (1).
+    text_sha256: c6ca2b15053d286b62458c0183d8ed773ee2703a3970cb0ea594e347513d6855
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 51.03 (2)
+    heading: Deemed Admission Where No Response
+    heading_source_line: 3
+    text: (2) Where the party on whom the request is served fails to serve a response as required by subrule
+      (1), the party shall be deemed, for the purposes of the proceeding only, to admit the truth of the
+      facts or the authenticity of the documents mentioned in the request to admit. R.R.O. 1990, Reg.
+      194, r. 51.03 (2).
+    text_sha256: 104f97d17bc7b4fbb8d46ae6a4e11b452aa6914d807bb477b0c38811a8483c3e
+    source_lines:
+    - 4
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 51.03 (3)
+    heading: Deemed Admission Unless Response Contains Denial or Reason for Refusal to Admit
+    heading_source_line: 5
+    text: (3) A party shall also be deemed, for the purposes of the proceeding only, to admit the truth
+      of the facts or the authenticity of the documents mentioned in the request, unless the party’s response,
+    text_sha256: 2f4caa6361daf38f06cba6d10c39542868d7e423bf811d750f746a46d13942ea
+    source_lines:
+    - 6
+  - key: subrule-3.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-3
+    pinpoint: rule 51.03 (3) (a)
+    text: (a) specifically denies the truth of a fact or the authenticity of a document mentioned in the
+      request; or
+    text_sha256: f481b68e5c778dd256e65c9ef0b78efd39151238bb8f240727f0afa9d5578a79
+    source_lines:
+    - 7
+  - key: subrule-3.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-3
+    pinpoint: rule 51.03 (3) (b)
+    text: (b) refuses to admit the truth of a fact or the authenticity of a document and sets out the
+      reason for the refusal. R.R.O. 1990, Reg. 194, r. 51.03 (3).
+    text_sha256: 0eaf493c808879581a4707dc6bdd11433299f738f54aeb5f15cc48580ff831fa
+    source_lines:
+    - 8
+- number: '51.04'
+  title: Costs on Refusal to Admit
+  order: 435
+  status: in_force
+  text: 51.04 Where a party denies or refuses to admit the truth of a fact or the authenticity of a document
+    after receiving a request to admit, and the fact or document is subsequently proved at the hearing,
+    the court may take the denial or refusal into account in exercising its discretion respecting costs.
+    R.R.O. 1990, Reg. 194, r. 51.04; O. Reg. 259/14, s. 9.
+  text_sha256: 390792f71d9692feb8722926e82f03b2e2ffe13de73806e87e61c6a340c5c92f
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK493
+- number: '51.05'
+  title: Withdrawal of Admission
+  order: 436
+  status: in_force
+  text: 51.05 An admission made in response to a request to admit, a deemed admission under rule 51.03
+    or an admission in a pleading may be withdrawn on consent or with leave of the court. R.R.O. 1990,
+    Reg. 194, r. 51.05.
+  text_sha256: 30fb2b8dadce84bf5a6233d461d7c68061c76f84c556d5673065ec428f06883d
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK494
+- number: '51.06'
+  title: Order Based on Admission of Fact or Document
+  order: 437
+  status: in_force
+  text: |-
+    Motion
+    51.06 (1) Where an admission of the truth of a fact or the authenticity of a document is made,
+    (a) in an affidavit filed by a party;
+    (b) in the examination for discovery of a party or a person examined for discovery on behalf of a party; or
+    (c) by a party on any other examination under oath or affirmation in or out of court,
+    any party may make a motion to a judge in the same or another proceeding for such order as the party may be entitled to on the admission without waiting for the determination of any other question between the parties, and the judge may make such order as is just. R.R.O. 1990, Reg. 194, r. 51.06 (1).
+    (2) Where an admission of the truth of a fact or the authenticity of a document is made by a party in a pleading or is made or deemed to be made by a party in response to a request to admit, any party may make a motion in the same proceeding to a judge for such order as the party may be entitled to on the admission without waiting for the determination of any question between the parties, and the judge may make such order as is just. R.R.O. 1990, Reg. 194, r. 51.06 (2).
+    Exception: Deemed Undertaking
+    (3) If Rule 30.1 applies to the admission, its use in another proceeding is subject to Rule 30.1 (deemed undertaking). O. Reg. 61/96, s. 3.
+  text_sha256: 5bded0c6dc5126c5bfee34b332a3b57a83f6ec933d685b5c8611523b888e4465
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK495
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 51.06 (1)
+    heading: Motion
+    heading_source_line: 1
+    text: |-
+      51.06 (1) Where an admission of the truth of a fact or the authenticity of a document is made,
+      any party may make a motion to a judge in the same or another proceeding for such order as the party may be entitled to on the admission without waiting for the determination of any other question between the parties, and the judge may make such order as is just. R.R.O. 1990, Reg. 194, r. 51.06 (1).
+    text_sha256: ebec2bba0451891676bbde1fb92aff5ee4122c501de8c1fa32b3a013b9f270a5
+    source_lines:
+    - 2
+    - 6
+  - key: subrule-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1
+    pinpoint: rule 51.06 (1) (a)
+    text: (a) in an affidavit filed by a party;
+    text_sha256: 5d0413ec33669c1288016a96e8f82ec6d183a7cb93f2fa56416ed0c0ad2e1882
+    source_lines:
+    - 3
+  - key: subrule-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1
+    pinpoint: rule 51.06 (1) (b)
+    text: (b) in the examination for discovery of a party or a person examined for discovery on behalf
+      of a party; or
+    text_sha256: 72783808701fdcdf182af8da0ea18878d1b16d3110652c9862afcc98c1fcfbb5
+    source_lines:
+    - 4
+  - key: subrule-1.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-1
+    pinpoint: rule 51.06 (1) (c)
+    text: (c) by a party on any other examination under oath or affirmation in or out of court,
+    text_sha256: 30d879b65ef1a890409382d279866bcf353054169915908693e5d47a8511902f
+    source_lines:
+    - 5
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 51.06 (2)
+    text: (2) Where an admission of the truth of a fact or the authenticity of a document is made by a
+      party in a pleading or is made or deemed to be made by a party in response to a request to admit,
+      any party may make a motion in the same proceeding to a judge for such order as the party may be
+      entitled to on the admission without waiting for the determination of any question between the parties,
+      and the judge may make such order as is just. R.R.O. 1990, Reg. 194, r. 51.06 (2).
+    text_sha256: d2eea286830275cf5534b903a167aedc152c17fabc9a42d7ec4af21084d82014
+    source_lines:
+    - 7
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 51.06 (3)
+    heading: 'Exception: Deemed Undertaking'
+    heading_source_line: 8
+    text: (3) If Rule 30.1 applies to the admission, its use in another proceeding is subject to Rule
+      30.1 (deemed undertaking). O. Reg. 61/96, s. 3.
+    text_sha256: 5b75f68fde47617397a8b450056d3519a82defa0f8af5682ac114cc7cecb8340
+    source_lines:
+    - 9
+as_of_date: 2026-09-01
+verified_on: 2026-09-03
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK489

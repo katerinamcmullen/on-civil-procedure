@@ -1,0 +1,63 @@
+issue_id: issue.claimant-litigation-guardian-without-order
+name: Claimant litigation guardian without court order
+scope: >-
+  Priority, fallback, timing, affidavit, lawyer authority, and title-requisition
+  requirements for a plaintiff or applicant's litigation guardian without a
+  court order under Rule 7.02 (1) to (6).
+aliases:
+  - plaintiff applicant litigation guardian without order
+  - guardian attorney absentee committee priority
+  - any person not under disability from commencement
+  - guardian affidavit consent disability residence relationship costs
+stages:
+  - assuming claimant-side litigation guardian responsibility without an order
+postures:
+  - a listed representative must act unless the court orders otherwise
+  - no listed representative is authorized and another person seeks to act
+  - the guardian starts at commencement or assumes responsibility later
+  - an affidavit exception may apply to a public office
+entry_cues:
+  - authorized guardian attorney committee or legacy public guardian
+  - fallback person not under disability
+  - affidavit with originating process or promptly after later assumption
+  - written authority to named lawyer
+  - title-revision requisition served and filed
+governing_tests:
+  - Which listed representative has authority and must act unless the court orders otherwise?
+  - If none, is the proposed person free from disability and acting from commencement?
+  - Did the guardian begin at commencement or assume responsibility later?
+  - Were the affidavit and any title-revision steps taken at the required time?
+  - >-
+    Does the affidavit contain every consent, authority, disability, residence,
+    relationship, conflict, and cost item?
+  - Does the public-office affidavit exception apply?
+factual_forks:
+  - A listed authorized person has priority over the fallback route.
+  - The fallback route is available only from commencement.
+  - Later assumption by a listed person adds service and filing of a title-revision requisition.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.litigation-guardian-selection-framework
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.claimant-guardian-affidavit-noncompliance
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-7.02
+completeness_items:
+  - Exclusive authorization and every priority representative under subrules 7.02 (1) and (2).
+  - Fallback person's capacity and commencement-only conditions under subrule 7.02 (3).
+  - Commencement and later-assumption requirements under subrule 7.02 (4).
+  - Public-office exception and every affidavit item under subrules 7.02 (5) and (6).
+limits:
+  - >-
+    This room does not determine incapacity, authority, priority, residence,
+    conflict, costs exposure, affidavit sufficiency, or whether the court should vary priority.
+  - >-
+    It does not consent, retain counsel, prepare evidence, file an affidavit, serve, or requisition.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK70

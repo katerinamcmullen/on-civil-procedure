@@ -1,0 +1,195 @@
+rule_group_id: rule-group.rules-35
+authority_id: authority.rules-of-civil-procedure
+number: '35'
+title: PROCEDURE ON EXAMINATION FOR DISCOVERY BY WRITTEN QUESTIONS
+order: 44
+status: in_force
+official_locator: https://www.ontario.ca/laws/regulation/900194#BK352
+provisions:
+- number: '35.01'
+  title: Questions
+  order: 310
+  status: in_force
+  text: 35.01 An examination for discovery by written questions and answers shall be conducted by serving
+    a list of the questions to be answered (Form 35A) on the person to be examined and every other party.
+    R.R.O. 1990, Reg. 194, r. 35.01.
+  text_sha256: afed4800396d4ef134c2453e886a37ada7f6d8e7bff826142aca5e1461bc6d03
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK353
+- number: '35.02'
+  title: Answers
+  order: 311
+  status: in_force
+  text: |-
+    35.02 (1) Written questions shall be answered by the affidavit (Form 35B) of the person being examined, served on the examining party within fifteen days after service of the list of questions. R.R.O. 1990, Reg. 194, r. 35.02 (1).
+    (2) The examining party shall serve the answers on every other party forthwith. R.R.O. 1990, Reg. 194, r. 35.02 (2).
+  text_sha256: ab32e776d8b35f60d3c1381b02524c7520de80d3af713914d37c41ca7e0798f9
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK354
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 35.02 (1)
+    text: 35.02 (1) Written questions shall be answered by the affidavit (Form 35B) of the person being
+      examined, served on the examining party within fifteen days after service of the list of questions.
+      R.R.O. 1990, Reg. 194, r. 35.02 (1).
+    text_sha256: d08852f7616b6662f7d603cdb24e5fe6cfa87cea54a6065e9513276b07a15e8f
+    source_lines:
+    - 1
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 35.02 (2)
+    text: (2) The examining party shall serve the answers on every other party forthwith. R.R.O. 1990,
+      Reg. 194, r. 35.02 (2).
+    text_sha256: 39aaacc8ae2766cb0ef8ca2b0dd1c3d0df3b49e34c167dc7098ba845e1291437
+    source_lines:
+    - 2
+- number: '35.03'
+  title: Objections
+  order: 312
+  status: in_force
+  text: 35.03 An objection to answering a written question shall be made in the affidavit of the person
+    being examined, with a brief statement of the reason for the objection. R.R.O. 1990, Reg. 194, r.
+    35.03.
+  text_sha256: da405e57de5c3a9bbbb0cceff78171572996f2371616e088ff511b11a482e4f3
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK355
+- number: '35.04'
+  title: Failure to Answer
+  order: 313
+  status: in_force
+  text: |-
+    Further List of Questions
+    35.04 (1) Where the examining party is not satisfied with an answer or where an answer suggests a new line of questioning, the examining party may, within ten days after receiving the answer, serve a further list of written questions which shall be answered within fifteen days after service. R.R.O. 1990, Reg. 194, r. 35.04 (1).
+    Court Order for Further Answers
+    (2) Where the person being examined refuses or fails to answer a proper question or where the answer to a question is insufficient, the court may order the person to answer or give a further answer to the question or to answer any other question either by affidavit or on oral examination. R.R.O. 1990, Reg. 194, r. 35.04 (2).
+    Court Order for Oral Examination
+    (3) Where the court is satisfied, on reading all the answers to the written questions, that some or all of them are evasive, unresponsive or otherwise unsatisfactory, the court may order the person examined to submit to oral examination on such terms respecting costs and other matters as are just. R.R.O. 1990, Reg. 194, r. 35.04 (3).
+    Additional Sanctions
+    (4) Where a person refuses or fails to answer a proper question on a written examination or to produce a document that he or she is required to produce, the court may, in addition to imposing the sanctions provided in subrules (2) and (3),
+    (a) if the person is a party or a person examined on behalf or in place of a party, dismiss the party’s action or strike out the party’s defence;
+    (b) strike out all or part of the person’s evidence; and
+    (c) make such other order as is just. R.R.O. 1990, Reg. 194, r. 35.04 (4).
+  text_sha256: 345efd49ec182d3b1eee4e524282f8fe459542f5f682cabd6c90e09a4b01ebca
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK356
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 35.04 (1)
+    heading: Further List of Questions
+    heading_source_line: 1
+    text: 35.04 (1) Where the examining party is not satisfied with an answer or where an answer suggests
+      a new line of questioning, the examining party may, within ten days after receiving the answer,
+      serve a further list of written questions which shall be answered within fifteen days after service.
+      R.R.O. 1990, Reg. 194, r. 35.04 (1).
+    text_sha256: 67a85a4133787510ad2c725db8c634b805a3d7ef1f05af1e7686eb167f25ba72
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 35.04 (2)
+    heading: Court Order for Further Answers
+    heading_source_line: 3
+    text: (2) Where the person being examined refuses or fails to answer a proper question or where the
+      answer to a question is insufficient, the court may order the person to answer or give a further
+      answer to the question or to answer any other question either by affidavit or on oral examination.
+      R.R.O. 1990, Reg. 194, r. 35.04 (2).
+    text_sha256: b052d8436dbc979e7f622acd51dd4a77720891ed631fa0425e39b68b291fc031
+    source_lines:
+    - 4
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 35.04 (3)
+    heading: Court Order for Oral Examination
+    heading_source_line: 5
+    text: (3) Where the court is satisfied, on reading all the answers to the written questions, that
+      some or all of them are evasive, unresponsive or otherwise unsatisfactory, the court may order the
+      person examined to submit to oral examination on such terms respecting costs and other matters as
+      are just. R.R.O. 1990, Reg. 194, r. 35.04 (3).
+    text_sha256: 309fa9362f76e3ebbfd70e2a793ceece02d47e16c9efd1deba206c461430cd4b
+    source_lines:
+    - 6
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 35.04 (4)
+    heading: Additional Sanctions
+    heading_source_line: 7
+    text: (4) Where a person refuses or fails to answer a proper question on a written examination or
+      to produce a document that he or she is required to produce, the court may, in addition to imposing
+      the sanctions provided in subrules (2) and (3),
+    text_sha256: 8ea9ac1e69d00cc4633b30345e9f6246ba40cc87f788076c00ce855b5ae630e1
+    source_lines:
+    - 8
+  - key: subrule-4.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-4
+    pinpoint: rule 35.04 (4) (a)
+    text: (a) if the person is a party or a person examined on behalf or in place of a party, dismiss
+      the party’s action or strike out the party’s defence;
+    text_sha256: 4a039c25ca515dd4c8e8fa267d740896924fe80eef4b66277a8271d703c18262
+    source_lines:
+    - 9
+  - key: subrule-4.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-4
+    pinpoint: rule 35.04 (4) (b)
+    text: (b) strike out all or part of the person’s evidence; and
+    text_sha256: d035e5c9a5a3a2056bf08440d8b62f991dbb11f0636e3ad5661d02f8e6a13af2
+    source_lines:
+    - 10
+  - key: subrule-4.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-4
+    pinpoint: rule 35.04 (4) (c)
+    text: (c) make such other order as is just. R.R.O. 1990, Reg. 194, r. 35.04 (4).
+    text_sha256: 10e3f525c78bd24494ad72e4a608dd277369b87521207773aa6573d207c74fa0
+    source_lines:
+    - 11
+- number: '35.05'
+  title: Improper Conduct of Examination
+  order: 314
+  status: in_force
+  text: |-
+    35.05 On motion by the person being examined, or by any party, the court may terminate the written examination or limit its scope where,
+    (a) the right to examine is being abused by an excess of improper questions; or
+    (b) the examination is being conducted in bad faith, or in an unreasonable manner so as to annoy, embarrass or oppress the person being examined. R.R.O. 1990, Reg. 194, r. 35.05.
+  text_sha256: c9d921c2c40e0b18f9890cc414766568f1b8be0c3391d2fc7b0c839e427ebac7
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK357
+  root_source_lines:
+  - 1
+  passages:
+  - key: clause-a
+    kind: clause
+    label: (a)
+    pinpoint: rule 35.05 (a)
+    text: (a) the right to examine is being abused by an excess of improper questions; or
+    text_sha256: 704a32f3bc5def92e41dc7621a2a29e186c409a4edeab40af1a8d64b2dadb7e3
+    source_lines:
+    - 2
+  - key: clause-b
+    kind: clause
+    label: (b)
+    pinpoint: rule 35.05 (b)
+    text: (b) the examination is being conducted in bad faith, or in an unreasonable manner so as to annoy,
+      embarrass or oppress the person being examined. R.R.O. 1990, Reg. 194, r. 35.05.
+    text_sha256: 0e5f36e1e835fad6bd061b0d63d9e3afd112e8cfea420987cdce2d9c4c2daaec
+    source_lines:
+    - 3
+- number: '35.06'
+  title: Filing Questions and Answers
+  order: 315
+  status: in_force
+  text: 35.06 Rule 34.18 applies, with necessary modifications, to the filing of written questions and
+    answers for the use of the court. R.R.O. 1990, Reg. 194, r. 35.06.
+  text_sha256: cacb7ab81cf100ba93e460a042fbf49ceeb3846a7e7d208db5949f2eb5df15a7
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK358
+as_of_date: 2026-09-01
+verified_on: 2026-09-03
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK352

@@ -1,0 +1,62 @@
+issue_id: issue.effects-after-third-party-defence
+name: Effects after third party defence
+scope: >-
+  Subsequent-document service, notice before consent or post-default judgment,
+  and mutual discovery with a related crossclaim after delivery of a third
+  party defence under Rule 29.06.
+aliases:
+  - Rule 29 effect of third party defence
+  - serve third party later main-action documents
+  - notice before consent or default judgment
+  - crossclaim co-defendant and third party mutual discovery
+stages:
+  - proceeding after delivery of a third party defence
+postures:
+  - the third party delivered a third party defence
+  - consent judgment or judgment after defendant default is contemplated
+  - the third-party claimant also crossclaimed against a co-defendant
+entry_cues:
+  - all subsequent main-action documents
+  - judgment only on notice to third party
+  - consent judgment
+  - defendant noted in default
+  - same discovery rights from co-defendant and third party
+governing_tests:
+  - Has the third party delivered a third party defence?
+  - Were all later main-action documents served on the third party?
+  - Is judgment sought by consent or after noting the defendant in default?
+  - Was the third party given notice before that judgment?
+  - Did the third-party claimant also crossclaim against a co-defendant?
+factual_forks:
+  - The third party receives all subsequent main-action documents.
+  - The two listed main-action judgment routes require notice to the third party.
+  - >-
+    A related crossclaim gives its co-defendant and the third party mutual
+    discovery rights as if they were parties to the same action.
+edges:
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.third-party-claim-trial-listing-and-timing
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-29.06
+completeness_items:
+  - Third party defence and every subsequent main-action document.
+  - >-
+    Main-action judgment, consent, defendant default, exclusive notice
+    consequence, and third-party notice.
+  - >-
+    Third-party claimant, additional crossclaim, co-defendant, third party, and
+    same-action mutual discovery standard.
+limits:
+  - >-
+    This room does not establish pleading delivery, document service, consent,
+    default, notice, or discovery entitlement, or decide judgment availability.
+  - >-
+    It does not serve a document, give notice, note default, enter judgment,
+    conduct discovery, make an order, or update a proceeding.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK274

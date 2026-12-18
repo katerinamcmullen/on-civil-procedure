@@ -1,0 +1,63 @@
+issue_id: issue.judge-level-appeal-procedure
+name: Judge-level appeal procedure
+scope: >-
+  Application, commencement, hearing date, notice, place, records, response,
+  dispensation, and abandonment for the judge-level appeals governed by Rule
+  62.01.
+aliases:
+  - Rule 62.01 appeal to a judge
+  - seven-day judge appeal
+  - assessment certificate appeal procedure
+stages:
+  - commencing and preparing a judge-level appeal
+  - before the appeal hearing
+  - abandoning the appeal
+postures:
+  - an appellant uses one of the three listed Rule 62.01 categories
+  - an appellant or respondent prepares hearing materials
+  - a party seeks dispensation from record or response requirements
+entry_cues:
+  - seven days after order or certificate
+  - hearing date at least seven days after service
+  - appellant materials seven days before hearing
+  - respondent materials four days before hearing
+governing_tests:
+  - Is this one of the three judge-level appeal categories in subrule 62.01 (1)?
+  - Were the notice, hearing date, filing, place, and stated grounds compliant?
+  - Were the appellant and respondent materials delivered by their hearing-relative periods?
+  - Has a judge dispensed with a material requirement?
+factual_forks:
+  - Another statute or Rule may prescribe a different procedure for the third category.
+  - Unstated grounds require leave of the hearing judge.
+  - A judge may dispense with the appellant or respondent material requirements in whole or in part.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.appeals-and-review
+  - relation: alternative_to
+    target_kind: issue
+    target_id: issue.appeal-commencement-and-jurisdiction-notice
+  - relation: affects
+    target_kind: issue
+    target_id: issue.appeal-abandonment
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-62.01
+completeness_items:
+  - Rule 62.01 categories and displacement under subrule (1).
+  - Commencement, hearing date, notice, filing, and place under subrules (2) to (6).
+  - Appellant and respondent records and factums under subrules (7) to (8.1).
+  - Judicial dispensation and abandonment under subrules (9) and (10).
+limits:
+  - >-
+    This room does not decide whether an order or certificate fits a listed
+    category, whether another statute changes the route, whether a ground or
+    record item is necessary, or whether dispensation should be granted.
+  - >-
+    It does not interpret the external statutes mentioned in the Rule,
+    calculate dates, prepare materials, select a hearing, or supply forms.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK626

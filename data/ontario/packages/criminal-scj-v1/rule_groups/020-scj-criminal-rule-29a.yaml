@@ -1,0 +1,173 @@
+rule_group_id: rule-group.scj-criminal-rules-29a
+authority_id: authority.scj-criminal-rules
+number: 29A
+title: Appointment of a Case Management Judge
+order: 20
+status: in_force
+official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+provisions:
+- number: 29A.01
+  title: Application of the Rule
+  order: 115
+  status: in_force
+  text: 29A.01 Rules 29A.02 to 29A.06 apply to the appointment of a case management judge under sections
+    551.1 to 551.6 of the Criminal Code.
+  text_sha256: 88a7173508762f443684f9ac22527e9fb221aed0535f6cf9ee55e416fb7938be
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+- number: 29A.02
+  title: Appointment by Notice of Application
+  order: 116
+  status: in_force
+  text: |-
+    29A.02 A party seeking the appointment of a case management judge pursuant to section 551.1 of the Criminal Code shall serve, file, and upload a notice of application briefly setting out:
+    (a) why the appointment would be “necessary for the proper administration of justice” in the case, and,
+    (b) the jurisdiction the case management judge may exercise in the case having regard to section 551.3 of the Criminal Code.
+  text_sha256: febc9c5100d807d2cc64d31e04e4d53cf89f4e3a991a0105527c02fbccaf6909
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+  root_source_lines:
+  - 1
+  passages:
+  - key: clause-a
+    kind: clause
+    label: (a)
+    pinpoint: rule 29A.02 (a)
+    text: (a) why the appointment would be “necessary for the proper administration of justice” in the
+      case, and,
+    text_sha256: 9211776a8fa7fc3e959f19c32bd1c8963ecfe7e25ce63ca2d1cad7de08489b15
+    source_lines:
+    - 2
+  - key: clause-b
+    kind: clause
+    label: (b)
+    pinpoint: rule 29A.02 (b)
+    text: (b) the jurisdiction the case management judge may exercise in the case having regard to section
+      551.3 of the Criminal Code.
+    text_sha256: 27b4d3275233c4a6b3ebe52b7e79085e6109a110416854c91202523cb4d1f09e
+    source_lines:
+    - 3
+- number: 29A.03
+  title: Filing and Service of Notice
+  order: 117
+  status: in_force
+  text: |-
+    29A.03 The notice of application shall be served on:
+    (a) counsel acting on behalf of all the parties in the case in which the application is being brought; and,
+    (b) the accused, where the accused does not have counsel of record in the case in which the application is being brought,
+    and shall be filed with the court office, and uploaded, at least 1 clear day before the pre-trial conference or case supervision conference at which the issue of the appointment will be raised.
+  text_sha256: 1b44cae07a5576ebd37f80751ae396c3288c58635f07e601a5dab1f62e5e6f3c
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+  root_source_lines:
+  - 1
+  - 4
+  passages:
+  - key: clause-a
+    kind: clause
+    label: (a)
+    pinpoint: rule 29A.03 (a)
+    text: (a) counsel acting on behalf of all the parties in the case in which the application is being
+      brought; and,
+    text_sha256: eee2bb9652a24aca9725daa3022f03a7aa6f95c275d712c8c0a709b1d8743472
+    source_lines:
+    - 2
+  - key: clause-b
+    kind: clause
+    label: (b)
+    pinpoint: rule 29A.03 (b)
+    text: (b) the accused, where the accused does not have counsel of record in the case in which the
+      application is being brought,
+    text_sha256: 906d9084da0ee18de1add17b639fbb2086fc2748eb8d7c4f1a94f083b72cc0f8
+    source_lines:
+    - 3
+- number: 29A.04
+  title: Judge May Require One Party to Prepare Application
+  order: 118
+  status: in_force
+  text: 29A.04 Where no notice of application has been filed and the pre-trial or case supervision judge
+    and at least one party agrees that a case management judge should be appointed, the judge may require
+    one party to prepare the notice of application.
+  text_sha256: 9c12b61c4eaeb6dabb69d7e51278506ee084f384a71ee0548a5ea29f46c9aa06
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+- number: 29A.05
+  title: Waiver of Notice of Application Requirement
+  order: 119
+  status: in_force
+  text: |-
+    29A.05 (1) Where no notice of application has been filed, the judge conducting the pre-trial conference or case supervision conference may waive compliance with the notice of application requirement where:
+    (a) the judge is the Regional Senior Judge, or,
+    (b) the judge is the designate of the Regional Senior Judge for the appointment of a case management judge.
+    (2) Where subrule 29A.05(1) applies, the presiding judge shall endorse the indictment or prepare a separate endorsement setting out:
+    (a) why the appointment is “necessary for the proper administration of justice”, and,
+    (b) the jurisdiction of the case management judge, having regard to section 551.3 of the Criminal Code.
+  text_sha256: 7f68e6c3eb868f49fb9e89d0b48d9bae4a108ae73f2d8d314e4af0b50b8d60d8
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 29A.05 (1)
+    text: '29A.05 (1) Where no notice of application has been filed, the judge conducting the pre-trial
+      conference or case supervision conference may waive compliance with the notice of application requirement
+      where:'
+    text_sha256: 932be15d619859549c7b2b7fd4c4ff95b4bd2787b66ed2754ceab03fd44f6be2
+    source_lines:
+    - 1
+  - key: subrule-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1
+    pinpoint: rule 29A.05 (1) (a)
+    text: (a) the judge is the Regional Senior Judge, or,
+    text_sha256: 32f38173ec4675824bad0bd93786d859928bd943f22a369261431b9f483a378e
+    source_lines:
+    - 2
+  - key: subrule-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1
+    pinpoint: rule 29A.05 (1) (b)
+    text: (b) the judge is the designate of the Regional Senior Judge for the appointment of a case management
+      judge.
+    text_sha256: a09f20876ed5dbb32e793fd9c86e6eec837090fcb92c1ff990a0ea8dc400b151
+    source_lines:
+    - 3
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 29A.05 (2)
+    text: '(2) Where subrule 29A.05(1) applies, the presiding judge shall endorse the indictment or prepare
+      a separate endorsement setting out:'
+    text_sha256: cc8ea449280c797e000ea6d75963a6a85d2ccc13aa7003baa372034d8a43a53a
+    source_lines:
+    - 4
+  - key: subrule-2.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-2
+    pinpoint: rule 29A.05 (2) (a)
+    text: (a) why the appointment is “necessary for the proper administration of justice”, and,
+    text_sha256: f00d8c25012ec56a21e7567b1a88c1895ba2ccf2eb370363a05fa408617e2ba2
+    source_lines:
+    - 5
+  - key: subrule-2.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-2
+    pinpoint: rule 29A.05 (2) (b)
+    text: (b) the jurisdiction of the case management judge, having regard to section 551.3 of the Criminal
+      Code.
+    text_sha256: 492fa880b26cad670bd8c53db68facad61129eba7f427e313aae07567deb0fa5
+    source_lines:
+    - 6
+- number: 29A.06
+  title: Service to Regional Manager of Judicial Services
+  order: 120
+  status: in_force
+  text: 29A.06 A copy of the notice of application, or a copy of the endorsement where subrule 29A.05(2)
+    applies, shall be provided by the pre-trial or case supervision judge to the Regional Manager of Judicial
+    Services.
+  text_sha256: d0f91789d8bfd033c4f7b315d1d04ed422bf027ddd13f8322d4682d70ad98efe
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+as_of_date: &id001 2026-09-01
+verified_on: *id001
+verification_status: verified
+official_source: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf

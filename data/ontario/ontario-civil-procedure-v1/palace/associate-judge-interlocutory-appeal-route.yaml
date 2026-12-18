@@ -1,0 +1,73 @@
+issue_id: issue.associate-judge-interlocutory-appeal-route
+name: Associate-judge interlocutory appeal route
+scope: >-
+  The statutory appeal route from an associate judge's interlocutory order,
+  the limited circumstances requiring leave, Rule 62.01 procedure, and the
+  general power to extend or abridge time.
+aliases:
+  - appeal from associate judge interlocutory order
+  - Courts of Justice Act section 17 appeal
+  - Courts of Justice Act section 133 leave
+  - Rule 62.01 appeal to a judge
+stages:
+  - after an associate judge makes an interlocutory order
+  - commencing and preparing the appeal
+postures:
+  - a party seeks to appeal an associate judge's interlocutory order
+  - the order was made on consent
+  - the proposed appeal concerns only discretionary costs
+  - the Rule 62.01 period has expired or must be changed
+entry_cues:
+  - interlocutory order of an associate judge
+  - appeal to the Superior Court of Justice
+  - consent order or costs-only appeal
+  - seven-day Rule 62.01 procedure
+  - extension or abridgment of prescribed time
+governing_tests:
+  - Does section 17 provide an appeal from the order?
+  - Does section 133 require leave because the order was on consent or the appeal is only about costs?
+  - What commencement, notice, place, and material requirements apply under Rule 62.01?
+  - Can the relevant period be extended or abridged under Rule 3.02?
+factual_forks:
+  - Section 17 includes an associate judge's interlocutory order in the appeal route.
+  - Section 133 requires leave for consent orders and appeals only about discretionary costs.
+  - Rule 62.01 supplies the judge-level appeal procedure and short periods.
+  - Rule 3.02 treats a period fixed by order differently from another prescribed period.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.appeals-and-review
+  - relation: affects
+    target_kind: issue
+    target_id: issue.judge-level-appeal-procedure
+  - relation: affects
+    target_kind: issue
+    target_id: issue.computation-and-extension-of-time
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.courts-of-justice-act-17
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.courts-of-justice-act-133
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-3.02
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-62.01
+completeness_items:
+  - Statutory appeal route from an associate judge's interlocutory order.
+  - Consent-order and discretionary-costs-only leave requirements.
+  - Rule 62.01 procedure and Rule 3.02 time-change power.
+limits:
+  - >-
+    This room does not classify an order, decide whether an appeal is costs-only,
+    assess an appeal ground, or predict leave or an extension.
+  - >-
+    It does not calculate a date, commence an appeal, prepare materials, obtain
+    a hearing date, grant leave, or change an order.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/statute/90c43#BK20

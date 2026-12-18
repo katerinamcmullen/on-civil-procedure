@@ -1,0 +1,60 @@
+issue_id: issue.central-east-triage-court-scope-and-location
+name: Central East Triage Court scope and location
+scope: >-
+  The weekly virtual Triage Court appointment, covered scheduling and
+  adjournment matters, region-wide trial-location canvass, and good-reason
+  requirement for a particular courthouse.
+stages:
+  - identifying a matter for Central East Triage Court
+postures:
+  - a trial, long motion, application, or second pre-trial needs a date
+  - a trial, long motion, application, or pre-trial may need adjournment
+  - a party seeks trial at a particular Central East courthouse
+factual_forks:
+  - Tuesday Triage Court is virtual with a five-minute appointment limit.
+  - Listed events and related scheduling matters may be addressed there.
+  - Trial location is canvassed region-wide to maximize court resources.
+  - A party seeking one courthouse must show good reason.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.central-east-trial-date-readiness-and-fixed-date-route
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.central-east-triage-court-booking-materials-and-cancellation
+  - relation: affects
+    target_kind: issue
+    target_id: issue.central-east-calendly-civil-scheduling
+  - relation: affects
+    target_kind: issue
+    target_id: issue.central-east-long-motion-triage-and-readiness
+  - relation: affects
+    target_kind: issue
+    target_id: issue.action-pretrial-conference-scheduling
+  - relation: affects
+    target_kind: issue
+    target_id: issue.trial-list-placement-readiness-and-progression
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-east-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-east-pd-142-to-144
+completeness_items:
+  - Tuesday start time, virtual mode, and five-minute appointment limit.
+  - Every listed date-fixing, adjournment, and related-scheduling category.
+  - Region-wide courthouse canvass and resource-maximization purpose.
+  - Good-reason requirement for insisting on a particular courthouse.
+limits:
+  - >-
+    This room does not decide whether a matter fits Triage Court, whether an
+    adjournment should be granted, or whether courthouse-specific reasons suffice.
+  - >-
+    It does not fix or adjourn a date, choose a courthouse, book, schedule, or
+    conduct Triage Court.
+coverage: reviewed
+as_of_date: 2026-07-07
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-for-the-central-east-region/#G_Fixing_Trial_Dates_and_TRIAGE_COURT_previously_Central_East_Trial_Scheduling_Court_CETSC

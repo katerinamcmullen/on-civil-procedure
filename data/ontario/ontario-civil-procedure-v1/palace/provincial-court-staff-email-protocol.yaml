@@ -1,0 +1,71 @@
+issue_id: issue.provincial-court-staff-email-protocol
+name: Provincial court staff email protocol
+scope: >-
+  Civil communication through regional filing or trial coordination offices,
+  required court-staff email subject and body information, and copying every
+  other party under Part B of the Consolidated Civil Provincial Practice
+  Direction.
+aliases:
+  - email court filing office trial coordination office
+  - court staff email subject line file number short title hearing date
+  - court email body attached documents request sender contact
+  - copy all parties on email or letter to court
+stages:
+  - communicating with the court outside a hearing
+  - preparing an email to court staff
+postures:
+  - counsel or a party needs to contact a filing or trial coordination office
+  - an email subject line or body needs the required file information
+  - a letter or email to the court needs distribution to the other parties
+entry_cues:
+  - regional court contact information
+  - level of court matter type court file and originating location
+  - short title hearing date attachments request type and sender details
+  - copying all other parties on court correspondence
+governing_tests:
+  - Is the communication routed through court staff rather than directly to a judge?
+  - Which regional practice direction supplies the contact information?
+  - Does the subject line contain every listed identifier?
+  - Does the email body contain every listed identifier and sender detail?
+  - Are all other parties copied on the court correspondence?
+factual_forks:
+  - A court order may permit direct communication with a judge.
+  - The applicable regional practice direction supplies the office contact details.
+  - NEW replaces the court file number when no file number exists.
+  - Hearing-date information is included only if a date has been set.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-1.09
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-civil-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-civil-pd-17
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-civil-pd-18
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-civil-pd-19
+completeness_items:
+  - Direct-judge prohibition, office route, and regional contacts in paragraph 17.
+  - Every subject-line and email-body field in paragraph 18.
+  - All-party copying requirement in paragraph 19.
+  - Rule 1.09 and provincial court-scope boundaries.
+limits:
+  - >-
+    This room does not select or verify a regional address, decide whether a
+    communication is permitted, identify the parties, or assess copied delivery.
+  - >-
+    It does not draft, send, receive, copy, or respond to court correspondence.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/filing-procedures/provincial/consolidated-civil-provincial-practice-direction/#Part_B_Communicating_with_the_Court

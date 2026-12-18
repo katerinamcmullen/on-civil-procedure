@@ -1,0 +1,63 @@
+issue_id: issue.judicial-review-delay-dismissal-for-perfection-default
+name: Judicial review delay dismissal for perfection default
+scope: >-
+  Respondent and registrar notice routes, cure period, dismissal and fixed
+  costs, and review of the registrar's order under Rule 68.06.
+aliases:
+  - Rule 68.06 judicial review delay dismissal
+  - failure to perfect judicial review
+  - review registrar dismissal order
+stages:
+  - after missed applicant-material or perfection steps
+  - notice and cure
+  - registrar dismissal
+  - review of dismissal order
+postures:
+  - applicant materials were not delivered on time
+  - the perfection certificate was not filed
+  - one year has passed without materials and perfection
+  - the applicant did or did not cure within the permitted period
+  - an affected party seeks review of registrar dismissal
+entry_cues:
+  - respondent motion on ten days notice
+  - registrar one-year notice
+  - cure within ten days or longer judge-allowed period
+  - dismissal with fixed costs and Rule 61.16 review
+governing_tests:
+  - Did the applicant miss the Rule 68.04 delivery time or Rule 68.05 certificate requirement?
+  - Is dismissal pursued by respondent motion or registrar notice after one year?
+  - Was ten days notice served through the applicable route?
+  - Was the default cured within ten days or a longer period allowed by a Divisional Court judge?
+  - Is an affected party using the Rule 61.16 (5) set-aside-or-variation route?
+factual_forks:
+  - A respondent may move after either specified perfection default.
+  - After one year, the registrar may initiate a ten-day cure notice for both missing steps.
+  - Uncured default produces registrar dismissal with the Rule-specific fixed-cost consequence, subject to review.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.appeals-and-review
+  - relation: affects
+    target_kind: issue
+    target_id: issue.appellate-motions-and-order-review
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-68.06
+completeness_items:
+  - Respondent motion after either specified default and ten-day notice under subrule 68.06 (1).
+  - Registrar one-year notice and ten-day cure route under subrule 68.06 (2).
+  - Cure period, possible judicial extension, mandatory dismissal, and fixed costs under subrule 68.06 (3).
+  - Set-aside-or-variation route under subrule 68.06 (4).
+limits:
+  - >-
+    This room does not decide whether a default occurred, service was valid,
+    more time should be allowed, dismissal should be reviewed, or fixed costs
+    are otherwise recoverable.
+  - >-
+    It does not calculate dates, bring or decide a motion, serve notice, cure a
+    default, enter or review an order, or model the prescribed dismissal form.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK657

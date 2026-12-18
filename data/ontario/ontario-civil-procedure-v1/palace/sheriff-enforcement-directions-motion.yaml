@@ -1,0 +1,57 @@
+issue_id: issue.sheriff-enforcement-directions-motion
+name: Sheriff's enforcement directions motion
+scope: >-
+  Standing and the three permitted decision-maker and venue routes for a motion
+  about measures a sheriff should take in carrying out an order, writ of
+  execution, or notice of garnishment under Rule 60.17.
+aliases:
+  - Rule 60.17 motion for directions
+  - sheriff enforcement directions
+  - enforcement-measures venue
+stages:
+  - while a sheriff carries out an order, writ, or garnishment notice
+  - after a question arises about enforcement measures
+  - during an appeal from the original order
+postures:
+  - the sheriff seeks directions
+  - an interested person seeks directions
+  - the motion proceeds before an original, local, or appellate decision-maker
+entry_cues:
+  - question about measures the sheriff should take
+  - original judge or officer at any place
+  - judge or officer with jurisdiction in the sheriff's county
+  - appellate-court judge at any place
+governing_tests:
+  - Does the question concern measures for carrying out an order, writ of execution, or garnishment notice?
+  - Is the moving person the sheriff or another interested person?
+  - Which of the original, sheriff-county, or appellate routes applies?
+factual_forks:
+  - The original judge or officer may hear the motion at any place.
+  - A judge or officer with original jurisdiction may hear it in the sheriff's county despite Rule 37.03.
+  - After an appeal, a judge of the appellate court may hear it at any place.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.enforcement
+  - relation: affects
+    target_kind: issue
+    target_id: issue.motions-and-applications
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-60.17
+completeness_items:
+  - Trigger and standing under Rule 60.17.
+  - Original decision-maker, sheriff-county, and appellate routes under clauses 60.17 (a) to (c).
+limits:
+  - >-
+    This room does not decide whether a question has arisen, whether a person
+    is interested, which decision-maker has jurisdiction, or what directions
+    should issue.
+  - >-
+    It does not choose a forum, bring a motion, notify participants, or direct
+    a sheriff's conduct.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK600

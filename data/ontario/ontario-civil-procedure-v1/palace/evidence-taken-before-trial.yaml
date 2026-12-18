@@ -1,0 +1,66 @@
+issue_id: issue.evidence-taken-before-trial
+name: Evidence-before-trial availability and order
+scope: >-
+  The Rule 36.01 route to preserve a person's testimony before trial, including
+  the pending-or-intended proceeding definition, leave or consent, the court's
+  six factors, the expert-report precondition, and advance costs.
+aliases:
+  - Rule 36.01 evidence taken before trial
+  - de bene esse examination leave or consent
+  - preserve witness testimony for trial
+  - expert report before Rule 36 leave motion
+  - advance costs of pre-trial witness examination
+stages:
+  - trial preparation
+postures:
+  - a party seeks leave or consent to examine a person before trial
+  - an expert witness is proposed for examination before trial
+  - advance payment of another party's expected examination costs is considered
+entry_cues:
+  - pending or intended proceeding party definition
+  - leave or consent to preserve testimony before trial
+  - convenience unavailability jurisdiction expense and live testimony
+  - expert report served before leave motion
+  - advance examination cross-examination or re-examination costs
+governing_tests:
+  - Does the Rule 36.01 party definition include the relevant proceeding posture?
+  - Is there leave of the court or consent of the parties for the examination?
+  - Which of the six listed discretionary factors apply?
+  - If the witness is an expert, was the required report served before the motion?
+  - Is an advance-cost order considered appropriate?
+factual_forks:
+  - Party includes a party to a pending or intended proceeding for Rule 36.
+  - The court must consider all six listed categories when deciding an order.
+  - The court may dispense with the expert-report precondition.
+  - Advance costs may include related cross-examination and re-examination.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.trial-and-evidence
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.evidence-before-trial-examination-procedure
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-36.01
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-36.01-2-to-5
+completeness_items:
+  - The pending-or-intended proceeding definition in subrule 36.01 (1).
+  - The leave-or-consent route and six factors in subrules 36.01 (2) and (3).
+  - The expert-report precondition and court-order exception in subrule 36.01 (4).
+  - The advance-cost power and covered costs in subrule 36.01 (5).
+limits:
+  - >-
+    This room does not decide party status, whether a witness is likely to be
+    unavailable, ought to testify in person, or whether a factor is relevant.
+  - >-
+    It does not predict leave or costs, draft an order, calculate or award
+    costs, decide expert-report compliance, or cover motion procedure,
+    service mechanics, external law, or official forms.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK360

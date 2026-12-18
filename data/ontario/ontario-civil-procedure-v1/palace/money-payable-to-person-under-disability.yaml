@@ -1,0 +1,55 @@
+issue_id: issue.money-payable-to-person-under-disability
+name: Money payable to a person under disability
+scope: >-
+  Payment into court of money payable under an order or settlement to a person
+  under disability, including the distinct minor route, under Rule 7.09.
+aliases:
+  - settlement money person under disability paid into court
+  - order money payable to minor into court
+  - court orders otherwise minor external statutory factors
+  - money paid Children's Lawyer on behalf into court
+stages:
+  - directing payment after an order or settlement involving disability
+postures:
+  - money is payable to a non-minor person under disability
+  - money is payable to a minor
+  - money is paid to the Children's Lawyer on behalf of a person under disability
+entry_cues:
+  - payment into court unless judge orders otherwise
+  - minor payment subject to stated external statutory factors
+  - payment through the Children's Lawyer
+governing_tests:
+  - Is the recipient under disability but not a minor?
+  - Is the recipient a minor, and has the court considered the stated external provisions?
+  - Is money being paid to the Children's Lawyer on the person's behalf?
+  - Has a judge or the court ordered a route other than payment into court?
+factual_forks:
+  - Non-minor and Children's Lawyer routes allow a judge to order otherwise.
+  - The minor route requires the court to have regard to the stated external provisions.
+  - The Rule governs money payable under an order or settlement.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.settlement-approval-for-party-under-disability
+  - relation: affects
+    target_kind: issue
+    target_id: issue.payment-into-court-documents-direction-and-receipt
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-7.09
+completeness_items:
+  - Non-minor payment route under subrule 7.09 (1).
+  - Minor payment route and external statutory boundary under subrule 7.09 (1.1).
+  - Children's Lawyer payment route under subrule 7.09 (2).
+limits:
+  - >-
+    This room does not determine disability, minority, entitlement, amount,
+    payment mechanics, or whether a different order should be made.
+  - >-
+    It does not interpret the external statute, calculate its threshold, receive
+    money, pay money into court, or obtain an order.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK78

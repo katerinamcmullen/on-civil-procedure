@@ -1,0 +1,65 @@
+issue_id: issue.without-notice-interlocutory-order-duration-and-extension
+name: Without-notice interlocutory-order duration and extension
+scope: >-
+  The generally applicable Rule 40.02 limits on an interlocutory injunction or
+  mandatory order made without notice and on extending it with or without notice.
+aliases:
+  - Rule 40.02 injunction without notice ten days
+  - mandatory order without notice duration
+  - extend injunction on notice to affected parties
+  - evading service exceptional circumstances extension
+stages:
+  - obtaining or extending interim relief
+postures:
+  - an interlocutory order is requested without notice
+  - an existing without-notice order is nearing expiry
+  - an affected party evades service
+  - other exceptional circumstances are asserted
+entry_cues:
+  - initial order not exceeding ten days
+  - extension motion on notice to every affected party
+  - extension without notice because service is evaded
+  - exceptional circumstances justify extension without notice
+  - further period not exceeding ten days
+governing_tests:
+  - Was the injunction or mandatory order granted without notice?
+  - Does the initial or extended period exceed ten days?
+  - Was every affected party given notice of the extension motion?
+  - If not, was service evaded or are other exceptional circumstances established?
+factual_forks:
+  - Labour-dispute injunction motions excluded by Rule 40.02 (4) do not use this route.
+  - Initial without-notice relief cannot exceed ten days.
+  - Extension ordinarily requires notice to every affected party.
+  - Evasion of service or other exceptional circumstances may permit extension without notice.
+  - A without-notice extension also cannot exceed ten days.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.interlocutory-injunction-or-mandatory-order-motion-route
+  - relation: affects
+    target_kind: issue
+    target_id: issue.without-notice-full-disclosure-and-order-relief
+  - relation: affects
+    target_kind: issue
+    target_id: issue.computation-and-extension-of-time
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-40.02
+completeness_items:
+  - The initial without-notice route and ten-day cap in subrule 40.02 (1).
+  - >-
+    Every affected-party notice, service-evasion, other-exceptional-circumstance,
+    judicial-satisfaction, and without-notice extension branch in subrule 40.02 (2).
+  - The further-period ten-day cap in subrule 40.02 (3).
+limits:
+  - >-
+    This room does not determine who is affected, service evasion, exceptional
+    circumstances, notice sufficiency, duration, expiry, or extension entitlement.
+  - >-
+    It does not calculate dates, serve notice, extend or set aside an order,
+    decide a motion, or cover a specialized statutory injunction route.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK407

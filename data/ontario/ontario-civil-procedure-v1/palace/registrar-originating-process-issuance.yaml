@@ -1,0 +1,54 @@
+issue_id: issue.registrar-originating-process-issuance
+name: Registrar originating-process issuance
+scope: >-
+  Registrar acts that issue an originating process and filing a copy in the
+  court file at issuance under Rule 14.07.
+aliases:
+  - registrar issues originating process date sign seal
+  - assign court file number issuance
+  - copy originating process filed court file
+  - how civil claim is issued
+stages:
+  - issuing an originating process
+postures:
+  - an originating process is presented for issuance
+  - the registrar performs the required issuance acts
+  - a copy must be placed in the court file
+entry_cues:
+  - date sign and seal document
+  - assign court file number
+  - file copy when issued
+governing_tests:
+  - Did the registrar date, sign, and seal the originating process?
+  - Was a court file number assigned?
+  - Was a copy filed in the court file when issuance occurred?
+factual_forks:
+  - Issuance requires all four stated registrar acts.
+  - A copy is filed in the court file at issuance.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.originating-process-party-titles
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.action-originating-process-service-window
+  - relation: affects
+    target_kind: issue
+    target_id: issue.document-issuance-filing-channels-and-place
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-14.07
+completeness_items:
+  - Every registrar issuance act under subrule 14.07 (1).
+  - Copy and timing requirements under subrule 14.07 (2).
+limits:
+  - >-
+    This room does not validate a document, authorize issuance, assess registrar
+    compliance, determine filing acceptance, or establish legal effect.
+  - >-
+    It does not date, sign, seal, number, issue, copy, file, or accept a document.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK124

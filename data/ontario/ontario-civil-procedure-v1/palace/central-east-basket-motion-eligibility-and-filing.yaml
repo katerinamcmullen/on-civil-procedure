@@ -1,0 +1,61 @@
+issue_id: issue.central-east-basket-motion-eligibility-and-filing
+name: Central East basket-motion eligibility and filing
+scope: >-
+  The Central East eligibility, draft-order, court-office filing, fee,
+  chambers-review, opposition, and no-Case-Center rules for basket motions.
+stages:
+  - choosing and filing the Central East basket-motion route
+postures:
+  - a matter is simple, procedural, on consent, or uncontested
+  - opposition is present, anticipated, or unknown
+  - a basket-motion package is ready for filing
+factual_forks:
+  - Simple, procedural, consent, and uncontested matters use the basket route.
+  - Present, anticipated, or uncertain opposition sends the motion to motions court.
+  - Filing goes through the court office with the applicable fee.
+  - Direct delivery to a Trial Coordinator or judge does not file the motion.
+  - Case Center upload is not required.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.central-east-basket-motion-review-and-escalation
+  - relation: alternative_to
+    target_kind: issue
+    target_id: issue.central-east-short-motion-and-application
+  - relation: affects
+    target_kind: issue
+    target_id: issue.written-motion-routes-and-response
+  - relation: affects
+    target_kind: issue
+    target_id: issue.provincial-civil-practice-direction-filing-boundary
+  - relation: affects
+    target_kind: issue
+    target_id: issue.case-center-scope-uploads-and-deadlines
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-east-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-east-pd-34-to-39
+completeness_items:
+  - Eligible simple, procedural, consent, and uncontested matters.
+  - Draft-order Word and PDF requirement.
+  - Contested, anticipated-opposition, and uncertain-opposition exclusions.
+  - Court-office filing, applicable fee, chambers review, and prohibited routes.
+  - No-Case-Center rule and shared written-motion and filing context.
+limits:
+  - >-
+    This room does not decide whether a matter is simple, procedural,
+    contested, or likely to be opposed, or whether a filing is sufficient.
+  - >-
+    It does not prepare an order, file, pay a fee, upload, deliver material,
+    schedule a motion, or place material before a judge.
+coverage: reviewed
+as_of_date: 2026-07-07
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-for-the-central-east-region/#4_Consent_Without_Notice_and_Unopposed_Motions_Basket_Motions

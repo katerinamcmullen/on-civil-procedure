@@ -1,0 +1,54 @@
+issue_id: issue.toronto-class-action-out-of-town-case-management
+name: Toronto class-action out-of-town case management
+scope: >-
+  Team Lead approval, new-proceeding submission, out-of-town Toronto file-number
+  assignment, and later reuse of that number for an out-of-town class matter
+  case-managed and heard in Toronto.
+stages:
+  - seeking Toronto case management for an out-of-town class matter
+  - preparing for a Toronto hearing with the assigned case-management judge
+postures:
+  - an out-of-town matter seeks Toronto class-action case management
+  - an approved matter lacks an out-of-town Toronto civil court file number
+factual_forks:
+  - Toronto Class Actions Team Lead approval is required.
+  - Upcoming hearing material is submitted through Civil Submissions Online as a new proceeding.
+  - The submission produces an out-of-town Toronto civil court file number.
+  - That number is reused for scheduling and filing requests for the Toronto hearings.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.toronto-class-action-case-management-conference
+  - relation: affects
+    target_kind: issue
+    target_id: issue.toronto-class-action-motion-mode-and-materials
+  - relation: affects
+    target_kind: issue
+    target_id: issue.civil-submissions-online-portal
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-class-7-to-9-out-of-town-case-management
+completeness_items:
+  - Out-of-town scope and Team Lead approval.
+  - Pre-hearing timing and assigned case-management judge.
+  - Civil Submissions Online new-proceeding submission and resulting file number.
+  - File-number reuse for scheduling and filing requests for Toronto hearings.
+limits:
+  - >-
+    This room does not determine out-of-town status, approval, submission
+    acceptance, file-number assignment, hearing scope, or request sufficiency.
+  - >-
+    It does not approve, submit, assign, file, schedule, case-manage, hear,
+    certify, or decide an out-of-town matter.
+coverage: reviewed
+as_of_date: 2025-10-14
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-toronto-region/#I4_Out-of-Town_cases_being_case_managed_in_Toronto_Region

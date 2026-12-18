@@ -1,0 +1,963 @@
+version: family-source-led-development-v3
+reviewed_on: 2026-08-30
+questions:
+- scenario_id: family-forum-01
+  lane: forum_and_starting
+  query_form: workflow
+  question: >-
+    A married parent wants a divorce, equalization of family property, child support, and parenting orders. How do the Family Law Rules determine the municipality, and which Ontario court can hear all of those claims together?
+  sources:
+  - rules::rule 5 (1)
+  - guide::Choosing the appropriate municipality and court — The appropriate court — Family Court Branch of the Superior Court of Justice
+- scenario_id: family-forum-02
+  lane: forum_and_starting
+  query_form: comparison
+  question: >-
+    Unmarried parents need parenting and child-support orders, with no divorce or property claim. What family jurisdiction does the Ontario Court of Justice have, how does that differ from the Superior Court of Justice, and what changes where a Family Court Branch exists?
+  sources:
+  - guide::Choosing the appropriate municipality and court — The appropriate court — Ontario Court of Justice
+  - guide::Choosing the appropriate municipality and court — The appropriate court — Superior Court of Justice
+  - guide::Choosing the appropriate municipality and court — The appropriate court — Family Court Branch of the Superior Court of Justice
+- scenario_id: family-forum-03
+  lane: forum_and_starting
+  query_form: workflow
+  question: >-
+    A parent is starting claims for parenting, support, and property division. Which general application is used, what does Rule 8 require to start the case, and what happens when the court issues the application?
+  sources:
+  - rules::rule 8 (1)
+  - 'guide::Steps to filing an application — Step 1: fill out your application and supporting documents — General application'
+  - 'guide::Steps to filing an application — Step 2: get your application issued by the court'
+  - form::8
+- scenario_id: family-forum-04
+  lane: forum_and_starting
+  query_form: comparison
+  question: >-
+    When can a family case be started as a simple application rather than a general application, which divorce application form is involved, and what issuance step follows completion of the documents?
+  sources:
+  - 'guide::Steps to filing an application — Step 1: fill out your application and supporting documents — Simple application'
+  - 'guide::Steps to filing an application — Step 1: fill out your application and supporting documents — General application'
+  - 'guide::Steps to filing an application — Step 2: get your application issued by the court'
+  - form::8A
+- scenario_id: family-forum-05
+  lane: forum_and_starting
+  query_form: workflow
+  question: >-
+    Spouses agree to seek a divorce jointly. What permits that route, when must both applicants file affidavits, and which application and affidavit forms make up the package?
+  sources:
+  - rules::rule 36 (1)
+  - rules::rule 36 (5.1)
+  - 'guide::Steps to filing an application — Step 1: fill out your application and supporting documents — Joint application'
+  - form::8A
+  - form::36
+- scenario_id: family-forum-06
+  lane: forum_and_starting
+  query_form: multi_part
+  question: >-
+    A respondent was served in Ontario and wants both to oppose the application and make a claim against the applicant. What is the deadline, may the claim be included in the answer, and which current form and completion guidance apply?
+  sources:
+  - rules::rule 10 (1)
+  - rules::rule 10 (3)
+  - 'guide::Steps to answering an application — Step 2: fill out your Answer and supporting documents'
+  - form::10
+- scenario_id: family-forum-07
+  lane: forum_and_starting
+  query_form: multi_part
+  question: >-
+    In a case to which the automatic-order regime applies, when is the order made, what must be served on the other parties, and what does the Superior Court practice direction add about automatic financial-disclosure orders?
+  sources:
+  - rules::rule 8.0.1 (2)
+  - rules::rule 8.0.1 (3)
+  - rules::rule 8.0.1 (5)
+  - 'scj_pd::Part G: Financial Disclosure — 1. Automatic Disclosure Orders Under Rule 8.0.1'
+- scenario_id: family-forum-08
+  lane: forum_and_starting
+  query_form: workflow
+  question: >-
+    Before taking later steps in a defended family case, when must each party attend the Mandatory Information Program, what cases does the official guide identify as exempt, and what procedural restriction applies until attendance is completed?
+  sources:
+  - rules::rule 8.1 (4)
+  - rules::rule 8.1 (2)
+  - rules::rule 8.1 (7)
+  - guide::Required steps in family court — Mandatory Information Program — Exemptions
+
+- scenario_id: family-service-01
+  lane: service_filing_records
+  query_form: workflow
+  question: >-
+    An applicant must serve an originating family application by special service and then prove service. Which methods qualify, what proof does Rule 6 accept, what does the court guide say to do, and which affidavit form records service?
+  sources:
+  - rules::rule 6 (3)
+  - rules::rule 6 (19)
+  - 'guide::Steps to filing an application — Step 3: serve all your documents'
+  - 'guide::Steps to filing an application — Step 4: File Proof of Service'
+  - form::6B
+- scenario_id: family-service-02
+  lane: service_filing_records
+  query_form: multi_part
+  question: >-
+    Counsel proposes regular service by email late in the day. Which methods count as regular service, when is email service effective, what information must accompany it, and how does the family-court guide distinguish regular from special service?
+  sources:
+  - rules::rule 6 (2)
+  - rules::rule 6 (11)
+  - rules::rule 6 (14.1)
+  - guide::Serving your documents — Types of service — Regular service
+  - guide::Serving your documents — Types of service — Special service
+- scenario_id: family-service-03
+  lane: service_filing_records
+  query_form: multi_part
+  question: >-
+    A family application must be served on a respondent outside Canada. What official guidance governs service abroad, what form of service applies to an application, and how does service outside Canada or the United States change the time for an answer?
+  sources:
+  - guide::Serving your documents — Serving documents outside of Canada
+  - rules::rule 8 (5)
+  - rules::rule 10 (2)
+- scenario_id: family-service-04
+  lane: service_filing_records
+  query_form: workflow
+  question: >-
+    Financial disclosure must be delivered to a non-party employer and the serving party needs a usable record of delivery. What guidance addresses service on a third party, what service proof is recognized, and which current proof form is available?
+  sources:
+  - guide::Serving your documents — Serving documents on a third party
+  - rules::rule 6 (19)
+  - form::6B
+- scenario_id: family-service-05
+  lane: service_filing_records
+  query_form: comparison
+  question: >-
+    A lawyer filing a Toronto family matter needs to distinguish the Ontario Court of Justice from the Superior Court. Which portal applies, who posts portal-filed documents to OCJ Case Center, and why does the Superior Court's provincial Part C direct Toronto users elsewhere?
+  sources:
+  - online_filing::How to file online — Filing online using Ontario Courts Public Portal (Toronto region)
+  - ocj_case_center::Case Center — Filing and Uploading Your Documents in Case Center
+  - 'scj_pd::Part C: Case Center'
+- scenario_id: family-service-06
+  lane: service_filing_records
+  query_form: workflow
+  question: >-
+    Outside Toronto, which online portal do the Ontario Court of Justice and the ministry each identify, and how do the next steps differ when submitted documents are accepted or rejected?
+  sources:
+  - 'ocj_case::File your documents: — All regions except for Toronto region: Family Submissions Online Portal (also known as the Justice Services Online platform)'
+  - online_filing::How to file online — Family Submissions Online portal (outside of Toronto) — Family Submissions Online portal
+  - online_filing::After you submit your documents online — If your documents are accepted
+  - online_filing::After you submit your documents online — If your documents are rejected
+- scenario_id: family-service-07
+  lane: service_filing_records
+  query_form: multi_part
+  question: >-
+    A person filing family documents online has a fee-waiver certificate. What filing fees and payment methods does the online service describe, and how is a fee waiver used with the Toronto portal?
+  sources:
+  - online_filing::How to file online — Fees
+  - online_filing::How to file online — Fees — Method of payment
+  - online_filing::How to file online — Filing online using Ontario Courts Public Portal (Toronto region) — Submitting with a fee waiver
+- scenario_id: family-service-08
+  lane: service_filing_records
+  query_form: comparison
+  question: >-
+    Outside Toronto, family documents have been filed electronically for a hearing. When does an electronic divorce avoid a continuing record, and how do the Ontario and Superior Courts respectively separate filing from Case Center upload, including who uploads and which accepted version controls?
+  sources:
+  - guide::The Continuing Record — Exception for documents filed electronically
+  - ocj_case_center::Case Center — Filing and Uploading Your Documents in Case Center
+  - 'scj_pd::Part C: Case Center — 1. Uploading to Case Center — part 1'
+
+- scenario_id: family-disclosure-01
+  lane: disclosure_and_support
+  query_form: comparison
+  question: >-
+    One proceeding claims support only; another claims property division and support. Which financial-statement rule and current form applies to each, and what does the court guide say about choosing between them?
+  sources:
+  - rules::rule 13 (1.1)
+  - rules::rule 13 (1.2)
+  - form::13
+  - form::13.1
+  - guide::Financial disclosure — Financial statements — Types of financial statements
+- scenario_id: family-disclosure-02
+  lane: disclosure_and_support
+  query_form: workflow
+  question: >-
+    A party advances child- and spousal-support claims. What additional financial material must be disclosed, when must it be given, and what official guidance governs serving and filing the supporting documents?
+  sources:
+  - rules::rule 13 (3.1)
+  - rules::rule 13 (3.2)
+  - guide::Supporting financial documents — Financial documents for child or spousal support claims
+  - guide::Supporting financial documents — Financial documents for child or spousal support claims — Serve and file your supporting documents
+- scenario_id: family-disclosure-03
+  lane: disclosure_and_support
+  query_form: multi_part
+  question: >-
+    Equalization is claimed. What additional property disclosure is required, when is a net-family-property statement required, which current form records it, and what supporting-document guidance applies?
+  sources:
+  - rules::rule 13 (3.3)
+  - rules::rule 13 (14)
+  - form::13B
+  - guide::Supporting financial documents — Financial documents for property or debt claims
+- scenario_id: family-disclosure-04
+  lane: disclosure_and_support
+  query_form: workflow
+  question: >-
+    A party has served the underlying financial records and must certify what was disclosed, then update that certification. Which rule creates the certification requirement, which form is used, and what guidance covers the initial and updated certificate?
+  sources:
+  - rules::rule 13 (5.0.2)
+  - rules::rule 13 (13.1)
+  - form::13A
+  - 'guide::Steps to complete, serve and file your financial disclosure documents — Step 2: collect and certify your financial documents'
+  - guide::Updating your financial disclosure — Updating financial documents and certificates of financial disclosure
+- scenario_id: family-disclosure-05
+  lane: disclosure_and_support
+  query_form: workflow
+  question: >-
+    A financial statement is several months old when a conference is approaching. What must be updated, what timing rule applies, and which official guidance explains updating the statement and the accompanying disclosure certificate?
+  sources:
+  - rules::rule 13 (12)
+  - rules::rule 13 (12.2)
+  - guide::Updating your financial disclosure — Updating your financial statement
+  - guide::Updating your financial disclosure — Updating financial documents and certificates of financial disclosure
+- scenario_id: family-disclosure-06
+  lane: disclosure_and_support
+  query_form: multi_part
+  question: >-
+    A party discovers that earlier financial disclosure was inaccurate and omitted responsive documents. What duties require correction and an explanation of omissions, what order can follow non-production, and what does the Superior Court direction add?
+  sources:
+  - rules::rule 13 (15)
+  - rules::rule 13 (16)
+  - rules::rule 13 (17)
+  - 'scj_pd::Part G: Financial Disclosure'
+- scenario_id: family-disclosure-07
+  lane: disclosure_and_support
+  query_form: multi_part
+  question: >-
+    An automatic financial-disclosure order is expected at the start of a qualifying case. What does Rule 8.0.1 say the automatic order is, which prescribed form contains it, and how does the Superior Court practice direction describe the disclosure regime?
+  sources:
+  - rules::rule 8.0.1 (3)
+  - form::8.01
+  - 'scj_pd::Part G: Financial Disclosure — 1. Automatic Disclosure Orders Under Rule 8.0.1'
+- scenario_id: family-disclosure-08
+  lane: disclosure_and_support
+  query_form: workflow
+  question: >-
+    A payor seeks to change a final support order and the recipient disputes the change. What financial statement and additional disclosure rules apply, how must disclosure be certified, and where does the family-court guide place those documents in the motion-to-change workflow?
+  sources:
+  - rules::rule 13 (4.2)
+  - rules::rule 13 (3.1)
+  - rules::rule 13 (5.0.1)
+  - rules::rule 13 (5.0.2)
+  - 'guide::Steps to making a motion to change — Step 1: identify and fill out your documents'
+
+- scenario_id: family-motion-01
+  lane: motions_and_conferences
+  query_form: workflow
+  question: >-
+    For an ordinary motion with notice, what are the service, filing, conferral, and confirmation duties, what happens if the motion is not confirmed, and which current confirmation form is used?
+  sources:
+  - rules::rule 14 (11)
+  - rules::rule 14 (11.1)
+  - 'guide::Steps to bringing a motion in family court — Step 3: serve and file your motion forms'
+  - 'guide::Steps to bringing a motion in family court — Step 4: confirm that you will attend the motion'
+  - form::14C
+- scenario_id: family-motion-02
+  lane: motions_and_conferences
+  query_form: multi_part
+  question: >-
+    A respondent receives a notice of motion and the moving party expects to reply. What deadlines govern the response and reply, and what official step-by-step guidance addresses serving and filing the responding materials?
+  sources:
+  - rules::rule 14 (11.3)
+  - rules::rule 14 (11.5)
+  - 'guide::Steps to respond to a motion in family court — Step 2: serve and file your motion forms'
+- scenario_id: family-motion-03
+  lane: motions_and_conferences
+  query_form: comparison
+  question: >-
+    A procedural, uncomplicated, or unopposed request is brought on Form 14B. When may that form replace a notice of motion and affidavit, when is the response due, and is a reply permitted?
+  sources:
+  - rules::rule 14 (10)
+  - rules::rule 14 (11.4)
+  - rules::rule 14 (11.6)
+  - form::14B
+- scenario_id: family-motion-04
+  lane: motions_and_conferences
+  query_form: workflow
+  question: >-
+    An immediate safety risk may justify a motion without notice. What circumstances permit that route, when are its documents filed, when must the matter return, how is the resulting order served, and what official guide explains the process?
+  sources:
+  - rules::rule 14 (12)
+  - rules::rule 14 (13)
+  - rules::rule 14 (14)
+  - rules::rule 14 (15)
+  - guide::Steps to bringing a motion in family court — Bringing a motion without notice
+- scenario_id: family-motion-05
+  lane: motions_and_conferences
+  query_form: multi_part
+  question: >-
+    A party wants substantive temporary relief before a case conference. What is the general prohibition, when can urgency or hardship displace it, what other motions are excepted, and how does the court guide describe motion timing?
+  sources:
+  - rules::rule 14 (4)
+  - rules::rule 14 (4.2)
+  - rules::rule 14 (6)
+  - guide::Motions in family court — Timing of motions
+- scenario_id: family-motion-06
+  lane: motions_and_conferences
+  query_form: workflow
+  question: >-
+    A general case conference has been scheduled. Which brief is used, what must be served, when are briefs due, and how and when do the parties confirm attendance?
+  sources:
+  - rules::rule 17 (13)
+  - rules::rule 17 (13.1)
+  - rules::rule 17 (14)
+  - 'guide::Steps to attending a conference — Step 2: identify and fill out the forms you need to serve — Case conference forms'
+  - form::17A
+- scenario_id: family-motion-07
+  lane: motions_and_conferences
+  query_form: multi_part
+  question: >-
+    For a settlement conference, which brief is used, what confidentiality rule applies, and what Superior Court restrictions govern the length and attachments of conference materials?
+  sources:
+  - rules::rule 17 (23)
+  - form::17C
+  - 'scj_pd::Part H: Conferences — 1. Filing Materials for Conferences — b) Restrictions on Filing Conference Materials (Page Limits and Attachments)'
+- scenario_id: family-motion-08
+  lane: motions_and_conferences
+  query_form: workflow
+  question: >-
+    Counsel estimates a family motion will be long rather than short. How does the Superior Court distinguish the two, what early organization is required for a long motion, what materials rule applies, and what confirmation obligation still governs?
+  sources:
+  - 'scj_pd::Part D: Motions — 1. Short and Long Motions'
+  - 'scj_pd::Part D: Motions — 2. Filing Materials for Motions'
+  - 'scj_pd::Part D: Motions — 4. Early Organization of Long Motions'
+  - 'scj_pd::Part D: Motions — 3. Confirmation Forms for Motions'
+
+- scenario_id: family-evidence-01
+  lane: evidence_experts_trial
+  query_form: multi_part
+  question: >-
+    Affidavits on a temporary motion contain personal observations, information learned from others, and proposed reply evidence. What evidence methods are allowed, how are personal knowledge and hearsay treated, and what sequence limits additional evidence?
+  sources:
+  - rules::rule 14 (17)
+  - rules::rule 14 (18)
+  - rules::rule 14 (19)
+  - rules::rule 14 (20)
+- scenario_id: family-evidence-02
+  lane: evidence_experts_trial
+  query_form: workflow
+  question: >-
+    A party retains a litigation expert for trial. What is the expert's duty, why does it prevail over instructions from the retaining party, which acknowledgment form is required, and what guide addresses calling a litigation expert?
+  sources:
+  - rules::rule 20.1 (2)
+  - rules::rule 20.1 (3)
+  - rules::rule 20.2 (2)
+  - form::20.2
+  - guide::Witnesses in family court — How to call an expert witness — Calling a litigation expert
+- scenario_id: family-evidence-03
+  lane: evidence_experts_trial
+  query_form: multi_part
+  question: >-
+    Before trial, what must a litigation expert's report contain, what documents accompany it, what limits testimony beyond the report, and which form acknowledges the expert's duty?
+  sources:
+  - rules::rule 20.2 (2)
+  - rules::rule 20.2 (5)
+  - rules::rule 20.2 (6)
+  - form::20.2
+- scenario_id: family-evidence-04
+  lane: evidence_experts_trial
+  query_form: workflow
+  question: >-
+    Two parties want separate experts on the same financial issue although the Rules may require a joint litigation expert. When is a joint expert required, how can directions be sought, and what may the resulting order address?
+  sources:
+  - rules::rule 20.2 (8)
+  - rules::rule 20.2 (9)
+  - rules::rule 20.2 (10)
+- scenario_id: family-evidence-05
+  lane: evidence_experts_trial
+  query_form: multi_part
+  question: >-
+    The court is considering appointing its own expert. What authorizes the appointment, how is the report delivered, is it admissible, and can the expert be cross-examined?
+  sources:
+  - rules::rule 20.3 (1)
+  - rules::rule 20.3 (6)
+  - rules::rule 20.3 (7)
+  - rules::rule 20.3 (8)
+- scenario_id: family-evidence-06
+  lane: evidence_experts_trial
+  query_form: comparison
+  question: >-
+    The applicant prepares the trial record and the respondent says required material is missing. What does Rule 23 require in the record, what may the respondent add, and how does the official guide distinguish the applicant's and respondent's preparation steps?
+  sources:
+  - rules::rule 23 (1)
+  - rules::rule 23 (2)
+  - 'guide::Family court trial — Steps in a trial — Step 2: preparing your trial record — The applicant'
+  - 'guide::Family court trial — Steps in a trial — Step 2: preparing your trial record — The respondent'
+- scenario_id: family-evidence-07
+  lane: evidence_experts_trial
+  query_form: workflow
+  question: >-
+    A non-party witness must attend trial with original records. Which summons form is used, when must it be served, what witness fee is required, when may an original be summoned instead of a certified copy, and what practical service-and-filing steps does Ontario's family-court guide give?
+  sources:
+  - rules::rule 23 (3)
+  - rules::rule 23 (3.2)
+  - rules::rule 23 (4)
+  - rules::rule 23 (6)
+  - guide::Witnesses in family court — How to call a witness
+- scenario_id: family-evidence-08
+  lane: evidence_experts_trial
+  query_form: workflow
+  question: >-
+    An undefended matter is proceeding as an uncontested trial on affidavit evidence. What rule permits that evidence, which affidavit is used, which uncontested order form is available, and what trial-preparation guidance applies?
+  sources:
+  - rules::rule 23 (22)
+  - form::23C
+  - form::25D
+  - 'guide::Family court trial — Steps in a trial — Step 3: preparing your evidence'
+
+- scenario_id: family-enforcement-01
+  lane: orders_costs_enforcement
+  query_form: workflow
+  question: >-
+    After judgment, who prepares the draft order, how is approval obtained, what happens when its wording is disputed, and which general order form is used?
+  sources:
+  - rules::rule 25 (2)
+  - rules::rule 25 (4)
+  - rules::rule 25 (5)
+  - form::25
+- scenario_id: family-enforcement-02
+  lane: orders_costs_enforcement
+  query_form: multi_part
+  question: >-
+    Once a family order has been signed, who must serve it, when does it take effect, and how does the Superior Court practice direction describe release of orders and endorsements through Case Center?
+  sources:
+  - rules::rule 25 (13)
+  - rules::rule 25 (18)
+  - 'scj_pd::Part C: Case Center — 3. Release of Orders and Endorsements'
+- scenario_id: family-enforcement-03
+  lane: orders_costs_enforcement
+  query_form: multi_part
+  question: >-
+    Both sides had divided success, but one acted unreasonably, rejected an offer, and may have acted in bad faith. Which costs rules address those facts, and what does the court guide say about trial costs?
+  sources:
+  - rules::rule 24 (4)
+  - rules::rule 24 (7)
+  - rules::rule 24 (10)
+  - rules::rule 24 (12)
+  - guide::Attending the family court trial — Costs
+- scenario_id: family-enforcement-04
+  lane: orders_costs_enforcement
+  query_form: workflow
+  question: >-
+    A recipient wants to enforce unpaid support. What enforcement methods are available under Rule 26, how is the amount owing stated, which current form records it, and what does the Family Responsibility Office say about enforcement?
+  sources:
+  - rules::rule 26 (3)
+  - rules::rule 26 (5)
+  - form::26
+  - fro::Enforcing child and spousal support payments — Overview — Enforcing support payments
+- scenario_id: family-enforcement-05
+  lane: orders_costs_enforcement
+  query_form: workflow
+  question: >-
+    The Family Responsibility Office has warned of a driver's-licence suspension. What official guidance explains the suspension and a refraining order, and which motion exception allows the refraining request before a substantive case conference?
+  sources:
+  - fro::Enforcing child and spousal support payments — Driver's licence suspension
+  - fro::Enforcing child and spousal support payments — Driver's licence suspension — Avoid a suspension — Get a refraining order
+  - rules::rule 14 (6) (d)
+- scenario_id: family-enforcement-06
+  lane: orders_costs_enforcement
+  query_form: workflow
+  question: >-
+    A support payor receives notice of a default hearing and disputes the claimed arrears. What starts the hearing, how can the payor dispute it, which dispute form is used, and what does the FRO guidance say to do on receiving notice?
+  sources:
+  - rules::rule 30 (1)
+  - rules::rule 30 (3)
+  - form::30B
+  - fro::Enforcing child and spousal support payments — Default hearings — Receiving a notice of default hearing and what to do
+- scenario_id: family-enforcement-07
+  lane: orders_costs_enforcement
+  query_form: multi_part
+  question: >-
+    FRO seeks to garnish a joint bank account for support arrears. What does its official guidance say about joint accounts, which notice goes to a co-owner of the debt, and which form lets that co-owner dispute the garnishment?
+  sources:
+  - fro::Enforcing child and spousal support payments — Garnishing your bank account — Garnishing joint accounts
+  - rules::rule 29 (8)
+  - rules::rule 29 (16)
+  - form::29C
+  - form::29G
+- scenario_id: family-enforcement-08
+  lane: orders_costs_enforcement
+  query_form: workflow
+  question: >-
+    A family arbitration award includes support and must be filed and enforced. What affidavit files the support award, what request starts enforcement, what does Rule 32.1 require, and what official arbitration guidance addresses support awards?
+  sources:
+  - rules::rule 26 (9.1)
+  - rules::rule 32.1 (1)
+  - form::26D
+  - form::32.1
+  - arbitration::Family arbitration — Enforce arbitration awards for support
+
+- scenario_id: family-protection-01
+  lane: child_protection_secure_treatment
+  query_form: workflow
+  question: >-
+    A parent has been served with a child-protection application. What happens on the first court date, how is an answer and plan of care provided, and which application and responding forms are used?
+  sources:
+  - 'ocj_protection_court::Child Protection: Going to Court — Application'
+  - 'ocj_protection_court::Child Protection: Going to Court — First court date'
+  - 'ocj_protection_court::Child Protection: Going to Court — Your answer and plan of care'
+  - form::8B
+  - form::33B.1
+- scenario_id: family-protection-02
+  lane: child_protection_secure_treatment
+  query_form: multi_part
+  question: >-
+    At a temporary care and custody hearing, how does the Ontario Court of Justice describe the hearing, what evidence form does Rule 33 prescribe, and which plans of care are available for the society and for another party?
+  sources:
+  - 'ocj_protection_court::Child Protection: Going to Court — Temporary care and custody hearing'
+  - rules::rule 33 (6)
+  - form::33B
+  - form::33B.1
+- scenario_id: family-protection-03
+  lane: child_protection_secure_treatment
+  query_form: multi_part
+  question: >-
+    A child-protection case is at risk of delay. What timetable applies, who manages the case, can the parties extend time by agreement, and what official court guidance describes the protection process?
+  sources:
+  - rules::rule 33 (1)
+  - rules::rule 33 (2)
+  - rules::rule 33 (3)
+  - rules::rule 33 (4)
+  - ocj_protection::Child protection — Court process
+- scenario_id: family-protection-04
+  lane: child_protection_secure_treatment
+  query_form: comparison
+  question: >-
+    How do conferences and motions fit into a child-protection case before trial, when is a case conference optional, and what does the Ontario Court of Justice say occurs at the protection trial?
+  sources:
+  - 'ocj_protection_court::Child Protection: Going to Court — Conferences and motions'
+  - rules::rule 17 (1.1)
+  - 'ocj_protection_court::Child Protection: Going to Court — Child protection law trial'
+- scenario_id: family-protection-05
+  lane: child_protection_secure_treatment
+  query_form: multi_part
+  question: >-
+    Which rule identifies the prescribed child-protection forms, and which current forms provide a non-society party's answer and plan of care, agreed facts in a protection case, and agreed facts on a status review?
+  sources:
+  - rules::rule 33 (7)
+  - form::33B.1
+  - form::33C
+  - form::33D
+- scenario_id: family-protection-06
+  lane: child_protection_secure_treatment
+  query_form: multi_part
+  question: >-
+    A member of the public seeks documents from a child-protection file. What does the Ontario Court of Justice say about access, what statutory restriction does the ministry guide identify, and how are publication bans treated?
+  sources:
+  - ocj_protection::Child protection — Public access to child protection court records
+  - court_files::4.3 Statutory restrictions to public access — 4.3.1 Child protection cases
+  - court_files::4.4 Files and documents under publication bans
+- scenario_id: family-protection-07
+  lane: child_protection_secure_treatment
+  query_form: workflow
+  question: >-
+    A secure-treatment application is contemplated for a young person. What eligibility and court-ordered-admission guidance applies, what forms does Rule 33 prescribe, and which application and resulting order forms are current?
+  sources:
+  - secure::Secure treatment — Eligibility and admission
+  - secure::Secure treatment — Court-ordered admissions
+  - rules::rule 33 (8)
+  - form::8C
+  - form::25B
+- scenario_id: family-protection-08
+  lane: child_protection_secure_treatment
+  query_form: comparison
+  question: >-
+    How does an emergency secure-treatment admission differ from a court-ordered route, what admission criteria apply, and what public-access restriction governs the resulting secure-treatment court file?
+  sources:
+  - secure::Secure treatment — Emergency admissions
+  - secure::Secure treatment — Criteria for secure treatment admission — part 1
+  - court_files::4.3 Statutory restrictions to public access — 4.3.2 Secure treatment cases
+
+- scenario_id: family-status-01
+  lane: adoption_parenting_divorce
+  query_form: workflow
+  question: >-
+    Applicants are preparing a family adoption. What material must accompany an adoption application generally and a family adoption specifically, and which application and applicant-affidavit forms are used?
+  sources:
+  - rules::rule 34 (4)
+  - rules::rule 34 (8)
+  - form::8D
+  - form::34H
+- scenario_id: family-status-02
+  lane: adoption_parenting_divorce
+  query_form: workflow
+  question: >-
+    A person seeks an openness order connected to an adoption. Which rule identifies the openness forms and timing, which application form is used, and what restriction governs public access to the file?
+  sources:
+  - rules::rule 34 (17)
+  - rules::rule 34 (19)
+  - form::34L
+  - court_files::4.3 Statutory restrictions to public access — 4.3.3 Adoption cases and openness orders
+- scenario_id: family-status-03
+  lane: adoption_parenting_divorce
+  query_form: multi_part
+  question: >-
+    A child is old enough to consent to an adoption. What independent-legal-advice rule applies, which form records the child's consent, and which form records execution and independent legal advice by the Children's Lawyer?
+  sources:
+  - rules::rule 34 (11)
+  - form::34
+  - form::34J
+- scenario_id: family-status-04
+  lane: adoption_parenting_divorce
+  query_form: workflow
+  question: >-
+    A non-parent seeks decision-making responsibility and parenting time. What affidavit is required, when are police-record and children's-aid checks addressed, and which current affidavit form is used?
+  sources:
+  - rules::rule 35.1 (1)
+  - rules::rule 35.1 (3)
+  - rules::rule 35.1 (5)
+  - form::35.1
+- scenario_id: family-status-05
+  lane: adoption_parenting_divorce
+  query_form: workflow
+  question: >-
+    The court is considering involving the Office of the Children's Lawyer in a parenting case. What order starts the request, where is the order sent, what intake step follows, and how is the Office's decision communicated?
+  sources:
+  - 'ocl::Request the Office of the Children’s Lawyer — Step one: get an order from the court'
+  - 'ocl::Request the Office of the Children’s Lawyer — Step two: forward the order to the Office of the Children’s Lawyer'
+  - 'ocl::Request the Office of the Children’s Lawyer — Step three: complete the intake form'
+  - 'ocl::Request the Office of the Children’s Lawyer — Step five: the Office of the Children’s Lawyer’s decision'
+- scenario_id: family-status-06
+  lane: adoption_parenting_divorce
+  query_form: multi_part
+  question: >-
+    The Office of the Children's Lawyer declines a parenting case. What does the official guidance say about a declined request and review, and how does it describe the child's wishes and best interests in the court process?
+  sources:
+  - 'ocl::Request the Office of the Children’s Lawyer — Step five: the Office of the Children’s Lawyer’s decision — If your case is declined'
+  - ocl::Requesting a review of the decision
+  - ocl::Family law court process — The child’s wishes
+  - ocl::Family law court process — The child’s best interests
+- scenario_id: family-status-07
+  lane: adoption_parenting_divorce
+  query_form: workflow
+  question: >-
+    For an uncontested divorce, what marriage and central-registry documents are required, what affidavit evidence is filed, which affidavit form is current, and what guidance explains obtaining the marriage certificate?
+  sources:
+  - rules::rule 36 (4)
+  - rules::rule 36 (5)
+  - form::36
+  - guide::Documents for divorce applications — How to get your marriage certificate
+  - guide::Documents for divorce applications — Central Registry of Divorce Proceedings
+- scenario_id: family-status-08
+  lane: adoption_parenting_divorce
+  query_form: workflow
+  question: >-
+    After an undefended divorce is ready for decision, what rule governs the draft divorce order, when is a divorce certificate available, which certificate form is used, and what does the court guide say about each document?
+  sources:
+  - rules::rule 36 (6)
+  - rules::rule 36 (8)
+  - form::36B
+  - guide::Documents for divorce applications — Divorce order
+  - guide::Documents for divorce applications — Divorce certificate
+
+- scenario_id: family-crossborder-01
+  lane: arbitration_cross_border_abduction
+  query_form: multi_part
+  question: >-
+    Spouses are considering family arbitration where coercive control is alleged. What does official guidance say about independent legal advice, choosing an arbitrator, and domestic violence in the arbitration process?
+  sources:
+  - arbitration::Family arbitration — Overview — Arbitration and legal advice
+  - arbitration::Family arbitration — Find an arbitrator — Decide on an arbitrator
+  - arbitration::Family arbitration — Domestic violence and family arbitration
+- scenario_id: family-crossborder-02
+  lane: arbitration_cross_border_abduction
+  query_form: workflow
+  question: >-
+    One party requests enforcement of a family arbitration award and the other opposes it. What starts the request, how is it disputed, which two forms are used, and what official guidance explains enforcement?
+  sources:
+  - rules::rule 32.1 (1)
+  - rules::rule 32.1 (7)
+  - form::32.1
+  - form::32.1A
+  - arbitration::Family arbitration — Enforce arbitration awards
+- scenario_id: family-crossborder-03
+  lane: arbitration_cross_border_abduction
+  query_form: workflow
+  question: >-
+    A party wants to appeal a family arbitration award. What rule permits the appeal, what belongs in the appeal record, which notice form begins an appeal, and what official arbitration guidance addresses appeals?
+  sources:
+  - rules::rule 38 (46)
+  - rules::rule 38 (48)
+  - form::38
+  - arbitration::Family arbitration — Appeal arbitration awards
+- scenario_id: family-crossborder-04
+  lane: arbitration_cross_border_abduction
+  query_form: workflow
+  question: >-
+    A party seeks to set aside a family arbitration award rather than appeal it. What does the official arbitration guide say, what additional documents does Rule 14 require on a family-arbitration motion, and which notice starts the motion?
+  sources:
+  - arbitration::Family arbitration — Setting aside an arbitrator’s award
+  - rules::rule 14 (24)
+  - form::14
+- scenario_id: family-crossborder-05
+  lane: arbitration_cross_border_abduction
+  query_form: comparison
+  question: >-
+    In an interjurisdictional support matter, what are Forms A.1 and A.2 each used for, what additional locate-information form does Ontario's guidance require with both, and how does Rule 37 connect those prescribed forms to Ontario Act cases?
+  sources:
+  - 'iso::Forms required for interjurisdictional proceedings under the Interjurisdictional Support Orders Act, 2002 and the Divorce Act — Form A.1: Support Application under the Interjurisdictional Support Orders ( ISO ) Act'
+  - 'iso::Forms required for interjurisdictional proceedings under the Interjurisdictional Support Orders Act, 2002 and the Divorce Act — Form A.2: Support Variation Application under the Interjurisdictional Support Orders ( ISO ) Act'
+  - rules::rule 37 (3)
+- scenario_id: family-crossborder-06
+  lane: arbitration_cross_border_abduction
+  query_form: comparison
+  question: >-
+    A support case proceeds under the Divorce Act across borders. Which interjurisdictional forms distinguish a new application from a variation, how can the 2007 Hague Convention be used, and what Family Law Rule addresses a Divorce Act application sent through authorities?
+  sources:
+  - 'iso::Forms required for interjurisdictional proceedings under the Interjurisdictional Support Orders Act, 2002 and the Divorce Act — Form A.3: Interjurisdictional Support Application under the Divorce Act'
+  - 'iso::Forms required for interjurisdictional proceedings under the Interjurisdictional Support Orders Act, 2002 and the Divorce Act — Form A.4: Interjurisdictional Support Variation Application under the Divorce Act'
+  - iso::The Hague Convention — Obtaining or changing a support order under the 2007 Hague Convention
+  - rules::rule 37 (23.1)
+- scenario_id: family-crossborder-07
+  lane: arbitration_cross_border_abduction
+  query_form: comparison
+  question: >-
+    A child has been taken to another province. What official guidance distinguishes the steps where no parenting order exists from the steps where an order already exists, and how is an existing order enforced?
+  sources:
+  - abduction::Inside Canada — If you are divorced or getting a divorce — If a parenting order has not been made
+  - abduction::Inside Canada — If you are divorced or getting a divorce — If you already have a parenting order
+  - abduction::Inside Canada — If you are divorced or getting a divorce — Enforce the parenting order
+- scenario_id: family-crossborder-08
+  lane: arbitration_cross_border_abduction
+  query_form: workflow
+  question: >-
+    A child may have been wrongfully removed from Canada to a Hague Convention country. What official guidance covers the international and Hague routes and contact point, and what rule requires prompt disposition of an international child-abduction case?
+  sources:
+  - abduction::Child abduction by a family member — Outside Canada
+  - abduction::Child abduction by a family member — Outside Canada — The Hague Convention
+  - abduction::Child abduction by a family member — Outside Canada — The Hague Convention — Contact information
+  - rules::rule 37.2 (3)
+
+- scenario_id: family-safety-01
+  lane: children_safety_privacy
+  query_form: multi_part
+  question: >-
+    In a parenting dispute, how does the Office of the Children's Lawyer describe the child's best interests, the child's wishes, and the relevance of a party's past conduct?
+  sources:
+  - ocl::Family law court process — The child’s best interests
+  - ocl::Family law court process — The child’s wishes
+  - ocl::Family law court process — Past conduct of a party
+- scenario_id: family-safety-02
+  lane: children_safety_privacy
+  query_form: comparison
+  question: >-
+    What happens if the Office of the Children's Lawyer accepts a case rather than declines it, and what review process is available after a decision?
+  sources:
+  - 'ocl::Request the Office of the Children’s Lawyer — Step five: the Office of the Children’s Lawyer’s decision — If your case is accepted'
+  - 'ocl::Request the Office of the Children’s Lawyer — Step five: the Office of the Children’s Lawyer’s decision — If your case is declined'
+  - ocl::Requesting a review of the decision
+- scenario_id: family-safety-03
+  lane: children_safety_privacy
+  query_form: multi_part
+  question: >-
+    A self-represented party reports domestic violence and cannot safely confer directly before a motion. What family-court support service is available, what exception does Rule 14 make to the conferral duty, and what warning applies if the parties are considering arbitration?
+  sources:
+  - family_services::Family court support worker program — Provides support for victims of domestic violence involved in the family court process
+  - rules::rule 14 (11) (c)
+  - arbitration::Family arbitration — Domestic violence and family arbitration
+- scenario_id: family-safety-04
+  lane: children_safety_privacy
+  query_form: comparison
+  question: >-
+    Parents need help exchanging a child safely and may also try to resolve broader parenting issues. What do Ontario's official family-justice materials say about supervised access, mediation services, and Family Law Information Centres?
+  sources:
+  - family_services::Supervised Access Centres
+  - family_services::Family mediation services — Help resolving issues relating to parenting, separation or divorce
+  - family_services::Family Law Information Centres
+- scenario_id: family-safety-05
+  lane: children_safety_privacy
+  query_form: workflow
+  question: >-
+    A non-party asks to inspect a parenting file. What is the general access rule, when and to whom must notice be given, what happens if a restricted-access motion is or is not filed, and why must court staff still screen for statutory restrictions?
+  sources:
+  - court_files::4.1 Courts of Justice Act provisions for public access
+  - court_files::4.2 Notice requirements for public access
+  - court_files::4.3 Statutory restrictions to public access
+- scenario_id: family-safety-06
+  lane: children_safety_privacy
+  query_form: multi_part
+  question: >-
+    A requested family document is subject to a publication ban and another document has been sealed. How does the access guide treat each, and what formal notice does the Superior Court require when a publication ban is sought?
+  sources:
+  - court_files::4.4 Files and documents under publication bans
+  - court_files::4.5 Sealed files and documents
+  - 'scj_pd::Part N: General Provisions — 8. Publication Bans — Formal Notice of Application/Motion Required'
+- scenario_id: family-safety-07
+  lane: children_safety_privacy
+  query_form: comparison
+  question: >-
+    Compare the public-access restrictions for child-protection files, adoption or openness files, and proceedings under support-arrears-enforcement legislation.
+  sources:
+  - court_files::4.3 Statutory restrictions to public access — 4.3.1 Child protection cases
+  - court_files::4.3 Statutory restrictions to public access — 4.3.3 Adoption cases and openness orders
+  - court_files::4.3 Statutory restrictions to public access — 4.3.4 Proceedings under the Family Responsibility and Support Arrears Enforcement Act, 1996
+- scenario_id: family-safety-08
+  lane: children_safety_privacy
+  query_form: multi_part
+  question: >-
+    A parenting filing contains information protected by section 70 of the Children's Law Reform Act. What does the Superior Court direction require for identifying information and public access, and what privacy warning applies to online family filings?
+  sources:
+  - 'scj_pd::Part I: Privacy — 1. Identifying Information under the s. 70 of the CLRA'
+  - 'scj_pd::Part I: Privacy — 2. Public Access to Family Files'
+  - online_filing::How to file online — Privacy
+
+- scenario_id: family-appeal-01
+  lane: appeals_case_management_bjdr
+  query_form: comparison
+  question: >-
+    A party wants to appeal a family order but is unsure whether the Court of Appeal or Divisional Court has jurisdiction. Which official guides explain the correct court, and what rule governs appeals to those courts?
+  sources:
+  - coa_appeal::How to Proceed with a Family Appeal — Which court?
+  - divisional_appeal::Types of appeals heard in Divisional Court — Appeals from certain final orders of judges of the Superior Court of Justice (including the Family Court branch)
+  - rules::rule 38 (1)
+- scenario_id: family-appeal-02
+  lane: appeals_case_management_bjdr
+  query_form: workflow
+  question: >-
+    An appellant finds evidence that was not before the family judge. What does the Court of Appeal guide say about fresh evidence, and which Family Law Rule authorizes a motion to receive further evidence?
+  sources:
+  - coa_appeal::How to Proceed with a Family Appeal — What about fresh evidence?
+  - rules::rule 38 (29)
+- scenario_id: family-appeal-03
+  lane: appeals_case_management_bjdr
+  query_form: multi_part
+  question: >-
+    A child-protection order is appealed. What modifications and shorter record-and-factum deadlines apply, how promptly must the appeal be heard, and what does the Court of Appeal guide flag about protection timelines?
+  sources:
+  - rules::rule 38 (2)
+  - rules::rule 38 (22)
+  - rules::rule 38 (24)
+  - 'coa_appeal::How to Proceed with a Family Appeal — Child protection timelines are shorter:'
+- scenario_id: family-appeal-04
+  lane: appeals_case_management_bjdr
+  query_form: workflow
+  question: >-
+    An appeal to the Superior Court of Justice is being started. What must be served and filed, what grounds must the notice state, and which current notice-of-appeal form is used?
+  sources:
+  - rules::rule 38 (5)
+  - rules::rule 38 (10)
+  - form::38
+- scenario_id: family-appeal-05
+  lane: appeals_case_management_bjdr
+  query_form: workflow
+  question: >-
+    A Divisional Court appellant needs a transcript and must perfect the appeal. When is a transcript required, what documents perfect the appeal, what is the certificate of perfection, and what timing guidance applies?
+  sources:
+  - 'divisional_appeal::Part three: Transcripts — When a transcript is required'
+  - 'divisional_appeal::Part four: Perfecting an appeal — Documents for perfecting an appeal'
+  - 'divisional_appeal::Part four: Perfecting an appeal — Documents for perfecting an appeal — Certificate of Perfection'
+  - 'divisional_appeal::Part four: Perfecting an appeal — Timelines for perfecting an appeal'
+- scenario_id: family-appeal-06
+  lane: appeals_case_management_bjdr
+  query_form: comparison
+  question: >-
+    Pending a family appeal, does a support order stay automatically, how are other payment orders treated, when can the court grant a stay, and what is the general effect of a stay?
+  sources:
+  - rules::rule 38 (33)
+  - rules::rule 38 (34)
+  - rules::rule 38 (35)
+  - rules::rule 38 (38)
+- scenario_id: family-appeal-07
+  lane: appeals_case_management_bjdr
+  query_form: comparison
+  question: >-
+    How do the three Family Law Rules case-management schemes address a notice of approaching dismissal after 365 days, and which current form gives that notice?
+  sources:
+  - rules::rule 39 (11)
+  - rules::rule 40 (5)
+  - rules::rule 41 (5)
+  - form::39
+- scenario_id: family-appeal-08
+  lane: appeals_case_management_bjdr
+  query_form: workflow
+  question: >-
+    Parties want a binding judicial dispute resolution hearing. Which cases are excluded, what preconditions must be met, what documents are required, and which request-and-consent form begins the process?
+  sources:
+  - rules::rule 43 (5)
+  - rules::rule 43 (6)
+  - rules::rule 43 (13)
+  - form::43
+  - 'scj_pd::Part J: Binding Judicial Dispute Resolution (Rule 43)'
+
+- scenario_id: family-forms-01
+  lane: forms_and_workflows
+  query_form: workflow
+  question: >-
+    A party changes lawyers and must notify everyone and file proof. Which notice form records the change, what proof-of-service form is available, and what does Rule 6 recognize as proof of service?
+  sources:
+  - form::4
+  - form::6B
+  - rules::rule 6 (19)
+- scenario_id: family-forms-02
+  lane: forms_and_workflows
+  query_form: workflow
+  question: >-
+    What forms make up the ordinary motion package for temporary relief, what does Rule 14 require, and which official guide distinguishes those forms from the simpler procedural-motion form?
+  sources:
+  - form::14
+  - form::14A
+  - rules::rule 14 (9)
+  - 'guide::Steps to bringing a motion in family court — Step 2: identify and fill out your motion forms — Forms to bring a motion for a temporary order'
+  - 'guide::Steps to bringing a motion in family court — Step 2: identify and fill out your motion forms — Forms to bring a procedural, uncomplicated or unopposed motion'
+- scenario_id: family-forms-03
+  lane: forms_and_workflows
+  query_form: comparison
+  question: >-
+    Which current briefs correspond to a general case conference, settlement conference, and trial management conference, and which form confirms attendance at any of those conferences?
+  sources:
+  - form::17A
+  - form::17C
+  - form::17E
+  - form::17F
+- scenario_id: family-forms-04
+  lane: forms_and_workflows
+  query_form: workflow
+  question: >-
+    A party seeks a contested change to a final support order. Which form starts the motion, which form answers it, what documents does the moving-party guide identify, and what does the responding guide require where the requested change is disputed?
+  sources:
+  - form::15
+  - form::15B
+  - 'guide::Steps to making a motion to change — Step 1: identify and fill out your documents'
+  - 'guide::Steps in responding to a motion to change — Step 2: fill out your responding documents — If you don’t agree with the changes'
+- scenario_id: family-forms-05
+  lane: forms_and_workflows
+  query_form: comparison
+  question: >-
+    The parties consent to change an order. Which form handles a general consent motion to change, which form is specific to child support, and what official guidance distinguishes the two workflows?
+  sources:
+  - form::15C
+  - form::15D
+  - guide::Consent motion to change — Making a consent motion to change
+  - guide::Consent motion to change — Bringing a consent motion to change child support
+- scenario_id: family-forms-06
+  lane: forms_and_workflows
+  query_form: workflow
+  question: >-
+    A creditor must calculate the amount owing, obtain a writ of seizure and sale, and then request garnishment. Which three current forms begin those steps, and which Family Law Rules identify the available enforcement routes for a payment order?
+  sources:
+  - form::26
+  - form::28A
+  - form::29
+  - rules::rule 26 (3)
+  - rules::rule 26 (5)
+- scenario_id: family-forms-07
+  lane: forms_and_workflows
+  query_form: workflow
+  question: >-
+    In a child-protection case, which forms start the application, provide a non-society party's answer and plan of care, and supply the protection-specific case- and settlement-conference briefs?
+  sources:
+  - form::8B
+  - form::33B.1
+  - form::17B
+  - form::17D
+- scenario_id: family-forms-08
+  lane: forms_and_workflows
+  query_form: workflow
+  question: >-
+    What is the current form set for requesting and consenting to binding judicial dispute resolution, an Office of the Children's Lawyer request, the supporting affidavit, and confirmation, and what rule governs confirmation?
+  sources:
+  - form::43
+  - form::43A
+  - form::43B
+  - form::43C
+  - rules::rule 43 (18)

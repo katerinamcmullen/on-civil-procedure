@@ -1,0 +1,63 @@
+- issue_id: issue.ocj-criminal-forms
+  name: OCJ criminal forms
+  scope: Current prescribed forms under the Criminal Rules of the Ontario Court of Justice.
+  aliases:
+  - Ontario Court of Justice criminal forms
+  stages:
+  - form identification and source retrieval
+  postures:
+  - an OCJ criminal form or its contents must be located
+  entry_cues:
+  - form number or title
+  completeness_items:
+  - All four forms in the official Court Services catalogue.
+  limits:
+  - This room retrieves official forms; it does not select, complete, serve, or file them.
+  coverage: reviewed
+  as_of_date: 2026-09-02
+  verified_on: 2026-09-02
+  verification_status: verified
+  official_source: https://ontariocourtforms.on.ca/en/forms-under-the-criminal-rules-of-the-ontario-court-of-justice/
+- issue_id: issue.scj-criminal-forms
+  name: SCJ criminal forms
+  scope: Current prescribed and province-wide operational forms for SCJ criminal proceedings.
+  aliases:
+  - Superior Court of Justice criminal forms
+  stages:
+  - form identification and source retrieval
+  postures:
+  - an SCJ criminal form or its contents must be located
+  entry_cues:
+  - form number or title
+  completeness_items:
+  - All 30 standard catalogue downloads and the province-wide combined Form 17/18-A1.
+  - The current live Notice of Request for Publication Ban.
+  - The current live media-subscriber request form.
+  limits:
+  - This room retrieves official forms; it does not select, complete, serve, or file them.
+  coverage: reviewed
+  as_of_date: 2026-09-02
+  verified_on: 2026-09-02
+  verification_status: verified
+  official_source: https://ontariocourtforms.on.ca/en/forms-under-the-criminal-proceedings-rules-of-the-superior-court-of-justice/
+- issue_id: issue.coa-criminal-appeal-forms
+  name: Court of Appeal criminal forms
+  scope: Current forms prescribed by the Court of Appeal's Criminal Appeal Rules.
+  aliases:
+  - Ontario criminal appeal forms
+  stages:
+  - form identification and source retrieval
+  postures:
+  - a criminal appeal form or its contents must be located
+  entry_cues:
+  - form number or title
+  completeness_items:
+  - All 22 forms in the official Court Services catalogue.
+  - The four current standalone criminal-practice forms and inmate addenda listed by the Court of Appeal.
+  limits:
+  - This room retrieves official forms; it does not select, complete, serve, or file them.
+  coverage: reviewed
+  as_of_date: 2026-09-02
+  verified_on: 2026-09-02
+  verification_status: verified
+  official_source: https://ontariocourtforms.on.ca/en/criminal-appeal-rules-forms/

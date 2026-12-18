@@ -1,0 +1,60 @@
+issue_id: issue.accountant-funds-stop-order
+name: Accountant funds stop order
+scope: >-
+  Without-notice motion or application, damages undertaking, restraint on
+  dealing, and later payment-out motion under Rule 72.05.
+aliases:
+  - Rule 72.05 stop order
+  - stop dealing with Accountant money or securities
+  - claimant payment-out motion after stop order
+stages:
+  - seeking interim restraint
+  - giving the damages undertaking
+  - seeking payment out after the stop order
+postures:
+  - a person claims entitlement to current or future Accountant-held property for another's benefit
+  - a proceeding is pending or no proceeding is pending
+  - the court considers notice protection and a damages undertaking
+  - the stop-order claimant later seeks payment out
+entry_cues:
+  - motion or application without notice
+  - money or securities held or to be held by Accountant
+  - no dealing except on notice to claimant
+  - undertaking for damage and later noticed payment-out motion
+governing_tests:
+  - Does the claimant assert entitlement to current or future Accountant-held money or securities for another's benefit?
+  - Is the proper vehicle a motion in a pending proceeding or an application when none is pending?
+  - Has the ordinarily required undertaking to abide by a damages order been given or dispensed with?
+  - Does the stop order require notice to the claimant before dealing?
+  - Is the later payment-out motion on notice to all interested parties?
+factual_forks:
+  - The vehicle depends on whether a proceeding is already pending.
+  - The court may excuse the usual damages undertaking.
+  - Obtaining the stop order does not itself pay money out; a later noticed motion is available.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.judgment-orders-and-costs
+  - relation: affects
+    target_kind: issue
+    target_id: issue.payment-out-under-order-report-or-consent
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-72.05
+completeness_items:
+  - Eligible claim, current or future Accountant property, vehicle, without-notice route, and restraint under subrule 72.05 (1).
+  - Damages undertaking and court-order exception under subrule 72.05 (2).
+  - Later payment-out motion on notice to all interested parties under subrule 72.05 (3).
+limits:
+  - >-
+    This room does not determine entitlement, beneficial ownership, whether
+    property will be held, whether an undertaking should be excused, damages,
+    or who is interested.
+  - >-
+    It does not bring a motion or application, give an undertaking, make or
+    serve an order, restrain an account, pay money out, or model the form.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK664

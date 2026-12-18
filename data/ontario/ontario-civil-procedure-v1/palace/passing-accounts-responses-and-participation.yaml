@@ -1,0 +1,64 @@
+issue_id: issue.passing-accounts-responses-and-participation
+name: Passing accounts responses and participation
+scope: >-
+  Objections, further-notice requests, public-representative responses,
+  withdrawal, and participation consequences under Rule 74.18 (7) to (8.4).
+aliases:
+  - object to passing of accounts
+  - request further notice passing accounts
+  - withdraw estate account objection
+stages:
+  - responding to a passing-of-accounts application
+  - preserving participation rights
+  - withdrawing an objection
+postures:
+  - a served interested person objects to the accounts
+  - a non-objecting person wants further notice
+  - the Public Guardian and Trustee or Children’s Lawyer must respond
+  - an objector wants to withdraw
+entry_cues:
+  - notice of objection 35 days
+  - request for further notice 35 days
+  - public representative response 30 days
+  - withdrawal 15 days
+governing_tests:
+  - Did an ordinary recipient serve and file an objection or further-notice request at least 35 days before the hearing?
+  - Which participation rights follow from a further-notice request?
+  - Did a person who made neither response lose the listed participation rights, absent another order?
+  - Did the Public Guardian and Trustee or Children’s Lawyer select and file a permitted response at least 30 days before the hearing?
+  - Was an objection withdrawal served and filed at least 15 days before the hearing?
+factual_forks:
+  - An ordinary recipient may object or preserve further participation without objecting.
+  - No response ordinarily removes notice, filing, and hearing participation rights.
+  - Public representatives have four specified response choices on a different timetable.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.passing-accounts-applicability-and-accounting-scope
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.passing-accounts-without-hearing-and-costs
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.contested-passing-accounts-hearing-and-trial
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-74.18
+completeness_items:
+  - Objection and further-notice routes under subrules 74.18 (7) and (8).
+  - Participation preserved by further notice and lost through no response under subrules 74.18 (8.1) and (8.2).
+  - Public-representative response choices under subrule 74.18 (8.3).
+  - Withdrawal of objection under subrule 74.18 (8.4).
+limits:
+  - >-
+    This room does not assess an objection, determine whether further notice is
+    strategically appropriate, or decide whether the court should alter the
+    ordinary participation consequences.
+  - >-
+    It does not serve, file, withdraw, or respond to any document and creates
+    no prescribed form records.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK689

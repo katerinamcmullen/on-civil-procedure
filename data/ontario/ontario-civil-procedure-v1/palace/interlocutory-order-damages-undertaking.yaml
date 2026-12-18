@@ -1,0 +1,55 @@
+issue_id: issue.interlocutory-order-damages-undertaking
+name: Interlocutory-order damages undertaking
+scope: >-
+  Rule 40.03's default undertaking by a party moving for an interlocutory
+  injunction or mandatory order concerning compensable damage caused by the relief.
+aliases:
+  - Rule 40.03 undertaking as to damages
+  - injunction moving party damages undertaking
+  - mandatory order compensation undertaking
+stages:
+  - seeking interlocutory relief
+  - considering damage caused by interlocutory relief
+postures:
+  - a moving party seeks an interlocutory injunction or mandatory order
+  - the court may order otherwise concerning the undertaking
+  - the granted relief may ultimately have caused compensable damage
+entry_cues:
+  - undertaking to abide by damages order
+  - court orders otherwise
+  - damage caused to responding party
+  - moving party ought to compensate responding party
+governing_tests:
+  - Is the motion for an interlocutory injunction or mandatory order?
+  - Has the court ordered otherwise concerning the undertaking?
+  - Did granting the order ultimately cause damage to the responding party?
+  - Is the damage one for which the moving party ought to compensate the respondent?
+factual_forks:
+  - The undertaking is required by default but the court may order otherwise.
+  - Its damages consequence depends on the ultimate appearance of caused and compensable loss.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.interlocutory-injunction-or-mandatory-order-motion-route
+  - relation: affects
+    target_kind: issue
+    target_id: issue.remedies-and-discretionary-relief
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-40.03
+completeness_items:
+  - >-
+    Both relief types, moving-party duty, court-order qualification, ultimate
+    causation, respondent damage, compensation, and damages-order branches.
+limits:
+  - >-
+    This room does not determine whether an undertaking is dispensed with,
+    damage occurred, relief caused it, compensation is owed, or damages amount.
+  - >-
+    It does not draft or accept an undertaking, assess loss, order compensation,
+    decide a motion, apply substantive damages law, or predict an outcome.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK408

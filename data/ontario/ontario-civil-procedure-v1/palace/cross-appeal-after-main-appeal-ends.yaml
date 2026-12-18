@@ -1,0 +1,48 @@
+issue_id: issue.cross-appeal-after-main-appeal-ends
+name: Cross-appeal after main appeal ends
+scope: >-
+  Election, directions, and deemed abandonment when a main appeal is dismissed
+  for delay or abandoned under Rule 61.15.
+aliases:
+  - Rule 61.15 cross-appeal continues
+  - election after appeal dismissed or abandoned
+  - cross-appeal deemed abandoned without costs
+stages:
+  - after the main appeal ends through delay or abandonment
+postures:
+  - a respondent with a cross-appeal wants to proceed
+  - no election to proceed has been delivered
+entry_cues:
+  - fifteen-day election to proceed
+  - motion for cross-appeal directions
+  - deemed abandonment without costs
+governing_tests:
+  - Was the main appeal dismissed for delay or abandoned?
+  - Did the cross-appellant deliver the election within 15 days?
+  - Has the cross-appellant moved for directions?
+factual_forks:
+  - Timely election preserves a route to proceed subject to judicial directions.
+  - No timely election produces deemed abandonment without costs unless an appellate judge orders otherwise.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.appeals-and-review
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-61.15
+completeness_items:
+  - Fifteen-day election and motion for directions under subrule 61.15 (1).
+  - Deemed abandonment and costs position under subrule 61.15 (2).
+limits:
+  - >-
+    This room does not determine when the main appeal ended, whether an
+    election was effective, what directions should issue, or whether another
+    costs order is justified.
+  - >-
+    It does not calculate the period, deliver an election, bring a motion, or
+    continue or abandon a cross-appeal.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK623

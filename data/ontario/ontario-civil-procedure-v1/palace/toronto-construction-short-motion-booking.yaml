@@ -1,0 +1,54 @@
+issue_id: issue.toronto-construction-short-motion-booking
+name: Toronto construction short-motion booking
+scope: >-
+  Affected-party consultation, two-hour classification, seized-judge sitting,
+  Calendly reservation, circulation, non-consent disclosure, portal request,
+  court confirmation, and possible timetable conference for a construction-
+  lien short motion.
+stages:
+  - requesting a short construction-lien appearance-motion date
+postures:
+  - the motion is expected to require two hours or less
+  - a specific associate judge may be seized
+  - parties agree or disagree on an available date
+factual_forks:
+  - The moving party consults or tries to consult every affected respondent.
+  - A short motion requires two hours or less.
+  - A seized judge's sittings are checked before reservation.
+  - Calendly reservation precedes the portal request but does not guarantee the date.
+  - The requester circulates all confirmation and scheduling emails and discloses lack of date consent.
+  - A timetable conference may be required.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.toronto-construction-motion-and-hearing-materials
+  - relation: affects
+    target_kind: issue
+    target_id: issue.ontario-courts-public-portal
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-construction-7-1-to-7-2-short-motion-booking
+completeness_items:
+  - Consultation attempt, affected parties, mutually available dates, and consent effort.
+  - Two-hour boundary and seized-judge sitting check.
+  - Calendly reservation, non-guarantee, and requester circulation.
+  - Non-consent disclosure, portal request, confirmation, and possible conference.
+limits:
+  - >-
+    This room does not estimate duration, identify affected parties, assess
+    consultation or consent, select a date, or determine conference need.
+  - >-
+    It does not consult, reserve, circulate, request, file, confirm, conference,
+    schedule, hear, or decide a motion.
+coverage: reviewed
+as_of_date: 2025-10-14
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-toronto-region/#J_Procedures_for_Actions_Governed_by_the_Construction_Act

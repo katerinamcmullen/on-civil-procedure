@@ -1,0 +1,58 @@
+issue_id: issue.passing-accounts-without-hearing-and-costs
+name: Passing accounts without hearing and costs
+scope: >-
+  No-hearing eligibility and record, ordinary costs, and increased-costs
+  procedure under Rule 74.18 (8.5), (8.6), and (9) to (11.4).
+aliases:
+  - passing accounts judgment without hearing
+  - unopposed estate accounts
+  - increased costs passing accounts
+stages:
+  - seeking judgment without a hearing
+  - requesting ordinary or increased costs
+postures:
+  - no objection was filed or every objection was withdrawn
+  - a served person seeks costs
+  - a participant seeks more than the tariff amount
+entry_cues:
+  - no objection or all objections withdrawn
+  - five-day passing accounts record
+  - Tariff C costs
+  - increased costs request outline and supplementary record
+governing_tests:
+  - Are there no filed objections, or were all filed objections withdrawn by the applicable deadline?
+  - Did a person seeking ordinary costs serve and file the request at least 10 days before the hearing date?
+  - Was the complete no-hearing record filed at least five days before that date?
+  - Were increased-costs materials served at least 15 days before, responses received at least 10 days before, and the supplementary record filed at least five days before?
+  - Does the court require more information before deciding increased costs without a hearing?
+factual_forks:
+  - No-hearing judgment is available only on the no-objection or fully withdrawn-objection route.
+  - Ordinary no-hearing costs follow the tariff unless the increased-costs rules apply.
+  - Increased costs have a separate request, response, evidentiary record, and possible no-hearing disposition.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.passing-accounts-applicability-and-accounting-scope
+  - relation: alternative_to
+    target_kind: issue
+    target_id: issue.contested-passing-accounts-hearing-and-trial
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-74.18
+completeness_items:
+  - No-hearing eligibility and ordinary costs request under subrules 74.18 (8.5) and (8.6).
+  - No-hearing record and default tariff treatment under subrules 74.18 (9) and (10).
+  - Increased-costs request, service, response, supplementary record, and decision under subrules 74.18 (11) to (11.4).
+limits:
+  - >-
+    This room does not determine whether an objection remains effective,
+    calculate tariff or increased costs, evaluate responses, or decide whether
+    judgment should be granted.
+  - >-
+    It does not assemble or file a record, request costs, approve a draft
+    judgment, or issue judgment.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK689

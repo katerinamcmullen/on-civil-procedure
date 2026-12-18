@@ -1,0 +1,61 @@
+issue_id: issue.central-east-construction-lien-timetable-pretrial
+name: Central East construction-lien timetable pre-trial
+scope: >-
+  The two timetable-order routes, initial video hearing, disputed and consent
+  purposes, appearances, proposed timetables, filed and uploaded materials,
+  service proof, and direct route to a substantive pre-trial.
+stages:
+  - obtaining a timetable for a Central East construction-lien action
+postures:
+  - parties need an initial timetable order
+  - parties agree to a timetable or another consent matter
+  - parties do not agree on a timetable
+  - an initial timetable pre-trial is unnecessary
+factual_forks:
+  - A settlement-meeting route and a timetable-pre-trial route are available.
+  - Each party proposes a timetable and the judge may select one.
+  - Consent changes who needs to appear and which draft material is needed.
+  - Required materials include current land and related-action information.
+  - A substantive pre-trial may be scheduled without an initial timetable hearing.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.central-east-construction-lien-pretrial-purpose-and-mode
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.central-east-construction-lien-first-substantive-pretrial
+  - relation: affects
+    target_kind: issue
+    target_id: issue.provincial-civil-practice-direction-filing-boundary
+  - relation: affects
+    target_kind: issue
+    target_id: issue.case-center-scope-uploads-and-deadlines
+  - relation: affects
+    target_kind: issue
+    target_id: issue.computation-and-extension-of-time
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-east-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-east-pd-164-to-170
+completeness_items:
+  - Regulation-referenced settlement route and initial timetable-pre-trial route.
+  - Video mode, designated days, 30-minute increments, and scheduling contact.
+  - Disputed timetable, consent draft order, other consent, and consolidation purposes.
+  - Each-party proposal, judicial selection, agent appearance, and optional clients.
+  - Every required filing and Case Center upload item.
+  - Notice of Trial service affidavit and direct substantive-pre-trial route.
+limits:
+  - >-
+    This room does not interpret Ontario Regulation 302/18, determine consent,
+    select a timetable, assess title or service, or decide hearing necessity.
+  - >-
+    It does not arrange a settlement meeting, prepare, file, serve or upload
+    material, act as agent, choose a timetable, or schedule or conduct a pre-trial.
+coverage: reviewed
+as_of_date: 2026-07-07
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-for-the-central-east-region/#b_Timetable_Pre-trial_Conference

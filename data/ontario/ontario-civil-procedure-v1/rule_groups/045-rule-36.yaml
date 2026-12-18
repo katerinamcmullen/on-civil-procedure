@@ -1,0 +1,378 @@
+rule_group_id: rule-group.rules-36
+authority_id: authority.rules-of-civil-procedure
+number: '36'
+title: TAKING EVIDENCE BEFORE TRIAL
+order: 45
+status: in_force
+official_locator: https://www.ontario.ca/laws/regulation/900194#BK359
+provisions:
+- number: '36.01'
+  title: Where Available
+  order: 316
+  status: in_force
+  text: |-
+    Definition
+    36.01 (1) In this rule,
+    “party” includes a party to a pending or intended proceeding. O. Reg. 8/07, s. 1.
+    By Consent or by Order
+    (2) A party who intends to introduce the evidence of a person at trial may, with leave of the court or the consent of the parties, examine the person on oath or affirmation before trial for the purpose of having the person’s testimony available to be tendered as evidence at the trial. O. Reg. 8/07, s. 1.
+    Discretion of Court
+    (3) In exercising its discretion to order an examination under subrule (2), the court shall take into account,
+    (a) the convenience of the person whom the party seeks to examine;
+    (b) the possibility that the person will be unavailable to testify at the trial by reason of death, infirmity or sickness;
+    (c) the possibility that the person will be beyond the jurisdiction of the court at the time of the trial;
+    (d) the expense of bringing the person to the trial;
+    (e) whether the witness ought to give evidence in person at the trial; and
+    (f) any other relevant consideration. O. Reg. 8/07, s. 1.
+    Expert Witness
+    (4) Before moving for leave to examine an expert witness under subrule (2), the moving party shall serve on every other party the report of the expert witness referred to in subrule 53.03 (1) (calling expert witness at trial) unless the court orders otherwise. O. Reg. 8/07, s. 1.
+    Interim Costs, Pending or Intended Proceeding
+    (5) Where an order is made under subrule (2) for the examination of a witness in respect of a matter that is or will be the subject of a pending or intended proceeding, the court may, if it considers it appropriate to do so, order the moving party to pay to any other party, in advance of the examination, any or all of the costs reasonably expected to arise for the other party from the examination and any related cross-examination or re-examination. O. Reg. 8/07, s. 1.
+  text_sha256: 6421b391aa0a47119decdaacfebc09feda126b297a4b48d8ea7f4c4541b86865
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK360
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 36.01 (1)
+    heading: Definition
+    heading_source_line: 1
+    text: 36.01 (1) In this rule,
+    text_sha256: 35749adf77fcf87064cbb80877e15c3cb9418fac11c1d79c90ccc4fe622e6848
+    source_lines:
+    - 2
+  - key: subrule-1.definition-party
+    kind: definition
+    label: party
+    parent_key: subrule-1
+    pinpoint: rule 36.01 (1), definition “party”
+    text: “party” includes a party to a pending or intended proceeding. O. Reg. 8/07, s. 1.
+    text_sha256: 4c2b411ecb06d2506d7dc31cef00c1d0e6ce3c72271e19ea6ea2bea2afcbf324
+    source_lines:
+    - 3
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 36.01 (2)
+    heading: By Consent or by Order
+    heading_source_line: 4
+    text: (2) A party who intends to introduce the evidence of a person at trial may, with leave of the
+      court or the consent of the parties, examine the person on oath or affirmation before trial for
+      the purpose of having the person’s testimony available to be tendered as evidence at the trial.
+      O. Reg. 8/07, s. 1.
+    text_sha256: 71ce505b04094966155e25d97d6efd850dfc223be62da1b334a9ee14ed02ebad
+    source_lines:
+    - 5
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 36.01 (3)
+    heading: Discretion of Court
+    heading_source_line: 6
+    text: (3) In exercising its discretion to order an examination under subrule (2), the court shall
+      take into account,
+    text_sha256: 7268ca8878d1bac45a02401b8facab5effadba771a3b7d6042202caabb6ae523
+    source_lines:
+    - 7
+  - key: subrule-3.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-3
+    pinpoint: rule 36.01 (3) (a)
+    text: (a) the convenience of the person whom the party seeks to examine;
+    text_sha256: fb7eb860f289206aa89b77183d7d933d9356d8ca4f7db4fc8ed18bba88535a84
+    source_lines:
+    - 8
+  - key: subrule-3.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-3
+    pinpoint: rule 36.01 (3) (b)
+    text: (b) the possibility that the person will be unavailable to testify at the trial by reason of
+      death, infirmity or sickness;
+    text_sha256: f2750fa853a23f84599fb0e30994d139f297c4db4fc53fbf663fcd880b839671
+    source_lines:
+    - 9
+  - key: subrule-3.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-3
+    pinpoint: rule 36.01 (3) (c)
+    text: (c) the possibility that the person will be beyond the jurisdiction of the court at the time
+      of the trial;
+    text_sha256: 30a28ad31369fd2bb5dbe7b6289da316e2157bb08f1992c5569442fa1d7711f5
+    source_lines:
+    - 10
+  - key: subrule-3.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-3
+    pinpoint: rule 36.01 (3) (d)
+    text: (d) the expense of bringing the person to the trial;
+    text_sha256: f583c705170f21a9af883767626bffdc272698119474903b9eceb46a50992892
+    source_lines:
+    - 11
+  - key: subrule-3.clause-e
+    kind: clause
+    label: (e)
+    parent_key: subrule-3
+    pinpoint: rule 36.01 (3) (e)
+    text: (e) whether the witness ought to give evidence in person at the trial; and
+    text_sha256: 4f092cb18ec353466557e9412675a0b9fe19b01984bed2371025112656f78318
+    source_lines:
+    - 12
+  - key: subrule-3.clause-f
+    kind: clause
+    label: (f)
+    parent_key: subrule-3
+    pinpoint: rule 36.01 (3) (f)
+    text: (f) any other relevant consideration. O. Reg. 8/07, s. 1.
+    text_sha256: 4fa60da6e12558fb67bb685c81ebc471b759fe3eb3bad4b031f067763ffd8d0b
+    source_lines:
+    - 13
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 36.01 (4)
+    heading: Expert Witness
+    heading_source_line: 14
+    text: (4) Before moving for leave to examine an expert witness under subrule (2), the moving party
+      shall serve on every other party the report of the expert witness referred to in subrule 53.03 (1)
+      (calling expert witness at trial) unless the court orders otherwise. O. Reg. 8/07, s. 1.
+    text_sha256: 42c485146842ae2f85843169e1e406140dff68f36759f545ec4a788100b0b68a
+    source_lines:
+    - 15
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 36.01 (5)
+    heading: Interim Costs, Pending or Intended Proceeding
+    heading_source_line: 16
+    text: (5) Where an order is made under subrule (2) for the examination of a witness in respect of
+      a matter that is or will be the subject of a pending or intended proceeding, the court may, if it
+      considers it appropriate to do so, order the moving party to pay to any other party, in advance
+      of the examination, any or all of the costs reasonably expected to arise for the other party from
+      the examination and any related cross-examination or re-examination. O. Reg. 8/07, s. 1.
+    text_sha256: 73a7429958ed6cb5092578e8f325625820276153810f0e74af0460755e99ebca
+    source_lines:
+    - 17
+- number: '36.02'
+  title: Procedure
+  order: 317
+  status: in_force
+  text: |-
+    36.02 (1) Subject to subrule (2), Rule 34 applies to the examination of a witness under rule 36.01, unless the court orders otherwise, and, for the purpose, a reference in Rule 34 to a party includes a reference to a party to a pending or intended proceeding. O. Reg. 8/07, s. 2.
+    (2) A witness examined under rule 36.01 may be examined, cross-examined and re-examined in the same manner as a witness at trial. R.R.O. 1990, Reg. 194, r. 36.02 (2).
+  text_sha256: 541497ff317b4757f3c5755f7ff3b55335449839b16e1c2abb7783b949bf35ea
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK361
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 36.02 (1)
+    text: 36.02 (1) Subject to subrule (2), Rule 34 applies to the examination of a witness under rule
+      36.01, unless the court orders otherwise, and, for the purpose, a reference in Rule 34 to a party
+      includes a reference to a party to a pending or intended proceeding. O. Reg. 8/07, s. 2.
+    text_sha256: d4d742d9ffca3d00deab08b281fec44a148b305b17a6bc37aac4dca9f018ce3c
+    source_lines:
+    - 1
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 36.02 (2)
+    text: (2) A witness examined under rule 36.01 may be examined, cross-examined and re-examined in the
+      same manner as a witness at trial. R.R.O. 1990, Reg. 194, r. 36.02 (2).
+    text_sha256: a5d26da3a19a2626d5bddc5d033ace2e2a3c8d7b984d78ab613d8c610caadb1a
+    source_lines:
+    - 2
+- number: '36.03'
+  title: Examinations outside Ontario
+  order: 318
+  status: in_force
+  text: 36.03 Where an order is made under rule 36.01 for the examination of a witness outside Ontario,
+    the order shall, if the moving party requests it, provide for the issuing of a commission and letter
+    of request under subrules 34.07 (2) and (3) for the taking of the evidence of the witness and, on
+    consent of the parties, any other witness in the same jurisdiction, and the order shall be in Form
+    34E. R.R.O. 1990, Reg. 194, r. 36.03.
+  text_sha256: cc3db9e042b86095a22749270c4226b4d1db50d83b3328832d6186988e8ad09a
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK362
+- number: '36.04'
+  title: Use at Trial
+  order: 319
+  status: in_force
+  text: |-
+    36.04 (1) In subrules (2) to (7), where an action,
+    (a) is brought by or against a corporation, “party” includes an officer, director or employee of the corporation;
+    (b) is brought by or against a partnership or a sole proprietorship using the firm name, “party” includes each person who was, or is alleged to have been, a partner or the sole proprietor, as the case may be;
+    (c) is brought by or against a party under disability, “party” includes the litigation guardian;
+    (d) is brought by or against an assignee, “party” includes the assignor;
+    (e) is brought by or against a trustee of the estate of a bankrupt, “party” includes the bankrupt;
+    (f) is brought or defended for the immediate benefit of a person who is not a party, “party” includes the person for whose immediate benefit the action is brought or defended. R.R.O. 1990, Reg. 194, r. 36.04 (1); O. Reg. 69/95, s. 18.
+    (2) At trial any party may use the transcript and videotape or other recording of an examination under rule 36.01 or 36.03 of a witness who is not a party as the evidence of the witness, unless the court orders otherwise on the ground that the witness ought to give evidence at trial or for any other sufficient reason. R.R.O. 1990, Reg. 194, r. 36.04 (2).
+    (3) A witness who is not a party and whose evidence has been taken under rule 36.01 or 36.03 shall not be called to give evidence at the trial, except with leave of the trial judge. R.R.O. 1990, Reg. 194, r. 36.04 (3).
+    (4) With leave of the trial judge or the consent of the parties, a party may use at trial the transcript and a videotape or other recording of an examination under rule 36.01 of a witness who is a party as the evidence of the witness. R.R.O. 1990, Reg. 194, r. 36.04 (4).
+    (5) In exercising its discretion under subrule (4), the court shall take into account,
+    (a) whether the party is unavailable to testify by reason of death, infirmity or sickness;
+    (b) whether the party ought to give evidence in person at the trial; and
+    (c) any other relevant consideration. R.R.O. 1990, Reg. 194, r. 36.04 (5).
+    (6) Use of evidence taken under rule 36.01 or 36.03 is subject to any ruling by the trial judge respecting its admissibility. R.R.O. 1990, Reg. 194, r. 36.04 (6).
+    (7) The transcript and a videotape or other recording may be filed with the court at trial and need not be read or played at trial unless a party or the trial judge requires it. R.R.O. 1990, Reg. 194, r. 36.04 (7).
+  text_sha256: f376eb0ed69d7a8b57bfb398b7cca89bb684922669eb9ef709343af762d51b71
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK363
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 36.04 (1)
+    text: 36.04 (1) In subrules (2) to (7), where an action,
+    text_sha256: 70770581846df720f13ceefbcdaf3205b5cce6e264e169f3a39b3a1866bda15d
+    source_lines:
+    - 1
+  - key: subrule-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1
+    pinpoint: rule 36.04 (1) (a)
+    text: (a) is brought by or against a corporation, “party” includes an officer, director or employee
+      of the corporation;
+    text_sha256: 3f31ebd220377c372bd69a639ba1d02872b6876f662d86fe63b6d19bc3ca3c89
+    source_lines:
+    - 2
+  - key: subrule-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1
+    pinpoint: rule 36.04 (1) (b)
+    text: (b) is brought by or against a partnership or a sole proprietorship using the firm name, “party”
+      includes each person who was, or is alleged to have been, a partner or the sole proprietor, as the
+      case may be;
+    text_sha256: 286213c5fd607b50b5f255dcc2df4c8a7509d497f44f062e780466d8f8b6157f
+    source_lines:
+    - 3
+  - key: subrule-1.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-1
+    pinpoint: rule 36.04 (1) (c)
+    text: (c) is brought by or against a party under disability, “party” includes the litigation guardian;
+    text_sha256: be06a46cd45b8bae9e30efd4c7ffa4b90de7224cffac4dfa9e459de233e7336b
+    source_lines:
+    - 4
+  - key: subrule-1.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-1
+    pinpoint: rule 36.04 (1) (d)
+    text: (d) is brought by or against an assignee, “party” includes the assignor;
+    text_sha256: 1b2dc13a70ab7d68b0bdfa7160cc3cb2d8613f390affd2952a7e83e0eb3a414a
+    source_lines:
+    - 5
+  - key: subrule-1.clause-e
+    kind: clause
+    label: (e)
+    parent_key: subrule-1
+    pinpoint: rule 36.04 (1) (e)
+    text: (e) is brought by or against a trustee of the estate of a bankrupt, “party” includes the bankrupt;
+    text_sha256: 805d86e02be75511f157f13179e43e546673b12ecd7dc62e3ea79abca8c69e14
+    source_lines:
+    - 6
+  - key: subrule-1.clause-f
+    kind: clause
+    label: (f)
+    parent_key: subrule-1
+    pinpoint: rule 36.04 (1) (f)
+    text: (f) is brought or defended for the immediate benefit of a person who is not a party, “party”
+      includes the person for whose immediate benefit the action is brought or defended. R.R.O. 1990,
+      Reg. 194, r. 36.04 (1); O. Reg. 69/95, s. 18.
+    text_sha256: 6c263c6101c702796c2f34a66a330a3c28513d06d2cc03d1ab51ddc95e8ce7f1
+    source_lines:
+    - 7
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 36.04 (2)
+    text: (2) At trial any party may use the transcript and videotape or other recording of an examination
+      under rule 36.01 or 36.03 of a witness who is not a party as the evidence of the witness, unless
+      the court orders otherwise on the ground that the witness ought to give evidence at trial or for
+      any other sufficient reason. R.R.O. 1990, Reg. 194, r. 36.04 (2).
+    text_sha256: a769c670ca945f84cac9815bfff4a2e2e06f41d8ff0ad9cca24ccb238e94511f
+    source_lines:
+    - 8
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 36.04 (3)
+    text: (3) A witness who is not a party and whose evidence has been taken under rule 36.01 or 36.03
+      shall not be called to give evidence at the trial, except with leave of the trial judge. R.R.O.
+      1990, Reg. 194, r. 36.04 (3).
+    text_sha256: a4072892a7abcc6fda5b297ccc9ffc88439a76b2a3b29d3c5c6da1dfc86dd338
+    source_lines:
+    - 9
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 36.04 (4)
+    text: (4) With leave of the trial judge or the consent of the parties, a party may use at trial the
+      transcript and a videotape or other recording of an examination under rule 36.01 of a witness who
+      is a party as the evidence of the witness. R.R.O. 1990, Reg. 194, r. 36.04 (4).
+    text_sha256: d5e8cdf6f5ff101acdfbe9a07b13b06e09889200021feea870d6db782d64ea66
+    source_lines:
+    - 10
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 36.04 (5)
+    text: (5) In exercising its discretion under subrule (4), the court shall take into account,
+    text_sha256: 337372b044455e1399cfebdf56ace87b2ee418be1d4d07b13a2173abf21df579
+    source_lines:
+    - 11
+  - key: subrule-5.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-5
+    pinpoint: rule 36.04 (5) (a)
+    text: (a) whether the party is unavailable to testify by reason of death, infirmity or sickness;
+    text_sha256: e4df14ac3967994bc36cfe477b96308728d1765f14cbc9181643d1943dbe0f3e
+    source_lines:
+    - 12
+  - key: subrule-5.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-5
+    pinpoint: rule 36.04 (5) (b)
+    text: (b) whether the party ought to give evidence in person at the trial; and
+    text_sha256: 8ecb6c503cd707d9d450178727e2a3cd8bb2d97b1ecfe8dbff28f0316a1a9f90
+    source_lines:
+    - 13
+  - key: subrule-5.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-5
+    pinpoint: rule 36.04 (5) (c)
+    text: (c) any other relevant consideration. R.R.O. 1990, Reg. 194, r. 36.04 (5).
+    text_sha256: a38dfb34d9e7f500b9b898921665424505cc511bf8d79040477d5778e909ba6e
+    source_lines:
+    - 14
+  - key: subrule-6
+    kind: subrule
+    label: (6)
+    pinpoint: rule 36.04 (6)
+    text: (6) Use of evidence taken under rule 36.01 or 36.03 is subject to any ruling by the trial judge
+      respecting its admissibility. R.R.O. 1990, Reg. 194, r. 36.04 (6).
+    text_sha256: 03ba4fce2a7b26b02882a5b6f59461a89a10557d1e18c45f3378c9693855744e
+    source_lines:
+    - 15
+  - key: subrule-7
+    kind: subrule
+    label: (7)
+    pinpoint: rule 36.04 (7)
+    text: (7) The transcript and a videotape or other recording may be filed with the court at trial and
+      need not be read or played at trial unless a party or the trial judge requires it. R.R.O. 1990,
+      Reg. 194, r. 36.04 (7).
+    text_sha256: b1d781e4288e02c411ab737ad7464362238be92cbd1f1866faf64ad3f66380be
+    source_lines:
+    - 16
+as_of_date: 2026-09-01
+verified_on: 2026-09-03
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK359

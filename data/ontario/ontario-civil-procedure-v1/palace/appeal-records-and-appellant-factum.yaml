@@ -1,0 +1,83 @@
+issue_id: issue.appeal-records-and-appellant-factum
+name: Appeal records and appellant factum
+scope: >-
+  Appeal book and compendium, exhibit book, and appellant-factum contents and
+  limits under Rules 61.10, 61.10.1 and 61.11, including the provincial
+  issued-and-entered-order gate and its distinction from commencement timing.
+aliases:
+  - Rule 61.10 appeal book and compendium
+  - Rule 61.10.1 exhibit book
+  - Rule 61.11 appellant factum
+  - issued and entered order required for appeal record
+stages:
+  - assembling materials to perfect an appeal
+  - preparing the appellant's factum
+  - checking the appealed order before perfection
+postures:
+  - the appellant is compiling the appeal book and compendium
+  - exhibits and transcripts are being organized
+  - the appellant's factum is being prepared or checked
+  - the appealed order must be included as issued and entered
+entry_cues:
+  - appealed order as issued and entered
+  - appeal book completeness and legibility certificate
+  - unomitted affidavit transcript and exhibit material
+  - appellant factum 9200 words and 40 pages
+  - appeal record gate differs from notice clock
+governing_tests:
+  - Does the appeal book and compendium contain each required category in the prescribed order?
+  - Does an electronic Divisional Court filing contain the required hyperlinks?
+  - Does the exhibit book contain the unomitted evidence in the prescribed order?
+  - >-
+    Does the signed appellant's factum contain the required parts,
+    certificate, schedules, references, and any Court of Appeal book of
+    authorities within the applicable requirements and cap?
+  - >-
+    Is the appealed order included as issued and entered without treating entry
+    as the commencement trigger?
+factual_forks:
+  - The Registrar may refuse a noncompliant or illegible appeal book and compendium.
+  - Exhibit materials are governed by the parties' agreement about omissions.
+  - Exceeding the appellant-factum word or page cap requires leave.
+  - Issuance and entry gate the record, while the ordinary notice period runs from making.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.appeals-and-review
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.appeal-perfection-and-listing
+  - relation: affects
+    target_kind: issue
+    target_id: issue.appeal-commencement-and-jurisdiction-notice
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-61.10
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-61.10.1
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-61.11
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-civil-pd-120
+completeness_items:
+  - Appeal book and compendium contents under subrule 61.10 (1).
+  - Electronic hyperlinks and refusal under subrules 61.10 (1.1) and (2).
+  - Exhibit-book contents under Rule 61.10.1.
+  - Appellant-factum structure, all signature routes, certificate, references, cap, counting, and optional Court of Appeal book of authorities under Rule 61.11.
+  - Provincial issued-and-entered-order requirement and commencement distinction.
+limits:
+  - >-
+    This room does not decide which material is relevant, whether an omission
+    was agreed, whether a document is legible, or whether leave to exceed a cap
+    should be granted.
+  - >-
+    It does not assemble, certify, sign, hyperlink, serve, or file appellate
+    materials, calculate the appeal period, or supply form templates.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK615

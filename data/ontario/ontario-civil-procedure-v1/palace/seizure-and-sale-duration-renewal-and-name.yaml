@@ -1,0 +1,59 @@
+issue_id: issue.seizure-and-sale-duration-renewal-and-name
+name: Seizure-and-sale duration, renewal, and debtor name
+scope: >-
+  Writ expiry, renewal before expiry, the renewal filing window, and amendment
+  for a debtor's changed name, alias, or spelling variation under subrules
+  60.07 (6) to (11.1).
+aliases:
+  - Rule 60.07 writ duration and renewal
+  - six-year seizure-and-sale expiry
+  - debtor name alias or spelling amendment
+stages:
+  - after writ issuance
+  - before writ expiry
+  - after a debtor name change or variation is identified
+postures:
+  - a filed or unfiled writ approaches expiry
+  - an authorized user seeks electronic renewal
+  - a creditor seeks to add a changed name, alias, or spelling variation
+entry_cues:
+  - sixth anniversary expiry
+  - filed and unfiled writ renewal routes
+  - six-year renewal filing window
+  - without-notice debtor-name motion
+governing_tests:
+  - What is the writ's issue date and has it previously been renewed?
+  - Is the writ filed with a sheriff or held by the issuing registrar?
+  - Is the renewal request within the permitted period before the relevant expiry?
+  - Does the debtor use a changed name, alias, or spelling variation?
+factual_forks:
+  - Filed and unfiled writs are renewed through different offices.
+  - Electronic renewal is available to an authorized Teranet user.
+  - Name relief is sought without notice and may amend both the writ and writ index.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.enforcement
+  - relation: affects
+    target_kind: issue
+    target_id: issue.seizure-and-sale-sale-procedure
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-60.07
+completeness_items:
+  - Sixth-anniversary duration rule under subrule 60.07 (6); subrule (7) is revoked.
+  - Filed, electronic, and unfiled renewal routes under subrules 60.07 (8) to (9.1).
+  - Debtor-name motion and amendment routes under subrules 60.07 (10) to (11.1); clause (11) (c) is revoked.
+limits:
+  - >-
+    This room does not calculate an expiry or renewal window, decide whether a
+    renewal was timely, establish a debtor identity, or grant a name
+    amendment.
+  - >-
+    It does not file a renewal, bring a motion, amend a writ or index, or use
+    the Teranet software.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK589

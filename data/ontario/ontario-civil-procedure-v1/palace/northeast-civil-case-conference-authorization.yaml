@@ -1,0 +1,45 @@
+issue_id: issue.northeast-civil-case-conference-authorization
+name: Northeast civil case-conference authorization
+scope: >-
+  Standing regional authorization for associate judges to convene Rule 50.13
+  case conferences and make case-management orders, with the construction exception.
+stages:
+  - identifying authority for a Northeast civil case conference
+postures:
+  - an associate judge may convene a case conference
+  - the proceeding is or is not a construction-lien case
+factual_forks:
+  - Standing authority removes the need for a separate judge's order.
+  - The authority includes case-management orders.
+  - Construction-lien cases are excluded from this standing route.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: affects
+    target_kind: issue
+    target_id: issue.rule-50-case-conference-route-agenda-and-powers
+  - relation: affects
+    target_kind: issue
+    target_id: issue.case-management-conferences
+  - relation: affects
+    target_kind: issue
+    target_id: issue.motion-adjudicator-jurisdiction
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-northeast-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-northeast-pd-13-civil-case-conferences
+completeness_items:
+  - Rule 50.13 source, associate-judge authority, and case-management power.
+  - No-separate-order effect and construction-lien exclusion.
+limits:
+  - This room does not determine whether a case is a construction-lien matter or what order is appropriate.
+  - It does not convene, manage, hear, or decide a case conference.
+coverage: reviewed
+as_of_date: 2026-05-01
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-for-the-northeast-region/#B_Case_Conferences

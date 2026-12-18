@@ -1,0 +1,71 @@
+issue_id: issue.toronto-in-court-hearing-mode-agreement-and-objection
+name: Toronto in-court hearing-mode agreement and objection
+scope: >-
+  The Toronto overlay for setting, proposing, and objecting to the attendance
+  method for civil proceedings before a judge or associate judge.
+stages:
+  - setting or disputing the mode of a Toronto in-court civil proceeding
+postures:
+  - parties agree or disagree on a mode informed by the provincial presumption
+  - a party proposes a mode in an advance filing
+  - another party objects within the earlier Rule 1.08 limit
+factual_forks:
+  - Provincial event presumptions inform party agreement.
+  - The court retains discretion under Rule 1.08.
+  - An objection uses the earlier of ten days after service or seven days before the event.
+  - A timely objection leads to a Rule 50.13 conference, ordinarily by telephone.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: affects
+    target_kind: issue
+    target_id: issue.provincial-civil-hearing-mode-framework
+  - relation: affects
+    target_kind: issue
+    target_id: issue.provincial-conference-and-scheduling-hearing-modes
+  - relation: affects
+    target_kind: issue
+    target_id: issue.provincial-motion-and-application-hearing-modes
+  - relation: affects
+    target_kind: issue
+    target_id: issue.provincial-trial-and-assessment-hearing-modes
+  - relation: affects
+    target_kind: issue
+    target_id: issue.method-of-attendance-and-objections
+  - relation: affects
+    target_kind: issue
+    target_id: issue.rule-50-case-conference-route-agenda-and-powers
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-civil-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-civil-63-to-64-in-court-modes
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-1.08
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-50.13
+completeness_items:
+  - Shared provincial presumptions and Toronto agreement overlay.
+  - Court discretion and Rule 1.08 proposal route.
+  - Earlier-of-two-limits objection timing.
+  - Rule 50.13 conference and ordinary telephone mode.
+limits:
+  - >-
+    This room does not classify an event, select a mode, determine agreement,
+    calculate an objection deadline, or decide an objection.
+  - >-
+    It does not prepare or deliver a proposal or objection, schedule or conduct
+    a conference, or link an official form.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-toronto-region/#D5_Presumptive_Mode_of_Proceedings

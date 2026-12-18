@@ -1,0 +1,57 @@
+issue_id: issue.lawyer-authority-to-commence-request-and-nonresponse
+name: Lawyer authority-to-commence request and nonresponse
+scope: >-
+  Request by a person served with originating process for a lawyer's authority
+  declaration, and court responses when the lawyer fails to deliver it, under
+  Rule 15.02 (1) and (2).
+aliases:
+  - served person request lawyer authority commenced proceeding
+  - lawyer client authorized commencement notice
+  - lawyer fails deliver authority declaration
+  - court order notice stay costs lawyer
+stages:
+  - verifying authority behind commencement
+postures:
+  - a person has been served with originating process
+  - the process names the claimant's lawyer
+  - an authority-declaration request is delivered
+  - the lawyer does not comply
+entry_cues:
+  - declare lawyer commenced or authorized
+  - declare client authorized
+  - compel declaration
+  - stay proceeding or costs against lawyer for nonresponse
+governing_tests:
+  - Was the requester served with an originating process?
+  - Is the requested lawyer named for the plaintiff or applicant?
+  - Did the request ask whether the lawyer or client authorized commencement?
+  - Did the lawyer deliver the requested declaration?
+  - If not, should the court compel delivery, stay the proceeding, or order lawyer-paid costs?
+factual_forks:
+  - The declaration addresses authority of either the lawyer or the client.
+  - Nonresponse permits three distinct court responses.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.required-lawyer-self-representation-and-limited-scope
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.unauthorized-commencement-stay-dismissal-and-leave
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-15.02
+completeness_items:
+  - Requester, service, named-lawyer, declaration, and authority branches under subrule 15.02 (1).
+  - Every court response to non-delivery under subrule 15.02 (2).
+limits:
+  - >-
+    This room does not determine authority, validate service or a request,
+    assess response sufficiency, establish misconduct, costs, or stay entitlement.
+  - >-
+    It does not prepare or deliver notice, compel a lawyer, stay a proceeding,
+    award costs, investigate instructions, or make an order.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK131

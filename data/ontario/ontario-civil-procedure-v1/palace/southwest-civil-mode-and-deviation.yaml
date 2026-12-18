@@ -1,0 +1,50 @@
+issue_id: issue.southwest-civil-mode-and-deviation
+name: Southwest civil mode and deviation
+scope: >-
+  Provincial presumptive-mode enforcement, the advance exceptional-deviation
+  route, virtual gowning, and the regional mode for long and special-appointment
+  civil motions and applications.
+stages:
+  - identifying or seeking to change a Southwest civil hearing mode
+postures:
+  - provincial guidelines supply the presumptive mode
+  - a party seeks a consented or disputed deviation
+  - the event is a long or special-appointment civil motion or application
+factual_forks:
+  - Provincial mode guidelines are strictly enforced.
+  - A deviation is requested well in advance and always needs judicial approval.
+  - Exceptional deviation requires sound supporting reasons.
+  - Virtual gowning follows the equivalent in-person event.
+  - Long and special-appointment civil motions and applications are virtual in Southwest.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: affects
+    target_kind: issue
+    target_id: issue.provincial-civil-hearing-mode-framework
+  - relation: affects
+    target_kind: issue
+    target_id: issue.method-of-attendance-and-objections
+  - relation: affects
+    target_kind: issue
+    target_id: issue.provincial-motion-and-application-hearing-modes
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-southwest-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-southwest-pd-1-to-8-and-16-civil-mode
+completeness_items:
+  - Provincial baseline, strict enforcement, and regional variation.
+  - Advance, consented or disputed, exceptional judicial-deviation route.
+  - Virtual gowning and long or special-appointment motion-and-application mode.
+limits:
+  - This room does not determine presumptive mode, sound reasons, exceptionality, or gowning.
+  - It does not request, approve, schedule, change, or conduct an event.
+coverage: reviewed
+as_of_date: 2026-05-01
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-for-the-southwest-region-2/#Civil

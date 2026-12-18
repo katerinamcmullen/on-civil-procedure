@@ -1,0 +1,67 @@
+issue_id: issue.central-east-urgent-motion-and-application-scheduling
+name: Central East urgent motion and application scheduling
+scope: >-
+  The Central East request and triage-decision route for obtaining an urgent
+  civil motion or application date, including the required request content and
+  the early-fixed-date or running-list outcome.
+stages:
+  - requesting an urgent Central East motion or application date
+  - receiving the triage judge's scheduling decision
+postures:
+  - an urgent motion or application requires a date
+  - the request materials may or may not be ready
+  - the matter may proceed on notice or without notice
+factual_forks:
+  - The request identifies urgency, relief, notice, readiness, time, and a draft order.
+  - The triage judge chooses between an early fixed date and the running list.
+  - A pre-commencement motion has a separate Rule 37.17 gate.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: affects
+    target_kind: issue
+    target_id: issue.urgent-motion-before-proceeding-commencement
+  - relation: affects
+    target_kind: issue
+    target_id: issue.motion-notice-service-and-without-notice-orders
+  - relation: affects
+    target_kind: issue
+    target_id: issue.application-place-date-and-counterapplication
+  - relation: affects
+    target_kind: issue
+    target_id: issue.motion-county-and-hearing-date
+  - relation: affects
+    target_kind: issue
+    target_id: issue.provincial-hearing-time-estimate-consequences
+  - relation: affects
+    target_kind: issue
+    target_id: issue.central-east-motion-and-application-costs-outlines
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-east-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-east-pd-96-to-99
+completeness_items:
+  - Trial Coordination Office request route and proceeding identification.
+  - Urgency, relief, notice, readiness, estimate, and draft-order content.
+  - Triage judge's early-fixed-date and running-list choices.
+  - Notice, application-scheduling, and pre-commencement Rule contexts.
+limits:
+  - >-
+    This room does not determine urgency, notice entitlement, readiness,
+    relief, the accuracy of an estimate, or which scheduling outcome is proper.
+  - >-
+    It does not contact court staff, prepare or send the request, draft an
+    order, assign a date, place a matter on a list, or decide the motion or
+    application.
+  - >-
+    It does not cover ordinary long-motion triage, subsequent confirmation and
+    materials, or emergency substantive-relief standards.
+coverage: reviewed
+as_of_date: 2026-07-07
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-for-the-central-east-region/#n_Emergency_Motions_or_Applications

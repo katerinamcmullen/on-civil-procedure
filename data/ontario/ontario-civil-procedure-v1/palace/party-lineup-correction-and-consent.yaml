@@ -1,0 +1,68 @@
+issue_id: issue.party-lineup-correction-and-consent
+name: Party lineup correction and claimant consent
+scope: >-
+  Effect of misjoinder or non-joinder, adding, deleting, substituting, or
+  renaming a party, compensable prejudice, and claimant consent under Rule 5.04,
+  together with the expired-claim boundary in Limitations Act section 21.
+aliases:
+  - misjoinder non-joinder does not defeat proceeding
+  - add delete substitute party correct wrong name
+  - prejudice compensated costs adjournment
+  - add plaintiff applicant consent filed
+  - expired limitation add new party or correct misdescription
+stages:
+  - correcting parties during a proceeding
+postures:
+  - a party was wrongly joined or omitted
+  - the court can determine current-party rights without prejudicing nonparties
+  - a party should be added deleted substituted or renamed
+  - a proposed plaintiff or applicant must consent
+  - a limitation period may have expired before a party correction
+entry_cues:
+  - proceeding said to fail because of party lineup
+  - judgment without prejudice to absent persons
+  - just terms and uncompensable prejudice
+  - filed consent from proposed claimant
+  - new person versus correction of misnaming or misdescription
+governing_tests:
+  - Is misjoinder or non-joinder being treated as defeating the proceeding?
+  - Which current-party rights can be determined without prejudicing absent persons?
+  - What addition, deletion, substitution, or name correction is sought?
+  - Could costs or an adjournment compensate the resulting prejudice?
+  - Has the proposed plaintiff or applicant filed consent?
+  - Does section 21 bar a claim against a new person or permit a name correction?
+factual_forks:
+  - Misjoinder or non-joinder does not itself defeat the proceeding.
+  - Party correction is available at any stage unless prejudice cannot be compensated.
+  - A person cannot be added as claimant without filed consent.
+  - An expired claim cannot be pursued by adding a person, but a misnaming or misdescription may be corrected.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.parties-and-joinder
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.relief-from-complicated-or-prejudicial-joinder
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-5.04
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.limitations-act-2002-21
+completeness_items:
+  - Effect of misjoinder and non-joinder and protection of absent persons under subrule 5.04 (1).
+  - Every party-correction power, just terms, and prejudice limit under subrule 5.04 (2).
+  - Filed consent for an added plaintiff or applicant under subrule 5.04 (3).
+  - Expired-claim bar and misnaming-or-misdescription exception under section 21.
+limits:
+  - >-
+    This room does not determine current or absent rights, choose a correction,
+    assess prejudice, determine whether time expired, distinguish a new person
+    from a misdescription, authenticate consent, or grant terms.
+  - >-
+    It does not add, delete, substitute, rename, adjourn, or obtain consent from a party.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK60

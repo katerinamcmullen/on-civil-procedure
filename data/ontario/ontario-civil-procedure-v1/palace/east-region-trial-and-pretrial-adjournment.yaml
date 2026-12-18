@@ -1,0 +1,52 @@
+issue_id: issue.east-region-trial-and-pretrial-adjournment
+name: East Region trial and pre-trial adjournment
+scope: >-
+  The East Region consent, contested-advance, and commencement-of-trial routes
+  for trial and applicable pre-trial adjournment requests.
+stages:
+  - requesting an adjournment before or when an East Region trial begins
+postures:
+  - all parties consent to an advance adjournment
+  - an advance trial-adjournment request is contested
+  - no advance route was completed before the trial began
+factual_forks:
+  - A consent advance request is made in writing to the designated judge.
+  - A contested advance motion receives a date through the trial coordinator.
+  - Any other request is heard at the beginning of trial.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: affects
+    target_kind: issue
+    target_id: issue.trial-attendance-and-adjournment
+  - relation: affects
+    target_kind: issue
+    target_id: issue.action-pretrial-conference-scheduling
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-east-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-east-pd-19-to-20-civil-part-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-east-pd-31-trial-adjournment
+completeness_items:
+  - Written consent request to the local administrative or trial judge in advance.
+  - Contested advance motion date arranged with the trial coordinator.
+  - Default hearing of other requests at trial commencement.
+  - Application to pre-trials where applicable.
+limits:
+  - >-
+    This room does not determine consent, timing, grounds, prejudice, or whether
+    an adjournment should be granted.
+  - >-
+    It does not draft, submit, schedule, argue, grant, deny, or implement an
+    adjournment.
+coverage: reviewed
+as_of_date: 2025-06-30
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/practice-direction-for-the-east-region/#E_Trials

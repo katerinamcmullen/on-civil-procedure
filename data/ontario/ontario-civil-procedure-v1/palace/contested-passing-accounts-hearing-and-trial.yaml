@@ -1,0 +1,60 @@
+issue_id: issue.contested-passing-accounts-hearing-and-trial
+name: Contested passing accounts hearing and trial
+scope: >-
+  Consolidated objections and reply, hearing record, draft orders, confined
+  issues, assessment, trial, and mediation directions under Rule 74.18 (11.5)
+  to (14).
+aliases:
+  - contested passing of estate accounts
+  - passing accounts hearing record
+  - estate accounts trial and mediation directions
+stages:
+  - preparing a contested passing-of-accounts hearing
+  - resolving objections
+  - directing a trial or mediation
+postures:
+  - at least one filed objection remains unwithdrawn
+  - participants agree or disagree on a draft order
+  - the court considers assessment or trial directions
+entry_cues:
+  - consolidated objections and applicant reply
+  - five-day contested hearing record
+  - joint or alternative draft order
+  - objection issues only
+  - assessment trial or mediation
+governing_tests:
+  - Were the consolidated remaining objections and applicant reply served at least 10 days before the hearing?
+  - Were they served on each specified objector, further-notice participant, and participating public representative?
+  - Was the complete contested record filed at least five days before the hearing?
+  - Is the draft order joint, the applicant’s, or accompanied by a timely alternative?
+  - Is a hearing issue contained in a notice of objection or otherwise permitted by court order?
+  - Should the court assess a bill, direct a trial, or direct mediation with procedural terms?
+factual_forks:
+  - A fully agreed draft is identified as joint; otherwise the applicant identifies its draft and an objector may offer an alternative.
+  - Hearing objections are ordinarily confined to those stated in a notice of objection.
+  - The court may resolve accounting and cost matters or direct a trial and, where applicable, mediation.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.passing-accounts-applicability-and-accounting-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-74.18
+completeness_items:
+  - Consolidated objections, applicant reply, recipients, and contested record under subrules 74.18 (11.5) to (11.7).
+  - Joint, applicant, and alternative draft-order routes under subrules 74.18 (11.8) and (11.9).
+  - Confined objections and bill assessment under subrules 74.18 (12) and (13).
+  - Trial and mediation directions and prescribed judgment under subrules 74.18 (13.1) to (14).
+limits:
+  - >-
+    This room does not evaluate an objection or response, settle a draft order,
+    assess a bill, select witnesses or evidence, or decide whether trial or
+    mediation should be directed.
+  - >-
+    It does not serve or file hearing materials, conduct a hearing, order a
+    trial or mediation, or create a prescribed judgment form record.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK689

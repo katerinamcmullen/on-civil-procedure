@@ -1,0 +1,105 @@
+issue_id: issue.toronto-civil-electronic-filing-and-fees
+name: Toronto civil electronic filing and fees
+scope: >-
+  Toronto civil portal filing and issuance, registrar-confirmed dates, length
+  and prior-order requirements, sealed and accessibility exceptions, original
+  retention, payment and fee-waiver routes, staff review and correction, and
+  the current ordinary statement-of-claim issuance fee.
+stages:
+  - submitting a Toronto civil document for filing or issuance
+  - paying any associated court fee
+  - retaining and producing an original after permitted email delivery
+postures:
+  - a civil document is submitted electronically
+  - sealed material or a sealing request is involved
+  - accessibility or technology prevents electronic submission
+  - a permitted email or mail submission carries a fee
+factual_forks:
+  - OCPP is the expected filing, issuance, and payment route.
+  - The registrar's confirmation fixes the filing or issuance date.
+  - >-
+    Submission awaits court-staff review; a rejected document may be corrected
+    and resubmitted.
+  - >-
+    The ordinary statement-of-claim issuance fee is $243 through 2026, subject
+    to stated exclusions.
+  - >-
+    A certificate holder or applicant uses the portal's fee-waiver option
+    instead of paying there.
+  - Sealing and access limitations permit an in-person or email route.
+  - Email delivery of an originally paper-executed document triggers retention and production duties.
+  - The payment method follows the permitted submission channel.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.toronto-ocpp-and-case-center-routing
+  - relation: affects
+    target_kind: issue
+    target_id: issue.ontario-courts-public-portal
+  - relation: affects
+    target_kind: issue
+    target_id: issue.document-issuance-filing-channels-and-place
+  - relation: affects
+    target_kind: issue
+    target_id: issue.court-document-format-and-electronic-signatures
+  - relation: affects
+    target_kind: issue
+    target_id: issue.provincial-case-center-confidential-material-routing
+  - relation: affects
+    target_kind: issue
+    target_id: issue.provincial-electronic-document-naming
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-civil-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-civil-1-to-7-electronic-filing
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-civil-9-to-10-document-naming
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-civil-11-to-16-fees
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.ontario-civil-online-filing-toronto-route-and-status
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.ontario-court-fee-waiver-online-route
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.oreg-293-92-1-1-1-i
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.oreg-293-92-1-2-1-opening
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.oreg-293-92-3-1-1-to-2-i
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.oreg-293-92-6-1
+completeness_items:
+  - Portal filing, issuance, payment, and Rules compliance.
+  - Registrar-confirmed filing or issuance date.
+  - Staff review, rejection reasons, correction, and resubmission.
+  - Ordinary statement-of-claim issuance fee, exclusions, and 2027 review boundary.
+  - Length restrictions and relevant prior orders and endorsements.
+  - Sealed-material, sealing-motion, accessibility, and technology exceptions.
+  - Original retention and production after email delivery.
+  - Portal, in-person, telephone, cheque, and fee-waiver payment routes.
+limits:
+  - >-
+    This room does not assess compliance, acceptance, sealing, accessibility,
+    technology, retention expiry, fee liability, payment, or fee-waiver eligibility.
+  - >-
+    It does not prepare, name, submit, file, issue, accept, retain, inspect,
+    copy, pay, waive, or process a document or fee.
+coverage: reviewed
+as_of_date: 2026-08-13
+verified_on: 2026-08-19
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-toronto-region/#D1_Filing_Directions_for_matters_before_Judges_and_Associate_Judges

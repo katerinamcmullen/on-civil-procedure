@@ -1,0 +1,47 @@
+issue_id: issue.central-south-pretrial-brief
+name: Central South pre-trial brief
+scope: >-
+  The regional length, attachment, excerpt, source-document availability, and
+  executive-summary requirements for a civil pre-trial conference brief.
+stages:
+  - preparing a Central South pre-trial brief
+postures:
+  - a pre-trial brief is being assembled from reports, contracts, and other documents
+factual_forks:
+  - Relevant excerpts go in the brief while full documents remain available.
+  - The opening one or two pages give the judge a case snapshot.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: affects
+    target_kind: issue
+    target_id: issue.central-south-pretrial-report-and-readiness
+  - relation: affects
+    target_kind: issue
+    target_id: issue.pretrial-readiness-certificate-and-brief
+  - relation: affects
+    target_kind: issue
+    target_id: issue.central-south-motion-document-navigation
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-south-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-south-pd-158
+completeness_items:
+  - Page and spacing limit.
+  - Every excluded attachment category and relevant-excerpt alternative.
+  - Source-document availability and opening executive summary.
+limits:
+  - >-
+    This room does not select excerpts, assess relevance or length, or determine
+    whether a document must be available.
+  - >-
+    It does not prepare, edit, file, upload, review, or decide a brief.
+coverage: reviewed
+as_of_date: 2025-12-02
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-for-the-central-south-region/#Briefs

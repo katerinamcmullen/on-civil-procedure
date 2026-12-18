@@ -1,0 +1,487 @@
+rule_group_id: rule-group.coa-criminal-appeal-rules-2
+authority_id: authority.coa-criminal-appeal-rules
+number: '2'
+title: DEFINITIONS
+order: 2
+status: in_force
+official_locator: https://www.ontariocourts.ca/coa/criminal-appeal-rules/#2_DEFINITIONS
+provisions:
+- number: '2'
+  title: DEFINITIONS
+  order: 2
+  status: in_force
+  text: |-
+    (1) In these rules:
+    “acquittal” includes:
+    (a) An order of the Superior Court of Justice that quashes an indictment or in any manner refuses or fails to exercise jurisdiction on an indictment; and
+    (b) An order of a trial court that stays proceedings on an indictment or quashes an indictment, where the Code provides a right of appeal from the order;
+    “appeal” includes, where necessary, a review and a notice of application for leave to appeal;
+    “appeal management judge” means a single judge exercising appeal management functions;
+    “appellant” includes an applicant for leave to appeal and, unless otherwise indicated, includes the lawyer for the appellant;
+    “application for a variation of a release order pending appeal” includes an application to extend the surrender date in a release order pending appeal;
+    “Attorney General” means the Attorney General of Canada or the Attorney General of Ontario, as applicable;
+    “Chief Justice of the Court of Appeal” means the Chief Justice of Ontario and also includes the Associate Chief Justice of Ontario;
+    “Code” means the Criminal Code, R.S.C. 1985, c. C-46;
+    “contact information” means all of the following applicable information: (i) address; (ii) telephone number; (iii) email address; and (iv), where the person is a lawyer, Law Society of Ontario number.
+    “convicted person” means a person who has been convicted of an offence under the Code or the Controlled Drugs and Substances Act, and, where necessary, also includes a person who has been found guilty and granted a discharge under s. 730 of the Code;
+    “court” means the Court of Appeal for Ontario or a panel of three or more judges thereof;
+    “criminal panel” means any panel of three or more judges assigned to hear criminal appeals in the week in which a matter is referred to a criminal panel under these rules;
+    “electronic signature” means electronic information that a person creates or adopts in order to sign a document and that is in, attached to or associated with a document;
+    “holiday” means:
+    (a) Any Saturday or Sunday;
+    (b) New Year’s Day;
+    (c) Family Day;
+    (d) Good Friday;
+    (e) Easter Monday;
+    (f) Victoria Day;
+    (g) Canada Day;
+    (h) Civic Holiday;
+    (i) Labour Day;
+    (j) Thanksgiving Day;
+    (k) Remembrance Day;
+    (l) Christmas Day;
+    (m) Boxing Day, and
+    (n) Any special holiday proclaimed by the Governor General or the Lieutenant Governor; and
+    (o) Where New Year’s Day, Canada Day or Remembrance Day falls on a Saturday or Sunday, the following Monday is a holiday; and where Christmas Day falls on a Saturday or Sunday, the following Monday and Tuesday are holidays; and where Christmas Day falls on a Friday, the following Monday is a holiday;
+    “inmate appeal” means an appeal, other than an appeal from an order made under Part XX.1 of the Code, by a person who, at the time the notice of appeal is filed, is in custody and is not represented by a lawyer, as well as appeals converted into or deemed to be an inmate appeal pursuant to these rules, a practice direction or an order or a direction from the court or a judge;
+    “in-person appeal” means an appeal, other than an appeal from an order made under Part XX.1 of the Code, by a person who, at the time the notice of appeal is filed, is out of custody and is not represented by a lawyer, as well as appeals converted into or deemed to be an in-person appeal pursuant to these rules, a practice direction or an order or a direction from the court or a judge;
+    “institution” means a penal or reform institution;
+    “judge” means the Chief Justice of Ontario, the Associate Chief Justice of Ontario or a single judge of the Court of Appeal for Ontario;
+    “motion” includes an application;
+    “moving party” includes an applicant;
+    “notice of appeal” includes, where necessary, a notice of application for leave to appeal and a notice of motion or application;
+    “practice direction” means a direction, notice, guide or similar publication for the purpose of governing, subject to these rules, the practice for proceedings at the Court of Appeal;
+    “Registrar” means the Registrar of the Court of Appeal and includes a deputy Registrar and any employee of the Office of the Registrar assigned to perform specific functions of the Registrar;
+    “respondent” includes a responding party on a motion or an application and, unless otherwise indicated, includes the lawyer for the respondent or responding party; and
+    “solicitor appeal” means an appeal, other than an appeal from an order made under Part XX.1 of the Code, by either the Attorney General or a person who, at the time the notice of appeal is filed, is in or out of custody and is represented by a lawyer who is entitled to practise law in the province of Ontario.
+    (2) Except as otherwise provided in these rules, the definitions in the Code and in the Youth Criminal Justice Act apply to these rules.
+  text_sha256: 8244068721e4642202c6b692c47cc369389e7164f9a4b551edcfa97e7da4aa85
+  official_locator: https://www.ontariocourts.ca/coa/criminal-appeal-rules/#2_DEFINITIONS
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 2 (1)
+    text: '(1) In these rules:'
+    text_sha256: ba198097175009a631c6ab25d508e9357cc4d90526c355c6a3260a82d307d855
+    source_lines:
+    - 1
+  - key: subrule-1.definition-acquittal
+    kind: definition
+    label: acquittal
+    parent_key: subrule-1
+    pinpoint: rule 2 (1), definition “acquittal”
+    text: '“acquittal” includes:'
+    text_sha256: 72d58bafe52c17916e0e412dfadd0ccad0df56381810abe06525910445d02a8a
+    source_lines:
+    - 2
+  - key: subrule-1.definition-acquittal.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1.definition-acquittal
+    pinpoint: rule 2 (1), definition “acquittal” (a)
+    text: (a) An order of the Superior Court of Justice that quashes an indictment or in any manner refuses
+      or fails to exercise jurisdiction on an indictment; and
+    text_sha256: e93641b031ed76c90a4f719e32fa767a156047323f4b20485d4c3fafa2c3b012
+    source_lines:
+    - 3
+  - key: subrule-1.definition-acquittal.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1.definition-acquittal
+    pinpoint: rule 2 (1), definition “acquittal” (b)
+    text: (b) An order of a trial court that stays proceedings on an indictment or quashes an indictment,
+      where the Code provides a right of appeal from the order;
+    text_sha256: 3ed0a7af3067f23cf3ead101076b5b06ac27f9027805c8cf49c7ddfd6dc45c36
+    source_lines:
+    - 4
+  - key: subrule-1.definition-appeal
+    kind: definition
+    label: appeal
+    parent_key: subrule-1
+    pinpoint: rule 2 (1), definition “appeal”
+    text: “appeal” includes, where necessary, a review and a notice of application for leave to appeal;
+    text_sha256: 5c7f3ebadaf27b168f49141db92abefee1aff673f8a3348e7f8faa2ee1af5efc
+    source_lines:
+    - 5
+  - key: subrule-1.definition-appeal-management-judge
+    kind: definition
+    label: appeal management judge
+    parent_key: subrule-1
+    pinpoint: rule 2 (1), definition “appeal management judge”
+    text: “appeal management judge” means a single judge exercising appeal management functions;
+    text_sha256: a3d33aafd2f49cfe2e86dbc243ab1e7259217b4f5c50fd5d2936366b46004367
+    source_lines:
+    - 6
+  - key: subrule-1.definition-appellant
+    kind: definition
+    label: appellant
+    parent_key: subrule-1
+    pinpoint: rule 2 (1), definition “appellant”
+    text: “appellant” includes an applicant for leave to appeal and, unless otherwise indicated, includes
+      the lawyer for the appellant;
+    text_sha256: cdeb03fb0fa928c7084761900ec27d5d661bdd6d70571f9be0d588481296a506
+    source_lines:
+    - 7
+  - key: subrule-1.definition-application-for-a-variation-of-a-rele-f3e8d9802a
+    kind: definition
+    label: application for a variation of a release order pending appeal
+    parent_key: subrule-1
+    pinpoint: rule 2 (1), definition “application for a variation of a release order pending appeal”
+    text: “application for a variation of a release order pending appeal” includes an application to extend
+      the surrender date in a release order pending appeal;
+    text_sha256: 0f041205443e98eb52bc51388b7800f51e50d285d3e9e23455757c055f24d62e
+    source_lines:
+    - 8
+  - key: subrule-1.definition-attorney-general
+    kind: definition
+    label: Attorney General
+    parent_key: subrule-1
+    pinpoint: rule 2 (1), definition “Attorney General”
+    text: “Attorney General” means the Attorney General of Canada or the Attorney General of Ontario,
+      as applicable;
+    text_sha256: e2477df96e805aa62a5ea11b21827e741f14ec0292a7444173957e2e996fed16
+    source_lines:
+    - 9
+  - key: subrule-1.definition-chief-justice-of-the-court-of-appeal
+    kind: definition
+    label: Chief Justice of the Court of Appeal
+    parent_key: subrule-1
+    pinpoint: rule 2 (1), definition “Chief Justice of the Court of Appeal”
+    text: “Chief Justice of the Court of Appeal” means the Chief Justice of Ontario and also includes
+      the Associate Chief Justice of Ontario;
+    text_sha256: 287b6d3b7216a19bd6b8135bf0c6007e12291b01014dbea28327f6a1144d5116
+    source_lines:
+    - 10
+  - key: subrule-1.definition-code
+    kind: definition
+    label: Code
+    parent_key: subrule-1
+    pinpoint: rule 2 (1), definition “Code”
+    text: “Code” means the Criminal Code, R.S.C. 1985, c. C-46;
+    text_sha256: 7a4bb6ff3fdbed344f2d74b3aecaa70a53bdc5d9d4b7cf19bb88fcc2d581f8c4
+    source_lines:
+    - 11
+  - key: subrule-1.definition-contact-information
+    kind: definition
+    label: contact information
+    parent_key: subrule-1
+    pinpoint: rule 2 (1), definition “contact information”
+    text: '“contact information” means all of the following applicable information: (i) address; (ii)
+      telephone number; (iii) email address; and (iv), where the person is a lawyer, Law Society of Ontario
+      number.'
+    text_sha256: e02763a9bc0b0e70f894086a32fcb808e1bcd3c52d4341c345f6d4307916bc11
+    source_lines:
+    - 12
+  - key: subrule-1.definition-convicted-person
+    kind: definition
+    label: convicted person
+    parent_key: subrule-1
+    pinpoint: rule 2 (1), definition “convicted person”
+    text: “convicted person” means a person who has been convicted of an offence under the Code or the
+      Controlled Drugs and Substances Act, and, where necessary, also includes a person who has been found
+      guilty and granted a discharge under s. 730 of the Code;
+    text_sha256: 48452ff06086b64ff2959735ca44836671e303cd1cce9477bd67f0e7f7fd63f7
+    source_lines:
+    - 13
+  - key: subrule-1.definition-court
+    kind: definition
+    label: court
+    parent_key: subrule-1
+    pinpoint: rule 2 (1), definition “court”
+    text: “court” means the Court of Appeal for Ontario or a panel of three or more judges thereof;
+    text_sha256: 9f959f1fbca3f77d78a748188bb51fd550778480955dfcb2b396218e5d835e42
+    source_lines:
+    - 14
+  - key: subrule-1.definition-criminal-panel
+    kind: definition
+    label: criminal panel
+    parent_key: subrule-1
+    pinpoint: rule 2 (1), definition “criminal panel”
+    text: “criminal panel” means any panel of three or more judges assigned to hear criminal appeals in
+      the week in which a matter is referred to a criminal panel under these rules;
+    text_sha256: f7311e551793de4aabb23a9e617447689e61cf59e91a69f884b51ea77918193f
+    source_lines:
+    - 15
+  - key: subrule-1.definition-electronic-signature
+    kind: definition
+    label: electronic signature
+    parent_key: subrule-1
+    pinpoint: rule 2 (1), definition “electronic signature”
+    text: “electronic signature” means electronic information that a person creates or adopts in order
+      to sign a document and that is in, attached to or associated with a document;
+    text_sha256: 4ed9ea5a4692c5a66dce65029b05e45ecfaec1c06ddfed00225ef9908e406901
+    source_lines:
+    - 16
+  - key: subrule-1.definition-holiday
+    kind: definition
+    label: holiday
+    parent_key: subrule-1
+    pinpoint: rule 2 (1), definition “holiday”
+    text: '“holiday” means:'
+    text_sha256: 4c7b253bfcbadcd105b01ae5dcd36339f513c6efe72668fda95477e76e9e5a03
+    source_lines:
+    - 17
+  - key: subrule-1.definition-holiday.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1.definition-holiday
+    pinpoint: rule 2 (1), definition “holiday” (a)
+    text: (a) Any Saturday or Sunday;
+    text_sha256: 00da3c187f770a607f1abe9ade55f39b9e20a31bdd83e4db47665539f5496d7d
+    source_lines:
+    - 18
+  - key: subrule-1.definition-holiday.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1.definition-holiday
+    pinpoint: rule 2 (1), definition “holiday” (b)
+    text: (b) New Year’s Day;
+    text_sha256: 59acc4b90405d21efbfca3bae439032ce01cbd0709e93c62d37a6f1ffe6679f3
+    source_lines:
+    - 19
+  - key: subrule-1.definition-holiday.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-1.definition-holiday
+    pinpoint: rule 2 (1), definition “holiday” (c)
+    text: (c) Family Day;
+    text_sha256: a74643cefea4b77e8179c04a843277b2efbc4ae95e1e1236bb78b8f437b8e362
+    source_lines:
+    - 20
+  - key: subrule-1.definition-holiday.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-1.definition-holiday
+    pinpoint: rule 2 (1), definition “holiday” (d)
+    text: (d) Good Friday;
+    text_sha256: bbafd14a23ca51075baa69d4b3f17ad85cf8f295630a080311c5c45d1167c69b
+    source_lines:
+    - 21
+  - key: subrule-1.definition-holiday.clause-e
+    kind: clause
+    label: (e)
+    parent_key: subrule-1.definition-holiday
+    pinpoint: rule 2 (1), definition “holiday” (e)
+    text: (e) Easter Monday;
+    text_sha256: 2321582f153965e44faa0458996d5bbec80314be11a2f4937c81b2c7a24121f5
+    source_lines:
+    - 22
+  - key: subrule-1.definition-holiday.clause-f
+    kind: clause
+    label: (f)
+    parent_key: subrule-1.definition-holiday
+    pinpoint: rule 2 (1), definition “holiday” (f)
+    text: (f) Victoria Day;
+    text_sha256: f7b5f7aed8cbb1360fc551e542566d5fe777e178b4ddf09f72dfd1c172bb39e9
+    source_lines:
+    - 23
+  - key: subrule-1.definition-holiday.clause-g
+    kind: clause
+    label: (g)
+    parent_key: subrule-1.definition-holiday
+    pinpoint: rule 2 (1), definition “holiday” (g)
+    text: (g) Canada Day;
+    text_sha256: 807bd8a0ceea61756107630094ca9b5879f58fe77e37699babcdd6c959ad37a8
+    source_lines:
+    - 24
+  - key: subrule-1.definition-holiday.clause-h
+    kind: clause
+    label: (h)
+    parent_key: subrule-1.definition-holiday
+    pinpoint: rule 2 (1), definition “holiday” (h)
+    text: (h) Civic Holiday;
+    text_sha256: 97d71fff68f3b8d0b0711ebb7d504421ee878edd6ebb44a7950e433de77fa86f
+    source_lines:
+    - 25
+  - key: subrule-1.definition-holiday.clause-i
+    kind: clause
+    label: (i)
+    parent_key: subrule-1.definition-holiday
+    pinpoint: rule 2 (1), definition “holiday” (i)
+    text: (i) Labour Day;
+    text_sha256: 2f89190062b1919050b51562c044af0133658b03f00ecf5fbad1698d66e30d97
+    source_lines:
+    - 26
+  - key: subrule-1.definition-holiday.clause-j
+    kind: clause
+    label: (j)
+    parent_key: subrule-1.definition-holiday
+    pinpoint: rule 2 (1), definition “holiday” (j)
+    text: (j) Thanksgiving Day;
+    text_sha256: 8ea91b7d89d4c916f33f67dd8cea4f8d7af45e69461fbdc3d51bb09f3e276a98
+    source_lines:
+    - 27
+  - key: subrule-1.definition-holiday.clause-k
+    kind: clause
+    label: (k)
+    parent_key: subrule-1.definition-holiday
+    pinpoint: rule 2 (1), definition “holiday” (k)
+    text: (k) Remembrance Day;
+    text_sha256: 1ca3e047a31be65f222d2539ad0c0831117d31d2ec07a8e1e3e1234b8132998f
+    source_lines:
+    - 28
+  - key: subrule-1.definition-holiday.clause-l
+    kind: clause
+    label: (l)
+    parent_key: subrule-1.definition-holiday
+    pinpoint: rule 2 (1), definition “holiday” (l)
+    text: (l) Christmas Day;
+    text_sha256: 8453bf98c2e6b7fe3357945bba87312df9fe04b6a2174af19f70457f8c20af21
+    source_lines:
+    - 29
+  - key: subrule-1.definition-holiday.clause-m
+    kind: clause
+    label: (m)
+    parent_key: subrule-1.definition-holiday
+    pinpoint: rule 2 (1), definition “holiday” (m)
+    text: (m) Boxing Day, and
+    text_sha256: 236a9a39d9f36043ea97d1ba2d436fe83d237b7f4f02a7a6c213fc53d48232f0
+    source_lines:
+    - 30
+  - key: subrule-1.definition-holiday.clause-n
+    kind: clause
+    label: (n)
+    parent_key: subrule-1.definition-holiday
+    pinpoint: rule 2 (1), definition “holiday” (n)
+    text: (n) Any special holiday proclaimed by the Governor General or the Lieutenant Governor; and
+    text_sha256: 1c5974be00fa5727edd3430b6217464c098134074b2c108a91689d6d676c8b4e
+    source_lines:
+    - 31
+  - key: subrule-1.definition-holiday.clause-o
+    kind: clause
+    label: (o)
+    parent_key: subrule-1.definition-holiday
+    pinpoint: rule 2 (1), definition “holiday” (o)
+    text: (o) Where New Year’s Day, Canada Day or Remembrance Day falls on a Saturday or Sunday, the following
+      Monday is a holiday; and where Christmas Day falls on a Saturday or Sunday, the following Monday
+      and Tuesday are holidays; and where Christmas Day falls on a Friday, the following Monday is a holiday;
+    text_sha256: e91bcf00e7a0c8c6e3fba16f141776fbdbdbbcb69e62e72c07da2824e5ca19d8
+    source_lines:
+    - 32
+  - key: subrule-1.definition-inmate-appeal
+    kind: definition
+    label: inmate appeal
+    parent_key: subrule-1
+    pinpoint: rule 2 (1), definition “inmate appeal”
+    text: “inmate appeal” means an appeal, other than an appeal from an order made under Part XX.1 of
+      the Code, by a person who, at the time the notice of appeal is filed, is in custody and is not represented
+      by a lawyer, as well as appeals converted into or deemed to be an inmate appeal pursuant to these
+      rules, a practice direction or an order or a direction from the court or a judge;
+    text_sha256: 602e0cf5ff66e9159399086d31302ad07bca5a8d1f558b0c15a4a9b920029c01
+    source_lines:
+    - 33
+  - key: subrule-1.definition-in-to-person-appeal
+    kind: definition
+    label: in-person appeal
+    parent_key: subrule-1
+    pinpoint: rule 2 (1), definition “in-person appeal”
+    text: “in-person appeal” means an appeal, other than an appeal from an order made under Part XX.1
+      of the Code, by a person who, at the time the notice of appeal is filed, is out of custody and is
+      not represented by a lawyer, as well as appeals converted into or deemed to be an in-person appeal
+      pursuant to these rules, a practice direction or an order or a direction from the court or a judge;
+    text_sha256: 7785b95c0d1a92d0692c8b0781e75287a0f68a943a741c25b088059d85474ef2
+    source_lines:
+    - 34
+  - key: subrule-1.definition-institution
+    kind: definition
+    label: institution
+    parent_key: subrule-1
+    pinpoint: rule 2 (1), definition “institution”
+    text: “institution” means a penal or reform institution;
+    text_sha256: c3f35a1900affb36c9a08df9ed69632453b59c7da4f26fc31040df78013da9bc
+    source_lines:
+    - 35
+  - key: subrule-1.definition-judge
+    kind: definition
+    label: judge
+    parent_key: subrule-1
+    pinpoint: rule 2 (1), definition “judge”
+    text: “judge” means the Chief Justice of Ontario, the Associate Chief Justice of Ontario or a single
+      judge of the Court of Appeal for Ontario;
+    text_sha256: 72c78854f87cba8d82b25cb252e27d5d709945f1a905047a86212e63960138b6
+    source_lines:
+    - 36
+  - key: subrule-1.definition-motion
+    kind: definition
+    label: motion
+    parent_key: subrule-1
+    pinpoint: rule 2 (1), definition “motion”
+    text: “motion” includes an application;
+    text_sha256: 27f377a82b4b28658fdd4295ccb49da492d7d4b3954da52d059747a8e1c439a8
+    source_lines:
+    - 37
+  - key: subrule-1.definition-moving-party
+    kind: definition
+    label: moving party
+    parent_key: subrule-1
+    pinpoint: rule 2 (1), definition “moving party”
+    text: “moving party” includes an applicant;
+    text_sha256: 91f2165d695d49345c4e5b4787cced86131fdd31b6a1738a147f91e9b2a41587
+    source_lines:
+    - 38
+  - key: subrule-1.definition-notice-of-appeal
+    kind: definition
+    label: notice of appeal
+    parent_key: subrule-1
+    pinpoint: rule 2 (1), definition “notice of appeal”
+    text: “notice of appeal” includes, where necessary, a notice of application for leave to appeal and
+      a notice of motion or application;
+    text_sha256: b713108378645f2b269f132a3ca99b72a70f2c854089dd9d917f4607f84f28e9
+    source_lines:
+    - 39
+  - key: subrule-1.definition-practice-direction
+    kind: definition
+    label: practice direction
+    parent_key: subrule-1
+    pinpoint: rule 2 (1), definition “practice direction”
+    text: “practice direction” means a direction, notice, guide or similar publication for the purpose
+      of governing, subject to these rules, the practice for proceedings at the Court of Appeal;
+    text_sha256: c3b1e8ed57c08ee2f80c5129418ace99f5bd0c064a887ed6bd1537616424013b
+    source_lines:
+    - 40
+  - key: subrule-1.definition-registrar
+    kind: definition
+    label: Registrar
+    parent_key: subrule-1
+    pinpoint: rule 2 (1), definition “Registrar”
+    text: “Registrar” means the Registrar of the Court of Appeal and includes a deputy Registrar and any
+      employee of the Office of the Registrar assigned to perform specific functions of the Registrar;
+    text_sha256: f4a909b0ea305107c8bea4bf2a7465d1a1a5872f9187cbd7f44f59954c4ee9be
+    source_lines:
+    - 41
+  - key: subrule-1.definition-respondent
+    kind: definition
+    label: respondent
+    parent_key: subrule-1
+    pinpoint: rule 2 (1), definition “respondent”
+    text: “respondent” includes a responding party on a motion or an application and, unless otherwise
+      indicated, includes the lawyer for the respondent or responding party; and
+    text_sha256: 8370254d192cb49f25f1dd407d6c2b11affe4c43fd35df5c11f4893fada27b47
+    source_lines:
+    - 42
+  - key: subrule-1.definition-solicitor-appeal
+    kind: definition
+    label: solicitor appeal
+    parent_key: subrule-1
+    pinpoint: rule 2 (1), definition “solicitor appeal”
+    text: “solicitor appeal” means an appeal, other than an appeal from an order made under Part XX.1
+      of the Code, by either the Attorney General or a person who, at the time the notice of appeal is
+      filed, is in or out of custody and is represented by a lawyer who is entitled to practise law in
+      the province of Ontario.
+    text_sha256: 18fafcc9e6b204007ab4886cb9fe112be82a667a33a87df1d7ca9a82214fa551
+    source_lines:
+    - 43
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 2 (2)
+    text: (2) Except as otherwise provided in these rules, the definitions in the Code and in the Youth
+      Criminal Justice Act apply to these rules.
+    text_sha256: 915146eb495ec61a7e9cfac00997b3fe2f05a5c1ab3841243c440c5cba40d1e5
+    source_lines:
+    - 44
+as_of_date: &id001 2026-09-01
+verified_on: *id001
+verification_status: verified
+official_source: https://www.ontariocourts.ca/coa/criminal-appeal-rules/#2_DEFINITIONS

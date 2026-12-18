@@ -1,0 +1,61 @@
+issue_id: issue.southwest-short-motion-adjournment-and-confirmation
+name: Southwest short-motion adjournment and confirmation
+scope: >-
+  The 60-minute regular-list boundary, consent-adjournment sequence,
+  motion-and-application confirmation, material identification, and London
+  repeat-failure consequence.
+stages:
+  - scheduling, adjourning, and confirming a Southwest motion or application
+postures:
+  - total argument is at or below 60 minutes
+  - zero, one, two, or more consent adjournments have occurred
+  - a motion or application is timely, late, or unconfirmed
+  - the motion is in London and confirmation failure recurs
+factual_forks:
+  - Unless the Southwest direction specifies otherwise or the court directs otherwise, at-or-below-60-minute motions and applications use the county motions day.
+  - Two consent adjournments are permitted.
+  - A later permitted adjournment is presumptively sine die and is returnable on four days' notice unless otherwise ordered.
+  - Confirmation is due at 2 p.m. five business days ahead.
+  - The Court expects communication and cooperation in completing confirmation.
+  - The prescribed form should identify all filed material and prior related court directions accurately and fully.
+  - An unconfirmed motion or application is not heard or added to the list.
+  - For a motion in London, first failure gives a one-week adjournment and repeat failure produces abandonment.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: alternative_to
+    target_kind: issue
+    target_id: issue.southwest-special-appointment-readiness
+  - relation: affects
+    target_kind: issue
+    target_id: issue.noticed-motion-confirmation-and-consequences
+  - relation: affects
+    target_kind: issue
+    target_id: issue.application-confirmation-and-no-hearing-consequence
+  - relation: affects
+    target_kind: issue
+    target_id: issue.provincial-hearing-time-estimate-consequences
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-southwest-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-southwest-pd-27-to-29-civil-part-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-southwest-pd-30-to-35-short-motion-confirmation
+completeness_items:
+  - Time boundary and county-list route.
+  - First two and later consent-adjournment branches.
+  - Confirmation timing, cooperation, material content, and no-hearing result.
+  - London first and repeat confirmation-failure sequence.
+limits:
+  - This room does not calculate time or notice or determine adjournment, compliance, or abandonment.
+  - It does not schedule, confirm, add, adjourn, hear, or deem a matter abandoned.
+coverage: reviewed
+as_of_date: 2026-05-01
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-for-the-southwest-region-2/#B_Short_Applications_and_Motions

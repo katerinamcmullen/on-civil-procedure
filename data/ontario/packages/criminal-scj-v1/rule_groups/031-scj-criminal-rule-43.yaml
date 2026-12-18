@@ -1,0 +1,485 @@
+rule_group_id: rule-group.scj-criminal-rules-43
+authority_id: authority.scj-criminal-rules
+number: '43'
+title: Extraordinary Remedies
+order: 31
+status: in_force
+official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+provisions:
+- number: '43.01'
+  title: Application of the Rule
+  order: 182
+  status: in_force
+  text: 43.01 This rule applies to applications in criminal matters by way of certiorari, habeas corpus,
+    mandamus, procedendo, and prohibition, including applications to quash a subpoena, warrant, conviction,
+    inquisition, or other order or determination and applications for discharge of a person in custody.
+  text_sha256: 8de4c7fe199e14fa0cbcfc4a0220e816279d4b73a45357c30cea464485f748fb
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+- number: '43.02'
+  title: To Whom Application Made
+  order: 183
+  status: in_force
+  text: 43.02 Applications made under rule 43.01 shall be made to a judge of the Court in the place in
+    which the proceedings to which the application relates have been, are being or are to be taken.
+  text_sha256: 6b680eb545edc6e88a22a1ce3ae9bc87f2889839b4a2b0de280d49205981853d
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+- number: '43.03'
+  title: Contents of Notice
+  order: 184
+  status: in_force
+  text: |-
+    General Rule
+    43.03 (1) A notice of application under this rule shall be in Form 1 and comply with rule 6.03 and shall also specify the subpoena, warrant or other order or determination to which the application relates.
+    Applications to Quash
+    (2) Where an applicant seeks to quash a warrant, conviction, order or determination, other than a subpoena or warrant to compel the attendance of a witness, there shall be endorsed upon the notice of application a notice in the following form addressed to the Manager of Court Operations or the coroner, as the case may be:
+    By virtue of subrule 43.03(3) of the Criminal Proceedings Rules for the Superior Court of Justice (Ontario), you are, upon receiving this notice, to return forthwith to the clerk of the court at the place where the application is returnable true copies of the conviction (or as the case may be) herein referred to, together with true copies of the indictment, information, exhibits and papers or other documents touching the matter, as fully and as entirely as they remain in your custody, together with this notice and the certificate prescribed in the said rule.
+    Dated this ____ day of ____, 2___
+    C.D,
+    Counsel for the Applicant
+    To: A.B.
+    Manager of Court Operations at __________ (or the coroner, as the case may be)
+    Return to Clerk of the Court
+    (3) Upon receipt of the notice of application endorsed under subrule 43.03(2), the Manager of Court Operations or the coroner, as the case may be, shall forthwith return to the clerk of the court at the place where the application is returnable true copies of the conviction, order, or warrant, together with true copies of the indictment, information, exhibits, and any other proceedings or documents touching the matter, and the notice served with a certificate attached thereto in the following form:
+    Pursuant to the accompanying notice I herewith return to this Honourable Court the following:
+    True copies of:
+    (1) the information;
+    (2) the conviction (or as the case may be);
+    (3) the exhibits, if capable of reproduction and relevant to the matters in question; and,
+    (4) any other papers or documents touching the matter, if capable of reproduction and relevant to the matters in question.
+    And I hereby certify to this Honourable Court that I have above truly set forth all exhibits, papers, and documents in my custody or power relating to the matter set forth in the said notice of application.
+    Date: __________
+    Manager of Court Operations at __________ (or coroner, as the case may be)
+    Effect of Return
+    (4) Subject to subrules 43.03(5) and 43.03(6), the documents listed in the certificate under subrule 43.03(3), together with any transcript of the proceedings filed by the applicant, shall have the same effect in law as a return to a writ of certiorari.
+    (5) Subject to subrule 43.03(6), service of a notice of application to quash under subrule 43.03(2) upon a provincial court judge, justice or justices, coroner, or as the case may be, suspends the proceedings which are the subject of the application.
+    (6) A judge may, upon service of a notice of application, order that the proceedings which are the subject of the application to quash shall continue upon such terms as appear just.
+    Further or Amended Return
+    (7) The judge hearing an application to quash may direct a further or amended return.
+  text_sha256: da80f599b87378a71c10fd12d386dc8a31327435bae7f8c2186c83e41fe4a1c3
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 43.03 (1)
+    heading: General Rule
+    heading_source_line: 1
+    text: 43.03 (1) A notice of application under this rule shall be in Form 1 and comply with rule 6.03
+      and shall also specify the subpoena, warrant or other order or determination to which the application
+      relates.
+    text_sha256: 6390cec205009cd687fac1ddb400d5ee46f1bd2f2737547586148b1402d965e5
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 43.03 (2)
+    heading: Applications to Quash
+    heading_source_line: 3
+    text: |-
+      (2) Where an applicant seeks to quash a warrant, conviction, order or determination, other than a subpoena or warrant to compel the attendance of a witness, there shall be endorsed upon the notice of application a notice in the following form addressed to the Manager of Court Operations or the coroner, as the case may be:
+      By virtue of subrule 43.03(3) of the Criminal Proceedings Rules for the Superior Court of Justice (Ontario), you are, upon receiving this notice, to return forthwith to the clerk of the court at the place where the application is returnable true copies of the conviction (or as the case may be) herein referred to, together with true copies of the indictment, information, exhibits and papers or other documents touching the matter, as fully and as entirely as they remain in your custody, together with this notice and the certificate prescribed in the said rule.
+      Dated this ____ day of ____, 2___
+      C.D,
+      Counsel for the Applicant
+      To: A.B.
+      Manager of Court Operations at __________ (or the coroner, as the case may be)
+    text_sha256: d5fe8fe4b855f4ab6de9d220b035605271a68d06f92e26120f6ec81116f049b9
+    source_lines:
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 43.03 (3)
+    heading: Return to Clerk of the Court
+    heading_source_line: 11
+    text: |-
+      (3) Upon receipt of the notice of application endorsed under subrule 43.03(2), the Manager of Court Operations or the coroner, as the case may be, shall forthwith return to the clerk of the court at the place where the application is returnable true copies of the conviction, order, or warrant, together with true copies of the indictment, information, exhibits, and any other proceedings or documents touching the matter, and the notice served with a certificate attached thereto in the following form:
+      Pursuant to the accompanying notice I herewith return to this Honourable Court the following:
+      True copies of:
+      (1) the information;
+      (2) the conviction (or as the case may be);
+      (3) the exhibits, if capable of reproduction and relevant to the matters in question; and,
+      (4) any other papers or documents touching the matter, if capable of reproduction and relevant to the matters in question.
+      And I hereby certify to this Honourable Court that I have above truly set forth all exhibits, papers, and documents in my custody or power relating to the matter set forth in the said notice of application.
+      Date: __________
+      Manager of Court Operations at __________ (or coroner, as the case may be)
+    text_sha256: 7feb4b75da419a9b9413d9654ca97b96e965d06156d85ba668e235a0409e50dc
+    source_lines:
+    - 12
+    - 13
+    - 14
+    - 15
+    - 16
+    - 17
+    - 18
+    - 19
+    - 20
+    - 21
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 43.03 (4)
+    heading: Effect of Return
+    heading_source_line: 22
+    text: (4) Subject to subrules 43.03(5) and 43.03(6), the documents listed in the certificate under
+      subrule 43.03(3), together with any transcript of the proceedings filed by the applicant, shall
+      have the same effect in law as a return to a writ of certiorari.
+    text_sha256: 58b0bbc69f80b36477276198028e4f36607c8e4aa7d9906b2cf915a7b92cc241
+    source_lines:
+    - 23
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 43.03 (5)
+    text: (5) Subject to subrule 43.03(6), service of a notice of application to quash under subrule 43.03(2)
+      upon a provincial court judge, justice or justices, coroner, or as the case may be, suspends the
+      proceedings which are the subject of the application.
+    text_sha256: ac95780827211903e3cca56800ada0809f5e8430eaf67d725d26ffd79c61614e
+    source_lines:
+    - 24
+  - key: subrule-6
+    kind: subrule
+    label: (6)
+    pinpoint: rule 43.03 (6)
+    text: (6) A judge may, upon service of a notice of application, order that the proceedings which are
+      the subject of the application to quash shall continue upon such terms as appear just.
+    text_sha256: d7d59ba7acd7286f91991e90f3cef2274a4dc0cc7ba9b0f8d552bdac90b9b0ec
+    source_lines:
+    - 25
+  - key: subrule-7
+    kind: subrule
+    label: (7)
+    pinpoint: rule 43.03 (7)
+    heading: Further or Amended Return
+    heading_source_line: 26
+    text: (7) The judge hearing an application to quash may direct a further or amended return.
+    text_sha256: 9671bf17b8fb91fbee87393be42ef6a4890602e643385faad7b8e1c7f267adcf
+    source_lines:
+    - 27
+- number: '43.04'
+  title: Filing and Service of Notice
+  order: 185
+  status: in_force
+  text: |-
+    Time for Giving Notice of Application
+    43.04 (1) An applicant shall give notice of application in Form 1 and in accordance with rule 43.03 within 30 days after the day on which the order which is the subject of the application was made or given.
+    General Rule
+    (2) The notice of application shall be given:
+    (a) where the application includes an application for certiorari, habeas corpus, mandamus, procedendo, or prohibition, by personal service upon the provincial court judge, justice or justices, coroner or other person whose order is the subject of the application, in accordance with rule 5; and,
+    (b) where the applicant is His Majesty the King in Right of Ontario or Canada, as represented by the Attorney General, and the respondent is an accused, by personal service on the respondent or counsel of record for the respondent, in accordance with rule 5;
+    (c) where the respondent is His Majesty the King in Right of Ontario or Canada, as represented by the Attorney General, by service upon the prosecutor in accordance with rule 5; and,
+    (d) by filing, with the clerk of the court in the place where the application is to be heard, two copies of the notice of application, together with proof of service thereof,
+    and the application shall be returnable within 30 days of service.
+    Extension of Time
+    (3) A judge, either before or upon the hearing of the application may, by order, extend any time prescribed by this rule, on such terms as appear just.
+    Consent to Extension of Time
+    (4) Any time prescribed by this rule for serving or filing the notice of application or supporting materials may be extended by consent in writing endorsed on the relevant document by the party served or in such other form as a judge of the Court may direct.
+  text_sha256: 2efa307d17d3374dc009ba9b42305bf4e51c975f1ce61a81db57597aeebe9d74
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 43.04 (1)
+    heading: Time for Giving Notice of Application
+    heading_source_line: 1
+    text: 43.04 (1) An applicant shall give notice of application in Form 1 and in accordance with rule
+      43.03 within 30 days after the day on which the order which is the subject of the application was
+      made or given.
+    text_sha256: dbf274072f765c9035d8df63abb775aaba552d5e3bab37ca51347990fab7b9b5
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 43.04 (2)
+    heading: General Rule
+    heading_source_line: 3
+    text: |-
+      (2) The notice of application shall be given:
+      and the application shall be returnable within 30 days of service.
+    text_sha256: 5b07234b95ed2173a94dac789e708da4363a343c2f569c60c93840777c4f28cc
+    source_lines:
+    - 4
+    - 9
+  - key: subrule-2.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-2
+    pinpoint: rule 43.04 (2) (a)
+    text: (a) where the application includes an application for certiorari, habeas corpus, mandamus, procedendo,
+      or prohibition, by personal service upon the provincial court judge, justice or justices, coroner
+      or other person whose order is the subject of the application, in accordance with rule 5; and,
+    text_sha256: 15fc9c8e018a4ceb0630ff8cef238118fb5522d49cdf1bd656f298d5741fcae4
+    source_lines:
+    - 5
+  - key: subrule-2.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-2
+    pinpoint: rule 43.04 (2) (b)
+    text: (b) where the applicant is His Majesty the King in Right of Ontario or Canada, as represented
+      by the Attorney General, and the respondent is an accused, by personal service on the respondent
+      or counsel of record for the respondent, in accordance with rule 5;
+    text_sha256: e3766bf44094758c53b2fbd186cd269b3fb6a1258d200d5f7b06ca203c46d26b
+    source_lines:
+    - 6
+  - key: subrule-2.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-2
+    pinpoint: rule 43.04 (2) (c)
+    text: (c) where the respondent is His Majesty the King in Right of Ontario or Canada, as represented
+      by the Attorney General, by service upon the prosecutor in accordance with rule 5; and,
+    text_sha256: 3567d6b3ca408d60049bd4f72aaf7cc4943cde03f4663a8c6e6329dedf525c82
+    source_lines:
+    - 7
+  - key: subrule-2.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-2
+    pinpoint: rule 43.04 (2) (d)
+    text: (d) by filing, with the clerk of the court in the place where the application is to be heard,
+      two copies of the notice of application, together with proof of service thereof,
+    text_sha256: f8b62bec5bc73d54510e97bd21acdcc635c78edcb13a44dbc01dd37099d2bc12
+    source_lines:
+    - 8
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 43.04 (3)
+    heading: Extension of Time
+    heading_source_line: 10
+    text: (3) A judge, either before or upon the hearing of the application may, by order, extend any
+      time prescribed by this rule, on such terms as appear just.
+    text_sha256: 2431f6c4a88ec45f8c1fea3077da08db7cb75a7cb80b326cbf8099c21f559892
+    source_lines:
+    - 11
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 43.04 (4)
+    heading: Consent to Extension of Time
+    heading_source_line: 12
+    text: (4) Any time prescribed by this rule for serving or filing the notice of application or supporting
+      materials may be extended by consent in writing endorsed on the relevant document by the party served
+      or in such other form as a judge of the Court may direct.
+    text_sha256: 64137f5b7553c26ccb213f9a08d322be8f06734647eb1f95af664906e4a8e952
+    source_lines:
+    - 13
+- number: '43.05'
+  title: Materials for Use on Application
+  order: 186
+  status: in_force
+  text: |-
+    Materials to be Filed
+    43.05 (1) The notice of application in Form 1 shall be accompanied by:
+    (a) a copy of the subpoena, warrant, conviction, or other order or determination which is the subject of the application;
+    (b) a copy of the indictment (information) containing the charge to which the application relates;
+    (c) where there is no or an incomplete record of the proceedings giving rise to the issuance of the subpoena, warrant, or other order or determination which is the subject of the application, an affidavit of or on behalf of the applicant deposing to the matters described in subrule 43.05(2);
+    (d) a transcript of the proceedings giving rise to the issuance of the subpoena, warrant, or other order or determination which is the subject of the application; and,
+    (e) a copy of any other material in the court file that is necessary for the hearing and determination of the application.
+    Affidavit of or on Behalf of the Applicant
+    (2) The affidavit of or on behalf of the applicant described in subrule 43.05(1)(c) shall include:
+    (a) a description of the affiant’s status and the basis of the affiant’s knowledge of the matters deposed;
+    (b) a statement of the particulars of the charge to which the application relates, together with a date or dates scheduled for trial or preliminary inquiry in respect of such charge;
+    (c) a statement of all facts material to a just determination of the application which are not disclosed in any other materials filed in support of the application;
+    (d) where the applicant seeks habeas corpus to obtain release from custody, the consent of the applicant to dispense with the issue of the writ of habeas corpus, the return thereto, and the presence of the applicant before the judge determining the application; and,
+    (e) where the applicant seeks habeas corpus to obtain release from custody, a statement that the applicant is not required to be detained in custody in respect of any other matter.
+    Cross-Examination on Affidavits
+    (3) Where an affidavit has been filed under this rule, the party opposite may cross-examine on such affidavit in accordance with rule 6.07.
+    Use of Agreed Statement of Facts
+    (4) A judge, before or upon the hearing of the application, may act upon a statement of facts in accordance with rule 6.09.
+    Applicant’s Application Record and Factum
+    (5) The applicant shall prepare, serve, file, and upload an application record and factum in accordance with subrules 6.05(1) and 6.05(2) and rule 33.
+    Respondent’s Application Record and Factum
+    (6) The respondent shall prepare, serve, file, and upload an application record and factum in accordance with subrules 6.05(3) and 6.05(4) and rule 33.
+  text_sha256: 2900cd73911acfe1568d168b18fb7ce6110baa9e4a141d57fdb2a264dc3a879c
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 43.05 (1)
+    heading: Materials to be Filed
+    heading_source_line: 1
+    text: '43.05 (1) The notice of application in Form 1 shall be accompanied by:'
+    text_sha256: a31c93d06f8ea646844423b5ecbcfa69af6d5d71795558eac355e6ace7a6f074
+    source_lines:
+    - 2
+  - key: subrule-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1
+    pinpoint: rule 43.05 (1) (a)
+    text: (a) a copy of the subpoena, warrant, conviction, or other order or determination which is the
+      subject of the application;
+    text_sha256: f24d2a89bcc7643ece6e37a267def0393f8b8d9047b933a34daca1cd1d558723
+    source_lines:
+    - 3
+  - key: subrule-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1
+    pinpoint: rule 43.05 (1) (b)
+    text: (b) a copy of the indictment (information) containing the charge to which the application relates;
+    text_sha256: 42cdcad2e3c9f1273b9c3fd3761797cce2bf448942572487884b408f1bff12da
+    source_lines:
+    - 4
+  - key: subrule-1.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-1
+    pinpoint: rule 43.05 (1) (c)
+    text: (c) where there is no or an incomplete record of the proceedings giving rise to the issuance
+      of the subpoena, warrant, or other order or determination which is the subject of the application,
+      an affidavit of or on behalf of the applicant deposing to the matters described in subrule 43.05(2);
+    text_sha256: f9cfd9d06c6c8badb9134494c0f71a7bcc144e4e9baf943652f2235bdee7a504
+    source_lines:
+    - 5
+  - key: subrule-1.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-1
+    pinpoint: rule 43.05 (1) (d)
+    text: (d) a transcript of the proceedings giving rise to the issuance of the subpoena, warrant, or
+      other order or determination which is the subject of the application; and,
+    text_sha256: 9d0eb2948a8c1de4b480404210f1431b451a3516f7ad5294f2cd06f6c4ed5ef8
+    source_lines:
+    - 6
+  - key: subrule-1.clause-e
+    kind: clause
+    label: (e)
+    parent_key: subrule-1
+    pinpoint: rule 43.05 (1) (e)
+    text: (e) a copy of any other material in the court file that is necessary for the hearing and determination
+      of the application.
+    text_sha256: 21e83cc9a290a7f7bcae5b7e144222fdda9d3fc9d3044c1e3627973c923a647c
+    source_lines:
+    - 7
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 43.05 (2)
+    heading: Affidavit of or on Behalf of the Applicant
+    heading_source_line: 8
+    text: '(2) The affidavit of or on behalf of the applicant described in subrule 43.05(1)(c) shall include:'
+    text_sha256: a29cfc30741938adb43535ef60523ed912222f412f566666de1ef084474d4a46
+    source_lines:
+    - 9
+  - key: subrule-2.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-2
+    pinpoint: rule 43.05 (2) (a)
+    text: (a) a description of the affiant’s status and the basis of the affiant’s knowledge of the matters
+      deposed;
+    text_sha256: f28e84ca0bbe4c93742c95e34b772be3be39a3d5e929d0ad263429b6d8a33378
+    source_lines:
+    - 10
+  - key: subrule-2.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-2
+    pinpoint: rule 43.05 (2) (b)
+    text: (b) a statement of the particulars of the charge to which the application relates, together
+      with a date or dates scheduled for trial or preliminary inquiry in respect of such charge;
+    text_sha256: b03a753d75c20a32a832d797cecaa60134366c75345d1ce4c8ee96d306b56318
+    source_lines:
+    - 11
+  - key: subrule-2.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-2
+    pinpoint: rule 43.05 (2) (c)
+    text: (c) a statement of all facts material to a just determination of the application which are not
+      disclosed in any other materials filed in support of the application;
+    text_sha256: d92646896f32b72ad159be1d5850736485c5c45e5e1ab0b4e3dcee9ad6bc456a
+    source_lines:
+    - 12
+  - key: subrule-2.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-2
+    pinpoint: rule 43.05 (2) (d)
+    text: (d) where the applicant seeks habeas corpus to obtain release from custody, the consent of the
+      applicant to dispense with the issue of the writ of habeas corpus, the return thereto, and the presence
+      of the applicant before the judge determining the application; and,
+    text_sha256: d469099616bb7d3c7830d7f88ce379727e803161376c0096161ce2e2a2ff9def
+    source_lines:
+    - 13
+  - key: subrule-2.clause-e
+    kind: clause
+    label: (e)
+    parent_key: subrule-2
+    pinpoint: rule 43.05 (2) (e)
+    text: (e) where the applicant seeks habeas corpus to obtain release from custody, a statement that
+      the applicant is not required to be detained in custody in respect of any other matter.
+    text_sha256: 7c5ce5d04e22570e59597586103f70382593e8f5e51279ecda699f756fd1daa0
+    source_lines:
+    - 14
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 43.05 (3)
+    heading: Cross-Examination on Affidavits
+    heading_source_line: 15
+    text: (3) Where an affidavit has been filed under this rule, the party opposite may cross-examine
+      on such affidavit in accordance with rule 6.07.
+    text_sha256: c05c586c48cbbe86ff8f95e0ce2065c5452fdc4b2f1e58c01f20233169b9ea10
+    source_lines:
+    - 16
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 43.05 (4)
+    heading: Use of Agreed Statement of Facts
+    heading_source_line: 17
+    text: (4) A judge, before or upon the hearing of the application, may act upon a statement of facts
+      in accordance with rule 6.09.
+    text_sha256: d41c8dc09540f18886a4be8f71f9aedb716188bdcf040071a83c8012aef28c71
+    source_lines:
+    - 18
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 43.05 (5)
+    heading: Applicant’s Application Record and Factum
+    heading_source_line: 19
+    text: (5) The applicant shall prepare, serve, file, and upload an application record and factum in
+      accordance with subrules 6.05(1) and 6.05(2) and rule 33.
+    text_sha256: 2a9ff07296963e7eed8bbeff14c308af4a42532c4b1367a56d872239fb90bc98
+    source_lines:
+    - 20
+  - key: subrule-6
+    kind: subrule
+    label: (6)
+    pinpoint: rule 43.05 (6)
+    heading: Respondent’s Application Record and Factum
+    heading_source_line: 21
+    text: (6) The respondent shall prepare, serve, file, and upload an application record and factum in
+      accordance with subrules 6.05(3) and 6.05(4) and rule 33.
+    text_sha256: 2765871157e3582a135664f366a122e6fca907080cc8b73c4fbc635e25a43395
+    source_lines:
+    - 22
+- number: '43.06'
+  title: Consent in Writing
+  order: 187
+  status: in_force
+  text: 43.06 The respondent may consent in writing to the order sought upon terms included in a draft
+    order filed and a judge, satisfied that the relief sought by the applicant should be granted in the
+    circumstances, may grant the order on such terms as are contained in the draft order filed without
+    the attendance of counsel.
+  text_sha256: a540a5aba7bfdd7eb13dae8eee79e01c12cddd2f96ac22cbd13426c293c2245e
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+as_of_date: &id001 2026-09-01
+verified_on: *id001
+verification_status: verified
+official_source: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf

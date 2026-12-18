@@ -1,0 +1,46 @@
+issue_id: issue.vexatious-litigant-order-terms-and-initiation
+name: Vexatious litigant order terms and initiation
+scope: >-
+  Rule 2.2 participant terminology, the Rules' cross-referenced order meaning,
+  and the person-sought and judge-initiated routes under Rules 2.2.01 and 2.2.02.
+aliases:
+  - Rule 2.2 notified person participant definitions
+  - vexatious litigant order motion application or judge initiative
+  - two initiation routes
+stages:
+  - identifying participants and starting Rule 2.2 procedure
+postures:
+  - a person may seek an order
+  - a judge may initiate consideration
+  - another notified person may become a participant by replying
+entry_cues:
+  - potential subject notified person moving party applicant
+  - person-sought or judicially initiated process
+governing_tests:
+  - Which Rule 2.2 participant definition applies?
+  - Is the process person-sought or judge-initiated?
+  - Which commencement rule governs that route?
+factual_forks:
+  - A notified person becomes a participant only by serving and filing the prescribed reply.
+  - The order meaning is supplied by Rule 2.2.01's statutory cross-reference, not independently by this room.
+edges:
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-2.2.01
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-2.2.02
+completeness_items:
+  - All definitions in Rule 2.2.01.
+  - Both initiation routes in Rule 2.2.02.
+limits:
+  - >-
+    This room does not interpret the external statutory order, decide whether
+    anyone is vexatious, or determine which route should be used.
+  - >-
+    It does not start a motion, application, or judicial review.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK19

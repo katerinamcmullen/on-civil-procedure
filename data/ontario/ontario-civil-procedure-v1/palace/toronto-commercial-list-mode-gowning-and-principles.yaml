@@ -1,0 +1,51 @@
+issue_id: issue.toronto-commercial-list-mode-gowning-and-principles
+name: Toronto Commercial List mode, gowning, and principles
+scope: >-
+  Office, location, 90-minute hearing-mode split, gowning, potential-conflict
+  notice, and operating principles for a Toronto Commercial List matter.
+stages:
+  - preparing to attend on the Toronto Commercial List
+postures:
+  - a short, scheduling, case-conference, contested, or substantive matter is set
+  - a potential judicial conflict is known
+factual_forks:
+  - Short and 90-minute-or-less matters ordinarily proceed remotely.
+  - Longer matters ordinarily proceed in person unless the judge orders otherwise.
+  - Contested or substantive matters require gowning regardless of length or mode.
+  - A potential conflict is raised early with the Commercial List Office.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: affects
+    target_kind: issue
+    target_id: issue.provincial-civil-hearing-mode-framework
+  - relation: affects
+    target_kind: issue
+    target_id: issue.provincial-motion-and-application-hearing-modes
+  - relation: affects
+    target_kind: issue
+    target_id: issue.method-of-attendance-and-objections
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-commercial-3-to-8-office-mode-gowning-and-principles
+completeness_items:
+  - Office and usual hearing location.
+  - Short-matter and 90-minute hearing-mode treatment.
+  - Gowning discretion and contested-or-substantive requirement.
+  - Early conflict notice and the three operating principles.
+limits:
+  - >-
+    This room does not select a mode, determine duration, grant a contrary
+    direction, decide gowning or accommodation, or assess a conflict.
+  - >-
+    It does not schedule, notify, appear, gown, or adjudicate a matter.
+coverage: reviewed
+as_of_date: 2025-10-14
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-toronto-region/#G3_Judges_Court_Officials_Courtrooms_and_General_Procedures

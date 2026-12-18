@@ -1,0 +1,299 @@
+schema_version: '1'
+checked_on: 2026-09-02
+scope: >-
+  Officially published rules, forms, directions, guides, and other instruments
+  that control or explain procedure before Ontario or federal courts, tribunals,
+  regulators, and comparable adjudicative bodies; caselaw is excluded.
+official_indexes:
+- index_id: index.ontario-elaws
+  title: Ontario e-Laws legislation search
+  official_url: https://www.ontario.ca/laws/api/v2/legislation/en/doc-search
+- index_id: index.ontario-court-forms
+  title: Ontario Court Forms catalogue
+  official_url: https://ontariocourtforms.on.ca/en/
+- index_id: index.ontario-superior-court
+  title: Superior Court of Justice practice directions
+  official_url: https://www.ontariocourts.ca/scj/practice-directions/
+- index_id: index.ontario-court-of-justice
+  title: Ontario Court of Justice
+  official_url: https://www.ontariocourts.ca/ocj/
+- index_id: index.ontario-court-of-appeal
+  title: Court of Appeal for Ontario procedure
+  official_url: https://www.ontariocourts.ca/coa/how-to-proceed-court/
+- index_id: index.ontario-provincial-agencies
+  title: Ontario provincial agencies dataset
+  official_url: https://data.ontario.ca/en/dataset/list-of-provincial-agencies
+- index_id: index.tribunals-ontario
+  title: Tribunals Ontario
+  official_url: https://tribunalsontario.ca/en/
+- index_id: index.ontario-regulated-professions
+  title: Ontario regulated professions and trades
+  official_url: https://www.ontario.ca/page/work-your-profession-or-trade
+- index_id: index.ontario-regulated-health-professions
+  title: Ontario regulated health professions
+  official_url: https://www.ontario.ca/page/regulated-health-professions
+- index_id: index.canada-justice-laws
+  title: Justice Laws Website
+  official_url: https://laws-lois.justice.gc.ca/eng/
+- index_id: index.canada-court-system
+  title: Canada's court system
+  official_url: https://justice.canada.ca/eng/csj-sjc/ccs-ajc/02.html
+- index_id: index.canada-federal-court
+  title: Federal Court law and practice
+  official_url: https://www.fct-cf.ca/en/pages/law-and-practice
+- index_id: index.canada-federal-court-of-appeal
+  title: Federal Court of Appeal law and practice
+  official_url: https://www.fca-caf.ca/en/pages/law-and-practice
+- index_id: index.canada-supreme-court
+  title: Supreme Court of Canada act, rules, and forms
+  official_url: https://www.scc-csc.ca/parties/arf-lrf/
+- index_id: index.canada-tax-court
+  title: Tax Court of Canada law and practice
+  official_url: https://www.tcc-cci.ca/en/pages/law-and-practice
+- index_id: index.canada-cmac
+  title: Court Martial Appeal Court law and practice
+  official_url: https://www.cmac-cacm.ca/en/pages/law-and-practice
+- index_id: index.canada-insolvency
+  title: Office of the Superintendent of Bankruptcy forms and directives
+  official_url: https://ised-isde.canada.ca/site/office-superintendent-bankruptcy/en/forms
+- index_id: index.canada-federal-organizations
+  title: Federal organizations by category
+  official_url: https://federal-organizations.canada.ca/orgs.php?lang=en&t=3
+- index_id: index.canada-atssc
+  title: Administrative Tribunals Support Service of Canada
+  official_url: https://www.canada.ca/en/administrative-tribunals-support-service.html
+collections:
+- collection_id: source.ontario-civil-release
+  title: Current Ontario civil-procedure release
+  status: released
+  index_ids:
+  - index.ontario-elaws
+  - index.ontario-court-forms
+  - index.ontario-superior-court
+  - index.ontario-court-of-appeal
+  profile_ids:
+  - profile.ontario-civil-procedure-v1
+  note: Reviewed civil, Small Claims, Divisional Court, appeal, forms, and operational records already shipped.
+- collection_id: source.ontario-family-release
+  title: Current Ontario family-procedure release
+  status: released
+  index_ids:
+  - index.ontario-elaws
+  - index.ontario-court-forms
+  - index.ontario-superior-court
+  - index.ontario-court-of-justice
+  - index.ontario-court-of-appeal
+  - index.canada-justice-laws
+  profile_ids:
+  - profile.ontario-family-procedure-v1
+  note: Reviewed Family Law Rules, forms, court guides, and practice directions already shipped.
+- collection_id: source.ontario-shared-court-procedure
+  title: Shared Ontario court procedure
+  status: included
+  index_ids:
+  - index.ontario-elaws
+  - index.ontario-court-forms
+  - index.ontario-superior-court
+  - index.ontario-court-of-justice
+  - index.ontario-court-of-appeal
+  note: Court-wide legislation, fees, filing, access, language, accessibility, and province-wide directions.
+- collection_id: source.ontario-civil-expansion
+  title: Remaining civil and specialist-list procedure
+  status: included
+  index_ids:
+  - index.ontario-elaws
+  - index.ontario-court-forms
+  - index.ontario-superior-court
+  - index.ontario-court-of-appeal
+  note: Remaining civil, estates, commercial, Divisional Court, regional, local, and appeal material.
+- collection_id: source.ontario-family-expansion
+  title: Remaining family procedure and cross-authorities
+  status: included
+  index_ids:
+  - index.ontario-elaws
+  - index.ontario-court-forms
+  - index.ontario-superior-court
+  - index.ontario-court-of-justice
+  - index.ontario-court-of-appeal
+  note: Family statutes, support and child-protection instruments, local directions, and remaining official forms and guides.
+- collection_id: source.ontario-criminal-procedure
+  title: Ontario criminal procedure
+  status: included
+  index_ids:
+  - index.ontario-elaws
+  - index.ontario-court-forms
+  - index.ontario-superior-court
+  - index.ontario-court-of-justice
+  - index.ontario-court-of-appeal
+  profile_ids:
+  - profile.ontario-criminal-procedure-v1
+  note: Reviewed current federal criminal statutes, OCJ, SCJ, and Court of Appeal criminal rules, prescribed and published operational forms, province-wide, regional, local, and appeal directions, and linked courtroom and record-access protocols are shipped. Suspended or stale guides, archived rules, unpublished courthouse protocols, and caselaw are excluded.
+- collection_id: source.ontario-provincial-offences-procedure
+  title: Ontario provincial-offences procedure
+  status: included
+  index_ids:
+  - index.ontario-elaws
+  - index.ontario-court-forms
+  - index.ontario-court-of-justice
+  note: Provincial Offences Act procedure, regulations, forms, directions, and official guidance.
+- collection_id: source.canada-insolvency-procedure
+  title: Bankruptcy, insolvency, and CCAA procedure
+  status: included
+  index_ids:
+  - index.canada-justice-laws
+  - index.ontario-superior-court
+  - index.canada-insolvency
+  note: Federal statutory rules and forms together with Ontario Commercial List procedure.
+- collection_id: source.canada-federal-courts-procedure
+  title: Federal Court and Federal Court of Appeal procedure
+  status: included
+  index_ids:
+  - index.canada-justice-laws
+  - index.canada-court-system
+  - index.canada-federal-court
+  - index.canada-federal-court-of-appeal
+  profile_ids:
+  - profile.canada-federal-courts-procedure-v1
+  - profile.canada-federal-court-immigration-procedure-v1
+  note: Rules, forms, practice directions, registry guidance, and court notices.
+- collection_id: source.canada-supreme-court-procedure
+  title: Supreme Court of Canada procedure
+  status: included
+  index_ids:
+  - index.canada-justice-laws
+  - index.canada-court-system
+  - index.canada-supreme-court
+  note: Rules, forms, practice directions, filing guidance, and notices.
+- collection_id: source.canada-tax-court-procedure
+  title: Tax Court of Canada procedure
+  status: included
+  index_ids:
+  - index.canada-justice-laws
+  - index.canada-court-system
+  - index.canada-tax-court
+  note: General, informal, GST, EI, CPP, and related procedural rule sets, forms, and directions.
+- collection_id: source.canada-military-appeal-procedure
+  title: Court Martial Appeal Court procedure
+  status: included
+  index_ids:
+  - index.canada-justice-laws
+  - index.canada-court-system
+  - index.canada-cmac
+  note: Appeal rules, forms, directions, filing requirements, and registry guidance.
+- collection_id: source.tribunals-ontario-procedure
+  title: Tribunals Ontario procedure
+  status: included
+  index_ids:
+  - index.ontario-elaws
+  - index.ontario-provincial-agencies
+  - index.tribunals-ontario
+  note: Constituent tribunal rules, practice directions, forms, guides, and governing procedural statutes.
+- collection_id: source.ontario-other-adjudicative-agencies
+  title: Other Ontario adjudicative agencies
+  status: included
+  index_ids:
+  - index.ontario-elaws
+  - index.ontario-provincial-agencies
+  note: Procedural instruments for adjudicative agencies outside Tribunals Ontario, including statutory appeal and review routes.
+- collection_id: source.ontario-regulatory-discipline
+  title: Ontario professional and regulatory discipline
+  status: included
+  index_ids:
+  - index.ontario-elaws
+  - index.ontario-regulated-professions
+  - index.ontario-regulated-health-professions
+  note: Public rules, forms, hearing guides, review routes, and common statutory procedural codes.
+- collection_id: source.ontario-delegated-authorities
+  title: Ontario delegated administrative authorities
+  status: included
+  index_ids:
+  - index.ontario-elaws
+  - index.ontario-provincial-agencies
+  note: Public procedural rules and review or appeal routes of delegated authorities exercising adjudicative powers.
+- collection_id: source.ontario-municipal-local-adjudication
+  title: Ontario municipal and local adjudication
+  status: included
+  index_ids:
+  - index.ontario-elaws
+  - index.ontario-provincial-agencies
+  note: Public procedural instruments for municipal tribunals, committees, and locally administered adjudication.
+- collection_id: source.canada-administrative-tribunals
+  title: Federal administrative tribunals
+  status: included
+  index_ids:
+  - index.canada-justice-laws
+  - index.canada-federal-organizations
+  - index.canada-atssc
+  note: Rules, forms, practice directions, guides, and statutory review or appeal routes for federal adjudicative bodies.
+- collection_id: source.ontario-inquiries-and-oversight
+  title: Ontario inquiries, coroners, and judicial oversight procedure
+  status: included
+  index_ids:
+  - index.ontario-elaws
+  - index.ontario-provincial-agencies
+  - index.ontario-superior-court
+  - index.ontario-court-of-justice
+  - index.ontario-court-of-appeal
+  note: Public procedural instruments for inquests, inquiries, and judicial conduct or oversight processes.
+- collection_id: source.future-effective-procedure
+  title: Official future-effective procedural material
+  status: included
+  index_ids:
+  - index.ontario-elaws
+  - index.ontario-court-forms
+  - index.ontario-superior-court
+  - index.ontario-court-of-justice
+  - index.ontario-court-of-appeal
+  - index.canada-justice-laws
+  note: Published changes are kept distinct from current law until their effective date.
+- collection_id: source.historical-procedure
+  title: Historical procedural instruments
+  status: historical
+  index_ids:
+  - index.ontario-elaws
+  - index.ontario-superior-court
+  - index.ontario-court-of-justice
+  - index.ontario-court-of-appeal
+  - index.canada-justice-laws
+  note: Prior versions and revoked instruments belong in date-labelled historical releases, not current retrieval.
+- collection_id: source.superseded-procedure
+  title: Superseded courts, tribunals, and rule sets
+  status: superseded
+  index_ids:
+  - index.ontario-elaws
+  - index.ontario-provincial-agencies
+  successor_collection_ids:
+  - source.ontario-shared-court-procedure
+  - source.ontario-other-adjudicative-agencies
+  note: Superseded bodies and instruments are represented through their current successors unless a historical release is deliberate.
+- collection_id: source.contact-only-local-protocols
+  title: Contact-only courthouse and hearing-office protocols
+  status: unavailable
+  index_ids:
+  - index.ontario-superior-court
+  - index.ontario-court-of-justice
+  - index.ontario-court-of-appeal
+  note: A protocol that is not officially published cannot be ingested as reviewed source material.
+- collection_id: source.caselaw
+  title: Caselaw
+  status: excluded
+  index_ids:
+  - index.ontario-superior-court
+  - index.ontario-court-of-justice
+  - index.ontario-court-of-appeal
+  - index.canada-court-system
+  note: Deliberately outside this project's source scope.
+- collection_id: source.substantive-only-material
+  title: Substantive law without a procedural function
+  status: excluded
+  index_ids:
+  - index.ontario-elaws
+  - index.canada-justice-laws
+  note: Included only when a provision controls procedure, jurisdiction, review, appeal, filing, service, proof, remedy, or timing.
+- collection_id: source.nonofficial-material
+  title: Commentary, course materials, private systems, and internal protocols
+  status: excluded
+  index_ids:
+  - index.ontario-regulated-professions
+  - index.canada-federal-organizations
+  note: May identify official leads but is never itself releasable authority.

@@ -1,0 +1,66 @@
+issue_id: issue.money-only-claim-payment-and-dismissal
+name: Money-only claim payment and dismissal
+scope: >-
+  Defendant payment and dismissal motion routes for a money-only claim, including
+  full claimed costs or the fixed interim costs amount and later costs fixing or
+  assessment, under Rule 14.10.
+aliases:
+  - defendant pays money claim costs dismiss action
+  - before default within defence time payment
+  - excessive claimed costs pay four hundred dollars
+  - court fixes costs or Rule 58 assessment
+stages:
+  - ending a money-only action after defendant payment
+postures:
+  - the plaintiff claims money only
+  - the defendant can pay within defence time or before being noted in default
+  - the defendant accepts or disputes the amount claimed for costs
+  - a dismissal motion follows payment
+entry_cues:
+  - pay claim and claimed costs
+  - pay claim plus four hundred dollars if costs considered excessive
+  - motion to dismiss action
+  - court fixes costs or directs assessed costs
+governing_tests:
+  - Is the plaintiff's claim for money only?
+  - Did payment occur within defence-delivery time or before the defendant was noted in default?
+  - Were the full claim and claimed costs paid?
+  - Alternatively, did the defendant dispute costs and pay the claim plus $400?
+  - Is dismissal sought by motion after payment?
+  - Should the court fix costs or order payment of costs assessed under Rule 58?
+factual_forks:
+  - Paying the claim and claimed costs supports the first dismissal route.
+  - A defendant disputing claimed costs may instead pay the claim plus $400.
+  - On the second route the court may fix costs or order assessed costs.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.statement-of-claim-and-notice-of-action-route
+  - relation: affects
+    target_kind: issue
+    target_id: issue.pleadings-and-default
+  - relation: affects
+    target_kind: issue
+    target_id: issue.judgment-orders-and-costs
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-14.10
+completeness_items:
+  - >-
+    Money-only scope, both timing branches, both payment components, and motion
+    under subrule 14.10 (1).
+  - >-
+    Costs-dispute position, $400 amount, both timing branches, motion, and both
+    costs routes under subrule 14.10 (2).
+limits:
+  - >-
+    This room does not classify relief, calculate defence time, determine default,
+    verify payment, assess costs, establish entitlement, or decide dismissal.
+  - >-
+    It does not make or receive payment, calculate a deadline, bring a motion,
+    dismiss an action, fix or assess costs, or make an order.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK127

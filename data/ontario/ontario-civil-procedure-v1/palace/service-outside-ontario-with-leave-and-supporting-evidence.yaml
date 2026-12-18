@@ -1,0 +1,58 @@
+issue_id: issue.service-outside-ontario-with-leave-and-supporting-evidence
+name: Service outside Ontario with leave and supporting evidence
+scope: >-
+  Court leave when Rule 17.02 does not apply, a without-notice motion, and the
+  required evidence of likely location and grounds under Rule 17.03.
+aliases:
+  - Rule 17.02 not apply leave serve outside Ontario
+  - motion without notice outside service leave
+  - affidavit evidence place country person found
+  - grounds supporting leave service out province
+stages:
+  - seeking leave for service outside Ontario
+postures:
+  - no Rule 17.02 no-order category applies
+  - an originating process or notice of reference requires outside service
+  - the person's likely place or country must be shown
+entry_cues:
+  - court leave fallback
+  - without-notice motion
+  - affidavit or other evidence
+  - place or country where person probably may be found
+  - grounds for motion
+governing_tests:
+  - Does Rule 17.02 fail to authorize service without an order?
+  - Is leave sought for an originating process or notice of a reference?
+  - Will the motion proceed without notice?
+  - What evidence shows where the person is or probably may be found?
+  - What grounds support the motion?
+factual_forks:
+  - This leave route is the fallback when the no-order Rule does not apply.
+  - The motion may be without notice but requires both location and grounds evidence.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.service-outside-ontario-originating-process-scope
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.service-outside-ontario-process-content-and-companion-materials
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-17.03
+completeness_items:
+  - Rule 17.02 inapplicability, court power, and both document categories under subrule 17.03 (1).
+  - >-
+    Notice status and every evidence, location, probability, and grounds
+    element under subrule 17.03 (2).
+limits:
+  - >-
+    This room does not decide Rule 17.02 applicability, likely location,
+    evidence, grounds, jurisdiction, forum, notice entitlement, or leave.
+  - >-
+    It does not gather evidence, prepare an affidavit, bring a motion, locate a
+    person, grant leave, serve a document, or make an order.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK153

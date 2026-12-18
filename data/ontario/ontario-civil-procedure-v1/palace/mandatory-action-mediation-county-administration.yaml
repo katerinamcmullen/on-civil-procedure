@@ -1,0 +1,59 @@
+issue_id: issue.mandatory-action-mediation-county-administration
+name: Mandatory action-mediation county administration
+scope: >-
+  County coordinator designation and local committee establishment,
+  membership, list, monitoring, complaint, and roster-change functions under
+  Rules 24.1.06 and 24.1.07.
+aliases:
+  - Rule 24.1 mediation coordinator county administration
+  - local mediation committee membership
+  - mediator list monitoring complaints add remove
+stages:
+  - administering mandatory mediation in a listed county
+postures:
+  - a coordinator designation or committee function is in issue
+entry_cues:
+  - Attorney General coordinator designation
+  - committee in each listed county
+  - representative membership and judicial member
+  - mediator roster and complaints
+governing_tests:
+  - Was the coordinator designated for a county listed in Rule 24.1.04 (1)?
+  - Does the local committee include every required represented perspective?
+  - Was a judge or associate judge appointed through the stated route?
+  - Is the mediator list compiled and current under approved guidelines?
+  - Is the committee monitoring, handling complaints, or changing the list?
+factual_forks:
+  - County administration uses both a designated coordinator and local committee.
+  - Committee membership combines four represented groups and one judicial member.
+  - Committee functions include list maintenance, monitoring, complaints, addition, and removal.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.mandatory-action-mediation-geographic-and-transfer-scope
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.mandatory-action-mediator-eligibility-and-compliance
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-24.1.06
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-24.1.07
+completeness_items:
+  - Designator, delegate, person, county, administrator role, and Rule 24.1 scope.
+  - >-
+    Committee existence, appointing authorities, every represented group,
+    judicial member, approved guidelines, and every listed function.
+limits:
+  - >-
+    This room does not identify a current coordinator or committee member,
+    verify a list, assess mediator performance, or resolve a complaint.
+  - >-
+    It does not designate or appoint anyone, maintain a list, handle a
+    complaint, add or remove a mediator, or administer a mediation.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK214

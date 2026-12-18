@@ -1,0 +1,119 @@
+rule_group_id: rule-group.coa-criminal-appeal-rules-71
+authority_id: authority.coa-criminal-appeal-rules
+number: '71'
+title: APPLICATIONS RESPECTING DISPOSITION AND PLACEMENT DECISIONS UNDER APPEAL
+order: 71
+status: in_force
+official_locator: https://www.ontariocourts.ca/coa/criminal-appeal-rules/#71_APPLICATIONS_RESPECTING_DISPOSITION_AND_PLACEMENT_DECISIONS_UNDER_APPEAL
+provisions:
+- number: '71'
+  title: APPLICATIONS RESPECTING DISPOSITION AND PLACEMENT DECISIONS UNDER APPEAL
+  order: 71
+  status: in_force
+  text: |-
+    Application to a Judge
+    (1) An application for an order under s. 672.76 of the Code shall be made to a judge.
+    Contents of Application
+    (2) The notice of application shall specify the order sought to be made.
+    Contents of Affidavit
+    (3) The applicant shall serve and file an affidavit or affidavits on the application establishing:
+    (a) The particulars respecting the disposition or placement decision;
+    (b) The particulars respecting any disposition or order for the interim release or detention of the accused, as the case may be, that was in effect immediately before the disposition or placement decision appealed from took effect;
+    (c) The reasons that the mental condition of the accused justifies the order sought to be made;
+    (d) Any other relevant facts that the applicant alleges justify the order sought to be made; and
+    (e) The date by which the appeal can be expected to be listed.
+    (4) The application shall be on three clear days’ notice to the other parties to the appeal unless otherwise directed or ordered by a practice direction, the court or a judge.
+  text_sha256: c4a7840fed0d4b6add1d6305a906f3f024d42d383680e5c0db7b7024d4159c39
+  official_locator: https://www.ontariocourts.ca/coa/criminal-appeal-rules/#71_APPLICATIONS_RESPECTING_DISPOSITION_AND_PLACEMENT_DECISIONS_UNDER_APPEAL
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 71 (1)
+    heading: Application to a Judge
+    heading_source_line: 1
+    text: (1) An application for an order under s. 672.76 of the Code shall be made to a judge.
+    text_sha256: 77e8a9bb41181c744f908e4d418a0e4bc2abb1bb73701bc2a41e031723c7537f
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 71 (2)
+    heading: Contents of Application
+    heading_source_line: 3
+    text: (2) The notice of application shall specify the order sought to be made.
+    text_sha256: e54b9ec23a37911f39ec297af35660bd9a3278141ba110880e08cab1b3e2132b
+    source_lines:
+    - 4
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 71 (3)
+    heading: Contents of Affidavit
+    heading_source_line: 5
+    text: '(3) The applicant shall serve and file an affidavit or affidavits on the application establishing:'
+    text_sha256: 9105181acdf8555f91317ca2d5b308169a578cad1b3b78cece409aafdca38d77
+    source_lines:
+    - 6
+  - key: subrule-3.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-3
+    pinpoint: rule 71 (3) (a)
+    text: (a) The particulars respecting the disposition or placement decision;
+    text_sha256: 4955baf07ae44a591660a1d2d44424fb0968b6242b862ab3a11d329baf536bf1
+    source_lines:
+    - 7
+  - key: subrule-3.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-3
+    pinpoint: rule 71 (3) (b)
+    text: (b) The particulars respecting any disposition or order for the interim release or detention
+      of the accused, as the case may be, that was in effect immediately before the disposition or placement
+      decision appealed from took effect;
+    text_sha256: 715b815136b25025f2075964b2c4a1f456445abbad2cbaab1ed65050785155b5
+    source_lines:
+    - 8
+  - key: subrule-3.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-3
+    pinpoint: rule 71 (3) (c)
+    text: (c) The reasons that the mental condition of the accused justifies the order sought to be made;
+    text_sha256: 4584d4035d132b0c2bcca5f62af31f343a24b7f61a65f12b01f30d919ab831a1
+    source_lines:
+    - 9
+  - key: subrule-3.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-3
+    pinpoint: rule 71 (3) (d)
+    text: (d) Any other relevant facts that the applicant alleges justify the order sought to be made;
+      and
+    text_sha256: 9ce5e2641d65fcf7241c090195d46284f7dd5a4f97f38291947bd70de50af6fa
+    source_lines:
+    - 10
+  - key: subrule-3.clause-e
+    kind: clause
+    label: (e)
+    parent_key: subrule-3
+    pinpoint: rule 71 (3) (e)
+    text: (e) The date by which the appeal can be expected to be listed.
+    text_sha256: e266f286da7141958b9c26f299f9fddda5502b4d2b33fa59e19b16e5742c1800
+    source_lines:
+    - 11
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 71 (4)
+    text: (4) The application shall be on three clear days’ notice to the other parties to the appeal
+      unless otherwise directed or ordered by a practice direction, the court or a judge.
+    text_sha256: 846064a2948c9d36ec4ce65d9ef43fb618d7e0d63d349f984baae3e62db2fa35
+    source_lines:
+    - 12
+as_of_date: &id001 2026-09-01
+verified_on: *id001
+verification_status: verified
+official_source: https://www.ontariocourts.ca/coa/criminal-appeal-rules/#71_APPLICATIONS_RESPECTING_DISPOSITION_AND_PLACEMENT_DECISIONS_UNDER_APPEAL

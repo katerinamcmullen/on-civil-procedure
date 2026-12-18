@@ -1,0 +1,62 @@
+issue_id: issue.crossclaim-defence-period-and-deemed-response-exception
+name: Crossclaim defence period and deemed-response exception
+scope: >-
+  The twenty-day defence period and the cumulative conditions for deemed
+  denial and reliance on a main-action defence without a separate defence to
+  crossclaim under Rule 28.05.
+aliases:
+  - Rule 28 defence to crossclaim twenty days
+  - no defence needed for listed contribution or indemnity only
+  - rely on same main-action defence facts
+  - deemed denial without defence to crossclaim
+stages:
+  - deciding how to respond to a crossclaim
+postures:
+  - a defendant to crossclaim was served
+  - the crossclaim contains only the listed contribution or indemnity claim
+  - the defendant already delivered a main-action defence
+  - the defendant proposes to rely on the same factual version
+entry_cues:
+  - defence to crossclaim within twenty days
+  - contribution or indemnity only
+  - existing main-action defence
+  - no different facts or surprise matter
+  - deemed denial and reliance
+governing_tests:
+  - When was the statement of defence and crossclaim served?
+  - Does the crossclaim contain only the listed contribution or indemnity claim?
+  - Has the crossclaim defendant already delivered a main-action defence?
+  - >-
+    Does the response rely only on those facts, without a different version or
+    an unpleaded matter that could take the crossclaiming defendant by surprise?
+factual_forks:
+  - A defence to crossclaim is ordinarily due twenty days after service.
+  - Every cumulative exception condition must be satisfied to omit the defence.
+  - The exception produces deemed denial and reliance on the main-action facts.
+edges:
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.crossclaim-defence-content-main-claim-rights-and-binding
+  - relation: alternative_to
+    target_kind: issue
+    target_id: issue.crossclaim-default-judgment-route
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-28.05
+completeness_items:
+  - Defence to crossclaim, service, and twenty-day period.
+  - >-
+    Claim-only condition, existing main-action defence, same-facts reliance,
+    every excluded factual route, deemed denial, and deemed reliance.
+limits:
+  - >-
+    This room does not classify a claim, calculate a period, establish service,
+    compare factual versions, or decide whether a matter could cause surprise.
+  - >-
+    It does not apply external contribution law, draft or deliver a defence,
+    make a deemed admission, note default, or update a proceeding.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK261

@@ -1,0 +1,61 @@
+issue_id: issue.toronto-construction-substitute-reduce-and-discharge
+name: Toronto construction substitute, reduce, and discharge security routes
+scope: >-
+  Additional material for substituting or replacing lien security, reducing or
+  paying it out, and obtaining expiry or discharge treatment for premises and
+  non-premises liens.
+stages:
+  - changing or releasing security previously posted for a construction lien
+  - seeking expiry or discharge treatment
+postures:
+  - replacement security is proposed
+  - existing security may be reduced or paid out
+  - a lien attaches or previously attached to premises
+  - a lien uses the non-premises route
+factual_forks:
+  - Replacement reuses vacating requirements and adds the old security, order, and receipt.
+  - The draft order transfers the lien charge to the replacement security.
+  - >-
+    Reduction or payout supplies either every interested lien claimant's
+    position or evidence that the other liens were resolved or separately secured.
+  - A premises-lien route supplies a current parcel abstract with deleted instruments.
+  - >-
+    A non-premises route requires owner-request and response evidence for a
+    section 47 motion and may require it for another motion.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: affects
+    target_kind: issue
+    target_id: issue.toronto-construction-vacating-lien-security-materials
+  - relation: affects
+    target_kind: issue
+    target_id: issue.toronto-construction-vacating-order-posting-and-service
+  - relation: affects
+    target_kind: issue
+    target_id: issue.draft-order-preparation-and-content
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-construction-17-to-19-substitute-reduce-and-discharge
+completeness_items:
+  - Reused vacating requirements and replacement-specific additions.
+  - Charge-transfer draft-order treatment.
+  - Interested-claimant or resolved-lien evidence for reduction or payout.
+  - Premises parcel abstract and non-premises owner-response branches.
+limits:
+  - >-
+    This room does not interpret the Act, identify interested claimants,
+    establish lien resolution or security, or assess land or owner evidence.
+  - >-
+    It does not prepare, request, respond, substitute, reduce, pay out, expire,
+    discharge, transfer, register, or decide a lien, security, or motion.
+coverage: reviewed
+as_of_date: 2025-10-14
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-toronto-region/#J_Procedures_for_Actions_Governed_by_the_Construction_Act

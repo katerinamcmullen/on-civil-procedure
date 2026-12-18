@@ -1,0 +1,65 @@
+issue_id: issue.mandatory-action-mediation-statements-and-preparation
+name: Mandatory action-mediation statements and preparation
+scope: >-
+  Seven-day statement exchange, statement content, central documents,
+  plaintiff-supplied pleadings, and cancellation for impractical statement
+  default under Rule 24.1.10.
+aliases:
+  - Rule 24.1 mediation statement seven days
+  - factual legal issues position interests central documents
+  - plaintiff gives pleadings mediator
+  - missing statement cancel certificate coordinator
+stages:
+  - preparing for the mandatory mediation session
+postures:
+  - parties exchange mediation statements
+  - the plaintiff prepares the mediator's package
+  - a statement default makes the session impractical
+entry_cues:
+  - prescribed statement at least seven days before
+  - disputed issues position and interests
+  - centrally important documents and pleadings
+  - cancellation and non-compliance certificate
+governing_tests:
+  - >-
+    Did every party give the prescribed statement to all other parties and the
+    mediator at least seven days before the session?
+  - Does the statement identify disputed facts and law, position, and interests?
+  - Are the documents the party considers centrally important attached?
+  - Did the plaintiff include pleadings with the mediator's statement copy?
+  - >-
+    Did statement default make the session impractical, requiring cancellation
+    and immediate filing with the coordinator?
+factual_forks:
+  - Every party has the exchange, content, and document duties.
+  - The plaintiff alone adds the pleadings to the mediator's copy.
+  - Impracticality caused by statement default requires cancellation and certification.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.assigned-mandatory-action-mediator-session-notice-and-timing
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.mandatory-action-mediation-attendance-insurer-and-settlement-authority
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.mandatory-action-mediation-noncompliance-referral-and-remedies
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-24.1.10
+completeness_items:
+  - Timing, every preparer, prescribed statement, every recipient, and delivery.
+  - Every content element, central documents, and plaintiff pleading-copy duty.
+  - Default, impracticality, cancellation, immediacy, certificate, and coordinator.
+limits:
+  - >-
+    This room does not calculate a date, assess issues or interests, select
+    documents, establish delivery, determine impracticality, or find default.
+  - >-
+    It does not prepare or deliver a statement, copy pleadings, cancel a
+    session, file a certificate, update a proceeding, or make a determination.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK218

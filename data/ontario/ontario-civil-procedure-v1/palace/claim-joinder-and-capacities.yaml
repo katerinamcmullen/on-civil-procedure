@@ -1,0 +1,54 @@
+issue_id: issue.claim-joinder-and-capacities
+name: Claim joinder and party capacities
+scope: >-
+  Joining claims against an opposite party, suing or being sued in different
+  capacities, and differing interests among multiple opposite parties under
+  Rule 5.01.
+aliases:
+  - join multiple claims against opposite party
+  - plaintiff applicant different capacities same proceeding
+  - defendant respondent sued in different capacities
+  - multiple defendants need not share every claim or relief
+stages:
+  - structuring claims and party capacities
+postures:
+  - a claimant has more than one claim against an opposite party
+  - a person participates in more than one capacity
+  - multiple defendants or respondents have different interests in the claims
+entry_cues:
+  - any claims against one opposite party
+  - same person in different capacities
+  - one defendant lacks an interest in some relief or claim
+governing_tests:
+  - Are the claims held by the same plaintiff or applicant against an opposite party?
+  - In which capacities does each party sue or face the proceeding?
+  - Are there multiple defendants or respondents with different interests in the relief or claims?
+factual_forks:
+  - Claim joinder under Rule 5.01 is stated broadly for claims against an opposite party.
+  - Different capacities may coexist in the same proceeding.
+  - Each opposite party need not have an interest in every claim or item of relief.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.parties-and-joinder
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.permissive-party-joinder
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-5.01
+completeness_items:
+  - Claim joinder under subrule 5.01 (1).
+  - Different party capacities under subrule 5.01 (2).
+  - Differing interests among multiple defendants or respondents under subrule 5.01 (3).
+limits:
+  - >-
+    This room does not determine whether a claim exists, identify an opposite
+    party, establish capacity, resolve standing, or decide whether joinder is wise.
+  - >-
+    It does not plead, join, sever, commence, or adjudicate a claim.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK57

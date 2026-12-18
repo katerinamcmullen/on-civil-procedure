@@ -1,0 +1,304 @@
+rule_group_id: rule-group.family-rules-7
+authority_id: authority.family-law-rules
+number: '7'
+title: PARTIES
+order: 10
+status: in_force
+official_locator: https://www.ontario.ca/laws/regulation/990114#BK18
+provisions:
+- number: '7'
+  title: Parties
+  order: 10
+  status: in_force
+  text: |-
+    Who are parties — case
+    7. (1) A person who makes a claim in a case or against whom a claim is made in a case is a party to the case. O. Reg. 114/99, r. 7 (1).
+    Who are parties — motion
+    (2) For purposes of a motion only, a person who is affected by a motion is also a party, but this does not apply to a child affected by a motion relating to decision-making responsibility, parenting time, contact, child protection, adoption or child support. O. Reg. 114/99, r. 7 (2); O. Reg. 42/21, s. 3 (1).
+    Persons who must be named as parties
+    (3) A person starting a case shall name,
+    (a) as an applicant, every person who makes a claim;
+    (b) as a respondent,
+    (i) every person against whom a claim is made, and
+    (ii) every other person who should be a party to enable the court to decide all the issues in the case. O. Reg. 114/99, r. 7 (3).
+    Parties in cases involving children
+    (4) In any of the following cases, every parent or other person who has care and control of the child involved, except a foster parent under the Child, Youth and Family Services Act, 2017, shall be named as a party, unless the court orders otherwise:
+    1. A case about decision-making responsibility, parenting time or contact with respect to a child.
+    2. A child protection case.
+    3. A secure treatment case (Part VII of the Child, Youth and Family Services Act, 2017). O. Reg. 114/99, r. 7 (4); O. Reg. 298/18, s. 7 (1, 2); O. Reg. 535/18, s. 1; O. Reg. 42/21, s. 3 (2).
+    Motion to change order, s. 102 of the CYFSA
+    (4.1) In a motion to change an order made under section 102 of the Child, Youth and Family Services Act, 2017, the children’s aid society that was a party to the case in which the order was made is not a party to the motion to change the order, unless the court orders otherwise. O. Reg. 298/18, s. 7 (3).
+    Party added by court order
+    (5) The court may order that any person who should be a party shall be added as a party, and may give directions for service on that person. O. Reg. 114/99, r. 7 (5).
+    Restriction on adding child as a party
+    (5.1) A child who is the subject of a case about decision-making responsibility, parenting time, contact, child protection, adoption or child support but is not a party to the case may not be added as a party unless the court orders otherwise. O. Reg. 250/19, s. 3; O. Reg. 42/21, s. 3 (3).
+    Additional parties in certain child support cases
+    (5.2) In a case involving a child party in which a claim is made for support of the child, the court shall order that any persons who may be obligated to provide support for the child and who are not already parties to the case be added as parties in relation to the claim, and may give directions for service on such persons. O. Reg. 250/19, s. 3.
+    Permanent case name and court file number
+    (6) The court file number given to a case and the description of the parties as applicants and respondents in the case shall remain the same on an application or motion to change an order, a status review application, an application (general) for Child, Youth and Family Services Act, 2017 cases other than child protection and status review, an enforcement or an appeal, no matter who starts it, with the following exceptions:
+    1. In an enforcement of a payment order, the parties may be described instead as payors, recipients and garnishees.
+    2. In an appeal, the parties shall also be described as appellants and respondents.
+    3. When a case is transferred to another municipality, it may be given a new court file number.
+    4. An application under section 207 of the Child, Youth and Family Services Act, 2017 to change or terminate an openness order shall be given a new court file number.
+    5. In a motion to change an order made under section 102 of the Child, Youth and Family Services Act, 2017,
+    i. the person making the motion shall be named as the applicant and every other party to the motion shall be named as the respondents, and
+    ii. the motion shall be given a new court file number.
+    6. Revoked: O. Reg. 298/18, s. 7 (7).
+    O. Reg. 519/06, s. 1; O. Reg. 383/11, s. 1; O. Reg. 186/12, s. 1 (2); O. Reg. 298/18, s. 7 (4-7).
+  text_sha256: 6f42e4929ecb3056977239820de6cdc56c54488d75e990c71a6781916ad0ce02
+  official_locator: https://www.ontario.ca/laws/regulation/990114#BK19
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 7 (1)
+    heading: Who are parties — case
+    heading_source_line: 1
+    text: 7. (1) A person who makes a claim in a case or against whom a claim is made in a case is a party
+      to the case. O. Reg. 114/99, r. 7 (1).
+    text_sha256: fb708022f6ed8de4c63d885bfe7f0a9cd36f620e394217a6f3d399362d6e40cb
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 7 (2)
+    heading: Who are parties — motion
+    heading_source_line: 3
+    text: (2) For purposes of a motion only, a person who is affected by a motion is also a party, but
+      this does not apply to a child affected by a motion relating to decision-making responsibility,
+      parenting time, contact, child protection, adoption or child support. O. Reg. 114/99, r. 7 (2);
+      O. Reg. 42/21, s. 3 (1).
+    text_sha256: c80c1b0fff3728b9694ff7b5110c183dc7a07ea48b5af02314c33c4b83f80658
+    source_lines:
+    - 4
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 7 (3)
+    heading: Persons who must be named as parties
+    heading_source_line: 5
+    text: (3) A person starting a case shall name,
+    text_sha256: 90ee58b991b6769a48097814f48f22ca67b9126f265328f945cb9beeb226774a
+    source_lines:
+    - 6
+  - key: subrule-3.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-3
+    pinpoint: rule 7 (3) (a)
+    text: (a) as an applicant, every person who makes a claim;
+    text_sha256: 4764c95cce86db20287272c685ddb14a126b1bf405f0dc478bd00f04b31678eb
+    source_lines:
+    - 7
+  - key: subrule-3.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-3
+    pinpoint: rule 7 (3) (b)
+    text: (b) as a respondent,
+    text_sha256: 92adb38e356429c38e40263bb628bb963a35f28ecdcf25b5ce724519fba022f8
+    source_lines:
+    - 8
+  - key: subrule-3.clause-b.subclause-i
+    kind: subclause
+    label: (i)
+    parent_key: subrule-3.clause-b
+    pinpoint: rule 7 (3) (b) (i)
+    text: (i) every person against whom a claim is made, and
+    text_sha256: 99ab005c5b9d232e6055f26460cfcbe5b9cca38b128215c6239bd2bdaef20b2e
+    source_lines:
+    - 9
+  - key: subrule-3.clause-b.subclause-ii
+    kind: subclause
+    label: (ii)
+    parent_key: subrule-3.clause-b
+    pinpoint: rule 7 (3) (b) (ii)
+    text: (ii) every other person who should be a party to enable the court to decide all the issues in
+      the case. O. Reg. 114/99, r. 7 (3).
+    text_sha256: 4f91d5463792373869c3a336d41ea5e430fd4ef6101d4794c2098e9c3c1a7b5a
+    source_lines:
+    - 10
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 7 (4)
+    heading: Parties in cases involving children
+    heading_source_line: 11
+    text: '(4) In any of the following cases, every parent or other person who has care and control of
+      the child involved, except a foster parent under the Child, Youth and Family Services Act, 2017,
+      shall be named as a party, unless the court orders otherwise:'
+    text_sha256: bf02ffe8e8106e2b43b3d5bf4c22f978f6f066086c9501264147e73039610793
+    source_lines:
+    - 12
+  - key: subrule-4.paragraph-1
+    kind: paragraph
+    label: '1.'
+    parent_key: subrule-4
+    pinpoint: rule 7 (4), paragraph 1
+    text: 1. A case about decision-making responsibility, parenting time or contact with respect to a
+      child.
+    text_sha256: b6abfe161318c954713160d82694e61a00153d711011645892982314a353f770
+    source_lines:
+    - 13
+  - key: subrule-4.paragraph-2
+    kind: paragraph
+    label: '2.'
+    parent_key: subrule-4
+    pinpoint: rule 7 (4), paragraph 2
+    text: 2. A child protection case.
+    text_sha256: 50386c3c5a43e0f0b6f8103a20b8b5501cb10f5b312986abe18026d6a2d8bd9b
+    source_lines:
+    - 14
+  - key: subrule-4.paragraph-3
+    kind: paragraph
+    label: '3.'
+    parent_key: subrule-4
+    pinpoint: rule 7 (4), paragraph 3
+    text: 3. A secure treatment case (Part VII of the Child, Youth and Family Services Act, 2017). O.
+      Reg. 114/99, r. 7 (4); O. Reg. 298/18, s. 7 (1, 2); O. Reg. 535/18, s. 1; O. Reg. 42/21, s. 3 (2).
+    text_sha256: 10e408d7a3b55f03a16ff25337f952ffd1687362d3fe4ef7a37d08781fe6e44f
+    source_lines:
+    - 15
+  - key: subrule-4-1
+    kind: subrule
+    label: (4.1)
+    pinpoint: rule 7 (4.1)
+    heading: Motion to change order, s. 102 of the CYFSA
+    heading_source_line: 16
+    text: (4.1) In a motion to change an order made under section 102 of the Child, Youth and Family Services
+      Act, 2017, the children’s aid society that was a party to the case in which the order was made is
+      not a party to the motion to change the order, unless the court orders otherwise. O. Reg. 298/18,
+      s. 7 (3).
+    text_sha256: a1e80023f79a0506132628b3b76daa32a7a44b27d01ee1fb1904b6ec1c65481b
+    source_lines:
+    - 17
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 7 (5)
+    heading: Party added by court order
+    heading_source_line: 18
+    text: (5) The court may order that any person who should be a party shall be added as a party, and
+      may give directions for service on that person. O. Reg. 114/99, r. 7 (5).
+    text_sha256: dbd8ea2955165f5260e49465eeac02dd499c51b492beed3ef3a55292fc48be24
+    source_lines:
+    - 19
+  - key: subrule-5-1
+    kind: subrule
+    label: (5.1)
+    pinpoint: rule 7 (5.1)
+    heading: Restriction on adding child as a party
+    heading_source_line: 20
+    text: (5.1) A child who is the subject of a case about decision-making responsibility, parenting time,
+      contact, child protection, adoption or child support but is not a party to the case may not be added
+      as a party unless the court orders otherwise. O. Reg. 250/19, s. 3; O. Reg. 42/21, s. 3 (3).
+    text_sha256: cae390e4c931b5fa9ebdc58f80fa98df7321b5cac8831ba9b28b813c8a2d3524
+    source_lines:
+    - 21
+  - key: subrule-5-2
+    kind: subrule
+    label: (5.2)
+    pinpoint: rule 7 (5.2)
+    heading: Additional parties in certain child support cases
+    heading_source_line: 22
+    text: (5.2) In a case involving a child party in which a claim is made for support of the child, the
+      court shall order that any persons who may be obligated to provide support for the child and who
+      are not already parties to the case be added as parties in relation to the claim, and may give directions
+      for service on such persons. O. Reg. 250/19, s. 3.
+    text_sha256: 48130f4799a7b2e8a0f3f50f3fbb35e7998ccfff9ac6e051bccfc7a0d6f7c78f
+    source_lines:
+    - 23
+  - key: subrule-6
+    kind: subrule
+    label: (6)
+    pinpoint: rule 7 (6)
+    heading: Permanent case name and court file number
+    heading_source_line: 24
+    text: |-
+      (6) The court file number given to a case and the description of the parties as applicants and respondents in the case shall remain the same on an application or motion to change an order, a status review application, an application (general) for Child, Youth and Family Services Act, 2017 cases other than child protection and status review, an enforcement or an appeal, no matter who starts it, with the following exceptions:
+      O. Reg. 519/06, s. 1; O. Reg. 383/11, s. 1; O. Reg. 186/12, s. 1 (2); O. Reg. 298/18, s. 7 (4-7).
+    text_sha256: 3a4fc9314b1255d3cd155ce926ce3214e81c6d6006325bd3a76b649d3237613c
+    source_lines:
+    - 25
+    - 34
+  - key: subrule-6.paragraph-1
+    kind: paragraph
+    label: '1.'
+    parent_key: subrule-6
+    pinpoint: rule 7 (6), paragraph 1
+    text: 1. In an enforcement of a payment order, the parties may be described instead as payors, recipients
+      and garnishees.
+    text_sha256: 97b7dc8d523bf8b4830155d9090848055c8f04016facb60c9144551745fee342
+    source_lines:
+    - 26
+  - key: subrule-6.paragraph-2
+    kind: paragraph
+    label: '2.'
+    parent_key: subrule-6
+    pinpoint: rule 7 (6), paragraph 2
+    text: 2. In an appeal, the parties shall also be described as appellants and respondents.
+    text_sha256: 96aa07107062dfe3aca7e424be2271d7861ba1fcc4fe3d681b1515a3a5b9388c
+    source_lines:
+    - 27
+  - key: subrule-6.paragraph-3
+    kind: paragraph
+    label: '3.'
+    parent_key: subrule-6
+    pinpoint: rule 7 (6), paragraph 3
+    text: 3. When a case is transferred to another municipality, it may be given a new court file number.
+    text_sha256: 5cddd157a3930e72527e65aaa5ea36c1dac659a4598e29278f77e2cfd0156eee
+    source_lines:
+    - 28
+  - key: subrule-6.paragraph-4
+    kind: paragraph
+    label: '4.'
+    parent_key: subrule-6
+    pinpoint: rule 7 (6), paragraph 4
+    text: 4. An application under section 207 of the Child, Youth and Family Services Act, 2017 to change
+      or terminate an openness order shall be given a new court file number.
+    text_sha256: 70a64ae31079b566c12e5b30f163c2afa495f487d699da95dc8828480523bffe
+    source_lines:
+    - 29
+  - key: subrule-6.paragraph-5
+    kind: paragraph
+    label: '5.'
+    parent_key: subrule-6
+    pinpoint: rule 7 (6), paragraph 5
+    text: 5. In a motion to change an order made under section 102 of the Child, Youth and Family Services
+      Act, 2017,
+    text_sha256: 12e084a80a0ea0a5562b4e8377a643ae1a696c116c3f600bcf00450962cebe02
+    source_lines:
+    - 30
+  - key: subrule-6.paragraph-5.paragraph-i
+    kind: paragraph
+    label: i.
+    parent_key: subrule-6.paragraph-5
+    pinpoint: rule 7 (6), paragraph 5/i
+    text: i. the person making the motion shall be named as the applicant and every other party to the
+      motion shall be named as the respondents, and
+    text_sha256: 663349f71394323814db868064fc577be484a1bf5c29816fcd9467dc84e2b4b0
+    source_lines:
+    - 31
+  - key: subrule-6.paragraph-5.paragraph-ii
+    kind: paragraph
+    label: ii.
+    parent_key: subrule-6.paragraph-5
+    pinpoint: rule 7 (6), paragraph 5/ii
+    text: ii. the motion shall be given a new court file number.
+    text_sha256: 2bf9ef4c525767a82e64c9b8ea7b51ef43cd11a902a744bbf2cb17965feaba0a
+    source_lines:
+    - 32
+  - key: subrule-6.paragraph-6
+    kind: paragraph
+    label: '6.'
+    parent_key: subrule-6
+    pinpoint: rule 7 (6), paragraph 6
+    text: '6. Revoked: O. Reg. 298/18, s. 7 (7).'
+    text_sha256: e76f77ced1f77e37be11a9d45a83620d9a57a5f0f469efd497d19ea197dde5e8
+    source_lines:
+    - 33
+as_of_date: 2026-08-26
+verified_on: 2026-08-30
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/990114#BK18

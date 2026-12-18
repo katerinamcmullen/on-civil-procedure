@@ -1,0 +1,70 @@
+issue_id: issue.written-motion-routes-and-response
+name: Written-motion routes and response
+scope: >-
+  The Rule 37.12.1 written-hearing routes for consent, unopposed,
+  without-notice, and opposed motions, including supporting filings,
+  notice, response choices, and the moving party's oral-election response.
+aliases:
+  - Rule 37.12.1 hearing motion in writing without attendance
+  - consent unopposed or without-notice written motion
+  - opposed motion in writing fourteen days notice
+  - responding party four choices within ten days
+  - oral argument election moving party attend or rely on record
+stages:
+  - choosing and conducting a written motion
+postures:
+  - a motion is on consent, unopposed, or without notice
+  - a moving party proposes an opposed motion in writing
+  - a responding party chooses how to answer the written proposal
+  - the responding party elects oral argument
+entry_cues:
+  - written hearing without party attendance
+  - consent notice or reasons and draft order filed
+  - at least fourteen days notice and immediate moving-party filing
+  - response within ten days by consent non-opposition writing or oral argument
+  - moving party attends or relies on record and factum
+governing_tests:
+  - Is the motion on consent, unopposed, or properly without notice?
+  - Were the route-specific supporting documents filed with the motion notice?
+  - Did an opposed proposal use fourteen days notice and immediate filing?
+  - Which of the four responses was served and filed within ten days?
+  - If oral argument was elected, will the moving party attend or rely on its written material?
+factual_forks:
+  - Consent, unopposed, and without-notice motions ordinarily may proceed in writing.
+  - An appellate consent motion requires an additional reasons document.
+  - An opposed written proposal has special notice and immediate-filing requirements.
+  - A respondent's oral election leaves the moving party two participation choices.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.motions-and-applications
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.motion-disposition-and-expedited-proceeding
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-37.12.1
+completeness_items:
+  - >-
+    Default written treatment for consent, unopposed, and without-notice
+    motions in subrule 37.12.1 (1).
+  - >-
+    Consent, appellate-consent, and unopposed supporting filings in subrules
+    37.12.1 (2), (2.1), and (3).
+  - >-
+    Opposed written proposal notice, material, filing, and court-order branches
+    in subrule 37.12.1 (4).
+  - All four responding-party choices and the ten-day period in subrule 37.12.1 (5).
+  - Moving-party choices after an oral-argument election under subrule 37.12.1 (6).
+limits:
+  - >-
+    This room does not determine consent, opposition, notice validity,
+    filing sufficiency, appellate appropriateness, or whether writing is ordered.
+  - >-
+    It does not calculate time, prepare or file materials, choose a response,
+    attend a hearing, decide a motion, or reproduce an official form.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK378

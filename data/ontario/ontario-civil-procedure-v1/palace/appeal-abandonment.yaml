@@ -1,0 +1,58 @@
+issue_id: issue.appeal-abandonment
+name: Appeal abandonment
+scope: >-
+  Voluntary and deemed abandonment, termination, and conditional appellate
+  costs under Rule 61.14.
+aliases:
+  - Rule 61.14 abandoned appeal
+  - notice of abandonment
+  - notice served but not filed in ten days
+stages:
+  - ending an appeal or cross-appeal without determination
+  - after a filing default following service of a notice
+postures:
+  - a party chooses to abandon
+  - a served appeal or cross-appeal notice was not filed in time
+  - the opposing party seeks abandonment costs
+entry_cues:
+  - voluntary notice of abandonment
+  - deemed abandonment after ten days
+  - appeal at an end
+  - no response filed and no costs
+governing_tests:
+  - Was a notice of abandonment delivered?
+  - Was a served appeal or cross-appeal notice left unfiled beyond 10 days without another court order?
+  - Did the opposing party file a response before abandonment?
+factual_forks:
+  - Abandonment may be express or deemed through filing default.
+  - The ordinary costs entitlement is displaced when the opposing party filed no response, unless an appellate judge orders otherwise.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.appeals-and-review
+  - relation: alternative_to
+    target_kind: issue
+    target_id: issue.appeal-delay-dismissal
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.cross-appeal-after-main-appeal-ends
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-61.14
+completeness_items:
+  - Voluntary and deemed abandonment under subrules 61.14 (1) and (2).
+  - Termination and ordinary costs entitlement under subrule 61.14 (3).
+  - No-response costs exception under subrule 61.14 (4).
+limits:
+  - >-
+    This room does not decide whether a notice was delivered or filed, whether
+    another order prevents deemed abandonment, or whether the costs exception
+    applies.
+  - >-
+    It does not deliver a notice, abandon an appeal, fix costs, or advise on
+    whether abandonment is appropriate.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK622

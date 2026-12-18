@@ -1,0 +1,140 @@
+rule_group_id: rule-group.ocj-criminal-rules-7
+authority_id: authority.ocj-criminal-rules
+number: '7'
+title: COMING INTO FORCE
+order: 7
+status: in_force
+official_locator: https://www.ontariocourts.ca/ocj/criminal-court/criminal-rules/
+provisions:
+- number: '7'
+  title: Coming into Force
+  order: 25
+  status: in_force
+  text: |-
+    July 1, 2012
+    7. (1) These rules come into force on July 1, 2012.
+    Rule 4.5
+    (2) Rule 4.5 comes into force on July 1, 2020.
+    Rule 3.4
+    (3) Rule 3.4 comes into force on July 5, 2021.
+    Amendments in force March 31, 2025
+    (4) The following amendments come into force on March 31, 2025:
+    (a) New Rules: Rule 1.4 (Virtual (Remote) Appearances);
+    (b) Amended Rules: Rule 1.3 (“Court”), Rule 2.3(1), and Rule 3.1 (1) - (3);
+    (c) Repealed Rules: Rule 3.2;
+    (d) Amended Commentary: Rule 2.3, Rule 2.4, Rule 2.5, and Rule 2.6.
+    Amendments in force June 2, 2025
+    (5) The following amendments come into force on June 2, 2025:
+    (a) Amended Rules: Rule 3.3 (1) – (2);
+    (b) New Rules: Rule 3.3(3) (Document standards).
+  text_sha256: 393dd9a50405fd25e88af99410c45bc6a0d31bfd6fc27898b83ec3ecc4e529ea
+  official_locator: https://www.ontariocourts.ca/ocj/criminal-court/criminal-rules/
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 7 (1)
+    heading: July 1, 2012
+    heading_source_line: 1
+    text: 7. (1) These rules come into force on July 1, 2012.
+    text_sha256: a66e1caef59e5c4326908d4dcdc8d3c381b983026933a4f9288aeab98eef5e41
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 7 (2)
+    heading: Rule 4.5
+    heading_source_line: 3
+    text: (2) Rule 4.5 comes into force on July 1, 2020.
+    text_sha256: d987db7b96916ee0d91be1e848103a2860b01c590a1620d88aa8b8015ecf29f1
+    source_lines:
+    - 4
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 7 (3)
+    heading: Rule 3.4
+    heading_source_line: 5
+    text: (3) Rule 3.4 comes into force on July 5, 2021.
+    text_sha256: 4bf6f6e7cb74e5e5f417b3f8f56639d3c24944162822a3f76f26939cce4ebd3b
+    source_lines:
+    - 6
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 7 (4)
+    heading: Amendments in force March 31, 2025
+    heading_source_line: 7
+    text: '(4) The following amendments come into force on March 31, 2025:'
+    text_sha256: 4eefd385dd13ac4bfd55148b743f4b89bf942d0aad27788941695efe85dfc71d
+    source_lines:
+    - 8
+  - key: subrule-4.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-4
+    pinpoint: rule 7 (4) (a)
+    text: '(a) New Rules: Rule 1.4 (Virtual (Remote) Appearances);'
+    text_sha256: 26b606d12d2e473a5a77a05556d67198c3eac13817ebd26336ecf2a57820d55e
+    source_lines:
+    - 9
+  - key: subrule-4.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-4
+    pinpoint: rule 7 (4) (b)
+    text: '(b) Amended Rules: Rule 1.3 (“Court”), Rule 2.3(1), and Rule 3.1 (1) - (3);'
+    text_sha256: a13791ef95fa3ca18f6e1de0c5ae7305d472caf69b5b5bd5b35ede7d86fa3c49
+    source_lines:
+    - 10
+  - key: subrule-4.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-4
+    pinpoint: rule 7 (4) (c)
+    text: '(c) Repealed Rules: Rule 3.2;'
+    text_sha256: b38a6c95f65f024712f1503b2daa9d68258e0796dddb2df829f1062d702bdb5e
+    source_lines:
+    - 11
+  - key: subrule-4.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-4
+    pinpoint: rule 7 (4) (d)
+    text: '(d) Amended Commentary: Rule 2.3, Rule 2.4, Rule 2.5, and Rule 2.6.'
+    text_sha256: 5de8b72d355602b90b1f24ef1e0c2e64bf1e9e8b1fa4a77cc0087a2275afb474
+    source_lines:
+    - 12
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 7 (5)
+    heading: Amendments in force June 2, 2025
+    heading_source_line: 13
+    text: '(5) The following amendments come into force on June 2, 2025:'
+    text_sha256: 0a0489d4916b91a93f35c354309512c33d838c721340103619c0eabe971dde9a
+    source_lines:
+    - 14
+  - key: subrule-5.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-5
+    pinpoint: rule 7 (5) (a)
+    text: '(a) Amended Rules: Rule 3.3 (1) – (2);'
+    text_sha256: 31f0d569f7e16349efae454ed35cac7f32412cc91928f2b44784b32f37bb9698
+    source_lines:
+    - 15
+  - key: subrule-5.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-5
+    pinpoint: rule 7 (5) (b)
+    text: '(b) New Rules: Rule 3.3(3) (Document standards).'
+    text_sha256: b2c47e089f02b25fbc7d3301ef90cc7dc7bbf1b8ce59fcbb90bab0fbdc29975e
+    source_lines:
+    - 16
+as_of_date: &id001 2026-09-01
+verified_on: *id001
+verification_status: verified
+official_source: https://www.ontariocourts.ca/ocj/criminal-court/criminal-rules/

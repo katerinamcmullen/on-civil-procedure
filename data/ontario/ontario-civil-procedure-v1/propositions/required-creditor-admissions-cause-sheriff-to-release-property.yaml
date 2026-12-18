@@ -1,0 +1,15 @@
+proposition_id: proposition.required-creditor-admissions-cause-sheriff-to-release-property
+statement: >-
+  The sheriff must release the claimed property after receiving admissions from
+  every creditor, or after receiving the directing creditor's admission and no
+  dispute from any other creditor.
+role: governing
+authority_refs:
+  - authority_id: authority.rules-of-civil-procedure
+    provision_id: provision.rules-60.13
+issue_ids:
+  - issue.sheriff-seized-property-ownership-claim
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK596

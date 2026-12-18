@@ -1,0 +1,64 @@
+issue_id: issue.required-lawyer-self-representation-and-limited-scope
+name: Required lawyer, self-representation, and limited scope
+scope: >-
+  When a party under disability, representative party, corporation, or other
+  party must or may use a lawyer, including leave and limited-scope status,
+  under Rule 15.01.
+aliases:
+  - party under disability representative capacity lawyer required
+  - corporation represented lawyer court leave
+  - party act in person or lawyer
+  - limited scope retainer not lawyer of record
+stages:
+  - establishing a party's representation status
+postures:
+  - a party is under disability or acts representatively
+  - a corporate party seeks to proceed without a lawyer
+  - another party chooses self-representation or counsel
+  - a lawyer acts under a limited-scope retainer
+entry_cues:
+  - mandatory representation by lawyer
+  - corporate leave exception
+  - act in person
+  - limited-scope lawyer lacks record status by retainer alone
+governing_tests:
+  - Is the party under disability or acting in a representative capacity?
+  - Is the party a corporation, and has the court granted leave from lawyer representation?
+  - May the party otherwise act in person or choose a lawyer?
+  - Is the retainer limited in scope?
+  - Has the limited-scope lawyer separately become lawyer of record?
+factual_forks:
+  - Disability and representative capacity require lawyer representation.
+  - A corporation requires a lawyer unless the court grants leave.
+  - Other parties may act personally or through a lawyer.
+  - A limited-scope retainer alone does not confer lawyer-of-record status.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.parties-and-joinder
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.acting-in-person-and-limited-scope-rule-interpretation
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.party-changes-lawyer-or-elects-self-representation
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-15.01
+completeness_items:
+  - Disability and representative-capacity requirement under subrule 15.01 (1).
+  - Corporate requirement and leave exception under subrule 15.01 (2).
+  - Other-party choices under subrule 15.01 (3).
+  - Limited-scope permission and lawyer-of-record consequence under subrule 15.01 (4).
+limits:
+  - >-
+    This room does not determine disability, capacity, corporate status, leave,
+    retainer scope, authority, professional obligations, or record status.
+  - >-
+    It does not retain or appoint a lawyer, grant leave, permit representation,
+    act for a party, or make an order.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK129

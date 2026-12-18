@@ -1,0 +1,77 @@
+rule_group_id: rule-group.coa-criminal-appeal-rules-50
+authority_id: authority.coa-criminal-appeal-rules
+number: '50'
+title: ORDERS MODIFYING OR RELIEVING COMPLIANCE WITH CERTAIN REQUIREMENTS AND RULES
+order: 50
+status: in_force
+official_locator: https://www.ontariocourts.ca/coa/criminal-appeal-rules/#50_ORDERS_MODIFYING_OR_RELIEVING_COMPLIANCE_WITH_CERTAIN_REQUIREMENTS_AND_RULES
+provisions:
+- number: '50'
+  title: ORDERS MODIFYING OR RELIEVING COMPLIANCE WITH CERTAIN REQUIREMENTS AND RULES
+  order: 50
+  status: in_force
+  text: |-
+    A judge may, on the motion of one of the parties or the Registrar, make an order modifying or relieving compliance with the rules including, but not limited to, the following:
+    (a) An order setting out a schedule for the ordering of transcripts;
+    (b) An order directing that the appeal proceed on limited transcripts;
+    (c) An order dispensing with the inclusion of some or all exhibits in the appeal book;
+    (d) An order directing the Attorney General to order certain transcripts;
+    (e) An order directing the Attorney General to prepare the appeal book; and
+    (f) An order directing an in-person appeal to proceed as an inmate appeal.
+  text_sha256: b057489536ffdb6ea4522db4ee180750bdf84892593d3b7fc50d587f57d5c4c2
+  official_locator: https://www.ontariocourts.ca/coa/criminal-appeal-rules/#50_ORDERS_MODIFYING_OR_RELIEVING_COMPLIANCE_WITH_CERTAIN_REQUIREMENTS_AND_RULES
+  root_source_lines:
+  - 1
+  passages:
+  - key: clause-a
+    kind: clause
+    label: (a)
+    pinpoint: rule 50 (a)
+    text: (a) An order setting out a schedule for the ordering of transcripts;
+    text_sha256: 02e5e0e5cce6392dd69cf49417b47aff63f514ecdf8bd837469f4a5d0283c12a
+    source_lines:
+    - 2
+  - key: clause-b
+    kind: clause
+    label: (b)
+    pinpoint: rule 50 (b)
+    text: (b) An order directing that the appeal proceed on limited transcripts;
+    text_sha256: af23567b68adcc60c2ccb27695bb6e1dc2683ef86071416501ac9fefd376e33a
+    source_lines:
+    - 3
+  - key: clause-c
+    kind: clause
+    label: (c)
+    pinpoint: rule 50 (c)
+    text: (c) An order dispensing with the inclusion of some or all exhibits in the appeal book;
+    text_sha256: 0f6ed9da5b08a63bcd0c75eac9e94b33e6571c0dbc5c992cac24c6eef6f7028f
+    source_lines:
+    - 4
+  - key: clause-d
+    kind: clause
+    label: (d)
+    pinpoint: rule 50 (d)
+    text: (d) An order directing the Attorney General to order certain transcripts;
+    text_sha256: 3fdb202a321e052e7b11b6467831a33e579433e282f760c7ab26a0dc6b1f6422
+    source_lines:
+    - 5
+  - key: clause-e
+    kind: clause
+    label: (e)
+    pinpoint: rule 50 (e)
+    text: (e) An order directing the Attorney General to prepare the appeal book; and
+    text_sha256: 982a981b3ad39c5eb97308c6451c6d994c58650c1f71c0872ab6edc91e68a347
+    source_lines:
+    - 6
+  - key: clause-f
+    kind: clause
+    label: (f)
+    pinpoint: rule 50 (f)
+    text: (f) An order directing an in-person appeal to proceed as an inmate appeal.
+    text_sha256: f8dd0591e0d4cf19fbed85e23666b5e66ab1a5a3f6dc83e05266e5678564fd98
+    source_lines:
+    - 7
+as_of_date: &id001 2026-09-01
+verified_on: *id001
+verification_status: verified
+official_source: https://www.ontariocourts.ca/coa/criminal-appeal-rules/#50_ORDERS_MODIFYING_OR_RELIEVING_COMPLIANCE_WITH_CERTAIN_REQUIREMENTS_AND_RULES

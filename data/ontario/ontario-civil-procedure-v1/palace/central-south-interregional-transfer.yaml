@@ -1,0 +1,58 @@
+issue_id: issue.central-south-interregional-transfer
+name: Central South interregional transfer
+scope: >-
+  Filing location, adjudicator and mode for incoming and outgoing Central South
+  transfers and the post-order file-transfer sequence.
+stages:
+  - seeking transfer into or out of Central South
+  - transferring the court file after approval
+postures:
+  - an action began in Central South and another region is proposed
+  - an action began elsewhere and a Central South county is proposed
+  - a transfer order has been approved
+factual_forks:
+  - Both directions file the motion in the proposed receiving county.
+  - Incoming motions are heard by the Central South RSJ as directed.
+  - The order is issued and entered where the action began before requisition.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: alternative_to
+    target_kind: issue
+    target_id: issue.central-south-intraregional-transfer
+  - relation: affects
+    target_kind: issue
+    target_id: issue.party-motion-to-transfer-county
+  - relation: affects
+    target_kind: issue
+    target_id: issue.transfer-motion-location-and-in-person-hearing
+  - relation: affects
+    target_kind: issue
+    target_id: issue.transferred-court-file-and-future-filings
+  - relation: affects
+    target_kind: issue
+    target_id: issue.provincial-motion-and-application-hearing-modes
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-south-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-south-pd-190-to-195
+completeness_items:
+  - Incoming and outgoing filing locations and shared Rules.
+  - Incoming RSJ and directed written or virtual hearing route.
+  - Order issuance and entry at origin before requisition to destination.
+limits:
+  - >-
+    This room does not determine transfer entitlement, select a destination,
+    hearing mode, or filing location, or assess an order or requisition.
+  - >-
+    It does not prepare, file or hear a motion, issue or enter an order,
+    requisition, or transfer a court file.
+coverage: reviewed
+as_of_date: 2025-12-02
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-for-the-central-south-region/#J_Transfer_of_Cases

@@ -1,0 +1,54 @@
+issue_id: issue.crossclaim-plaintiff-prejudice-or-delay-protection
+name: Crossclaim plaintiff prejudice or delay protection
+scope: >-
+  The plaintiff's protection from crossclaim-caused prejudice or unnecessary
+  delay and the motion for orders or terms, subject to no injustice to the
+  crossclaim parties, under Rule 28.10.
+aliases:
+  - Rule 28 prejudice or delay to plaintiff from crossclaim
+  - plaintiff motion for crossclaim terms
+  - crossclaim proceeds as separate action
+  - no injustice to crossclaim parties
+stages:
+  - preventing crossclaim prejudice or delay to the plaintiff
+postures:
+  - a crossclaim may prejudice or unnecessarily delay the plaintiff
+  - the plaintiff seeks an order or terms on motion
+  - a separate-action order is contemplated
+entry_cues:
+  - plaintiff not prejudiced or unnecessarily delayed
+  - plaintiff motion
+  - necessary order or terms
+  - crossclaim as separate action
+  - without injustice to crossclaim parties
+governing_tests:
+  - May the crossclaim prejudice or unnecessarily delay the plaintiff?
+  - What order or terms are necessary to prevent that consequence?
+  - Should the crossclaim proceed as a separate action?
+  - Can the protective response be made without injustice to crossclaim parties?
+factual_forks:
+  - A crossclaim must not prejudice or unnecessarily delay the plaintiff.
+  - The plaintiff may move for necessary orders or terms.
+  - A separate-action order is expressly available.
+  - Relief is limited by injustice to the crossclaim parties.
+edges:
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-28.10
+completeness_items:
+  - Plaintiff, crossclaim, prejudice, and unnecessary delay prohibition.
+  - >-
+    Plaintiff's motion, court order, terms, necessity, separate-action example,
+    and no-injustice limit for crossclaim parties.
+limits:
+  - >-
+    This room does not predict prejudice, delay, or injustice, decide what
+    response is necessary, or determine whether separation is appropriate.
+  - >-
+    It does not bring a motion, impose terms, separate a claim, make an order,
+    or update a proceeding.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK266

@@ -1,0 +1,69 @@
+issue_id: issue.application-place-date-and-counterapplication
+name: Application place, date, and counter-application
+scope: >-
+  The Rule 38.03 place of commencement and in-person hearing, default, lengthy,
+  and urgent scheduling routes, and the place, time, and judge for a
+  respondent's counter-application.
+aliases:
+  - Rule 38.03 application hearing place and date
+  - name place of commencement under Rule 13.1.01
+  - application over two hours registrar date
+  - urgent application scheduled application day
+  - counter-application same place time and judge
+stages:
+  - arranging an application hearing
+postures:
+  - the applicant is completing the application notice
+  - an in-person application hearing is planned
+  - no application-scheduling practice direction is in effect
+  - the hearing is lengthy or urgent
+  - a respondent seeks relief against the applicant or another person
+entry_cues:
+  - place of commencement named in notice
+  - in-person hearing in commencement or transfer county
+  - scheduled judge application day
+  - registrar date before serving lengthy application
+  - same place time and judge for counter-application
+governing_tests:
+  - Was the place of commencement named under Rule 13.1.01?
+  - Will the application be heard in person and has the court ordered another county?
+  - Does a scheduling practice direction apply?
+  - Is the expected hearing longer than two hours or is the application urgent?
+  - Does the court displace the same-place, time, and judge counter-application rule?
+factual_forks:
+  - A court order may displace the ordinary in-person county.
+  - Default scheduling applies only where no practice direction governs.
+  - Lengthy applications need a registrar date before notice; urgency is an exception.
+  - A counter-application ordinarily follows the original application's hearing arrangement.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.motions-and-applications
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.application-notice-content-and-issuance
+  - relation: affects
+    target_kind: issue
+    target_id: issue.place-of-commencement-and-mortgage-county
+  - relation: affects
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-38.03
+completeness_items:
+  - Commencement-place and in-person-county rules in subrules 38.03 (1) and (1.1).
+  - Default, lengthy, and urgent scheduling branches in subrules 38.03 (2) to (3.1).
+  - Every participant, target, place, time, judge, and court-order branch in subrule 38.03 (4).
+limits:
+  - >-
+    This room does not choose a county, determine transfer, hearing mode,
+    expected length, urgency, practice-direction coverage, or available date.
+  - >-
+    It does not schedule an application, obtain a registrar date, make a
+    counter-application, or apply current regional or court scheduling rules.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK387

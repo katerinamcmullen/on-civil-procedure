@@ -1,0 +1,53 @@
+issue_id: issue.northwest-short-motion-upload-and-auto-adjournment
+name: Northwest short-motion upload and automatic adjournment
+scope: >-
+  Thursday Regional Motions upload timing, automatic adjournment, emergency
+  treatment of late filing, invitation timing, and early-service risk control.
+stages:
+  - placing and uploading a Northwest short civil motion
+postures:
+  - the motion is on a Thursday Regional Motions list
+  - the Tuesday upload deadline is approaching or missed
+  - late filing is or is not caused by an emergency
+  - a Case Center invitation has not yet arrived
+factual_forks:
+  - Upload is due by 4 p.m. Tuesday before the Thursday list.
+  - Missing upload ordinarily causes automatic adjournment to the next list.
+  - Late filing alone is not a reason to proceed absent emergency.
+  - Staff aim to invite within three days after filing and payment but do not guarantee it.
+  - Early service and filing reduce invitation-delay risk.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: alternative_to
+    target_kind: issue
+    target_id: issue.northwest-long-motion-direct-scheduling
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.northwest-motion-confirmation-and-date-security
+  - relation: affects
+    target_kind: issue
+    target_id: issue.case-center-scope-uploads-and-deadlines
+  - relation: affects
+    target_kind: issue
+    target_id: issue.provincial-hearing-time-estimate-consequences
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-northwest-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-northwest-pd-12-to-15-short-motion-upload
+completeness_items:
+  - Tuesday and Thursday sequence and automatic next-list consequence.
+  - Emergency and ordinary late-filing branches.
+  - Invitation trigger, non-guaranteed timing, and early-filing recommendation.
+limits:
+  - This room does not calculate timing, determine emergency, or predict invitation delivery.
+  - It does not serve, file, pay, invite, upload, adjourn, or schedule a motion.
+coverage: reviewed
+as_of_date: 2025-09-29
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-for-the-northwest-region/#Short_motions_less_than_one_hour

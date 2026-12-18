@@ -1,0 +1,70 @@
+rule_group_id: rule-group.coa-criminal-appeal-rules-30
+authority_id: authority.coa-criminal-appeal-rules
+number: '30'
+title: MOTIONS FOR LEAVE TO INTERVENE IN AN APPEAL
+order: 30
+status: in_force
+official_locator: https://www.ontariocourts.ca/coa/criminal-appeal-rules/#30_MOTIONS_FOR_LEAVE_TO_INTERVENE_IN_AN_APPEAL
+provisions:
+- number: '30'
+  title: MOTIONS FOR LEAVE TO INTERVENE IN AN APPEAL
+  order: 30
+  status: in_force
+  text: |-
+    Leave to Intervene
+    (1) Leave to intervene in an appeal may be granted by the Chief Justice of Ontario, the Associate Chief Justice of Ontario, or a judge designated by either of them, upon such terms and conditions and with such rights and privileges as the judge determines.
+    Motion for Leave to Intervene
+    (2) Motions for leave to intervene shall be brought in accordance with, and any parties opposed to leave shall comply with, the procedure set out in the court’s practice directions.
+    Intervener’s Factum
+    (3) Where leave to intervene is granted, the intervener shall serve and file a factum and book of authorities in accordance with the terms of the order granting leave to intervene.
+    (4) Unless otherwise directed or ordered by a judge, the intervener’s factum and book of authorities, when produced in paper format, shall be bound front and back in white cover stock.
+  text_sha256: 9cbf7d39f38ec4ab9e69e9a9beaf7e890e444e321f24b5286e27d4f8953ba25f
+  official_locator: https://www.ontariocourts.ca/coa/criminal-appeal-rules/#30_MOTIONS_FOR_LEAVE_TO_INTERVENE_IN_AN_APPEAL
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 30 (1)
+    heading: Leave to Intervene
+    heading_source_line: 1
+    text: (1) Leave to intervene in an appeal may be granted by the Chief Justice of Ontario, the Associate
+      Chief Justice of Ontario, or a judge designated by either of them, upon such terms and conditions
+      and with such rights and privileges as the judge determines.
+    text_sha256: f66f31a47c18c26f292682775647a529b2da7e5665d1e65d37b3060cd88011c4
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 30 (2)
+    heading: Motion for Leave to Intervene
+    heading_source_line: 3
+    text: (2) Motions for leave to intervene shall be brought in accordance with, and any parties opposed
+      to leave shall comply with, the procedure set out in the court’s practice directions.
+    text_sha256: 79dfe36c7d9f69aea8214ca53c6bb2e6f4d456a8d836170ba178232c6e0c62fc
+    source_lines:
+    - 4
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 30 (3)
+    heading: Intervener’s Factum
+    heading_source_line: 5
+    text: (3) Where leave to intervene is granted, the intervener shall serve and file a factum and book
+      of authorities in accordance with the terms of the order granting leave to intervene.
+    text_sha256: b6a660514315d566a7a2b101692851c900f3f2f8b5979369912aea5b5c3cf4d4
+    source_lines:
+    - 6
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 30 (4)
+    text: (4) Unless otherwise directed or ordered by a judge, the intervener’s factum and book of authorities,
+      when produced in paper format, shall be bound front and back in white cover stock.
+    text_sha256: 04e563a8279afc900a830f25c6d56c2c3a5b9714e080df6dee8fad0753a61e6f
+    source_lines:
+    - 7
+as_of_date: &id001 2026-09-01
+verified_on: *id001
+verification_status: verified
+official_source: https://www.ontariocourts.ca/coa/criminal-appeal-rules/#30_MOTIONS_FOR_LEAVE_TO_INTERVENE_IN_AN_APPEAL

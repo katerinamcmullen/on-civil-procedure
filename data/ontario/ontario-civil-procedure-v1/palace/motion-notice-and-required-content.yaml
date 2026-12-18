@@ -1,0 +1,59 @@
+issue_id: issue.motion-notice-and-required-content
+name: Motion notice and required content
+scope: >-
+  The Rules 37.01 and 37.06 requirements to use the prescribed motion notice
+  unless notice is unnecessary or another Rule provides otherwise, and to
+  state the relief, grounds, authorities, and documentary evidence.
+aliases:
+  - Rule 37.01 notice of motion
+  - motion nature or circumstances make notice unnecessary
+  - Rule 37.06 content of motion notice
+  - precise relief grounds Rule and documentary evidence
+stages:
+  - preparing a motion notice
+postures:
+  - a moving party is determining whether a notice is required
+  - the notice's required content is being assembled
+entry_cues:
+  - prescribed notice of motion
+  - nature or circumstances make notice unnecessary
+  - another Rule provides otherwise
+  - precise relief sought
+  - grounds and statutory provision or Rule relied on
+  - documentary evidence used at hearing
+governing_tests:
+  - Does the motion ordinarily require the prescribed notice?
+  - Does the nature, circumstance, or another Rule displace that requirement?
+  - Does the notice state precise relief and every ground and authority relied on?
+  - Does it list the documentary evidence for the hearing?
+factual_forks:
+  - Motion nature or circumstances may make a notice unnecessary.
+  - Another Rule may provide a different notice route.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.motions-and-applications
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.motion-notice-service-and-without-notice-orders
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-37.01
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-37.06
+completeness_items:
+  - The ordinary notice requirement and two displacement branches in Rule 37.01.
+  - All three required content categories in Rule 37.06.
+limits:
+  - >-
+    This room does not decide whether notice is unnecessary, identify relief
+    or grounds, select authority or evidence, or determine content sufficiency.
+  - >-
+    It does not draft a notice, assess merits or evidence, apply external law,
+    or cover service, filing, hearing scheduling, or court-office instructions.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK366

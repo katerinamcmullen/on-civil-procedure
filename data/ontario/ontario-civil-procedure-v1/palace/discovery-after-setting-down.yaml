@@ -1,0 +1,67 @@
+issue_id: issue.discovery-after-setting-down
+name: Discovery after setting down for trial
+scope: >-
+  The Rule 48.04 restriction on further motions and discovery by the party that
+  set an action down for trial, with its express continuing-obligation and
+  no-leave routes.
+aliases:
+  - Rule 48.04 discovery after setting down
+  - set-down discovery freeze
+  - motions after setting an action down for trial
+  - continuing discovery obligations after set-down
+stages:
+  - after setting down for trial
+postures:
+  - a party that set the action down seeks to continue a motion or discovery
+  - an examination undertaking remains outstanding after set-down
+  - a listed procedural obligation remains outstanding after set-down
+  - a party seeks to compel compliance after set-down
+entry_cues:
+  - whether leave is required for a motion or discovery after set-down
+  - undertakings and listed duties that survive setting down
+  - a request to admit after setting down
+  - a compliance or separate-hearing motion after set-down
+governing_tests:
+  - Did the party seeking the step set the action down for trial?
+  - Is the proposed step a motion or form of discovery governed by subrule 48.04 (1)?
+  - Does subrule 48.04 (2) preserve the obligation or procedure?
+  - Is the motion within a no-leave category in subrule 48.04 (3)?
+factual_forks:
+  - The subrule 48.04 (1) restriction binds the party that set the action down.
+  - Leave remains a route for a motion or discovery caught by the restriction.
+  - Undertakings and the obligations listed in clause 48.04 (2) (b) continue.
+  - Requests to admit and the two subrule 48.04 (3) motion categories have express treatment.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.discovery-and-documentary-production
+  - relation: affects
+    target_kind: issue
+    target_id: issue.request-to-admit-scope-and-service
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-48.04-1
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-48.04-2
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-48.04-3
+completeness_items:
+  - The party-specific motion and discovery restriction in subrule 48.04 (1).
+  - The undertaking, listed-obligation, and request-to-admit carve-outs in subrule 48.04 (2).
+  - Both no-leave motion categories in subrule 48.04 (3).
+limits:
+  - >-
+    This room does not decide whether an action was validly set down, whether a
+    step is a motion or form of discovery, whether an obligation remains
+    unsatisfied, or whether a party has complied with it.
+  - >-
+    It does not predict leave, compel compliance, determine trial readiness in
+    fact, select a separate-hearing route, or cover set-down materials, trial
+    scheduling, request-to-admit mechanics, expert reports, or forms.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK448

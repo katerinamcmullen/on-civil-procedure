@@ -1,0 +1,59 @@
+issue_id: issue.lawyer-personal-costs-liability
+name: Lawyer personal liability for costs
+scope: >-
+  The grounds, available orders, initiation routes, representation opportunity,
+  and client-notice direction for costs against a lawyer under Rule 57.07.
+aliases:
+  - Rule 57.07 liability of lawyer for costs
+  - lawyer personally paying wasted costs
+  - costs caused without reasonable cause
+stages:
+  - costs disposition
+  - motion or court-initiated consideration
+  - notice after a costs order
+postures:
+  - a lawyer may have caused costs without reasonable cause
+  - costs may have been wasted through delay, negligence, or other default
+  - the court or a party raises personal costs liability
+  - notice of an order against the lawyer may be given to the client
+entry_cues:
+  - subrule 57.07 (1) three available orders
+  - subrule 57.07 (2) initiation and representations
+  - subrule 57.07 (3) notice to client
+governing_tests:
+  - Did the lawyer cause costs without reasonable cause or waste them through a listed form of default?
+  - Which of the three available costs directions is engaged?
+  - Was the issue raised by the court or on a party's motion?
+  - Has the lawyer received a reasonable opportunity to make representations?
+  - Has the court directed notice to the client and specified its manner?
+factual_forks:
+  - Client-lawyer costs, reimbursement of the client's liability, and personal payment of another party's costs are distinct orders.
+  - The court may act on its own initiative or a party's motion, but representation opportunity is mandatory.
+  - Client notice is discretionary and follows the manner specified in the order.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.judgment-orders-and-costs
+  - relation: affects
+    target_kind: issue
+    target_id: issue.remedies-and-discretionary-relief
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-57.07
+completeness_items:
+  - Grounds and three available orders under subrule 57.07 (1).
+  - Court-initiated and party-motion routes plus the mandatory opportunity to make representations.
+  - Discretionary client notice in the manner specified by the court.
+limits:
+  - >-
+    This room does not decide reasonable cause, undue delay, negligence,
+    default, causation, whether costs were wasted, or whether any order should
+    be made.
+  - >-
+    It does not quantify or allocate costs, determine the adequacy of
+    representations, advise a client, or give notice of an order.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK557

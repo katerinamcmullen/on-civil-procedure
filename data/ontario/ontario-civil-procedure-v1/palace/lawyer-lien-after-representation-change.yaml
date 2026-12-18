@@ -1,0 +1,53 @@
+issue_id: issue.lawyer-lien-after-representation-change
+name: Lawyer lien after representation change
+scope: >-
+  Party motion to determine a former lawyer of record's lien and the court's
+  power to impose just terms concerning the lien and discharge under
+  Rule 15.03 (4) and (5).
+aliases:
+  - former lawyer of record lien motion
+  - notice lawyer determine right extent lien
+  - court just terms lawyer lien discharge
+  - representation change costs security documents
+stages:
+  - resolving a claimed lawyer's lien after representation changes
+postures:
+  - a former lawyer of record may claim a lien
+  - the party seeks a determination of right or extent
+  - the court considers terms connected to the lien or discharge
+entry_cues:
+  - motion on notice to former lawyer
+  - whether lawyer has lien
+  - extent of lien
+  - just terms and discharge
+governing_tests:
+  - Is the person claiming the lien the party's former lawyer of record?
+  - Has the party moved on notice to that lawyer?
+  - Does the lawyer have a lien and, if so, to what extent?
+  - What just terms, if any, should govern the lien and its discharge?
+factual_forks:
+  - The party initiates the determination by motion on notice.
+  - The order may resolve both entitlement and extent.
+  - The court may impose just terms tied to the lien and discharge.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.party-changes-lawyer-or-elects-self-representation
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-15.03
+completeness_items:
+  - Party, motion, notice, former-lawyer, right, and extent elements under subrule 15.03 (4).
+  - Just-terms power and lien-discharge scope under subrule 15.03 (5).
+limits:
+  - >-
+    This room does not establish a lien, value services, determine property or
+    priority, assess notice, select terms, or decide discharge.
+  - >-
+    It does not bring a motion, assert or discharge a lien, retain property,
+    calculate an amount, notify a lawyer, or make an order.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK132

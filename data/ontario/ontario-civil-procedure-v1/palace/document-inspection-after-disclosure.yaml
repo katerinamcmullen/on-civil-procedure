@@ -1,0 +1,67 @@
+issue_id: issue.document-inspection-after-disclosure
+name: Document inspection after disclosure
+scope: >-
+  Requests to inspect documents and the served party's inspection arrangements
+  under subrules 30.04 (1) to (3), together with the Rule 30.05 rule that
+  disclosure or production is not an admission of relevance or admissibility.
+aliases:
+  - Rule 30.04 request to inspect documents
+  - Rule 30.05 production not admission
+  - inspection of listed or referred-to documents
+  - date time and place for document inspection
+stages:
+  - documentary discovery
+  - after service of an affidavit of documents
+postures:
+  - a party is considering or has served a request to inspect documents
+  - a party has been served with a request to inspect documents
+  - a disclosed document is being produced for inspection
+entry_cues:
+  - documents that a request to inspect may reach
+  - response required after a request to inspect is served
+  - date, time, and place for document inspection
+  - effect of producing a document for inspection
+governing_tests:
+  - Does the request concern a document described in subrule 30.04 (1) or (2)?
+  - Has the request to inspect been served?
+  - Has the served party forthwith offered a date, time, and place that meet subrule 30.04 (3)?
+  - What is the effect of disclosure or production under Rule 30.05?
+factual_forks:
+  - Subrule 30.04 (1) excludes privileged documents from the inspection entitlement.
+  - Subrule 30.04 (2) also reaches documents referred to in specified served documents.
+  - >-
+    Subrule 30.04 (3) requires a response forthwith but places the inspection
+    date within five days after service.
+  - Rule 30.05 prevents production from being treated as an admission of relevance or admissibility.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.discovery-and-documentary-production
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.document-production-and-court-control
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-30.04
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-30.05
+completeness_items:
+  - The inspection entitlement in subrules 30.04 (1) and (2).
+  - The response, inspection-date, time, place, and availability requirements in subrule 30.04 (3).
+  - The absence of a fixed Rule 30.04 period for serving the request itself.
+  - The no-admission rule in Rule 30.05.
+limits:
+  - >-
+    This room does not decide whether a document is privileged, relevant,
+    admissible, within a party's possession, control, or power, adequately
+    identified, available, or produced at a convenient place.
+  - >-
+    It does not determine effective service or calculate the five-day date. It
+    does not cover later production, copying, court controls, safe keeping,
+    sanctions, other timetables, or official forms.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK298

@@ -1,0 +1,55 @@
+issue_id: issue.appellate-intervention-decision-maker
+name: Appellate intervention decision-maker
+scope: >-
+  Who may grant leave to intervene as an added party or friend of the court in
+  the Divisional Court or Court of Appeal under Rule 13.03.
+aliases:
+  - Divisional Court intervention panel Chief Justice designated judge
+  - Court of Appeal intervention decision maker
+  - appellate added party friend court leave
+  - Associate Chief Justice intervention authority
+stages:
+  - seeking intervention in an appellate court
+postures:
+  - added-party or friend-of-court intervention is sought in the Divisional Court
+  - added-party or friend-of-court intervention is sought in the Court of Appeal
+entry_cues:
+  - panel of appellate court may grant leave
+  - applicable Chief Justice or Associate Chief Justice
+  - judge designated by either
+  - distinguish Divisional Court from Court of Appeal
+governing_tests:
+  - Is intervention sought in the Divisional Court or Court of Appeal?
+  - Is the proposed role added party or friend of the court?
+  - >-
+    Is leave being considered by a panel, the applicable Chief Justice or
+    Associate Chief Justice, or a designated judge?
+factual_forks:
+  - Either appellate court permits both intervention roles.
+  - The listed Chief Justice and Associate Chief Justice differ by court.
+  - A panel or a judge designated by either listed chief judicial officer may grant leave.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.parties-and-joinder
+  - relation: affects
+    target_kind: issue
+    target_id: issue.appeals-and-review
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-13.03
+completeness_items:
+  - Both intervention roles and every Divisional Court decision-maker under subrule 13.03 (1).
+  - Both intervention roles and every Court of Appeal decision-maker under subrule 13.03 (2).
+limits:
+  - >-
+    This room does not establish appellate jurisdiction, choose a decision-maker,
+    assess intervention grounds, grant leave, define participation, or decide an appeal.
+  - >-
+    It does not move, designate a judge, add a party, invite argument, hear a
+    motion, or make an order.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK111

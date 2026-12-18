@@ -1,0 +1,54 @@
+issue_id: issue.email-service-message-content
+name: Email-service message content
+scope: >-
+  Required sender, transmission, and problem-contact information in an email
+  carrying a document served under the Rules under Rule 16.06.1 (1).
+aliases:
+  - service email sender name address phone email
+  - email transmission date time required
+  - transmission problem contact name telephone
+  - document attached email service contents
+stages:
+  - preparing an email for document service
+postures:
+  - the Rules authorize service of a document by email
+  - the service email and attachment are being prepared or assessed
+entry_cues:
+  - sender identity and contact details
+  - date and time of transmission
+  - transmission-problem contact
+  - document attached to email
+governing_tests:
+  - Is a document being served by email under the Rules?
+  - Does the email identify the sender and every required contact detail?
+  - Does it state the transmission date and time?
+  - Does it identify a person and telephone number for transmission problems?
+factual_forks:
+  - Sender information has four required fields.
+  - Transmission information and problem-contact information are separate fields.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.ordinary-document-recipient-and-delivery-methods
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.alternative-email-service-on-ontario-public-offices
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-16.06.1
+completeness_items:
+  - Every sender field under clause 16.06.1 (1) (a).
+  - Transmission date and time under clause 16.06.1 (1) (b).
+  - Problem-contact name and telephone number under clause 16.06.1 (1) (c).
+limits:
+  - >-
+    This room does not determine email authorization, address accuracy,
+    transmission, receipt, service effectiveness, or information sufficiency.
+  - >-
+    It does not draft or send an email, attach or serve a document, supply
+    contact information, monitor transmission, or create proof of service.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK145

@@ -1,0 +1,57 @@
+issue_id: issue.toronto-associate-judge-reference-proceedings
+name: Toronto associate-judge reference proceedings
+scope: >-
+  Toronto's request, assignment, case-conference, directions-motion, and
+  hearing-scheduling route for a civil reference before an associate judge.
+stages:
+  - after entry of the judgment directing a civil reference
+  - arranging directions and the reference hearing
+postures:
+  - a civil reference is requested
+  - an entered judgment is available
+  - an associate judge has been assigned
+factual_forks:
+  - The request is emailed with the entered judgment.
+  - An associate judge is assigned to the reference.
+  - The assigned coordinator arranges a scheduling case conference.
+  - The conference schedules the directions motion and reference hearing.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: affects
+    target_kind: issue
+    target_id: issue.directing-a-reference
+  - relation: affects
+    target_kind: issue
+    target_id: issue.reference-directions-and-participation
+  - relation: affects
+    target_kind: issue
+    target_id: issue.motions-and-reports-on-a-reference
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-civil-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-civil-48-associate-judge-reference-proceedings
+completeness_items:
+  - Email request and entered-judgment attachment.
+  - Associate-judge assignment and coordinator.
+  - Case conference scheduling the directions motion and reference hearing.
+  - Links to the shared Rules 54 and 55 reference lifecycle.
+limits:
+  - >-
+    This room does not interpret the judgment, determine whether a reference
+    was directed, select an associate judge, or decide conference directions.
+  - >-
+    It does not prepare, enter, email, assign, schedule, conference, conduct,
+    report on, confirm, or decide a reference.
+coverage: reviewed
+as_of_date: 2025-10-14
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-toronto-region/#D3_Civil_Matters_before_an_Associate_Judge

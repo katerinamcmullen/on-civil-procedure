@@ -1,0 +1,63 @@
+issue_id: issue.place-of-commencement-and-mortgage-county
+name: Place of commencement and mortgage county
+scope: >-
+  Choosing and naming the county of commencement when another enactment fixes
+  place, when a rational connection is required, or when an originating process
+  contains a mortgage-related claim under Rule 13.1.01.
+aliases:
+  - civil proceeding county place commencement
+  - statute rule requires particular county originating process
+  - rational connection county transfer factors
+  - mortgage debt possession property designated county
+stages:
+  - selecting the court office and county at commencement
+postures:
+  - another statute or rule fixes the county for commencement, trial, or hearing
+  - no enactment fixes place and a rational connection must be assessed
+  - the originating process contains a mortgage-related claim
+entry_cues:
+  - commence at court office in required county
+  - name county in originating process
+  - rational connection based on transfer factors
+  - regional senior judge designation for mortgage claims
+governing_tests:
+  - Does a statute or rule require commencement, bringing, trial, or hearing in a particular county?
+  - If not, which county has a rational connection under the referenced transfer factors?
+  - Does the originating process contain a claim relating to a mortgage?
+  - Which county in the property's region has the regional senior judge designated for those claims?
+  - Is the selected county named in the originating process?
+factual_forks:
+  - A mandatory-place enactment controls before the rational-connection route.
+  - Without a mandatory place, rational connection is assessed using the Rule 13.1.02 factors.
+  - A mortgage-related claim uses the designated county in a region where the property lies.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.jurisdiction-and-forum
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.party-motion-to-transfer-county
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.interest-of-justice-county-transfer-factors
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-13.1.01
+completeness_items:
+  - Mandatory-county trigger, court office, and naming requirement under subrule 13.1.01 (1).
+  - Rational-connection route and naming requirement under subrule 13.1.01 (2).
+  - >-
+    Mortgage-claim scope, property location, region, and designation route under
+    subrule 13.1.01 (3).
+limits:
+  - >-
+    This room does not interpret another statute or rule, determine rational
+    connection, classify a mortgage claim, locate property, or identify a designation.
+  - >-
+    It does not choose a court office, commence or issue a proceeding, draft an
+    originating process, name a county, or transfer a matter.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK114

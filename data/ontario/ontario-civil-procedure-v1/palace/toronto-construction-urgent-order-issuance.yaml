@@ -1,0 +1,49 @@
+issue_id: issue.toronto-construction-urgent-order-issuance
+name: Toronto construction urgent-order issuance
+scope: >-
+  Civil Intake and portal alternatives, time-sensitive marking, urgent email
+  notice, and local-courthouse treatment for urgently issuing and entering an
+  order granted on a Toronto construction-lien motion.
+stages:
+  - urgently issuing and entering a granted construction-lien order
+postures:
+  - the order was granted under a Toronto file number
+  - the order was granted in a non-Toronto action heard in Toronto with leave
+factual_forks:
+  - A Toronto-file order may use Civil Intake or the time-sensitive portal route.
+  - A portal request is paired with an urgent-subject email notice.
+  - A non-Toronto order is issued and entered where its action began.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: affects
+    target_kind: issue
+    target_id: issue.order-issuance-and-delivery
+  - relation: affects
+    target_kind: issue
+    target_id: issue.ontario-courts-public-portal
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-construction-14-urgent-and-nontoronto-orders
+completeness_items:
+  - Toronto file-number prerequisite.
+  - Civil Intake and time-sensitive portal alternatives.
+  - Additional urgent-subject email notice.
+  - Local issuance and entry for a non-Toronto action heard in Toronto with leave.
+limits:
+  - >-
+    This room does not determine urgency, grant or content of an order, file
+    location, leave, portal acceptance, or whether issuing and entry occurred.
+  - >-
+    It does not prepare, bring, submit, flag, email, issue, enter, deliver, or
+    enforce an order.
+coverage: reviewed
+as_of_date: 2025-10-14
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-toronto-region/#J_Procedures_for_Actions_Governed_by_the_Construction_Act

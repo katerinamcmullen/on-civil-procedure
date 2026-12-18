@@ -1,0 +1,45 @@
+issue_id: issue.toronto-class-action-case-management-conference
+name: Toronto class-action case-management conference
+scope: >-
+  Written request, judicial-assistant email route, available-date and attendee
+  details, and return confirmation for a Toronto class-action case-management
+  conference.
+stages:
+  - requesting and arranging a class-action case-management conference
+postures:
+  - a Class Action Case Management Judge has been assigned
+  - a party seeks a case-management conference
+factual_forks:
+  - The requesting party writes to the assigned judge's judicial assistant.
+  - The request supplies available dates and every attending party.
+  - The court confirms the arrangements by return email.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.toronto-class-action-motion-mode-and-materials
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-class-5-to-6-case-management-conference
+completeness_items:
+  - Requesting party and assigned judicial-assistant channel.
+  - Available dates and attending parties.
+  - Court confirmation by return email.
+limits:
+  - >-
+    This room does not determine conference need, date availability, required
+    attendees, request sufficiency, approval, agenda, or outcome.
+  - >-
+    It does not email, arrange, confirm, convene, attend, case-manage, or decide
+    a conference or class action.
+coverage: reviewed
+as_of_date: 2025-10-14
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-toronto-region/#I3_Case_Management_Conferences

@@ -1,0 +1,41 @@
+issue_id: issue.central-south-mortgage-commencement
+name: Central South mortgage commencement
+scope: >-
+  The seven designated commencement places for a mortgage proceeding concerning
+  property anywhere in Central South.
+stages:
+  - selecting a Central South mortgage-proceeding commencement place
+postures:
+  - mortgaged property is located in Central South
+factual_forks:
+  - Any one of seven designated places may be used for property anywhere in the region.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: affects
+    target_kind: issue
+    target_id: issue.place-of-commencement-and-mortgage-county
+  - relation: affects
+    target_kind: issue
+    target_id: issue.mortgage-action-scope-and-default-reference
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-south-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-south-pd-199
+completeness_items:
+  - All seven designated places.
+  - Region-wide property coverage and Rule 13.1.01 (3) basis.
+limits:
+  - >-
+    This room does not classify a mortgage proceeding, locate property, or
+    select a commencement place.
+  - It does not commence, issue, file, transfer, or decide a proceeding.
+coverage: reviewed
+as_of_date: 2025-12-02
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-for-the-central-south-region/#K_Mortgage_Proceedings

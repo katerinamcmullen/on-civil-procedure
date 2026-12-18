@@ -1,0 +1,54 @@
+issue_id: issue.motion-conversion-and-trial-of-issue
+name: Motion conversion and trial of an issue
+scope: >-
+  The Rule 37.13 (2) to (4) routes for converting a motion into one for
+  judgment or directing a trial of an issue, the imported Rule 38.10 treatment,
+  and the estate-motion exclusion.
+aliases:
+  - Rule 37.13 convert motion to motion for judgment
+  - motion judge directs trial of issue
+  - Rule 38.10 issue treated as action
+  - estate motion Rule 74 74.1 or 75 exception
+stages:
+  - selecting a further disposition route
+postures:
+  - conversion into a motion for judgment may be proper
+  - a trial of an issue may be required
+  - the motion concerns a listed estate matter
+entry_cues:
+  - proper case conversion to judgment motion
+  - just directions and adjournment to trial judge
+  - Rule 38.10 applied with necessary modifications
+  - estate-motion exclusion from trial-of-issue route
+governing_tests:
+  - Is conversion into a motion for judgment proper?
+  - Should a trial of an issue be directed with just directions?
+  - Does the resulting issue receive the modified Rule 38.10 treatment?
+  - Is this a motion under Rule 74, 74.1, or 75?
+factual_forks:
+  - Conversion to a judgment motion and trial of an issue are distinct routes.
+  - A directed trial is adjourned for disposition by the trial judge.
+  - The trial-of-issue route and imported treatment do not apply to listed estate motions.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.motions-and-applications
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-37.13
+completeness_items:
+  - Both judge-only routes and the directed-trial consequences in subrule 37.13 (2).
+  - Modified Rule 38.10 treatment under subrule 37.13 (3).
+  - The complete Rule 74, 74.1, and 75 estate-motion exclusion in subrule 37.13 (4).
+limits:
+  - >-
+    This room does not decide propriety, identify a trial issue, supply just
+    directions, apply Rule 38.10, or classify an estate motion.
+  - >-
+    It does not convert a motion, direct or conduct a trial, adjourn a motion,
+    decide judgment, or cover the remaining Rule 38 trial procedure.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK379

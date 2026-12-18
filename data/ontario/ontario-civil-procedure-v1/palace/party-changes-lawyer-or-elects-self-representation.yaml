@@ -1,0 +1,62 @@
+issue_id: issue.party-changes-lawyer-or-elects-self-representation
+name: Party changes lawyer or elects self-representation
+scope: >-
+  Party-initiated change or appointment of lawyer of record, or election to act
+  in person, including notice, service, filing, proof, contact details, and
+  mandatory-representation limits under Rule 15.03 (1) to (3).
+aliases:
+  - change lawyer of record serve file proof
+  - acting in person appoint lawyer notice
+  - lawyer client elect self representation
+  - address for service telephone new lawyer
+stages:
+  - changing a party's representation status
+postures:
+  - a represented party changes lawyer of record
+  - a self-represented party appoints lawyer of record
+  - a represented party elects to act personally
+entry_cues:
+  - serve existing lawyer and every other party
+  - file prescribed notice with proof of service
+  - new lawyer name address telephone
+  - personal address for service and telephone
+  - mandatory representation remains controlling
+governing_tests:
+  - Is the party changing, appointing, or ceasing to use a lawyer of record?
+  - Which persons must receive the prescribed notice?
+  - Was the notice filed with proof of service?
+  - Does it contain the required lawyer or party contact details?
+  - Do the disability, representative-capacity, or corporate restrictions bar acting in person?
+factual_forks:
+  - Changing lawyers requires service on the old lawyer and every other party.
+  - Appointment from self-representation requires service on every other party.
+  - Election to act personally also requires service on the lawyer and every other party.
+  - Mandatory-representation rules limit the self-representation route.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.required-lawyer-self-representation-and-limited-scope
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.lawyer-lien-after-representation-change
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-15.03
+completeness_items:
+  - Recipients, filing, proof, notice, and contact details under subrule 15.03 (1).
+  - Appointment recipients, filing, proof, notice, and contact details under subrule 15.03 (2).
+  - >-
+    Mandatory-representation qualification and every self-representation
+    notice element under subrule 15.03 (3).
+limits:
+  - >-
+    This room does not identify an exact prescribed form, determine eligibility,
+    authority, effective service, filing acceptance, or professional obligations.
+  - >-
+    It does not create or link form records, retain or remove a lawyer, serve or
+    file notice, change record status, or act for a party.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK132

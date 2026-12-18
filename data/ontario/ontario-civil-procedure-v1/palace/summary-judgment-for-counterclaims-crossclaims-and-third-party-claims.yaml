@@ -1,0 +1,42 @@
+issue_id: issue.summary-judgment-for-counterclaims-crossclaims-and-third-party-claims
+name: Summary judgment for counterclaims, crossclaims, and third party claims
+scope: >-
+  Application of Rules 20.01 to 20.08 with necessary modifications to
+  counterclaims, crossclaims, and third party claims under Rule 20.09.
+aliases:
+  - summary judgment counterclaim crossclaim third party claim
+  - Rule 20 necessary modifications related claims
+  - summary dismissal related claim
+stages:
+  - applying summary judgment to a related claim
+postures:
+  - a counterclaim, crossclaim, or third party claim is to be summarily decided
+entry_cues:
+  - related-claim summary judgment
+  - necessary modifications to Rules 20.01 to 20.08
+governing_tests:
+  - Is summary judgment sought on a counterclaim, crossclaim, or third party claim?
+  - What necessary modifications does that related-claim posture require?
+factual_forks:
+  - The ordinary Rule 20 lifecycle extends across all three related claims.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.summary-judgment-movants-timing-and-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-20.09
+completeness_items:
+  - Every related-claim route and the necessary-modifications rule.
+limits:
+  - >-
+    This room does not characterize a related claim, derive necessary
+    modifications, decide the motion, or determine which procedural step applies.
+  - >-
+    It does not plead, defend, or summarily decide a related claim, amend a
+    record, grant judgment, dismiss a claim, or make an order.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK180

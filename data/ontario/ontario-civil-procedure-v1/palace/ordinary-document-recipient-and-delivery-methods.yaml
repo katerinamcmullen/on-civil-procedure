@@ -1,0 +1,59 @@
+issue_id: issue.ordinary-document-recipient-and-delivery-methods
+name: Ordinary-document recipient and delivery methods
+scope: >-
+  When non-originating documents require personal service, who receives an
+  ordinary document, available methods for self-represented parties and
+  nonparties, and late-day electronic deemed service under Rule 16.01 (3) and
+  (4).
+aliases:
+  - other document need not personal service unless rule order
+  - represented party serve lawyer of record Rule 16.05
+  - self represented party nonparty mail personal exchange email
+  - electronic exchange email after four deemed following day
+stages:
+  - serving a document after commencement
+postures:
+  - a Rule or order may require personal service
+  - the recipient is represented by a lawyer
+  - the recipient acts in person or is not a party
+  - electronic service occurs after 4 p.m.
+entry_cues:
+  - ordinary rather than originating document
+  - service on the party's lawyer
+  - last address or email for service
+  - electronic document exchange membership
+  - following-day deemed service
+governing_tests:
+  - Does a Rule or order require personal or alternative service?
+  - Does the recipient have a lawyer?
+  - Is the recipient self-represented or a nonparty?
+  - Which mail, personal, exchange, or email method applies?
+  - Was electronic service made between 4 p.m. and midnight?
+factual_forks:
+  - Personal service is exceptional for documents outside originating process.
+  - A represented party is served through the lawyer.
+  - A self-represented party or nonparty has four stated delivery routes.
+  - Late-day electronic exchange or email service shifts to the next day.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.service
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-16.01
+completeness_items:
+  - Default personal-service rule and exceptions under subrule 16.01 (3).
+  - Represented-party recipient and Rule 16.05 route under clause 16.01 (4) (a).
+  - Every recipient, address fallback, method, and late-day rule under clause 16.01 (4) (b).
+limits:
+  - >-
+    This room does not classify a document or recipient, determine a valid
+    address, verify exchange membership, validate service, or calculate time.
+  - >-
+    It does not serve, mail or email a document, subscribe to an exchange,
+    contact a lawyer or party, file proof, or change a deemed date.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK139

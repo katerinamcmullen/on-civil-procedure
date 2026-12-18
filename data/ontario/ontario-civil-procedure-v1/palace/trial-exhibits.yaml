@@ -1,0 +1,53 @@
+issue_id: issue.trial-exhibits
+name: Trial exhibits
+scope: >-
+  Marking, numbering, listing, custody, early return, and ordinary return of
+  trial exhibits under Rule 52.04.
+aliases:
+  - Rule 52.04 Exhibits
+stages:
+  - trial
+  - after trial judgment
+  - appeal period
+postures:
+  - an item is put in evidence as an exhibit
+  - an exhibit list is being maintained
+  - return of an exhibit is requested after judgment
+  - the appeal period is running or an appeal is pending
+entry_cues:
+  - Rule 52.04 exhibit marking and numbering
+  - Rule 52.04 registrar exhibit list
+  - Rule 52.04 custody and return of exhibits
+governing_tests:
+  - Who put the exhibit in evidence and, if different, who produced it?
+  - Has trial judgment been given?
+  - Has every represented party consented to an early return?
+  - Has the appeal period expired or an appeal been disposed of?
+factual_forks:
+  - Exhibits are consecutively marked and numbered and entered on the registrar's list.
+  - Early return after judgment requires both a requisition and filed consent.
+  - Otherwise, custody continues through the appeal period or disposition of an appeal.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.trial-and-evidence
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-52.04
+completeness_items:
+  - Consecutive marking and numbering and the registrar's list under subrule 52.04 (1).
+  - Early return after judgment under subrule 52.04 (2).
+  - Custody through the appeal window and subsequent return under subrules 52.04 (3) and (4).
+limits:
+  - >-
+    This room does not decide whether an item is admissible, has been put in
+    evidence, is an exhibit, or was adequately described or authenticated.
+  - >-
+    It does not treat production, uploading, or filing as admission or exhibit
+    marking and does not cover exhibit preparation, storage logistics, or an
+    appellate court's procedures.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK501

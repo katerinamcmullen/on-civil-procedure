@@ -1,0 +1,50 @@
+issue_id: issue.parties-and-joinder
+name: Parties and joinder
+scope: >-
+  Questions about who participates in an Ontario Superior Court civil
+  proceeding and in what capacity, including joined claims or parties,
+  representation, intervention, substitution, and changes in participation.
+aliases:
+  - adding or removing a party
+  - joining claims or proceedings
+  - litigation guardian or representative party
+  - intervention in a civil proceeding
+stages:
+  - before commencement
+  - pleadings
+  - during the proceeding
+postures:
+  - participants or capacities being identified
+  - a person seeks to join or leave the proceeding
+  - a party's identity, capacity, or representation has changed
+entry_cues:
+  - who should participate in the proceeding
+  - whether claims or parties should proceed together or separately
+  - whether a party needs a representative
+  - whether a non-party seeks to participate
+  - whether a party must be added, removed, corrected, or substituted
+rule_groups:
+  - "5"
+  - "6"
+  - "6.1"
+  - "7"
+  - "8"
+  - "9"
+  - "10"
+  - "11"
+  - "12"
+  - "13"
+  - "15"
+limits:
+  - >-
+    This room does not decide who is a necessary or proper party, whether
+    joinder, intervention, substitution, representation, or a separate hearing
+    is available, or whether court approval is required.
+  - >-
+    It does not resolve capacity, standing, service, pleading amendments,
+    limitation consequences, prejudice, costs, or the merits of any claim.
+coverage: skeleton
+as_of_date: 2026-07-30
+verified_on: 2026-08-04
+verification_status: needs_review
+official_source: https://www.ontario.ca/laws/regulation/900194

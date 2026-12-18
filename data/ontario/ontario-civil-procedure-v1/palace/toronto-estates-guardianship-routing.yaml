@@ -1,0 +1,72 @@
+issue_id: issue.toronto-estates-guardianship-routing
+name: Toronto Estates guardianship routing
+scope: >-
+  Estates-versus-Civil List routing, commencement, hearing, screening, plan,
+  advice, and passing-of-accounts directions for property guardianship matters.
+stages:
+  - commencing or scheduling a property-guardianship application
+  - seeking post-appointment advice or passing accounts
+postures:
+  - a personal-injury claim is contemplated, unresolved, or settled
+  - a Rule 7.08 settlement judge may practically hear the guardianship application
+  - a guardian seeks advice, a plan amendment, or to pass accounts
+factual_forks:
+  - Guardianship applications remain subject to their legislation and Rule 38.
+  - >-
+    Subject to the settled-disability route, an application is commenced
+    through the public portal or in person at the Estates Office; its
+    confirmation states whether it is opposed and estimates at least 30 minutes.
+  - A contemplated or unresolved personal-injury claim may still use the Estates List.
+  - A settled disability claim without a property guardian ordinarily uses the Civil List.
+  - >-
+    After appointment, a guardian may seek Estates List advice or directions
+    about duties or plan amendments and brings a passing-of-accounts application there.
+  - >-
+    Estates List guardianship is oral at or after 10:00 a.m.; counsel ensures
+    that the Public Guardian and Trustee screening letter and current plan material are available.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: affects
+    target_kind: issue
+    target_id: issue.application-rule-scope-and-judge
+  - relation: affects
+    target_kind: issue
+    target_id: issue.settlement-approval-for-party-under-disability
+  - relation: affects
+    target_kind: issue
+    target_id: issue.disability-settlement-written-hearing-and-public-office-report
+  - relation: affects
+    target_kind: issue
+    target_id: issue.passing-accounts-applicability-and-accounting-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-estates-27-to-32-guardianship-routing
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-38.02
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-7.08
+completeness_items:
+  - Governing-legislation and Rule 38 overlay.
+  - Ordinary commencement and hearing-duration information.
+  - Every personal-injury and Rule 7.08 routing branch.
+  - Advice, plan, passing-accounts, oral-hearing, screening, and current-plan requirements.
+limits:
+  - >-
+    This room does not determine capacity, guardianship need, claim or
+    settlement status, proper list, evidence sufficiency, or appointment terms.
+  - >-
+    It does not commence, appoint, advise, amend a plan, pass accounts, schedule,
+    or conduct a hearing, and it does not link an official form.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-toronto-region/#D_Guardianship_Applications

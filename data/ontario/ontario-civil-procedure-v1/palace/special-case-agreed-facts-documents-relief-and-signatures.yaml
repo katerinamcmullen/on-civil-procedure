@@ -1,0 +1,51 @@
+issue_id: issue.special-case-agreed-facts-documents-relief-and-signatures
+name: Special-case agreed facts, documents, relief, and signatures
+scope: >-
+  The agreed facts, necessary documents, agreed relief, and lawyer-signature
+  contents of the prescribed special case under Rule 22.04.
+aliases:
+  - prescribed special case content
+  - concise agreed material facts necessary determination
+  - refer include necessary documents
+  - agreed relief law question lawyer signatures
+stages:
+  - preparing the agreed special-case record
+postures:
+  - the parties have concurred on the question and supporting record
+entry_cues:
+  - concise agreed facts
+  - copied necessary documents
+  - agreed relief following determination
+  - signatures of parties' lawyers
+governing_tests:
+  - Are all necessary agreed material facts stated concisely?
+  - Are all necessary documents identified and copied?
+  - Does the record state the relief agreed to follow the law determination?
+  - Have the parties' lawyers signed it?
+factual_forks:
+  - Facts, documents, relief, and signatures are separate required components.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.special-case-party-agreement-and-efficiency-gate
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.special-case-hearing-inferences-and-disposition
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-22.04
+completeness_items:
+  - Every fact, agreement, necessity, concision, document, and copy element.
+  - Agreed relief, law-question determination, and lawyer-signature elements.
+limits:
+  - >-
+    This room does not determine materiality, necessity, factual agreement,
+    legal relief, signature authority, or whether the record is sufficient.
+  - >-
+    It does not draft or sign a special case, collect documents, obtain
+    agreement, file material, answer the law question, or make an order.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK189

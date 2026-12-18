@@ -1,0 +1,54 @@
+issue_id: issue.central-west-trial-list-assignment-and-restoration
+name: Central West trial-list assignment and restoration
+scope: >-
+  Post-set-down leave, Assignment Court identification and readiness, trial-list
+  placement or strike, and the consent route to seek restoration.
+stages:
+  - proceeding after setting down for a Central West civil trial
+  - attending Assignment Court or seeking restoration to the trial list
+postures:
+  - a party seeks further discovery or an interlocutory motion after setting down
+  - an Assignment Court date has been provided
+  - the action is placed on or struck from the trial list
+  - all parties consent and are ready to seek restoration
+factual_forks:
+  - A party who set the action down or consented to it needs leave, granted rarely, for further discovery or an interlocutory motion.
+  - Where the Registrar provides an Assignment Court date, the party who set the action down identifies every interested party.
+  - Placement deems all parties ready for trial.
+  - A struck action needs Rule 48.11 leave to return.
+  - A consent readiness request may avoid another attendance before the next Assignment Court.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.central-west-pretrial-scheduling-report-and-experts
+  - relation: affects
+    target_kind: issue
+    target_id: issue.discovery-after-setting-down
+  - relation: affects
+    target_kind: issue
+    target_id: issue.trial-list-placement-readiness-and-progression
+  - relation: affects
+    target_kind: issue
+    target_id: issue.trial-list-carryover-and-relisting-after-strike
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-west-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-west-pd-111-to-114-trial-list
+completeness_items:
+  - Post-set-down leave rarity.
+  - Assignment Court party identification, placement, strike, and readiness.
+  - Rule 48.11 restoration and consent readiness request route.
+limits:
+  - This room does not determine leave, exceptional circumstances, consent, or readiness.
+  - It does not set down, identify parties, place, strike, restore, schedule, or conduct court.
+coverage: reviewed
+as_of_date: 2026-06-01
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-for-the-central-west-region/#A_Setting_Down_for_Trial_and_Assignment_Court

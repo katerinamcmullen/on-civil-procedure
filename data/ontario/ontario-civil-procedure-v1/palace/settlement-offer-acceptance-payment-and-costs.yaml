@@ -1,0 +1,72 @@
+issue_id: issue.settlement-offer-acceptance-payment-and-costs
+name: Settlement-offer acceptance, payment, and costs
+scope: >-
+  Rule 49.07's acceptance route, original-offer survival after rejection or
+  counter-offer, payment terms, default costs, judgment, and payment-out routes.
+aliases:
+  - Rule 49.07 accept offer to settle
+  - original offer survives rejection or unaccepted counteroffer
+  - acceptance by payment into court or trustee
+  - accepted offer silent on costs
+  - incorporate accepted terms into judgment
+stages:
+  - accepting an outstanding offer
+  - implementing accepted terms
+postures:
+  - the recipient wants to accept before withdrawal or claim disposal
+  - the recipient earlier rejected or made an unaccepted counter-offer
+  - an offer or acceptance requires payment into court or to a trustee
+  - an accepted offer does not address costs
+entry_cues:
+  - serve acceptance on offering party
+  - original offer remains open after rejection or counter-offer
+  - payment and notice complete acceptance
+  - plaintiff costs to offer or acceptance service date
+  - judgment incorporation and payment out by consent or order
+governing_tests:
+  - Was acceptance served before withdrawal or court disposal of the claim?
+  - Did an earlier rejection or unaccepted counter-offer occur while the original remained open?
+  - Does the plaintiff's offer make payment and notice part of acceptance?
+  - Did the plaintiff condition acceptance of a defendant's money offer on payment?
+  - If costs are omitted, who made the offer and which service date controls?
+  - Should accepted terms enter judgment, or paid-in money be released by consent or order?
+factual_forks:
+  - Rejection or an unaccepted counter-offer does not itself terminate the original offer.
+  - Payment mechanics differ between a plaintiff's payment-term offer and conditional acceptance.
+  - An accepted offer silent on costs gives the plaintiff costs to one of two service dates.
+  - Court incorporation and payment-out remain separate implementation routes.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.settlement-and-offers
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.accepted-settlement-offer-noncompliance-remedies
+  - relation: affects
+    target_kind: issue
+    target_id: issue.payment-into-court-notice-receipts-and-legacy-transfer
+  - relation: affects
+    target_kind: issue
+    target_id: issue.motion-and-settlement-costs
+  - relation: affects
+    target_kind: issue
+    target_id: issue.judgment-orders-and-costs
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-49.07
+completeness_items:
+  - Initial and post-rejection acceptance routes and every termination condition.
+  - Both payment-to-court or trustee branches, notice, and nonpayment consequence.
+  - Both silent-costs dates, judgment incorporation, and payment-out routes.
+limits:
+  - >-
+    This room does not determine acceptance, withdrawal, disposal, payment,
+    notice, costs entitlement or amount, term meaning, consent, or judgment terms.
+  - >-
+    It does not serve acceptance, transfer or release money, assess costs,
+    incorporate terms, enter judgment, or link an official acceptance form.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK466

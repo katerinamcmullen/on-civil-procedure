@@ -1,0 +1,59 @@
+issue_id: issue.small-estate-beneficiary-notification
+name: Small estate beneficiary notification
+scope: >-
+  Pre-filing waiting period, beneficiary and representative recipients,
+  additional value statement, and delivery methods under Rule 74.1.03 (2) to
+  (7).
+aliases:
+  - notify beneficiaries before small estate filing
+  - small estate minor unborn incapable beneficiary
+  - small estate thirty-day wait
+stages:
+  - notifying interested persons
+  - waiting to file the certificate application
+postures:
+  - beneficiaries must receive the application and applicable will material
+  - a beneficiary is a minor unborn unascertained or mentally incapable
+  - the applicant is calculating the earliest filing date
+entry_cues:
+  - every person entitled to estate distribution
+  - Children’s Lawyer or Public Guardian and Trustee
+  - parent guardian or property attorney
+  - email mail or courier
+governing_tests:
+  - Did every distribution beneficiary receive the application and applicable will material?
+  - Were documents redirected or additionally sent for a minor, unborn or unascertained beneficiary, or mentally incapable beneficiary?
+  - Was an estimated interest value supplied to a public representative when the application did not disclose it?
+  - Were documents sent to a last known email or physical address by a permitted method?
+  - Have at least 30 days passed after all applicable notification requirements were met?
+factual_forks:
+  - A minor is not sent the documents directly; a parent or guardian and the Children’s Lawyer receive them instead.
+  - Unborn or unascertained beneficiaries add the Children’s Lawyer as recipient.
+  - Representation for a mentally incapable beneficiary follows the guardian, authorized attorney, then Public Guardian and Trustee sequence.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.small-estate-definition-and-rule-choice
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.small-estate-certificate-issuance
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-74.1.03
+completeness_items:
+  - Thirty-day pre-filing period under subrule 74.1.03 (2).
+  - Ordinary beneficiary material under subrule 74.1.03 (3).
+  - Minor, unborn, unascertained, and incapable-beneficiary routes under subrules 74.1.03 (4) to (6.1).
+  - Permitted sending methods under subrule 74.1.03 (7).
+limits:
+  - >-
+    This room does not identify all beneficiaries, determine capacity or
+    representation authority, value an interest, prove receipt, or calculate a
+    date from incomplete facts.
+  - >-
+    It does not send documents or create beneficiary or form records.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK693

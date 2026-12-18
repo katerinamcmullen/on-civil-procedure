@@ -1,0 +1,74 @@
+issue_id: issue.motion-material-service-filing-and-deadlines
+name: Motion-material service, filing, and deadlines
+scope: >-
+  The Rule 37.10 moving- and responding-party requirements for serving and
+  filing motion records, factums, and compulsion charts, including proof,
+  hearing-office, lead-period, and court-file rules.
+aliases:
+  - Rule 37.10 serve and file motion record
+  - moving record seven days responding record four days
+  - court file requested or requisitioned for motion
+  - motion factum seven and four day deadlines
+  - refusals undertakings chart seven and four day sequence
+stages:
+  - serving and filing motion materials
+postures:
+  - a moving party must serve and file its motion record
+  - a responding party considers the moving record incomplete
+  - a moving or responding party must or chooses to serve a factum
+  - a motion seeks to compel examination answers or undertakings
+entry_cues:
+  - motion record proof of service seven days before hearing
+  - responding motion record four days before hearing
+  - court file not placed before motion adjudicator by default
+  - moving and responding factum deadlines
+  - moving chart and completed responding chart deadlines
+governing_tests:
+  - >-
+    Did the moving party serve and file its record with proof at least seven
+    days before the hearing?
+  - Is a responding record needed because served material is incomplete?
+  - Was each required or chosen factum served and filed by the party-specific lead period?
+  - Were the moving and completed responding charts served and filed on time?
+  - Was the court file requested by the adjudicator or requisitioned by a party?
+factual_forks:
+  - Moving and responding records have seven- and four-day lead periods.
+  - A responding record is available only to supplement an incomplete moving record.
+  - Required and chosen factums use the same seven- and four-day party sequence.
+  - Compulsion charts add content-specific moving and responding obligations.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.motions-and-applications
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.noticed-motion-confirmation-and-consequences
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.written-motion-routes-and-response
+  - relation: affects
+    target_kind: issue
+    target_id: issue.computation-and-extension-of-time
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-37.10
+completeness_items:
+  - Moving-record service, filing, proof, office, timing, and court-file rules in subrule 37.10 (1).
+  - >-
+    Responding-record trigger, contents, service, filing, proof, office, and
+    timing in subrule 37.10 (3).
+  - Moving- and responding-party factum timing under subrules 37.10 (7) and (8).
+  - Provincial long-motion factum qualification to the Rule 37.10 baseline.
+  - Both parties' chart service, filing, proof, timing, and response under subrule 37.10 (10).
+limits:
+  - >-
+    This room does not determine completeness, service or filing validity,
+    whether a transcript or factum is usable, or whether chart answers suffice.
+  - >-
+    It does not calculate a lead period, serve or file material, requisition a
+    court file, compel an answer, decide a motion, or reproduce an official form.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK375

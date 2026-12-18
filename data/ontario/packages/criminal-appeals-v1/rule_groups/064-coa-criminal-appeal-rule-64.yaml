@@ -1,0 +1,41 @@
+rule_group_id: rule-group.coa-criminal-appeal-rules-64
+authority_id: authority.coa-criminal-appeal-rules
+number: '64'
+title: DEFINITIONS
+order: 64
+status: in_force
+official_locator: https://www.ontariocourts.ca/coa/criminal-appeal-rules/#64_DEFINITIONS
+provisions:
+- number: '64'
+  title: DEFINITIONS
+  order: 64
+  status: in_force
+  text: |-
+    In this part, where necessary:
+    (a) “hospital” includes an institution; and
+    (b) “person in charge” includes a senior official.
+  text_sha256: 89b00826b9f0b1a71530d511346d17a103eabd0779819c00ef6221287161814a
+  official_locator: https://www.ontariocourts.ca/coa/criminal-appeal-rules/#64_DEFINITIONS
+  root_source_lines:
+  - 1
+  passages:
+  - key: clause-a
+    kind: clause
+    label: (a)
+    pinpoint: rule 64 (a)
+    text: (a) “hospital” includes an institution; and
+    text_sha256: a77bc277f46b28c6f0b8d78e92084e546a7996dfec052e47215c2fd2770c680a
+    source_lines:
+    - 2
+  - key: clause-b
+    kind: clause
+    label: (b)
+    pinpoint: rule 64 (b)
+    text: (b) “person in charge” includes a senior official.
+    text_sha256: 7d22e64c8483365a11a8d0f75a421123e03c2b7cdc2d1740fcfe30600d6bb36e
+    source_lines:
+    - 3
+as_of_date: &id001 2026-09-01
+verified_on: *id001
+verification_status: verified
+official_source: https://www.ontariocourts.ca/coa/criminal-appeal-rules/#64_DEFINITIONS

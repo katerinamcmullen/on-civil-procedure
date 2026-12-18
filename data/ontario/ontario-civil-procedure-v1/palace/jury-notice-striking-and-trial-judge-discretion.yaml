@@ -1,0 +1,58 @@
+issue_id: issue.jury-notice-striking-and-trial-judge-discretion
+name: Jury-notice striking and trial-judge discretion
+scope: >-
+  Rule 47.02's Rules-based striking route, decision-maker for an
+  appropriateness challenge, and preserved trial-judge discretion after refusal.
+aliases:
+  - Rule 47.02 strike jury notice
+  - jury notice not delivered under Rule 47.01
+  - action ought to be tried without jury judge motion
+  - refused strike trial judge discretion
+stages:
+  - challenging a jury notice
+  - trial
+postures:
+  - a party challenges compliance with Rule 47.01
+  - a party says the action ought to be tried without a jury
+  - an earlier motion to strike was refused
+entry_cues:
+  - motion to strike noncompliant jury notice
+  - appropriateness motion made to a judge
+  - trial judge may still proceed without jury after refusal
+governing_tests:
+  - Was the jury notice delivered in accordance with Rule 47.01?
+  - Is the asserted ground that the action ought to be tried without a jury?
+  - Was a previous motion to strike refused?
+  - Is the trial judge considering a proper case for proceeding without a jury?
+factual_forks:
+  - Noncompliance with Rule 47.01 supplies a Rules-based striking ground.
+  - An appropriateness challenge must be decided by a judge.
+  - Refusal before trial does not exhaust the trial judge's discretion.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.trial-and-evidence
+  - relation: affects
+    target_kind: issue
+    target_id: issue.motions-and-applications
+  - relation: affects
+    target_kind: issue
+    target_id: issue.simplified-procedure-entry-reentry-and-abandonment
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-47.02
+completeness_items:
+  - The Rule 47.01 noncompliance ground in subrule 47.02 (1).
+  - The decision-maker and preserved trial-judge discretion in subrules (2) and (3).
+limits:
+  - >-
+    This room does not cover or determine any external statutory non-jury ground,
+    notice compliance, trial appropriateness, or whether discretion should be used.
+  - >-
+    It does not bring or decide a motion, strike a notice, select a jury, or
+    conduct the trial.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK443

@@ -1,0 +1,42 @@
+issue_id: issue.central-east-post-set-down-leave-rarity
+name: Central East post-set-down leave rarity
+scope: >-
+  The Central East qualification on the shared Rule 48.04 restriction against
+  further discovery or interlocutory motions after setting down for trial.
+stages:
+  - considering discovery or an interlocutory motion after setting down
+postures:
+  - a party set the action down or consented to trial-list placement
+  - that party seeks leave for a further restricted step
+factual_forks:
+  - The shared Rule 48.04 room supplies the restriction and statutory exceptions.
+  - The regional direction says leave is granted only in rare circumstances.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: affects
+    target_kind: issue
+    target_id: issue.discovery-after-setting-down
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-east-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-east-pd-135
+completeness_items:
+  - Regional rare-circumstances qualification.
+  - Shared Rule 48.04 restriction, preserved obligations, and no-leave routes.
+limits:
+  - >-
+    This room does not determine whether Rule 48.04 applies, whether a stated
+    exception controls, what circumstances are rare, or whether leave should issue.
+  - >-
+    It does not conduct discovery, bring or continue a motion, seek leave, or
+    make an order.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-for-the-central-east-region/#E_Setting_Down_for_Trial

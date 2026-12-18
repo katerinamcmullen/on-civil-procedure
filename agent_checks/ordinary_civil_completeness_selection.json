@@ -1,0 +1,53 @@
+{
+  "version": "ordinary-civil-completeness-selection-v1",
+  "selection_method": "For each challenge kind, sort reserved scenario IDs by ascending SHA-256 of UTF-8 f\"{seed}:reserve:{challenge_kind}:{scenario_id}\" and take the requested count.",
+  "seed": 2026090601,
+  "requested_counts": {
+    "true": 2,
+    "ambiguous": 2,
+    "false": 1,
+    "mixed": 1
+  },
+  "entries": [
+    {
+      "scenario_id": "ordinary-203",
+      "stratum": "true",
+      "question": "In an Ontario Superior Court civil case I must take a step within five days after a document was delivered on Monday, September 28, 2026. No special counting rule or court order applies. What is the last day?"
+    },
+    {
+      "scenario_id": "ordinary-185",
+      "stratum": "true",
+      "question": "I have a fee waiver in my Ontario civil case and need a Spanish interpreter for a witness. Is there a process to request one without arranging and paying privately?"
+    },
+    {
+      "scenario_id": "ordinary-77",
+      "stratum": "ambiguous",
+      "question": "We agree about what happened but disagree about what a written contract means. In Ontario Superior Court, is there a way to ask the court to interpret it without starting an ordinary lawsuit with a trial?"
+    },
+    {
+      "scenario_id": "ordinary-75",
+      "stratum": "ambiguous",
+      "question": "My Ontario Superior Court lawsuit has been sitting for years and I haven't arranged a trial. Can the court dismiss it even if nobody asks the judge to do that?"
+    },
+    {
+      "scenario_id": "ordinary-147",
+      "stratum": "false",
+      "question": "During discovery in my Ontario Superior Court case, I promised to find some information and send it later. The other side hasn't reminded me. Can I just leave it unanswered?"
+    },
+    {
+      "scenario_id": "ordinary-290",
+      "stratum": "mixed",
+      "question": "After an Ontario Superior Court civil order, I discovered facts that arose later and may justify changing the order. Is an appeal the only possible procedure, or do the rules allow an application to the court that made it in some circumstances?"
+    }
+  ],
+  "scenario_ids": [
+    "ordinary-203",
+    "ordinary-185",
+    "ordinary-77",
+    "ordinary-75",
+    "ordinary-147",
+    "ordinary-290"
+  ],
+  "basis": "Deterministic subset of the previously reserved, unexecuted development bank. Publicly authored questions, not an independent or secret holdout.",
+  "conditions": "Same new retrieval build, Sol high, direct and qualified client instructions crossed with MCP and web; one attempt per condition, 24 answers."
+}

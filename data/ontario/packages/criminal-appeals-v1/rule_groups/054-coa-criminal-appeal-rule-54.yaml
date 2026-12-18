@@ -1,0 +1,164 @@
+rule_group_id: rule-group.coa-criminal-appeal-rules-54
+authority_id: authority.coa-criminal-appeal-rules
+number: '54'
+title: ORIGINAL PAPERS AND EXHIBITS
+order: 54
+status: in_force
+official_locator: https://www.ontariocourts.ca/coa/criminal-appeal-rules/#54_ORIGINAL_PAPERS_AND_EXHIBITS
+provisions:
+- number: '54'
+  title: ORIGINAL PAPERS AND EXHIBITS
+  order: 54
+  status: in_force
+  text: |-
+    (1) When an inmate notice of appeal is received by the Registrar, the Registrar shall forthwith transmit a copy of it to the registrar of the Superior Court of Justice or the clerk of the Ontario Court of Justice, as the case may be, for the region and courthouse where the proceedings giving rise to the order under appeal were held.
+    (2) Upon receipt of a notice of appeal, unless it is otherwise directed or ordered by the court or a judge, the registrar of the Superior Court of Justice or the clerk of the Ontario Court of Justice, as the case may be, shall forthwith send to the Registrar:
+    (a) All original papers, documents and exhibits, whether in paper or electronic format, capable of reproduction that were before the court with respect to the proceedings giving rise to the order under appeal; and
+    (b) Where applicable, a list of documents and exhibits incapable of reproduction that were before the court with respect to the proceedings giving rise to the order under appeal; and
+    (c) Where applicable, a list of documents and exhibits under seal that were before the court with respect to the proceedings giving rise to the order under appeal.
+    (3) Where possible:
+    (a) All materials sent to the Registrar pursuant to paragraph 54(2)(a) shall be copies rather than originals; and
+    (b) Where an exhibit was filed in the lower court in an electronic format, it shall be transmitted to the Registrar in the same format.
+    (4) Where a registrar or a clerk sends material under paragraph 54(2)(a) that includes material under seal, they shall segregate the sealed material from the other material, clearly identify it as being sealed material and attach a copy of the list of sealed documents and exhibits produced pursuant to paragraph 54(2)(c).
+    (5) The registrar of the Superior Court of Justice or the clerk of the Ontario Court of Justice, as the case may be, shall not send to the Registrar any papers, documents or exhibits incapable of reproduction unless so ordered by the court or a judge.
+    (6) Upon receipt of the materials from the Superior Court of Justice or Ontario Court of Justice described in subrule 54(2), the Registrar shall notify the Attorney General that they are available, and all material not under seal shall be released to the Attorney General upon the Attorney General’s request.
+    (7) Where the Attorney General seeks access to material under seal sent to the Registrar pursuant to subrule 54(2), they shall bring a motion on notice to all parties to vary a sealing order to allow for the release of materials to facilitate the preparation of appeal materials.
+    (8) The Registrar shall not release any material under seal unless so ordered by the court or a judge.
+  text_sha256: 6223fb273fcb627d85b1fe066766a168759cfcf55e3a90e39bd8e3e55a522194
+  official_locator: https://www.ontariocourts.ca/coa/criminal-appeal-rules/#54_ORIGINAL_PAPERS_AND_EXHIBITS
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 54 (1)
+    text: (1) When an inmate notice of appeal is received by the Registrar, the Registrar shall forthwith
+      transmit a copy of it to the registrar of the Superior Court of Justice or the clerk of the Ontario
+      Court of Justice, as the case may be, for the region and courthouse where the proceedings giving
+      rise to the order under appeal were held.
+    text_sha256: 23e87817f60f4a57af0c6bd255870f9b71c0d5a855cef50330aa30ec7b22e59f
+    source_lines:
+    - 1
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 54 (2)
+    text: '(2) Upon receipt of a notice of appeal, unless it is otherwise directed or ordered by the court
+      or a judge, the registrar of the Superior Court of Justice or the clerk of the Ontario Court of
+      Justice, as the case may be, shall forthwith send to the Registrar:'
+    text_sha256: 8bc39d0285415c843fe08b99d10e544f949c1369038ba1869547c51b6c922f29
+    source_lines:
+    - 2
+  - key: subrule-2.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-2
+    pinpoint: rule 54 (2) (a)
+    text: (a) All original papers, documents and exhibits, whether in paper or electronic format, capable
+      of reproduction that were before the court with respect to the proceedings giving rise to the order
+      under appeal; and
+    text_sha256: ad81ec64f6755b93855cdb2767b3aa260d0eab2f09620b65d25d210a4752624c
+    source_lines:
+    - 3
+  - key: subrule-2.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-2
+    pinpoint: rule 54 (2) (b)
+    text: (b) Where applicable, a list of documents and exhibits incapable of reproduction that were before
+      the court with respect to the proceedings giving rise to the order under appeal; and
+    text_sha256: 7e4b93e00969132eabdb605181dc2b004af09a2c17cd671dc16b4e349f1259a7
+    source_lines:
+    - 4
+  - key: subrule-2.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-2
+    pinpoint: rule 54 (2) (c)
+    text: (c) Where applicable, a list of documents and exhibits under seal that were before the court
+      with respect to the proceedings giving rise to the order under appeal.
+    text_sha256: d0dc2244d4b8aa7daa7390e0188949ca524994ae780eb551a420436eaf359548
+    source_lines:
+    - 5
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 54 (3)
+    text: '(3) Where possible:'
+    text_sha256: 13d33f84142297e9260c27712e22e114122711b972d1e87a01acbdc393b916b0
+    source_lines:
+    - 6
+  - key: subrule-3.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-3
+    pinpoint: rule 54 (3) (a)
+    text: (a) All materials sent to the Registrar pursuant to paragraph 54(2)(a) shall be copies rather
+      than originals; and
+    text_sha256: 59c3805b858a1a821c6d0473638e879ccec2e3e01c21ed353f61a4de583203e1
+    source_lines:
+    - 7
+  - key: subrule-3.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-3
+    pinpoint: rule 54 (3) (b)
+    text: (b) Where an exhibit was filed in the lower court in an electronic format, it shall be transmitted
+      to the Registrar in the same format.
+    text_sha256: 4320908d535034ea4969b902ac6350ab73a8d9013ecf583a55c1078175003512
+    source_lines:
+    - 8
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 54 (4)
+    text: (4) Where a registrar or a clerk sends material under paragraph 54(2)(a) that includes material
+      under seal, they shall segregate the sealed material from the other material, clearly identify it
+      as being sealed material and attach a copy of the list of sealed documents and exhibits produced
+      pursuant to paragraph 54(2)(c).
+    text_sha256: edfdeb5c373587e26c980a1e6cd6897ef41ca3f6a61c6a604ed20f1d423989b8
+    source_lines:
+    - 9
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 54 (5)
+    text: (5) The registrar of the Superior Court of Justice or the clerk of the Ontario Court of Justice,
+      as the case may be, shall not send to the Registrar any papers, documents or exhibits incapable
+      of reproduction unless so ordered by the court or a judge.
+    text_sha256: 713bacc5354edd718b02d60a77b924e3fd5ba8ccf79753e6f61dab394ff32b7b
+    source_lines:
+    - 10
+  - key: subrule-6
+    kind: subrule
+    label: (6)
+    pinpoint: rule 54 (6)
+    text: (6) Upon receipt of the materials from the Superior Court of Justice or Ontario Court of Justice
+      described in subrule 54(2), the Registrar shall notify the Attorney General that they are available,
+      and all material not under seal shall be released to the Attorney General upon the Attorney General’s
+      request.
+    text_sha256: 594066cfa9924ba4841db527d838110838e044b30b33e6205749443419a472de
+    source_lines:
+    - 11
+  - key: subrule-7
+    kind: subrule
+    label: (7)
+    pinpoint: rule 54 (7)
+    text: (7) Where the Attorney General seeks access to material under seal sent to the Registrar pursuant
+      to subrule 54(2), they shall bring a motion on notice to all parties to vary a sealing order to
+      allow for the release of materials to facilitate the preparation of appeal materials.
+    text_sha256: 68b58e9aaed00f3a63ea1159498e2867f262c4d3ca43df82433163e2f615c23f
+    source_lines:
+    - 12
+  - key: subrule-8
+    kind: subrule
+    label: (8)
+    pinpoint: rule 54 (8)
+    text: (8) The Registrar shall not release any material under seal unless so ordered by the court or
+      a judge.
+    text_sha256: 82f4d54e51fa21f848ceb1b5d3c4300262a6974cd7f3d8131ed38a1bcd9007d3
+    source_lines:
+    - 13
+as_of_date: &id001 2026-09-01
+verified_on: *id001
+verification_status: verified
+official_source: https://www.ontariocourts.ca/coa/criminal-appeal-rules/#54_ORIGINAL_PAPERS_AND_EXHIBITS

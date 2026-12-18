@@ -1,0 +1,51 @@
+issue_id: issue.additional-mandatory-action-mediation-session
+name: Additional mandatory action-mediation session
+scope: >-
+  Consensual additional-session order, necessary directions, and adapted reuse
+  of Rules 24.1.09 to 24.1.15 under Rule 24.1.16.
+aliases:
+  - additional Rule 24.1 mediation session
+  - party consent court order any stage
+  - necessary directions repeat later mediation rules
+stages:
+  - considering another mandatory action-mediation session
+postures:
+  - all parties consent to another session
+entry_cues:
+  - consent order at any action stage
+  - necessary directions
+  - Rules 24.1.09 through 24.1.15 with modifications
+governing_tests:
+  - Do the parties consent to an additional mediation session?
+  - At what stage of the action is the order sought?
+  - What necessary directions should the order include?
+  - What modifications are necessary when applying Rules 24.1.09 to 24.1.15?
+factual_forks:
+  - Party consent permits an additional-session order at any stage.
+  - The court may include necessary directions.
+  - The session-through-outcome route applies again with necessary modifications.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.mandatory-action-mediation-report-agreement-and-settlement-notice
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.mandatory-action-mediation-session-timing-and-adjustment
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-24.1.16
+completeness_items:
+  - Party consent, court power, every stage, required participation, and session.
+  - Necessary directions, every incorporated Rule, and necessary modifications.
+limits:
+  - >-
+    This room does not establish consent, decide whether another session is
+    useful, supply directions, or determine necessary modifications.
+  - >-
+    It does not obtain consent, bring a motion, make an order, schedule or
+    conduct mediation, settle an action, or update a proceeding.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK224

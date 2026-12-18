@@ -1,0 +1,57 @@
+issue_id: issue.rule-50-purpose-and-application-pretrial-direction
+name: Rule 50 purpose and application pre-trial direction
+scope: >-
+  Rules 50.01 and 50.03 on settlement and efficient-disposition purposes and
+  judicial direction of an application pre-trial conference at any time.
+aliases:
+  - Rules 50.01 and 50.03 conference purpose
+  - settle issues without hearing
+  - efficient disposition orders and directions
+  - application pre-trial conference judge initiative or party request
+stages:
+  - deciding whether and why to hold a Rule 50 conference
+postures:
+  - some or all issues may settle without a hearing
+  - unsettled issues require case-management directions
+  - a judge considers a pre-trial conference in an application
+entry_cues:
+  - settlement without hearing
+  - just expeditious least expensive disposition
+  - orderly efficient hearing
+  - application conference at any time
+governing_tests:
+  - Could any or all issues be settled without a hearing?
+  - What orders or directions may assist efficient disposition of unsettled issues?
+  - Would directions help an eventual hearing proceed in an orderly and efficient manner?
+  - In an application, has a judge acted on initiative or a party's request?
+factual_forks:
+  - Rule 50 serves both settlement and management of unsettled issues.
+  - An application conference may be directed at any time.
+  - The directed conference may be before a judge or associate judge.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.settlement-and-offers
+  - relation: affects
+    target_kind: issue
+    target_id: issue.action-pretrial-conference-scheduling
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-50.01
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-50.03
+completeness_items:
+  - Both settlement and unsettled-issue management purposes in Rule 50.01.
+  - Proceeding type, initiators, timing, direction, and decision-makers in Rule 50.03.
+limits:
+  - >-
+    This room does not determine settlement prospects, appropriate directions,
+    conference necessity, timing, adjudicator availability, or hearing efficiency.
+  - >-
+    It does not convene, schedule, attend, conduct, settle, direct, or decide a conference.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK475

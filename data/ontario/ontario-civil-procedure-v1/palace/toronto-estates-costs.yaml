@@ -1,0 +1,51 @@
+issue_id: issue.toronto-estates-costs
+name: Toronto Estates costs
+scope: >-
+  Conduct-and-success qualification of estate-paid costs and portal, delivery,
+  and hearing-readiness requirements for an Estates List costs outline.
+stages:
+  - preparing costs submissions for an Estates List motion or application
+postures:
+  - a party invokes the traditional estate-paid costs practice
+  - costs will be addressed at the end of the hearing
+factual_forks:
+  - Estate-paid costs are tempered by conduct and relative success jurisprudence.
+  - The costs outline is portal-filed before the hearing.
+  - It is delivered to opposing counsel and addressed at the hearing's end.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: affects
+    target_kind: issue
+    target_id: issue.costs-discretion-and-factors
+  - relation: affects
+    target_kind: issue
+    target_id: issue.costs-materials-and-assessment-directions
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-estates-74-to-75-costs
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-57.01
+completeness_items:
+  - Traditional-practice qualification by conduct and relative success.
+  - Portal filing before the hearing.
+  - Delivery to opposing counsel.
+  - Readiness to address costs at the hearing's end.
+limits:
+  - >-
+    This room does not assess conduct, success, entitlement, amount, outline
+    sufficiency, filing timing, or an appropriate costs result.
+  - >-
+    It does not prepare, file, deliver, submit on, fix, assess, or award costs,
+    and it does not link an official form.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-toronto-region/#F9_Costs

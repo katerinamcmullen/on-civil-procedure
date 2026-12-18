@@ -1,0 +1,90 @@
+rule_group_id: rule-group.rules-47
+authority_id: authority.rules-of-civil-procedure
+number: '47'
+title: JURY NOTICE
+order: 56
+status: in_force
+official_locator: https://www.ontario.ca/laws/regulation/900194#BK441
+provisions:
+- number: '47.01'
+  title: Actions to be Tried with a Jury
+  order: 386
+  status: in_force
+  text: 47.01 A party to an action may require that the issues of fact be tried or the damages be assessed,
+    or both, by a jury, by delivering a jury notice (Form 47A) at any time before the close of pleadings,
+    unless section 108 of the Courts of Justice Act or another statute requires that the action be tried
+    without a jury. R.R.O. 1990, Reg. 194, r. 47.01.
+  text_sha256: 94f16ffcd5f701238e58e9124e7e8a99ef13e8346354fc2b445a4ed8050e09d2
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK442
+- number: '47.02'
+  title: Striking out Jury Notice
+  order: 387
+  status: in_force
+  text: |-
+    Where Jury Notice not in Accordance with Statute or Rules
+    47.02 (1) A motion may be made to the court to strike out a jury notice on the ground that,
+    (a) a statute requires a trial without a jury; or
+    (b) the jury notice was not delivered in accordance with rule 47.01. R.R.O. 1990, Reg. 194, r. 47.02 (1); O. Reg. 344/19, s. 1.
+    Where Jury Trial Inappropriate
+    (2) A motion to strike out a jury notice on the ground that the action ought to be tried without a jury shall be made to a judge. R.R.O. 1990, Reg. 194, r. 47.02 (2).
+    Discretion of Trial Judge
+    (3) Where an order striking out a jury notice is refused, the refusal does not affect the discretion of the trial judge, in a proper case, to try the action without a jury. R.R.O. 1990, Reg. 194, r. 47.02 (3).
+  text_sha256: 5b46bdeed9bb1e686d29ffc2ceab5c20e241042302a57d2fc644833fb86dbea2
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK443
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 47.02 (1)
+    heading: Where Jury Notice not in Accordance with Statute or Rules
+    heading_source_line: 1
+    text: 47.02 (1) A motion may be made to the court to strike out a jury notice on the ground that,
+    text_sha256: a902241fadb7305ca3f009c2602bd94c855fd063ed5b32b6737b93019fd7a39c
+    source_lines:
+    - 2
+  - key: subrule-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1
+    pinpoint: rule 47.02 (1) (a)
+    text: (a) a statute requires a trial without a jury; or
+    text_sha256: 6bf64a9709fc3ac90d562377095fe207993c98ee3f3f6845212476bdb5d9b3d4
+    source_lines:
+    - 3
+  - key: subrule-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1
+    pinpoint: rule 47.02 (1) (b)
+    text: (b) the jury notice was not delivered in accordance with rule 47.01. R.R.O. 1990, Reg. 194,
+      r. 47.02 (1); O. Reg. 344/19, s. 1.
+    text_sha256: a91204382fc293ac1137ee94f32bd5617979dcfafd8667009349d2acff5f74eb
+    source_lines:
+    - 4
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 47.02 (2)
+    heading: Where Jury Trial Inappropriate
+    heading_source_line: 5
+    text: (2) A motion to strike out a jury notice on the ground that the action ought to be tried without
+      a jury shall be made to a judge. R.R.O. 1990, Reg. 194, r. 47.02 (2).
+    text_sha256: 3cc0b7d09eaa0c79184a2c172deed3341af9968a05452e5ebadee23d43302c51
+    source_lines:
+    - 6
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 47.02 (3)
+    heading: Discretion of Trial Judge
+    heading_source_line: 7
+    text: (3) Where an order striking out a jury notice is refused, the refusal does not affect the discretion
+      of the trial judge, in a proper case, to try the action without a jury. R.R.O. 1990, Reg. 194, r.
+      47.02 (3).
+    text_sha256: 956b9e021c78b967c29144ac3c9421b6a5846b066673815e7a9417a2e05ef2f5
+    source_lines:
+    - 8
+as_of_date: 2026-09-01
+verified_on: 2026-09-03
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK441

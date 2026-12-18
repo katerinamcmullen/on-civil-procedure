@@ -1,0 +1,66 @@
+issue_id: issue.evidence-before-trial-use-at-trial
+name: Use of evidence taken before trial
+scope: >-
+  The Rule 36.04 party definition and distinct party and non-party routes for
+  using evidence taken before trial, calling an examined non-party, preserving
+  the admissibility gate, and filing without reading or playing the record.
+aliases:
+  - Rule 36.04 use of evidence at trial
+  - preserved nonparty witness evidence at trial
+  - party examination transcript used with leave or consent
+  - Rule 36 evidence admissibility and filing
+stages:
+  - trial preparation
+  - trial
+postures:
+  - preserved evidence of a party or non-party is tendered at trial
+  - an examined non-party is proposed to testify at trial
+  - a transcript or recording is filed and may not be read or played
+entry_cues:
+  - expanded party definition for trial use
+  - nonparty transcript and recording used unless court orders otherwise
+  - leave to call an examined nonparty at trial
+  - party evidence used with trial leave or party consent
+  - admissibility ruling by trial judge
+  - filing without reading or playing unless required
+governing_tests:
+  - Does the expanded Rule 36.04 party definition apply to the witness?
+  - Is the proposed evidence from a party or non-party?
+  - Does the court require the non-party to testify at trial instead?
+  - Does the proposed use or live testimony require trial leave or consent?
+  - Is the evidence otherwise admissible at trial?
+  - Has a party or the trial judge required the record to be read or played?
+factual_forks:
+  - Specified representatives and beneficial persons count as parties for Rule 36.04.
+  - Non-party evidence is ordinarily usable, subject to a court order.
+  - An examined non-party ordinarily needs leave to testify live.
+  - Party evidence requires trial leave or consent.
+  - Every use remains subject to the trial judge's admissibility ruling.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.trial-and-evidence
+  - relation: affects
+    target_kind: issue
+    target_id: issue.oral-examination-transcript-and-recording-court-use
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-36.04
+completeness_items:
+  - The six expanded-party categories in subrule 36.04 (1).
+  - The non-party evidence and live-testimony routes in subrules 36.04 (2) and (3).
+  - The party evidence route and three factors in subrules 36.04 (4) and (5).
+  - The admissibility and filing or playback rules in subrules 36.04 (6) and (7).
+limits:
+  - >-
+    This room does not decide party status, whether a witness ought to testify
+    in person, whether another reason is sufficient, or whether evidence is admissible.
+  - >-
+    It does not predict leave or an order, call a witness, tender or file
+    evidence, decide weight or credibility, or cover trial procedure, court
+    platforms, external law, or official forms.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK363

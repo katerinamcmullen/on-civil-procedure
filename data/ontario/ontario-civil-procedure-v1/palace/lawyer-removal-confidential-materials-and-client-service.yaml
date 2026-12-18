@@ -1,0 +1,65 @@
+issue_id: issue.lawyer-removal-confidential-materials-and-client-service
+name: Lawyer removal confidential materials and client service
+scope: >-
+  Protection and delivery of redacted and unredacted removal materials,
+  ordinary client service routes, and expanded disability service under
+  Rule 15.04 (4) to (7).
+aliases:
+  - removal motion redact privilege prejudicial grounds before filing
+  - unredacted materials presiding judge officer not court file
+  - removal motion serve client personally alternative mail addresses
+  - disability client guardian Children's Lawyer public guardian service
+stages:
+  - protecting and serving lawyer-removal materials
+postures:
+  - removal materials contain privileged or prejudicial information
+  - complete materials must reach the presiding decision-maker
+  - the lawyer selects an authorized client-service route
+  - the client is under disability and expanded service applies
+entry_cues:
+  - redact or omit grounds
+  - unredacted copy outside court file
+  - personal or alternative service
+  - last known and likely-attention addresses
+  - litigation guardian and public-office service
+governing_tests:
+  - What information is privileged or could prejudice the client if disclosed?
+  - Was it removed before filing or service on anyone other than the client?
+  - Did the presiding judge or officer receive complete unredacted versions?
+  - Were complete versions kept outside the court file?
+  - Which personal, alternative, or dual-mail client-service route was used?
+  - >-
+    Does disability require service on the party, guardian, Children's Lawyer,
+    or Public Guardian and Trustee?
+factual_forks:
+  - Public filing and other-party service use protected versions.
+  - The presiding decision-maker receives complete versions outside the file.
+  - Client service may be personal, an authorized alternative, or dual-address mail.
+  - Disability adds recipients and requires complete unredacted materials.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.lawyer-removal-motion-notice-and-disability-prerequisite
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.lawyer-removal-proof-order-content-and-final-service
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-15.04
+completeness_items:
+  - Protected-information redaction or omission under subrule 15.04 (4).
+  - Complete-material delivery and court-file exclusion under subrule 15.04 (5).
+  - Every ordinary client-service route under subrule 15.04 (6).
+  - Every disability recipient and condition under subrule 15.04 (7).
+limits:
+  - >-
+    This room does not identify privileged or prejudicial content, validate an
+    address or service, determine practicability, or select a public recipient.
+  - >-
+    It does not redact, disclose, file, mail or serve materials, contact a
+    recipient, waive privilege, or add materials to a court file.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK133

@@ -1,0 +1,57 @@
+issue_id: issue.outside-service-validation-and-no-jurisdictional-submission
+name: Outside-service validation and no jurisdictional submission
+scope: >-
+  Validation when unauthorized outside service could appropriately have been
+  authorized by leave, and the rule that making the challenge motion alone is
+  not jurisdictional submission, under Rule 17.06 (3) and (4).
+aliases:
+  - unauthorized outside service validate appropriate leave Rule 17.03
+  - challenge motion not submission jurisdiction
+  - served party preserve jurisdiction objection
+  - court validate service after no leave category fails
+stages:
+  - resolving an outside-service challenge
+postures:
+  - outside service was unauthorized
+  - leave under Rule 17.03 would appropriately have been granted
+  - the moving party seeks to preserve a jurisdictional objection
+entry_cues:
+  - validation despite unauthorized service
+  - appropriate leave counterfactual
+  - motion alone no submission
+  - jurisdiction over moving party
+governing_tests:
+  - Has the court concluded that outside service was unauthorized?
+  - Would Rule 17.03 leave appropriately have been granted?
+  - Should service be validated?
+  - Is jurisdictional submission alleged solely from making the challenge motion?
+factual_forks:
+  - Appropriate hypothetical leave permits, but does not require, validation.
+  - The challenge motion by itself does not submit the mover to jurisdiction.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.outside-service-set-aside-or-stay-motion-and-grounds
+  - relation: affects
+    target_kind: issue
+    target_id: issue.jurisdiction-and-forum
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-17.06
+completeness_items:
+  - >-
+    Every motion, conclusion, leave counterfactual, appropriateness, and
+    validation element under subrule 17.06 (3).
+  - Motion-only, submission, jurisdiction, and moving-party elements under subrule 17.06 (4).
+limits:
+  - >-
+    This room does not determine authorization, hypothetical leave,
+    appropriateness, validation, jurisdiction, waiver, or submission by other acts.
+  - >-
+    It does not validate service, grant leave, bring a motion, preserve or waive
+    an objection, decide jurisdiction, or make an order.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK156

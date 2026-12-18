@@ -1,0 +1,20 @@
+premise_id: premise.defence-deadline-automatically-causes-default
+practitioner_phrasings:
+  - expiry of the rule 18.01 defence period automatically notes the defendant in default
+public_phrasings:
+  - i am automatically in default as soon as my defence deadline passes
+determination: contradicted
+issue_ids:
+  - issue.statement-of-defence-after-service
+governing_proposition_ids:
+  - proposition.defence-period-does-not-automatically-note-default
+limiting_proposition_ids:
+  - proposition.defence-may-be-delivered-before-noting-default
+boundary: >-
+  This check does not decide whether service was effective, the prescribed
+  period expired, the defendant has been noted in default, or late delivery is
+  still available in the proceeding.
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK162

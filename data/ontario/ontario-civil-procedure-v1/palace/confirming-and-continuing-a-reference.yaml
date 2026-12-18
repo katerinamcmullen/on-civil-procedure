@@ -1,0 +1,66 @@
+issue_id: issue.confirming-and-continuing-a-reference
+name: Confirming and continuing a reference
+scope: >-
+  Confirmation routes for reports where report back is or is not required,
+  opposition and immediate-confirmation motions, and continuation when a
+  referee is unavailable under Rules 54.08 to 54.10.
+aliases:
+  - Rule 54.08 report-back confirmation
+  - Rule 54.09 confirmation by passage of time
+  - Rule 54.10 unavailable referee
+stages:
+  - reporting
+  - confirmation
+  - continuation of the reference
+postures:
+  - the directing order requires the referee to report back
+  - the directing order does not require a report back
+  - a party opposes confirmation or seeks confirmation before fifteen days expire
+  - the directing judge cannot hear the confirmation motion
+  - the referee cannot continue or complete the reference
+entry_cues:
+  - Rule 54.08 noticed confirmation motion
+  - Rule 54.09 consent or fifteen-day confirmation
+  - Rule 54.09 opposition or immediate-confirmation motion
+  - Rule 54.10 replacement referee or continuation directions
+governing_tests:
+  - Does the directing order require the referee to report back?
+  - Did every party who appeared consent to confirmation?
+  - Was a report copy with proof of service filed in the proper office?
+  - Was a notice opposing confirmation served within the stated period?
+  - Can the directing judge or referee continue in the assigned role?
+factual_forks:
+  - A report-back requirement uses a noticed motion to the directing judge.
+  - A no-report-back report may be confirmed by unanimous filed consent or passage of time.
+  - Opposition and immediate-confirmation motions have distinct routes.
+  - An unavailable directing judge and an unavailable referee engage different replacement routes.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.judgment-orders-and-costs
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-54.08
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-54.09
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-54.10
+completeness_items:
+  - Report-back confirmation forum, notice, replacement judge, and disposition powers under Rule 54.08.
+  - Consent, passage-of-time, opposition, immediate-confirmation, and disposition routes under Rule 54.09.
+  - Consent and judge-directions routes for an unavailable referee under Rule 54.10.
+limits:
+  - >-
+    This room does not decide whether a party appeared, consent is valid,
+    service or filing is effective, opposition succeeds, or an order is just.
+  - >-
+    It does not calculate the fifteen- or three-day periods, confirm a report,
+    appoint a replacement referee, give continuation directions, or cover the
+    conduct of a reference under Rule 55.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK528

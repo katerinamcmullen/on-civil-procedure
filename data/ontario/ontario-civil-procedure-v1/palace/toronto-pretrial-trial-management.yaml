@@ -1,0 +1,56 @@
+issue_id: issue.toronto-pretrial-trial-management
+name: Toronto pre-trial trial management
+scope: >-
+  Toronto counsel consultation, collaborative Rule 50.08 draft reporting,
+  Word delivery, cooperation, and rescheduling consequence for trial management.
+stages:
+  - preparing trial-management issues for a Toronto pre-trial
+postures:
+  - trial counsel are preparing the draft report
+  - some report content can or cannot be agreed
+  - the report has not been completed before the conference
+factual_forks:
+  - Resolution is the initial focus but the presider also undertakes trial management.
+  - Trial counsel complete the draft report consensually as far as possible.
+  - The draft is returned in Word format before the pre-trial date.
+  - Failure to complete it may cause the pre-trial to be rescheduled.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: affects
+    target_kind: issue
+    target_id: issue.pretrial-report-certification-and-lawyer-undertaking
+  - relation: affects
+    target_kind: issue
+    target_id: issue.pretrial-orders-timetable-and-binding-effect
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-civil-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-civil-55-pretrial-trial-management
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-50.08
+completeness_items:
+  - Resolution and trial-management purposes.
+  - Trial-counsel consultation and consensual completion as far as possible.
+  - Word-format return before the date and continuing cooperation.
+  - Possible rescheduling for failure to complete the report.
+limits:
+  - >-
+    This room does not determine agreement, report content, trial-management
+    needs, cooperation, or whether rescheduling is appropriate.
+  - >-
+    It does not confer, prepare or deliver a report, manage a trial, reschedule,
+    or conduct a pre-trial, and it does not link an official form.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-toronto-region/#D4_Pre-Trial_Conferences_before_Judges_and_Associate_Judges

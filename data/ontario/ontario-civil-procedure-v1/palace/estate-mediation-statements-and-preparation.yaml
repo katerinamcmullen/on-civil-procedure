@@ -1,0 +1,65 @@
+issue_id: issue.estate-mediation-statements-and-preparation
+name: Estate mediation statements and preparation
+scope: >-
+  Seven-day statement exchange, required content and central documents, and
+  cancellation for impractical non-compliance under Rules 75.1.08 and 75.2.05.
+aliases:
+  - estate mediation statement seven days
+  - mediation issues position interests central documents
+  - cancel mediation for missing statement
+  - court-ordered estate mediation statement
+stages:
+  - preparing for the mediation session
+postures:
+  - designated parties are exchanging mediation statements
+  - a missing statement makes the session impractical
+entry_cues:
+  - factual and legal issues
+  - party position and interests
+  - centrally important documents
+  - certificate of non-compliance
+governing_tests:
+  - >-
+    Did every designated party provide the statement to all other designated
+    parties and the mediator at least seven days before the session?
+  - >-
+    Does the statement identify disputed facts and law and briefly state the
+    party’s position and interests?
+  - Are documents the party considers centrally important attached?
+  - >-
+    Did non-compliance make the session impractical, requiring cancellation
+    and an immediate court filing?
+factual_forks:
+  - Complete and timely statements permit the session to proceed.
+  - >-
+    Impracticality caused by a missing statement requires the mediator to
+    cancel and certify non-compliance.
+edges:
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.estate-mediation-attendance-and-settlement-authority
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.estate-mediation-noncompliance-remedies
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-75.1.08
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-75.2.05
+completeness_items:
+  - Seven-day statement exchange under subrules 75.1.08 (1) and 75.2.05 (1).
+  - Statement content and central documents under subrules 75.1.08 (2), (3) and 75.2.05 (2), (3).
+  - Cancellation and certificate under subrules 75.1.08 (4) and 75.2.05 (4).
+limits:
+  - >-
+    This room does not assess a position, select documents, determine whether a
+    session remains practical, or calculate a date from incomplete facts.
+  - >-
+    It does not prepare or exchange statements, cancel a session, or file a
+    certificate.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK715

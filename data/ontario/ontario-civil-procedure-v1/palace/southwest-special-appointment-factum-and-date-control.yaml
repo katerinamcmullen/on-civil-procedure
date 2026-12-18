@@ -1,0 +1,66 @@
+issue_id: issue.southwest-special-appointment-factum-and-date-control
+name: Southwest special-appointment factum and date control
+scope: >-
+  Mandatory factums and service periods for special-appointment motions and
+  applications, confirmation, the presumptively peremptory date, court-approved
+  adjournment or rescheduling, and prompt notice after adjournment or settlement.
+stages:
+  - preparing for or seeking to change a Southwest special appointment
+postures:
+  - moving and responding factums are being served and filed
+  - the parties agree to adjust a factum period
+  - an appointment is settled, adjourned, or sought to be rescheduled
+  - a consent date change is sought in London
+factual_forks:
+  - Every special appointment requires factums.
+  - The moving deadline is at least seven days and the responding deadline is at least four days ahead.
+  - An agreed extension must be recorded in the Certificate of Readiness of Special Appointment and may lengthen but may not shorten those periods.
+  - A booked date changes only with court approval and is presumptively peremptory.
+  - Speaking to an adjournment or vacation request requires in-person attendance.
+  - A consent London date-change request may proceed in writing to the local administrative judge or, where applicable, the case-management judge.
+  - Adjournment or settlement is reported promptly and the appointment is confirmed.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: affects
+    target_kind: issue
+    target_id: issue.provincial-motion-factum-requirement-and-page-cap
+  - relation: affects
+    target_kind: issue
+    target_id: issue.application-material-service-filing-and-dispensation
+  - relation: affects
+    target_kind: issue
+    target_id: issue.factum-argument-citations-and-electronic-format
+  - relation: affects
+    target_kind: issue
+    target_id: issue.noticed-motion-confirmation-and-consequences
+  - relation: affects
+    target_kind: issue
+    target_id: issue.application-confirmation-and-no-hearing-consequence
+  - relation: affects
+    target_kind: issue
+    target_id: issue.method-of-attendance-and-objections
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-southwest-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-southwest-pd-27-to-29-civil-part-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-southwest-pd-38-to-40-special-factum-date-control
+completeness_items:
+  - Moving and responding factum periods and permitted extension.
+  - Confirmation and presumptively peremptory date.
+  - Court-controlled adjournment, vacation, and rescheduling.
+  - London consent-writing branch and prompt settlement or adjournment notice.
+limits:
+  - This room does not calculate a deadline or determine extension, approval, attendance, or confirmation compliance.
+  - It does not serve, file, confirm, notify, adjourn, reschedule, or hear a matter.
+coverage: reviewed
+as_of_date: 2026-05-01
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-for-the-southwest-region-2/#C_Special_Appointments_for_Motions_and_Applications

@@ -1,0 +1,66 @@
+issue_id: issue.medical-examination-report-service-and-noncompliance
+name: Medical-examination report, service, and noncompliance
+scope: >-
+  The examining practitioner's report and the ordering party's service duty
+  under Rule 33.06, together with the potential dismissal or pleading-striking
+  consequences for the noncompliance identified in Rule 33.07.
+aliases:
+  - Rule 33.06 medical report and service
+  - Rule 33.07 penalty for failure to comply
+  - observations tests conclusions diagnosis prognosis
+  - medical examination report served forthwith
+  - dismissal or pleading struck for medical examination noncompliance
+stages:
+  - after a medical examination
+  - disclosure after medical examination
+postures:
+  - the examining practitioner is preparing the required report
+  - the party who obtained the order has received the report
+  - a party may have failed to comply with a listed duty or order
+entry_cues:
+  - required content of the practitioner's written report
+  - provision of the report to the ordering party
+  - service of the report on every other party
+  - noncompliant plaintiff applicant defendant or respondent
+  - dismissal statement of defence or affidavit in response to the application
+governing_tests:
+  - Does the report state every category required by subrule 33.06 (1)?
+  - Was it provided and then served forthwith as required?
+  - Did a party fail to comply with a duty or order identified by Rule 33.07?
+  - Which party posture determines the stated potential consequence?
+factual_forks:
+  - The practitioner provides the report first to the party who obtained the order.
+  - The ordering party then serves the report on every other party.
+  - Plaintiffs and applicants face a dismissal branch.
+  - Defendants and respondents face a pleading or responding-affidavit branch.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.discovery-and-documentary-production
+  - relation: affects
+    target_kind: issue
+    target_id: issue.deemed-undertaking-discovery-use
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-33.06
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-33.07
+completeness_items:
+  - The practitioner's report content and provision duty in subrule 33.06 (1).
+  - The ordering party's service duty in subrule 33.06 (2).
+  - The listed noncompliance and two party-posture consequences in Rule 33.07.
+limits:
+  - >-
+    This room does not decide report adequacy, whether provision or service was
+    forthwith, whether noncompliance occurred, or whether an incorporated duty
+    or order is valid.
+  - >-
+    It does not predict dismissal or striking, determine a sanction or remedy,
+    decide admissibility, or cover service procedure, professional duties, or
+    official forms.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK329

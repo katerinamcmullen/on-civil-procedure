@@ -1,0 +1,63 @@
+issue_id: issue.delay-dismissal-consent-timetable-and-status-hearing
+name: Delay-dismissal consent timetable and status hearing
+scope: >-
+  Rule 48.14's all-party timetable route, status-hearing motion when consent is
+  absent, plaintiff show-cause burden, and available status-hearing orders.
+aliases:
+  - Rule 48.14 avoid dismissal consent timetable
+  - file timetable and draft order thirty days before
+  - no consent motion for status hearing before expiry
+  - plaintiff show cause delay dismissal status hearing
+stages:
+  - preventing dismissal before the applicable period expires
+  - status hearing
+postures:
+  - all parties can sign a timetable
+  - the parties do not consent to a timetable
+  - the plaintiff must show why the action should continue
+entry_cues:
+  - file at least thirty days before period expires
+  - remaining steps and completion dates
+  - set-down or restoration no more than two years after expiry
+  - motion convened as status hearing
+  - dismissal deadlines adjournment case management or other just order
+governing_tests:
+  - Was a compliant all-party timetable and draft order filed at least thirty days before expiry?
+  - Does the timetable identify every remaining step and its completion date?
+  - Is its set-down or restoration date within two years after the original period expires?
+  - If consent is absent, did a party move for a status hearing before expiry?
+  - Has the plaintiff shown cause why the action should not be dismissed?
+  - Which listed status-hearing disposition is available?
+factual_forks:
+  - Timely filing of an all-party timetable and draft order prevents dismissal.
+  - Without consent, any party may use the pre-expiry status-hearing motion route.
+  - The court may dismiss or use one of four continuation dispositions.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.registrar-delay-dismissal-thresholds-and-exceptions
+  - relation: affects
+    target_kind: issue
+    target_id: issue.timetable-amendment-and-noncompliance
+  - relation: affects
+    target_kind: issue
+    target_id: issue.case-management-conferences
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-48.14
+completeness_items:
+  - Every filing, signature, content, timing, and draft-order element in subrule (4).
+  - Motion availability, timing, and conversion to status hearing in subrules (5) and (6).
+  - Plaintiff burden and every dismissal or continuation disposition in subrule (7).
+limits:
+  - >-
+    This room does not determine consent, timetable compliance, remaining steps,
+    expiry, show cause, case-management eligibility, just terms, or disposition.
+  - >-
+    It does not calculate dates, obtain signatures, prepare or file materials,
+    move, convene or adjourn a hearing, dismiss an action, or make an order.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK457

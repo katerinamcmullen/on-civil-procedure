@@ -1,0 +1,70 @@
+issue_id: issue.court-appointed-expert-report-and-trial-use
+name: Court-appointed expert report and trial use
+scope: >-
+  Rule 52.03's report content and circulation, evidentiary treatment, further
+  reports, cross-examination, final payment liability, and indemnification.
+aliases:
+  - Rule 52.03 court expert report trial evidence
+  - registrar sends independent expert report every party
+  - supplementary court expert report cross examination
+  - final expert remuneration liability indemnity
+stages:
+  - preparing the court-appointed expert report
+  - trial
+  - end of trial
+postures:
+  - the appointed expert reports to the registrar
+  - a further or supplementary report is directed
+  - the report is proposed as trial evidence
+  - a party seeks to cross-examine the expert
+  - final remuneration liability differs from an earlier payment
+entry_cues:
+  - Rule 53.03 report information without prescribed acknowledgment
+  - registrar circulation to every party
+  - report filed as evidence unless trial judge otherwise orders
+  - further or supplementary report
+  - cross-examination at trial
+  - final liability and indemnification
+governing_tests:
+  - Does the report contain the incorporated Rule 53.03 information?
+  - Has the expert sent the report to the registrar for circulation to every party?
+  - Has the trial judge ordered that the report not be filed as evidence?
+  - Has the judge directed a further or supplementary report?
+  - Does a party seek to cross-examine the court-appointed expert at trial?
+  - What final liability was determined, and is an earlier payer entitled to indemnity?
+factual_forks:
+  - The court-appointed report uses the listed party-expert report information.
+  - The registrar sends every party a copy of the report.
+  - The report is filed as trial evidence unless the trial judge orders otherwise.
+  - Further reports repeat the content, circulation, and evidence treatment.
+  - Every party may cross-examine the expert at trial.
+  - Final liability may require indemnifying a different initial payer.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.trial-and-evidence
+  - relation: affects
+    target_kind: issue
+    target_id: issue.expert-reports-and-testimony
+  - relation: affects
+    target_kind: issue
+    target_id: issue.reference-evidence-and-reporting
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-52.03
+completeness_items:
+  - Report information, excluded acknowledgment, recipient, and party circulation.
+  - Filing, contrary order, further report, and repeated treatment.
+  - Cross-examination, final liability, prior payment, and indemnification.
+limits:
+  - >-
+    This room does not decide report sufficiency, admissibility, whether another
+    report is needed, cross-examination scope, liability, or indemnity amount.
+  - >-
+    It does not prepare, send, file, or test a report, conduct cross-examination,
+    decide trial evidence, allocate payment, or provide prescribed documents.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK500

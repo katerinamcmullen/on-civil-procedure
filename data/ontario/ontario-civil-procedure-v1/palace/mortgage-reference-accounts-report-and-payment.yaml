@@ -1,0 +1,71 @@
+issue_id: issue.mortgage-reference-accounts-report-and-payment
+name: Mortgage reference accounts, report, and payment
+scope: >-
+  Redemption priority, assigned-mortgage account proof, report content and
+  service, transfer after redemption, judicial directions, changed accounts,
+  and new payment days under Rule 64.06 (13) to (27).
+aliases:
+  - Rule 64.06 mortgage reference report
+  - change of mortgage account before payment
+  - mortgage redemption new payment day
+stages:
+  - taking mortgage accounts
+  - reporting on the reference
+  - payment and transfer after redemption
+  - changed account and final-order motion
+postures:
+  - more than one party is entitled to redeem
+  - an assignee proves the mortgage account
+  - the referee prepares and serves the report
+  - the mortgage is paid and property must be transferred
+  - the account changes before or after the payment day
+entry_cues:
+  - one payment day and redemption priority
+  - verified assignee account
+  - report lists parties claims priorities and settlement date
+  - change-of-account notice and new payment day
+governing_tests:
+  - Who is entitled to redeem and in what priority?
+  - Is the verified assignee statement accepted or disputed by affidavit?
+  - Does the report contain the required participation, claim, priority, and settlement information and receive required service?
+  - Has payment triggered the transfer-and-document obligation, subject to the stated statutory qualification and judgment?
+  - When did the account change, was notice served, and did the amount rise or fall?
+factual_forks:
+  - Multiple redeeming parties share one payment day but require a priority determination.
+  - A verified assignee account can stand unless a qualifying person disputes its correctness by affidavit.
+  - The new-payment-day consequence depends on timing, notice, and whether the redemption amount decreased or increased.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.mortgage-action-scope-and-default-reference
+  - relation: affects
+    target_kind: issue
+    target_id: issue.reference-claims-and-accounts
+  - relation: affects
+    target_kind: issue
+    target_id: issue.reference-payments
+  - relation: affects
+    target_kind: issue
+    target_id: issue.reference-sales
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-64.06
+completeness_items:
+  - Common payment day, redemption priority, further directions, and assigned-account proof under subrules 64.06 (13) to (15).
+  - Report contents, service, and near-expiry reaccounting under subrules 64.06 (16) to (18).
+  - Transfer after payment and registrar directions under subrules 64.06 (19) and (20).
+  - Change notice, court response, and dissatisfied-party motion under subrules 64.06 (21) to (23).
+  - Increased or reduced accounts, timing, default new period, and variation under subrules 64.06 (24) to (27).
+limits:
+  - >-
+    This room does not calculate an account, adjudicate a dispute, determine
+    priority, confirm a report, construe the Mortgages Act, or decide whether
+    stated sums are proper.
+  - >-
+    It does not calculate notice or payment dates, transfer property, deliver
+    instruments, make a final order, or extend or abridge redemption time.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK639

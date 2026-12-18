@@ -1,0 +1,62 @@
+issue_id: issue.crossclaim-defence-content-main-claim-rights-and-binding
+name: Crossclaim defence content, main-claim rights, and binding effect
+scope: >-
+  Defence against the crossclaim and, where appropriate, the plaintiff's claim,
+  including the separate pleading part, resulting rights and obligations, and
+  binding effect under Rule 28.06.
+aliases:
+  - Rule 28 contents of defence to crossclaim
+  - defend plaintiff claim against crossclaiming defendant
+  - separate defence to plaintiff claim part
+  - discovery trial appeal rights and binding effect
+stages:
+  - preparing a defence to crossclaim
+postures:
+  - a defendant to crossclaim defends the crossclaim itself
+  - the defendant also seeks to defend the plaintiff's claim
+  - the defendant elects not to defend the plaintiff's claim
+entry_cues:
+  - any defence open to crossclaiming defendant
+  - separate part defending plaintiff claim
+  - same discovery trial and appeal position
+  - bound whether or not main claim defended
+governing_tests:
+  - What defences are raised against the crossclaim itself?
+  - Is it appropriate to defend the plaintiff's claim against the crossclaimant?
+  - Is that defence placed in the required separately titled part?
+  - What discovery, trial, and appeal rights and obligations follow?
+  - What order or determination binds the defendant under either election?
+factual_forks:
+  - The defendant may defend the crossclaim itself.
+  - >-
+    Where appropriate, the defendant may also raise any defence open to the
+    crossclaiming defendant against the plaintiff's claim.
+  - Defending the plaintiff's claim requires a separately titled part.
+  - >-
+    That election carries defendant rights and obligations, while either
+    election leaves the defendant bound by the main-action determination.
+edges:
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.crossclaim-two-reply-branches
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-28.06
+completeness_items:
+  - Defence to crossclaim and optional defence to the plaintiff's claim.
+  - Every available defence, appropriateness, and the separately titled part.
+  - >-
+    Same rights and obligations, discovery, trial, appeal, and binding effect
+    under both election branches.
+limits:
+  - >-
+    This room does not determine whether a defence is available or appropriate,
+    assess pleading sufficiency, or decide the effect of an order or determination.
+  - >-
+    It does not draft or deliver a defence, conduct discovery, trial, or appeal,
+    bind a party, decide a claim, or update a proceeding.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK262

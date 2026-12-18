@@ -1,0 +1,63 @@
+issue_id: issue.amended-pleading-service-and-originating-process-branches
+name: Amended pleading service and originating-process branches
+scope: >-
+  Recipients and prompt proof filing for amended pleadings, plus responded and
+  nonresponding amended-originating-process service branches under Rule 26.04.
+aliases:
+  - Rule 26 service of amended pleading
+  - serve every current main or related claim party
+  - amended pleading proof of service filed forthwith
+  - amended originating process responded party
+  - nonresponding opposite party personal or alternative service
+stages:
+  - serving an amended pleading
+postures:
+  - the amendment is or is not an originating process
+  - a recipient responded or did not respond to the original pleading
+  - an opposite party may have been noted in default
+entry_cues:
+  - amended pleading served forthwith
+  - every current action or related-claim party
+  - proof after non-originating pleading service
+  - personal service unnecessary after response
+  - nonresponse requires personal or alternative service
+governing_tests:
+  - Who is a party to the main action or a related claim when service occurs?
+  - Has the court ordered a different recipient or service route?
+  - Is the amended pleading an originating process?
+  - Was the recipient served with and responsive to the original pleading?
+  - Is the nonresponding recipient an opposite party, whether or not in default?
+factual_forks:
+  - Every current main-action or related-claim party ordinarily receives service.
+  - Proof is promptly filed for an amended pleading that is not originating process.
+  - >-
+    A party served with and responding to the original needs no personal
+    service of the amended originating process.
+  - >-
+    A nonresponding opposite party receives personal service or an authorized
+    alternative even if noted in default.
+edges:
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.amended-pleading-response-and-trial-record-exception
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-26.04
+completeness_items:
+  - >-
+    Amended pleading, service time, every main-action and related-claim party,
+    time of service, and contrary order.
+  - Proof, filing time, originating-process distinction, and every response branch.
+  - Opposite party, personal service, authorized alternative, and default status.
+limits:
+  - >-
+    This room does not determine party status, service, response, default, proof,
+    whether a document originates process, or whether another order applies.
+  - >-
+    It does not serve or file a pleading or proof, choose a service method,
+    validate service, note default, update a proceeding, or make an order.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK242

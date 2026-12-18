@@ -1,0 +1,66 @@
+issue_id: issue.ontario-oral-examination-examiner-and-place
+name: Ontario oral-examination examiner and place
+scope: >-
+  The Rules 34.02 and 34.03 requirements for who conducts an oral examination
+  in Ontario, its stated time and place, the Ontario-resident county rule, and
+  the motion and costs route for an unsuitable arrangement.
+aliases:
+  - Rule 34.02 official examiner or reporting service
+  - unsuitable oral examination time place or examiner
+  - Rule 34.03 Ontario resident county of examination
+  - substantial indemnity costs for dismissed arrangement motion
+stages:
+  - arranging an oral examination in Ontario
+postures:
+  - an examining party is naming the time place and reporting service
+  - an examinee objects that an arrangement is unsuitable
+  - the county for an Ontario-resident examinee is being determined
+entry_cues:
+  - official examiner or reporting service
+  - time and place stated in notice or summons
+  - motion challenging unsuitable time place or assigned person
+  - substantial indemnity costs and immediate payment
+  - county where the Ontario-resident examinee resides
+governing_tests:
+  - Which permitted source assigned the person conducting the examination?
+  - Is the challenged time, place, or assigned person unsuitable?
+  - Was an unsuccessful objection motion nevertheless reasonable?
+  - Does a court order or agreement displace the home-county rule?
+factual_forks:
+  - The parties may agree on a reporting service.
+  - The examining party may name a reporting service absent agreement.
+  - A reasonable but unsuccessful objection avoids the stated costs consequence.
+  - A court order or agreement by the examinee and all parties may change county.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.oral-examination-rule-scope
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.oral-examination-attendance-notice-and-consent
+  - relation: alternative_to
+    target_kind: issue
+    target_id: issue.outside-ontario-oral-examination
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-34.02
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-34.03
+completeness_items:
+  - The permitted examiner-assignment routes in subrule 34.02 (1).
+  - The unsuitable-arrangement motion and costs branches in subrules 34.02 (2) and (3).
+  - The county rule and its court-order and agreement branches in Rule 34.03.
+limits:
+  - >-
+    This room does not decide suitability, reasonableness, residence, county,
+    party agreement, or who qualifies to conduct an examination.
+  - >-
+    It does not schedule an examination, calculate or award costs, predict an
+    order, or cover attendance method, service mechanics, external law, or
+    official forms.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK335

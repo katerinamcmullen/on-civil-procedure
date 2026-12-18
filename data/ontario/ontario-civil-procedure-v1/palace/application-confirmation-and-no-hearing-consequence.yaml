@@ -1,0 +1,63 @@
+issue_id: issue.application-confirmation-and-no-hearing-consequence
+name: Application confirmation and no-hearing consequence
+scope: >-
+  The Rule 38.09.1 conference, confirmation delivery and copy, no-hearing
+  consequence, court-order exception, and immediate correction requirements
+  for an application made on notice to another party.
+aliases:
+  - Rule 38.09.1 confirmation of application
+  - confer before confirming noticed application
+  - 2 p.m. five days before application hearing
+  - no confirmation application not heard unless court order
+  - correct application confirmation immediately
+stages:
+  - confirming an application hearing
+postures:
+  - an application was made on notice to another party
+  - no confirmation was given
+  - a submitted confirmation is no longer correct
+entry_cues:
+  - confer or attempt to confer
+  - registrar confirmation by email or court-office delivery
+  - emailed copy to other party
+  - not heard except by court order
+  - immediate corrected confirmation and copy
+governing_tests:
+  - Did the applicant confer or attempt to confer with the other party?
+  - Was confirmation given to the registrar and copied by the five-day deadline?
+  - Did the court order a hearing despite no confirmation?
+  - Was an incorrect confirmation corrected immediately and copied?
+factual_forks:
+  - Confirmation applies when the application is made on notice to another party.
+  - No confirmation prevents a hearing unless the court orders otherwise.
+  - A confirmation that becomes incorrect creates an immediate correction duty.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.motions-and-applications
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.application-disposition-and-trial-direction
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-38.09.1
+completeness_items:
+  - >-
+    Conference, deadline, registrar-delivery methods, and copy method in
+    subrule 38.09.1 (1).
+  - No-hearing consequence and court-order exception in subrule 38.09.1 (2).
+  - >-
+    Immediate correction, registrar-delivery methods, and copy method in
+    subrule 38.09.1 (3).
+limits:
+  - >-
+    This room does not decide whether an application is on notice, a conference
+    attempt or confirmation is sufficient, delivery worked, or an order applies.
+  - >-
+    It does not calculate time, confer, send or correct confirmation, obtain a
+    hearing order, schedule or decide an application, or reproduce a form.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK394

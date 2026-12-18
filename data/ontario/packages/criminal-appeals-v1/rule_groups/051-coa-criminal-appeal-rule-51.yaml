@@ -1,0 +1,41 @@
+rule_group_id: rule-group.coa-criminal-appeal-rules-51
+authority_id: authority.coa-criminal-appeal-rules
+number: '51'
+title: APPLICATION
+order: 51
+status: in_force
+official_locator: https://www.ontariocourts.ca/coa/criminal-appeal-rules/#51_APPLICATION
+provisions:
+- number: '51'
+  title: APPLICATION
+  order: 51
+  status: in_force
+  text: |-
+    (1) This part applies to all inmate appeals, including appeals against verdicts of not criminally responsible on account of mental disorder or unfit to stand trial and applications for leave to appeal in summary conviction appeals pursuant to s. 839(1) of the Code.
+    (2) Except where otherwise specified or inconsistent with this part, the remainder of the rules apply to inmate appeals as appropriate and with necessary modifications.
+  text_sha256: 9e13279cc6b2affcb9b19232193dea4ef52aa95926bfc0d1af6597b361d57efd
+  official_locator: https://www.ontariocourts.ca/coa/criminal-appeal-rules/#51_APPLICATION
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 51 (1)
+    text: (1) This part applies to all inmate appeals, including appeals against verdicts of not criminally
+      responsible on account of mental disorder or unfit to stand trial and applications for leave to
+      appeal in summary conviction appeals pursuant to s. 839(1) of the Code.
+    text_sha256: d2409a8b723a109e91198ec273670dec52fd9c10775b11d99f4e87b5c721aa40
+    source_lines:
+    - 1
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 51 (2)
+    text: (2) Except where otherwise specified or inconsistent with this part, the remainder of the rules
+      apply to inmate appeals as appropriate and with necessary modifications.
+    text_sha256: 8f50d8aa30a9b546947fd39ae6f070e6bf7fac3194c93fbee95cc1d79abbde12
+    source_lines:
+    - 2
+as_of_date: &id001 2026-09-01
+verified_on: *id001
+verification_status: verified
+official_source: https://www.ontariocourts.ca/coa/criminal-appeal-rules/#51_APPLICATION

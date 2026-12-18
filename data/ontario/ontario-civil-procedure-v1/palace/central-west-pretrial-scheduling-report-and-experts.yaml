@@ -1,0 +1,58 @@
+issue_id: issue.central-west-pretrial-scheduling-report-and-experts
+name: Central West pre-trial scheduling, report, and experts
+scope: >-
+  Courthouse-specific pre-trial scheduling, target timing, cooperative pre-trial
+  reporting, Case Center upload, expert readiness, and noncompliance consequences.
+stages:
+  - scheduling and preparing a Central West civil pre-trial
+postures:
+  - the action is in Brampton or another Central West centre
+  - parties agree or disagree on report content
+  - a party does not cooperate on the report
+  - expert reports are or are not delivered at least 90 days before pre-trial
+factual_forks:
+  - Centres outside Brampton reserve pre-trials through Calendly.
+  - Brampton schedules at Assignment Court after consultation of posted options.
+  - The target is within 120 days and at least 30 days before trial or sittings.
+  - Parties jointly report, with separate reports for disputed items if needed.
+  - Accepted reports are uploaded to Case Center.
+  - Non-cooperation can affect the pre-trial, trial list, Assignment Court, and costs.
+  - Failure to deliver expert reports at least 90 days before the pre-trial may cause costs or other sanctions, including trial rescheduling.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.central-west-trial-adjournment
+  - relation: affects
+    target_kind: issue
+    target_id: issue.action-pretrial-conference-scheduling
+  - relation: affects
+    target_kind: issue
+    target_id: issue.pretrial-report-certification-and-lawyer-undertaking
+  - relation: affects
+    target_kind: issue
+    target_id: issue.expert-reports-and-testimony
+  - relation: affects
+    target_kind: issue
+    target_id: issue.case-center-scope-uploads-and-deadlines
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-west-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-west-pd-115-to-120-pretrial
+completeness_items:
+  - Brampton and non-Brampton scheduling routes and target timing.
+  - Joint and disputed reporting, acceptance, upload, and cooperation consequences.
+  - Expert report, certificate, 90-day timing, costs, and rescheduling consequences.
+limits:
+  - This room does not calculate dates or determine cooperation, report content, or expert compliance.
+  - It does not schedule, report, file, upload, strike, adjourn, reschedule, or award costs.
+coverage: reviewed
+as_of_date: 2026-06-01
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-for-the-central-west-region/#B_Pre-Trials

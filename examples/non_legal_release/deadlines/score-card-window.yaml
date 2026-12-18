@@ -1,0 +1,21 @@
+deadline_id: deadline.score-card-window
+name: Score-card submission window
+governing_refs:
+  - authority_id: authority.filing-league-handbook
+    provision_id: provision.handbook-2-1
+proposition_ids:
+  - proposition.score-card-required
+issue_ids:
+  - issue.submit-score
+trigger_kind: round-end
+trigger_date_input: round-end-date
+offset: 2
+direction: after
+counting_convention: business_days
+roll_rule: next_business_day
+calendar_id: calendar.filing-league-2026
+calculation_allowed: true
+as_of_date: 2026-01-01
+verified_on: 2026-01-01
+verification_status: verified
+official_source: https://example.invalid/filing-league/handbook#section-2-1

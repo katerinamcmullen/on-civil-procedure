@@ -1,0 +1,64 @@
+issue_id: issue.judge-leave-for-default-or-discontinuance-under-disability
+name: Judge leave for default or discontinuance involving disability
+scope: >-
+  Judge-leave requirements for noting a party under disability in default or
+  discontinuing by or against that party, and identical motion-notice safeguards
+  under Rules 7.07 and 7.07.1.
+aliases:
+  - party under disability noted in default judge leave
+  - discontinue action by against disabled party leave
+  - serve motion guardian Children's Lawyer
+  - Public Guardian and Trustee default discontinuance notice
+stages:
+  - seeking default or discontinuance involving a party under disability
+postures:
+  - a party under disability may be noted in default
+  - an action may be discontinued by or against a party under disability
+  - the guardian is not a named public office
+entry_cues:
+  - leave of a judge before default
+  - leave of a judge before discontinuance
+  - notice to litigation guardian
+  - additional notice based on minor or other disability
+governing_tests:
+  - Is noting default sought against a party under disability?
+  - Is discontinuance sought by or against a party under disability?
+  - Has leave of a judge been obtained for the applicable step?
+  - Was motion notice served on the litigation guardian?
+  - >-
+    If the guardian is not a public office, was additional notice served on the
+    correct office for a minor or other party?
+factual_forks:
+  - Default and discontinuance each require judge leave but remain distinct procedural steps.
+  - Additional public-office notice depends on whether the party is a minor.
+  - No additional notice is specified when the guardian is already one of the public offices.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.litigation-guardian-representation-duties-and-title
+  - relation: affects
+    target_kind: issue
+    target_id: issue.pleadings-and-default
+  - relation: affects
+    target_kind: issue
+    target_id: issue.settlement-and-offers
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-7.07
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-7.07.1
+completeness_items:
+  - Judge leave and notice recipients for noting default under Rule 7.07.
+  - Judge leave and notice recipients for discontinuance under Rule 7.07.1.
+limits:
+  - >-
+    This room does not establish disability, default, discontinuance entitlement,
+    leave, guardian identity, minor status, notice sufficiency, or service.
+  - >-
+    It does not note default, discontinue, bring a motion, grant leave, or serve notice.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK75

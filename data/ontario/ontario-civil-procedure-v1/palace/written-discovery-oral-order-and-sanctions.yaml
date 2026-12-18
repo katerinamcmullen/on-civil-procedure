@@ -1,0 +1,64 @@
+issue_id: issue.written-discovery-oral-order-and-sanctions
+name: Written-discovery oral order and sanctions
+scope: >-
+  The subrules 35.04 (3) and (4) powers to order oral examination after
+  unsatisfactory written answers and to impose additional sanctions for
+  refusal or failure to answer or produce.
+aliases:
+  - Rule 35.04 oral examination after evasive written answers
+  - written discovery failure to answer sanctions
+  - dismiss action strike defence or evidence
+  - failure to produce required document on written examination
+stages:
+  - enforcement after written-discovery answers
+postures:
+  - some or all written answers are said to be unsatisfactory
+  - a proper question was refused or unanswered
+  - a required document was not produced
+  - an oral examination or additional sanction is sought
+entry_cues:
+  - all answers read by court
+  - evasive unresponsive or otherwise unsatisfactory answers
+  - oral examination on just terms about costs and other matters
+  - party or representative examined in written discovery
+  - dismissal defence striking evidence striking or another just order
+governing_tests:
+  - After reading all answers, is the court satisfied they meet the stated defect test?
+  - What just terms would accompany an oral-examination order?
+  - Did the person refuse or fail to answer a proper question or produce a required document?
+  - Does the person's role permit the stated dismissal or defence-striking branch?
+  - Which additional sanction is being considered?
+factual_forks:
+  - An oral order depends on the court's assessment of all written answers.
+  - Additional sanctions supplement the answer and oral-examination powers.
+  - Dismissal or defence striking depends on the person's stated party relationship.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.discovery-and-documentary-production
+  - relation: affects
+    target_kind: issue
+    target_id: issue.oral-discovery-question-scope
+  - relation: affects
+    target_kind: issue
+    target_id: issue.discovery-answer-follow-up
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-35.04
+completeness_items:
+  - The all-answers assessment, defects, oral order, and just terms in subrule 35.04 (3).
+  - The answer and production defaults and three additional order branches in subrule 35.04 (4).
+limits:
+  - >-
+    This room does not decide whether an answer is evasive, unresponsive, or
+    unsatisfactory, whether a question is proper, whether production was
+    required, or whether a refusal or failure occurred.
+  - >-
+    It does not predict an oral-examination order or sanction, set costs or
+    other terms, conduct an examination, compel production, or cover motion
+    procedure, external law, or official forms.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK356

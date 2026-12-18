@@ -1,0 +1,81 @@
+issue_id: issue.provincial-email-and-in-person-filing
+name: Provincial email and in-person filing
+scope: >-
+  Non-Toronto circumstances for filing at the court office or by regional email,
+  and hardcopy-original retention after email submission, under paragraphs 11
+  and 13 of the Consolidated Civil Provincial Practice Direction.
+aliases:
+  - provincial civil email filing court counter
+  - urgent filing hearing deadline three business days away
+  - sealed document sealing motion email filing
+  - accessibility technology limitation electronic submission
+  - emailed signed certified commissioned original retention
+stages:
+  - selecting a non-portal filing route
+  - retaining originals after email submission
+postures:
+  - an urgent or near-term document cannot use the ordinary portal route
+  - sealed material or a sealing request needs an alternate filing route
+  - accessibility or technology interferes with electronic submission
+  - an emailed document has a signed certified or commissioned original
+entry_cues:
+  - urgency or urgent hearing request
+  - hearing or deadline three business days or fewer away
+  - sealed document or sealing motion
+  - accessibility or technology limitation
+  - hardcopy original and inspection request after email submission
+governing_tests:
+  - Does one of the four email or court-office filing circumstances apply?
+  - Which regional practice-direction email address governs?
+  - Was a signed, certified, or commissioned original submitted by email?
+  - What retention and inspection duties apply under both sources?
+factual_forks:
+  - Toronto filing follows the Toronto regional direction instead.
+  - The email route depends on a listed circumstance, not preference alone.
+  - A court order may alter the direction's email-original retention duty.
+  - Rule 4.05 (10) may impose longer and more specific original-handling duties.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.forms-and-filing
+  - relation: alternative_to
+    target_kind: issue
+    target_id: issue.civil-claims-online-portal
+  - relation: alternative_to
+    target_kind: issue
+    target_id: issue.civil-submissions-online-portal
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.electronic-original-retention-and-toronto-conversion
+  - relation: affects
+    target_kind: issue
+    target_id: issue.document-issuance-filing-channels-and-place
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-civil-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-civil-pd-11
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-civil-pd-13
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-4.05
+completeness_items:
+  - Four email or court-office filing circumstances in paragraph 11.
+  - Regional email-address dependency in paragraph 11.
+  - Email-original retention and inspection duties in paragraph 13.
+  - Rule 4.05 and provincial, regional, and court scope boundaries.
+limits:
+  - >-
+    This room does not decide urgency, count business days, select an email
+    address, determine whether material is sealed, or assess an accommodation.
+  - >-
+    It does not file, email, retain, inspect, copy, or disclose a document.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/filing-procedures/provincial/consolidated-civil-provincial-practice-direction/#4_Email_and_In_Person_Filing

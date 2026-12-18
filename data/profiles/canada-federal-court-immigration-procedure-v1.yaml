@@ -1,0 +1,22 @@
+schema_version: '1'
+profile_id: profile.canada-federal-court-immigration-procedure-v1
+release_id: release.canada-federal-court-immigration-procedure-v1
+packages:
+- package_id: package.canada-federal-court-immigration-release-v1
+  source: ../canada/federal-court-immigration-procedure-v1
+- package_id: package.canada-federal-courts-room-v1
+  source: ../canada/federal-courts-procedure-v1
+  files:
+  - palace/federal-courts-procedure.yaml
+- package_id: package.canada-federal-courts-core-v1
+  source: ../canada/packages/federal-courts-core-v1
+- package_id: package.canada-shared-federal-v1
+  source: ../canada/packages/shared-federal-v1
+- package_id: package.canada-federal-court-practice-v1
+  source: ../canada/packages/federal-court-practice-v1
+- package_id: package.canada-federal-court-specialized-practice-v1
+  source: ../canada/packages/federal-court-specialized-practice-v1
+- package_id: package.canada-federal-court-appeal-practice-v1
+  source: ../canada/packages/federal-court-appeal-practice-v1
+- package_id: package.canada-federal-court-immigration-practice-v1
+  source: ../canada/packages/federal-court-immigration-practice-v1

@@ -1,0 +1,61 @@
+issue_id: issue.interpleader-stakeholder-property-and-liability-relief
+name: Interpleader stakeholder property and liability relief
+scope: >-
+  Rule 43.04 (1) powers concerning deposit, sale, or payment of interpleaded
+  property, extinguishment of the stakeholder's liability after compliance,
+  and payment of stakeholder costs from the property or proceeds.
+aliases:
+  - Rule 43.04 interpleader property disposition
+  - deposit sell or pay property into court
+  - extinguish stakeholder liability after compliance
+  - interpleader costs from property proceeds
+stages:
+  - disposing of an interpleader request
+postures:
+  - property may be deposited with a court officer
+  - property may be sold as the court directs
+  - money may be paid into court pending another proceeding
+  - stakeholder liability and costs remain to be addressed
+entry_cues:
+  - deposit property sell property or pay money into court
+  - await outcome of specified proceeding
+  - compliance extinguishes liability
+  - applicant or moving party costs paid from property or proceeds
+governing_tests:
+  - Should property be deposited, sold, or paid into court?
+  - If money is paid into court, which specified proceeding controls the wait?
+  - Has the applicant or moving party complied with the property order?
+  - Should that compliance extinguish liability concerning the property or proceeds?
+  - Should stakeholder costs be paid from the property or proceeds?
+factual_forks:
+  - Property disposition may be deposit, directed sale, or payment of money into court.
+  - Liability extinguishment depends on compliance with the property order.
+  - Stakeholder costs may be drawn from the property or its proceeds.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.interpleader-property-claimants-and-availability
+  - relation: affects
+    target_kind: issue
+    target_id: issue.payment-into-court-documents-direction-and-receipt
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-43.04
+completeness_items:
+  - >-
+    Deposit, court officer, directed sale, money, payment into court, specified
+    proceeding, and outcome-wait branches in clause 43.04 (1) (a).
+  - Compliance and liability-extinguishment branches in clause 43.04 (1) (b).
+  - Stakeholder costs, property, and proceeds branches in clause 43.04 (1) (c).
+limits:
+  - >-
+    This room does not determine the proper disposition, compliance, liability,
+    costs entitlement, property value, sale terms, or the specified proceeding.
+  - >-
+    It does not hold, sell, or pay property, extinguish liability, assess or pay
+    costs, decide an order, apply external law, or link forms.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK424

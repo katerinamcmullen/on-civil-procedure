@@ -1,0 +1,69 @@
+issue_id: issue.counterclaim-delivery-new-party-service-and-proof
+name: Counterclaim delivery, new-party service, and proof
+scope: >-
+  Existing-party delivery timing, issued new-party service and proof routes,
+  and the nonresponding main-action defendant's personal-service exception
+  under Rule 27.04.
+aliases:
+  - Rule 27 counterclaim delivery and service
+  - existing-party counterclaim before noted default
+  - new counterclaim defendant prior pleadings and proof
+  - thirty days after counterclaim issuance
+  - nonresponding main defendant personal service
+stages:
+  - delivering or serving a defence and counterclaim
+postures:
+  - every counterclaim defendant is already in the main action
+  - the issued counterclaim adds a new person
+  - a main-action defendant has not delivered an intent notice or defence
+entry_cues:
+  - delivery within defence period or before default
+  - service after issuance
+  - all prior main-action pleadings for new defendant
+  - file with proof within thirty days
+  - later service or filing with leave
+  - personal service despite main-action party status
+governing_tests:
+  - Does the counterclaim run only against existing main-action parties?
+  - Is delivery within the defence period or before noting default?
+  - Was a new-party counterclaim issued before service?
+  - Did each new defendant receive all earlier main-action pleadings?
+  - Was service and proof filing within thirty days after issuance or before default?
+  - If later, has the court granted leave?
+  - Did a main-action defendant fail to deliver an intent notice or defence?
+factual_forks:
+  - Existing-party counterclaims use delivery rather than the new-party service route.
+  - >-
+    A new-party counterclaim is served on main-action parties and on each new
+    defendant with all earlier pleadings, then filed with proof.
+  - The new-party route uses the thirty-day-or-before-default period, then leave.
+  - >-
+    Main-action parties ordinarily need no personal service, except a
+    nonresponding defendant also named in the counterclaim.
+edges:
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.counterclaim-defence-and-reply-periods
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-27.04
+completeness_items:
+  - Existing-party scope, delivery, defence period, and pre-default alternative.
+  - >-
+    Issuance, every main party, new defendant, earlier pleading, service, filing,
+    proof, thirty days, pre-default alternative, and later leave.
+  - >-
+    Personal-service baseline, dual defendant status, intent notice, defence,
+    authorized alternative, and default irrelevance.
+limits:
+  - >-
+    This room does not establish party status, issuance, service, response,
+    proof, or default, calculate a period, or decide whether leave is available.
+  - >-
+    It does not deliver, serve, or file a pleading or proof, select a service
+    method, note default, bring a motion, grant leave, or update a proceeding.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK249

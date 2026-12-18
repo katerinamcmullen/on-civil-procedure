@@ -1,0 +1,50 @@
+issue_id: issue.central-south-trial-list-restoration
+name: Central South trial-list restoration
+scope: >-
+  Motion, affidavit, judicial order, and restored-scheduling routes for a Central
+  South action struck from a trial list.
+stages:
+  - seeking restoration to a Central South trial list
+postures:
+  - an action was struck from a trial list
+  - a restored short or long trial requires a scheduling destination
+factual_forks:
+  - Restoration requires a motion and judge's order under Rule 48.11.
+  - The affidavit addresses both removal and current status.
+  - The order routes ordinary and long trials differently.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: affects
+    target_kind: issue
+    target_id: issue.trial-list-carryover-and-relisting-after-strike
+  - relation: affects
+    target_kind: issue
+    target_id: issue.central-south-short-trial-scheduling-court
+  - relation: affects
+    target_kind: issue
+    target_id: issue.central-south-long-trial-assignment-and-adjournment
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-south-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-south-pd-189
+completeness_items:
+  - Judicial motion and Rule 48.11 basis.
+  - Affidavit explanation and current status.
+  - Ordinary scheduling-court or sittings route and long-trial RSJ referral.
+limits:
+  - >-
+    This room does not decide whether restoration should be granted, assess an
+    affidavit, or choose a restored scheduling destination.
+  - >-
+    It does not prepare or file material, bring or hear a motion, restore an
+    action, make an order, assign a date, or refer a trial.
+coverage: reviewed
+as_of_date: 2025-12-02
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-for-the-central-south-region/#Restoring_an_Action_to_a_Trial_List

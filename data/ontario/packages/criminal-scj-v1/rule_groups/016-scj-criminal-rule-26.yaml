@@ -1,0 +1,187 @@
+rule_group_id: rule-group.scj-criminal-rules-26
+authority_id: authority.scj-criminal-rules
+number: '26'
+title: Applications for Adjournment
+order: 16
+status: in_force
+official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+provisions:
+- number: '26.01'
+  title: Application of the Rule
+  order: 89
+  status: in_force
+  text: 26.01 This rule applies to applications on behalf of an accused or the prosecutor for an order
+    adjourning trial proceedings, after a date has been fixed for trial, but prior to commencement of
+    the trial.
+  text_sha256: aacee2aa6ea87d2db41789aaf7c451103684195e50cd783f6103b44848d49317
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+- number: '26.02'
+  title: To Whom Application Made
+  order: 90
+  status: in_force
+  text: 26.02 Applications under rule 26.01 shall be made to a judge of the Court in the place where the
+    trial is scheduled to be held upon the indictment, after the matters giving rise thereto have arisen,
+    whether before or after the trial date has been fixed.
+  text_sha256: 81b3b82dd2220e6c5665539cc230d3826957ed08739d68f8ba6c0fd4eefecdb0
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+- number: '26.03'
+  title: Filing and Service of Notice
+  order: 91
+  status: in_force
+  text: |-
+    General Rule
+    26.03 (1) Service of the notice of application under this rule and the supporting materials required by rule 26.04 shall be made upon the prosecutor or accused, as the case may be, in accordance with rule 5, as soon as possible and at least 30 days before the date fixed for trial, unless otherwise directed by the Court.
+    Filing with Proof of Service
+    (2) The notice of application and supporting materials, together with proof of service thereof, shall be filed with the court office in the place where the application is to be heard, and uploaded, at least 30 days before the date fixed for the hearing of the application.
+  text_sha256: 663ae7b699c333450f6bd293e3604e15b370c3c1e8554060776e9cb2eae70870
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 26.03 (1)
+    heading: General Rule
+    heading_source_line: 1
+    text: 26.03 (1) Service of the notice of application under this rule and the supporting materials
+      required by rule 26.04 shall be made upon the prosecutor or accused, as the case may be, in accordance
+      with rule 5, as soon as possible and at least 30 days before the date fixed for trial, unless otherwise
+      directed by the Court.
+    text_sha256: b3b07cb089b85f081c35b4a942cfefcffdb01d1da3b43950e88818a04ae828ea
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 26.03 (2)
+    heading: Filing with Proof of Service
+    heading_source_line: 3
+    text: (2) The notice of application and supporting materials, together with proof of service thereof,
+      shall be filed with the court office in the place where the application is to be heard, and uploaded,
+      at least 30 days before the date fixed for the hearing of the application.
+    text_sha256: ec6badc11bbe30e7e202227eccae6e0c1abb61c01549c602fbbed8783d81b360
+    source_lines:
+    - 4
+- number: '26.04'
+  title: Materials for Use on the Application
+  order: 92
+  status: in_force
+  text: |-
+    Materials to be Filed
+    26.04 (1) The notice of application in Form 1 under this rule shall be accompanied by an affidavit by or on behalf of the applicant deposing to the matters described in subrule 26.04(2).
+    Affidavit by or on Behalf of the Applicant
+    (2) The affidavit by or on behalf of the applicant required by subrule 26.04(1) shall contain:
+    (a) particulars of the indictment containing the charge upon which the trial proceedings are scheduled to commence;
+    (b) particulars of any prior applications, whether on behalf of the accused or the prosecutor, to have the trial adjourned from a date fixed for trial to a subsequent date, including, where available, transcripts of proceedings taken on any prior applications;
+    (c) all facts material to a determination of the application without disclosing any solicitor-client communications in respect of which solicitor-client privilege has not been waived;
+    (d) any prior waiver of delay by the accused;
+    (e) the date or dates to which it is proposed to adjourn the matter for trial and whether the delay caused by the adjournment is waived by the accused; and,
+    (f) the date on which the 11(b) Charter ceiling is exceeded.
+    Application Record and Factum Not Required
+    (3) No application record or factum is required on applications under this rule unless otherwise directed by the Court.
+  text_sha256: 9d7270aa642cfab54f2fc77c21fdd51a70b58bf3f37b5b1f74cc2c8634f527bc
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 26.04 (1)
+    heading: Materials to be Filed
+    heading_source_line: 1
+    text: 26.04 (1) The notice of application in Form 1 under this rule shall be accompanied by an affidavit
+      by or on behalf of the applicant deposing to the matters described in subrule 26.04(2).
+    text_sha256: 4cad9c13435156c3aab4b1c16162a007fd126bea100e444a5c3424898519c714
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 26.04 (2)
+    heading: Affidavit by or on Behalf of the Applicant
+    heading_source_line: 3
+    text: '(2) The affidavit by or on behalf of the applicant required by subrule 26.04(1) shall contain:'
+    text_sha256: 022e9487ed85132890a517a3732a61a38f9cdedb3ee63a2228ffd9fa91c194fb
+    source_lines:
+    - 4
+  - key: subrule-2.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-2
+    pinpoint: rule 26.04 (2) (a)
+    text: (a) particulars of the indictment containing the charge upon which the trial proceedings are
+      scheduled to commence;
+    text_sha256: 36edba74f08b854bc276906c329c586fb596a8628e352aae1637e87e85e41932
+    source_lines:
+    - 5
+  - key: subrule-2.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-2
+    pinpoint: rule 26.04 (2) (b)
+    text: (b) particulars of any prior applications, whether on behalf of the accused or the prosecutor,
+      to have the trial adjourned from a date fixed for trial to a subsequent date, including, where available,
+      transcripts of proceedings taken on any prior applications;
+    text_sha256: 91f1256b04fed9beb1fb930cfc4c04de3cd3a9edac760fb9a94f939917390884
+    source_lines:
+    - 6
+  - key: subrule-2.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-2
+    pinpoint: rule 26.04 (2) (c)
+    text: (c) all facts material to a determination of the application without disclosing any solicitor-client
+      communications in respect of which solicitor-client privilege has not been waived;
+    text_sha256: 7e0ba9129a0e32643b7f86d3a83c4066239caac5a7d7c77982f0ce9bb114a8f9
+    source_lines:
+    - 7
+  - key: subrule-2.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-2
+    pinpoint: rule 26.04 (2) (d)
+    text: (d) any prior waiver of delay by the accused;
+    text_sha256: 642780e33024e7cc1574e7cfa55a83a49bab805c3d2c3f4385b2ac306bbcffbf
+    source_lines:
+    - 8
+  - key: subrule-2.clause-e
+    kind: clause
+    label: (e)
+    parent_key: subrule-2
+    pinpoint: rule 26.04 (2) (e)
+    text: (e) the date or dates to which it is proposed to adjourn the matter for trial and whether the
+      delay caused by the adjournment is waived by the accused; and,
+    text_sha256: d416c4544fced5482f866638f7cd9f1fb5302ec1d10f2b6b981538dc6dcac7e7
+    source_lines:
+    - 9
+  - key: subrule-2.clause-f
+    kind: clause
+    label: (f)
+    parent_key: subrule-2
+    pinpoint: rule 26.04 (2) (f)
+    text: (f) the date on which the 11(b) Charter ceiling is exceeded.
+    text_sha256: 68b1e1114422484770964a5645f2d2931df57cbf9772f1cfa8136bbfc7df5c42
+    source_lines:
+    - 10
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 26.04 (3)
+    heading: Application Record and Factum Not Required
+    heading_source_line: 11
+    text: (3) No application record or factum is required on applications under this rule unless otherwise
+      directed by the Court.
+    text_sha256: 829e845bbdc04a46eac937811c8aec6cb79baa0fb06abc27cbb4fb43c5208d1a
+    source_lines:
+    - 12
+- number: '26.05'
+  title: Consent in Writing
+  order: 93
+  status: in_force
+  text: 26.05 The parties may consent in writing to the order sought upon terms included in a draft order,
+    and a judge, if satisfied that the order sought by the parties should be granted, may grant the order
+    on such terms without the attendance of the parties.
+  text_sha256: 7a0e3b0269ae3f3d72738e90ac30e2f16797d40ee2e75e3b10c7ac9a213b6c0f
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+as_of_date: &id001 2026-09-01
+verified_on: *id001
+verification_status: verified
+official_source: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf

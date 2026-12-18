@@ -1,0 +1,67 @@
+issue_id: issue.mortgage-reference-parties-and-notice
+name: Mortgage reference parties and notice
+scope: >-
+  The application of Rule 55, plaintiff evidence, referee duties, addition and
+  service of subsequent encumbrancers and other parties, notice, and challenge
+  routes under Rule 64.06 (1) to (12).
+aliases:
+  - Rule 64.06 mortgage reference parties
+  - add subsequent encumbrancer on reference
+  - mortgage reference notice
+stages:
+  - opening the mortgage reference
+  - identifying claims and parties
+  - adding and serving parties
+  - challenging addition or judgment
+postures:
+  - the plaintiff must identify apparent later interests
+  - the referee is fixing claims, accounts, costs, payment, or sale steps
+  - an apparent subsequent encumbrancer was not originally named
+  - an original or added defendant must receive notice
+  - an added person seeks to vary the judgment or joinder order
+entry_cues:
+  - Rule 55 applies except as Rule 64 provides
+  - sufficient evidence of later liens charges or encumbrances
+  - add and serve subsequent encumbrancers
+  - ten-day motion after service
+governing_tests:
+  - What evidence identifies apparent subsequent encumbrancers?
+  - Which of the referee's listed duties and powers is engaged?
+  - Is the person an added encumbrancer, an originally named encumbrancer, or another equity-interest holder?
+  - Which service or notice rule applies to that person's posture?
+  - Is a challenge to the judgment or addition brought within the stated route?
+factual_forks:
+  - Service differs for execution creditors, construction lien claimants, and other added encumbrancers.
+  - An originally named subsequent encumbrancer who made no redemption or sale request is excluded from foreclosure-reference notice.
+  - A non-encumbrancer interested in the equity can be added on just terms with specified service.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.mortgage-action-scope-and-default-reference
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.mortgage-reference-accounts-report-and-payment
+  - relation: affects
+    target_kind: issue
+    target_id: issue.reference-directions-and-participation
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-64.06
+completeness_items:
+  - Rule 55 application, plaintiff evidence, and the ten referee functions under subrules 64.06 (1) to (3).
+  - Addition, service categories, challenge, and original-party reclassification under subrules 64.06 (4) to (7).
+  - Notice to original defendants and the foreclosure-reference exception under subrules 64.06 (8) to (10).
+  - Addition, service, and challenge route for other equity-interest holders under subrules 64.06 (11) and (12).
+limits:
+  - >-
+    This room does not search title, identify every interest, validate or rank
+    a claim, decide service facts, or determine whether an addition order is
+    just.
+  - >-
+    It does not add or serve a party, calculate a challenge deadline, vary a
+    judgment, take an account, or conduct a sale.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK639

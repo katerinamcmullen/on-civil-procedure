@@ -1,0 +1,58 @@
+issue_id: issue.central-west-long-motion-factum-compendium-and-confirmation
+name: Central West long-motion factum, compendium, and confirmation
+scope: >-
+  Long-motion argument requirements, page-limit leave, essential compendia,
+  confirmation timing and content, date consequences, and Case Center upload.
+stages:
+  - preparing argument and confirming a Central West long motion
+postures:
+  - the moving party must file argument material
+  - a factum would exceed 20 pages
+  - an essential evidence compendium may assist the hearing
+  - interested parties are confirming the hearing
+  - no party files a confirmation
+factual_forks:
+  - Missing moving-party argument material cancels the date.
+  - A factum over 20 pages needs leave from Triage Court.
+  - A compendium may contain filed documents or excerpts essential to the hearing and should be joint where possible.
+  - Unless a judge directs otherwise, every interested party confirms by 2 p.m. seven days before.
+  - At least one confirmation preserves the date.
+  - Confirmation specifies issues, selected material, and total time before upload.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: affects
+    target_kind: issue
+    target_id: issue.provincial-motion-factum-requirement-and-page-cap
+  - relation: affects
+    target_kind: issue
+    target_id: issue.factum-argument-citations-and-electronic-format
+  - relation: affects
+    target_kind: issue
+    target_id: issue.case-center-format-compendium-and-file-distinction
+  - relation: affects
+    target_kind: issue
+    target_id: issue.noticed-motion-confirmation-and-consequences
+  - relation: affects
+    target_kind: issue
+    target_id: issue.application-confirmation-and-no-hearing-consequence
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-west-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-west-pd-84-to-88-long-factum-confirmation
+completeness_items:
+  - Argument requirement, cancellation, page cap, and leave route.
+  - Essential and joint compendium route.
+  - Confirmation participants, deadline, content, vacation, and upload.
+limits:
+  - This room does not decide sufficiency, essentiality, leave, or a deadline.
+  - It does not draft, file, confirm, cancel, or upload material.
+coverage: reviewed
+as_of_date: 2026-06-01
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-for-the-central-west-region/#Factums_and_Compendiums

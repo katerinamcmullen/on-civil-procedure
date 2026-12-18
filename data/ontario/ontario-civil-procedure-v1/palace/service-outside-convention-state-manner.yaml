@@ -1,0 +1,60 @@
+issue_id: issue.service-outside-convention-state-manner
+name: Service outside Ontario in a Convention state
+scope: >-
+  Rule 17.05 meanings and service in a contracting state through its central
+  authority or a method permitted by both the Convention and the Ontario Rules
+  under subrules (1) and (3).
+aliases:
+  - Hague service Convention contracting state definition
+  - central authority service contracting country
+  - Convention permitted method also Ontario Rules permitted
+  - judicial extrajudicial documents civil commercial service abroad
+stages:
+  - selecting the manner of service in a contracting state
+postures:
+  - the destination is a contracting state under the Convention
+  - central-authority service is considered
+  - another Convention method is considered
+entry_cues:
+  - 1965 Hague service Convention
+  - contracting-state status
+  - destination central authority
+  - Convention and Ontario dual permission
+governing_tests:
+  - Is the destination a contracting state under the defined Convention?
+  - Is the document originating process or another document?
+  - Will service proceed through the destination's central authority?
+  - If another method is used, does both the Convention and Ontario procedure permit it?
+factual_forks:
+  - Central-authority service supplies one route.
+  - Another route must satisfy both the Convention and Ontario procedural permission.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.service-outside-ontario-originating-process-scope
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.service-outside-ontario-proof-routes
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.outside-service-set-aside-or-stay-motion-and-grounds
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-17.05
+completeness_items:
+  - Both definitions and their scope under subrule 17.05 (1).
+  - >-
+    Every document, contracting-state, central-authority, Convention, and
+    Ontario-permission branch under subrule (3).
+limits:
+  - >-
+    This room does not determine contracting-state status, interpret the
+    Convention, identify a central authority, authorize a method, or validate service.
+  - >-
+    It does not import Convention records, research destination requirements,
+    contact an authority, effect service, create form records, or prove service.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK155

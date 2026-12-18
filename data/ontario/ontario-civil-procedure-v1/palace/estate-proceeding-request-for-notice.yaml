@@ -1,0 +1,56 @@
+issue_id: issue.estate-proceeding-request-for-notice
+name: Estate proceeding request for notice
+scope: >-
+  Financial-interest requests for notice before appointment, registrar mail,
+  three-year expiry, and renewal under Rule 74.03.
+aliases:
+  - Rule 74.03 estate request for notice
+  - notice of commencement of estate proceeding
+  - three-year probate notice request
+stages:
+  - before an appointment certificate issues
+  - receiving proceeding-commencement notice
+  - expiry and renewal
+postures:
+  - a person appears financially interested in the estate
+  - the person wants notice of proceedings begun before appointment
+  - an earlier notice request is approaching or has reached three years
+entry_cues:
+  - financial interest before certificate issued
+  - request for notice filed with registrar
+  - regular lettermail to request address
+  - expires after three years and may be renewed
+governing_tests:
+  - Does the requester appear to have a financial interest in the estate?
+  - Was the request filed before a certificate of appointment issued?
+  - Has the court ordered otherwise regarding the resulting notice entitlement?
+  - Is the address in the request available for regular lettermail?
+  - Has three years elapsed, and can a further pre-certificate request still be filed?
+factual_forks:
+  - The entitlement runs only until appointment unless the court orders otherwise.
+  - Registrar notice may be sent by regular lettermail to the request address.
+  - A request expires after three years but may be replaced before appointment.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.estate-non-contentious-definitions
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-74.03
+completeness_items:
+  - Apparent financial interest, pre-certificate timing, notice entitlement, and court-order qualification under subrule 74.03 (1).
+  - Regular-lettermail route under subrule 74.03 (2).
+  - Three-year expiry and further-request availability under subrule 74.03 (3).
+limits:
+  - >-
+    This room does not determine financial interest, identify all estate
+    proceedings, verify an address, decide whether the court should order
+    otherwise, or calculate an expiry date.
+  - >-
+    It does not file or renew a request, send notice, issue a certificate, or
+    model the prescribed request form.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK672

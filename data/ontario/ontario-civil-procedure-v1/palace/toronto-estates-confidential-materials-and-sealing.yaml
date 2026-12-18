@@ -1,0 +1,50 @@
+issue_id: issue.toronto-estates-confidential-materials-and-sealing
+name: Toronto Estates confidential materials and sealing
+scope: >-
+  Public-redacted, confidential-email, no-filing, no-upload, publication-notice,
+  sealing-test, and sealed-envelope routes for Estates List material.
+stages:
+  - seeking sealing or non-publication relief in an Estates List matter
+postures:
+  - public redacted and confidential material are both being delivered
+  - a discretionary publication ban is sought
+  - a sealing order is granted with a hard-copy term
+factual_forks:
+  - Public redacted material follows the ordinary route.
+  - Confidential material goes through the Estates Office to the judge and stays out of filing and Case Center absent direction.
+  - Publication-ban relief adds formal notice and media notification.
+  - A granted sealing order typically requires a marked sealed envelope outside the public record.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: affects
+    target_kind: issue
+    target_id: issue.provincial-case-center-confidential-material-routing
+  - relation: affects
+    target_kind: issue
+    target_id: issue.case-center-scope-uploads-and-deadlines
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-estates-67-to-69-confidential-and-sealing
+completeness_items:
+  - Public-redacted and confidential delivery split.
+  - Estates Office and judicial-direction route.
+  - Filing and Case Center prohibitions.
+  - Applicable test, publication-ban notice, media notice, and sealed-envelope term.
+limits:
+  - >-
+    This room does not classify confidentiality, apply a sealing or publication-
+    ban test, decide notice, assess redaction, or determine an order term.
+  - >-
+    It does not redact, email, file, upload, notify media, seal, deliver, or
+    adjudicate confidential material.
+coverage: reviewed
+as_of_date: 2025-10-14
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-toronto-region/#D_Sealing_Orders

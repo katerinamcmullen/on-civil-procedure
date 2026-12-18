@@ -1,0 +1,60 @@
+issue_id: issue.provincial-filing-prior-order-completeness
+name: Provincial filing prior-order completeness
+scope: >-
+  The non-Toronto requirement that documents filed with the court include prior
+  orders or endorsements relevant to the request under paragraph 4 of the
+  Consolidated Civil Provincial Practice Direction.
+aliases:
+  - filed request prior relevant orders endorsements
+  - include earlier order with court filing
+  - previous endorsement relevant to requested relief
+stages:
+  - checking a request before filing
+postures:
+  - a filed request depends on an earlier order or endorsement
+  - relevant prior court dispositions must travel with the request
+entry_cues:
+  - prior order relevant to request
+  - endorsement relevant to filed relief
+  - filing completeness before Case Center bundle placement
+governing_tests:
+  - Does the provincial filing direction apply outside Toronto?
+  - Which prior orders or endorsements are relevant to the request?
+  - Were those relevant records included with the filed documents?
+factual_forks:
+  - Toronto filing follows its regional direction instead.
+  - Only prior orders and endorsements relevant to the request are included.
+  - Case Center later adds a separate upload and bundle-placement step.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.provincial-civil-practice-direction-filing-boundary
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.provincial-case-center-bundle-placement
+  - relation: affects
+    target_kind: issue
+    target_id: issue.order-effect-and-endorsement
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-civil-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-civil-pd-4
+completeness_items:
+  - Prior-order and endorsement inclusion requirement in paragraph 4.
+  - Relevance boundary tied to the request being made.
+  - Provincial civil scope and Toronto filing boundary.
+limits:
+  - >-
+    This room does not determine relevance, identify every prior disposition,
+    or decide whether a filed package is complete.
+  - >-
+    It does not retrieve, copy, include, submit, accept, file, or upload an order
+    or endorsement.
+coverage: reviewed
+as_of_date: 2026-03-17
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/filing-procedures/provincial/consolidated-civil-provincial-practice-direction/#Part_A_Filing

@@ -1,0 +1,52 @@
+issue_id: issue.ceased-practice-document-service-or-directions
+name: Ceased-practice document service or directions
+scope: >-
+  Another party's document-service and directions options when the lawyer of
+  record has ceased practising and the represented party has not served a
+  replacement representation notice under Rule 15.06.
+aliases:
+  - lawyer of record ceased practise no representation notice
+  - mail document party last known address
+  - other party move directions ceased lawyer
+  - service after lawyer stops practising
+stages:
+  - proceeding after a lawyer of record ceases practice
+postures:
+  - the lawyer of record no longer practises law
+  - the former client has not served a Rule 15.03 notice
+  - another party needs to serve a document or seek directions
+entry_cues:
+  - ceased to practise
+  - no change appointment or self-representation notice
+  - mail to last known address
+  - move for directions
+governing_tests:
+  - Has the party's lawyer of record ceased practising law?
+  - Has that party served a notice under Rule 15.03?
+  - Does another party seek to serve a document or move for directions?
+  - Is the proposed mailing address the party's last known address?
+factual_forks:
+  - A Rule 15.03 notice removes the premise for this special route.
+  - Without one, another party may choose mailing or a directions motion.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.party-changes-lawyer-or-elects-self-representation
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-15.06
+completeness_items:
+  - Ceased-practice and absent-notice predicates under Rule 15.06.
+  - Both the last-known-address mailing and directions-motion routes.
+limits:
+  - >-
+    This room does not determine practice status, whether notice was served,
+    the last known address, service validity, or appropriate directions.
+  - >-
+    It does not mail or serve a document, locate a party, bring a motion,
+    change representation status, or make an order.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK135

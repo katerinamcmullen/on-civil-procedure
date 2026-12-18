@@ -1,0 +1,57 @@
+issue_id: issue.central-west-case-center-lifecycle-and-release
+name: Central West Case Center lifecycle and release
+scope: >-
+  The Central West path from accepted civil filing through invitation,
+  attendance-bundle upload, protected-material handling, and release of orders.
+stages:
+  - preparing Case Center for a Central West civil event
+  - handling protected material and receiving an order or endorsement
+postures:
+  - filed material has been accepted and stamped
+  - counsel or participant contact details have changed
+  - protected or Rule 7 material is not suitable for ordinary upload
+  - an order or endorsement is ready for release
+factual_forks:
+  - Invitations must reach replacement counsel and parties with stale contact details.
+  - Only accepted stamped filings go into the correct attendance bundle.
+  - Assignment Court and Triage Court are excluded absent contrary direction.
+  - Protected filed material is identified without ordinary upload.
+  - Rule 7 unredacted material and released orders follow distinct routes.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: affects
+    target_kind: issue
+    target_id: issue.case-center-scope-uploads-and-deadlines
+  - relation: affects
+    target_kind: issue
+    target_id: issue.case-center-format-compendium-and-file-distinction
+  - relation: affects
+    target_kind: issue
+    target_id: issue.provincial-case-center-upload-controls
+  - relation: affects
+    target_kind: issue
+    target_id: issue.order-issuance-and-delivery
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-west-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-west-pd-13-to-18-civil-case-center
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-west-pd-19-to-22-civil-protected-and-release
+completeness_items:
+  - Invitation forwarding, accepted-file gate, correct bundle, stamp, and upload timing.
+  - Civil-event scope and Assignment Court and Triage Court exclusions.
+  - Protected-material, Rule 7 unredacted-material, and order-release routes.
+limits:
+  - This room does not decide confidentiality, redaction, filing acceptance, or bundle selection.
+  - It does not invite, file, upload, release, or retrieve court material.
+coverage: reviewed
+as_of_date: 2026-06-01
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-for-the-central-west-region/#C_Uploading_Documents_Case_Center

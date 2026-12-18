@@ -1,0 +1,68 @@
+issue_id: issue.originating-process-commencement-exceptions-and-later-facts
+name: Originating-process commencement, exceptions, and later facts
+scope: >-
+  The ordinary issuance requirement, pleading-delivery and estate-certificate
+  exceptions, and reliance on facts arising after commencement under Rule 14.01.
+aliases:
+  - commence proceeding issuing originating process
+  - counterclaim existing parties crossclaim delivery no issue
+  - estate certificate application need not be issued
+  - new fact after commencement amend claim defence
+stages:
+  - commencing or amending the factual basis of a proceeding
+postures:
+  - a proceeding ordinarily requires issuance of originating process
+  - an existing-party counterclaim or crossclaim is delivered in a pleading
+  - a listed estate certificate application is commenced
+  - a new fact occurs after commencement
+entry_cues:
+  - issuance starts proceeding
+  - delivery starts specified counterclaim or crossclaim
+  - certificate application issuance exception
+  - rely on later fact and move to amend if necessary
+governing_tests:
+  - Does the proceeding ordinarily require issuance of an originating process?
+  - Is the counterclaim solely against existing parties, or is it a crossclaim?
+  - Is the matter one of the listed estate-certificate applications?
+  - Did the relied-on fact occur after commencement?
+  - Is an amendment motion necessary to allege that fact and any resulting claim or defence?
+factual_forks:
+  - Ordinary proceedings begin by issuance.
+  - Existing-party counterclaims and crossclaims begin by pleading delivery without issuance.
+  - Listed estate-certificate applications need not be issued.
+  - A later fact may support a new claim or defence and may require amendment.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.commencing-proceedings
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.action-default-and-ordinary-or-simplified-procedure
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.originating-process-party-titles
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.nonpleading-originating-process-striking-or-amendment
+  - relation: affects
+    target_kind: issue
+    target_id: issue.application-originating-process-and-statutory-route
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-14.01
+completeness_items:
+  - Ordinary issuance requirement under subrule 14.01 (1).
+  - Both pleading-delivery branches and the no-issuance consequence under subrule 14.01 (2).
+  - Every listed estate-certificate issuance exception under subrule 14.01 (2.1).
+  - Later fact, new claim or defence, and amendment route under subrule 14.01 (4).
+limits:
+  - >-
+    This room does not classify a claim, determine party status, interpret estate
+    routes, establish facts, assess amendment necessity, or decide entitlement.
+  - >-
+    It does not issue, deliver, commence, plead, amend, file, or make an order.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK117

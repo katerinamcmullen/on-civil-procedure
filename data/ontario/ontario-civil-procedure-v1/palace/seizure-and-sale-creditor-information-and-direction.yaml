@@ -1,0 +1,64 @@
+issue_id: issue.seizure-and-sale-creditor-information-and-direction
+name: Seizure-and-sale creditor information and direction
+scope: >-
+  Creditor contact information, later changes, writ assignment, sheriff
+  confirmation of assignment, and the direction to enforce under subrules
+  60.07 (12) to (13).
+aliases:
+  - Rule 60.07 creditor address and assignment
+  - seizure-and-sale direction to enforce
+  - writ contact-information change
+stages:
+  - preparing or maintaining a writ
+  - after filing with the sheriff
+  - assigning a writ
+  - directing enforcement
+postures:
+  - creditor or lawyer contact information must appear on or be updated for the writ
+  - a filed writ is assigned to a new creditor
+  - the sheriff asks for proof of assignment
+  - the creditor directs the sheriff to enforce
+entry_cues:
+  - creditor and lawyer contact particulars
+  - assignment requisition and proof
+  - electronic information update
+  - entered order and direction-to-enforce amounts
+governing_tests:
+  - Does the writ contain the required creditor and lawyer contact information?
+  - Did contact information change after sheriff filing?
+  - Was the filed writ assigned and did the new creditor supply the required particulars?
+  - Did the direction identify the order, payments, interest, enforcement costs, and amount owing?
+factual_forks:
+  - Contact change and assignment use distinct requisitions.
+  - The sheriff may demand the assignment document and may refuse or reverse a change for non-compliance.
+  - The direction covers the current amount plus later interest and sheriff fees and expenses.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.enforcement
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.seizure-and-sale-sheriff-validation
+  - relation: affects
+    target_kind: issue
+    target_id: issue.writ-payment-and-satisfaction-duties
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-60.07
+completeness_items:
+  - Writ contact particulars and post-filing changes under subrules 60.07 (12) and (12.1).
+  - Assignment, electronic filing, confirmation, and non-compliance under subrules 60.07 (12.2) to (12.5).
+  - Entered-order and direction-to-enforce requirements under subrule 60.07 (13); subrule (13.0.1) is revoked.
+limits:
+  - >-
+    This room does not verify contact or assignment information, determine the
+    amount owing or enforcement costs, calculate interest, or decide whether a
+    sheriff request was satisfied.
+  - >-
+    It does not prepare a requisition or direction, provide assignment proof,
+    use Teranet, or direct the sheriff to act.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK589

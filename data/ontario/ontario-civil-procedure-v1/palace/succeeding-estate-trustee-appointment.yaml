@@ -1,0 +1,61 @@
+issue_id: issue.succeeding-estate-trustee-appointment
+name: Succeeding estate trustee appointment
+scope: >-
+  Applications and certificates for succeeding estate trustees with a will,
+  limited to will assets, or without a will under Rules 74.06 and 74.07.
+aliases:
+  - Rule 74.06 succeeding trustee with will
+  - Rule 74.07 succeeding trustee without will
+  - replacement estate trustee certificate
+stages:
+  - replacing an estate trustee
+  - proving consent or renunciation
+  - issuing a succeeding certificate
+postures:
+  - a successor is sought for a trustee with a will
+  - the appointment is limited to assets identified in the will
+  - a successor is sought for a trustee without a will
+  - the original appointment certificate is lost
+entry_cues:
+  - original or court-certified prior certificate
+  - named-trustee renunciations
+  - remaining-estate majority-interest consent
+  - limited-assets draft order and security
+governing_tests:
+  - Is succession with a will, limited with-will succession, or succession without a will sought?
+  - Is the original certificate or a court-certified replacement included?
+  - Which renunciations or majority-value consents from remaining-estate beneficiaries are required?
+  - Does a limited-assets succession require a draft order?
+  - Has security and any court-directed material been addressed?
+factual_forks:
+  - With-will succession requires renunciations from non-joining named trustees and may require majority consent when the applicant is not named.
+  - Without-will succession requires majority-value consent but not the named-will-trustee renunciation branch.
+  - Limited with-will succession adds a draft-order requirement.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.estate-non-contentious-definitions
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-74.06
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-74.07
+completeness_items:
+  - Prior certificate, renunciations, conditional majority consent, limited-assets draft order, security, and directed material under subrule 74.06 (1).
+  - With-will and limited-with-will prescribed certificate under subrule 74.06 (2).
+  - Prior certificate, majority consent, security, and directed material under subrule 74.07 (1).
+  - Without-will prescribed certificate under subrule 74.07 (2).
+limits:
+  - >-
+    This room does not determine succession entitlement, will nomination,
+    beneficiary shares or majority value, remaining assets, security, or the
+    effect of a lost certificate.
+  - >-
+    It does not obtain consents or renunciations, prepare a draft order,
+    appoint a successor, issue a certificate, or model forms or statutes.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK675

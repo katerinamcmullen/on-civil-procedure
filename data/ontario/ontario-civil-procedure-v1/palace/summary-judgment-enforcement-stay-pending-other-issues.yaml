@@ -1,0 +1,49 @@
+issue_id: issue.summary-judgment-enforcement-stay-pending-other-issues
+name: Summary-judgment enforcement stay pending other issues
+scope: >-
+  A just-terms stay of summary-judgment enforcement while another issue in the
+  action or a related claim remains undetermined under Rule 20.08.
+aliases:
+  - stay enforcement summary judgment pending other issue
+  - counterclaim crossclaim third party claim unresolved
+  - summary judgment execution stayed just terms
+stages:
+  - managing enforcement after summary judgment
+postures:
+  - summary judgment is enforceable
+  - another issue in the action or a related claim remains undetermined
+entry_cues:
+  - stay pending remaining action issue
+  - unresolved counterclaim crossclaim or third party claim
+  - just terms for enforcement stay
+governing_tests:
+  - Is another issue in the action or a listed related claim undetermined?
+  - Ought enforcement of the summary judgment to await that determination?
+  - What terms of a stay are just?
+factual_forks:
+  - The pending issue may arise in the action or any of three related claims.
+  - The court may tailor the enforcement stay through just terms.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.summary-judgment-genuine-issue-and-agreed-determination
+  - relation: affects
+    target_kind: issue
+    target_id: issue.stay-effect-and-enforcement
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-20.08
+completeness_items:
+  - Enforcement, pending-issue, every proceeding source, court power, and just terms.
+limits:
+  - >-
+    This room does not determine enforceability, identify an unresolved issue,
+    decide whether a stay is warranted, choose terms, or assess prejudice.
+  - >-
+    It does not seek, grant, vary, or lift a stay, enforce judgment, resolve the
+    pending issue, or make an order.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK179

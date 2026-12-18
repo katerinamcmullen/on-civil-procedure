@@ -1,0 +1,49 @@
+issue_id: issue.pleading-particulars-demand-and-order
+name: Pleading particulars demand and order
+scope: >-
+  The court's power to order particulars after an opposite party fails for
+  seven days to answer a demand concerning a pleading allegation under Rule
+  25.10.
+aliases:
+  - Rule 25 demand particulars seven days
+  - opposite party fails to supply pleading particulars
+  - court order particulars specified time
+stages:
+  - seeking particulars of a pleading allegation
+postures:
+  - a party demanded particulars from the opposite party
+  - the opposite party has not supplied the requested particulars
+entry_cues:
+  - demand for particulars
+  - pleading allegation needs details
+  - seven days without particulars
+  - order delivery by specified time
+governing_tests:
+  - Was a demand made for particulars of an opposite party's pleading allegation?
+  - Did the opposite party fail to supply those particulars within seven days?
+  - What specified delivery time would the requested order set?
+factual_forks:
+  - The court's ordering power arises after seven days of non-supply.
+  - The order may set a specified time for delivery of the particulars.
+edges:
+  - relation: remedy_for
+    target_kind: issue
+    target_id: issue.pleading-material-facts-law-alternatives-and-notice
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-25.10
+completeness_items:
+  - Demand, allegation, pleading, opposite party, particulars, and non-supply.
+  - Seven-day period, court power, delivery order, and specified time.
+limits:
+  - >-
+    This room does not decide whether particulars are needed or sufficient,
+    whether a demand was valid, when it was received, or how discretion applies.
+  - >-
+    It does not draft or deliver a demand or particulars, calculate a period,
+    bring or decide a motion, set a delivery time, or make an order.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK236

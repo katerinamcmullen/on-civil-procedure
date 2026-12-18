@@ -1,0 +1,46 @@
+issue_id: issue.former-case-management-transition
+name: Former case management rules transition
+scope: >-
+  Continued Rule 77 treatment, transition directions, and preservation of
+  existing orders, directions, and timetables under Rule 77.09.
+aliases:
+  - pre-2010 Rule 77 or Rule 78 case management transition
+  - former case management proceeding continues current Rule 77
+  - existing case management timetable remains in force
+stages:
+  - transitioning a proceeding on or after January 1 2010
+postures:
+  - the former Rule 77 or Rule 78 applied immediately before January 1 2010
+  - a procedural issue arose because of transition to current Rule 77
+entry_cues:
+  - former case management rules
+  - necessary transition orders or directions
+  - pre-2010 orders directions and timetables
+governing_tests:
+  - Did former Rule 77 or Rule 78 apply immediately before January 1, 2010?
+  - What procedural issue results from transition to current Rule 77?
+  - Which existing order, direction, or timetable was then in force?
+  - Has a judge or associate judge ordered otherwise?
+factual_forks:
+  - A formerly managed proceeding continues under current Rule 77 despite contrary current provisions.
+  - Transition problems may be addressed by necessary orders or directions.
+  - Existing management instruments remain effective unless judicially displaced.
+edges:
+  - relation: exception_to
+    target_kind: issue
+    target_id: issue.civil-case-management-application-and-exclusions
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-77.09
+completeness_items:
+  - Former-rules definition and continued application under subrules 77.09 (1) and (2).
+  - Transition powers and preservation rule under subrules 77.09 (3) and (4).
+limits:
+  - >-
+    This room does not reconstruct former Rules, determine historical
+    application, resolve a transition issue, or vary an existing instrument.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK757

@@ -1,0 +1,211 @@
+rule_group_id: rule-group.rules-10
+authority_id: authority.rules-of-civil-procedure
+number: '10'
+title: REPRESENTATION ORDER
+order: 14
+status: in_force
+official_locator: https://www.ontario.ca/laws/regulation/900194#BK91
+provisions:
+- number: '10.01'
+  title: Representation of an Interested Person Who Cannot Be Ascertained
+  order: 79
+  status: in_force
+  text: |-
+    Proceedings in which Order may be Made
+    10.01 (1) In a proceeding concerning,
+    (a) the interpretation of a deed, will, contract or other instrument, or the interpretation of a statute, order in council, regulation or municipal by-law or resolution;
+    (b) the determination of a question arising in the administration of an estate or trust;
+    (c) the approval of a sale, purchase, settlement or other transaction;
+    (d) the approval of an arrangement under the Variation of Trusts Act;
+    (e) the administration of the estate of a deceased person; or
+    (f) any other matter where it appears necessary or desirable to make an order under this subrule,
+    a judge may by order appoint one or more persons to represent any person or class of persons who are unborn or unascertained or who have a present, future, contingent or unascertained interest in or may be affected by the proceeding and who cannot be readily ascertained, found or served. R.R.O. 1990, Reg. 194, r. 10.01 (1).
+    Order Binds Represented Persons
+    (2) Where an appointment is made under subrule (1), an order in the proceeding is binding on a person or class so represented, subject to rule 10.03. R.R.O. 1990, Reg. 194, r. 10.01 (2).
+    Settlement Affecting Persons who are not Parties
+    (3) Where in a proceeding referred to in subrule (1) a settlement is proposed and some of the persons interested in the settlement are not parties to the proceeding, but,
+    (a) those persons are represented by a person appointed under subrule (1) who assents to the settlement; or
+    (b) there are other persons having the same interest who are parties to the proceeding and assent to the settlement,
+    the judge, if satisfied that the settlement will be for the benefit of the interested persons who are not parties and that to require service on them would cause undue expense or delay, may approve the settlement on behalf of those persons. R.R.O. 1990, Reg. 194, r. 10.01 (3).
+    (4) A settlement approved under subrule (3) binds the interested persons who are not parties, subject to rule 10.03. R.R.O. 1990, Reg. 194, r. 10.01 (4).
+  text_sha256: c9f78c7098ddcbe539c9dfab0da0e445f1dd0400424672cab3c0f3cf14fa72dd
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK92
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 10.01 (1)
+    heading: Proceedings in which Order may be Made
+    heading_source_line: 1
+    text: |-
+      10.01 (1) In a proceeding concerning,
+      a judge may by order appoint one or more persons to represent any person or class of persons who are unborn or unascertained or who have a present, future, contingent or unascertained interest in or may be affected by the proceeding and who cannot be readily ascertained, found or served. R.R.O. 1990, Reg. 194, r. 10.01 (1).
+    text_sha256: 2a9d1397e47d64783ece96961d7ac10f91b748311406423d579b73a4a688545e
+    source_lines:
+    - 2
+    - 9
+  - key: subrule-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1
+    pinpoint: rule 10.01 (1) (a)
+    text: (a) the interpretation of a deed, will, contract or other instrument, or the interpretation
+      of a statute, order in council, regulation or municipal by-law or resolution;
+    text_sha256: 9af7807de9dbad086643c496ad2185a6c137b4dfca0f6135dbd8af150c360e39
+    source_lines:
+    - 3
+  - key: subrule-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1
+    pinpoint: rule 10.01 (1) (b)
+    text: (b) the determination of a question arising in the administration of an estate or trust;
+    text_sha256: d4077cf641c4e41382d436edb8fca0b505321cda50554e22d12deb6a21bd03f2
+    source_lines:
+    - 4
+  - key: subrule-1.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-1
+    pinpoint: rule 10.01 (1) (c)
+    text: (c) the approval of a sale, purchase, settlement or other transaction;
+    text_sha256: 79ac718995d5b33b087e8678d1dee827f3944799e5dbdcfc1ef26596ef4994b0
+    source_lines:
+    - 5
+  - key: subrule-1.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-1
+    pinpoint: rule 10.01 (1) (d)
+    text: (d) the approval of an arrangement under the Variation of Trusts Act;
+    text_sha256: ac18650266dcde50a40c20d2d54692262466abddbdb10d0f0829caac890dc27b
+    source_lines:
+    - 6
+  - key: subrule-1.clause-e
+    kind: clause
+    label: (e)
+    parent_key: subrule-1
+    pinpoint: rule 10.01 (1) (e)
+    text: (e) the administration of the estate of a deceased person; or
+    text_sha256: 45f10a7430911a0d57c85ac27a566b5d165d4223a38bde72584e5cc8ba03bba5
+    source_lines:
+    - 7
+  - key: subrule-1.clause-f
+    kind: clause
+    label: (f)
+    parent_key: subrule-1
+    pinpoint: rule 10.01 (1) (f)
+    text: (f) any other matter where it appears necessary or desirable to make an order under this subrule,
+    text_sha256: 44737c859f098299eca63ed922d72cb549c95109d65c528a014522e1daf6af3c
+    source_lines:
+    - 8
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 10.01 (2)
+    heading: Order Binds Represented Persons
+    heading_source_line: 10
+    text: (2) Where an appointment is made under subrule (1), an order in the proceeding is binding on
+      a person or class so represented, subject to rule 10.03. R.R.O. 1990, Reg. 194, r. 10.01 (2).
+    text_sha256: 10d4a11795fea777f1492026140133a096a4020cc3fe0444a79d5127c59be2c4
+    source_lines:
+    - 11
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 10.01 (3)
+    heading: Settlement Affecting Persons who are not Parties
+    heading_source_line: 12
+    text: |-
+      (3) Where in a proceeding referred to in subrule (1) a settlement is proposed and some of the persons interested in the settlement are not parties to the proceeding, but,
+      the judge, if satisfied that the settlement will be for the benefit of the interested persons who are not parties and that to require service on them would cause undue expense or delay, may approve the settlement on behalf of those persons. R.R.O. 1990, Reg. 194, r. 10.01 (3).
+    text_sha256: 9740bd4e6e4872a058ebaadf22bf1c26f42e20caf8bfe17a9f297c2545da6271
+    source_lines:
+    - 13
+    - 16
+  - key: subrule-3.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-3
+    pinpoint: rule 10.01 (3) (a)
+    text: (a) those persons are represented by a person appointed under subrule (1) who assents to the
+      settlement; or
+    text_sha256: 0b0171524c375445c2fa0cc68ee5d13b3281a3ac21e0b08980e64e215455f7b7
+    source_lines:
+    - 14
+  - key: subrule-3.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-3
+    pinpoint: rule 10.01 (3) (b)
+    text: (b) there are other persons having the same interest who are parties to the proceeding and assent
+      to the settlement,
+    text_sha256: 882e17d5f5ab1f11d2a40c30227f0453b8dda405c928cf1cc394a2b3eeb8ed12
+    source_lines:
+    - 15
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 10.01 (4)
+    text: (4) A settlement approved under subrule (3) binds the interested persons who are not parties,
+      subject to rule 10.03. R.R.O. 1990, Reg. 194, r. 10.01 (4).
+    text_sha256: 9532f26bdd06a0794f13fbb221f7363f0a7d5d9c4734f4e05c12327b319c0ed2
+    source_lines:
+    - 17
+- number: '10.02'
+  title: Representation of a Deceased Person
+  order: 80
+  status: in_force
+  text: 10.02 Where it appears to a judge that the estate of a deceased person has an interest in a matter
+    in question in the proceeding and there is no executor or administrator of the estate, the judge may
+    order that the proceeding continue in the absence of a person representing the estate of the deceased
+    person or may by order appoint a person to represent the estate for the purposes of the proceeding,
+    and an order in the proceeding binds the estate of the deceased person, subject to rule 10.03, as
+    if the executor or administrator of the estate of that person had been a party to the proceeding.
+    R.R.O. 1990, Reg. 194, r. 10.02.
+  text_sha256: 68e3c15467b461cff02045dbab857a8981578700de3a62eabac34d9663df9a6d
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK93
+- number: '10.03'
+  title: Relief from Binding Effect of Order
+  order: 81
+  status: in_force
+  text: |-
+    10.03 Where a person or an estate is bound by reason of a representation order made under subrule 10.01 (1) or rule 10.02, an approval under subrule 10.01 (3) or an order that the proceeding continue made under rule 10.02, a judge may order in the same or a subsequent proceeding that the person or estate not be bound where the judge is satisfied that,
+    (a) the order or approval was obtained by fraud or non-disclosure of material facts;
+    (b) the interests of the person or estate were different from those represented at the hearing; or
+    (c) for some other sufficient reason the order or approval should be set aside. R.R.O. 1990, Reg. 194, r. 10.03; O. Reg. 259/14, s. 3.
+  text_sha256: 6ea9a92721b514207864b62fe33fe00457fd559f481fc5bd59625ebcd9859ad9
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK94
+  root_source_lines:
+  - 1
+  passages:
+  - key: clause-a
+    kind: clause
+    label: (a)
+    pinpoint: rule 10.03 (a)
+    text: (a) the order or approval was obtained by fraud or non-disclosure of material facts;
+    text_sha256: cb56b7702064ce8b34232b0709f531d163fc977e49b61695a8ace7b066243e67
+    source_lines:
+    - 2
+  - key: clause-b
+    kind: clause
+    label: (b)
+    pinpoint: rule 10.03 (b)
+    text: (b) the interests of the person or estate were different from those represented at the hearing;
+      or
+    text_sha256: 1572c3d7877282c87ed89618a6a8aa41aa25eff7eab99fdf22cf717154107204
+    source_lines:
+    - 3
+  - key: clause-c
+    kind: clause
+    label: (c)
+    pinpoint: rule 10.03 (c)
+    text: (c) for some other sufficient reason the order or approval should be set aside. R.R.O. 1990,
+      Reg. 194, r. 10.03; O. Reg. 259/14, s. 3.
+    text_sha256: 2be853f703b4d2d70db9e3b5647eb691bd1bf1ff81be3f3fe848dfc8e879844e
+    source_lines:
+    - 4
+as_of_date: 2026-09-01
+verified_on: 2026-09-03
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK91

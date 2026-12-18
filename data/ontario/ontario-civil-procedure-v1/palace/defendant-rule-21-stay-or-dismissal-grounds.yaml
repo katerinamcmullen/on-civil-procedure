@@ -1,0 +1,65 @@
+issue_id: issue.defendant-rule-21-stay-or-dismissal-grounds
+name: Defendant Rule 21 stay-or-dismissal grounds
+scope: >-
+  A defendant's motion before a judge to stay or dismiss an action on the four
+  jurisdiction, capacity, parallel-proceeding, and abuse grounds in Rule
+  21.01 (3).
+aliases:
+  - Rule 21 defendant stay dismiss action
+  - subject matter jurisdiction legal capacity sued
+  - same parties same subject pending proceeding elsewhere
+  - frivolous vexatious abuse court process
+stages:
+  - seeking threshold stay or dismissal before trial
+postures:
+  - the defendant invokes one or more listed threshold grounds
+entry_cues:
+  - no subject-matter jurisdiction
+  - plaintiff or defendant lacks legal capacity
+  - parallel proceeding between same parties on same subject
+  - action frivolous vexatious or abusive
+governing_tests:
+  - Is the moving party a defendant seeking a stay or dismissal before a judge?
+  - Does a jurisdiction or legal-capacity ground apply?
+  - Is the other proceeding pending between the same parties on the same subject?
+  - Is the action frivolous, vexatious, or otherwise an abuse of process?
+factual_forks:
+  - Jurisdiction, capacity, parallel proceeding, and abuse are distinct grounds.
+  - The judge may make an order or grant judgment accordingly.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.motions-and-applications
+  - relation: alternative_to
+    target_kind: issue
+    target_id: issue.pretrial-pleading-question-of-law-determination
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.rule-21-promptness-and-costs
+  - relation: affects
+    target_kind: issue
+    target_id: issue.jurisdiction-and-forum
+  - relation: affects
+    target_kind: issue
+    target_id: issue.parties-and-joinder
+  - relation: affects
+    target_kind: issue
+    target_id: issue.facially-frivolous-vexatious-or-abusive-proceedings
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-21.01
+completeness_items:
+  - Defendant, judge, stay, dismissal, order, and judgment elements.
+  - Every jurisdiction, capacity, parallel-proceeding, and abuse ground.
+limits:
+  - >-
+    This room does not determine jurisdiction, capacity, proceeding identity,
+    frivolousness, vexatiousness, abuse, entitlement, or choice of remedy.
+  - >-
+    It does not bring or decide a motion, stay or dismiss an action, grant
+    judgment, resolve another proceeding, or make an order.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK182

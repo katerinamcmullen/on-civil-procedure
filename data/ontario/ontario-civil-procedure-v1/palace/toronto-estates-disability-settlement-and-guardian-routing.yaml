@@ -1,0 +1,60 @@
+issue_id: issue.toronto-estates-disability-settlement-and-guardian-routing
+name: Toronto Estates disability settlement and guardian routing
+scope: >-
+  Rule 7.08 approval, Estates-versus-Civil List, practical hearing, sequencing,
+  and settlement-fund authority routes when property guardianship is required.
+stages:
+  - approving a settlement involving a person under disability
+  - appointing a property guardian to implement the settlement
+postures:
+  - the settled proceeding is or is not on the Estates List
+  - settlement occurs at a civil trial or pre-trial
+  - no authorized recipient yet exists for the settlement funds
+factual_forks:
+  - Except for the Rule 7.08 exclusion for a Substitute Decisions Act guardianship-appointment settlement, a full or partial disability settlement needs judicial approval.
+  - Estates List approval and guardianship applications go to an Estates List judge.
+  - Another civil proceeding ordinarily uses the Civil List, with a practical trial-judge exception.
+  - The property guardian is usually appointed before the approval motion.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: affects
+    target_kind: issue
+    target_id: issue.settlement-approval-for-party-under-disability
+  - relation: affects
+    target_kind: issue
+    target_id: issue.disability-settlement-approval-materials-and-confidentiality
+  - relation: affects
+    target_kind: issue
+    target_id: issue.disability-settlement-written-hearing-and-public-office-report
+  - relation: affects
+    target_kind: issue
+    target_id: issue.application-rule-scope-and-judge
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-estates-76-to-79-disability-settlement-and-guardianship
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-7.08
+completeness_items:
+  - Rule 7.08 approval and possible property-guardian requirement.
+  - Estates List proceeding route.
+  - Other civil proceeding route and trial or pre-trial practicality exception.
+  - Ordinary appointment-before-approval sequencing and funds-receipt reason.
+limits:
+  - >-
+    This room does not determine disability, settlement fairness, guardianship
+    need, proper forum, practicality, sequence exception, or fund authority.
+  - >-
+    It does not settle, approve, appoint, receive funds, file, schedule, or
+    decide an application or motion.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-toronto-region/#F10_Settlements_Affecting_Parties_under_a_Disability

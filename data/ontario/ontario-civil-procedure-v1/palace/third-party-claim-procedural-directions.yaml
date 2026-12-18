@@ -1,0 +1,45 @@
+issue_id: issue.third-party-claim-procedural-directions
+name: Third party claim procedural directions
+scope: >-
+  An affected party's motion for directions on a third-party-claim procedural
+  matter not otherwise provided for in the Rules under Rule 29.10.
+aliases:
+  - Rule 29 third party directions
+  - affected party moves for procedural directions
+  - third party claim procedure gap
+stages:
+  - resolving an unprovided third-party-claim procedure
+postures:
+  - a party is affected by a third party claim
+  - a procedural matter is not otherwise provided for in the Rules
+entry_cues:
+  - any affected party
+  - motion for directions
+  - matter of procedure
+  - no other rule provides route
+governing_tests:
+  - Is the moving party affected by the third party claim?
+  - Is the subject a procedural matter?
+  - Is that procedure otherwise provided for in the Rules?
+factual_forks:
+  - Any affected party may use the motion route.
+  - The directions power is limited to unprovided procedural matters.
+edges:
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-29.10
+completeness_items:
+  - Any party, affected status, third party claim, motion, and directions.
+  - Matter of procedure and not-otherwise-provided condition.
+limits:
+  - >-
+    This room does not determine affected status, characterize a question as
+    procedural, find every other Rules route, or decide what directions are proper.
+  - >-
+    It does not bring a motion, give directions, make an order, decide a claim,
+    or update a proceeding.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK278

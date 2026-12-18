@@ -1,0 +1,64 @@
+issue_id: issue.toronto-specialist-and-managed-associate-judge-motions
+name: Toronto specialist-list and managed associate-judge motions
+scope: >-
+  Written judge-direction prerequisites for associate-judge motions from the
+  Class Proceedings, Commercial, and Estates Lists and judge-managed actions.
+stages:
+  - before scheduling a specialist-list or judge-managed associate-judge motion
+postures:
+  - the motion belongs to a class, Commercial List, or Estates List proceeding
+  - the action is assigned to a judge under Rule 37.15 or 77.06
+  - the motion is within associate-judge jurisdiction
+factual_forks:
+  - A specialist-list motion needs written direction from its list judge.
+  - A judge-managed action needs direction from the assigned judge.
+  - The appointment reaches only motions within associate-judge jurisdiction.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: affects
+    target_kind: issue
+    target_id: issue.motion-adjudicator-jurisdiction
+  - relation: affects
+    target_kind: issue
+    target_id: issue.individual-judicial-case-management
+  - relation: affects
+    target_kind: issue
+    target_id: issue.case-managed-motions
+  - relation: affects
+    target_kind: issue
+    target_id: issue.class-proceeding-defined-terms-and-title
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-civil-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-civil-51-specialist-and-managed-associate-judge-motions
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-37.15
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-77.06
+completeness_items:
+  - Class, Commercial, and Estates List scope.
+  - Written direction from the respective list judge.
+  - Rules 37.15 and 77.06 assigned-judge route.
+  - Associate-judge-jurisdiction limit.
+limits:
+  - >-
+    This room does not classify the proceeding, determine jurisdiction, assess
+    an assignment or direction, or decide whether an associate judge should hear it.
+  - >-
+    It does not request, write, issue, appoint, schedule, hear, or decide a
+    direction or motion.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-toronto-region/#D3_Civil_Matters_before_an_Associate_Judge

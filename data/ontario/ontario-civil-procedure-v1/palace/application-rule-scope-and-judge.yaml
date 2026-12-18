@@ -1,0 +1,65 @@
+issue_id: issue.application-rule-scope-and-judge
+name: Application-rule scope and judge
+scope: >-
+  The civil application proceedings governed by Rules 38.02 to 38.12, the
+  Divisional Court and Rule 2.2.03 exclusions, and the Rule 38.02 requirement
+  that an application be made to a judge.
+aliases:
+  - Rules 38.01 and 38.02 application scope
+  - notice of application under Rule 14.05
+  - application made to judge
+  - Divisional Court application exceptions
+  - Rule 2.2.03 application excluded unless order
+stages:
+  - identifying application procedure and adjudicator
+postures:
+  - a proceeding began by notice of application under Rule 14.05
+  - the application is to the Divisional Court
+  - the application was made under Rule 2.2.03
+entry_cues:
+  - Rules 38.02 to 38.12 generally apply
+  - Rules 38.02 and 38.09 excluded in Divisional Court
+  - Rule 2.2 or court order restores procedure
+  - application to a judge
+governing_tests:
+  - Was the proceeding commenced by a Rule 14.05 notice of application?
+  - Is the application to the Divisional Court?
+  - Is it a Rule 2.2.03 application and has Rule 2.2 or an order provided otherwise?
+  - Is the application being made to a judge?
+factual_forks:
+  - Notice applications ordinarily use Rules 38.02 to 38.12.
+  - Divisional Court applications exclude Rules 38.02 and 38.09.
+  - Rule 2.2.03 applications exclude the range unless Rule 2.2 or an order restores it.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.motions-and-applications
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.application-place-date-and-counterapplication
+  - relation: affects
+    target_kind: issue
+    target_id: issue.application-originating-process-and-statutory-route
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-38.01
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-38.02
+completeness_items:
+  - General notice-application scope in subrule 38.01 (1).
+  - Divisional Court exclusion in subrule 38.01 (2).
+  - Rule 2.2.03 exclusion and both restoration routes in subrule 38.01 (4).
+  - Judge-only application rule in Rule 38.02.
+limits:
+  - >-
+    This room does not classify a proceeding, interpret Rule 2.2 or 14.05,
+    determine whether an order restores procedure, or decide jurisdiction.
+  - >-
+    It does not cover the separate external statutory application route,
+    commence an application, select a judge, or apply court scheduling rules.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK385

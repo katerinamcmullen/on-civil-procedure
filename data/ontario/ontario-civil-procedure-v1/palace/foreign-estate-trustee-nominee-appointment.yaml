@@ -1,0 +1,54 @@
+issue_id: issue.foreign-estate-trustee-nominee-appointment
+name: Foreign estate trustee nominee appointment
+scope: >-
+  Nomination, sealed foreign appointment and current-effect certificate,
+  security, additional material, and resulting Ontario certificate under Rule
+  74.05.1.
+aliases:
+  - Rule 74.05.1 foreign estate trustee nominee
+  - nominee estate trustee without a will
+  - sealed foreign appointment remains effective
+stages:
+  - seeking nominee appointment
+  - proving the foreign appointment remains effective
+  - issuing the Ontario certificate
+postures:
+  - a foreign estate trustee nominates an Ontario applicant
+  - the deceased's domicile at death identifies the foreign appointment jurisdiction
+  - a recent sealed status certificate is available
+entry_cues:
+  - foreign trustee nomination
+  - sealed copy of foreign appointment
+  - reasonably current certificate of continuing effect
+  - security and court-directed material
+governing_tests:
+  - Was the applicant nominated by the estate trustee appointed where the deceased was domiciled at death?
+  - Is the foreign appointment document certified under the granting court's seal?
+  - Is a reasonably current sealed certificate confirming continuing effect included?
+  - Has required security and any additional court-directed material been supplied?
+  - Does the resulting certificate use the prescribed appointment-certificate form?
+factual_forks:
+  - This route is for the foreign estate trustee's nominee as trustee without a will.
+  - The foreign appointment and its continuing effectiveness require separate sealed records.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.estate-non-contentious-definitions
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-74.05.1
+completeness_items:
+  - Nomination, sealed appointment copy, reasonably current continuing-effect certificate, security, and court-directed material under subrule 74.05.1 (1).
+  - Prescribed Ontario certificate under subrule 74.05.1 (2).
+limits:
+  - >-
+    This room does not determine domicile, validate a foreign appointment or
+    nomination, assess recency, prescribe security, or recognize foreign law.
+  - >-
+    It does not obtain or authenticate foreign records, appoint the nominee,
+    issue a certificate, or model forms or the Estates Act.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK674

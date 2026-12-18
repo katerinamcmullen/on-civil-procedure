@@ -1,0 +1,67 @@
+issue_id: issue.order-settlement-and-signing
+name: Order settlement and signing
+scope: >-
+  Revision or settlement of a deficient, unapproved, or disputed draft order,
+  urgent signing, multi-judge and incapacity routes, and the transition rule
+  under subrules 59.04 (6) to (16).
+aliases:
+  - Rule 59.04 settle disputed order
+  - appointment to settle order
+  - urgent or replacement signing
+stages:
+  - after registrar rejection of a draft
+  - when participant approval is absent
+  - settlement of a disputed order
+  - before final issuance
+postures:
+  - the filer received a registrar non-compliance notice
+  - participating parties did not approve the draft
+  - a party objects to the form settled by a registrar
+  - the order is urgent, was made by multiple judges, or the maker is unavailable
+entry_cues:
+  - revised draft or settlement appointment
+  - seven-day notice and proof of service
+  - urgent settlement without approval
+  - registrar-settled order and judicial referral
+governing_tests:
+  - Is the route responding to registrar rejection, missing approval, or an objection during settlement?
+  - Which person is authorized to settle the order?
+  - Was appointment notice served and filed with proof at least seven days beforehand?
+  - Do urgency, a multi-judge court, cessation of office, incapacity, or transition facts alter the route?
+factual_forks:
+  - Revision and an appointment before the maker are alternatives after registrar rejection.
+  - Missing approval initially permits registrar settlement, subject to referral to the maker.
+  - An objector may escalate only the disputed part after registrar settlement.
+  - Replacement-signing authority differs for an order made by a judge and one made by an associate judge.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.judgment-orders-and-costs
+  - relation: affects
+    target_kind: issue
+    target_id: issue.forms-and-filing
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.order-issuance-and-delivery
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-59.04
+completeness_items:
+  - Revision and maker-settlement routes after registrar notice under subrule 59.04 (6).
+  - Settlement without approval and urgency under subrules 59.04 (7) and (8).
+  - Registrar settlement, objection, multi-judge, issuance, and referral routes under subrules 59.04 (9) to (13).
+  - Replacement signing after cessation of office or incapacity under subrules 59.04 (14) and (15).
+  - Transition for orders issued or drafts filed before the amendment took effect under subrule 59.04 (16).
+limits:
+  - >-
+    This room does not revise or settle draft language, decide whether an
+    objection is sound, determine urgency, or identify the correct appointment
+    date or decision-maker.
+  - >-
+    It does not calculate the seven-day periods, serve or file appointment
+    material, or decide whether the former version of the Rule governs.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK577

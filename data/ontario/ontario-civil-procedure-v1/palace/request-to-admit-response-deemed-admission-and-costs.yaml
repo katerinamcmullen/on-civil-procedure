@@ -1,0 +1,71 @@
+issue_id: issue.request-to-admit-response-deemed-admission-and-costs
+name: Request to admit response, deemed admission, and costs
+scope: >-
+  Rules 51.03 and 51.04 on the response period, deemed admissions, sufficient
+  denial or refusal, and the costs consequence if a denied matter is proved.
+aliases:
+  - Rules 51.03 and 51.04 request to admit response
+  - response within twenty days after service
+  - no response fact or document deemed admitted
+  - specific denial or refusal with reason
+  - denied fact later proved hearing costs discretion
+stages:
+  - responding to a request to admit
+  - hearing and costs disposition
+postures:
+  - a party has been served with a request to admit
+  - no response was served within the response period
+  - a response denies or refuses an admission
+  - the denied or refused matter is later proved at the hearing
+entry_cues:
+  - twenty days after request service
+  - deemed truth or authenticity admission
+  - specific denial
+  - refusal stating the reason
+  - later proof and costs discretion
+governing_tests:
+  - Was a response served on the requesting party within twenty days after service?
+  - Does the response specifically deny the fact or document authenticity?
+  - Does a refusal to admit state its reason?
+  - Which requested fact or document is deemed admitted for the proceeding only?
+  - Was a denied or refused matter later proved at the hearing?
+factual_forks:
+  - No timely response produces proceeding-only deemed admissions.
+  - A response also produces deemed admissions unless it uses a permitted answer.
+  - A permitted answer specifically denies or refuses while stating the reason.
+  - Later proof of a denied or refused matter may bear on costs discretion.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.trial-and-evidence
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.admission-withdrawal-by-consent-or-court-leave
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.order-on-admission-and-deemed-undertaking
+  - relation: affects
+    target_kind: issue
+    target_id: issue.costs-discretion-and-factors
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-51.03
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-51.04
+completeness_items:
+  - Every service, recipient, twenty-day, response, and proceeding-only element.
+  - Both deemed-admission routes and both permitted response branches.
+  - Denial or refusal, later hearing proof, judicial discretion, and costs effect.
+limits:
+  - >-
+    This room does not determine service, response sufficiency, whether a denial
+    is specific, whether a refusal gives a reason, truth, authenticity, or proof.
+  - >-
+    It does not prepare or serve a response, calculate a deadline, make or
+    withdraw an admission, prove a matter, or decide or quantify costs.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK492

@@ -1,0 +1,65 @@
+issue_id: issue.possession-order-enforcement-routes
+name: Possession-order enforcement routes
+scope: >-
+  The writ routes for enforcing possession of land and recovery of personal
+  property other than money under Rules 60.03 and 60.04.
+aliases:
+  - Rules 60.03 and 60.04 possession enforcement
+  - writ of possession or delivery
+  - personal property sequestration fallback
+stages:
+  - after a possession order
+  - obtaining an enforcement writ
+  - after non-delivery under a writ
+postures:
+  - an order requires recovery or delivery of possession of land
+  - an order requires recovery of personal property other than money
+  - property was not delivered under a writ of delivery
+entry_cues:
+  - Rule 60.03 land possession
+  - Rule 60.04 personal property recovery
+  - delivery writ requisition and entered order
+  - sequestration after non-delivery
+governing_tests:
+  - Does the order concern land or personal property other than money?
+  - For personal property, were the requisition and entered order filed where the proceeding began?
+  - Was the property delivered under the writ of delivery?
+factual_forks:
+  - Land possession and non-money personal property use different writ routes.
+  - Personal-property non-delivery opens the sequestration route under Rule 60.09.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.enforcement
+  - relation: affects
+    target_kind: issue
+    target_id: issue.forms-and-filing
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.possession-writ-leave-and-duration
+  - relation: affects
+    target_kind: issue
+    target_id: issue.sequestration-leave-scope-and-variation
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-60.03
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-60.04
+completeness_items:
+  - Land-possession enforcement route under Rule 60.03.
+  - Personal-property writ filing route under subrule 60.04 (1).
+  - Sequestration fallback after non-delivery under subrule 60.04 (2).
+limits:
+  - >-
+    This room does not determine whether an order grants possession, classify
+    property, establish non-delivery, or decide whether a writ or
+    sequestration should issue.
+  - >-
+    It does not prepare or file a requisition, provide the entered order,
+    issue a writ, or carry out recovery of property.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK585

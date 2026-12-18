@@ -1,0 +1,67 @@
+issue_id: issue.motions-and-reports-on-a-reference
+name: Motions and reports on a reference
+scope: >-
+  Who hears motions connected with a reference, the route to challenge a
+  referee's motion order, required report content, and the effect and entry of
+  a report under Rules 54.05 to 54.07.
+aliases:
+  - Rule 54.05 motions on a reference
+  - Rule 54.06 referee report
+  - Rule 54.07 report must be confirmed
+stages:
+  - during the reference
+  - reporting
+  - after confirmation
+postures:
+  - a motion connected with a reference is being brought
+  - a person affected by the referee's motion order seeks review by a judge
+  - the referee is preparing findings and conclusions
+  - the effect or entry of a report is in issue
+entry_cues:
+  - Rule 54.05 motion forum and challenge period
+  - Rule 54.06 findings and conclusions
+  - Rule 54.07 effect and entry after confirmation
+governing_tests:
+  - Is the motion connected with the reference?
+  - Is the referee absent or consenting to a judge or associate judge hearing the motion?
+  - Is the person seeking review affected by the referee's motion order?
+  - Has the report been confirmed?
+factual_forks:
+  - The referee ordinarily hears motions connected with the reference.
+  - A judge or associate judge may hear such a motion only through the stated absence-or-consent route.
+  - A person affected by the referee's motion order has a time-limited judge-review route.
+  - A report has no effect until confirmation and must then be entered immediately.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.judgment-orders-and-costs
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.confirming-and-continuing-a-reference
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-54.05
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-54.06
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-54.07
+completeness_items:
+  - Motion forum, Rule 37.03 exception, and judge-review route under Rule 54.05.
+  - Required findings and conclusions under Rule 54.06.
+  - Effect and entry of a confirmed report under Rule 54.07.
+limits:
+  - >-
+    This room does not decide whether a motion is connected with the
+    reference, whether absence or consent exists, or whether a person is
+    affected by the referee's order.
+  - >-
+    It does not calculate the seven- or three-day periods, decide a motion or
+    confirmation request, draft a report, or cover the confirmation routes in
+    Rules 54.08 and 54.09.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK525

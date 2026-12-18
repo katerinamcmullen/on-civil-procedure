@@ -1,0 +1,77 @@
+issue_id: issue.motion-record-contents-and-supplemental-materials
+name: Motion-record contents and supplemental materials
+scope: >-
+  The Rule 37.10 requirements for motion-record organization, filing served
+  material within a record, transcripts, the Rule 37.10 factum baseline and
+  provincial qualifications, and the prescribed chart used on motions to
+  compel examination answers or undertakings.
+aliases:
+  - Rule 37.10 motion record contents
+  - table notice affidavits transcripts and court-file material
+  - motion transcript Rule 34.18
+  - motion factum Rule 4.06.1 long motion 20-page cap
+  - refusals and undertakings chart exact question
+stages:
+  - assembling motion materials
+postures:
+  - a moving-party motion record is being assembled
+  - served motion material is being prepared for filing
+  - a transcript or factum may be used on the motion
+  - answers or undertakings from an examination are sought
+entry_cues:
+  - five ordered motion-record contents
+  - served material filed as part of record
+  - transcript filed under Rule 34.18
+  - Rule 4.06.1 factum and provincial long-motion qualification
+  - prescribed chart with issue transcript reference and exact question
+governing_tests:
+  - Does the motion record contain the five required categories in order?
+  - Was the material served for use on the motion?
+  - Will a party refer to an examination transcript?
+  - Is a factum required or encouraged, and does it meet Rule 4.06.1?
+  - Does a motion to compel answers or undertakings require the prescribed chart?
+factual_forks:
+  - Served material may be filed inside the motion record instead of separately.
+  - Transcript use invokes the separate Rule 34.18 filing requirements.
+  - >-
+    Rule 37.10 supplies the optional baseline, while the provincial direction
+    requires factums for long motions and caps motion factums at 20 pages absent
+    leave.
+  - The chart requirement applies only to the stated examination-compulsion motions.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.motions-and-applications
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.motion-material-service-filing-and-deadlines
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.provincial-motion-factum-requirement-and-page-cap
+  - relation: affects
+    target_kind: issue
+    target_id: issue.oral-examination-transcript-and-recording-court-use
+  - relation: affects
+    target_kind: issue
+    target_id: issue.factum-argument-citations-and-electronic-format
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-37.10
+completeness_items:
+  - All five ordered motion-record content categories in subrule 37.10 (2).
+  - Filing served material within the party's record under subrule 37.10 (4).
+  - Transcript and factum requirements in subrules 37.10 (5) and (6).
+  - Provincial long-motion requirement, 20-page cap, and leave exception.
+  - Moving-party chart applicability and required contents under subrule 37.10 (10) (a).
+limits:
+  - >-
+    This room does not assess relevance, completeness, service, transcript
+    compliance, factum compliance, or whether an answer or undertaking is owed.
+  - >-
+    It does not assemble or file a record, transcript, factum, proof, or chart;
+    decide a motion; calculate time; or reproduce an official form.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK375

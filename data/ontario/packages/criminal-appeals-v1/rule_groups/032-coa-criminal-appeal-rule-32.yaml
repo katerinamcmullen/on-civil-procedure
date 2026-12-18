@@ -1,0 +1,160 @@
+rule_group_id: rule-group.coa-criminal-appeal-rules-32
+authority_id: authority.coa-criminal-appeal-rules
+number: '32'
+title: MOTIONS TO REMOVE LAWYER OF RECORD
+order: 32
+status: in_force
+official_locator: https://www.ontariocourts.ca/coa/criminal-appeal-rules/#32_MOTIONS_TO_REMOVE_LAWYER_OF_RECORD
+provisions:
+- number: '32'
+  title: MOTIONS TO REMOVE LAWYER OF RECORD
+  order: 32
+  status: in_force
+  text: |-
+    Application
+    (1) This rule applies to motions by the lawyer of record for a party to be removed as lawyer of record and to motions by another party, including the Attorney General, to have the lawyer of record for a party removed as lawyer of record.
+    Manner of Service
+    (2) Service of a notice of motion to remove a lawyer of record shall be made in accordance with rule 7, and where the motion is made by the lawyer of record for a party, upon that party by mailing a copy to their last known address.
+    Materials to Be Filed
+    (3) A motion to remove a lawyer of record shall be accompanied by an affidavit deposing to the following matters:
+    (a) Particulars of the appeal in respect of which the motion is made, including a statement of the status of the appeal, the status of transcripts, and when the appeal is scheduled to be heard (if a date has been set);
+    (b) Particulars of any prior motions, irrespective of the identity of the moving party, to have the lawyer of record removed;
+    (c) Where the motion is made by the lawyer of record, a full statement of all facts material to a determination of the motion, including, without disclosing any solicitor-client communication in respect of which solicitor-client privilege has not been waived, a statement of the reasons why the order sought should be given;
+    (d) Where the motion is made by another party, including the Attorney General, a full statement of all facts material to a determination of the motion, including a statement of the reasons why the order sought should be given;
+    (e) A statement regarding whether an adjournment of the hearing of the appeal (if a date has been set) is likely or will be required to enable the party to retain and instruct a new lawyer of record to proceed with the appeal and, if so, when it is proposed that the appeal will be heard; and
+    (f) Where applicable, a statement of the identity of the new lawyer of record and their undertaking to proceed with the hearing of the appeal on the date specified under paragraph 32(3)(e).
+    Consent
+    (4) The parties and/or the lawyer of record may consent in writing to the order sought upon the terms included in a draft order, and a judge, if satisfied that the order sought by the moving party should be granted, may grant the order on such terms without the attendance of the parties.
+    Effect of Removal of Lawyer of Record on Classification of Appeal
+    (5) The effect of the removal of the lawyer of record on the classification of the appeal is governed by subrules 14(4)-(5).
+  text_sha256: cda867123a14a17df3eeb7d6f2aead390426c8fc8e1127f427e845358948e502
+  official_locator: https://www.ontariocourts.ca/coa/criminal-appeal-rules/#32_MOTIONS_TO_REMOVE_LAWYER_OF_RECORD
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 32 (1)
+    heading: Application
+    heading_source_line: 1
+    text: (1) This rule applies to motions by the lawyer of record for a party to be removed as lawyer
+      of record and to motions by another party, including the Attorney General, to have the lawyer of
+      record for a party removed as lawyer of record.
+    text_sha256: 20bc3fed79c7b5c758495e9a8d7128984c8f8ec1fb1ff6708834302f25c38af8
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 32 (2)
+    heading: Manner of Service
+    heading_source_line: 3
+    text: (2) Service of a notice of motion to remove a lawyer of record shall be made in accordance with
+      rule 7, and where the motion is made by the lawyer of record for a party, upon that party by mailing
+      a copy to their last known address.
+    text_sha256: 4586e7753e6a432aaa16c2f68181f55595f5998cca3286e4aac737c9c4b18393
+    source_lines:
+    - 4
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 32 (3)
+    heading: Materials to Be Filed
+    heading_source_line: 5
+    text: '(3) A motion to remove a lawyer of record shall be accompanied by an affidavit deposing to
+      the following matters:'
+    text_sha256: 43bebb592f08cab7edb01d96172c9c90b5e31763f26b0b974ddf339d8991bf2c
+    source_lines:
+    - 6
+  - key: subrule-3.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-3
+    pinpoint: rule 32 (3) (a)
+    text: (a) Particulars of the appeal in respect of which the motion is made, including a statement
+      of the status of the appeal, the status of transcripts, and when the appeal is scheduled to be heard
+      (if a date has been set);
+    text_sha256: 70581c7d571ad632914ca95b87db6d834a704b0c6dcd3fd7e994bafa6d75959e
+    source_lines:
+    - 7
+  - key: subrule-3.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-3
+    pinpoint: rule 32 (3) (b)
+    text: (b) Particulars of any prior motions, irrespective of the identity of the moving party, to have
+      the lawyer of record removed;
+    text_sha256: 301f03627a4751c78556050b326393a12473e3a9b48e8e8d5735a7764a4610f7
+    source_lines:
+    - 8
+  - key: subrule-3.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-3
+    pinpoint: rule 32 (3) (c)
+    text: (c) Where the motion is made by the lawyer of record, a full statement of all facts material
+      to a determination of the motion, including, without disclosing any solicitor-client communication
+      in respect of which solicitor-client privilege has not been waived, a statement of the reasons why
+      the order sought should be given;
+    text_sha256: 91af87a21cbb01adc326e79d494652c69a06596df5d77dde0156c130e155ea1e
+    source_lines:
+    - 9
+  - key: subrule-3.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-3
+    pinpoint: rule 32 (3) (d)
+    text: (d) Where the motion is made by another party, including the Attorney General, a full statement
+      of all facts material to a determination of the motion, including a statement of the reasons why
+      the order sought should be given;
+    text_sha256: 7feb0f3178aa9fca6ff73f794f200308c0001fa46bc133c4d3bdc8d00f7ab525
+    source_lines:
+    - 10
+  - key: subrule-3.clause-e
+    kind: clause
+    label: (e)
+    parent_key: subrule-3
+    pinpoint: rule 32 (3) (e)
+    text: (e) A statement regarding whether an adjournment of the hearing of the appeal (if a date has
+      been set) is likely or will be required to enable the party to retain and instruct a new lawyer
+      of record to proceed with the appeal and, if so, when it is proposed that the appeal will be heard;
+      and
+    text_sha256: dd84114548feb4926844ca4897a6b8a9949d357e2678703de1d4465af95d9932
+    source_lines:
+    - 11
+  - key: subrule-3.clause-f
+    kind: clause
+    label: (f)
+    parent_key: subrule-3
+    pinpoint: rule 32 (3) (f)
+    text: (f) Where applicable, a statement of the identity of the new lawyer of record and their undertaking
+      to proceed with the hearing of the appeal on the date specified under paragraph 32(3)(e).
+    text_sha256: c1f1e29d8a20f2b8ed376031676d81d13cf8e9e4b2ddb01cfbd3a55ace54fafe
+    source_lines:
+    - 12
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 32 (4)
+    heading: Consent
+    heading_source_line: 13
+    text: (4) The parties and/or the lawyer of record may consent in writing to the order sought upon
+      the terms included in a draft order, and a judge, if satisfied that the order sought by the moving
+      party should be granted, may grant the order on such terms without the attendance of the parties.
+    text_sha256: 5701863396b93bbd000409ba342e70c65a5137c2646355d4d163d8e2ff7c74f3
+    source_lines:
+    - 14
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 32 (5)
+    heading: Effect of Removal of Lawyer of Record on Classification of Appeal
+    heading_source_line: 15
+    text: (5) The effect of the removal of the lawyer of record on the classification of the appeal is
+      governed by subrules 14(4)-(5).
+    text_sha256: b25ee45e70ba8562224a866b20ab9323ebaa85388bdb9dd03b1c7d20f7421c3d
+    source_lines:
+    - 16
+as_of_date: &id001 2026-09-01
+verified_on: *id001
+verification_status: verified
+official_source: https://www.ontariocourts.ca/coa/criminal-appeal-rules/#32_MOTIONS_TO_REMOVE_LAWYER_OF_RECORD

@@ -1,0 +1,38 @@
+rule_group_id: rule-group.coa-criminal-appeal-rules-4
+authority_id: authority.coa-criminal-appeal-rules
+number: '4'
+title: PRACTICE DIRECTIONS
+order: 4
+status: in_force
+official_locator: https://www.ontariocourts.ca/coa/criminal-appeal-rules/#4_PRACTICE_DIRECTIONS
+provisions:
+- number: '4'
+  title: PRACTICE DIRECTIONS
+  order: 4
+  status: in_force
+  text: |-
+    (1) The Court of Appeal may make practice directions not inconsistent with these rules.
+    (2) Practice directions shall be posted on the court’s website.
+  text_sha256: eeb668da8bb3e304a140944967d1b9ee1c56f9b458af2858568e8190e2df8c6d
+  official_locator: https://www.ontariocourts.ca/coa/criminal-appeal-rules/#4_PRACTICE_DIRECTIONS
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 4 (1)
+    text: (1) The Court of Appeal may make practice directions not inconsistent with these rules.
+    text_sha256: 6faf812f5126f4cddfd2c9aad10bf06a44c0b85fcda14147819fb70350a74a02
+    source_lines:
+    - 1
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 4 (2)
+    text: (2) Practice directions shall be posted on the court’s website.
+    text_sha256: dd070b89f57604fa318cb4a65570c2f1d24a88a7d57ac52c589f08bfd375d423
+    source_lines:
+    - 2
+as_of_date: &id001 2026-09-01
+verified_on: *id001
+verification_status: verified
+official_source: https://www.ontariocourts.ca/coa/criminal-appeal-rules/#4_PRACTICE_DIRECTIONS

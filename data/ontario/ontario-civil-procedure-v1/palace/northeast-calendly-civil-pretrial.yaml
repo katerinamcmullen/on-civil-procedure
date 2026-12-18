@@ -1,0 +1,38 @@
+issue_id: issue.northeast-calendly-civil-pretrial
+name: Northeast Calendly civil pre-trial
+scope: >-
+  The Northeast locations where Calendly schedules a civil judicial pre-trial
+  and the court scheduling resources supplied for that route.
+stages:
+  - scheduling a Northeast civil judicial pre-trial
+postures:
+  - the proceeding is in Sudbury, North Bay, Cochrane, Timmins, or Sault Ste. Marie
+factual_forks:
+  - Calendly is available only at the listed Northeast locations.
+  - Cochrane and Timmins have distinct scheduling links despite their joint description.
+  - The court's Calendly tip sheet supplements the location link.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: affects
+    target_kind: issue
+    target_id: issue.action-pretrial-conference-scheduling
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-northeast-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-northeast-pd-5-to-7-civil-calendly
+completeness_items:
+  - Civil event type and five location-specific links.
+  - Relationship with the court's Calendly instructions.
+limits:
+  - This room does not determine location, availability, eligibility, or readiness.
+  - It does not reserve, change, cancel, file, or conduct a pre-trial.
+coverage: reviewed
+as_of_date: 2026-05-01
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-for-the-northeast-region/#B_Scheduling_with_Calendly

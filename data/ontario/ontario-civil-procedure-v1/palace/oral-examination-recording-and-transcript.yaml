@@ -1,0 +1,66 @@
+issue_id: issue.oral-examination-recording-and-transcript
+name: Oral-examination recording and typed transcript
+scope: >-
+  The Rules 34.16 and 34.17 requirements for a complete question-and-answer
+  record and for preparing, certifying, and sending a requested typed
+  transcript.
+aliases:
+  - Rule 34.16 examination recorded in full
+  - question and answer recording for typed transcript
+  - Rule 34.17 transcript prepared within four weeks
+  - certified transcript need not be read or signed by examinee
+stages:
+  - oral examination
+  - transcript request and preparation
+postures:
+  - the examination is being recorded
+  - a party requests a typed transcript
+  - the recording person must certify and send the transcript
+entry_cues:
+  - entire examination in question and answer form
+  - court order or party agreement changes recording
+  - request received and four-week preparation period
+  - certification as correct
+  - no examinee reading or signature required
+  - transcript copy sent to requesting party
+governing_tests:
+  - Was the whole examination recorded in the required form and manner?
+  - Did a court order or party agreement provide otherwise?
+  - When did the transcript request reach the recording person?
+  - Was the transcript completed, certified, and sent as required?
+factual_forks:
+  - A court order or party agreement may displace the default recording requirement.
+  - The four-week period begins when the request is received.
+  - Certification does not require the examinee to read or sign the transcript.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.oral-examination-rule-scope
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.oral-examination-transcript-and-recording-court-use
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-34.16
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-34.17
+completeness_items:
+  - The default complete question-and-answer recording requirement in Rule 34.16.
+  - The court-order and party-agreement branches in Rule 34.16.
+  - The preparation period and certification and delivery duties in Rule 34.17.
+  - The absence of an examinee reading or signature requirement in Rule 34.17.
+limits:
+  - >-
+    This room does not decide whether a record is complete, a transcript is
+    correct, a request was received, certification is valid, or an order or
+    agreement applies.
+  - >-
+    It does not calculate the four-week period, make or certify a transcript,
+    supervise a reporting service, determine fees, or cover filing, court use,
+    external law, or official forms.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK348

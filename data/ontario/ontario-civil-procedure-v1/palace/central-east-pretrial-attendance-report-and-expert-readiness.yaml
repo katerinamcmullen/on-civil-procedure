@@ -1,0 +1,72 @@
+issue_id: issue.central-east-pretrial-attendance-report-and-expert-readiness
+name: Central East pre-trial attendance, report, and expert readiness
+scope: >-
+  Central East attendance expectations, advance pre-trial report preparation,
+  plaintiff delivery and Case Center steps, judicial independence from party
+  agreements, and expert-report noncompliance consequences.
+stages:
+  - preparing attendance and materials for a scheduled civil pre-trial
+postures:
+  - counsel with carriage prepares to attend as trial counsel
+  - parties consult on the applicable pre-trial report
+  - the plaintiff has the partially completed report
+  - expert reports or the readiness certificate may be incomplete or late
+factual_forks:
+  - Shared Rule 50 attendance and settlement-authority duties remain controlling.
+  - Consultation and partial report completion occur at least seven days in advance.
+  - The plaintiff serves, files, and uploads the partially completed report.
+  - Party agreement does not bind the judge on process or report completion.
+  - Expert-report noncompliance can attract costs, directions, terms, or exclusion.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: affects
+    target_kind: issue
+    target_id: issue.pretrial-attendance-authority-and-agenda
+  - relation: affects
+    target_kind: issue
+    target_id: issue.pretrial-readiness-certificate-and-brief
+  - relation: affects
+    target_kind: issue
+    target_id: issue.pretrial-report-certification-and-lawyer-undertaking
+  - relation: affects
+    target_kind: issue
+    target_id: issue.expert-reports-and-testimony
+  - relation: affects
+    target_kind: issue
+    target_id: issue.case-center-scope-uploads-and-deadlines
+  - relation: affects
+    target_kind: issue
+    target_id: issue.computation-and-extension-of-time
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.central-east-pretrial-memoranda-and-confirmation
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-east-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-east-pd-122-to-125
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-east-pd-126
+completeness_items:
+  - Regional counsel expectation and shared Rule 50 attendance duties.
+  - Consultation timing, report subjects, plaintiff service, filing, and upload.
+  - Judicial independence from party agreement on process and report completion.
+  - Rule 53.03 compliance, certificate delivery, and stated consequence range.
+limits:
+  - >-
+    This room does not determine who has carriage, who will be trial counsel,
+    settlement authority, report compliance, expert-report timing, or sanction.
+  - >-
+    It does not provide or complete a report or certificate, calculate a date,
+    consult, serve, file, upload, attend, make directions, impose costs, or
+    exclude testimony.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-for-the-central-east-region/#b_Pre-trial_with_Parties_Unable_to_Agree_to_Consent_Date

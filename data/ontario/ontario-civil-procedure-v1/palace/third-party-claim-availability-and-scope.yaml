@@ -1,0 +1,59 @@
+issue_id: issue.third-party-claim-availability-and-scope
+name: Third party claim availability and scope
+scope: >-
+  The liability, transaction, and issue-binding routes for a defendant's claim
+  against a person who is not an action party under Rule 29.01.
+aliases:
+  - Rule 29 when third party claim available
+  - nonparty liable for plaintiff claim
+  - independent related-transaction claim against nonparty
+  - bind third party to issue determination
+stages:
+  - deciding whether a claim against a nonparty is a third party claim
+postures:
+  - a defendant says a nonparty may answer for the plaintiff's claim
+  - a defendant has an independent related claim against a nonparty
+  - a nonparty should be bound by an issue in the main action
+entry_cues:
+  - person not a party to action
+  - all or part of plaintiff claim
+  - independent damages or other relief
+  - same or related transaction or occurrence
+  - bound by issue between plaintiff and defendant
+governing_tests:
+  - Is the prospective third party outside the existing action?
+  - May that person be liable for all or part of the plaintiff's claim?
+  - >-
+    Does an independent damages or relief claim arise from a transaction or
+    occurrence involved in or related to the main action?
+  - Should the person be bound by an issue between plaintiff and defendant?
+factual_forks:
+  - The proposed third party must not already be an action party.
+  - Potential liability for all or part of the plaintiff's claim is one route.
+  - An independent claim must arise from a main-action or related transaction.
+  - Issue-binding between plaintiff and defendant is a separate route.
+edges:
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.third-party-claim-issuance-timing-and-late-route
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-29.01
+completeness_items:
+  - Defendant, person, nonparty status, and potential liability for plaintiff claim.
+  - >-
+    Independent damages or other relief, every transaction-or-occurrence
+    branch, and the main-action or related-transaction connection.
+  - Issue between plaintiff and defendant and binding-determination route.
+limits:
+  - >-
+    This room does not determine party status, liability, transaction
+    relatedness, issue preclusion, or whether a right or claim exists.
+  - >-
+    It does not draft, issue, or serve a third party claim, add a party,
+    determine damages or relief, bind a person, or decide a claim.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK269

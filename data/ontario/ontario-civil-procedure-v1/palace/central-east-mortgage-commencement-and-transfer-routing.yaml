@@ -1,0 +1,60 @@
+issue_id: issue.central-east-mortgage-commencement-and-transfer-routing
+name: Central East mortgage commencement and transfer routing
+scope: >-
+  The Central East mortgage-proceeding designation and the regional overlay on
+  party-requested and court-initiated civil transfer routes.
+stages:
+  - selecting a commencement place for a Central East mortgage proceeding
+  - selecting the region for a civil transfer motion
+postures:
+  - mortgaged property is located in the Central East Region
+  - a party seeks transfer to another judicial region
+  - the court considers transfer on its own initiative
+factual_forks:
+  - Barrie and Oshawa are the two designated mortgage-proceeding places.
+  - The party transfer motion goes to the proposed destination region.
+  - The court may consider transfer on its own initiative at a hearing.
+  - Shared Rule 13.1 rooms supply the tests and downstream file-transfer behavior.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: affects
+    target_kind: issue
+    target_id: issue.place-of-commencement-and-mortgage-county
+  - relation: affects
+    target_kind: issue
+    target_id: issue.party-motion-to-transfer-county
+  - relation: affects
+    target_kind: issue
+    target_id: issue.transfer-motion-location-and-in-person-hearing
+  - relation: affects
+    target_kind: issue
+    target_id: issue.court-initiated-county-transfer-and-case-conference
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-east-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-east-pd-25
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-east-pd-26-to-28
+completeness_items:
+  - Both designated places and region-wide property coverage.
+  - Party transfer destination, governing shared direction and Rule 13.1.02.
+  - Court-initiated transfer availability at a motion or other hearing.
+  - Shared transfer grounds, factors, hearing-place, and file-transfer routes.
+limits:
+  - >-
+    This room does not classify a mortgage proceeding, locate property,
+    determine transfer entitlement, choose a destination, or assess appropriateness.
+  - >-
+    It does not commence a proceeding, bring or hear a motion, transfer a
+    proceeding or court file, or make an order.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-for-the-central-east-region/#A_Designated_Counties_for_the_Commencement_of_Mortgage_Proceedings

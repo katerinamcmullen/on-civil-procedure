@@ -1,0 +1,55 @@
+issue_id: issue.opposite-party-guardian-affidavit-noncompliance
+name: Opposite-party guardian affidavit non-compliance
+scope: >-
+  Registrar notice, recipient copies, cure period, directions or case-conference
+  obligation, and step freeze under Rule 7.03 (5) to (8).
+aliases:
+  - defendant guardian missing affidavit fifteen day notice
+  - registrar copies every other filing party
+  - party moves directions requests case conference
+  - no further step until motion or conference
+stages:
+  - curing a missing opposite-party guardian affidavit
+postures:
+  - a person filed for a party under disability without the required affidavit
+  - the guardian receives the prescribed cure notice
+  - the cure period expires without filing
+  - another party must obtain directions or a case conference
+entry_cues:
+  - registrar awareness and prompt notice
+  - affidavit due 15 days after receipt
+  - court-appointed guardian exclusion
+  - copy to every other party who filed
+  - step freeze unless the court orders otherwise
+governing_tests:
+  - Was the affidavit required, or was the guardian appointed by court order?
+  - Did the registrar send the notice and every required copy?
+  - Was the affidavit filed within 15 days after receipt?
+  - Which party other than the party under disability must seek directions or a case conference?
+  - Has the motion been heard or conference held, or has the court allowed another step?
+factual_forks:
+  - Court-appointed guardians are outside this missing-affidavit notice route.
+  - Uncured default requires another party to initiate directions or a conference.
+  - The step freeze lasts until that event unless the court orders otherwise.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.opposite-party-litigation-guardian-without-order
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-7.03
+completeness_items:
+  - Registrar notice and 15-day cure under subrule 7.03 (5).
+  - Court-appointment exclusion and every notice recipient under subrules 7.03 (6) and (7).
+  - Directions or case-conference obligation and step freeze under subrule 7.03 (8).
+limits:
+  - >-
+    This room does not establish notice receipt, calculate the cure date,
+    determine filing status, choose the moving party, or validate a court exception.
+  - >-
+    It does not send notice, cure, move, convene a conference, or freeze or permit steps.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK71

@@ -1,0 +1,58 @@
+issue_id: issue.northwest-pretrial-readiness-and-running-list-window
+name: Northwest pre-trial readiness and Running List window
+scope: >-
+  Expert-report readiness, certificate timing, trial-window scheduling on the
+  earliest Running List, court-directed pre-trials, and unproductive-conference costs.
+stages:
+  - determining readiness and timing for a Northwest civil pre-trial
+postures:
+  - expert reports are or are not complete and served
+  - a readiness certificate is due
+  - a trial falls within the pre-trial window
+  - the court directs a pre-trial on its own or at a party's request
+  - party conduct makes the pre-trial unproductive
+factual_forks:
+  - Expert reports precede scheduling.
+  - The readiness certificate is filed 30 days ahead and explains missing reports.
+  - Trial is 30 to 120 days later or in the expected sittings.
+  - Northwest uses the earliest available Running List.
+  - A court-directed pre-trial can occur at any time.
+  - Conduct-based unproductiveness can produce immediately payable costs.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.northwest-pretrial-and-early-resolution-materials
+  - relation: affects
+    target_kind: issue
+    target_id: issue.action-pretrial-conference-scheduling
+  - relation: affects
+    target_kind: issue
+    target_id: issue.pretrial-readiness-certificate-and-brief
+  - relation: affects
+    target_kind: issue
+    target_id: issue.expert-reports-and-testimony
+  - relation: affects
+    target_kind: issue
+    target_id: issue.pretrial-documents-and-costs
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-northwest-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-northwest-pd-23-to-24-pretrial-readiness-window
+completeness_items:
+  - Expert-report and 30-day readiness-certificate gates.
+  - 30-to-120-day, sittings, and earliest-Running-List branches.
+  - Court-directed pre-trial and conduct-based costs branches.
+limits:
+  - This room does not calculate dates or determine expert readiness, productivity, or costs.
+  - It does not serve, file, certify, schedule, direct, conduct, or award costs.
+coverage: reviewed
+as_of_date: 2025-09-29
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-for-the-northwest-region/#B_Pre-trials_and_Early_Resolution_Conferences_in_Civil_Proceedings

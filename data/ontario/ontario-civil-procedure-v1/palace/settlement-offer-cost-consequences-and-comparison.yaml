@@ -1,0 +1,63 @@
+issue_id: issue.settlement-offer-cost-consequences-and-comparison
+name: Settlement-offer costs consequences and comparison
+scope: >-
+  Rule 49.10's plaintiff- and defendant-offer preconditions, judgment comparison,
+  before-and-after costs allocation, contrary order, and proof burden.
+aliases:
+  - Rule 49.10 offer to settle costs consequences
+  - plaintiff offer judgment as favourable substantial indemnity after service
+  - defendant offer judgment less favourable defendant costs after service
+  - burden proving judgment offer comparison
+stages:
+  - determining costs after judgment
+postures:
+  - a plaintiff made an unaccepted offer at least seven days before hearing
+  - a defendant made an unaccepted offer at least seven days before hearing
+  - the offer remained open when the hearing began
+  - a party claims the benefit of Rule 49.10
+entry_cues:
+  - judgment as or more favourable than plaintiff offer
+  - judgment as or less favourable than defendant offer
+  - partial indemnity before offer service date
+  - substantial or opposing partial indemnity after service date
+  - claiming party bears comparison burden
+governing_tests:
+  - Was the offer made at least seven days before the hearing began?
+  - Did it remain unwithdrawn and unexpired at hearing commencement?
+  - Was it unaccepted, and was it made by the plaintiff or defendant?
+  - How does the plaintiff's judgment compare with the offer terms?
+  - Has the claiming party proved the required comparison?
+  - Has the court ordered otherwise?
+factual_forks:
+  - A successful plaintiff offer changes plaintiff costs from partial to substantial indemnity.
+  - A successful defendant offer shifts post-service partial-indemnity costs to the defendant.
+  - The party claiming either benefit bears the judgment-comparison burden.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.settlement-and-offers
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.multiple-defendant-settlement-offer-costs
+  - relation: affects
+    target_kind: issue
+    target_id: issue.costs-discretion-and-factors
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-49.10
+completeness_items:
+  - Every plaintiff-offer precondition, comparison, costs period, scale, and exception.
+  - Every defendant-offer precondition, comparison, reciprocal costs allocation, and exception.
+  - Every comparison branch and the claiming-party burden.
+limits:
+  - >-
+    This room does not determine service, hearing commencement, withdrawal,
+    expiry, acceptance, judgment value, favourability, costs scale, proof, or discretion.
+  - >-
+    It does not calculate dates or amounts, compare an offer with judgment,
+    claim a benefit, assess or award costs, or make a contrary order.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK469

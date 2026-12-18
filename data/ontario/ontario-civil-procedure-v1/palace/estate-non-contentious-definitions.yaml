@@ -1,0 +1,53 @@
+issue_id: issue.estate-non-contentious-definitions
+name: Non-contentious estate definitions
+scope: >-
+  The estate-trustee, caveat, and proof-of-death terms used by Rules 74, 74.1,
+  and 75 under Rule 74.01.
+aliases:
+  - Rule 74.01 estate definitions
+  - estate trustee with or without a will
+  - caveat and proof of death
+stages:
+  - orienting an estate proceeding
+postures:
+  - an executor, administrator, or administrator with the will annexed is involved
+  - an administrator pending litigation is involved
+  - an objection to a certificate or documentary proof of death is being classified
+entry_cues:
+  - estate trustee and estate trustee during litigation
+  - estate trustee with or without a will
+  - objection to certificate means caveat
+  - documentary proof of death
+governing_tests:
+  - Which defined estate-trustee capacity applies?
+  - Is the administrator appointed pending an action?
+  - Is the filing an objection to issuing a certificate of appointment?
+  - Does the asserted proof fall within the documentary proof-of-death definition?
+factual_forks:
+  - The generic estate-trustee term includes executors and both administrator categories.
+  - With-a-will and without-a-will trustees are defined differently.
+  - Proof of death includes the listed certificates and declaration-of-death order without being limited to them.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.commencing-proceedings
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-74.01
+completeness_items:
+  - Estate trustee, during-litigation, with-a-will, and without-a-will definitions under Rule 74.01.
+  - Objection-to-certificate definition under Rule 74.01.
+  - Documentary proof-of-death definition and listed examples under Rule 74.01.
+limits:
+  - >-
+    This room does not determine a person's office or authority, construe a
+    will, assess a caveat, authenticate death evidence, or interpret the
+    Declarations of Death Act, 2002.
+  - >-
+    It does not appoint an estate trustee, file an objection, issue a death
+    declaration, or add a referenced statute as an authority.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK670

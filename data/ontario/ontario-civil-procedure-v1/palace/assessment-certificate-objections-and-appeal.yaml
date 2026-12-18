@@ -1,0 +1,73 @@
+issue_id: issue.assessment-certificate-objections-and-appeal
+name: Assessment certificate, objections, and appeal
+scope: >-
+  The certificate of assessment, objection and reply process, reconsideration,
+  reasons, and the Rule 62.01 appeal route under Rules 58.09 to 58.11.
+aliases:
+  - Rule 58.09 certificate of assessment
+  - Rule 58.10 objections to assessment
+  - Rule 58.11 appeal from assessment
+stages:
+  - completing the assessment
+  - objections and reconsideration
+  - appeal from the certificate
+postures:
+  - the officer is recording assessed and allowed costs
+  - a dissatisfied party requests that the certificate be withheld
+  - another party may reply to objections
+  - the officer reconsiders and may receive further evidence
+  - an appeal concerns an issue to which an objection was served
+entry_cues:
+  - Rule 58.09 certificate amount
+  - subrules 58.10 (1) and (2) objection and reply periods
+  - subrules 58.10 (3) and (4) reconsideration and reasons
+  - Rule 58.11 Rule 62.01 appeal route
+governing_tests:
+  - What amount did the assessment officer assess and allow?
+  - Was withholding requested and what period did the officer direct?
+  - Were concise objections and any reply served and filed through the stated routes?
+  - Has the officer reconsidered, decided the objections, and completed the certificate?
+  - Does the proposed appeal concern an issue for which an objection was served?
+factual_forks:
+  - The ordinary withholding and reply periods are seven days, but the officer may direct another time.
+  - Further evidence on objections is permitted but not required.
+  - Written reasons are discretionary unless requested.
+  - Rule 62.01 governs the identified certificate-appeal route only for an objected-to issue.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.judgment-orders-and-costs
+  - relation: affects
+    target_kind: issue
+    target_id: issue.appeals-and-review
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.money-order-enforcement-routes
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-58.09
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-58.10
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-58.11
+completeness_items:
+  - Certificate content under Rule 58.09.
+  - Withholding, concise objections, service, filing, and reply periods under subrules 58.10 (1) and (2).
+  - Reconsideration, further evidence, decision, certificate completion, and reasons under subrules 58.10 (3) and (4).
+  - The bounded Rule 62.01 appeal route under Rule 58.11.
+limits:
+  - >-
+    This room does not calculate the seven-day periods, draft or serve an
+    objection or reply, decide whether grounds are sufficiently concise, or
+    determine what further evidence should be received.
+  - >-
+    It does not reconsider an assessment, prepare reasons or a certificate,
+    determine whether an appeal is authorized, or conduct an appeal under Rule
+    62.01 or any incorporated statutory route.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK567

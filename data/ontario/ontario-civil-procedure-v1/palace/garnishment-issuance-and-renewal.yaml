@@ -1,0 +1,69 @@
+issue_id: issue.garnishment-issuance-and-renewal
+name: Garnishment issuance and renewal
+scope: >-
+  Availability of garnishment, leave, the creditor's filing and affidavit,
+  registrar issuance and sheriff copy route, duration, and renewal under
+  subrules 60.08 (1) to (6.5), apart from the joint-debt fork.
+aliases:
+  - Rule 60.08 garnishment issuance
+  - garnishment affidavit and notice
+  - six-year garnishment renewal
+stages:
+  - selecting garnishment
+  - applying for the notice
+  - before notice expiry
+postures:
+  - a money-order creditor seeks debts payable to the debtor by others
+  - the order is at least six years old or conditionally enforceable
+  - the creditor identifies Ontario, out-of-province, or future garnishees
+  - an existing notice is to be renewed
+entry_cues:
+  - Rule 60.08 garnishable debt
+  - leave and one-year leave expiry
+  - requisition, entered order, evidence, and affidavit particulars
+  - one-debtor one-garnishee notice and six-year renewal
+governing_tests:
+  - Is there a money order and a debt payable to its debtor by another person?
+  - Do age or conditional enforcement require prior leave?
+  - Does the filing establish the award, entitlement, balance, garnishees, belief grounds, and known debt facts?
+  - Do out-of-province or future-debt particulars apply?
+  - Is issuance or renewal sought before the current notice expires?
+factual_forks:
+  - Leave is required after six years or for conditionally enforceable orders.
+  - Out-of-province and future garnishees require additional affidavit particulars.
+  - Every notice names only one debtor and one garnishee.
+  - Renewal repeats the affidavit route and gives another six-year period.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.enforcement
+  - relation: affects
+    target_kind: issue
+    target_id: issue.forms-and-filing
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.garnishment-service-liability-and-statement
+  - relation: affects
+    target_kind: issue
+    target_id: issue.sheriff-enforcement-directions-motion
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-60.08
+completeness_items:
+  - Garnishment availability under subrule 60.08 (1); joint debts are covered in the connected co-owner room.
+  - Leave, lapse, and renewal-without-leave rules under subrules 60.08 (2) to (3.1).
+  - Filing and affidavit requirements under subrules 60.08 (4) and (5).
+  - Registrar issuance, single debtor and garnishee, six-year duration, and renewal under subrules 60.08 (6) to (6.5).
+limits:
+  - >-
+    This room does not determine whether a debt is garnishable, establish the
+    amount owing or entitlement, assess belief grounds or evidence, grant
+    leave, or determine Ontario suing entitlement.
+  - >-
+    It does not prepare or file a requisition or affidavit, calculate a period,
+    issue or renew a notice, or provide the prescribed garnishment forms.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK591

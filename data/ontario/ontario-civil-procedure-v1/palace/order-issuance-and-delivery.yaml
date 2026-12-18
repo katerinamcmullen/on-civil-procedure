@@ -1,0 +1,89 @@
+issue_id: issue.order-issuance-and-delivery
+name: Order issuance and delivery
+scope: >-
+  The acts that issue an order, electronic issuance, registrar signature,
+  delivery of the issued order, notice of a deficient draft, and the provincial
+  online and Case Center release routes under subrules 59.04 (1) to (5) and
+  paragraphs 39 and 119.
+aliases:
+  - Rule 59.04 issuing orders
+  - electronic order seal
+  - registrar signature and delivery
+  - online order issuing and entering
+  - Case Center order release instead of email
+stages:
+  - filing a draft order
+  - registrar review
+  - issuance and delivery
+  - online or Case Center release
+postures:
+  - the draft is ready to be signed, dated, and sealed
+  - a registrar considers signing an approved draft
+  - the order is issued electronically
+  - the issued order or deficiency notice must be provided to the filer
+  - a draft was submitted online for issuing and entering
+entry_cues:
+  - Rule 59.04 issuance steps
+  - electronic seal
+  - registrar proper-form and decision-compliance review
+  - email, Case Center, or court-counter delivery
+  - electronic issuance after online submission
+  - counter attendance only for urgency
+governing_tests:
+  - Who signed the order and were dating and sealing completed by the registrar?
+  - >-
+    Is the registrar authorized by location and satisfied as to form and
+    conformity with the decision?
+  - Which prescribed delivery method is available for the person who filed the draft?
+  - Did the registrar instead notify the filer that the draft did not comply?
+  - Was the draft submitted online, or did the hearing use Case Center?
+factual_forks:
+  - The decision-maker or a qualifying registrar may sign through different routes.
+  - Electronic issuance may use an electronic version of the court seal.
+  - Delivery may occur by applicable-file email, Case Center, or court-counter pickup.
+  - >-
+    An online submission may be electronically issued and emailed; counter
+    attendance is not recommended unless there is urgency.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.judgment-orders-and-costs
+  - relation: affects
+    target_kind: issue
+    target_id: issue.forms-and-filing
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.order-entry-and-appellate-records
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-59.04
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-civil-pd-39
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-civil-pd-119
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-divisional-pd-150
+completeness_items:
+  - Signing, dating, and sealing requirements under subrule 59.04 (1).
+  - Electronic issuance under subrule 59.04 (2).
+  - Registrar location, form, and conformity conditions under subrule 59.04 (3).
+  - Issued-order delivery routes under subrule 59.04 (4).
+  - Registrar notice of non-compliance under subrule 59.04 (5).
+  - Case Center release under paragraph 39.
+  - Online issuance, email delivery and urgency qualification under civil paragraph 119 and Divisional Court paragraph 150.
+limits:
+  - >-
+    This room does not decide whether a draft is in proper form or faithfully
+    reflects an endorsement or decision, identify a current email address, or
+    deliver an order.
+  - >-
+    It does not settle an unapproved or disputed draft, determine urgency, or
+    enter or enforce an issued order.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK577

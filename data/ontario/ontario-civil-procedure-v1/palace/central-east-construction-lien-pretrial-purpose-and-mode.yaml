@@ -1,0 +1,64 @@
+issue_id: issue.central-east-construction-lien-pretrial-purpose-and-mode
+name: Central East construction-lien pre-trial purpose and mode
+scope: >-
+  Presumptive videoconference and requested in-person modes, Calendly
+  scheduling, summary settlement and readiness purposes, non-cooperation
+  costs, and the trial-sitting or Triage Court readiness outcome.
+stages:
+  - scheduling and conducting a Central East construction-lien pre-trial
+postures:
+  - a construction-lien action requires a pre-trial
+  - a party requests an in-person pre-trial
+  - a party fails to cooperate or comply with an order
+  - the pre-trial judge finds the action ready for trial
+factual_forks:
+  - Videoconference is presumptive and a Triage Judge decides an in-person request.
+  - Pre-trial seeks settlement, narrower issues, and trial readiness.
+  - Non-cooperation or order non-compliance may attract costs.
+  - A ready action proceeds to a trial sitting or Triage Court.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.central-east-construction-lien-timetable-pretrial
+  - relation: affects
+    target_kind: issue
+    target_id: issue.provincial-conference-and-scheduling-hearing-modes
+  - relation: affects
+    target_kind: issue
+    target_id: issue.central-east-calendly-civil-scheduling
+  - relation: affects
+    target_kind: issue
+    target_id: issue.central-east-triage-court-scope-and-location
+  - relation: affects
+    target_kind: issue
+    target_id: issue.costs-discretion-and-factors
+  - relation: affects
+    target_kind: issue
+    target_id: issue.trial-list-placement-readiness-and-progression
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-east-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-east-pd-161-to-163
+completeness_items:
+  - Presumptive video mode, in-person request, decision-maker, and Calendly route.
+  - Settlement, issue-narrowing, trial-readiness, efficiency, and summary purposes.
+  - Costs discretion for non-cooperation or failure to comply with an order.
+  - Trial-sitting and Triage Court outcomes after a readiness finding.
+limits:
+  - >-
+    This room does not determine lien status, mode, readiness, cooperation,
+    compliance, costs, settlement prospects, or trial availability.
+  - >-
+    It does not open Calendly, request or decide a mode, schedule or conduct a
+    pre-trial, award costs, settle, narrow issues, or set a trial.
+coverage: reviewed
+as_of_date: 2026-07-07
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-for-the-central-east-region/#I_Construction_Lien

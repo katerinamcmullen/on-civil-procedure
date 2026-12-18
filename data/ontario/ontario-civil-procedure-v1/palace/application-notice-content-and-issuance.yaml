@@ -1,0 +1,59 @@
+issue_id: issue.application-notice-content-and-issuance
+name: Application-notice content and issuance
+scope: >-
+  The Rules 38.04 and 38.05 requirements for an application notice's relief,
+  grounds, relied-on law, documentary evidence, and pre-service issuance under
+  Rule 14.07.
+aliases:
+  - Rules 38.04 and 38.05 notice of application
+  - precise relief grounds statute rule documentary evidence
+  - issue application notice under Rule 14.07 before service
+stages:
+  - preparing and issuing an application notice
+postures:
+  - an application notice is being prepared
+  - the notice has not yet been issued or served
+entry_cues:
+  - precise relief sought
+  - grounds and relied-on statutory provision or rule
+  - documentary evidence for application hearing
+  - Rule 14.07 issuance before service
+governing_tests:
+  - Does the notice state the precise relief sought?
+  - Does it state the grounds and identify every relied-on enactment or Rule?
+  - Does it identify the documentary evidence for the hearing?
+  - Was the notice issued under Rule 14.07 before service?
+factual_forks:
+  - The notice has three distinct required content categories.
+  - Issuance under Rule 14.07 must precede service.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.motions-and-applications
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.application-notice-service-directions-and-timing
+  - relation: affects
+    target_kind: issue
+    target_id: issue.registrar-originating-process-issuance
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-38.04
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-38.05
+completeness_items:
+  - All three application-notice content requirements under Rule 38.04.
+  - Rule 14.07 incorporation and before-service sequence under Rule 38.05.
+limits:
+  - >-
+    This room does not select relief, grounds, law, or evidence; determine the
+    applicable prescribed notice; or assess content or issuance compliance.
+  - >-
+    It does not draft, issue, serve, or file a notice, reproduce an official
+    form, or perform the incorporated Rule 14.07 issuance acts.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK388

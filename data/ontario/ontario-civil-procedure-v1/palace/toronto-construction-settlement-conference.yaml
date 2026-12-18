@@ -1,0 +1,50 @@
+issue_id: issue.toronto-construction-settlement-conference
+name: Toronto construction settlement conference
+scope: >-
+  Referral, availability, presumptive mode, all-party consent, timeframe
+  request, priority, judicial approval, directions, adjournment, intent, and
+  authority for a construction-lien settlement conference.
+stages:
+  - requesting and preparing for a construction-lien settlement conference
+postures:
+  - the action has or has not been referred to an associate judge
+  - all parties consent or do not consent to the conference
+  - an in-person conference or adjournment is sought
+factual_forks:
+  - Only a referred action may request a settlement conference.
+  - Videoconference is presumptive and an in-person request is made at intake.
+  - All-party consent opens the coordinator request using timeframes, not dates.
+  - Trial-ready and scheduled actions receive priority.
+  - Approval by the reference associate judge and court scheduling produce directions, and adjournments are rare.
+  - Every attendee brings genuine settlement intent and full authority.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: affects
+    target_kind: issue
+    target_id: issue.method-of-attendance-and-objections
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-construction-9-settlement-conference
+completeness_items:
+  - Referral and availability prerequisites.
+  - Presumptive video and in-person request.
+  - Consent, coordinator route, timeframes, and priority.
+  - Approval, directions, rare adjournment, intent, and full authority.
+limits:
+  - >-
+    This room does not determine referral, availability, consent, mode,
+    priority, approval, directions, adjournment, intent, or authority.
+  - >-
+    It does not request, email, schedule, approve, direct, adjourn, attend,
+    negotiate, settle, or decide a matter.
+coverage: reviewed
+as_of_date: 2025-10-14
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-toronto-region/#J_Procedures_for_Actions_Governed_by_the_Construction_Act

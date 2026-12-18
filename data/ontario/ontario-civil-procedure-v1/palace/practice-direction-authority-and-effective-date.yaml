@@ -1,0 +1,54 @@
+issue_id: issue.practice-direction-authority-and-effective-date
+name: Practice direction authority and effective date
+scope: >-
+  Meaning, authorized signatures, filing, publication, and commencement of
+  practice directions under Rule 1.07.
+aliases:
+  - valid Ontario civil practice direction signature
+  - regional practice direction Chief Justice countersignature
+  - filed Civil Rules Committee published Ontario Courts effective
+stages:
+  - verifying a practice direction
+postures:
+  - a court-wide or regional practice publication may govern procedure
+entry_cues:
+  - direction notice guide or similar publication
+  - Court of Appeal or Superior Court signatory
+  - filing publication and effective date
+governing_tests:
+  - Is the publication a practice direction as Rule 1.07 defines it?
+  - Was it signed by the required judicial office holder?
+  - >-
+    Was it filed with the Civil Rules Committee secretary and published on the
+    Ontario Courts website?
+  - Had both steps occurred before the proposed effective date?
+factual_forks:
+  - >-
+    Required signatories differ for appellate, province-wide Superior Court,
+    and regional directions.
+  - A practice direction cannot take effect before both filing and publication.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.provincial-civil-practice-direction-filing-boundary
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.provincial-court-staff-email-protocol
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-1.07
+completeness_items:
+  - Definition and each required signatory under subrules 1.07 (1) to (4).
+  - Filing, publication, and effective-date rules under subrules 1.07 (5) and (6).
+limits:
+  - >-
+    This room does not authenticate a publication or signature, locate current
+    directions, determine compliance, or interpret a direction's substance.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK8

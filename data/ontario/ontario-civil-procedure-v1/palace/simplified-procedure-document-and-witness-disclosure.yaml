@@ -1,0 +1,52 @@
+issue_id: issue.simplified-procedure-document-and-witness-disclosure
+name: Simplified procedure document and witness disclosure
+scope: >-
+  Ten-day affidavit and Schedule A copies, potential-witness list, trial-use
+  consequence, and lawyer certificate under Rule 76.03.
+aliases:
+  - simplified procedure affidavit of documents ten days
+  - Rule 76 potential witness list addresses
+  - undisclosed witness cannot testify simplified trial
+stages:
+  - immediately after pleadings close
+  - preparing for discovery and trial
+postures:
+  - a party must serve documentary disclosure and copies
+  - a potential witness was omitted from disclosure
+entry_cues:
+  - full knowledge information and belief disclosure
+  - Schedule A document copies at own expense
+  - names and addresses of potential witnesses
+  - lawyer explains disclosure duties
+governing_tests:
+  - Did the party serve the affidavit and Schedule A copies on every other party within 10 days after pleadings closed?
+  - Does the affidavit fully disclose relevant documents within the party’s knowledge, information, belief, possession, control, or power?
+  - Does it include potential-witness names and addresses unless the court ordered otherwise?
+  - If a witness was omitted from every affidavit, has the court permitted that witness at trial?
+  - Does the lawyer’s certificate state that the deponent was told about the documentary and witness duties?
+factual_forks:
+  - Documentary disclosure includes immediate copies of Schedule A documents at the serving party’s expense.
+  - The court may dispense with the witness list or permit an undisclosed witness at trial.
+edges:
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.simplified-procedure-discovery-limits
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-76.03
+completeness_items:
+  - Ten-day affidavit, disclosure scope, copies, recipients, and expense under subrule 76.03 (1).
+  - Potential-witness list and trial-use consequence under subrules 76.03 (2) and (3).
+  - Expanded lawyer certificate under subrule 76.03 (4).
+limits:
+  - >-
+    This room does not decide relevance, possession control or power, witness
+    knowledge, completeness, leave for an omitted witness, or calculate a date
+    from incomplete facts.
+  - >-
+    It does not collect, copy, list, serve, or certify disclosure.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK736

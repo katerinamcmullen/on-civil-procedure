@@ -1,0 +1,73 @@
+issue_id: issue.oral-examination-transcript-and-recording-court-use
+name: Court use of oral-examination transcript or recording
+scope: >-
+  The Rules 34.18 and 34.19 requirements for having and filing an examination
+  transcript for a motion, application, or trial, and for making and filing a
+  video or similar examination recording.
+aliases:
+  - Rule 34.18 filing oral examination transcript
+  - transcript filed four days before motion or application
+  - trial transcript filed only after reference
+  - Rule 34.19 video or similar examination recording
+stages:
+  - motion or application preparation
+  - trial
+postures:
+  - a party intends to refer to examination evidence
+  - a transcript is to be used on a motion or application
+  - a transcript is first referred to at trial
+  - video or similar recording is proposed or filed with a transcript
+entry_cues:
+  - responsibility for court transcript copy
+  - filing in hearing court office at least four days before hearing
+  - partial transcript with consent of other parties
+  - trial reference before filing and portions judge may read
+  - party consent or court order for video or similar recording
+  - Rule 34.18 applied with necessary modifications
+governing_tests:
+  - Does a party intend to refer to examination evidence?
+  - Is the use on a motion, application, or at trial?
+  - Was the court copy filed at the time and place Rule 34.18 requires?
+  - Did the other parties consent to filing only a transcript portion?
+  - Has a party referred to the transcript at trial and to which portions?
+  - Was a video or similar recording authorized by consent or court order?
+factual_forks:
+  - Motion and application use has a pre-hearing filing requirement.
+  - Filing only part of a transcript requires consent from the other parties.
+  - Trial filing waits for a party's reference and limits what the judge may read.
+  - Video or similar recording requires consent or an order and accompanies the transcript.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.oral-examination-rule-scope
+  - relation: affects
+    target_kind: issue
+    target_id: issue.motions-and-applications
+  - relation: affects
+    target_kind: issue
+    target_id: issue.trial-and-evidence
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-34.18
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-34.19
+completeness_items:
+  - The referring party's court-copy responsibility in subrule 34.18 (1).
+  - The motion or application filing and partial-transcript rules in subrules 34.18 (2) and (3).
+  - The trial filing and judicial-reading limits in subrule 34.18 (4).
+  - The authorization, filing, and modified-application rules in Rule 34.19.
+limits:
+  - >-
+    This room does not decide intended use, whether a reference occurred,
+    filing validity, consent, what portions may be read, or whether an order
+    authorizes recording.
+  - >-
+    It does not calculate the four-day period, file or play a transcript or
+    recording, decide admissibility, apply motion or trial procedure, or cover
+    court platforms, external law, or official forms.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK350

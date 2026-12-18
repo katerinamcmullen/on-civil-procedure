@@ -1,0 +1,67 @@
+issue_id: issue.draft-order-preparation-and-content
+name: Draft order preparation and content
+scope: >-
+  Who may prepare a draft order, participant approval and registrar-request
+  materials, and the required content of a formal order under Rule 59.03.
+aliases:
+  - Rule 59.03 draft order preparation
+  - approval of form and content
+  - order judgment or appeal certificate content
+stages:
+  - after an order is made
+  - preparing the formal order
+  - obtaining approval of form and content
+postures:
+  - a party or affected person prepares the draft
+  - all hearing or conference participants approve the draft
+  - the draft concerns money, costs, or payment for a minor
+  - the registrar is asked to issue an approved draft
+entry_cues:
+  - Rule 59.03 draft and approval
+  - required recitals and numbered operative paragraphs
+  - postjudgment interest particulars
+  - payment for a minor or costs
+governing_tests:
+  - Is the preparer a party or person affected by the order?
+  - Which parties participated and have they approved form and content?
+  - Does the draft use the prescribed order type and contain the required particulars?
+  - Do special money, minor, or costs requirements apply?
+factual_forks:
+  - Unanimous participant approval opens the direct registrar-request route.
+  - Money orders require postjudgment-interest particulars when interest is payable.
+  - Minor-payment and costs orders have additional mandatory directions.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.judgment-orders-and-costs
+  - relation: affects
+    target_kind: issue
+    target_id: issue.forms-and-filing
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.order-issuance-and-delivery
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.order-settlement-and-signing
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-59.03
+completeness_items:
+  - Preparation and circulation for approval under subrule 59.03 (1).
+  - Approved-draft filing route under subrule 59.03 (2).
+  - Prescribed type, recitals, operative paragraphs, and interest particulars under subrules 59.03 (3), (4), and (7).
+  - Special directions for minor-payment and costs orders under subrules 59.03 (5) and (6).
+  - Subrule 59.03 (8) is revoked and supplies no current procedure.
+limits:
+  - >-
+    This room does not draft an order, decide whether proposed language
+    accurately reflects the decision, obtain approvals, or calculate
+    postjudgment interest.
+  - >-
+    It does not supply or link the prescribed forms, issue or enter an order,
+    or resolve disagreement about the draft.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK576

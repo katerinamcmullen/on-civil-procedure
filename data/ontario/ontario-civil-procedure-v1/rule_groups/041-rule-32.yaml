@@ -1,0 +1,116 @@
+rule_group_id: rule-group.rules-32
+authority_id: authority.rules-of-civil-procedure
+number: '32'
+title: INSPECTION OF PROPERTY
+order: 41
+status: in_force
+official_locator: https://www.ontario.ca/laws/regulation/900194#BK321
+provisions:
+- number: '32.01'
+  title: Order for Inspection
+  order: 281
+  status: in_force
+  text: |-
+    32.01 (1) The court may make an order for the inspection of real or personal property where it appears to be necessary for the proper determination of an issue in a proceeding. R.R.O. 1990, Reg. 194, r. 32.01 (1).
+    (2) For the purpose of the inspection, the court may,
+    (a) authorize entry on or into and the taking of temporary possession of any property in the possession of a party or of a person not a party;
+    (b) permit the measuring, surveying or photographing of the property in question, or of any particular object or operation on the property; and
+    (c) permit the taking of samples, the making of observations or the conducting of tests or experiments. R.R.O. 1990, Reg. 194, r. 32.01 (2).
+    (3) The order shall specify the time, place and manner of the inspection and may impose such other terms, including the payment of compensation, as are just. R.R.O. 1990, Reg. 194, r. 32.01 (3).
+    (4) No order for inspection shall be made without notice to the person in possession of the property unless,
+    (a) service of notice, or the delay necessary to serve notice, might entail serious consequences to the moving party; or
+    (b) the court dispenses with service of notice for any other sufficient reason. R.R.O. 1990, Reg. 194, r. 32.01 (4).
+  text_sha256: d4f250f8d411584ebf3c614f132aadabd83e2e21c7bc46ef88c13a3e6903c61f
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK322
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 32.01 (1)
+    text: 32.01 (1) The court may make an order for the inspection of real or personal property where
+      it appears to be necessary for the proper determination of an issue in a proceeding. R.R.O. 1990,
+      Reg. 194, r. 32.01 (1).
+    text_sha256: 19958eb4e080dabaca2339cd0a70ddde32cf796c6d0cb591a2c15d6946623b50
+    source_lines:
+    - 1
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 32.01 (2)
+    text: (2) For the purpose of the inspection, the court may,
+    text_sha256: 2c8bf6750d572655969e613f57805eacb4f04cf230ba283e063614416ef5a972
+    source_lines:
+    - 2
+  - key: subrule-2.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-2
+    pinpoint: rule 32.01 (2) (a)
+    text: (a) authorize entry on or into and the taking of temporary possession of any property in the
+      possession of a party or of a person not a party;
+    text_sha256: 73ecf4f2ee2834b1e9350e82ed2d55b43bd13ee292692c12842b21d8d11d9fe4
+    source_lines:
+    - 3
+  - key: subrule-2.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-2
+    pinpoint: rule 32.01 (2) (b)
+    text: (b) permit the measuring, surveying or photographing of the property in question, or of any
+      particular object or operation on the property; and
+    text_sha256: 0a6fd9ae5496e8a5e1996cf424821c58cebc8064ef67699ddfb297005d7444f1
+    source_lines:
+    - 4
+  - key: subrule-2.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-2
+    pinpoint: rule 32.01 (2) (c)
+    text: (c) permit the taking of samples, the making of observations or the conducting of tests or experiments.
+      R.R.O. 1990, Reg. 194, r. 32.01 (2).
+    text_sha256: 4b875c257bacbb4e0710b7a6ad4e35a08ea1a84ea2c6c2433ef11884da08f0b9
+    source_lines:
+    - 5
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 32.01 (3)
+    text: (3) The order shall specify the time, place and manner of the inspection and may impose such
+      other terms, including the payment of compensation, as are just. R.R.O. 1990, Reg. 194, r. 32.01
+      (3).
+    text_sha256: cd62e7a513aec3af39c58abb674906272a9bddab788cce690229356aca75e4ea
+    source_lines:
+    - 6
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 32.01 (4)
+    text: (4) No order for inspection shall be made without notice to the person in possession of the
+      property unless,
+    text_sha256: 64b281d9c70ad9356571abcb2c966dfbe7c57e1ed093c1cafa44e91096753afd
+    source_lines:
+    - 7
+  - key: subrule-4.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-4
+    pinpoint: rule 32.01 (4) (a)
+    text: (a) service of notice, or the delay necessary to serve notice, might entail serious consequences
+      to the moving party; or
+    text_sha256: 4191c9f3d975536e0ea8be0bc5ab471d92a69b09b6d059c121eb23f784a15c89
+    source_lines:
+    - 8
+  - key: subrule-4.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-4
+    pinpoint: rule 32.01 (4) (b)
+    text: (b) the court dispenses with service of notice for any other sufficient reason. R.R.O. 1990,
+      Reg. 194, r. 32.01 (4).
+    text_sha256: c76a26a678960ec98b154e576ab60b79a5b53ee14c9993d60e53f6d6e20ee506
+    source_lines:
+    - 9
+as_of_date: 2026-09-01
+verified_on: 2026-09-03
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK321

@@ -1,0 +1,72 @@
+issue_id: issue.pleading-amendment-permission-and-leave-test
+name: Pleading amendment permission and leave test
+scope: >-
+  The mandatory leave test at any action stage and the without-leave,
+  all-consent, and court-leave amendment routes under Rules 26.01 and 26.02.
+aliases:
+  - Rule 26 leave to amend pleading
+  - amend before close without leave no party change
+  - amend on filed consent of all parties
+  - uncompensable prejudice costs or adjournment
+stages:
+  - choosing a route to amend a pleading
+  - seeking leave to amend
+postures:
+  - pleadings remain open or have closed
+  - an amendment changes or preserves the party lineup
+  - every party may consent to the amendment
+  - a motion for leave is contemplated
+entry_cues:
+  - amendment at any action stage
+  - before close of pleadings without leave
+  - add delete or substitute party
+  - all parties and proposed party consent
+  - prejudice not compensable by costs or adjournment
+governing_tests:
+  - Have pleadings closed?
+  - Would the amendment add, delete, or substitute an action party?
+  - Have all parties filed consent to the amendment?
+  - Has a person to be added or substituted also consented?
+  - Could any resulting prejudice be compensated by costs or an adjournment?
+factual_forks:
+  - >-
+    Before close, an amendment preserving the party lineup may proceed without
+    leave.
+  - Filed universal consent supplies a route, including added-person consent.
+  - Court leave supplies the remaining route.
+  - >-
+    On motion at any stage, leave must be granted on just terms unless resulting
+    prejudice cannot be compensated by costs or an adjournment.
+edges:
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.pleading-amendment-marking-and-filed-copy
+  - relation: affects
+    target_kind: issue
+    target_id: issue.pleading-delivery-periods-and-close
+  - relation: affects
+    target_kind: issue
+    target_id: issue.party-lineup-correction-and-consent
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-26.01
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-26.02
+completeness_items:
+  - Motion, every action stage, mandatory leave, just terms, and prejudice limit.
+  - >-
+    Close, leave, every party-lineup change, filed party consent, proposed-party
+    consent, and court leave.
+limits:
+  - >-
+    This room does not decide whether pleadings closed, classify a party change,
+    establish consent, assess prejudice, or determine just terms.
+  - >-
+    It does not draft or make an amendment, obtain or file consent, bring or
+    decide a motion, grant leave, award costs, or adjourn an action.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK239

@@ -1,0 +1,74 @@
+issue_id: issue.divisional-court-case-center-readiness-and-upload-timing
+name: Divisional Court Case Center readiness and upload timing
+scope: >-
+  Divisional Court Case Center filing and upload boundaries, hearing-mode
+  coverage, ordinary upload timing, the Rule 4.05.3 priority rule, costs
+  material timing, and the Toronto 24-hour hearing-bundle review.
+stages:
+  - preparing Divisional Court material for a hearing
+  - checking the Case Center hearing bundle
+postures:
+  - a Divisional Court hearing will use Case Center
+  - an accepted or already-filed document must be available for the hearing
+  - the hearing may be virtual or in person
+  - costs material must be available for the hearing
+factual_forks:
+  - The 24-hour hearing-bundle review appears in the Toronto filing section.
+  - The court may order a different upload route or timing.
+  - Uploading ordinarily follows filing but does not itself constitute filing.
+  - The direction's four-week upload deadline takes precedence over Rule 4.05.3.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.appeals-and-review
+  - relation: affects
+    target_kind: issue
+    target_id: issue.case-center-scope-uploads-and-deadlines
+  - relation: affects
+    target_kind: issue
+    target_id: issue.appellate-rule-scope-and-registrar
+  - relation: affects
+    target_kind: issue
+    target_id: issue.computation-and-extension-of-time
+  - relation: affects
+    target_kind: issue
+    target_id: issue.costs-discretion-and-factors
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-divisional-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-divisional-pd-13-case-center-readiness
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-divisional-pd-46-upload-is-not-filing
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-divisional-pd-49-hearing-mode-upload
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-divisional-pd-50-upload-timing
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-divisional-pd-52c-iii-costs-upload
+completeness_items:
+  - Province-wide Divisional Court scope and regional-direction overlay.
+  - Toronto 24-hour Case Center hearing-bundle review.
+  - Filing and Case Center upload distinction.
+  - Virtual and in-person hearing coverage.
+  - Prompt and four-week upload timing with Rule 4.05.3 priority.
+  - Costs-material upload timing.
+limits:
+  - >-
+    This room does not calculate a date, decide whether the court has altered
+    the route, identify every required document, or select an applicable
+    regional direction.
+  - >-
+    It does not file, upload, inspect, prepare or submit material, determine
+    costs entitlement or amount, or provide a form.
+coverage: reviewed
+as_of_date: 2026-06-08
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/filing-procedures/provincial/consolidated-practice-direction-for-divisional-court-proceedings/

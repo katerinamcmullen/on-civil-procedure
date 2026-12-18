@@ -1,0 +1,57 @@
+issue_id: issue.special-case-court-of-appeal-first-instance-leave
+name: Special-case Court of Appeal first-instance leave
+scope: >-
+  Leave for a special case to be determined initially by the Court of Appeal,
+  including the efficiency gate, three conflict grounds, directions, and
+  modified Rule 61 procedure under Rule 22.03.
+aliases:
+  - special case first instance Court of Appeal leave
+  - conflicting Ontario judge decisions no appellate decision
+  - interprovincial appellate conflict
+  - Ontario appellate decision should not be followed
+  - listing factum directions Rule 61 modifications
+stages:
+  - seeking an appellate court's first-instance determination
+postures:
+  - the special case satisfies the Rule 22.01 efficiency gate
+  - one of the three appellate-conflict grounds is asserted
+entry_cues:
+  - leave motion to Court of Appeal judge
+  - conflicting decisions without Ontario appellate authority
+  - conflict among provincial appellate courts
+  - challenge to following Ontario appellate authority
+  - directions for listing and factums
+governing_tests:
+  - Is the Rule 22.01 efficiency gate satisfied?
+  - Which one of the three stated conflict grounds applies?
+  - What listing and factum directions did the leave judge give?
+  - How does Rule 61 apply with necessary modifications?
+factual_forks:
+  - The efficiency gate and one conflict ground are both required for leave.
+  - Three different decisional-conflict routes can support leave.
+  - Judge-given directions qualify the otherwise modified Rule 61 procedure.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.special-case-party-agreement-and-efficiency-gate
+  - relation: affects
+    target_kind: issue
+    target_id: issue.appellate-rule-scope-and-registrar
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-22.03
+completeness_items:
+  - Decision-maker, leave, first-instance, efficiency, and all three conflict grounds.
+  - Listing, timing, form, factum, direction, and modified Rule 61 elements.
+limits:
+  - >-
+    This room does not identify decisional conflict, assess authority, decide
+    leave, formulate a challenge, derive modifications, or supply directions.
+  - >-
+    It does not bring or decide a leave motion, list or hear a case, prepare or
+    exchange factums, overrule authority, or make an order.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK188

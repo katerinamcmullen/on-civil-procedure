@@ -1,0 +1,51 @@
+issue_id: issue.simplified-procedure-trial-record
+name: Simplified procedure trial record
+scope: >-
+  March 2022 transition, 10-day service and filing, ordered contents, pagination,
+  and certification under Rule 76.11.
+aliases:
+  - simplified trial record ten days
+  - Rule 76 trial record pleadings affidavits management plan
+  - action set down before March 31 2022 transition
+stages:
+  - preparing the simplified trial record
+postures:
+  - the setting-down party must serve and file the record
+  - an older action may use the March 30, 2022 version of subrule 76.11 (1)
+entry_cues:
+  - consecutively numbered trial record
+  - contents pleadings particulars orders affidavits
+  - lawyer or self-represented party certificate
+governing_tests:
+  - Was the action set down before March 31, 2022, engaging the earlier subrule 76.11 (1)?
+  - Did the setting-down party serve every action and related-claim party and file with proof at least 10 days before trial?
+  - Is the record consecutively paginated and ordered with the specified contents?
+  - Is the completeness certificate signed by the filing party’s lawyer or the self-represented filing party?
+factual_forks:
+  - Actions set down before March 31, 2022 retain the prior version of subrule 76.11 (1).
+  - The current record compiles the pleadings, particulars, trial orders and plan, all trial affidavits, and certification.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.simplified-procedure-trial-management-plan
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.simplified-procedure-summary-trial-and-judgment
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-76.11
+completeness_items:
+  - March 2022 transition under subrule 76.11 (1).
+  - Ten-day service and filing under subrule 76.11 (2).
+  - Pagination, ordered contents, and certificate under subrule 76.11 (4).
+limits:
+  - >-
+    This room does not determine the historical rule text, calculate a date,
+    verify service, assess completeness, or authenticate a signature.
+  - >-
+    It does not assemble, serve, file, or certify a trial record.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK743

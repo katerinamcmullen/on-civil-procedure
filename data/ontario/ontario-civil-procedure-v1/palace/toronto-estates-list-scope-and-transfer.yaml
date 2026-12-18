@@ -1,0 +1,66 @@
+issue_id: issue.toronto-estates-list-scope-and-transfer
+name: Toronto Estates List scope and transfer
+scope: >-
+  Toronto Estates List subject-matter eligibility, ordinary-action exclusion,
+  guiding principles, place of commencement, and transfer routes.
+stages:
+  - deciding whether a proceeding belongs on the Toronto Estates List
+  - seeking transfer to the Estates List
+postures:
+  - a matter concerns an estate, will, trust, fiduciary account, or capacity
+  - an estate trustee is only a party to an otherwise ordinary civil action
+  - an eligible matter began outside the List or outside Toronto
+factual_forks:
+  - Rules 74 and 75 matters and the listed estate, trust, and capacity categories are eligible.
+  - Another such matter requires a judge's direction informed by List volume.
+  - Estate-trustee party status alone does not place an ordinary civil action on the List.
+  - Transfer may occur through the hearing judge, consent within scope, or a motion.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.toronto-estates-hearing-mode-and-scheduling
+  - relation: affects
+    target_kind: issue
+    target_id: issue.estate-non-contentious-definitions
+  - relation: affects
+    target_kind: issue
+    target_id: issue.contentious-estate-directions
+  - relation: affects
+    target_kind: issue
+    target_id: issue.place-of-commencement-and-mortgage-county
+  - relation: affects
+    target_kind: issue
+    target_id: issue.transfer-motion-location-and-in-person-hearing
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-estates-scope-office-and-principles
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-estates-3-to-6-list-scope-and-transfer
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-13.1.01
+completeness_items:
+  - Rules 74 and 75 and every listed proceeding category.
+  - Judicial direction for another estate, trust, or capacity matter.
+  - Ordinary-civil-action exclusion and contrary court order.
+  - Every transfer route and place-of-commencement overlay.
+limits:
+  - >-
+    This room does not classify subject matter, determine material connection,
+    apply external legislation, or decide whether a transfer should be granted.
+  - >-
+    It does not commence or transfer a proceeding, obtain consent or a judicial
+    direction, or provide legal advice about another statute.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-toronto-region/#F3_Matters_Heard_on_the_Estates_List

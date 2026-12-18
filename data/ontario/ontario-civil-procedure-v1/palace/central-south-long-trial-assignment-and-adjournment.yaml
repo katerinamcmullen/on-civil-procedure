@@ -1,0 +1,57 @@
+issue_id: issue.central-south-long-trial-assignment-and-adjournment
+name: Central South long-trial assignment and adjournment
+scope: >-
+  Long-trial boundary, sittings, referral routes, intake timing, assignment
+  conference, fixed-date consequences, and adjournment route in Central South.
+stages:
+  - referring and assigning a Central South trial over 20 days
+  - seeking adjournment after assignment
+postures:
+  - a filed-record trial is expected to exceed 20 days
+  - duration is agreed, disputed, or judicially identified
+  - a long-trial date has been fixed
+factual_forks:
+  - Judicial referral, all-party consent, and disputed-duration requests are distinct.
+  - The intake deadline runs from a party request or referral order.
+  - Self-representation changes the assignment-attendance route.
+  - Fixed long-trial dates have a strict adjournment consequence and RSJ route.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.central-south-trial-classification-and-set-down
+  - relation: affects
+    target_kind: issue
+    target_id: issue.trial-record-content-certificate-and-updates
+  - relation: affects
+    target_kind: issue
+    target_id: issue.trial-attendance-and-adjournment
+  - relation: affects
+    target_kind: issue
+    target_id: issue.costs-discretion-and-factors
+  - relation: affects
+    target_kind: issue
+    target_id: issue.computation-and-extension-of-time
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-south-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-south-pd-182-to-188
+completeness_items:
+  - Duration boundary, annual sittings, fixed date, and assigned judge.
+  - Three referral routes after filing the trial record.
+  - Ten-day intake, assignment conference, readiness schedule, and attendance branches.
+  - Costs warning and RSJ conference-call adjournment route.
+limits:
+  - >-
+    This room does not estimate duration, select a referral route or sitting,
+    calculate a deadline, assess readiness, or decide an adjournment.
+  - >-
+    It does not refer, request, prepare or submit intake material, arrange or
+    conduct a conference, assign, schedule, adjourn, or award costs.
+coverage: reviewed
+as_of_date: 2025-12-02
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-for-the-central-south-region/#Long_Trials

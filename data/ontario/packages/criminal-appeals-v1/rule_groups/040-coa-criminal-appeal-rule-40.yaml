@@ -1,0 +1,305 @@
+rule_group_id: rule-group.coa-criminal-appeal-rules-40
+authority_id: authority.coa-criminal-appeal-rules
+number: '40'
+title: FACTUMS
+order: 40
+status: in_force
+official_locator: https://www.ontariocourts.ca/coa/criminal-appeal-rules/#40_FACTUMS
+provisions:
+- number: '40'
+  title: FACTUMS
+  order: 40
+  status: in_force
+  text: |-
+    Title of Factum
+    (1) All parties to an appeal and persons who have been granted the right to be heard shall deliver a factum, to be titled “Appellant’s Factum”, “Respondent’s Factum”, “Intervener’s Factum”, or as the case may be.
+    Factum to Be Signed and Dated
+    (2) A factum shall be signed by the party’s lawyer or on the lawyer’s behalf by someone specifically authorized to do so, or by the party if they have no lawyer, and the signature shall be followed by the name of the lawyer or the party if they have no lawyer, and the date.
+    Contents of Appellant’s Factum
+    (3) Except in an appeal from sentence only (see rule 41), the appellant’s factum shall consist of:
+    (a) Part I, with the caption “Statement of the Case and Overview”, containing a statement identifying the appellant and the court appealed from, the nature of the charge(s), the result in that court, whether the appeal is from conviction, conviction and sentence, acquittal or other disposition, and a brief overview setting out the issues raised and the position of the appellant;
+    (b) Part II, with the caption “Summary of the Facts”, containing a concise summary of the facts relevant to the issues on the appeal, with such reference to the transcript of evidence (by volume, page and line number), reasons for judgment (by page or paragraph number) and/or reasons for sentence (by page or paragraph number) as may be necessary;
+    (c) Part III, with the caption “Issues and Law”, containing a statement of each issue raised, immediately followed by a concise statement of the law and authorities relating to that issue;
+    (d) Part IV, with the caption “Order Requested”, containing a statement of the order that the court will be asked to make as well as a reasonable time estimate for the appellant’s oral argument, if applicable;
+    (e) Part V, with the caption “Sealing Orders, Publication Bans or Other Restriction on Public Access”, containing submissions regarding the possible impact, if any, of any sealing order, publication ban or other restriction on public access to information in the record on the reasons, if any, in the appeal.
+    (f) Schedule A, with the caption “Authorities to be Cited”, containing a list of the authorities referred to, with citations, in the order in which they appear in Part III or in alphabetical order; and
+    (g) Schedule B, with the caption “Relevant Legislative Provisions”, setting out the text of all relevant statutes except any provisions from the Code or the Youth Criminal Justice Act.
+    Contents of Respondent’s Factum
+    (4) The respondent’s factum shall consist of:
+    (a) Part I, with the caption “Overview”, briefly setting out the issues raised and the position of the respondent;
+    (b) Part II, with the caption “Respondent’s Statement as to Facts”, containing a statement of the facts in Part II of the appellant’s factum that the respondent accepts as correct or substantially correct and those facts with which the respondent disagrees and a concise summary of any additional facts relied on, with such reference to the transcript of evidence (by volume, page and line number), reasons for judgment (by page or paragraph number) and/or reasons for sentence (by page or paragraph number) as may be necessary;
+    (c) Part III, with the caption “Response to Appellant’s Issues”, containing the position of the respondent with respect to each issue raised by the appellant, immediately followed by a concise statement of the law and the authorities relating to that issue;
+    (d) Part IV, with the caption “Additional Issues”, containing a statement of any additional issues raised by the respondent, immediately followed by a concise statement of the law and the authorities relating to that issue;
+    (e) Part V, with the caption “Order Requested”, containing a statement of the order that the court will be asked to make;
+    (f) Part VI, with the caption “Sealing Orders, Publication Bans or Other Restriction on Public Access”, containing submissions regarding the possible impact, if any, of any sealing order, publication ban or other restriction on public access to information in the record on the reasons, if any, in the appeal.
+    (g) Schedule A, with the caption “Authorities to be Cited”, containing a list of the authorities referred to, with citations, in the order in which they appear in Parts III and IV or in alphabetical order; and
+    (h) Schedule B, with the caption “Relevant Legislative Provisions”, setting out the text of all relevant statutes except any provisions from the Code or the Youth Criminal Justice Act.
+    Length of Factum
+    (5) Unless otherwise directed or ordered by these rules, a practice direction, the court or a judge, a factum, excluding the schedules, shall not exceed 30 pages in length.
+    Form of Factum
+    (6) When produced in paper format, the appellant’s factum shall be bound front and back in blue cover stock, and the respondent’s factum shall be bound front and back in green cover stock.
+    (7) The Registrar may refuse to accept a factum that does not comply with these rules, and in that case, the factum shall not be filed without a direction from a judge.
+    Reply or Supplementary Factums
+    (8) Subject to rule 47, in exceptional circumstances a judge may order that the appellant may serve and file a reply factum, or that the respondent may serve and file a supplementary factum, on such terms as may be specified, and which will ordinarily not exceed ten pages.
+  text_sha256: 90b186a0d5bc987d6b9621300c89804561e052f6aa7a19ebec450a1d66f4157b
+  official_locator: https://www.ontariocourts.ca/coa/criminal-appeal-rules/#40_FACTUMS
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 40 (1)
+    heading: Title of Factum
+    heading_source_line: 1
+    text: (1) All parties to an appeal and persons who have been granted the right to be heard shall deliver
+      a factum, to be titled “Appellant’s Factum”, “Respondent’s Factum”, “Intervener’s Factum”, or as
+      the case may be.
+    text_sha256: e70675f2f93bf12c63946bb80577011324b92ed8dae56c1edcb9df70b9f1ad84
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 40 (2)
+    heading: Factum to Be Signed and Dated
+    heading_source_line: 3
+    text: (2) A factum shall be signed by the party’s lawyer or on the lawyer’s behalf by someone specifically
+      authorized to do so, or by the party if they have no lawyer, and the signature shall be followed
+      by the name of the lawyer or the party if they have no lawyer, and the date.
+    text_sha256: 78de9998c114ab534fb6b9b75e30cf56af763e5c070bbaaa48db99a574b2ebc7
+    source_lines:
+    - 4
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 40 (3)
+    heading: Contents of Appellant’s Factum
+    heading_source_line: 5
+    text: '(3) Except in an appeal from sentence only (see rule 41), the appellant’s factum shall consist
+      of:'
+    text_sha256: b165b312bb5765f3cfd11d3c8eacb161134a1367655139a481970521e9aa3c0a
+    source_lines:
+    - 6
+  - key: subrule-3.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-3
+    pinpoint: rule 40 (3) (a)
+    text: (a) Part I, with the caption “Statement of the Case and Overview”, containing a statement identifying
+      the appellant and the court appealed from, the nature of the charge(s), the result in that court,
+      whether the appeal is from conviction, conviction and sentence, acquittal or other disposition,
+      and a brief overview setting out the issues raised and the position of the appellant;
+    text_sha256: 4ebd87da98c355dce21be94a1b329b912791de8a7b1df12c659b72161527b1a1
+    source_lines:
+    - 7
+  - key: subrule-3.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-3
+    pinpoint: rule 40 (3) (b)
+    text: (b) Part II, with the caption “Summary of the Facts”, containing a concise summary of the facts
+      relevant to the issues on the appeal, with such reference to the transcript of evidence (by volume,
+      page and line number), reasons for judgment (by page or paragraph number) and/or reasons for sentence
+      (by page or paragraph number) as may be necessary;
+    text_sha256: 6edb8e661b389440974c93c997f4cf298ddc53bd5e106ba7230b8c1af64a944e
+    source_lines:
+    - 8
+  - key: subrule-3.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-3
+    pinpoint: rule 40 (3) (c)
+    text: (c) Part III, with the caption “Issues and Law”, containing a statement of each issue raised,
+      immediately followed by a concise statement of the law and authorities relating to that issue;
+    text_sha256: dd646173db234dee4d492802844c32df47229579597e31fc76b81143077f4807
+    source_lines:
+    - 9
+  - key: subrule-3.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-3
+    pinpoint: rule 40 (3) (d)
+    text: (d) Part IV, with the caption “Order Requested”, containing a statement of the order that the
+      court will be asked to make as well as a reasonable time estimate for the appellant’s oral argument,
+      if applicable;
+    text_sha256: 56698a0433794e56dbc0edd1493043a50ea72ff598d2dcf73a1b67de2682e075
+    source_lines:
+    - 10
+  - key: subrule-3.clause-e
+    kind: clause
+    label: (e)
+    parent_key: subrule-3
+    pinpoint: rule 40 (3) (e)
+    text: (e) Part V, with the caption “Sealing Orders, Publication Bans or Other Restriction on Public
+      Access”, containing submissions regarding the possible impact, if any, of any sealing order, publication
+      ban or other restriction on public access to information in the record on the reasons, if any, in
+      the appeal.
+    text_sha256: 7f2f41703544350c21b23b111cbd45ef9cfeead5cd17c92f50d2de516a6ea6f0
+    source_lines:
+    - 11
+  - key: subrule-3.clause-f
+    kind: clause
+    label: (f)
+    parent_key: subrule-3
+    pinpoint: rule 40 (3) (f)
+    text: (f) Schedule A, with the caption “Authorities to be Cited”, containing a list of the authorities
+      referred to, with citations, in the order in which they appear in Part III or in alphabetical order;
+      and
+    text_sha256: 19564730fb48c1e7411fac64826723d9be9a59569956e0935f7d4d699ea277f6
+    source_lines:
+    - 12
+  - key: subrule-3.clause-g
+    kind: clause
+    label: (g)
+    parent_key: subrule-3
+    pinpoint: rule 40 (3) (g)
+    text: (g) Schedule B, with the caption “Relevant Legislative Provisions”, setting out the text of
+      all relevant statutes except any provisions from the Code or the Youth Criminal Justice Act.
+    text_sha256: 366b9204218889e3fed5dab899ba892eabbd5e2768c7cd63839f0b494dd68e4a
+    source_lines:
+    - 13
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 40 (4)
+    heading: Contents of Respondent’s Factum
+    heading_source_line: 14
+    text: '(4) The respondent’s factum shall consist of:'
+    text_sha256: c49c992f40e1fb3a765935dd3943f36b962b4e8c1dbdb2c27fc8e33a31943eba
+    source_lines:
+    - 15
+  - key: subrule-4.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-4
+    pinpoint: rule 40 (4) (a)
+    text: (a) Part I, with the caption “Overview”, briefly setting out the issues raised and the position
+      of the respondent;
+    text_sha256: c98847b13c9186d9b8043c3e4fe2cd732d8c27e7b27e03757260ae2ed2b4bc86
+    source_lines:
+    - 16
+  - key: subrule-4.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-4
+    pinpoint: rule 40 (4) (b)
+    text: (b) Part II, with the caption “Respondent’s Statement as to Facts”, containing a statement of
+      the facts in Part II of the appellant’s factum that the respondent accepts as correct or substantially
+      correct and those facts with which the respondent disagrees and a concise summary of any additional
+      facts relied on, with such reference to the transcript of evidence (by volume, page and line number),
+      reasons for judgment (by page or paragraph number) and/or reasons for sentence (by page or paragraph
+      number) as may be necessary;
+    text_sha256: 2d90a83b65b36a71e2f228f0eab203bb0c2a5d423dfe098f4c12c1c8be4b7b17
+    source_lines:
+    - 17
+  - key: subrule-4.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-4
+    pinpoint: rule 40 (4) (c)
+    text: (c) Part III, with the caption “Response to Appellant’s Issues”, containing the position of
+      the respondent with respect to each issue raised by the appellant, immediately followed by a concise
+      statement of the law and the authorities relating to that issue;
+    text_sha256: 2c88d07bf6d87645bef83da220454c1c2b3b1b848920306c96b2cc24c5a51b6d
+    source_lines:
+    - 18
+  - key: subrule-4.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-4
+    pinpoint: rule 40 (4) (d)
+    text: (d) Part IV, with the caption “Additional Issues”, containing a statement of any additional
+      issues raised by the respondent, immediately followed by a concise statement of the law and the
+      authorities relating to that issue;
+    text_sha256: 271369ce970ad1bb14991648127a5a66084b37f4fa89e00b56d01d19b2cb4e41
+    source_lines:
+    - 19
+  - key: subrule-4.clause-e
+    kind: clause
+    label: (e)
+    parent_key: subrule-4
+    pinpoint: rule 40 (4) (e)
+    text: (e) Part V, with the caption “Order Requested”, containing a statement of the order that the
+      court will be asked to make;
+    text_sha256: 0f3885680614b45a828758b2f83693a9e35ebd4aac6b25b68b6b88374ca8a196
+    source_lines:
+    - 20
+  - key: subrule-4.clause-f
+    kind: clause
+    label: (f)
+    parent_key: subrule-4
+    pinpoint: rule 40 (4) (f)
+    text: (f) Part VI, with the caption “Sealing Orders, Publication Bans or Other Restriction on Public
+      Access”, containing submissions regarding the possible impact, if any, of any sealing order, publication
+      ban or other restriction on public access to information in the record on the reasons, if any, in
+      the appeal.
+    text_sha256: a69bba5a56962444ddd6950b8a862c8982a962025d860477508411fea4feb80b
+    source_lines:
+    - 21
+  - key: subrule-4.clause-g
+    kind: clause
+    label: (g)
+    parent_key: subrule-4
+    pinpoint: rule 40 (4) (g)
+    text: (g) Schedule A, with the caption “Authorities to be Cited”, containing a list of the authorities
+      referred to, with citations, in the order in which they appear in Parts III and IV or in alphabetical
+      order; and
+    text_sha256: 71bf29a696bbb3990c5944070d774ed3be56bdda1323fc83ca1631d2accab047
+    source_lines:
+    - 22
+  - key: subrule-4.clause-h
+    kind: clause
+    label: (h)
+    parent_key: subrule-4
+    pinpoint: rule 40 (4) (h)
+    text: (h) Schedule B, with the caption “Relevant Legislative Provisions”, setting out the text of
+      all relevant statutes except any provisions from the Code or the Youth Criminal Justice Act.
+    text_sha256: b59af873c80da40ee85fe4b079524e59cf9cdda1cc92811e8f2e61ec39e46ec5
+    source_lines:
+    - 23
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 40 (5)
+    heading: Length of Factum
+    heading_source_line: 24
+    text: (5) Unless otherwise directed or ordered by these rules, a practice direction, the court or
+      a judge, a factum, excluding the schedules, shall not exceed 30 pages in length.
+    text_sha256: db65acf1c531c362f708efeda0bfc8c8299a5a3ea3ba1c59f8e363aa4568a641
+    source_lines:
+    - 25
+  - key: subrule-6
+    kind: subrule
+    label: (6)
+    pinpoint: rule 40 (6)
+    heading: Form of Factum
+    heading_source_line: 26
+    text: (6) When produced in paper format, the appellant’s factum shall be bound front and back in blue
+      cover stock, and the respondent’s factum shall be bound front and back in green cover stock.
+    text_sha256: 7a1e58d7f42726810c47cfcb25d94461cadc2d9cdf3a32be85b01faffb252b07
+    source_lines:
+    - 27
+  - key: subrule-7
+    kind: subrule
+    label: (7)
+    pinpoint: rule 40 (7)
+    text: (7) The Registrar may refuse to accept a factum that does not comply with these rules, and in
+      that case, the factum shall not be filed without a direction from a judge.
+    text_sha256: 78b6f5c77bf54fdb7c716416cf52306c785bae187a19898b49779488e1c86ae2
+    source_lines:
+    - 28
+  - key: subrule-8
+    kind: subrule
+    label: (8)
+    pinpoint: rule 40 (8)
+    heading: Reply or Supplementary Factums
+    heading_source_line: 29
+    text: (8) Subject to rule 47, in exceptional circumstances a judge may order that the appellant may
+      serve and file a reply factum, or that the respondent may serve and file a supplementary factum,
+      on such terms as may be specified, and which will ordinarily not exceed ten pages.
+    text_sha256: a1ff48a250644c1978eeb883ae03296ae9a245bb814ffc16962ce0800b4e643c
+    source_lines:
+    - 30
+as_of_date: &id001 2026-09-01
+verified_on: *id001
+verification_status: verified
+official_source: https://www.ontariocourts.ca/coa/criminal-appeal-rules/#40_FACTUMS

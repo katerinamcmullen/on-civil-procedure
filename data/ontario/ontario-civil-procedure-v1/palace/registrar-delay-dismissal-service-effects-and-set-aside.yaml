@@ -1,0 +1,66 @@
+issue_id: issue.registrar-delay-dismissal-service-effects-and-set-aside
+name: Registrar delay-dismissal service, effects, and set-aside
+scope: >-
+  Rule 48.14's registrar and lawyer service duties, incorporated Rule 24 effects,
+  and Rule 37.14 route to set aside a registrar delay dismissal.
+aliases:
+  - Rule 48.14 dismissal order service
+  - registrar serves delay dismissal parties
+  - lawyer promptly gives dismissal order to client
+  - Rule 24 effects and Rule 37.14 set aside
+stages:
+  - after registrar delay dismissal
+postures:
+  - the registrar has made a delay-dismissal order
+  - a lawyer received the order for a party
+  - related claims or a later action remain to be assessed
+  - a party seeks to set aside the dismissal
+entry_cues:
+  - registrar serves parties
+  - lawyer promptly provides client copy
+  - Rules 24.03 to 24.05 incorporated with one exclusion
+  - dismissal may be set aside under Rule 37.14
+governing_tests:
+  - Did the registrar serve the dismissal order on the parties?
+  - Did each served lawyer promptly give a copy to the client?
+  - Which incorporated Rule 24 effect applies, accounting for the stated exclusion?
+  - Is relief pursued through Rule 37.14?
+factual_forks:
+  - The registrar serves parties; a served lawyer separately gives the client a copy.
+  - Most Rule 24.03 to 24.05 effects apply, but subrule 24.04 (1.1) does not.
+  - The dismissal remains subject to the Rule 37.14 set-aside route.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.registrar-delay-dismissal-thresholds-and-exceptions
+  - relation: affects
+    target_kind: issue
+    target_id: issue.counterclaim-election-after-action-delay-dismissal
+  - relation: affects
+    target_kind: issue
+    target_id: issue.crossclaim-and-third-party-effect-after-action-delay-dismissal
+  - relation: affects
+    target_kind: issue
+    target_id: issue.delay-dismissal-subsequent-action-and-unpaid-costs-stay
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.motion-order-challenge-eligibility-and-timing
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-48.14
+completeness_items:
+  - Registrar service and lawyer-to-client delivery duties in subrules (2) and (3).
+  - Incorporated range and express exclusion in subrule (9).
+  - The Rule 37.14 set-aside route in subrule (10).
+limits:
+  - >-
+    This room does not determine service, promptness, a Rule 24 effect, related-
+    claim status, later-action consequences, or set-aside entitlement.
+  - >-
+    It does not serve or provide an order, advise a client, continue or dismiss
+    a claim, bring a later action, move to set aside, or grant relief.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK457

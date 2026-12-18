@@ -1,0 +1,644 @@
+rule_group_id: rule-group.rules-72
+authority_id: authority.rules-of-civil-procedure
+number: '72'
+title: PAYMENT INTO AND OUT OF COURT
+order: 81
+status: in_force
+official_locator: https://www.ontario.ca/laws/regulation/900194#BK659
+provisions:
+- number: '72.01'
+  title: Definitions
+  order: 583
+  status: in_force
+  text: |-
+    72.01 In rules 72.02 to 72.05,
+    “Accountant” means the Accountant of the Superior Court of Justice; (“comptable”)
+    “registrar” means the registrar in the location where the proceeding was commenced. (“greffier”) R.R.O. 1990, Reg. 194, r. 72.01; O. Reg. 292/99, s. 5; O. Reg. 399/12, s. 4.
+  text_sha256: a482a44ce3fc25475b30877c6977c683b397e7bccf51f585fc011341ac0118f5
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK660
+  root_source_lines:
+  - 1
+  passages:
+  - key: definition-accountant
+    kind: definition
+    label: Accountant
+    pinpoint: rule 72.01, definition “Accountant”
+    text: “Accountant” means the Accountant of the Superior Court of Justice; (“comptable”)
+    text_sha256: 9ff1b71d20a26edd79434c9b04841bd2fb7822bf813d9d3ef199a388452a55da
+    source_lines:
+    - 2
+  - key: definition-registrar
+    kind: definition
+    label: registrar
+    pinpoint: rule 72.01, definition “registrar”
+    text: “registrar” means the registrar in the location where the proceeding was commenced. (“greffier”)
+      R.R.O. 1990, Reg. 194, r. 72.01; O. Reg. 292/99, s. 5; O. Reg. 399/12, s. 4.
+    text_sha256: b23a3446993c260868be25fbf9c829068a75fbb57291ef50a313b04e267dfc32
+    source_lines:
+    - 3
+- number: '72.02'
+  title: Payment into Court
+  order: 584
+  status: in_force
+  text: |-
+    Filing with the Registrar or Accountant
+    72.02 (1) Subject to subrule (7), a person who seeks to pay money into court shall do so in accordance with subrules (2) to (6). O. Reg. 399/12, s. 5.
+    Documents to be Filed
+    (2) The person shall file with the Accountant or registrar, or, if the proceeding was commenced in Toronto, with the Accountant,
+    (a) a written request for payment into court that refers to any statutory provision or rule that authorizes the payment into court; and
+    (b) a copy of any order, report, offer to settle or acceptance of offer under which the money is payable. O. Reg. 399/12, s. 5.
+    Direction
+    (3) On receiving the documents filed under subrule (2), the Accountant or registrar shall give the person a direction to receive the money, addressed to a bank listed in Schedule I or II to the Bank Act (Canada) and specifying the account in the Accountant’s name into which the money is to be paid. O. Reg. 399/12, s. 5.
+    Registrar to Forward Documents
+    (4) If the documents were filed with the registrar, the registrar shall forward the documents to the Accountant. O. Reg. 399/12, s. 5.
+    Payment
+    (5) On receiving the direction referred to in subrule (3), the person shall pay the money into the specified bank account in accordance with the direction. O. Reg. 399/12, s. 5.
+    Bank’s Duties
+    (6) On receiving the money, the bank shall give a receipt to the person paying the money and immediately send a copy of the receipt to the Accountant. O. Reg. 399/12, s. 5.
+    Payment to the Accountant by Mail
+    (7) A person may pay money into court by mailing to the Accountant the documents referred to in subrule (2), together with the money that is payable. O. Reg. 399/12, s. 5.
+    Accountant to Provide Receipt
+    (8) On receiving money under subrule (7), the Accountant shall give a receipt to the person paying the money. O. Reg. 399/12, s. 5.
+    Notice of Payment Under Offer to Settle, Acceptance of Offer
+    (9) A person paying into court under an offer to settle or an acceptance of offer shall immediately serve a notice of payment into court (Form 72A) on every interested party, but the notice shall not be filed. O. Reg. 399/12, s. 5.
+    Receipt of Payment Under Other Authority
+    (10) A person paying into court other than under an offer to settle or an acceptance of offer shall immediately send a copy of the receipt received from the bank under subrule (6) or the receipt received from the Accountant under subrule (8), as the case may be, to each of the other parties. O. Reg. 399/12, s. 5.
+    Transfer to Accountant
+    (11) Money paid into court in a proceeding under the Repair and Storage Liens Act commenced outside Toronto before the day Ontario Regulation 399/12 comes into force that is not paid out one year after the day on which it was paid into court shall be transferred to the Accountant, unless the court orders otherwise. O. Reg. 399/12, s. 5.
+  text_sha256: a9adb3a81fe9676b64004f4e58626b9f52e3e2965e266f95d9e7b68f404332e0
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK661
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 72.02 (1)
+    heading: Filing with the Registrar or Accountant
+    heading_source_line: 1
+    text: 72.02 (1) Subject to subrule (7), a person who seeks to pay money into court shall do so in
+      accordance with subrules (2) to (6). O. Reg. 399/12, s. 5.
+    text_sha256: 3bee54580cc96308eecf92456d6c69f36b8307f7c45d48cf2b19b50ea93b9286
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 72.02 (2)
+    heading: Documents to be Filed
+    heading_source_line: 3
+    text: (2) The person shall file with the Accountant or registrar, or, if the proceeding was commenced
+      in Toronto, with the Accountant,
+    text_sha256: dc85ab92a95aa52e7bca19f34a62436166bb8570e392f2bd84ee375ad4854e15
+    source_lines:
+    - 4
+  - key: subrule-2.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-2
+    pinpoint: rule 72.02 (2) (a)
+    text: (a) a written request for payment into court that refers to any statutory provision or rule
+      that authorizes the payment into court; and
+    text_sha256: b47fb70b47a850782fce6611cd05c34d626cd8a07a2669fc782de95fb8249edc
+    source_lines:
+    - 5
+  - key: subrule-2.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-2
+    pinpoint: rule 72.02 (2) (b)
+    text: (b) a copy of any order, report, offer to settle or acceptance of offer under which the money
+      is payable. O. Reg. 399/12, s. 5.
+    text_sha256: a72f6aa6d384382a340b5bcdf8498cbde1d2d7a3603f6e0d42f17c9c55a826c6
+    source_lines:
+    - 6
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 72.02 (3)
+    heading: Direction
+    heading_source_line: 7
+    text: (3) On receiving the documents filed under subrule (2), the Accountant or registrar shall give
+      the person a direction to receive the money, addressed to a bank listed in Schedule I or II to the
+      Bank Act (Canada) and specifying the account in the Accountant’s name into which the money is to
+      be paid. O. Reg. 399/12, s. 5.
+    text_sha256: 5d1d339c26491737ea2f9ef2de9e66c230ac021a619d6b261c6b3e3b194a4b4b
+    source_lines:
+    - 8
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 72.02 (4)
+    heading: Registrar to Forward Documents
+    heading_source_line: 9
+    text: (4) If the documents were filed with the registrar, the registrar shall forward the documents
+      to the Accountant. O. Reg. 399/12, s. 5.
+    text_sha256: 5b2bb4536190f97cbd462087ac747ea62baeca0f88b62986a5570db644d44bf0
+    source_lines:
+    - 10
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 72.02 (5)
+    heading: Payment
+    heading_source_line: 11
+    text: (5) On receiving the direction referred to in subrule (3), the person shall pay the money into
+      the specified bank account in accordance with the direction. O. Reg. 399/12, s. 5.
+    text_sha256: 781bbe0f7a759c61ad412b2062fe8d9b70d6a11b3dfeae78374309f72bccd055
+    source_lines:
+    - 12
+  - key: subrule-6
+    kind: subrule
+    label: (6)
+    pinpoint: rule 72.02 (6)
+    heading: Bank’s Duties
+    heading_source_line: 13
+    text: (6) On receiving the money, the bank shall give a receipt to the person paying the money and
+      immediately send a copy of the receipt to the Accountant. O. Reg. 399/12, s. 5.
+    text_sha256: aef1b21d5d10202c8980d04ea91927b26296f4a044c95b2db4a04afa87289a85
+    source_lines:
+    - 14
+  - key: subrule-7
+    kind: subrule
+    label: (7)
+    pinpoint: rule 72.02 (7)
+    heading: Payment to the Accountant by Mail
+    heading_source_line: 15
+    text: (7) A person may pay money into court by mailing to the Accountant the documents referred to
+      in subrule (2), together with the money that is payable. O. Reg. 399/12, s. 5.
+    text_sha256: 3c79c02930792c93435aace7c1077b61fb8eaa8c39f1115cf8441752a7283a7a
+    source_lines:
+    - 16
+  - key: subrule-8
+    kind: subrule
+    label: (8)
+    pinpoint: rule 72.02 (8)
+    heading: Accountant to Provide Receipt
+    heading_source_line: 17
+    text: (8) On receiving money under subrule (7), the Accountant shall give a receipt to the person
+      paying the money. O. Reg. 399/12, s. 5.
+    text_sha256: 85ea3bdc8c9900bd0e074ee9ba7e9fa35b2736cd9b179f6aa062d77bfcef100f
+    source_lines:
+    - 18
+  - key: subrule-9
+    kind: subrule
+    label: (9)
+    pinpoint: rule 72.02 (9)
+    heading: Notice of Payment Under Offer to Settle, Acceptance of Offer
+    heading_source_line: 19
+    text: (9) A person paying into court under an offer to settle or an acceptance of offer shall immediately
+      serve a notice of payment into court (Form 72A) on every interested party, but the notice shall
+      not be filed. O. Reg. 399/12, s. 5.
+    text_sha256: 5323b0358ef8bda6cdbc5f199bb3c0b5b7d0857e0fb989496e2692b1002c1ade
+    source_lines:
+    - 20
+  - key: subrule-10
+    kind: subrule
+    label: (10)
+    pinpoint: rule 72.02 (10)
+    heading: Receipt of Payment Under Other Authority
+    heading_source_line: 21
+    text: (10) A person paying into court other than under an offer to settle or an acceptance of offer
+      shall immediately send a copy of the receipt received from the bank under subrule (6) or the receipt
+      received from the Accountant under subrule (8), as the case may be, to each of the other parties.
+      O. Reg. 399/12, s. 5.
+    text_sha256: 52ec3b85c2648e3109fb52db7180489f9eb5f22eecb9bb6b2caab44ec2759429
+    source_lines:
+    - 22
+  - key: subrule-11
+    kind: subrule
+    label: (11)
+    pinpoint: rule 72.02 (11)
+    heading: Transfer to Accountant
+    heading_source_line: 23
+    text: (11) Money paid into court in a proceeding under the Repair and Storage Liens Act commenced
+      outside Toronto before the day Ontario Regulation 399/12 comes into force that is not paid out one
+      year after the day on which it was paid into court shall be transferred to the Accountant, unless
+      the court orders otherwise. O. Reg. 399/12, s. 5.
+    text_sha256: 9eb8669ddeb4f95bdad61fcb7ba8fc598ae2c11cc22b91808fcac3fe855aba1f
+    source_lines:
+    - 24
+- number: '72.03'
+  title: Payment out of Court
+  order: 585
+  status: in_force
+  text: |-
+    Authority for Payment Out
+    72.03 (1) Money may be paid out of court only in accordance with an order or report, or on consent under subrule (4). R.R.O. 1990, Reg. 194, r. 72.03 (1).
+    Payment out under Order or Report
+    (2) A person who seeks payment of money out of court in accordance with an order or report shall file with the Accountant,
+    (a) a written request for payment out;
+    (b) the original order or report or a notarized copy or copy certified by the court, unless any of them has already been filed with the Accountant; and
+    (c) an affidavit stating,
+    (i) in the case of a report, that the report has been confirmed and the manner of confirmation, or
+    (ii) in the case of an order, that the time prescribed for an appeal has expired and no appeal is pending,
+    unless such an affidavit has already been filed with the Accountant,
+    and the Accountant shall then pay the money to the person to whom the order or report directs that it be paid. R.R.O. 1990, Reg. 194, r. 72.03 (2); O. Reg. 399/12, s. 6 (1-5).
+    (3) Where the Children’s Lawyer or the Public Guardian and Trustee seeks payment out in accordance with an order or report, he or she may file one written request dealing with more than one proceeding and need not file the affidavit referred to in clause (2) (c). R.R.O. 1990, Reg. 194, r. 72.03 (3); O. Reg. 69/95, ss. 19, 20; O. Reg. 399/12, s. 6 (6).
+    Payment Out on Consent
+    (4) A party who seeks payment out of court, on consent, of money paid into court shall file with the Accountant,
+    (a) a written request for payment out;
+    (b) the consent of all parties or their lawyers; and
+    (c) an affidavit stating that all parties have consented to the payment and that neither the party who paid the money into court nor the party to whom it is to be paid is under disability,
+    and the Accountant shall then pay the money out to the party in accordance with the consent. R.R.O. 1990, Reg. 194, r. 72.03 (4); O. Reg. 575/07, s. 2; O. Reg. 399/12, s. 6 (7-9).
+    (4.1) Subrule (4) does not apply if the money was paid into court under an order that provides that a further order is required for the money to be paid out of court. O. Reg. 399/12, s. 6 (10).
+    Payment Out of Interest
+    (5) Money paid out of court under subrule (2) or (4) shall be paid out with accrued interest, if any, unless the order, report or consent provides otherwise. R.R.O. 1990, Reg. 194, r. 72.03 (5).
+    Consent by Insurer on Behalf of Party
+    (6) Where the insurer of a party has paid money into court on behalf of the party and an affidavit setting out the relevant facts is filed with the Accountant, the consent required by clause (4) (b) may be given by the insurer on behalf of the party and, where the party is entitled to payment out, the money may be paid out to the insurer. R.R.O. 1990, Reg. 194, r. 72.03 (6); O. Reg. 399/12, s. 6 (11).
+    Minor Attaining Age of Majority
+    (7) Money in court to which a party is entitled under an order or report when the party attains the age of majority may be paid out to the party on filing with the Accountant, in the forms provided by the Accountant,
+    (a) a written request for payment out; and
+    (b) an affidavit proving the identity of the party and that the party has attained the age of majority. R.R.O. 1990, Reg. 194, r. 72.03 (7); O. Reg. 399/12, s. 6 (12, 13).
+    Payment Directly to Lawyer
+    (8) Where money has been paid into court as security for costs or an order has been made for payment of costs out of money in court and the order does not provide for payment out directly to a lawyer, the money may be paid out to the lawyer for the party entitled, on filing with the Accountant the material required by subrule (2) or (4) and, in addition, the affidavit of the party stating that the party consents to payment of the money directly to the lawyer rather than to the party. R.R.O. 1990, Reg. 194, r. 72.03 (8); O. Reg. 575/07, s. 1; O. Reg. 399/12, s. 6 (14).
+    Payment to Personal Representative
+    (9) Where money or securities in court are to be paid out or transferred to a person named in an order or report who has died, the money or securities may be paid or transferred to the deceased person’s personal representative on proof to the satisfaction of the Accountant of the person’s death and of the personal representative’s authority. R.R.O. 1990, Reg. 194, r. 72.03 (9); O. Reg. 399/12, s. 6 (15).
+    Party under Disability
+    (10) An order for payment out of court of money in court to the credit of a person under disability may be obtained on motion to a judge by or on notice to the Children’s Lawyer, unless the Public Guardian and Trustee is the person’s litigation guardian, in which case the motion shall be made by or on notice to the Public Guardian and Trustee. R.R.O. 1990, Reg. 194, r. 72.03 (10); O. Reg. 69/95, ss. 9, 19, 20.
+    (11) A motion under subrule (10), other than a motion made by the Children’s Lawyer or the Public Guardian and Trustee, shall be supported by an affidavit in Form 72B. R.R.O. 1990, Reg. 194, r. 72.03 (11); O. Reg. 69/95, ss. 19, 20.
+    (12) A motion under subrule (10) by the Children’s Lawyer or the Public Guardian and Trustee may be made without notice unless the court orders otherwise. R.R.O. 1990, Reg. 194, r. 72.03 (12); O. Reg. 69/95, ss. 19, 20.
+    (13) In an order under subrule (10), the judge may fix the costs of the moving party and direct that they be paid out of the money in court directly to the moving party’s lawyer. R.R.O. 1990, Reg. 194, r. 72.03 (13); O. Reg. 575/07, s. 1.
+    (14) Where an order is made under subrule (10) for support of a minor, the Children’s Lawyer shall, on request of the moving party, obtain the cheque from the accountant and send it without charge to the moving party. R.R.O. 1990, Reg. 194, r. 72.03 (14); O. Reg. 69/95, s. 19; O. Reg. 263/03, s. 8.
+    Transition
+    (15) This rule, as it read immediately before the day Ontario Regulation 399/12 came into force, continues to apply to the payment out of court of money paid into court that is held by the registrar. O. Reg. 399/12, s. 6 (16).
+  text_sha256: de5987607daf7d0e24f4a2971b9c27c41a5d12b31ba21596fc5c804097d0eaa9
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK662
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 72.03 (1)
+    heading: Authority for Payment Out
+    heading_source_line: 1
+    text: 72.03 (1) Money may be paid out of court only in accordance with an order or report, or on consent
+      under subrule (4). R.R.O. 1990, Reg. 194, r. 72.03 (1).
+    text_sha256: ef31884cbc815ff861d3fdab0f1b4f06bee15e14b957c84b72a92889bce4473e
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 72.03 (2)
+    heading: Payment out under Order or Report
+    heading_source_line: 3
+    text: |-
+      (2) A person who seeks payment of money out of court in accordance with an order or report shall file with the Accountant,
+      and the Accountant shall then pay the money to the person to whom the order or report directs that it be paid. R.R.O. 1990, Reg. 194, r. 72.03 (2); O. Reg. 399/12, s. 6 (1-5).
+    text_sha256: 78781600a9ecee7cd244802dc8cd4f3bec2216145d315be21c53bf5d7660fbc9
+    source_lines:
+    - 4
+    - 11
+  - key: subrule-2.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-2
+    pinpoint: rule 72.03 (2) (a)
+    text: (a) a written request for payment out;
+    text_sha256: da4db6b37709202842dc1f5e6780847b928d4b6a3a418cfe65265c0dea00d82a
+    source_lines:
+    - 5
+  - key: subrule-2.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-2
+    pinpoint: rule 72.03 (2) (b)
+    text: (b) the original order or report or a notarized copy or copy certified by the court, unless
+      any of them has already been filed with the Accountant; and
+    text_sha256: 1fe47127ed7eb8d77526615ec9580e10516b06d94834e97425ebf8c1bb9be877
+    source_lines:
+    - 6
+  - key: subrule-2.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-2
+    pinpoint: rule 72.03 (2) (c)
+    text: |-
+      (c) an affidavit stating,
+      unless such an affidavit has already been filed with the Accountant,
+    text_sha256: 1ccd0395fd799078fe11cc444ed92ffe8cc69fc4bea094c795d72e2aaeb783fb
+    source_lines:
+    - 7
+    - 10
+  - key: subrule-2.clause-c.subclause-i
+    kind: subclause
+    label: (i)
+    parent_key: subrule-2.clause-c
+    pinpoint: rule 72.03 (2) (c) (i)
+    text: (i) in the case of a report, that the report has been confirmed and the manner of confirmation,
+      or
+    text_sha256: 903723e9595f6acc3238d1f1e4e01ef6e9bdd432d8f804878475f1470b12d4b6
+    source_lines:
+    - 8
+  - key: subrule-2.clause-c.subclause-ii
+    kind: subclause
+    label: (ii)
+    parent_key: subrule-2.clause-c
+    pinpoint: rule 72.03 (2) (c) (ii)
+    text: (ii) in the case of an order, that the time prescribed for an appeal has expired and no appeal
+      is pending,
+    text_sha256: 7373c7e1646516f2774dd20951c06cb537dbaa3beeeced82e45297df26ebfa3b
+    source_lines:
+    - 9
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 72.03 (3)
+    text: (3) Where the Children’s Lawyer or the Public Guardian and Trustee seeks payment out in accordance
+      with an order or report, he or she may file one written request dealing with more than one proceeding
+      and need not file the affidavit referred to in clause (2) (c). R.R.O. 1990, Reg. 194, r. 72.03 (3);
+      O. Reg. 69/95, ss. 19, 20; O. Reg. 399/12, s. 6 (6).
+    text_sha256: 70f65f637bdcb8a9baafa317d3f6bc0db3241bc1fb089b381182f8fe25964bcb
+    source_lines:
+    - 12
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 72.03 (4)
+    heading: Payment Out on Consent
+    heading_source_line: 13
+    text: |-
+      (4) A party who seeks payment out of court, on consent, of money paid into court shall file with the Accountant,
+      and the Accountant shall then pay the money out to the party in accordance with the consent. R.R.O. 1990, Reg. 194, r. 72.03 (4); O. Reg. 575/07, s. 2; O. Reg. 399/12, s. 6 (7-9).
+    text_sha256: 43fe778f0d1441f7c0017658ff93ea8e20de87be36ff6748202631d8e1c7359b
+    source_lines:
+    - 14
+    - 18
+  - key: subrule-4.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-4
+    pinpoint: rule 72.03 (4) (a)
+    text: (a) a written request for payment out;
+    text_sha256: da4db6b37709202842dc1f5e6780847b928d4b6a3a418cfe65265c0dea00d82a
+    source_lines:
+    - 15
+  - key: subrule-4.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-4
+    pinpoint: rule 72.03 (4) (b)
+    text: (b) the consent of all parties or their lawyers; and
+    text_sha256: e143e117018c45800ce7c636ea35010f3cb78a8eefbd0cd1569bb2a7523b6cad
+    source_lines:
+    - 16
+  - key: subrule-4.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-4
+    pinpoint: rule 72.03 (4) (c)
+    text: (c) an affidavit stating that all parties have consented to the payment and that neither the
+      party who paid the money into court nor the party to whom it is to be paid is under disability,
+    text_sha256: 60c878203add0c8cbc7a61742bd391ecdf3140d62f8af2f013b366a2c7ce3952
+    source_lines:
+    - 17
+  - key: subrule-4-1
+    kind: subrule
+    label: (4.1)
+    pinpoint: rule 72.03 (4.1)
+    text: (4.1) Subrule (4) does not apply if the money was paid into court under an order that provides
+      that a further order is required for the money to be paid out of court. O. Reg. 399/12, s. 6 (10).
+    text_sha256: 55d3fa7270b32b103c6e149780da39a1d19e7ad4dba5437850dce2c56862b300
+    source_lines:
+    - 19
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 72.03 (5)
+    heading: Payment Out of Interest
+    heading_source_line: 20
+    text: (5) Money paid out of court under subrule (2) or (4) shall be paid out with accrued interest,
+      if any, unless the order, report or consent provides otherwise. R.R.O. 1990, Reg. 194, r. 72.03
+      (5).
+    text_sha256: 0737c7ade5fb0f5b97f4ee644900c1450eb857e0a0cdda1a2e0d5d4fa89ca536
+    source_lines:
+    - 21
+  - key: subrule-6
+    kind: subrule
+    label: (6)
+    pinpoint: rule 72.03 (6)
+    heading: Consent by Insurer on Behalf of Party
+    heading_source_line: 22
+    text: (6) Where the insurer of a party has paid money into court on behalf of the party and an affidavit
+      setting out the relevant facts is filed with the Accountant, the consent required by clause (4)
+      (b) may be given by the insurer on behalf of the party and, where the party is entitled to payment
+      out, the money may be paid out to the insurer. R.R.O. 1990, Reg. 194, r. 72.03 (6); O. Reg. 399/12,
+      s. 6 (11).
+    text_sha256: b1b74dc0aee8b3c89ef542716ebbc9c32aaff0d6499a93b27bdeab8bcd53a362
+    source_lines:
+    - 23
+  - key: subrule-7
+    kind: subrule
+    label: (7)
+    pinpoint: rule 72.03 (7)
+    heading: Minor Attaining Age of Majority
+    heading_source_line: 24
+    text: (7) Money in court to which a party is entitled under an order or report when the party attains
+      the age of majority may be paid out to the party on filing with the Accountant, in the forms provided
+      by the Accountant,
+    text_sha256: df18ce65d182670917450916aeb6ad6b8e32b55682516d2305343f23e403555e
+    source_lines:
+    - 25
+  - key: subrule-7.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-7
+    pinpoint: rule 72.03 (7) (a)
+    text: (a) a written request for payment out; and
+    text_sha256: f68e363ffa5356e87fbc983d4c5e26f10485e216e7f2ccc319a1fb81a57df795
+    source_lines:
+    - 26
+  - key: subrule-7.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-7
+    pinpoint: rule 72.03 (7) (b)
+    text: (b) an affidavit proving the identity of the party and that the party has attained the age of
+      majority. R.R.O. 1990, Reg. 194, r. 72.03 (7); O. Reg. 399/12, s. 6 (12, 13).
+    text_sha256: 8ae1cd7b19e0f7192d5f2ec93b07e7eb6e951979dfe4fbf76b24bf8e9adfa850
+    source_lines:
+    - 27
+  - key: subrule-8
+    kind: subrule
+    label: (8)
+    pinpoint: rule 72.03 (8)
+    heading: Payment Directly to Lawyer
+    heading_source_line: 28
+    text: (8) Where money has been paid into court as security for costs or an order has been made for
+      payment of costs out of money in court and the order does not provide for payment out directly to
+      a lawyer, the money may be paid out to the lawyer for the party entitled, on filing with the Accountant
+      the material required by subrule (2) or (4) and, in addition, the affidavit of the party stating
+      that the party consents to payment of the money directly to the lawyer rather than to the party.
+      R.R.O. 1990, Reg. 194, r. 72.03 (8); O. Reg. 575/07, s. 1; O. Reg. 399/12, s. 6 (14).
+    text_sha256: 099b5b55a13b7f7130c89e8c4b6a18cfe7d6628b7f1a08a49004d7759ffc4127
+    source_lines:
+    - 29
+  - key: subrule-9
+    kind: subrule
+    label: (9)
+    pinpoint: rule 72.03 (9)
+    heading: Payment to Personal Representative
+    heading_source_line: 30
+    text: (9) Where money or securities in court are to be paid out or transferred to a person named in
+      an order or report who has died, the money or securities may be paid or transferred to the deceased
+      person’s personal representative on proof to the satisfaction of the Accountant of the person’s
+      death and of the personal representative’s authority. R.R.O. 1990, Reg. 194, r. 72.03 (9); O. Reg.
+      399/12, s. 6 (15).
+    text_sha256: 3ad078d207ff91b89509666a2b732cb2eb28c036a618452c249da7c306582dd0
+    source_lines:
+    - 31
+  - key: subrule-10
+    kind: subrule
+    label: (10)
+    pinpoint: rule 72.03 (10)
+    heading: Party under Disability
+    heading_source_line: 32
+    text: (10) An order for payment out of court of money in court to the credit of a person under disability
+      may be obtained on motion to a judge by or on notice to the Children’s Lawyer, unless the Public
+      Guardian and Trustee is the person’s litigation guardian, in which case the motion shall be made
+      by or on notice to the Public Guardian and Trustee. R.R.O. 1990, Reg. 194, r. 72.03 (10); O. Reg.
+      69/95, ss. 9, 19, 20.
+    text_sha256: a38d2b3a7c9f7739e26e40c666e9fc46751de0d4a51c358ab00685b3847c7aea
+    source_lines:
+    - 33
+  - key: subrule-11
+    kind: subrule
+    label: (11)
+    pinpoint: rule 72.03 (11)
+    text: (11) A motion under subrule (10), other than a motion made by the Children’s Lawyer or the Public
+      Guardian and Trustee, shall be supported by an affidavit in Form 72B. R.R.O. 1990, Reg. 194, r.
+      72.03 (11); O. Reg. 69/95, ss. 19, 20.
+    text_sha256: b12dd51a2004f9d1d1715d683d0374fe4ef7aa1ce4340ac5814a43ea60dd106c
+    source_lines:
+    - 34
+  - key: subrule-12
+    kind: subrule
+    label: (12)
+    pinpoint: rule 72.03 (12)
+    text: (12) A motion under subrule (10) by the Children’s Lawyer or the Public Guardian and Trustee
+      may be made without notice unless the court orders otherwise. R.R.O. 1990, Reg. 194, r. 72.03 (12);
+      O. Reg. 69/95, ss. 19, 20.
+    text_sha256: dc293cd17a15ff8d3caa0fe5adbee0523017b6912afb344388f7671e63ab7739
+    source_lines:
+    - 35
+  - key: subrule-13
+    kind: subrule
+    label: (13)
+    pinpoint: rule 72.03 (13)
+    text: (13) In an order under subrule (10), the judge may fix the costs of the moving party and direct
+      that they be paid out of the money in court directly to the moving party’s lawyer. R.R.O. 1990,
+      Reg. 194, r. 72.03 (13); O. Reg. 575/07, s. 1.
+    text_sha256: 781637a77d3c54f9dc7541b3fc9d8df858cd7caf5ab690505361ca51a0a3c947
+    source_lines:
+    - 36
+  - key: subrule-14
+    kind: subrule
+    label: (14)
+    pinpoint: rule 72.03 (14)
+    text: (14) Where an order is made under subrule (10) for support of a minor, the Children’s Lawyer
+      shall, on request of the moving party, obtain the cheque from the accountant and send it without
+      charge to the moving party. R.R.O. 1990, Reg. 194, r. 72.03 (14); O. Reg. 69/95, s. 19; O. Reg.
+      263/03, s. 8.
+    text_sha256: 3d785a1cb74dfbe3459bc5071370060091e309a4e41af1466da20b47c81eb83d
+    source_lines:
+    - 37
+  - key: subrule-15
+    kind: subrule
+    label: (15)
+    pinpoint: rule 72.03 (15)
+    heading: Transition
+    heading_source_line: 38
+    text: (15) This rule, as it read immediately before the day Ontario Regulation 399/12 came into force,
+      continues to apply to the payment out of court of money paid into court that is held by the registrar.
+      O. Reg. 399/12, s. 6 (16).
+    text_sha256: 759075251d1326b5d6a84b9d25c9b929ddf6c2e26834b3d23e4f1c8ef72dcd99
+    source_lines:
+    - 39
+- number: '72.04'
+  title: Discharge of a Mortgage
+  order: 586
+  status: in_force
+  text: |-
+    72.04 (1) A person entitled to the discharge of a mortgage held by the Accountant may send to the Accountant the document required to discharge the mortgage, with a request that the Accountant execute the document. O. Reg. 399/12, s. 7 (1).
+    (2) If the Accountant is satisfied that the money secured by the mortgage has been paid in full, the Accountant shall execute the discharge document. O. Reg. 399/12, s. 7 (1).
+    (3) After executing the discharge document, the Accountant shall hand over all documents that relate to the mortgage in return for a receipt for the documents and shall assign any policy of insurance in respect of the mortgaged property to the person entitled to the discharge or as the person directs in writing. R.R.O. 1990, Reg. 194, r. 72.04 (3); O. Reg. 399/12, s. 7 (2).
+  text_sha256: e168dba07821e1e914973f7961de82c38a092eb0735403b21237b4960235019d
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK663
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 72.04 (1)
+    text: 72.04 (1) A person entitled to the discharge of a mortgage held by the Accountant may send to
+      the Accountant the document required to discharge the mortgage, with a request that the Accountant
+      execute the document. O. Reg. 399/12, s. 7 (1).
+    text_sha256: 16539442bf0f34bad3e0844865de1731d195c9a7ff32fee736af346e34032a38
+    source_lines:
+    - 1
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 72.04 (2)
+    text: (2) If the Accountant is satisfied that the money secured by the mortgage has been paid in full,
+      the Accountant shall execute the discharge document. O. Reg. 399/12, s. 7 (1).
+    text_sha256: 0cb93a30fe608b68b9e91233773708411d3b82adbd73e6c190a3d24d62ffc7de
+    source_lines:
+    - 2
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 72.04 (3)
+    text: (3) After executing the discharge document, the Accountant shall hand over all documents that
+      relate to the mortgage in return for a receipt for the documents and shall assign any policy of
+      insurance in respect of the mortgaged property to the person entitled to the discharge or as the
+      person directs in writing. R.R.O. 1990, Reg. 194, r. 72.04 (3); O. Reg. 399/12, s. 7 (2).
+    text_sha256: 31824130969ad8487e205ed1ba8d06808a7156b64bb51071c030232854e50230
+    source_lines:
+    - 3
+- number: '72.05'
+  title: Stop Order
+  order: 587
+  status: in_force
+  text: |-
+    72.05 (1) On motion without notice in a proceeding or, where there is no proceeding pending, on application without notice by a person who claims to be entitled to money or securities held or to be held in the future by the Accountant for the benefit of another person, the court may make a stop order (Form 72C) directing that the money or securities shall not be dealt with except on notice to the moving party or applicant. R.R.O. 1990, Reg. 194, r. 72.05 (1); O. Reg. 399/12, s. 8.
+    (2) On a motion or application for a stop order, the moving party or applicant shall, unless the court orders otherwise, undertake to abide by any order concerning damages that the court may make if it ultimately appears that the granting of the order has caused damage to any person for which the moving party or applicant ought to compensate the person. R.R.O. 1990, Reg. 194, r. 72.05 (2).
+    (3) A person who has obtained an order under subrule (1) may make a motion on notice to all interested parties for an order for payment out. R.R.O. 1990, Reg. 194, r. 72.05 (3).
+  text_sha256: ce1ee85747c97ae385e12fe42fc5189fe6c9072a0b3281a94318c93f66656a9e
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK664
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 72.05 (1)
+    text: 72.05 (1) On motion without notice in a proceeding or, where there is no proceeding pending,
+      on application without notice by a person who claims to be entitled to money or securities held
+      or to be held in the future by the Accountant for the benefit of another person, the court may make
+      a stop order (Form 72C) directing that the money or securities shall not be dealt with except on
+      notice to the moving party or applicant. R.R.O. 1990, Reg. 194, r. 72.05 (1); O. Reg. 399/12, s.
+      8.
+    text_sha256: 1201aab1f414d861804054bfdcd033e2fdc453a46c5f97478f8ab409d45731c4
+    source_lines:
+    - 1
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 72.05 (2)
+    text: (2) On a motion or application for a stop order, the moving party or applicant shall, unless
+      the court orders otherwise, undertake to abide by any order concerning damages that the court may
+      make if it ultimately appears that the granting of the order has caused damage to any person for
+      which the moving party or applicant ought to compensate the person. R.R.O. 1990, Reg. 194, r. 72.05
+      (2).
+    text_sha256: a2ea6bf596c103b5674fd06fc58f68506d9405958972cf161878663264573667
+    source_lines:
+    - 2
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 72.05 (3)
+    text: (3) A person who has obtained an order under subrule (1) may make a motion on notice to all
+      interested parties for an order for payment out. R.R.O. 1990, Reg. 194, r. 72.05 (3).
+    text_sha256: c527d44df5226e2ffe3e1ab6e8425a5fc7e154d173d2d341bf84757a9f107193
+    source_lines:
+    - 3
+as_of_date: 2026-09-01
+verified_on: 2026-09-03
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK659

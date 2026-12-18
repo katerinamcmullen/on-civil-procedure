@@ -1,0 +1,14 @@
+proposition_id: proposition.further-order-condition-bars-consent-only-payment-out
+statement: >-
+  The consent-only payment-out route does not apply when the order paying the
+  money into court says that a further order is required for payment out.
+role: exception
+authority_refs:
+  - authority_id: authority.rules-of-civil-procedure
+    provision_id: provision.rules-72.03
+issue_ids:
+  - issue.payment-out-under-order-report-or-consent
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK662

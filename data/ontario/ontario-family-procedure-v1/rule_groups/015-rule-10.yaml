@@ -1,0 +1,169 @@
+rule_group_id: rule-group.family-rules-10
+authority_id: authority.family-law-rules
+number: '10'
+title: ANSWERING A CASE
+order: 15
+status: in_force
+official_locator: https://www.ontario.ca/laws/regulation/990114#BK28
+provisions:
+- number: '10'
+  title: Answering a case
+  order: 15
+  status: in_force
+  text: |-
+    Serving and filing answer
+    10. (1) A person against whom an application is made shall serve an answer (Form 10, 33B, 33B.1 or 33B.2) on every other party and file it within 30 days after being served with the application. O. Reg. 114/99, r. 10 (1); O. Reg. 91/03, s. 2; O. Reg. 519/06, s. 4.
+    Time for answer — application served outside Canada or U.S.A.
+    (2) If an application is served outside Canada or the United States of America, the time for serving and filing an answer is 60 days. O. Reg. 114/99, r. 10 (2).
+    Exception — placement for adoption
+    (2.1) In an application to dispense with a parent’s consent before adoption placement, (Form 8D.1), the time for serving the answer is,
+    (a) 20 days, if the application is served in Canada or the United States of America;
+    (b) 40 days, if the application is served outside Canada or the United States of America. O. Reg. 337/02, s. 2; O. Reg. 535/18, s. 3.
+    Answer may include claim
+    (3) A respondent may include in the answer,
+    (a) a claim against the applicant;
+    (b) a claim against any other person, who then also becomes a respondent in the case. O. Reg. 114/99, r. 10 (3).
+    Answer by added respondent
+    (4) Subrules (1) to (3) apply to a respondent added under subrule (3), except that the time for serving and filing an answer is 14 days after service on the added respondent, or 30 days if the added respondent is served outside Canada or the United States of America. O. Reg. 114/99, r. 10 (4).
+    Claim relating to decision-making responsibility, parenting time or contact
+    (4.1) An answer containing a claim respecting decision-making responsibility, parenting time or contact with respect to a child shall be accompanied by the applicable documents referred to in rule 35.1. O. Reg. 42/21, s. 6.
+    No answer
+    (5) The consequences set out in paragraphs 1 to 4 of subrule 1 (8.4) apply, with necessary changes, if a respondent does not serve and file an answer. O. Reg. 322/13, s. 6; O. Reg. 142/14, s. 5.
+    Reply
+    (6) A party may, within 10 days after being served with an answer, serve and file a reply (Form 10A) in response to a claim made in the answer. O. Reg. 114/99, r. 10 (6).
+  text_sha256: dbf8da98b602c8005e4aa6e2b1a5b3989fbde8fa0f641a3fa0762532951e38be
+  official_locator: https://www.ontario.ca/laws/regulation/990114#BK29
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 10 (1)
+    heading: Serving and filing answer
+    heading_source_line: 1
+    text: 10. (1) A person against whom an application is made shall serve an answer (Form 10, 33B, 33B.1
+      or 33B.2) on every other party and file it within 30 days after being served with the application.
+      O. Reg. 114/99, r. 10 (1); O. Reg. 91/03, s. 2; O. Reg. 519/06, s. 4.
+    text_sha256: a32a1d46eb331f74c9c93a1b4bb6c6d14730e78d31fa50dc3ac5c9bb7a7c80b6
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 10 (2)
+    heading: Time for answer — application served outside Canada or U.S.A.
+    heading_source_line: 3
+    text: (2) If an application is served outside Canada or the United States of America, the time for
+      serving and filing an answer is 60 days. O. Reg. 114/99, r. 10 (2).
+    text_sha256: cbd37515f8fa6dc9155e9967565fd240c94987481380116fb2db68729817c1c7
+    source_lines:
+    - 4
+  - key: subrule-2-1
+    kind: subrule
+    label: (2.1)
+    pinpoint: rule 10 (2.1)
+    heading: Exception — placement for adoption
+    heading_source_line: 5
+    text: (2.1) In an application to dispense with a parent’s consent before adoption placement, (Form
+      8D.1), the time for serving the answer is,
+    text_sha256: 0a01b0097d205a9293a30102e526b133f18d8bb47c218943f44c85cb2292ccec
+    source_lines:
+    - 6
+  - key: subrule-2-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-2-1
+    pinpoint: rule 10 (2.1) (a)
+    text: (a) 20 days, if the application is served in Canada or the United States of America;
+    text_sha256: 866fb6dd5569a315fde75bfb1675a404371b804e85ea953e44413052405c431c
+    source_lines:
+    - 7
+  - key: subrule-2-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-2-1
+    pinpoint: rule 10 (2.1) (b)
+    text: (b) 40 days, if the application is served outside Canada or the United States of America. O.
+      Reg. 337/02, s. 2; O. Reg. 535/18, s. 3.
+    text_sha256: c8555bfbad2fb20cf74c92d02726f634fc1c6c4aa33537e51c84ff292b674962
+    source_lines:
+    - 8
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 10 (3)
+    heading: Answer may include claim
+    heading_source_line: 9
+    text: (3) A respondent may include in the answer,
+    text_sha256: be15bb3317827e2a34172cfb9c1bbfb09c23355aff926b58dfe3f984ad34aff1
+    source_lines:
+    - 10
+  - key: subrule-3.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-3
+    pinpoint: rule 10 (3) (a)
+    text: (a) a claim against the applicant;
+    text_sha256: 45b24b905a782d70cfd9f98eb83fc471f0d59763b3124c607b7b1337345b1bd4
+    source_lines:
+    - 11
+  - key: subrule-3.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-3
+    pinpoint: rule 10 (3) (b)
+    text: (b) a claim against any other person, who then also becomes a respondent in the case. O. Reg.
+      114/99, r. 10 (3).
+    text_sha256: d2ccd26270b653517a0fd2cdb6bc6256f129904774dccb01b219ea39413a4f8e
+    source_lines:
+    - 12
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 10 (4)
+    heading: Answer by added respondent
+    heading_source_line: 13
+    text: (4) Subrules (1) to (3) apply to a respondent added under subrule (3), except that the time
+      for serving and filing an answer is 14 days after service on the added respondent, or 30 days if
+      the added respondent is served outside Canada or the United States of America. O. Reg. 114/99, r.
+      10 (4).
+    text_sha256: a88b9e59c3ca8e7e2dd7d5891c6ef476f7a5a40980937cf78b7780359b181e82
+    source_lines:
+    - 14
+  - key: subrule-4-1
+    kind: subrule
+    label: (4.1)
+    pinpoint: rule 10 (4.1)
+    heading: Claim relating to decision-making responsibility, parenting time or contact
+    heading_source_line: 15
+    text: (4.1) An answer containing a claim respecting decision-making responsibility, parenting time
+      or contact with respect to a child shall be accompanied by the applicable documents referred to
+      in rule 35.1. O. Reg. 42/21, s. 6.
+    text_sha256: dd3f4d10ad9f722a70a0809de5cf320b8b2d30195b16ec05004fa375d344147b
+    source_lines:
+    - 16
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 10 (5)
+    heading: No answer
+    heading_source_line: 17
+    text: (5) The consequences set out in paragraphs 1 to 4 of subrule 1 (8.4) apply, with necessary changes,
+      if a respondent does not serve and file an answer. O. Reg. 322/13, s. 6; O. Reg. 142/14, s. 5.
+    text_sha256: c0eb8be127f479ceadc4c438ce5ad0f06f558be74a2c7f3071ac5532c4af4845
+    source_lines:
+    - 18
+  - key: subrule-6
+    kind: subrule
+    label: (6)
+    pinpoint: rule 10 (6)
+    heading: Reply
+    heading_source_line: 19
+    text: (6) A party may, within 10 days after being served with an answer, serve and file a reply (Form
+      10A) in response to a claim made in the answer. O. Reg. 114/99, r. 10 (6).
+    text_sha256: cfdb460ac9529d8284bd75a4ff8f032e6045e0ed42a1201807a0d8f0cca3dae4
+    source_lines:
+    - 20
+as_of_date: 2026-08-26
+verified_on: 2026-08-30
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/990114#BK28

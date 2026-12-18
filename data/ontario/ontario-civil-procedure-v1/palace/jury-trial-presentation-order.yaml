@@ -1,0 +1,72 @@
+issue_id: issue.jury-trial-presentation-order
+name: Jury-trial presentation order
+scope: >-
+  Rule 52.07's ordinary opening, evidence, reply, and closing sequence, with
+  early defence opening, burden, multiple-defendant, and representation branches.
+aliases:
+  - Rule 52.07 jury trial order of presentation
+  - plaintiff defendant opening evidence reply closing sequence
+  - defendant early opening trial judge leave
+  - reverse order all burden defendant
+  - separately represented defendants jury address lawyer
+stages:
+  - jury trial
+postures:
+  - opening addresses and evidence are about to begin
+  - a defendant seeks an opening before the plaintiff's evidence
+  - the defendant adduces evidence or rests without evidence
+  - all burdens of proof lie on the defendant
+  - separately represented defendants require sequencing
+entry_cues:
+  - ordinary plaintiff and defendant sequence
+  - early defence opening with leave
+  - proper reply evidence
+  - closing addresses with or without defence evidence
+  - reversed order or judicial direction
+  - represented party address by lawyer
+governing_tests:
+  - Has the trial judge directed a sequence different from the ordinary order?
+  - Does a defendant seek leave to open before the plaintiff adduces evidence?
+  - Did the defendant adduce evidence after the plaintiff completed its evidence?
+  - Is proper plaintiff reply evidence proposed?
+  - Does the burden on every matter in issue lie on the defendant?
+  - Are multiple defendants separately represented, or is a party represented by a lawyer?
+factual_forks:
+  - Plaintiff opening and evidence ordinarily precede the defendant's presentation.
+  - With leave, a defendant may open immediately after the plaintiff's opening.
+  - Closing order differs depending on whether the defendant adduces evidence.
+  - The judge may reverse the order when every burden lies on the defendant.
+  - The judge directs sequencing for separately represented defendants.
+  - A represented party's lawyer exercises the right to address the jury.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.trial-and-evidence
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.jury-findings-retrial-and-verdict-recording
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.conditional-proof-after-material-omission
+  - relation: affects
+    target_kind: issue
+    target_id: issue.jury-notice-delivery-and-trial-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-52.07
+completeness_items:
+  - Every plaintiff opening, evidence, reply, and closing element.
+  - Every defendant early opening, ordinary opening, evidence, and closing branch.
+  - Judicial direction, all-burden reversal, multiple defendants, and representation.
+limits:
+  - >-
+    This room does not decide whether reply evidence is proper, where burdens
+    lie, whether leave should issue, or how multiple defendants should be ordered.
+  - >-
+    It does not prepare or deliver an address, present evidence, allocate a
+    burden, direct the trial, or determine jury entitlement or selection.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK504

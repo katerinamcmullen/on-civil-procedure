@@ -1,0 +1,56 @@
+issue_id: issue.crossclaim-two-reply-branches
+name: Two crossclaim reply branches
+scope: >-
+  The plaintiff's reply to a defence against the plaintiff's claim and the
+  crossclaiming defendant's reply to a defence to crossclaim, each within ten
+  days after service under Rules 28.06 and 28.08.
+aliases:
+  - Rule 28 plaintiff reply to defence against claim ten days
+  - reply to defence to crossclaim ten days
+  - two crossclaim reply periods
+stages:
+  - replying after a defence to crossclaim
+postures:
+  - a crossclaim defendant also defended against the plaintiff's claim
+  - a crossclaiming defendant considers replying to the defence to crossclaim
+entry_cues:
+  - plaintiff reply to separate main-claim defence
+  - crossclaimant reply to defence to crossclaim
+  - ten days after service
+governing_tests:
+  - Was a defence against the plaintiff's claim served under Rule 28.06?
+  - Is the plaintiff delivering a reply to that defence?
+  - Was a defence to crossclaim served?
+  - Is the crossclaiming defendant delivering a reply to that defence?
+factual_forks:
+  - The plaintiff's optional reply has a ten-day service-based period.
+  - The crossclaiming defendant's optional reply has the same length period.
+edges:
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.crossclaim-trial-timing
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-28.06
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-28.08
+completeness_items:
+  - >-
+    Plaintiff, defence to the plaintiff's claim against the crossclaiming
+    defendant, optional reply, service, and ten-day period.
+  - >-
+    Crossclaiming defendant, defence to crossclaim, optional reply, service,
+    and ten-day period.
+limits:
+  - >-
+    This room does not establish service, decide whether either reply is needed,
+    assess pleading contents, or calculate either period.
+  - >-
+    It does not draft, deliver, serve, or file a reply, calculate a deadline,
+    determine a claim, or update a proceeding.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK262

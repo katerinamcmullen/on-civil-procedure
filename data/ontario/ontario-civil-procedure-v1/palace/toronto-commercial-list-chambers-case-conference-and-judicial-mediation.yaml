@@ -1,0 +1,62 @@
+issue_id: issue.toronto-commercial-list-chambers-case-conference-and-judicial-mediation
+name: Toronto Commercial List chambers, case conference, and judicial mediation
+scope: >-
+  Daily chambers formats, timetable and directions materials, urgency, ex parte
+  notice, Rule 50.13 case conferences, judicial-mediation screening, and Case
+  Center delivery for Commercial List settlement-conference briefs.
+stages:
+  - seeking Commercial List chambers directions or a case conference
+  - requesting judicial mediation
+  - preparing an unfiled settlement-conference brief
+postures:
+  - a scheduling, consent, urgent, ex parte, or case-management matter is raised
+  - settlement of all or a significant part may be realistically achievable
+  - a settlement-conference brief will not be filed
+factual_forks:
+  - Scheduling appointments and case conferences use different ordinary durations.
+  - A particularly urgent chambers matter may be heard outside the usual day.
+  - Ex parte treatment is rare and lack of notice requires justification.
+  - A Rule 50.13 case conference may be court- or party-initiated.
+  - Only the Team Lead or designate schedules a judicial mediation.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.toronto-commercial-list-case-management-and-discovery-plan
+  - relation: affects
+    target_kind: issue
+    target_id: issue.rule-50-case-conference-route-agenda-and-powers
+  - relation: affects
+    target_kind: issue
+    target_id: issue.case-center-scope-uploads-and-deadlines
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-commercial-31-to-37-chambers-conferences-and-mediation
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-50.13
+completeness_items:
+  - Daily mode, start time, scheduling and case-conference duration.
+  - Timetable alternatives, three-page directions outline, and urgent notice.
+  - Exceptional timing and ex parte justification.
+  - Rule 50.13 purpose and initiation routes.
+  - Judicial-mediation screening and designated scheduling.
+  - Portal submissions and Case Center deadline for an unfiled brief.
+limits:
+  - >-
+    This room does not determine urgency, notice sufficiency, case-conference
+    need, settlement prospects, confidentiality, scheduling, or outcome.
+  - >-
+    It does not provide a form, prepare materials, notify, upload, convene,
+    mediate, direct, settle, or adjudicate a matter.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-toronto-region/#G10_Chambers_Matter

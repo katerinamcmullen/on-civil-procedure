@@ -1,0 +1,54 @@
+issue_id: issue.notice-of-intent-for-new-counterclaim-defendant-or-third-party
+name: Notice of intent for new counterclaim defendant or third party
+scope: >-
+  Necessary-modification application of the notice-of-intent permission and
+  ten-day defence extension to a newly joined counterclaim defendant and a
+  third party under Rule 18.02 (3).
+aliases:
+  - notice intent defend new counterclaim defendant not main action party
+  - served defence counterclaim ten extra days
+  - third party served third party claim notice intent
+  - necessary modifications Rule 18.02 extension
+stages:
+  - extending the defence period for a newly served related-claim defendant
+postures:
+  - a counterclaim defendant was not already a main-action party
+  - that defendant received a defence and counterclaim
+  - a third party received a third party claim
+entry_cues:
+  - new counterclaim defendant
+  - defence and counterclaim service
+  - third party claim service
+  - notice permission and ten additional days
+governing_tests:
+  - Is the recipient a counterclaim defendant not already in the main action?
+  - Was that person served with a statement of defence and counterclaim?
+  - Is the recipient instead a third party served with a third party claim?
+  - How do the notice and ten-day rules apply with necessary modifications?
+factual_forks:
+  - A new counterclaim defendant must meet both nonparty and service conditions.
+  - A served third party supplies the other branch.
+  - Each branch receives the notice permission and timely-delivery extension.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.statement-of-defence-after-service
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-18.02
+completeness_items:
+  - Necessary-modification incorporation of subrules 18.02 (1) and (2).
+  - Every status, main-action, document, and service element under clause 18.02 (3) (a).
+  - Every third-party and service element under clause 18.02 (3) (b).
+limits:
+  - >-
+    This room does not determine party status, service, prescribed timing,
+    necessary modifications, deadline expiry, or entitlement to extra time.
+  - >-
+    It does not complete, serve, or deliver a notice or pleading, calculate a
+    deadline, join a party, or file a defence.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK159

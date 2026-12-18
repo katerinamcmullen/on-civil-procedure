@@ -1,0 +1,54 @@
+issue_id: issue.interlocutory-order-noncompliance
+name: Interlocutory-order non-compliance
+scope: >-
+  The stay, dismissal, defence-striking, and other just orders available in
+  addition to other Rules sanctions when a party disobeys an interlocutory
+  order under Rule 60.12.
+aliases:
+  - Rule 60.12 interlocutory order non-compliance
+  - stay dismiss or strike defence
+stages:
+  - after an interlocutory order
+  - response to party non-compliance
+postures:
+  - a party failed to comply with an interlocutory order
+  - the court considers a stay, dismissal, defence striking, or other just order
+entry_cues:
+  - Rule 60.12 sanctions
+  - stay proceeding
+  - dismiss proceeding or strike defence
+  - other just order
+governing_tests:
+  - Did a party fail to comply with an interlocutory order?
+  - Which listed or other Rules sanctions are considered?
+factual_forks:
+  - The Rule 60.12 powers supplement other sanctions under the Rules.
+  - Dismissal applies to the non-compliant party's proceeding and defence striking applies to that party's defence.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.enforcement
+  - relation: affects
+    target_kind: issue
+    target_id: issue.remedies-and-discretionary-relief
+  - relation: affects
+    target_kind: issue
+    target_id: issue.pleadings-and-default
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-60.12
+completeness_items:
+  - Failure-to-comply trigger and preservation of other Rules sanctions.
+  - Stay, dismissal or defence-striking, and other-just-order routes under Rule 60.12.
+limits:
+  - >-
+    This room does not interpret the interlocutory order, find non-compliance,
+    select a sanction, or determine whether any order is just.
+  - >-
+    It does not bring a motion, stay or dismiss a proceeding, strike a defence,
+    or enforce another sanction.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK595

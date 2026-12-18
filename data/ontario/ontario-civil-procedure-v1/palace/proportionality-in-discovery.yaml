@@ -1,0 +1,51 @@
+issue_id: issue.proportionality-in-discovery
+name: Proportionality in discovery
+scope: >-
+  The Rule 29.2 application boundary when the court determines whether a
+  question must be answered or a document produced under Rule 30, 31, 34, or 35.
+aliases:
+  - Rule 29.2 proportionality in discovery
+  - Rules 30 31 34 and 35 answer or document determination
+  - Rules 32 and 33 excluded from proportionality list
+stages:
+  - documentary or oral discovery
+  - discovery motion
+postures:
+  - an answer or document production obligation is disputed
+  - the governing evidence rule must be identified
+entry_cues:
+  - evidence Rule under which the determination arises
+  - whether a question must be answered
+  - whether a document must be produced
+  - Rule 30 31 34 or 35
+governing_tests:
+  - Is the court making a determination under Rule 30, 31, 34, or 35?
+factual_forks:
+  - Rule 34 is included in Rule 29.2.02; Rules 32 and 33 are not.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.discovery-and-documentary-production
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.discovery-proportionality-burden-and-volume-factors
+  - relation: affects
+    target_kind: issue
+    target_id: issue.discovery-document-definition
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-29.2.02
+completeness_items:
+  - The four-Rule application list in Rule 29.2.02.
+limits:
+  - >-
+    This room does not decide which evidence rule governs, whether a question
+    must be answered, or whether a document must be produced.
+  - >-
+    It does not apply the burden factors, predict a court order or discovery
+    outcome, or cover the substantive evidence rules, deadlines, or forms.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK292

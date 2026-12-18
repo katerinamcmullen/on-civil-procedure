@@ -1,0 +1,85 @@
+issue_id: issue.document-issuance-filing-channels-and-place
+name: Document issuance, filing channels, and place
+scope: >-
+  Personal and electronic issuance, filing place and channel, confirmation,
+  mail effects, electronic dates, and business-hours treatment under Rule 4.05
+  (1) to (9), together with the provincial direction's non-Toronto email and
+  court-office filing circumstances.
+aliases:
+  - issue or file civil court document
+  - proper court office hearing county transfer motion
+  - mail filing stamp no receipt
+  - electronic accepted filing date after business hours Teranet
+  - urgent regional email or court counter filing
+stages:
+  - issuing or filing a court document
+postures:
+  - a document is presented personally or electronically for issuance
+  - the correct filing office depends on commencement transfer hearing or transfer motion
+  - a non-issued document is left or mailed to the office
+  - electronic activity occurs outside business hours
+entry_cues:
+  - registrar electronic date signature and seal or authorized software
+  - notice of electronic issuance or accepted filing
+  - mailed document filing date or non-receipt
+  - next non-holiday date and Teranet exception
+governing_tests:
+  - Which personal or electronic issuance route applies?
+  - Which of the four filing-location rules controls?
+  - Is the document to be issued, left, mailed, or filed through authorized software?
+  - What notice or confirmation was generated?
+  - Which stated, stamped, or next-business date governs?
+  - Does the Teranet exception apply?
+factual_forks:
+  - >-
+    Hearing material and transfer-motion material may use an office other than
+    the commencement office.
+  - Mail filing depends on the court stamp and receipt record unless ordered otherwise.
+  - Outside-hours electronic activity moves to the next non-holiday except through Teranet.
+  - >-
+    Outside Toronto, regional email or court-office filing requires one of the
+    four circumstances listed in the provincial direction.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.forms-and-filing
+  - relation: affects
+    target_kind: issue
+    target_id: issue.civil-claims-online-portal
+  - relation: affects
+    target_kind: issue
+    target_id: issue.civil-submissions-online-portal
+  - relation: affects
+    target_kind: issue
+    target_id: issue.ontario-courts-public-portal
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.electronic-original-retention-and-toronto-conversion
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.case-center-scope-uploads-and-deadlines
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-4.05
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-civil-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-civil-pd-11
+completeness_items:
+  - Issuance methods, deemed court, and notice under subrules 4.05 (1) to (1.3).
+  - Every filing office and channel rule under subrules 4.05 (2) to (4.2).
+  - Mail and electronic date rules and Teranet exception under subrules 4.05 (5) to (9).
+  - Provincial email and court-office filing circumstances outside Toronto.
+limits:
+  - >-
+    This room does not identify the correct office or channel, calculate a date,
+    verify receipt or acceptance, assess fees, or determine a Teranet route.
+  - >-
+    It does not issue, file, mail, accept, transfer, or notify anyone.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK40

@@ -1,0 +1,51 @@
+issue_id: issue.nonpleading-originating-process-striking-or-amendment
+name: Nonpleading originating-process striking or amendment
+scope: >-
+  Applying the same striking-out or amendment manner used for pleadings to an
+  originating process that is not itself a pleading under Rule 14.09.
+aliases:
+  - strike originating process not pleading
+  - amend notice application like pleading
+  - nonpleading process pleading amendment procedure
+  - originating document defective correction
+stages:
+  - seeking to strike or amend nonpleading originating process
+postures:
+  - the document is an originating process
+  - the originating process is not a pleading
+  - striking out or amendment is sought
+entry_cues:
+  - same manner as a pleading
+  - strike nonpleading process
+  - amend nonpleading process
+governing_tests:
+  - Is the document an originating process?
+  - Is it a pleading or a nonpleading process?
+  - Is striking out or amendment sought using the manner applicable to a pleading?
+factual_forks:
+  - Rule 14.09 applies only to an originating process that is not a pleading.
+  - Both striking out and amendment use the same manner as for a pleading.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.originating-process-commencement-exceptions-and-later-facts
+  - relation: affects
+    target_kind: issue
+    target_id: issue.pleadings-and-default
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-14.09
+completeness_items:
+  - Originating-process and nonpleading scope under Rule 14.09.
+  - Both remedies and the incorporated pleading manner.
+limits:
+  - >-
+    This room does not classify a document, identify a defect, establish grounds,
+    determine procedure, assess prejudice, or decide striking or amendment.
+  - >-
+    It does not strike, amend, serve, file, replace a document, or make an order.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK126

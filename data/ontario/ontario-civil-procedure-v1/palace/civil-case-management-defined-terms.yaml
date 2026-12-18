@@ -1,0 +1,39 @@
+issue_id: issue.civil-case-management-defined-terms
+name: Civil case management defined terms
+scope: >-
+  Expanded meanings of defence, defendant, and plaintiff for Rule 77 under
+  Rule 77.03.
+aliases:
+  - Rule 77 definitions defence defendant plaintiff
+  - applicant respondent case management terms
+  - notice of appearance or response motion counts as defence
+stages:
+  - interpreting Rule 77
+postures:
+  - an application or action is considered for case management
+entry_cues:
+  - defence includes notice of intent defence appearance or responding motion
+  - defendant includes respondent
+  - plaintiff includes applicant
+governing_tests:
+  - Which Rule 77 definition applies to the document or party?
+factual_forks:
+  - The expanded meanings apply within Rule 77.
+edges:
+  - relation: affects
+    target_kind: issue
+    target_id: issue.civil-case-management-assignment-and-criteria
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-77.03
+completeness_items:
+  - All three definitions in Rule 77.03.
+limits:
+  - >-
+    This room does not determine whether a document is valid or whether a party
+    has satisfied any filing or response requirement.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK751

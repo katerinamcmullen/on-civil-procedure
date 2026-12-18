@@ -1,0 +1,1348 @@
+version: criminal-source-led-v6
+reviewed_on: 2026-09-02
+questions:
+- scenario_id: criminal-ocj-application-01
+  lane: ocj_applications
+  query_form: workflow
+  partition: development
+  question: >-
+    Defence counsel is bringing an application in an Ontario Court of Justice criminal case. How is the application commenced, what must the notice contain, when is it served and filed, and which current prescribed form is used?
+  sources:
+  - ocj_rules::rule 2.1
+  - ocj_rules::rule 3.1
+  - ocj_form::COR-OCJ-1
+- scenario_id: criminal-ocj-application-02
+  lane: ocj_applications
+  query_form: workflow
+  partition: development
+  question: >-
+    The Crown is responding to an OCJ criminal application and wants to rely on additional evidence. What must the response contain, what additional record is required, and which form starts the response?
+  sources:
+  - ocj_rules::rule 2.2
+  - ocj_filing::Respondent’s Application Record
+  - ocj_form::COR-OCJ-2
+- scenario_id: criminal-ocj-application-03
+  lane: ocj_applications
+  query_form: multi_part
+  partition: development
+  question: >-
+    An OCJ applicant will rely on an affidavit and transcript beyond the application itself. When is an application record required, what should it contain under the filing direction, and which application form remains part of the record?
+  sources:
+  - ocj_filing::Applicant’s Application Record
+  - ocj_form::COR-OCJ-1
+- scenario_id: criminal-ocj-application-04
+  lane: ocj_applications
+  query_form: multi_part
+  partition: development
+  question: >-
+    An OCJ respondent has evidence not already in the applicant's record. What do the Rules and filing direction require in the respondent's application record, and which response form is used?
+  sources:
+  - ocj_rules::rule 2.2
+  - ocj_filing::Respondent’s Application Record
+  - ocj_form::COR-OCJ-2
+- scenario_id: criminal-ocj-application-05
+  lane: ocj_applications
+  query_form: comparison
+  partition: development
+  question: >-
+    How does the OCJ distinguish when a pre-trial application, a trial application, and an application by a witness or the media should be heard?
+  sources:
+  - ocj_rules::rule 2.4
+  - ocj_rules::rule 2.5
+  - ocj_rules::rule 2.6
+- scenario_id: criminal-ocj-application-06
+  lane: ocj_applications
+  query_form: workflow
+  partition: development
+  question: >-
+    All represented parties consent to an OCJ application and ask that it be decided without a hearing. What conditions govern that route and which consent form records the request?
+  sources:
+  - ocj_rules::rule 2.7
+  - ocj_form::COR-OCJ-3
+- scenario_id: criminal-ocj-application-07
+  lane: ocj_applications
+  query_form: workflow
+  partition: development
+  question: >-
+    Counsel intends to serve and file OCJ criminal documents by email. Which service methods are permitted, when is electronic filing required, and what filing-by-email procedure must counsel follow?
+  sources:
+  - ocj_rules::rule 3.3
+  - ocj_filing::Procedure for filing by Email
+- scenario_id: criminal-ocj-application-08
+  lane: ocj_applications
+  query_form: multi_part
+  partition: development
+  question: >-
+    A lawyer wants to sign an OCJ criminal document electronically on the client's instructions. What does rule 3.4 permit, what does the court's commentary say about the signature method, and what additional standard does the filing direction set for electronic signatures?
+  sources:
+  - ocj_rules::rule 3.4
+  - ocj_commentary::Commentary on rule 3.4 (2)
+  - ocj_filing::Electronic Signatures
+
+- scenario_id: criminal-appearance-01
+  lane: appearance_and_filing
+  query_form: comparison
+  partition: development
+  question: >-
+    For an OCJ bail matter, how do the presumptive appearances differ between a first appearance after arrest and a later contested or consent bail hearing, including how a proposed surety may attend?
+  sources:
+  - ocj_appearance::(a) First Appearances (following arrest)
+  - ocj_appearance::(b) Bail Hearings (other than at first appearance)
+- scenario_id: criminal-appearance-02
+  lane: appearance_and_filing
+  query_form: multi_part
+  partition: development
+  question: >-
+    An accused has an ordinary criminal case-management appearance. What events count as case management, how may an accused in or out of custody attend, and where is the connection information obtained?
+  sources:
+  - ocj_case_management::1. Virtual and In-Person Criminal Case Management Court Appearances
+  - ocj_case_management::2. Virtual Appearances Using Zoom
+  - ocj_case_management::3. Connection and Scheduling Information
+- scenario_id: criminal-appearance-03
+  lane: appearance_and_filing
+  query_form: comparison
+  partition: development
+  question: >-
+    Defence counsel is preparing for an OCJ judicial pre-trial and a later trial. What is the presumptive mode for each, and when is a written application needed to change the trial or preliminary-inquiry mode?
+  sources:
+  - ocj_appearance::(3) Judicial pre-trials
+  - ocj_appearance::(5) Trials and Preliminary Inquiries
+- scenario_id: criminal-appearance-04
+  lane: appearance_and_filing
+  query_form: workflow
+  partition: development
+  question: >-
+    The parties consent to an OCJ guilty plea by video. What is the normal mode, what must an applicant address to obtain a virtual plea, and which published application form is available?
+  sources:
+  - ocj_appearance::(4) Guilty Pleas
+  - ops_form::Virtual Plea Application (On Consent) Form — English
+- scenario_id: criminal-appearance-05
+  lane: appearance_and_filing
+  query_form: multi_part
+  partition: development
+  question: >-
+    Counsel asks to attend by video while the accused will be in the courtroom. What consultation problem and advance arrangements does the OCJ appearance direction identify, and what general operational requirements govern a fair virtual appearance?
+  sources:
+  - ocj_appearance::(1) Counsel Mode of Appearance when Accused is Appearing in Person
+  - ocj_appearance::(3) Operational Requirements to Ensure a Fair and Efficient Proceeding
+- scenario_id: criminal-appearance-06
+  lane: appearance_and_filing
+  query_form: workflow
+  partition: development
+  question: >-
+    A participant is joining an OCJ criminal hearing remotely. What conduct rules govern the setting, recording and confidentiality, what should the participant do if disconnected, and how are documents shown to the court?
+  sources:
+  - ocj_remote::Overview — part 1
+  - ocj_remote::Overview — part 2
+  - ocj_remote::Overview — part 3
+- scenario_id: criminal-appearance-07
+  lane: appearance_and_filing
+  query_form: workflow
+  partition: development
+  question: >-
+    An in-custody accused wants counsel to adjourn a case-management appearance without the accused attending. What proceedings are eligible, what does the waiver accomplish, how is it submitted, and which English form is used?
+  sources:
+  - ocj_waiver::Application and Interpretation
+  - ocj_waiver::Waiver by Accused Person
+  - ocj_waiver::Completion and Submission of the Form
+  - ops_form::Waiver and Request for Adjournment/Remand in Accused Person's Absence — English
+- scenario_id: criminal-appearance-08
+  lane: appearance_and_filing
+  query_form: multi_part
+  partition: development
+  question: >-
+    An out-of-custody accused has retained counsel before the first OCJ case-management appearance. When does the province-wide 12-week adjournment apply, how is the return date selected, and how are exceptional circumstances handled?
+  sources:
+  - ocj_twelve_week::Application
+  - ocj_twelve_week::12-week adjournment
+  - ocj_twelve_week::Exceptional circumstances
+
+- scenario_id: criminal-bail-01
+  lane: bail_and_release
+  query_form: workflow
+  partition: development
+  question: >-
+    Counsel is preparing a contested OCJ bail hearing. What focused record is expected, which general-format standards must a bail brief follow as closely as possible, and what positions must be stated at the start of the hearing?
+  sources:
+  - ocj_bail::2.1
+  - ocj_bail::2.2
+  - ocj_bail::3.1
+  - ocj_filing::Other types of documents
+  - ocj_filing::General format
+- scenario_id: criminal-bail-02
+  lane: bail_and_release
+  query_form: workflow
+  partition: development
+  question: >-
+    The Crown consents to an OCJ release. What must the parties discuss and provide before the hearing, and which current proposed-release document can structure the agreed terms?
+  sources:
+  - ocj_bail::2.5
+  - ocj_bail::2.6
+  - ops_form::Proposed Consent Release — English
+- scenario_id: criminal-bail-03
+  lane: bail_and_release
+  query_form: multi_part
+  partition: development
+  question: >-
+    A proposed OCJ bail hearing has several features that may make it complex. How is a complex matter identified, what scheduling response may follow, and which request form is available?
+  sources:
+  - ocj_bail::6.1
+  - ocj_bail::6.2
+  - ops_form::Request for Special Bail Hearing Form — English
+- scenario_id: criminal-bail-04
+  lane: bail_and_release
+  query_form: workflow
+  partition: development
+  question: >-
+    Defence proposes a surety and wants to avoid unnecessary viva voce evidence. What does the bail direction say about when a surety is warranted, how does the expanded declaration protocol work, and which English declaration is used?
+  sources:
+  - ocj_bail::4.1
+  - ocj_bail::4.5
+  - ocj_surety::3. Process
+  - ops_form::Expanded Surety Declaration Form — English
+- scenario_id: criminal-bail-05
+  lane: bail_and_release
+  query_form: workflow
+  partition: development
+  question: >-
+    The accused, Crown and surety agree to change an OCJ judicial release order. What consent-variation procedure applies and which English application records the proposed change?
+  sources:
+  - ocj_variation::A. Consent Variations of Judicial Release (Bail) Orders
+  - ops_form::Application for Consent Variation of Bail Form — English
+- scenario_id: criminal-bail-06
+  lane: bail_and_release
+  query_form: comparison
+  partition: development
+  question: >-
+    How does the OCJ consent process for varying a police undertaking differ from varying a judicial release order, and which separate English application forms are used?
+  sources:
+  - ocj_variation::A. Consent Variations of Judicial Release (Bail) Orders
+  - ocj_variation::B. Consent Variations of Police Undertakings
+  - ops_form::Application for Consent Variation of Bail Form — English
+  - ops_form::Application for Consent Variation of Police Undertaking Form — English
+- scenario_id: criminal-bail-07
+  lane: bail_and_release
+  query_form: workflow
+  partition: development
+  question: >-
+    An accused is bringing a contested bail review in the Superior Court. How is the application commenced, what supporting materials are required, and which notice and release-condition forms are available?
+  sources:
+  - scj_rules::rule 20.02
+  - scj_rules::rule 20.05
+  - scj_form::1
+  - scj_form::10A
+- scenario_id: criminal-bail-08
+  lane: bail_and_release
+  query_form: workflow
+  partition: development
+  question: >-
+    The parties consent to vary an eligible initial release order in the Superior Court. What does rule 20.07 govern, what does the provincial criminal practice direction add, and which consent-variation form is used?
+  sources:
+  - scj_rules::rule 20.07
+  - 'scj_pd::Part V: Bail Variations pursuant to s. 519.1 of the Code'
+  - scj_form::10B
+
+- scenario_id: criminal-pretrial-01
+  lane: case_management_and_pretrials
+  query_form: workflow
+  partition: development
+  question: >-
+    Counsel are preparing for an OCJ judicial pre-trial. What preparation and settlement discussions does rule 4.2 contemplate, what authority must participants have, and what minimum Crown materials and other useful records should be filed beforehand under the court's best-practices guidance?
+  sources:
+  - ocj_rules::rule 4.2
+  - ocj_jpt::6. Materials required for a judicial pre-trial
+- scenario_id: criminal-pretrial-02
+  lane: case_management_and_pretrials
+  query_form: multi_part
+  partition: development
+  question: >-
+    Should an OCJ matter receive a judicial pre-trial, and who should attend? Identify the court's criteria, its scheduling expectations, and the limits on attendance.
+  sources:
+  - ocj_jpt::3. Criteria for judicial pre-trials
+  - ocj_jpt::4. Scheduling judicial pre-trials
+  - ocj_jpt::5. Who should attend judicial pre-trials
+- scenario_id: criminal-pretrial-03
+  lane: case_management_and_pretrials
+  query_form: workflow
+  partition: development
+  question: >-
+    Counsel have completed the OCJ judicial pre-trial and must obtain trial dates. How is the scheduling form submitted, what happens at the trial-scheduling conference, and when is the date formally set?
+  sources:
+  - ocj_scheduling::a. Completion and submission of the online form
+  - ocj_scheduling::b. Trial scheduling conferences
+  - ocj_scheduling::2) Setting Trial Dates and Preliminary Inquiry Dates at the Next Court Appearance
+  - ops_form::Trial/Preliminary Inquiry Scheduling Form — English
+- scenario_id: criminal-pretrial-04
+  lane: case_management_and_pretrials
+  query_form: workflow
+  partition: development
+  question: >-
+    An accused has not yet elected a mode of trial when dates are being arranged in the OCJ. What written-election route does the scheduling direction describe, and which combined English/French notice form is available?
+  sources:
+  - ocj_scheduling::c. Election re Mode of Trial
+  - ops_form::Notice of Election Form — English and French
+- scenario_id: criminal-pretrial-05
+  lane: case_management_and_pretrials
+  query_form: multi_part
+  partition: development
+  question: >-
+    An older OCJ case may be moved into a judge-led intensive case-management court. What threshold governs referral and how may the accused and counsel appear once the matter is there?
+  sources:
+  - ocj_intensive::Threshold / Scope of Cases for the JICMC
+  - ocj_intensive::Appearances in the JICMC
+- scenario_id: criminal-pretrial-06
+  lane: case_management_and_pretrials
+  query_form: workflow
+  partition: development
+  question: >-
+    An indictment has been filed in the Superior Court. When must the pre-trial conference occur, what joint report must Crown and defence complete, and which current province-wide form is used?
+  sources:
+  - scj_rules::rule 28.03
+  - scj_rules::rule 28.04
+  - scj_jpt_form::17 & 18A1
+- scenario_id: criminal-pretrial-07
+  lane: case_management_and_pretrials
+  query_form: multi_part
+  partition: development
+  question: >-
+    What is the presumptive mode and confidentiality of an SCJ criminal pre-trial, who must attend ready to make commitments, and what does the provincial direction say about filing the joint form?
+  sources:
+  - scj_rules::rule 28.05
+  - scj_pd::A. Pre-trial Conference Form Jointly Filed & Uploaded Form
+- scenario_id: criminal-pretrial-08
+  lane: case_management_and_pretrials
+  query_form: workflow
+  partition: development
+  question: >-
+    Counsel has been retained after committal for trial in the Superior Court. What does rule 4.11 require, how do limited-scope designations work under the provincial direction, and which form records the designation?
+  sources:
+  - scj_rules::rule 4.11
+  - scj_pd::B. Limited Scope Designations
+  - scj_form::18
+
+- scenario_id: criminal-scj-application-01
+  lane: scj_applications
+  query_form: workflow
+  partition: development
+  question: >-
+    Counsel is commencing an ordinary criminal application in the Superior Court. What proceedings use the general application procedure, what must Form 1 state, who must be served, and what belongs in the applicant's application record?
+  sources:
+  - scj_rules::rule 6.01
+  - scj_rules::rule 6.03
+  - scj_rules::rule 6.04
+  - scj_rules::rule 6.05
+  - scj_form::1
+- scenario_id: criminal-scj-application-02
+  lane: scj_applications
+  query_form: workflow
+  partition: development
+  question: >-
+    An SCJ criminal application has been served on counsel by email. What does the rule for serving counsel require, how may service be proved, and which affidavit form is used?
+  sources:
+  - scj_rules::rule 5.02
+  - scj_rules::rule 5.05
+  - scj_rules::rule 5.08
+  - scj_form::7
+- scenario_id: criminal-scj-application-03
+  lane: scj_applications
+  query_form: workflow
+  partition: development
+  question: >-
+    An accused seeks a Charter remedy and challenges the constitutional validity of legislation in an SCJ prosecution. What must the notice identify, when and on whom is it served, and which notice-of-constitutional-question form is used?
+  sources:
+  - scj_rules::rule 27.03
+  - scj_rules::rule 27.04
+  - scj_form::5
+- scenario_id: criminal-scj-application-04
+  lane: scj_applications
+  query_form: workflow
+  partition: development
+  question: >-
+    A party seeks release of an exhibit for scientific testing before an SCJ trial. What application materials are required, when can consent avoid attendance, and which prescribed order form releases the exhibit?
+  sources:
+  - scj_rules::rule 21.04
+  - scj_rules::rule 21.05
+  - scj_rules::rule 21.06
+  - scj_form::11
+- scenario_id: criminal-scj-application-05
+  lane: scj_applications
+  query_form: workflow
+  partition: development
+  question: >-
+    An accused seeks to change the venue of an SCJ trial. Where is the application made, what evidence must accompany it, and who selects the new place if the application succeeds?
+  sources:
+  - scj_rules::rule 22.02
+  - scj_rules::rule 22.04
+  - scj_rules::rule 22.06
+- scenario_id: criminal-scj-application-06
+  lane: scj_applications
+  query_form: comparison
+  partition: development
+  question: >-
+    Counsel needs a prisoner brought to an SCJ court proceeding and, alternatively, transferred to a peace officer's custody for another purpose. Under rule 23, who may apply, where and when is each route brought, what materials are required, and which separate order forms govern the two routes?
+  sources:
+  - scj_rules::rule 23.01
+  - scj_rules::rule 23.02
+  - scj_rules::rule 23.04
+  - scj_form::12
+  - scj_form::13
+- scenario_id: criminal-scj-application-07
+  lane: scj_applications
+  query_form: workflow
+  partition: development
+  question: >-
+    A material witness cannot attend the SCJ trial and counsel seeks a commission to take the evidence. What supporting material and order terms are required, and which commission and letter-of-request forms are available?
+  sources:
+  - scj_rules::rule 24.05
+  - scj_rules::rule 24.07
+  - scj_form::14
+  - scj_form::15
+- scenario_id: criminal-scj-application-08
+  lane: scj_applications
+  query_form: comparison
+  partition: development
+  question: >-
+    One party seeks to admit presumptively inadmissible evidence and the other seeks to exclude evidence that is presumptively admissible. How do the SCJ notice and timing rules differ, and which general application form is used for both?
+  sources:
+  - scj_rules::rule 30.02
+  - scj_rules::rule 30.03
+  - scj_rules::rule 31.02
+  - scj_rules::rule 31.03
+  - scj_form::1
+
+- scenario_id: criminal-trial-01
+  lane: trial_scheduling
+  query_form: workflow
+  partition: development
+  question: >-
+    After an SCJ trial date is fixed, a party seeks an adjournment before trial. When must the application be served and filed, what must the affidavit address, and is an application record or factum ordinarily required?
+  sources:
+  - scj_rules::rule 26.03
+  - scj_rules::rule 26.04
+- scenario_id: criminal-trial-02
+  lane: trial_scheduling
+  query_form: workflow
+  partition: development
+  question: >-
+    Defence counsel seeks removal from the record before an SCJ trial. When should the application be brought, what service and filing deadlines apply, and what must counsel's supporting affidavit address without disclosing privileged communications?
+  sources:
+  - scj_rules::rule 25.02
+  - scj_rules::rule 25.03
+  - scj_rules::rule 25.04
+- scenario_id: criminal-trial-03
+  lane: trial_scheduling
+  query_form: multi_part
+  partition: development
+  question: >-
+    An SCJ pre-trial application requires an application record, authorities and factums. What records are required from applicant and respondent, when are authorities due, and what timing and content rules govern the factums?
+  sources:
+  - scj_rules::rule 6.05
+  - scj_rules::rule 32.01
+  - scj_rules::rule 33.01
+- scenario_id: criminal-trial-04
+  lane: trial_scheduling
+  query_form: multi_part
+  partition: development
+  question: >-
+    A late SCJ pre-trial application may be manifestly frivolous, and counsel expects lengthy oral submissions. What preliminary merits assessment may the presiding judge make before dismissing it without further hearing or inquiry, what factors govern leave despite non-compliance, and who may limit argument or require written submissions?
+  sources:
+  - scj_rules::rule 34.02
+  - scj_rules::rule 34.03
+  - scj_rules::rule 34.04
+  - scj_rules::rule 34.05
+- scenario_id: criminal-trial-05
+  lane: trial_scheduling
+  query_form: comparison
+  partition: development
+  question: >-
+    Before committal in the OCJ, when may a section 536.4 preliminary-inquiry hearing be directed and when may a witness's evidence instead be taken through a discovery process?
+  sources:
+  - ocj_rules::rule 4.3
+  - ocj_rules::rule 4.4
+- scenario_id: criminal-trial-06
+  lane: trial_scheduling
+  query_form: multi_part
+  partition: development
+  question: >-
+    For a new out-of-custody adult OCJ case, what trial-date target applies, by when should the matter be ready to resolve or schedule, and how many case-management appearances are ordinarily permitted?
+  sources:
+  - ocj_jordan::Part I – Cases entering the system on or after November 1, 2023 — Jordan -compliant trial dates
+  - ocj_jordan::Part I – Cases entering the system on or after November 1, 2023 — Setting trial dates within six months of the Information sworn date
+  - ocj_jordan::PART III – Number of appearances scheduled in case management court — No more than 3 appearances in case management court
+- scenario_id: criminal-trial-07
+  lane: trial_scheduling
+  query_form: comparison
+  partition: development
+  question: >-
+    Counsel is preparing a section 11(b) delay application. What province-wide OCJ direction governs oral argument, and what do the SCJ direction's timing, supporting-material and transcript requirements add?
+  sources:
+  - ocj_11b::Overview
+  - 'scj_pd::Part VI: Applications under s. 11(b) of the Canadian Charter of Rights and Freedoms — B. Timing for service & filing of s.11(b) application'
+  - 'scj_pd::Part VI: Applications under s. 11(b) of the Canadian Charter of Rights and Freedoms — C. Supporting Materials Required in s. 11(b) Applications Factums'
+  - 'scj_pd::Part VI: Applications under s. 11(b) of the Canadian Charter of Rights and Freedoms — D. Transcripts required'
+- scenario_id: criminal-trial-08
+  lane: trial_scheduling
+  query_form: comparison
+  partition: development
+  question: >-
+    An SCJ trial-readiness review is approaching. Under the trial-readiness rule, which report is used where a readiness court is held, which report is used where it is not, and what does the Central South direction require for trial-readiness forms?
+  sources:
+  - scj_rules::rule 28.04
+  - scj_form::18C.1
+  - scj_form::18C.2
+  - scj_central_south::I. Trial Readiness Forms
+
+- scenario_id: criminal-summary-appeal-01
+  lane: summary_conviction_appeals
+  query_form: workflow
+  partition: development
+  question: >-
+    An accused is starting a summary-conviction appeal in the Superior Court. What commencement and filing requirements apply to the notice of appeal, and which prescribed appeal form is used?
+  sources:
+  - scj_rules::rule 40.04
+  - scj_form::2
+- scenario_id: criminal-summary-appeal-02
+  lane: summary_conviction_appeals
+  query_form: workflow
+  partition: development
+  question: >-
+    The SCJ summary-conviction appeal requires transcripts. What must the appellant order and file, what duties follow for the transcriptionist, and which evidence and completion certificates are used?
+  sources:
+  - scj_rules::rule 40.08
+  - scj_form::2C
+  - scj_form::2D
+- scenario_id: criminal-summary-appeal-03
+  lane: summary_conviction_appeals
+  query_form: multi_part
+  partition: development
+  question: >-
+    What must an appellant and respondent include in their SCJ summary-conviction appeal books, and how do the rules address an agreed statement of facts and material omitted by the appellant?
+  sources:
+  - scj_rules::rule 40.08
+  - scj_rules::rule 40.10
+- scenario_id: criminal-summary-appeal-04
+  lane: summary_conviction_appeals
+  query_form: workflow
+  partition: development
+  question: >-
+    The accused appeals sentence only to the Superior Court. What factum requirements and filing sequence apply, which sentence-appeal factum form is prescribed, and when are authorities filed?
+  sources:
+  - scj_rules::rule 40.11
+  - scj_rules::rule 40.12
+  - scj_rules::rule 40.13
+  - scj_form::19
+- scenario_id: criminal-summary-appeal-05
+  lane: summary_conviction_appeals
+  query_form: multi_part
+  partition: development
+  question: >-
+    When is an SCJ summary-conviction appeal perfected, what must the appellant do after perfection, and what supervision or dismissal process may follow non-compliance?
+  sources:
+  - scj_rules::rule 40.14
+  - scj_rules::rule 40.15
+- scenario_id: criminal-summary-appeal-06
+  lane: summary_conviction_appeals
+  query_form: workflow
+  partition: development
+  question: >-
+    The appellant wants the SCJ summary-conviction appeal decided in writing. What notice is required, how does the written process operate, and which notice-of-intention form is used?
+  sources:
+  - scj_rules::rule 40.17
+  - scj_form::2B
+- scenario_id: criminal-summary-appeal-07
+  lane: summary_conviction_appeals
+  query_form: workflow
+  partition: development
+  question: >-
+    An appellant wishes to abandon all or part of an SCJ summary-conviction appeal. What service and filing steps apply, and which notice of abandonment is used?
+  sources:
+  - scj_rules::rule 40.19
+  - scj_form::9
+- scenario_id: criminal-summary-appeal-08
+  lane: summary_conviction_appeals
+  query_form: workflow
+  partition: development
+  question: >-
+    A defendant seeks release from custody while an SCJ summary-conviction appeal is pending. What materials and service timing govern the application, and which release-order and conditions forms may be used?
+  sources:
+  - scj_rules::rule 42.03
+  - scj_rules::rule 42.04
+  - scj_rules::rule 42.05
+  - scj_form::10
+  - scj_form::10A
+
+- scenario_id: criminal-coa-start-01
+  lane: coa_commencement
+  query_form: workflow
+  partition: development
+  question: >-
+    Counsel missed the ordinary deadline to start a criminal appeal in the Court of Appeal. What does rule 8 say about commencement time, how is an extension sought under rule 9, and what does the criminal practice direction add?
+  sources:
+  - coa_rules::rule 8
+  - coa_rules::rule 9
+  - coa_pd::5.1 Extensions of Time
+- scenario_id: criminal-coa-start-02
+  lane: coa_commencement
+  query_form: comparison
+  partition: development
+  question: >-
+    A party objects to the proposed manner of hearing in a Court of Appeal criminal matter. What procedure and form does rule 10 provide, and why does the current general practice direction displace rule 10 unless otherwise ordered?
+  sources:
+  - coa_rules::rule 10
+  - coa_form::6
+  - coa_general::2
+  - coa_general::80
+- scenario_id: criminal-coa-start-03
+  lane: coa_commencement
+  query_form: workflow
+  partition: development
+  question: >-
+    A criminal appeal record contains in-camera material and is subject to a publication ban. What certificate must each party file and which prescribed form records the restrictions?
+  sources:
+  - coa_rules::rule 11
+  - coa_form::7
+- scenario_id: criminal-coa-start-04
+  lane: coa_commencement
+  query_form: workflow
+  partition: development
+  question: >-
+    After a criminal notice of appeal is filed, what requisition process obtains lower-court material for the Court of Appeal and which form is used?
+  sources:
+  - coa_rules::rule 12
+  - coa_form::8
+- scenario_id: criminal-coa-start-05
+  lane: coa_commencement
+  query_form: workflow
+  partition: development
+  question: >-
+    Counsel is appointed or replaced in a Court of Appeal criminal matter. What obligations govern becoming or ceasing to be lawyer of record, and which notice-of-change form records representation and contact information?
+  sources:
+  - coa_rules::rule 14
+  - coa_form::9
+- scenario_id: criminal-coa-start-06
+  lane: coa_commencement
+  query_form: workflow
+  partition: development
+  question: >-
+    A party needs a single judge to decide a motion in a criminal appeal. What must the notice and motion record contain, which motion form is used, and what current filing route applies?
+  sources:
+  - coa_rules::rule 21
+  - coa_form::11
+  - coa_general::56
+- scenario_id: criminal-coa-start-07
+  lane: coa_commencement
+  query_form: workflow
+  partition: development
+  question: >-
+    A represented convicted person is starting a solicitor appeal in the Court of Appeal. What must the notice include and how is it served and filed, which form is prescribed, and what title-of-proceeding guidance applies?
+  sources:
+  - coa_rules::rule 34
+  - coa_form::12
+  - coa_pd::5.2 Title of Proceeding
+- scenario_id: criminal-coa-start-08
+  lane: coa_commencement
+  query_form: workflow
+  partition: development
+  question: >-
+    Before filing the appellant's factum, counsel wants to amend the grounds and relief in a Court of Appeal criminal notice. When may a supplementary notice be used and which form records it?
+  sources:
+  - coa_rules::rule 35
+  - coa_form::13
+
+- scenario_id: criminal-coa-perfect-01
+  lane: coa_perfection
+  query_form: workflow
+  partition: development
+  question: >-
+    Counsel is ordering the transcript for a Court of Appeal criminal matter. What must the appellant deliver to the transcriptionist, what completion duties follow, and which transcript-order and completion forms are used?
+  sources:
+  - coa_rules::rule 36
+  - coa_rules::rule 37
+  - coa_form::14
+  - coa_form::16a
+  - coa_form::16b
+- scenario_id: criminal-coa-perfect-02
+  lane: coa_perfection
+  query_form: multi_part
+  partition: development
+  question: >-
+    The appellant is assembling a criminal appeal book. What contents does rule 39 require, what does its required certificate of completeness itself confirm, and under the lower-court-records direction must originals or copies be sent and how should exhibit requests be narrowed?
+  sources:
+  - coa_rules::rule 39
+  - coa_form::17
+  - coa_lower_records::III. COPIES OF COURT DOCUMENTS AND EXHIBITS TO BE SENT TO THE COURT OF APPEAL
+  - coa_lower_records::IV. PARTIES ENCOURAGED TO NARROW EXHIBIT REQUESTS WHERE POSSIBLE
+- scenario_id: criminal-coa-perfect-03
+  lane: coa_perfection
+  query_form: multi_part
+  partition: development
+  question: >-
+    What title, structure and filing rules govern a factum in a Court of Appeal criminal matter, and what do the criminal and general practice directions add for factums delivered electronically?
+  sources:
+  - coa_rules::rule 40
+  - coa_pd::8.3 Factums
+  - coa_general::II. Service and Filing of Documents — B. Requirements for Electronic Materials — (d) Factums
+- scenario_id: criminal-coa-perfect-04
+  lane: coa_perfection
+  query_form: workflow
+  partition: development
+  question: >-
+    A represented appellant challenges sentence only in the Court of Appeal. What special factum rule applies and which sentence-appeal factum form is prescribed?
+  sources:
+  - coa_rules::rule 41
+  - coa_form::18
+- scenario_id: criminal-coa-perfect-05
+  lane: coa_perfection
+  query_form: multi_part
+  partition: development
+  question: >-
+    When must authorities be filed in a Court of Appeal criminal matter, what content and hyperlink practices apply, and how do the two current practice directions address electronic books of authorities?
+  sources:
+  - coa_rules::rule 42
+  - coa_pd::8.4 Books of Authorities
+  - coa_general::II. Service and Filing of Documents — B. Requirements for Electronic Materials — (e) Books of Authorities
+- scenario_id: criminal-coa-perfect-06
+  lane: coa_perfection
+  query_form: workflow
+  partition: development
+  question: >-
+    A criminal appeal has a transcript over 1,000 pages. When is a compendium mandatory, what must it contain, and what electronic-format rule applies to an oral-hearing compendium?
+  sources:
+  - coa_rules::rule 43
+  - coa_general::II. Service and Filing of Documents — B. Requirements for Electronic Materials — (g) Oral Hearing Compendiums
+- scenario_id: criminal-coa-perfect-07
+  lane: coa_perfection
+  query_form: workflow
+  partition: development
+  question: >-
+    What materials must be filed to perfect a solicitor criminal appeal in the Court of Appeal, which certificate records perfection, and what transcript-content guidance must counsel account for?
+  sources:
+  - coa_rules::rule 38
+  - coa_rules::rule 44
+  - coa_form::19
+- scenario_id: criminal-coa-perfect-08
+  lane: coa_perfection
+  query_form: multi_part
+  partition: development
+  question: >-
+    An appellant has not perfected the criminal appeal on time. What powers may the Registrar or court exercise under rule 45, and how does the criminal practice direction describe status court and purge court?
+  sources:
+  - coa_rules::rule 45
+  - coa_pd::8.6 Status Court and Purge Court
+
+- scenario_id: criminal-coa-special-01
+  lane: coa_special_proceedings
+  query_form: workflow
+  partition: development
+  question: >-
+    An appellant seeks release from custody pending a Court of Appeal criminal appeal. What application record does rule 22 require, what material must be filed under the general direction, and what draft-order and finalization steps apply?
+  sources:
+  - coa_rules::rule 22
+  - coa_general::V. Bail Matters in the Court of Appeal — A. Filing Materials for Bail Matters
+  - coa_general::V. Bail Matters in the Court of Appeal — C. Draft Orders Required
+  - coa_general::V. Bail Matters in the Court of Appeal — D. Process for Finalizing Release Order
+- scenario_id: criminal-coa-special-02
+  lane: coa_special_proceedings
+  query_form: workflow
+  partition: development
+  question: >-
+    A party asks the Chief Justice for a direction to review a judicial-interim-release decision under section 680. What two-stage commencement process applies under rule 23 and the current general practice direction?
+  sources:
+  - coa_rules::rule 23
+  - coa_general::139
+  - coa_general::140
+  - coa_general::141
+- scenario_id: criminal-coa-special-03
+  lane: coa_special_proceedings
+  query_form: multi_part
+  partition: development
+  question: >-
+    An appellant proposes fresh evidence. When and how is the motion heard, why is an appeal-management judge assigned, and what does the criminal practice direction require for appeal management?
+  sources:
+  - coa_rules::rule 27
+  - coa_pd::7. APPEAL MANAGEMENT
+- scenario_id: criminal-coa-special-04
+  lane: coa_special_proceedings
+  query_form: workflow
+  partition: development
+  question: >-
+    A criminal appellant alleges ineffective assistance of trial counsel. What notice, response and privilege-management steps does the Court of Appeal practice direction require, and which appeal-management form is used?
+  sources:
+  - coa_pd::15. ALLEGATIONS OF INEFFECTIVE ASSISTANCE OF COUNSEL — part 1
+  - coa_pd::15. ALLEGATIONS OF INEFFECTIVE ASSISTANCE OF COUNSEL — part 2
+  - coa_practice_form::Schedule A
+- scenario_id: criminal-coa-special-05
+  lane: coa_special_proceedings
+  query_form: comparison
+  partition: development
+  question: >-
+    A non-party seeks to participate in a criminal appeal, while the court is separately considering appointing a friend of the court. Who decides each request and what materials and service rules apply?
+  sources:
+  - coa_rules::rule 30
+  - coa_rules::rule 31
+- scenario_id: criminal-coa-special-06
+  lane: coa_special_proceedings
+  query_form: workflow
+  partition: development
+  question: >-
+    An inmate is starting a late criminal appeal without counsel. Which notice and addendum are used, what information does the inmate notice itself require to start the appeal, and where must the reasons for an extension of time appear?
+  sources:
+  - coa_rules::rule 53
+  - coa_rules::rule 55
+  - coa_form::20
+  - coa_practice_form::Inmate appeal addendum
+- scenario_id: criminal-coa-special-07
+  lane: coa_special_proceedings
+  query_form: multi_part
+  partition: development
+  question: >-
+    In an inmate appeal, who prepares the appeal book, how may the appellant elect a written appeal, and when may the proceeding be converted between inmate and in-person tracks?
+  sources:
+  - coa_rules::rule 58
+  - coa_rules::rule 61
+  - coa_rules::rule 62
+- scenario_id: criminal-coa-special-08
+  lane: coa_special_proceedings
+  query_form: workflow
+  partition: development
+  question: >-
+    A person appeals an order made under Part XX.1 of the Criminal Code. Why is the appeal expedited, which notice starts it, when can it be listed without a certificate of perfection, and which prescribed form is used?
+  sources:
+  - coa_rules::rule 65
+  - coa_rules::rule 66
+  - coa_rules::rule 70
+  - coa_form::21
+
+- scenario_id: criminal-access-01
+  lane: court_access_and_technology
+  query_form: multi_part
+  partition: development
+  question: >-
+    A lawyer wants to make an audio recording of an OCJ hearing solely for note-taking while a member of the public wants to record it too. Who may record, what notice or permission is required, and how does the public obtain access to the proceeding?
+  sources:
+  - ocj_devices::Access to Court Proceedings
+  - ocj_devices::Protocol Regarding the Use of Electronic Communication Devices in Court Proceedings
+- scenario_id: criminal-access-02
+  lane: court_access_and_technology
+  query_form: comparison
+  partition: development
+  question: >-
+    A journalist wants to observe an OCJ proceeding and later obtain the official court recording. How do the media-access route and the designated-media recording route differ?
+  sources:
+  - ocj_media::Media access to in-person, video or teleconference court proceedings
+  - ocj_media_recordings::Joint Courts’ list of designated media for access to digital court recordings
+- scenario_id: criminal-access-03
+  lane: court_access_and_technology
+  query_form: workflow
+  partition: development
+  question: >-
+    Counsel seeks a copy of an OCJ digital audio recording. Who may obtain one with or without a court order, what proceedings are restricted, what publication-ban duties remain, and which counsel undertaking form is available?
+  sources:
+  - ocj_recordings::2. Access to Digital Audio Recordings
+  - ocj_recordings::3. Restrictions on Access to Digital Audio Recordings
+  - ocj_recordings::4. Publication Bans and Other Restrictions
+  - 'ops_form::Undertaking of Counsel/Licensed Paralegal of Record to the Court for Access to Digital Court Recordings/Request Form: — English'
+- scenario_id: criminal-access-04
+  lane: court_access_and_technology
+  query_form: comparison
+  partition: development
+  question: >-
+    During an SCJ criminal proceeding, what electronic-device uses are prohibited for public observers and what limited uses or audio note-taking may be permitted for counsel or other authorized persons?
+  sources:
+  - scj_devices::Prohibited Use of Electronic Devices
+  - scj_devices::Permitted Use of Electronic Devices in the Courtroom
+- scenario_id: criminal-access-05
+  lane: court_access_and_technology
+  query_form: comparison
+  partition: development
+  question: >-
+    A party needs an SCJ transcript and is also considering asking for the digital recording. How do the ordering routes, access restrictions and designated-media rules differ?
+  sources:
+  - scj_recordings::Access To Court Transcripts
+  - scj_recordings::Access to Digital Court Recordings — part 1
+  - scj_recordings::Access to Digital Court Recordings — part 2
+  - scj_recordings::Access to Digital Court Recordings — part 3
+- scenario_id: criminal-access-06
+  lane: court_access_and_technology
+  query_form: comparison
+  partition: development
+  question: >-
+    A member of the public seeks material from a private-prosecution pre-enquête. When does a criminal file generally become public, and how does access differ depending on whether process was issued?
+  sources:
+  - criminal_files::2.1 General principle of public accessibility
+  - criminal_files::2.2 Criminal court files and documents with restricted access — 2.2.2 Pre- Enquête documents and recordings — If process is issued
+  - criminal_files::2.2 Criminal court files and documents with restricted access — 2.2.2 Pre- Enquête documents and recordings — If process is not issued
+- scenario_id: criminal-access-07
+  lane: court_access_and_technology
+  query_form: multi_part
+  partition: development
+  question: >-
+    A third party wants a sealed search warrant, material covered by a criminal publication ban, and an exhibit that may already have been returned. What access restrictions apply, how can the exhibit list help, and what fees may be charged?
+  sources:
+  - criminal_files::2.2 Criminal court files and documents with restricted access — 2.2.4 Search warrants ( s. 487 of the Criminal Code ) — Sealed warrants
+  - criminal_files::2.2 Criminal court files and documents with restricted access — 2.2.7 Court files and documents under Criminal Code publication bans
+  - criminal_exhibits::Returned Exhibits
+  - criminal_exhibits::Exhibit Lists
+  - criminal_access_fees::7.1.1 Ontario Court of Justice and Superior Court of Justice
+- scenario_id: criminal-access-08
+  lane: court_access_and_technology
+  query_form: multi_part
+  partition: development
+  question: >-
+    A person wants to observe a remote Court of Appeal criminal hearing. How is public access obtained, what warning must parties give when sharing access, what recording prohibition applies, and what responsibility does anyone transmitting information about the hearing have under the criminal appeal direction?
+  sources:
+  - coa_general::123
+  - coa_general::124
+  - coa_pd::11.3 Use of Electronic Communication Devices in the Courtroom
+
+- scenario_id: criminal-public-local-01
+  lane: public_and_local_workflows
+  query_form: workflow
+  partition: development
+  question: >-
+    A person wants to initiate a private prosecution in the OCJ. What remote or in-person application route is available, what happens if the material does not support receiving an Information, and which English application form is used?
+  sources:
+  - ocj_private::Guide for Applying for a Private Prosecution — English — Overview
+  - ocj_private::What Happens After I Meet with the Justice of the Peace?
+  - ops_form::Private Prosecution Application Form — English
+- scenario_id: criminal-public-local-02
+  lane: public_and_local_workflows
+  query_form: workflow
+  partition: development
+  question: >-
+    A person fears harm and wants an OCJ peace bond. What types of peace bond does the guide distinguish, what information and first steps are required, and which English application form is available?
+  sources:
+  - ocj_peace_bond::What type of Peace Bond?
+  - ocj_peace_bond::What is the First Step in Applying for a Peace Bond?
+  - ocj_peace_bond::What Do I Write in the Application and Tell the Justice of the Peace?
+  - ops_form::Peace Bond Application Form — English
+- scenario_id: criminal-public-local-03
+  lane: public_and_local_workflows
+  query_form: workflow
+  partition: development
+  question: >-
+    At a participating OCJ location, an in-custody accused wants to waive the next bail-court appearance and later bring the matter forward by email. What is the scope of the protocol, how is appearance waived, and what must the bring-forward email do?
+  sources:
+  - ocj_bail_waiver::Application and Interpretation
+  - ocj_bail_waiver::Waiver of Appearance
+  - ocj_bail_waiver::Bringing Forward a Bail Appearance by Email
+- scenario_id: criminal-public-local-04
+  lane: public_and_local_workflows
+  query_form: comparison
+  partition: development
+  question: >-
+    Counsel proposes a written consent release under the OCJ pilot. What province-wide eligibility and application steps apply, which form is submitted, and what different local process information must be checked for Thunder Bay and Brantford?
+  sources:
+  - ocj_written_release::1. Application
+  - ocj_written_release::2. Written Consent Release Application Process
+  - ops_form::Proposed Consent Release — English
+  - ocj_thunder_bay::Thunder Bay Process Document for the Written Consent Release — English, extracted text part 1
+  - ocj_brantford::Brantford Process Document for the Written Consent Release — English, extracted text part 1
+- scenario_id: criminal-public-local-05
+  lane: public_and_local_workflows
+  query_form: comparison
+  partition: development
+  question: >-
+    A represented out-of-custody accused is entering streamlined case management in North Bay or Oshawa. How do first-appearance requirements and the 12-week second appearance differ between the two pilots?
+  sources:
+  - ocj_north_bay::2.2
+  - ocj_north_bay::2.4
+  - ocj_oshawa::3.2
+  - ocj_oshawa::3.4
+- scenario_id: criminal-public-local-06
+  lane: public_and_local_workflows
+  query_form: comparison
+  partition: development
+  question: >-
+    How does Windsor's streamlined OCJ case-management process address represented and self-represented first appearances, and how does that compare with North Bay's staged process for an unrepresented accused?
+  sources:
+  - ocj_windsor::Overview — part 1
+  - ocj_windsor::Overview — part 2
+  - 'ocj_north_bay::3. Streamlined Case Management Process for Unrepresented Accused: — First Appearance:'
+  - 'ocj_north_bay::3. Streamlined Case Management Process for Unrepresented Accused: — Second Appearance:'
+- scenario_id: criminal-public-local-07
+  lane: public_and_local_workflows
+  query_form: comparison
+  partition: development
+  question: >-
+    A self-represented accused has a Toronto criminal case, and related intimate-partner family proceedings may also exist. What staged process does the self-represented-person pilot use, and which matters qualify for the Integrated Domestic Violence Court?
+  sources:
+  - ocj_toronto_srp::Overview — part 1
+  - ocj_toronto_srp::Overview — part 2
+  - ocj_idvc::Overview
+- scenario_id: criminal-public-local-08
+  lane: public_and_local_workflows
+  query_form: comparison
+  partition: development
+  question: >-
+    Counsel has an SCJ bail or detention-review matter and electronic materials to file. How do the Central East and Northwest directions differ on scheduling and mode, and in Toronto what do the bail-review and Filing & Case Center sections require?
+  sources:
+  - 'scj_central_east::Part 4: Criminal Proceedings — A. Scheduling Bail Reviews'
+  - 'scj_northwest::PART 4: CRIMINAL PROCEEDINGS — C. Bail Hearings, Bail Reviews and Detention Reviews'
+  - scj_toronto::A. Criminal Matters — A.2 Bail Hearings, Bail Reviews and 90 day Detention Reviews — part 1
+  - scj_toronto::A. Criminal Matters — A.3 Filing & Case Center
+
+- scenario_id: criminal-jury-shared-01
+  lane: jury_and_shared_scj_operations
+  query_form: multi_part
+  partition: development
+  question: >-
+    A person receives Ontario's mandatory jury eligibility questionnaire by mail. What basic eligibility requirements, listed occupational or institutional exclusions, and personal ineligibility grounds determine whether the person may serve, and which prescribed current form is the mailed questionnaire?
+  sources:
+  - juries_act::section 2
+  - juries_act::section 3
+  - juries_act::section 4
+  - jury_reg::section 1 (1)
+  - jury_form::1
+- scenario_id: criminal-jury-shared-02
+  lane: jury_and_shared_scj_operations
+  query_form: workflow
+  partition: development
+  question: >-
+    The Jury Sheriff uses the electronic route for an Ontario jury questionnaire. What instructions are mailed, how is the questionnaire accessed and completed, what information must it request, and which prescribed current digital form is used?
+  sources:
+  - juries_act::section 6
+  - jury_reg::section 1 (2)
+  - jury_form::1A
+- scenario_id: criminal-jury-shared-03
+  lane: jury_and_shared_scj_operations
+  query_form: workflow
+  partition: development
+  question: >-
+    A person is selected on an Ontario jury panel list. How and when must the Jury Sheriff ordinarily summon the person, when may the 28-day period be shortened or the summons sent electronically, and which prescribed current summons form is used?
+  sources:
+  - juries_act::section 17
+  - jury_reg::section 4
+  - jury_form::4
+- scenario_id: criminal-jury-shared-04
+  lane: jury_and_shared_scj_operations
+  query_form: workflow
+  partition: development
+  question: >-
+    No jury is needed for an Ontario criminal sitting. Who must notify the local sheriff, by when, what safeguard applies if a prisoner is in custody awaiting trial, and which prescribed forms carry the cancellation from the Crown Attorney to the sheriff and then to summoned jurors?
+  sources:
+  - juries_act::section 21
+  - jury_reg::section 5
+  - jury_reg::section 7
+  - jury_form::5
+  - jury_form::7
+- scenario_id: criminal-jury-shared-05
+  lane: jury_and_shared_scj_operations
+  query_form: workflow
+  partition: development
+  question: >-
+    Jurors are not needed until a later day in an Ontario criminal sitting. What notice and timing govern the postponement, how must summoned jurors be told of the new date, and which prescribed forms pass the postponement from the Crown Attorney to the sheriff and then to the jurors?
+  sources:
+  - juries_act::section 21
+  - jury_reg::section 6
+  - jury_reg::section 8
+  - jury_form::6
+  - jury_form::8
+- scenario_id: criminal-jury-shared-06
+  lane: jury_and_shared_scj_operations
+  query_form: workflow
+  partition: development
+  question: >-
+    Counsel is preparing an SCJ criminal hearing using Case Center. What documents must be filed and uploaded, does uploading replace filing, and how should the official Participant Information form be completed, shared and named, including the option available to each party in a criminal matter?
+  sources:
+  - scj_pd::1. Use of Case Center
+  - scj_pd::2. Filing & Uploading
+  - scj_shared_form::Participant Information
+- scenario_id: criminal-jury-shared-07
+  lane: jury_and_shared_scj_operations
+  query_form: multi_part
+  partition: development
+  question: >-
+    Counsel and other participants are joining an SCJ criminal hearing by video. Under the SCJ's web guidance, what preparation, screen-name, attire and courtroom-conduct practices apply, and what additional audio and recording, photograph or screen-capture rules appear in the downloadable Courtroom Etiquette for Virtual Hearings document?
+  sources:
+  - scj_virtual::Attending Virtual Court — Overview — part 2
+  - scj_virtual::Attending Virtual Court — Overview — part 3
+  - scj_shared_form::Courtroom Etiquette for Virtual Hearings
+- scenario_id: criminal-jury-shared-08
+  lane: jury_and_shared_scj_operations
+  query_form: workflow
+  partition: development
+  question: >-
+    A party seeks a discretionary publication ban in an SCJ criminal proceeding. What formal motion or application must be served and filed, how and when must the media be notified, which official notice form is submitted, and what information does that form require?
+  sources:
+  - scj_pd::2. Formal Notice of Application/Motion Required
+  - scj_pd::3. Notification of the Media
+  - scj_publication_form::Notice of Request for Publication Ban
+
+- scenario_id: criminal-holdout-federal-01
+  lane: federal_bail_and_process
+  query_form: multi_part
+  partition: holdout
+  question: >-
+    On an ordinary Criminal Code bail application, when must a justice make a release order, how does the ladder principle limit movement to a more onerous release, and what additional restraint applies before a surety can be required?
+  sources:
+  - criminal_code::section 515 (2)
+  - criminal_code::section 515 (2.01)
+  - criminal_code::section 515 (2.03)
+- scenario_id: criminal-holdout-federal-02
+  lane: federal_bail_and_process
+  query_form: multi_part
+  partition: holdout
+  question: >-
+    When Criminal Code subsection 515(6) applies, who must show cause on detention, and what identification, charges, financial obligations and conditions are recorded in the statutory release order?
+  sources:
+  - criminal_code::section 515 (6)
+  - criminal_code::Form 11
+- scenario_id: criminal-holdout-federal-03
+  lane: federal_bail_and_process
+  query_form: workflow
+  partition: holdout
+  question: >-
+    An accused wants a superior-court review of a bail order before trial. Who may apply, what written notice is ordinarily required, and what record, fresh material and remedial powers are available on the review?
+  sources:
+  - criminal_code::section 520 (1)
+  - criminal_code::section 520 (2)
+  - criminal_code::section 520 (7)
+- scenario_id: criminal-holdout-federal-04
+  lane: federal_bail_and_process
+  query_form: workflow
+  partition: holdout
+  question: >-
+    The prosecutor seeks review of an accused's release order before trial. What authorizes the application, how much written notice must be given, and what evidence and dispositions may the reviewing judge consider?
+  sources:
+  - criminal_code::section 521 (1)
+  - criminal_code::section 521 (2)
+  - criminal_code::section 521 (8)
+- scenario_id: criminal-holdout-federal-05
+  lane: federal_bail_and_process
+  query_form: workflow
+  partition: holdout
+  question: >-
+    What sworn information and grounds support an ordinary Criminal Code search warrant, and what do the prescribed information-to-obtain and warrant forms require?
+  sources:
+  - criminal_code::section 487 (1)
+  - criminal_code::Form 1
+  - criminal_code::Form 5
+- scenario_id: criminal-holdout-federal-06
+  lane: federal_bail_and_process
+  query_form: workflow
+  partition: holdout
+  question: >-
+    A material witness must be compelled to attend a criminal proceeding and bring relevant items. When may a subpoena issue, what attendance and production terms must it contain, and which statutory form is used?
+  sources:
+  - criminal_code::section 698 (1)
+  - criminal_code::section 700 (1)
+  - criminal_code::Form 16
+
+- scenario_id: criminal-holdout-youth-01
+  lane: youth_criminal_procedure
+  query_form: multi_part
+  partition: holdout
+  question: >-
+    What findings are required before a youth court may impose a release condition, and what separate statutory test must be met before a young person may be detained before trial?
+  sources:
+  - ycja::section 29 (1)
+  - ycja::section 29 (2)
+- scenario_id: criminal-holdout-youth-02
+  lane: youth_criminal_procedure
+  query_form: workflow
+  partition: holdout
+  question: >-
+    A young person would otherwise be detained pending trial. When may the young person instead be placed with a responsible person, and what inquiry must the court make before ordering detention because no such person is available?
+  sources:
+  - ycja::section 31 (1)
+  - ycja::section 31 (2)
+- scenario_id: criminal-holdout-youth-03
+  lane: youth_criminal_procedure
+  query_form: comparison
+  partition: holdout
+  question: >-
+    At a young person's first appearance and plea, what information must the court provide, when may those first-appearance requirements be waived, and what additional safeguards apply if the young person has no lawyer?
+  sources:
+  - ycja::section 32 (1)
+  - ycja::section 32 (2)
+  - ycja::section 32 (3)
+- scenario_id: criminal-holdout-youth-04
+  lane: youth_criminal_procedure
+  query_form: workflow
+  partition: holdout
+  question: >-
+    A justice who is not a youth justice court judge has already made a bail order for a young person. What fresh application is available in youth court, and what notice must each side give when seeking release or detention?
+  sources:
+  - ycja::section 33 (1)
+  - ycja::section 33 (2)
+  - ycja::section 33 (3)
+- scenario_id: criminal-holdout-youth-05
+  lane: youth_criminal_procedure
+  query_form: multi_part
+  partition: holdout
+  question: >-
+    When may a youth justice court order a medical, psychological or psychiatric assessment, and for which bail, adult-sentence, youth-sentence or custody decisions may the assessment be used?
+  sources:
+  - ycja::section 34 (1)
+  - ycja::section 34 (2)
+- scenario_id: criminal-holdout-youth-06
+  lane: youth_criminal_procedure
+  query_form: workflow
+  partition: holdout
+  question: >-
+    When must a youth justice court put a young person to an election, what choices and deemed election must be stated, and how is the selected adult trial court treated as a youth justice court?
+  sources:
+  - ycja::section 67 (1)
+  - ycja::section 67 (2)
+  - ycja::section 13 (2)
+  - ycja::section 13 (3)
+
+- scenario_id: criminal-holdout-evidence-01
+  lane: evidence_and_statutory_forms
+  query_form: comparison
+  partition: holdout
+  question: >-
+    Under the Canada Evidence Act, how do an accused's and spouse's competence for the defence differ from the spouse's competence and compellability for the prosecution, and what protection remains for marital communications?
+  sources:
+  - canada_evidence::section 4 (1)
+  - canada_evidence::section 4 (2)
+  - canada_evidence::section 4 (3)
+- scenario_id: criminal-holdout-evidence-02
+  lane: evidence_and_statutory_forms
+  query_form: multi_part
+  partition: holdout
+  question: >-
+    A party proposes to tender an ordinary-course business record in a criminal proceeding. What is the basic admissibility route, what may the court examine, what advance notice and inspection are required, and which excluded records remain inadmissible under that route?
+  sources:
+  - canada_evidence::section 30 (1)
+  - canada_evidence::section 30 (6)
+  - canada_evidence::section 30 (7)
+  - canada_evidence::section 30 (10)
+- scenario_id: criminal-holdout-evidence-03
+  lane: evidence_and_statutory_forms
+  query_form: workflow
+  partition: holdout
+  question: >-
+    A party wants to prove a financial-institution entry through a copy. What can the copy prove, and what ordinary-record, custody and comparison foundation must first be established?
+  sources:
+  - canada_evidence::section 29 (1)
+  - canada_evidence::section 29 (2)
+- scenario_id: criminal-holdout-evidence-04
+  lane: evidence_and_statutory_forms
+  query_form: multi_part
+  partition: holdout
+  question: >-
+    What must a party prove to authenticate an electronic document, how may the best-evidence rule be satisfied for the document or a relied-on printout, and when is system integrity presumed?
+  sources:
+  - canada_evidence::section 31.1
+  - canada_evidence::section 31.2 (1)
+  - canada_evidence::section 31.2 (2)
+  - canada_evidence::section 31.3
+- scenario_id: criminal-holdout-evidence-05
+  lane: evidence_and_statutory_forms
+  query_form: workflow
+  partition: holdout
+  question: >-
+    For electronic-document evidence, when may standards and practices be considered, which matters may be proved by affidavit, when may the deponent be cross-examined as of right or with leave, and which other admissibility rules remain unaffected?
+  sources:
+  - canada_evidence::section 31.5
+  - canada_evidence::section 31.6 (1)
+  - canada_evidence::section 31.6 (2)
+  - canada_evidence::section 31.7
+- scenario_id: criminal-holdout-evidence-06
+  lane: evidence_and_statutory_forms
+  query_form: comparison
+  partition: holdout
+  question: >-
+    How must paper and electronic Ontario court transcripts be certified, who must proofread them, what evidentiary status does the certificate receive, and which current certificate form corresponds to each format?
+  sources:
+  - recording_reg::section 4 (1)
+  - recording_reg::section 4 (1.1)
+  - recording_reg::section 4 (3)
+  - evidence_form::2
+  - evidence_form::3
+
+- scenario_id: criminal-holdout-local-01
+  lane: public_and_local_workflows
+  query_form: workflow
+  partition: holdout
+  question: >-
+    At a self-represented adult's first Toronto OCJ appearance, where should the person obtain disclosure and find duty counsel, what must happen before leaving the courthouse, and which cases does the pilot later identify for a judicial pre-trial?
+  sources:
+  - toronto_checklist::Toronto Self-Represented Court First Appearance Checklist
+  - ocj_toronto_srp::Overview — part 4
+- scenario_id: criminal-holdout-local-02
+  lane: public_and_local_workflows
+  query_form: workflow
+  partition: holdout
+  question: >-
+    At an adult's first Oshawa OCJ appearance, where are fingerprinting, duty counsel, disclosure and the courtroom located, and what should represented counsel be ready to confirm at the third appearance under the streamlined protocol?
+  sources:
+  - oshawa_checklist::First Appearance Checklist
+  - 'ocj_oshawa::3. Streamlined Case Management Process for Represented Accused — First Appearance:'
+  - 'ocj_oshawa::3. Streamlined Case Management Process for Represented Accused — Third Appearance:'
+- scenario_id: criminal-holdout-access-01
+  lane: court_access_and_technology
+  query_form: comparison
+  partition: holdout
+  question: >-
+    What notice must a party seeking a discretionary SCJ publication ban give the media, and what use, non-publication, accuracy and removal conditions govern a media subscriber receiving those notices?
+  sources:
+  - scj_pd::3. Notification of the Media
+  - scj_publication_form::Media Notification List
+- scenario_id: criminal-holdout-scj-mode-01
+  lane: scj_applications
+  query_form: comparison
+  partition: holdout
+  question: >-
+    Under the SCJ's presumptive mode guidelines, how are bail hearings treated differently from bail reviews and 90-day detention reviews, and which discretionary factors apply to each?
+  sources:
+  - scj_pd::(ii) — (a)
+  - scj_pd::(ii) — (b)
+- scenario_id: criminal-holdout-summary-mode-01
+  lane: summary_conviction_appeals
+  query_form: comparison
+  partition: holdout
+  question: >-
+    Under the SCJ's mode guidelines for summary conviction appeals and special motions, how does the presumptive mode for assignment court differ from the hearing of the appeal or motion, including the treatment of self-represented parties?
+  sources:
+  - scj_pd::(ix) — (a)
+  - scj_pd::(ix) — (b)
+- scenario_id: criminal-holdout-coa-naming-01
+  lane: coa_perfection
+  query_form: workflow
+  partition: holdout
+  question: >-
+    How should an electronically filed Court of Appeal criminal document be named, where is a volume number placed for a multi-volume record, and which prescribed character codes must be used when one exists?
+  sources:
+  - coa_naming::1
+  - coa_naming::2
+  - coa_naming::3
+
+- scenario_id: criminal-shared-cja-01
+  lane: court_access_and_technology
+  query_form: multi_part
+  partition: development
+  question: >-
+    A lawyer wants to make an audio recording during an Ontario criminal court hearing and later share it. What recording and dissemination conduct does the Courts of Justice Act prohibit, when may a lawyer, self-represented party or journalist record solely as a note-taking aid, and when may a judge authorize a recording for the hearing, a ceremonial proceeding or approved educational use?
+  sources:
+  - cja::section 136 (1)
+  - cja::section 136 (2)
+  - cja::section 136 (3)
+
+- scenario_id: criminal-federal-cdsa-01
+  lane: federal_bail_and_process
+  query_form: workflow
+  partition: development
+  question: >-
+    Police seize a controlled substance while executing a Controlled Drugs and Substances Act warrant. What must support issuance of the warrant, how may the information be submitted and where may the warrant be executed, what seizure report is required within 30 days, and when may the substance be returned to its lawful owner with what receipt and report to a justice?
+  sources:
+  - cdsa::section 11 (1)
+  - cdsa::section 11 (2)
+  - cdsa::section 11 (3)
+  - cdsa::section 12.1
+  - cdsa::section 23
+
+- scenario_id: criminal-designated-media-01
+  lane: court_access_and_technology
+  query_form: multi_part
+  partition: development
+  question: >-
+    Bloomberg and CBC/Radio-Canada reporters each want a copy of an Ontario digital court recording. Is each organization on the Joint Courts' designated media list and in which category or categories, what must a listed representative complete, pay and show court staff, what route remains for an unlisted outlet, and what limits the policies for which the list may be used?
+  sources:
+  - designated_media::Joint Courts' List of Designated Media for Access to Digital Court Recordings — Overview
+  - designated_media::News Agencies — Overview
+  - designated_media::Radio — Public Networks
+  - designated_media::Television — Networks/Specialty Channels
+  - ocj_media_recordings::Joint Courts’ list of designated media for access to digital court recordings

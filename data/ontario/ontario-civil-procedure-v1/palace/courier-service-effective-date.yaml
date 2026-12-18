@@ -1,0 +1,54 @@
+issue_id: issue.courier-service-effective-date
+name: Courier-service effective date
+scope: >-
+  The ordinary second-day effective date for authorized courier service and the
+  holiday adjustment under Rule 16.06.2.
+aliases:
+  - courier service effective second day after given document
+  - second day holiday next nonholiday
+  - document given courier service date
+  - Rule 16 courier effective date
+stages:
+  - determining when courier service becomes effective
+postures:
+  - a document was given to a courier under the Rules
+  - the second following day may be a holiday
+entry_cues:
+  - date courier received document
+  - second day following
+  - holiday adjustment
+  - next day not holiday
+governing_tests:
+  - Was the document given to a courier in accordance with the Rules?
+  - On what date did the courier receive it?
+  - What is the second day following that date?
+  - Is that day a holiday?
+  - If so, what is the next non-holiday?
+factual_forks:
+  - Ordinarily, courier service is effective on the second following day.
+  - A holiday shifts effectiveness to the next non-holiday.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.ordinary-document-recipient-and-delivery-methods
+  - relation: affects
+    target_kind: issue
+    target_id: issue.computation-and-extension-of-time
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-16.06.2
+completeness_items:
+  - Courier-delivery anchor and second-day rule under Rule 16.06.2.
+  - Holiday predicate and next-non-holiday adjustment.
+limits:
+  - >-
+    This room does not determine authorization, courier receipt, a holiday,
+    effective service, or calculate the resulting calendar date.
+  - >-
+    It does not hire a courier, send or track a document, calculate a date,
+    confirm delivery, create proof, or serve a recipient.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK146

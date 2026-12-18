@@ -1,0 +1,52 @@
+issue_id: issue.rules-defined-terms
+name: Rules-wide defined terms
+scope: >-
+  Default meanings assigned by Rule 1.03 to proceedings, parties, documents,
+  courts, timing, costs, legal participants, and other recurring Rules terms.
+aliases:
+  - Rule 1.03 definitions
+  - action application proceeding originating process delivery
+  - court judge registrar hearing judgment order
+  - holiday discovery timetable partial substantial indemnity
+stages:
+  - interpreting a term used in the Rules
+postures:
+  - a Rules term requires its default defined meaning
+entry_cues:
+  - unless context requires otherwise
+  - party or proceeding role
+  - document electronic delivery or originating process
+  - court hearing order timing or costs terminology
+governing_tests:
+  - Is the term defined in Rule 1.03?
+  - Does the context require a different meaning?
+  - Which inclusions or exclusions form part of the definition?
+factual_forks:
+  - Rule 1.03 definitions apply throughout the Rules unless context requires otherwise.
+  - Several definitions expressly include or exclude specified proceedings, documents, people, or events.
+edges:
+  - relation: affects
+    target_kind: issue
+    target_id: issue.rules-interpretation-proportionality-and-just-terms
+  - relation: affects
+    target_kind: issue
+    target_id: issue.computation-and-extension-of-time
+  - relation: affects
+    target_kind: issue
+    target_id: issue.commencing-proceedings
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-1.03
+completeness_items:
+  - Every live definition in subrule 1.03 (1), grouped by operational subject.
+limits:
+  - >-
+    This room supplies the Rules definitions but does not determine whether a
+    fact or document satisfies one or whether context displaces a definition.
+  - >-
+    It does not interpret the external legislation named in a definition.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK4

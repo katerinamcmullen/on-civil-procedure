@@ -1,0 +1,65 @@
+issue_id: issue.deemed-undertaking-discovery-use
+name: Deemed undertaking governing discovery material
+scope: >-
+  The use of evidence and information obtained through discovery under Rules
+  30, 31, 32, 33, and 35, including the uses permitted by Rule 30.1.01 and the
+  court's power to order that the deemed undertaking does not apply.
+aliases:
+  - deemed undertaking rule
+  - use discovery documents in another proceeding
+  - collateral use of discovery evidence
+  - share information obtained on discovery
+stages:
+  - discovery
+  - proposed use of discovery material
+postures:
+  - evidence or information has been obtained through discovery
+  - use outside the proceeding in which the material was obtained is proposed
+entry_cues:
+  - how the evidence or information was obtained
+  - whether the proposed use is for the proceeding in which it was obtained
+  - whether the disclosing person consented
+  - whether a stated exception or court order may apply
+governing_tests:
+  - Does Rule 30.1 apply to the evidence or information?
+  - Is the proposed use for a purpose outside the proceeding in which it was obtained?
+  - Does consent, a stated exception, or a court order permit the proposed use?
+factual_forks:
+  - Material obtained outside Rules 30, 31, 32, 33, and 35 is outside Rule 30.1.
+  - Subrules 30.1.01 (4) to (7) identify uses that subrule (3) does not prohibit.
+  - Subrule 30.1.01 (8) gives the court a discretionary power to grant relief.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.discovery-and-documentary-production
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-30.1.01-1-and-2
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-30.1.01-3
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-30.1.01-4-to-7
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-30.1.01-8
+completeness_items:
+  - The material to which Rule 30.1 applies under subrules 30.1.01 (1) and (2).
+  - The deemed undertaking in subrule 30.1.01 (3).
+  - The stated exceptions in subrules 30.1.01 (4) to (7).
+  - The court-order route in subrule 30.1.01 (8).
+limits:
+  - >-
+    This room does not determine whether particular evidence or information is
+    covered, whether consent is effective, whether an exception applies, or
+    whether the court would grant an order under subrule 30.1.01 (8).
+  - >-
+    It does not determine privilege, confidentiality, admissibility,
+    professional duties, breach, remedy, sanctions, or the rules governing any
+    other proceeding.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK307

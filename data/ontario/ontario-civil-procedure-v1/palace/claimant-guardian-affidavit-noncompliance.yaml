@@ -1,0 +1,61 @@
+issue_id: issue.claimant-guardian-affidavit-noncompliance
+name: Claimant guardian affidavit non-compliance
+scope: >-
+  Registrar notice, recipients, response-dependent stay or nullification,
+  pleading effect, and later recommencement under Rule 7.02 (7) to (12).
+aliases:
+  - claimant litigation guardian missing affidavit notice fifteen days
+  - defendant filed document move directions case conference no further step
+  - no defendant document proceeding deemed nullity pleadings struck
+  - nullification does not bar new proceeding
+stages:
+  - curing a missing claimant-guardian affidavit
+  - responding after the cure period expires
+postures:
+  - the registrar learns a claimant-side guardian filed no required affidavit
+  - the guardian receives the prescribed cure notice
+  - an opposite party has or has not filed a document
+  - the proceeding has been deemed a nullity
+entry_cues:
+  - registrar notice requiring affidavit within 15 days after receipt
+  - copy to other claimants and participating opposite parties
+  - motion for directions or case conference and step freeze
+  - nullity notification and pleadings deemed struck
+  - subsequent commencement remains possible
+governing_tests:
+  - Was an affidavit required, or was the guardian appointed by court order?
+  - Did the registrar send the prescribed notice and copies to every required recipient?
+  - Was the affidavit filed within 15 days after receipt?
+  - Has a defendant or respondent filed a document?
+  - If so, who must seek directions or a case conference, and is the step freeze active?
+  - If not, what nullification, notification, pleading, and recommencement effects follow?
+factual_forks:
+  - Court-appointed guardians are outside this missing-affidavit notice route.
+  - A filed opposite-party document leads to directions and a step freeze.
+  - No filed opposite-party document leads to nullification but does not bar recommencement.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.claimant-litigation-guardian-without-order
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-7.02
+completeness_items:
+  - >-
+    Registrar notice, court-order exclusion, and every notice recipient under
+    subrules 7.02 (7) to (9).
+  - Filed-opposite-party directions and step-freeze branch under paragraph 7.02 (10) 1.
+  - >-
+    Nullity, notifications, struck pleadings, and recommencement under paragraph
+    7.02 (10) 2 and subrules (11) and (12).
+limits:
+  - >-
+    This room does not establish notice receipt, calculate the cure date,
+    determine filing status, choose motion or conference, or validate notification.
+  - >-
+    It does not send notice, cure a default, freeze steps, nullify, strike, or recommence.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK70

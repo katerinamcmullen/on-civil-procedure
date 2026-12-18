@@ -1,0 +1,53 @@
+issue_id: issue.mandatory-estate-mediation-directions
+name: Mandatory estate mediation directions
+scope: >-
+  Applicant’s directions motion, timing and prior-directions exception, and
+  available conduct directions under Rule 75.1.05.
+aliases:
+  - directions for mandatory estate mediation
+  - estate mediation carriage attendance cost allocation
+  - thirty days after notice of appearance mediation motion
+stages:
+  - structuring a mandatory mediation
+postures:
+  - the applicant must seek mediation directions
+  - the court has already directed mediation through Rule 74.18 or 75.06
+entry_cues:
+  - motion served within 30 days after appearance period
+  - combine estate and mediation directions
+  - issues carriage responders timing and attendance
+  - mediation costs and other facilitating directions
+governing_tests:
+  - Has the applicant served the directions motion within 30 days after the last day for appearances?
+  - Can the mediation motion be combined with a Rule 75.06 directions motion?
+  - Have directions already been given under Rule 74.18 or 75.06, displacing the motion unless the court orders otherwise?
+  - Which issues, roles, timing, attendance, notice, cost allocation, and other facilitating matters require direction?
+factual_forks:
+  - A fresh mediation-directions motion is ordinary but unnecessary after specified prior directions unless the court orders otherwise.
+  - The mediation and general estate-directions motions may be combined.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.contentious-estate-directions
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.mandatory-estate-mediator-eligibility
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-75.1.05
+completeness_items:
+  - Applicant motion, timing, and combination under subrules 75.1.05 (1) to (3).
+  - Prior-directions exception under subrule 75.1.05 (3.1).
+  - Available conduct directions under subrule 75.1.05 (4).
+limits:
+  - >-
+    This room does not determine the appearance period, calculate a date from
+    incomplete facts, select mediation issues or participants, allocate costs,
+    or decide whether another order is needed.
+  - >-
+    It does not bring a motion or make directions.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK712

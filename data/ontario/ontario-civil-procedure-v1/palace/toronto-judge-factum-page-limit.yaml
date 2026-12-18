@@ -1,0 +1,53 @@
+issue_id: issue.toronto-judge-factum-page-limit
+name: Toronto judge factum page limit
+scope: >-
+  The 20-page limit for a factum on a Toronto motion or application to a judge
+  and the Civil Practice Court leave route for a longer factum.
+stages:
+  - preparing a factum for a Toronto judge motion or application
+postures:
+  - a factum is no longer than 20 pages
+  - a party seeks to file a longer factum
+factual_forks:
+  - Twenty pages is within the Toronto limit.
+  - A longer factum requires leave obtained in Civil Practice Court.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.toronto-civil-practice-court-and-long-matter-readiness
+  - relation: affects
+    target_kind: issue
+    target_id: issue.provincial-motion-factum-requirement-and-page-cap
+  - relation: affects
+    target_kind: issue
+    target_id: issue.factum-argument-citations-and-electronic-format
+  - relation: affects
+    target_kind: issue
+    target_id: issue.motion-material-service-filing-and-deadlines
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-civil-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-civil-38-factum-limit
+completeness_items:
+  - Toronto judge motion and application scope.
+  - Twenty-page limit and longer-factum exception.
+  - Civil Practice Court as the leave route.
+  - Shared provincial and Rules factum requirements.
+limits:
+  - >-
+    This room does not count pages, assess applicability, decide leave, or
+    determine compliance with other factum requirements.
+  - >-
+    It does not draft, shorten, seek leave for, serve, file, upload, or review a
+    factum.
+coverage: reviewed
+as_of_date: 2025-10-14
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-toronto-region/#D2_Civil_Matters_before_a_Judge

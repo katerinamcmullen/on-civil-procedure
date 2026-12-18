@@ -1,0 +1,49 @@
+issue_id: issue.northeast-construction-later-pretrial-and-trial-date
+name: Northeast construction later pre-trial and trial date
+scope: >-
+  Mandatory trial-participant attendance, progress and first-order compliance,
+  documented positions, costs, and trial-date routing at later construction pre-trials.
+stages:
+  - conducting a second or later Northeast construction-lien pre-trial
+postures:
+  - counsel and clients must attend
+  - compliance with the first pre-trial order is assessed
+  - the action settles or remains unresolved
+factual_forks:
+  - Trial counsel and clients must attend every later pre-trial.
+  - Progress and first-order compliance are assessed.
+  - Noncompliance with the First Appearance Order may attract costs.
+  - Each position must have supporting documentation.
+  - An unresolved action goes to the trial coordinator for a trial date.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: affects
+    target_kind: issue
+    target_id: issue.pretrial-attendance-authority-and-agenda
+  - relation: affects
+    target_kind: issue
+    target_id: issue.pretrial-documents-and-costs
+  - relation: affects
+    target_kind: issue
+    target_id: issue.trial-list-placement-readiness-and-progression
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-northeast-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-northeast-pd-19-to-22-construction-later-pretrials
+completeness_items:
+  - Mandatory participants and progress and compliance review.
+  - Noncompliance costs and documented-position requirements.
+  - Settlement and unresolved trial-date branches.
+limits:
+  - This room does not determine compliance, costs, evidentiary support, settlement, or readiness.
+  - It does not attend, assess, schedule, award, settle, or conduct a pre-trial or trial.
+coverage: reviewed
+as_of_date: 2026-05-01
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-for-the-northeast-region/#Second_Judicial_Pre-Trial_Conference

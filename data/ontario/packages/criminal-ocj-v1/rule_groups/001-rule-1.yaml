@@ -1,0 +1,336 @@
+rule_group_id: rule-group.ocj-criminal-rules-1
+authority_id: authority.ocj-criminal-rules
+number: '1'
+title: GENERAL
+order: 1
+status: in_force
+official_locator: https://www.ontariocourts.ca/ocj/criminal-court/criminal-rules/
+provisions:
+- number: '1.1'
+  title: Fundamental objective
+  order: 1
+  status: in_force
+  text: |-
+    1.1 (1) The fundamental objective of these rules is to ensure that proceedings in the Ontario Court of Justice are dealt with justly and efficiently.
+    (2) Dealing with proceedings justly and efficiently includes
+    (a) dealing with the prosecution and the defence fairly;
+    (b) recognizing the rights of the accused;
+    (c) recognizing the interests of witnesses; and
+    (d) scheduling court time and deciding other matters in ways that take into account
+    (i) the gravity of the alleged offence,
+    (ii) the complexity of what is in issue,
+    (iii) the severity of the consequences for the accused and for others affected, and
+    (iv) the requirements of other proceedings.
+    Duty of counsel, paralegals, agents and litigants
+    (3) In every proceeding, each counsel, paralegal, agent and litigant shall, while fulfilling all applicable professional obligations,
+    (a) act in accordance with the fundamental objective; and
+    (b) comply with
+    (i) these rules,
+    (ii) practice directions, and
+    (iii) orders made by the Court.
+    Duty of Court
+    (4) The Court shall take the fundamental objective into account when
+    (a) exercising any power under these rules; or
+    (b) applying or interpreting any rule or practice direction.
+  text_sha256: 50f213ab75889da7842d2b7354f32b1aab8e83d3fbd150e00d5e21a920f6dcc8
+  official_locator: https://www.ontariocourts.ca/ocj/criminal-court/criminal-rules/
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 1.1 (1)
+    text: 1.1 (1) The fundamental objective of these rules is to ensure that proceedings in the Ontario
+      Court of Justice are dealt with justly and efficiently.
+    text_sha256: 03b6941f5ec0ea442dfd04d5988f34ea7256d36574c169ce7ecd4f9803bcab6c
+    source_lines:
+    - 1
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 1.1 (2)
+    text: (2) Dealing with proceedings justly and efficiently includes
+    text_sha256: 5df9638ad04c56ec8fc52dd1445f3049f3c3745088dfb693aca5b0c6fccee660
+    source_lines:
+    - 2
+  - key: subrule-2.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-2
+    pinpoint: rule 1.1 (2) (a)
+    text: (a) dealing with the prosecution and the defence fairly;
+    text_sha256: a705db729617edb1de8bf3059d494ab63a885172bb1671b378f0caed9ab944fb
+    source_lines:
+    - 3
+  - key: subrule-2.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-2
+    pinpoint: rule 1.1 (2) (b)
+    text: (b) recognizing the rights of the accused;
+    text_sha256: 73e5388c54c3070e93bb6fd3e4050ab1620bbe07917fdf13c28eb3dd6f643901
+    source_lines:
+    - 4
+  - key: subrule-2.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-2
+    pinpoint: rule 1.1 (2) (c)
+    text: (c) recognizing the interests of witnesses; and
+    text_sha256: 3ab0a26c8df49d9db0b0092f08d605988ffeebda63516197af688901e4028858
+    source_lines:
+    - 5
+  - key: subrule-2.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-2
+    pinpoint: rule 1.1 (2) (d)
+    text: (d) scheduling court time and deciding other matters in ways that take into account
+    text_sha256: e8aef0bf2cb755f021d7c7175445d7fb7219f8f34c4a952ce171a5e46e5f93ee
+    source_lines:
+    - 6
+  - key: subrule-2.clause-d.subclause-i
+    kind: subclause
+    label: (i)
+    parent_key: subrule-2.clause-d
+    pinpoint: rule 1.1 (2) (d) (i)
+    text: (i) the gravity of the alleged offence,
+    text_sha256: 65d58fbcbfd6a44bac43ea0c5ff40f338a9e4efaf008707b98588c85821be645
+    source_lines:
+    - 7
+  - key: subrule-2.clause-d.subclause-ii
+    kind: subclause
+    label: (ii)
+    parent_key: subrule-2.clause-d
+    pinpoint: rule 1.1 (2) (d) (ii)
+    text: (ii) the complexity of what is in issue,
+    text_sha256: 05c2fee3311492f21c7ddc42a86ca841b828f49e9f011d1cfff95b66e683cfb3
+    source_lines:
+    - 8
+  - key: subrule-2.clause-d.subclause-iii
+    kind: subclause
+    label: (iii)
+    parent_key: subrule-2.clause-d
+    pinpoint: rule 1.1 (2) (d) (iii)
+    text: (iii) the severity of the consequences for the accused and for others affected, and
+    text_sha256: 6c4ebf065819ab813cb47a6a540b3419d1b786780c1a66e3c733fb22a356761e
+    source_lines:
+    - 9
+  - key: subrule-2.clause-d.subclause-iv
+    kind: subclause
+    label: (iv)
+    parent_key: subrule-2.clause-d
+    pinpoint: rule 1.1 (2) (d) (iv)
+    text: (iv) the requirements of other proceedings.
+    text_sha256: 7cde68407b0aeff5ad83d89c9a2ce4714ac3e06804f22209252a62dc0d293e92
+    source_lines:
+    - 10
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 1.1 (3)
+    heading: Duty of counsel, paralegals, agents and litigants
+    heading_source_line: 11
+    text: (3) In every proceeding, each counsel, paralegal, agent and litigant shall, while fulfilling
+      all applicable professional obligations,
+    text_sha256: 16fda21cc26f2d3e4b8925cd3c376d6ffc39d3a2d0c65df67951ad04ff664e45
+    source_lines:
+    - 12
+  - key: subrule-3.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-3
+    pinpoint: rule 1.1 (3) (a)
+    text: (a) act in accordance with the fundamental objective; and
+    text_sha256: 9054a0c8497e3a7d94f705def27f62cb3dfd2c08a0bb7f28121fa21663baed73
+    source_lines:
+    - 13
+  - key: subrule-3.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-3
+    pinpoint: rule 1.1 (3) (b)
+    text: (b) comply with
+    text_sha256: 3bd9f55be482edce2cb6b7ce70ba929d358ced14b571ea1c6f9b8077ef1ba2c8
+    source_lines:
+    - 14
+  - key: subrule-3.clause-b.subclause-i
+    kind: subclause
+    label: (i)
+    parent_key: subrule-3.clause-b
+    pinpoint: rule 1.1 (3) (b) (i)
+    text: (i) these rules,
+    text_sha256: 579f32d896c7f48c495ed2e8f9575855677947af05a2aaeda1d4913524ceabe8
+    source_lines:
+    - 15
+  - key: subrule-3.clause-b.subclause-ii
+    kind: subclause
+    label: (ii)
+    parent_key: subrule-3.clause-b
+    pinpoint: rule 1.1 (3) (b) (ii)
+    text: (ii) practice directions, and
+    text_sha256: 05ab8e8a02fceb18cff64c4de4c7ccfe3fa5d7335145c1aa9c9c6769a7d00877
+    source_lines:
+    - 16
+  - key: subrule-3.clause-b.subclause-iii
+    kind: subclause
+    label: (iii)
+    parent_key: subrule-3.clause-b
+    pinpoint: rule 1.1 (3) (b) (iii)
+    text: (iii) orders made by the Court.
+    text_sha256: edad23fb79df37aed2572e302ac432a042734be1d964820de1aab15c258aafdf
+    source_lines:
+    - 17
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 1.1 (4)
+    heading: Duty of Court
+    heading_source_line: 18
+    text: (4) The Court shall take the fundamental objective into account when
+    text_sha256: 2a1f2b3262539c991c86eca83194b4edac4a3c2b71a4bcfcd0b14953b12f065d
+    source_lines:
+    - 19
+  - key: subrule-4.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-4
+    pinpoint: rule 1.1 (4) (a)
+    text: (a) exercising any power under these rules; or
+    text_sha256: ce9aec32337b1025cd4bb2a7a5780b93bef75174b038ea68158f93bfb6a4e77f
+    source_lines:
+    - 20
+  - key: subrule-4.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-4
+    pinpoint: rule 1.1 (4) (b)
+    text: (b) applying or interpreting any rule or practice direction.
+    text_sha256: a69102b94ca56fe326130a750d5c0955f80803551afacb6bc9463c418b3b979e
+    source_lines:
+    - 21
+- number: '1.2'
+  title: Scope of rules
+  order: 2
+  status: in_force
+  text: 1.2 These rules apply to all proceedings before the Court.
+  text_sha256: 4c725dd50d62b66ea9857f143206b6348528a4ee4f3b2e74906749f296d0edcb
+  official_locator: https://www.ontariocourts.ca/ocj/criminal-court/criminal-rules/
+- number: '1.3'
+  title: Definitions
+  order: 3
+  status: in_force
+  text: |-
+    1.3 In these rules,
+    “Charter”
+    « Charte »
+    “Charter” means the Charter of Rights and Freedoms;
+    “Code”
+    « Code »
+    “Code” means the Criminal Code;
+    “Court”
+    « tribunal »
+    “Court” includes (i) a judge of the Ontario Court of Justice, (ii) a justice of the peace in a context where the Code allows a justice of the peace to act and, (iii) in reference to orders that may be made by the Court, includes a practice direction issued under these rules;
+    “proceeding”
+    « instance »
+    “proceeding” means a proceeding under the Code.
+  text_sha256: d70420ccd5a51a1fd2d5a64b4512b26d089157b4235d81626fd8dccca51eac51
+  official_locator: https://www.ontariocourts.ca/ocj/criminal-court/criminal-rules/
+  root_source_lines:
+  - 1
+  passages:
+  - key: definition-charter
+    kind: definition
+    label: Charter
+    pinpoint: rule 1.3, definition “Charter”
+    text: |-
+      “Charter”
+      « Charte »
+      “Charter” means the Charter of Rights and Freedoms;
+    text_sha256: 362141e7902cf40348899fd57f441d9720bc1c84caad12c80ac3388b42096f50
+    source_lines:
+    - 2
+    - 3
+    - 4
+  - key: definition-code
+    kind: definition
+    label: Code
+    pinpoint: rule 1.3, definition “Code”
+    text: |-
+      “Code”
+      « Code »
+      “Code” means the Criminal Code;
+    text_sha256: 83f4715d993ac16a05109048da6b9565f7275fb4bca24e77fd72648262a3e92f
+    source_lines:
+    - 5
+    - 6
+    - 7
+  - key: definition-court
+    kind: definition
+    label: Court
+    pinpoint: rule 1.3, definition “Court”
+    text: |-
+      “Court”
+      « tribunal »
+      “Court” includes (i) a judge of the Ontario Court of Justice, (ii) a justice of the peace in a context where the Code allows a justice of the peace to act and, (iii) in reference to orders that may be made by the Court, includes a practice direction issued under these rules;
+    text_sha256: afa3961ab829fdb46bb2e8a36ca0db8c1de1f2fa14e1d3e88a2ba61c91e27441
+    source_lines:
+    - 8
+    - 9
+    - 10
+  - key: definition-proceeding
+    kind: definition
+    label: proceeding
+    pinpoint: rule 1.3, definition “proceeding”
+    text: |-
+      “proceeding”
+      « instance »
+      “proceeding” means a proceeding under the Code.
+    text_sha256: 67a8c96f8d84f2048569ac08c5ae5021bbb642b1e6fe146cc39f5c7534c057c4
+    source_lines:
+    - 11
+    - 12
+    - 13
+- number: '1.4'
+  title: Virtual (Remote) Appearances
+  order: 4
+  status: in_force
+  text: |-
+    1.4 The Court may issue practice directions governing the mode of appearance in criminal proceedings, including, but not limited to
+    (a) authorizing virtual appearances, i.e. appearance by videoconference or audioconference under part XX11.01 (Remote Attendance by Certain Persons) and/or other provisions of the Criminal Code);
+    (b) setting out the method of obtaining a judicial order allowing or requiring a virtual appearance; and
+    (c) establishing requirements for virtual appearances, to ensure a fair and efficient proceeding.
+  text_sha256: 8cf8a5c9ec94d72f66f49b802e784bf4b3807d436457dbd1f919e98cda3f8920
+  official_locator: https://www.ontariocourts.ca/ocj/criminal-court/criminal-rules/
+  root_source_lines:
+  - 1
+  passages:
+  - key: clause-a
+    kind: clause
+    label: (a)
+    pinpoint: rule 1.4 (a)
+    text: (a) authorizing virtual appearances, i.e. appearance by videoconference or audioconference under
+      part XX11.01 (Remote Attendance by Certain Persons) and/or other provisions of the Criminal Code);
+    text_sha256: 89d26bfc5a93b39b8f8cfe1b2d29cb4ea66f9f577a29b69cb560b3733d75907c
+    source_lines:
+    - 2
+  - key: clause-b
+    kind: clause
+    label: (b)
+    pinpoint: rule 1.4 (b)
+    text: (b) setting out the method of obtaining a judicial order allowing or requiring a virtual appearance;
+      and
+    text_sha256: 46f8768d4bf1c11f40cbd893cccdaeec4d260b3dffa7d1fbf1fe1dea72575647
+    source_lines:
+    - 3
+  - key: clause-c
+    kind: clause
+    label: (c)
+    pinpoint: rule 1.4 (c)
+    text: (c) establishing requirements for virtual appearances, to ensure a fair and efficient proceeding.
+    text_sha256: c98514f5e3309e597d841cc256a6616f45754fa9c09805e1f27fa68f18d987d7
+    source_lines:
+    - 4
+as_of_date: &id001 2026-09-01
+verified_on: *id001
+verification_status: verified
+official_source: https://www.ontariocourts.ca/ocj/criminal-court/criminal-rules/

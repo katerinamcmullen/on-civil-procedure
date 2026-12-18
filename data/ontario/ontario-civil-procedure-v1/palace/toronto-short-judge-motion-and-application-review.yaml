@@ -1,0 +1,67 @@
+issue_id: issue.toronto-short-judge-motion-and-application-review
+name: Toronto short judge motion and application review
+scope: >-
+  Toronto's two-hour short-matter classification, pre-scheduling written
+  review, case-conference route and exceptions, and resulting directions.
+stages:
+  - before scheduling an opposed short motion or application before a judge
+  - after a reviewing judge directs a case conference
+postures:
+  - all parties together require two hours or less to argue
+  - affected responding parties have or have not been consulted
+  - the matter falls within a stated case-conference exception
+factual_forks:
+  - The two-hour estimate covers argument by all parties.
+  - The moving party consults or attempts to consult affected respondents.
+  - Written review may select the hearing mode, directions, or a case conference.
+  - Three stated matter types do not follow the directed case-conference route.
+  - An unresolved conference may produce an oral date and timetable.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.toronto-motion-confirmation-timing
+  - relation: affects
+    target_kind: issue
+    target_id: issue.motion-county-and-hearing-date
+  - relation: affects
+    target_kind: issue
+    target_id: issue.application-place-date-and-counterapplication
+  - relation: affects
+    target_kind: issue
+    target_id: issue.rule-50-case-conference-route-agenda-and-powers
+  - relation: affects
+    target_kind: issue
+    target_id: issue.provincial-motion-and-application-hearing-modes
+  - relation: affects
+    target_kind: issue
+    target_id: issue.summary-judgment-movants-timing-and-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-civil-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-civil-27-and-29-short-matters
+completeness_items:
+  - Two-hour short-matter classification and written-review possibility.
+  - Consultation effort and portal request.
+  - Reviewing-judge hearing-mode, direction, and conference options.
+  - Case-conference exceptions, agenda, scheduling, timetable, and powers.
+limits:
+  - >-
+    This room does not estimate hearing time, determine opposition or an
+    exception, assess consultation, or decide whether an oral hearing is needed.
+  - >-
+    It does not prepare, submit, review, schedule, conference, direct, or decide
+    a motion, application, timetable, or relief.
+coverage: reviewed
+as_of_date: 2025-10-14
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-toronto-region/#D2_Civil_Matters_before_a_Judge

@@ -1,0 +1,144 @@
+rule_group_id: rule-group.family-rules-12
+authority_id: authority.family-law-rules
+number: '12'
+title: WITHDRAWING, COMBINING OR SPLITTING CASES
+order: 17
+status: in_force
+official_locator: https://www.ontario.ca/laws/regulation/990114#BK32
+provisions:
+- number: '12'
+  title: Withdrawing, combining or splitting cases
+  order: 17
+  status: in_force
+  text: |-
+    Withdrawing application, answer or reply
+    12. (1) A party who does not want to continue with all or part of a case may withdraw all or part of the application, answer or reply by serving a notice of withdrawal (Form 12) on every other party and filing it. O. Reg. 114/99, r. 12 (1).
+    Withdrawal — special party or child party
+    (2) The application, answer or reply of a special party or a child party may be withdrawn (whether in whole or in part) only with the court’s permission, and the notice of motion for permission shall be served on every other party and on,
+    (a) the Public Guardian and Trustee, in the case of a special party; or
+    (b) the Children’s Lawyer, in the case of a child party. O. Reg. 250/19, s. 4.
+    Costs payable on withdrawal
+    (3) A party who withdraws all or part of an application, answer or reply shall pay the costs of every other party in relation to the withdrawn application, answer, reply or part, up to the date of the withdrawal, unless the court orders or the parties agree otherwise. O. Reg. 114/99, r. 12 (3).
+    Costs on withdrawal by government agency
+    (4) Despite subrule (3), if the party is a government agency, costs are in the court’s discretion. O. Reg. 114/99, r. 12 (4).
+    Combining and splitting cases
+    (5) If it would be more convenient to hear two or more cases, claims or issues together or to split a case into two or more separate cases, claims or issues, the court may, on motion, order accordingly. O. Reg. 114/99, r. 12 (5).
+    Splitting divorce from other issues
+    (6) The court may, on motion, make an order splitting a divorce from the other issues in a case if,
+    (a) neither spouse will be disadvantaged by the order; and
+    (b) reasonable arrangements have been made for the support of any children of the marriage. O. Reg. 114/99, r. 12 (6).
+  text_sha256: 31dd36f3f34074d9b1d79a62ec69b22aacce9cb627fca667a1569d89dd7b15d2
+  official_locator: https://www.ontario.ca/laws/regulation/990114#BK33
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 12 (1)
+    heading: Withdrawing application, answer or reply
+    heading_source_line: 1
+    text: 12. (1) A party who does not want to continue with all or part of a case may withdraw all or
+      part of the application, answer or reply by serving a notice of withdrawal (Form 12) on every other
+      party and filing it. O. Reg. 114/99, r. 12 (1).
+    text_sha256: 9eb8feb4240c7af194b472aac1f4db99e9e124e7262dd9d65cb0ff2118023ada
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 12 (2)
+    heading: Withdrawal — special party or child party
+    heading_source_line: 3
+    text: (2) The application, answer or reply of a special party or a child party may be withdrawn (whether
+      in whole or in part) only with the court’s permission, and the notice of motion for permission shall
+      be served on every other party and on,
+    text_sha256: b9a697d138695f75b0d30303012a70fcbd9cd4596839a7ad7776e46644d0040a
+    source_lines:
+    - 4
+  - key: subrule-2.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-2
+    pinpoint: rule 12 (2) (a)
+    text: (a) the Public Guardian and Trustee, in the case of a special party; or
+    text_sha256: c25ec3f0fab7a29858a05d6044c4fed3848c3fabe2db92f7317a199d40ed658b
+    source_lines:
+    - 5
+  - key: subrule-2.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-2
+    pinpoint: rule 12 (2) (b)
+    text: (b) the Children’s Lawyer, in the case of a child party. O. Reg. 250/19, s. 4.
+    text_sha256: abb5015ead8e40eb972bf73cf1035a93247d4a4c79d9d54c5f61e7354c3268a2
+    source_lines:
+    - 6
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 12 (3)
+    heading: Costs payable on withdrawal
+    heading_source_line: 7
+    text: (3) A party who withdraws all or part of an application, answer or reply shall pay the costs
+      of every other party in relation to the withdrawn application, answer, reply or part, up to the
+      date of the withdrawal, unless the court orders or the parties agree otherwise. O. Reg. 114/99,
+      r. 12 (3).
+    text_sha256: 7d31f3534632dd27a71d61b64eef91c2772b0480fc4557d1731f9a16541381f5
+    source_lines:
+    - 8
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 12 (4)
+    heading: Costs on withdrawal by government agency
+    heading_source_line: 9
+    text: (4) Despite subrule (3), if the party is a government agency, costs are in the court’s discretion.
+      O. Reg. 114/99, r. 12 (4).
+    text_sha256: 81bbeeaa7f015f928ae045c680aed893e651a8ec5b4b51dc6f3488c49c0ea63b
+    source_lines:
+    - 10
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 12 (5)
+    heading: Combining and splitting cases
+    heading_source_line: 11
+    text: (5) If it would be more convenient to hear two or more cases, claims or issues together or to
+      split a case into two or more separate cases, claims or issues, the court may, on motion, order
+      accordingly. O. Reg. 114/99, r. 12 (5).
+    text_sha256: 3ed175da91b6a1f85d64c48f62158306ab61cc9c3fb354eb56d51616eb6e5e1a
+    source_lines:
+    - 12
+  - key: subrule-6
+    kind: subrule
+    label: (6)
+    pinpoint: rule 12 (6)
+    heading: Splitting divorce from other issues
+    heading_source_line: 13
+    text: (6) The court may, on motion, make an order splitting a divorce from the other issues in a case
+      if,
+    text_sha256: c2630b3cc006dd7557360f65d87ebbb86219f7e8cd3b8ba9674e2ff70f88c136
+    source_lines:
+    - 14
+  - key: subrule-6.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-6
+    pinpoint: rule 12 (6) (a)
+    text: (a) neither spouse will be disadvantaged by the order; and
+    text_sha256: 2d562b4033a670775a91dbaaf000b4f76e83fd8b913403debd69b00a27515f4f
+    source_lines:
+    - 15
+  - key: subrule-6.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-6
+    pinpoint: rule 12 (6) (b)
+    text: (b) reasonable arrangements have been made for the support of any children of the marriage.
+      O. Reg. 114/99, r. 12 (6).
+    text_sha256: 59b61250e0a59d295cfe43b810c2689f23d8bf31ed64c61adca51b2f0bf74f07
+    source_lines:
+    - 16
+as_of_date: 2026-08-26
+verified_on: 2026-08-30
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/990114#BK32

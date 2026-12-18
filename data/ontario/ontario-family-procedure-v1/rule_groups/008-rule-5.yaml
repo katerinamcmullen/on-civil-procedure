@@ -1,0 +1,385 @@
+rule_group_id: rule-group.family-rules-5
+authority_id: authority.family-law-rules
+number: '5'
+title: WHERE A CASE STARTS AND IS TO BE HEARD
+order: 8
+status: in_force
+official_locator: https://www.ontario.ca/laws/regulation/990114#BK14
+provisions:
+- number: '5'
+  title: Where a case starts and is to be heard
+  order: 8
+  status: in_force
+  text: |-
+    Where case starts
+    5. (1) Subject to sections 21.8 and 21.11 of the Courts of Justice Act (territorial jurisdiction — Family Court), a case shall be started,
+    (a) in the municipality where a party resides;
+    (b) if the case deals with decision-making responsibility, parenting time or contact with respect to a child, in the municipality where the child habitually resides, except as provided for under section 22 of the Children’s Law Reform Act;
+    (b.1) in a child protection case, in the municipality provided for under subsection 91 (2) of the Child, Youth and Family Services Act, 2017;
+    (b.2) in an application for an adoption order, in the municipality provided for under subsection 203 (1) of the Child, Youth and Family Services Act, 2017; or
+    (c) in a municipality chosen by all parties, but only with the court’s permission given in advance in that municipality. O. Reg. 114/99, r. 5 (1); O. Reg. 298/18, s. 6 (1); O. Reg. 42/21, s. 2 (1).
+    Starting case — danger to child or party
+    (2) Subject to sections 21.8 and 21.11 of the Courts of Justice Act, if there is immediate danger that a child may be removed from Ontario or immediate danger to a child’s or party’s health or safety, a party may start a case in any municipality and a motion may be heard in that municipality, but the case shall be transferred to a municipality referred to in subrule (1) immediately after the motion is heard, unless the court orders otherwise. O. Reg. 114/99, r. 5 (2).
+    Clerk to refuse documents if case in wrong place
+    (3) The clerk shall refuse to accept an application for filing unless,
+    (a) the case is started in the municipality where a party resides;
+    (b) the case deals with decision-making responsibility, parenting time or contact with respect to a child, or is a child protection case, and is started in the municipality where the child habitually resides;
+    (c) the case is started in a municipality chosen by all parties and the order permitting the case to be started there is filed with the application; or
+    (d) the person asking to file the application says in writing that the case is one that is permitted by clause (1) (b), (b.1) or (b.2) or subrule (2) to be started in that municipality. O. Reg. 114/99, r. 5 (3); O. Reg. 42/21, s. 2 (2, 3); O. Reg. 172/25, s. 5.
+    Place for steps other than enforcement
+    (4) All steps in the case, other than enforcement, shall take place in the municipality where the case is started or transferred. O. Reg. 114/99, r. 5 (4).
+    Place for enforcement — payment orders
+    (5) All steps in enforcement of a payment order, including a motion to suspend a support deduction order, shall take place,
+    (a) in the municipality where the recipient resides;
+    (b) if the recipient does not reside in Ontario, in the municipality where the order is filed with the court for enforcement;
+    (c) if the person enforcing the order so chooses, in the municipality where the payor resides; or
+    (d) in a motion under section 26 (income source dispute) of the Family Responsibility and Support Arrears Enforcement Act, 1996, in the municipality where the income source resides. O. Reg. 114/99, r. 5 (5); O. Reg. 322/13, s. 3.
+    Place for enforcement — other orders
+    (6) All steps in the enforcement of an order other than a payment order shall take place,
+    (a) if the order involves decision-making responsibility, parenting time or contact with respect to a child,
+    (i) in the municipality where the child habitually resides, or
+    (ii) if the child does not habitually reside in Ontario, in the municipality to which the child has the closest connection;
+    (b) if the order involves property, in the municipality where the person enforcing the order resides or the municipality where the property is located; or
+    (c) in a municipality chosen by all parties, but only with the court’s permission given in advance in that municipality. O. Reg. 114/99, r. 5 (6); O. Reg. 42/21, s. 2 (4).
+    Filing writ with sheriff
+    (6.1) Despite subrules (5) and (6), a writ of seizure and sale (Form 28) may be filed with a sheriff in a different municipality. O. Reg. 142/14, s. 3.
+    Alternative place for enforcement — order enforced by contempt motion
+    (7) An order, other than a payment order, that is being enforced by a contempt motion may also be enforced in the municipality in which the order was made. O. Reg. 114/99, r. 5 (7).
+    Place for enforcement — electronic writ
+    (7.1) A writ of seizure and sale that is issued electronically under rule 28 (seizure and sale),
+    (a) shall specify the municipality in which the enforcement is taking place under subrule (5), (6) or (7), as the case may be; and
+    (b) is deemed to have been issued in that municipality. O. Reg. 142/14, s. 3.
+    Transfer to another municipality
+    (8) If it is substantially more convenient to deal with a case or any step in the case in another municipality, the court may, on motion, order that the case or step be transferred there. O. Reg. 114/99, r. 5 (8).
+    Change of place for child protection case
+    (9) Notice of a motion under subsection 91 (3) of the Child, Youth and Family Services Act, 2017 to transfer a case to a place within the jurisdiction of another children’s aid society shall be served on the parties and the other children’s aid society, with the evidence in support of the motion. O. Reg. 114/99, r. 5 (9); O. Reg. 298/18, s. 6 (2).
+  text_sha256: a8620b70c466c33df91ebd05bbc1186a2338c35d69ce0b4fffbc172834ebcc94
+  official_locator: https://www.ontario.ca/laws/regulation/990114#BK15
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 5 (1)
+    heading: Where case starts
+    heading_source_line: 1
+    text: 5. (1) Subject to sections 21.8 and 21.11 of the Courts of Justice Act (territorial jurisdiction
+      — Family Court), a case shall be started,
+    text_sha256: 466c36b1f7dbff5633e62c9094d622033194fa36438a4d89141e1678d08d2224
+    source_lines:
+    - 2
+  - key: subrule-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1
+    pinpoint: rule 5 (1) (a)
+    text: (a) in the municipality where a party resides;
+    text_sha256: 9a5e29d66565518cff54cd73ddac92a12157ed9b4fddeb7fe3844bf5cad2987e
+    source_lines:
+    - 3
+  - key: subrule-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1
+    pinpoint: rule 5 (1) (b)
+    text: (b) if the case deals with decision-making responsibility, parenting time or contact with respect
+      to a child, in the municipality where the child habitually resides, except as provided for under
+      section 22 of the Children’s Law Reform Act;
+    text_sha256: 656a9a2610f5c432f7d552462cce2201c033a5879821b3faec1c76212228d1d3
+    source_lines:
+    - 4
+  - key: subrule-1.clause-b-1
+    kind: clause
+    label: (b.1)
+    parent_key: subrule-1
+    pinpoint: rule 5 (1) (b.1)
+    text: (b.1) in a child protection case, in the municipality provided for under subsection 91 (2) of
+      the Child, Youth and Family Services Act, 2017;
+    text_sha256: 9ed73c1508220388a5768b77329fc7c68962f07d4f249e5ac40766e78cee442e
+    source_lines:
+    - 5
+  - key: subrule-1.clause-b-2
+    kind: clause
+    label: (b.2)
+    parent_key: subrule-1
+    pinpoint: rule 5 (1) (b.2)
+    text: (b.2) in an application for an adoption order, in the municipality provided for under subsection
+      203 (1) of the Child, Youth and Family Services Act, 2017; or
+    text_sha256: 266c3b7bd61893a5b61c383c722c659c8e7d2d4ed4eb27176742f7b815423b27
+    source_lines:
+    - 6
+  - key: subrule-1.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-1
+    pinpoint: rule 5 (1) (c)
+    text: (c) in a municipality chosen by all parties, but only with the court’s permission given in advance
+      in that municipality. O. Reg. 114/99, r. 5 (1); O. Reg. 298/18, s. 6 (1); O. Reg. 42/21, s. 2 (1).
+    text_sha256: c4086d7b00b8ce0bd2fb36e6336987fe778409dbb90954b44fc467c0d8cfe529
+    source_lines:
+    - 7
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 5 (2)
+    heading: Starting case — danger to child or party
+    heading_source_line: 8
+    text: (2) Subject to sections 21.8 and 21.11 of the Courts of Justice Act, if there is immediate danger
+      that a child may be removed from Ontario or immediate danger to a child’s or party’s health or safety,
+      a party may start a case in any municipality and a motion may be heard in that municipality, but
+      the case shall be transferred to a municipality referred to in subrule (1) immediately after the
+      motion is heard, unless the court orders otherwise. O. Reg. 114/99, r. 5 (2).
+    text_sha256: c0f36a99bb398f71934842a34cd7371cc5249b9906afa0ac20bb72b9b7cba59d
+    source_lines:
+    - 9
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 5 (3)
+    heading: Clerk to refuse documents if case in wrong place
+    heading_source_line: 10
+    text: (3) The clerk shall refuse to accept an application for filing unless,
+    text_sha256: 0974ed87c9c57e17cf6c9500385fc6905e84026824f3090e947500130358d5da
+    source_lines:
+    - 11
+  - key: subrule-3.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-3
+    pinpoint: rule 5 (3) (a)
+    text: (a) the case is started in the municipality where a party resides;
+    text_sha256: ce357c2f85acfc8e854d69a44ab519f0388d460ac5dec27480d2dd787c05cebc
+    source_lines:
+    - 12
+  - key: subrule-3.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-3
+    pinpoint: rule 5 (3) (b)
+    text: (b) the case deals with decision-making responsibility, parenting time or contact with respect
+      to a child, or is a child protection case, and is started in the municipality where the child habitually
+      resides;
+    text_sha256: d0f9c47eaa359b9dbc43c514be68dea8f08da871294816acf54ef8743069c8ff
+    source_lines:
+    - 13
+  - key: subrule-3.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-3
+    pinpoint: rule 5 (3) (c)
+    text: (c) the case is started in a municipality chosen by all parties and the order permitting the
+      case to be started there is filed with the application; or
+    text_sha256: 99a91bf07d543e930f2e86ca0ca137a6526fc3e411e6c18a84f9213fd1a77503
+    source_lines:
+    - 14
+  - key: subrule-3.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-3
+    pinpoint: rule 5 (3) (d)
+    text: (d) the person asking to file the application says in writing that the case is one that is permitted
+      by clause (1) (b), (b.1) or (b.2) or subrule (2) to be started in that municipality. O. Reg. 114/99,
+      r. 5 (3); O. Reg. 42/21, s. 2 (2, 3); O. Reg. 172/25, s. 5.
+    text_sha256: 7e209bc435ae2b64556dd5f2903efc6e282a3829428814d73a45e38c39c8f9aa
+    source_lines:
+    - 15
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 5 (4)
+    heading: Place for steps other than enforcement
+    heading_source_line: 16
+    text: (4) All steps in the case, other than enforcement, shall take place in the municipality where
+      the case is started or transferred. O. Reg. 114/99, r. 5 (4).
+    text_sha256: 26a7b369ebe986f1a750fa9d4d3a5e6bd663ff75b7fd037137922f91ae10f1b3
+    source_lines:
+    - 17
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 5 (5)
+    heading: Place for enforcement — payment orders
+    heading_source_line: 18
+    text: (5) All steps in enforcement of a payment order, including a motion to suspend a support deduction
+      order, shall take place,
+    text_sha256: aeb4fdfcdc860a7b5abb5fc31a45f6c31c1c8d84740ec7ea1a4ce27f36cdcb71
+    source_lines:
+    - 19
+  - key: subrule-5.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-5
+    pinpoint: rule 5 (5) (a)
+    text: (a) in the municipality where the recipient resides;
+    text_sha256: a4be21915c16ac5b24c1fe9e6d84a67621fa2e22049469c596cb344b2cadaf6b
+    source_lines:
+    - 20
+  - key: subrule-5.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-5
+    pinpoint: rule 5 (5) (b)
+    text: (b) if the recipient does not reside in Ontario, in the municipality where the order is filed
+      with the court for enforcement;
+    text_sha256: eb16a50e7406bbe3ddc9ecb6005ad9d818c8147cb0b2d94723269e9d4b698a66
+    source_lines:
+    - 21
+  - key: subrule-5.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-5
+    pinpoint: rule 5 (5) (c)
+    text: (c) if the person enforcing the order so chooses, in the municipality where the payor resides;
+      or
+    text_sha256: 5bbdf9e775577e286ef7edb274e8cffdeb82ee9a7add891afba682e85e5911e1
+    source_lines:
+    - 22
+  - key: subrule-5.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-5
+    pinpoint: rule 5 (5) (d)
+    text: (d) in a motion under section 26 (income source dispute) of the Family Responsibility and Support
+      Arrears Enforcement Act, 1996, in the municipality where the income source resides. O. Reg. 114/99,
+      r. 5 (5); O. Reg. 322/13, s. 3.
+    text_sha256: 778071ed38388ec764f20e36e120157d219e7e4e033a5e31fd64446942959e32
+    source_lines:
+    - 23
+  - key: subrule-6
+    kind: subrule
+    label: (6)
+    pinpoint: rule 5 (6)
+    heading: Place for enforcement — other orders
+    heading_source_line: 24
+    text: (6) All steps in the enforcement of an order other than a payment order shall take place,
+    text_sha256: 6757edad2d29d9da42a8b5787feefee6cfb60594ae0070329758c2851e744c08
+    source_lines:
+    - 25
+  - key: subrule-6.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-6
+    pinpoint: rule 5 (6) (a)
+    text: (a) if the order involves decision-making responsibility, parenting time or contact with respect
+      to a child,
+    text_sha256: 10043baa6e37580b264d417b55fcea01c9b8e106d7cba463a1351b5d71ad62f5
+    source_lines:
+    - 26
+  - key: subrule-6.clause-a.subclause-i
+    kind: subclause
+    label: (i)
+    parent_key: subrule-6.clause-a
+    pinpoint: rule 5 (6) (a) (i)
+    text: (i) in the municipality where the child habitually resides, or
+    text_sha256: 95e84c399c508ab4df211b4ae9a1e7b45a63b47eb3cb04c43b5976d08e9a12a2
+    source_lines:
+    - 27
+  - key: subrule-6.clause-a.subclause-ii
+    kind: subclause
+    label: (ii)
+    parent_key: subrule-6.clause-a
+    pinpoint: rule 5 (6) (a) (ii)
+    text: (ii) if the child does not habitually reside in Ontario, in the municipality to which the child
+      has the closest connection;
+    text_sha256: a62d5e2b33ed487be29a01fbba6f9b7accbb01c6d825e54b58a7939c2bfce8ac
+    source_lines:
+    - 28
+  - key: subrule-6.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-6
+    pinpoint: rule 5 (6) (b)
+    text: (b) if the order involves property, in the municipality where the person enforcing the order
+      resides or the municipality where the property is located; or
+    text_sha256: 27346a751459579e63cdff2d60953327c528d1ec0e4ddadcd404b5064e0483a9
+    source_lines:
+    - 29
+  - key: subrule-6.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-6
+    pinpoint: rule 5 (6) (c)
+    text: (c) in a municipality chosen by all parties, but only with the court’s permission given in advance
+      in that municipality. O. Reg. 114/99, r. 5 (6); O. Reg. 42/21, s. 2 (4).
+    text_sha256: 1227684c4b21ef1c30ee6d71d8ec5e01f2587755c7dc610f2eb7720ea2f5983f
+    source_lines:
+    - 30
+  - key: subrule-6-1
+    kind: subrule
+    label: (6.1)
+    pinpoint: rule 5 (6.1)
+    heading: Filing writ with sheriff
+    heading_source_line: 31
+    text: (6.1) Despite subrules (5) and (6), a writ of seizure and sale (Form 28) may be filed with a
+      sheriff in a different municipality. O. Reg. 142/14, s. 3.
+    text_sha256: 83eac15aa0bbcfe477d12865fec41b3662dd484b8bf59b2fe50787fad850c968
+    source_lines:
+    - 32
+  - key: subrule-7
+    kind: subrule
+    label: (7)
+    pinpoint: rule 5 (7)
+    heading: Alternative place for enforcement — order enforced by contempt motion
+    heading_source_line: 33
+    text: (7) An order, other than a payment order, that is being enforced by a contempt motion may also
+      be enforced in the municipality in which the order was made. O. Reg. 114/99, r. 5 (7).
+    text_sha256: d7d122afbc9a1cb2f6e4a916691d9508d772dbb7440fb7f7ea87fc527c844d56
+    source_lines:
+    - 34
+  - key: subrule-7-1
+    kind: subrule
+    label: (7.1)
+    pinpoint: rule 5 (7.1)
+    heading: Place for enforcement — electronic writ
+    heading_source_line: 35
+    text: (7.1) A writ of seizure and sale that is issued electronically under rule 28 (seizure and sale),
+    text_sha256: f9a9097018f9d2f6f8f9a07c45027d363ab5366b37312b9079c7823a42605c9f
+    source_lines:
+    - 36
+  - key: subrule-7-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-7-1
+    pinpoint: rule 5 (7.1) (a)
+    text: (a) shall specify the municipality in which the enforcement is taking place under subrule (5),
+      (6) or (7), as the case may be; and
+    text_sha256: c8fa130f6b29447add572c1b8efde4901ee12e847fabcbff4448a24f0f0de297
+    source_lines:
+    - 37
+  - key: subrule-7-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-7-1
+    pinpoint: rule 5 (7.1) (b)
+    text: (b) is deemed to have been issued in that municipality. O. Reg. 142/14, s. 3.
+    text_sha256: 51458f10a816dce26afd4691a3accb1feebdc701061d5c0285a2a19e2581fd03
+    source_lines:
+    - 38
+  - key: subrule-8
+    kind: subrule
+    label: (8)
+    pinpoint: rule 5 (8)
+    heading: Transfer to another municipality
+    heading_source_line: 39
+    text: (8) If it is substantially more convenient to deal with a case or any step in the case in another
+      municipality, the court may, on motion, order that the case or step be transferred there. O. Reg.
+      114/99, r. 5 (8).
+    text_sha256: 15631a4258c5efca435324b0c8f37dd18a6cb327911a54870e9cb28a282cc92a
+    source_lines:
+    - 40
+  - key: subrule-9
+    kind: subrule
+    label: (9)
+    pinpoint: rule 5 (9)
+    heading: Change of place for child protection case
+    heading_source_line: 41
+    text: (9) Notice of a motion under subsection 91 (3) of the Child, Youth and Family Services Act,
+      2017 to transfer a case to a place within the jurisdiction of another children’s aid society shall
+      be served on the parties and the other children’s aid society, with the evidence in support of the
+      motion. O. Reg. 114/99, r. 5 (9); O. Reg. 298/18, s. 6 (2).
+    text_sha256: 400d0879a5b8205397d140ba27bdcaeade2ec83fa57f3726054a26f4673e2b0f
+    source_lines:
+    - 42
+as_of_date: 2026-08-26
+verified_on: 2026-08-30
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/990114#BK14

@@ -1,0 +1,174 @@
+rule_group_id: rule-group.coa-criminal-appeal-rules-43
+authority_id: authority.coa-criminal-appeal-rules
+number: '43'
+title: COMPENDIUMS
+order: 43
+status: in_force
+official_locator: https://www.ontariocourts.ca/coa/criminal-appeal-rules/#43_COMPENDIUMS
+provisions:
+- number: '43'
+  title: COMPENDIUMS
+  order: 43
+  status: in_force
+  text: |-
+    When Required
+    (1) Each of the parties to an appeal involving a transcript of 1000 pages or more shall serve and file a compendium.
+    (2) Parties to an appeal involving a transcript of less than 1000 pages may serve and file a compendium.
+    Format
+    (3) A compendium shall contain a table of contents and be set out in consecutively numbered pages and organized within consecutively numbered or lettered tabs.
+    (4) A compendium filed by the appellant shall be titled “Appellant’s Compendium”, and, when produced in paper format, it shall be bound front and back in yellow cover stock.
+    (5) A compendium filed by the respondent shall be titled “Respondent’s Compendium”, and, when produced in paper format, it shall be bound front and back in pink cover stock.
+    Contents
+    (6) Unless otherwise directed or ordered by a practice direction, the court or a judge:
+    (a) A compendium shall contain:
+    (i) Excerpts from the appeal book, transcript and books of authorities to which the party filing the compendium intends to refer in oral argument; and/or
+    (ii) Any slide presentation to which the party filing the compendium intends to refer in oral argument;
+    (b) A compendium may contain a two-page outline of the party’s anticipated oral argument; and
+    (c) A compendium shall not contain written submissions that supplement the party’s factum.
+    Serving and Filing
+    (7) Unless otherwise directed or ordered by a practice direction, the court or a judge, the compendium shall be served and filed at least five days before the appeal hearing date.
+    (8) Where a party seeks to serve and file a compendium later than five days before the appeal hearing date, the party shall serve the compendium on all other parties as soon as possible and thereafter shall seek leave of the panel at the appeal hearing to file the compendium.
+    (9) If leave is granted by the panel, the party shall file the compendium with the courtroom registrar.
+  text_sha256: 5409657123a2eba790c2a9cb01135273170f54e238d076181db732b3c04287fe
+  official_locator: https://www.ontariocourts.ca/coa/criminal-appeal-rules/#43_COMPENDIUMS
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 43 (1)
+    heading: When Required
+    heading_source_line: 1
+    text: (1) Each of the parties to an appeal involving a transcript of 1000 pages or more shall serve
+      and file a compendium.
+    text_sha256: 5e84033a04e05f6e6799899af4b5be46eb881a3b85dadda30ce9514e69195304
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 43 (2)
+    text: (2) Parties to an appeal involving a transcript of less than 1000 pages may serve and file a
+      compendium.
+    text_sha256: 3749bff86432fc52d4cde5fd97ee392a771a0bdb2f628a7ed90502641038ccf9
+    source_lines:
+    - 3
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 43 (3)
+    heading: Format
+    heading_source_line: 4
+    text: (3) A compendium shall contain a table of contents and be set out in consecutively numbered
+      pages and organized within consecutively numbered or lettered tabs.
+    text_sha256: 3670562b71f20f4b8500ae05f0eed275e95a8df8f8772a08cae6b2ced61af6d2
+    source_lines:
+    - 5
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 43 (4)
+    text: (4) A compendium filed by the appellant shall be titled “Appellant’s Compendium”, and, when
+      produced in paper format, it shall be bound front and back in yellow cover stock.
+    text_sha256: d1a150047415ef0bf279ff59cc9eb3d8b4d8e968bac588a9410e37e20ced64c7
+    source_lines:
+    - 6
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 43 (5)
+    text: (5) A compendium filed by the respondent shall be titled “Respondent’s Compendium”, and, when
+      produced in paper format, it shall be bound front and back in pink cover stock.
+    text_sha256: 5675d1472e93a6844da9899f8cb4cc3fb9fcbfde4955db4947e76fd9b331a64e
+    source_lines:
+    - 7
+  - key: subrule-6
+    kind: subrule
+    label: (6)
+    pinpoint: rule 43 (6)
+    heading: Contents
+    heading_source_line: 8
+    text: '(6) Unless otherwise directed or ordered by a practice direction, the court or a judge:'
+    text_sha256: 84863d48f99eb828361addd48142f5a27ecf3d2cc053f4009b99ed9f9ed23db6
+    source_lines:
+    - 9
+  - key: subrule-6.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-6
+    pinpoint: rule 43 (6) (a)
+    text: '(a) A compendium shall contain:'
+    text_sha256: 24e20ea27a7c7e452ee100592ddbce315c0acf97570b801d69b77b17eba16ca3
+    source_lines:
+    - 10
+  - key: subrule-6.clause-a.subclause-i
+    kind: subclause
+    label: (i)
+    parent_key: subrule-6.clause-a
+    pinpoint: rule 43 (6) (a) (i)
+    text: (i) Excerpts from the appeal book, transcript and books of authorities to which the party filing
+      the compendium intends to refer in oral argument; and/or
+    text_sha256: 0a6495b0572910fe3a57941d6f1bb000a55fcea4c561f779a894e3a3f13130d4
+    source_lines:
+    - 11
+  - key: subrule-6.clause-a.subclause-ii
+    kind: subclause
+    label: (ii)
+    parent_key: subrule-6.clause-a
+    pinpoint: rule 43 (6) (a) (ii)
+    text: (ii) Any slide presentation to which the party filing the compendium intends to refer in oral
+      argument;
+    text_sha256: 1868abce34084c94c8cb32ef1403373ddedade28430268f57f2ef97023a72bc4
+    source_lines:
+    - 12
+  - key: subrule-6.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-6
+    pinpoint: rule 43 (6) (b)
+    text: (b) A compendium may contain a two-page outline of the party’s anticipated oral argument; and
+    text_sha256: 5bcd60ba63d46c1c5524e09f5262029073af87a402fc9aef2233d62a545dc607
+    source_lines:
+    - 13
+  - key: subrule-6.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-6
+    pinpoint: rule 43 (6) (c)
+    text: (c) A compendium shall not contain written submissions that supplement the party’s factum.
+    text_sha256: 560133df56d8b9789733c53d4bcfc2724be44bf5d3a859c35597dc26b111dc25
+    source_lines:
+    - 14
+  - key: subrule-7
+    kind: subrule
+    label: (7)
+    pinpoint: rule 43 (7)
+    heading: Serving and Filing
+    heading_source_line: 15
+    text: (7) Unless otherwise directed or ordered by a practice direction, the court or a judge, the
+      compendium shall be served and filed at least five days before the appeal hearing date.
+    text_sha256: d597c67d7c0a437f5a67d1ca8ac786d37d3533dea9bbba4a6365bfbb1a576517
+    source_lines:
+    - 16
+  - key: subrule-8
+    kind: subrule
+    label: (8)
+    pinpoint: rule 43 (8)
+    text: (8) Where a party seeks to serve and file a compendium later than five days before the appeal
+      hearing date, the party shall serve the compendium on all other parties as soon as possible and
+      thereafter shall seek leave of the panel at the appeal hearing to file the compendium.
+    text_sha256: 896f45ba17c3543db076e2853773945524ab0f3f3f34567a48da8a3c24201e07
+    source_lines:
+    - 17
+  - key: subrule-9
+    kind: subrule
+    label: (9)
+    pinpoint: rule 43 (9)
+    text: (9) If leave is granted by the panel, the party shall file the compendium with the courtroom
+      registrar.
+    text_sha256: 8a6fe16c8f7d4128c0f9cbc0c1f5415559e3d69c002194d2ca85cd1b4cb5be3b
+    source_lines:
+    - 18
+as_of_date: &id001 2026-09-01
+verified_on: *id001
+verification_status: verified
+official_source: https://www.ontariocourts.ca/coa/criminal-appeal-rules/#43_COMPENDIUMS

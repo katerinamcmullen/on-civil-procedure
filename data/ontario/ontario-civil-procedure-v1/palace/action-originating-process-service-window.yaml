@@ -1,0 +1,56 @@
+issue_id: issue.action-originating-process-service-window
+name: Action originating-process service window
+scope: >-
+  Six-month service periods for an action commenced by statement of claim or
+  notice of action, including joint service of the latter with the statement
+  of claim, under Rule 14.08.
+aliases:
+  - serve statement claim within six months issue
+  - notice action claim served together six months
+  - originating process action service deadline
+  - six month claim service window
+stages:
+  - serving action originating process after issuance
+postures:
+  - the action began by statement of claim
+  - the action began by notice of action
+  - the notice and statement of claim await joint service
+entry_cues:
+  - six months from statement-of-claim issuance
+  - six months from notice-of-action issuance
+  - serve notice and statement together
+governing_tests:
+  - Was the action commenced by statement of claim or notice of action?
+  - What was the applicable originating process's issue date?
+  - Was service completed within six months after that issue date?
+  - For a notice of action, were the notice and statement of claim served together?
+factual_forks:
+  - Statement-of-claim actions measure six months from claim issuance.
+  - Notice-of-action cases measure from notice issuance and require joint service.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.registrar-originating-process-issuance
+  - relation: affects
+    target_kind: issue
+    target_id: issue.service
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-14.08
+completeness_items:
+  - Statement-of-claim trigger, period, and issue-date anchor under subrule 14.08 (1).
+  - >-
+    Notice-of-action trigger, both documents, joint service, period, and anchor
+    under subrule 14.08 (2).
+limits:
+  - >-
+    This room does not determine effective issuance or service, calculate a
+    calendar date, extend time, assess expiry, or decide consequences.
+  - >-
+    It does not create or link form records, issue or serve documents, calculate
+    a deadline, obtain an extension, or make an order.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK125

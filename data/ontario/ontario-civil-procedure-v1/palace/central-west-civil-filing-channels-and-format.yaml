@@ -1,0 +1,58 @@
+issue_id: issue.central-west-civil-filing-channels-and-format
+name: Central West civil filing channels and format
+scope: >-
+  Regional format acceptance, portal selection, bounded alternate-filing
+  routes, fees, and courthouse delivery of civil motion confirmations.
+stages:
+  - selecting and completing a Central West civil filing route
+postures:
+  - an ordinary civil document is ready for electronic filing
+  - urgent, near-date, accessibility, or legally directed alternate filing applies
+  - a civil motion confirmation is ready for trial-office delivery
+factual_forks:
+  - >-
+    Noncompliance with Rules 4.01 to 4.12 or the regional font, spacing,
+    margin, or page limits prevents filing and Case Center upload.
+  - >-
+    Civil Claims Online or Civil Submissions Online is used as appropriate
+    under the Rules; otherwise the document is rejected.
+  - >-
+    Email or in-person filing is confined to urgency with an urgent-hearing
+    request, a court date or filing deadline under five business days away,
+    accessibility requirements, or a court order or statutory requirement.
+  - A required fee is paid when the fee-bearing document is submitted.
+  - >-
+    A civil-motion confirmation is emailed to the location-specific trial
+    office rather than filed through the ordinary portal route.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.central-west-case-center-lifecycle-and-release
+  - relation: affects
+    target_kind: issue
+    target_id: issue.civil-claims-online-portal
+  - relation: affects
+    target_kind: issue
+    target_id: issue.civil-submissions-online-portal
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-west-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-west-pd-2-to-10-civil-filing
+completeness_items:
+  - Format and length acceptance gate.
+  - Ordinary portal route and five alternate-filing circumstances.
+  - Fee timing and civil motion confirmation delivery route.
+limits:
+  - This room does not determine compliance, urgency, accessibility needs, fees, or portal eligibility.
+  - It does not file, issue, pay for, reject, or transmit a document.
+coverage: reviewed
+as_of_date: 2026-06-01
+verified_on: 2026-08-13
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-for-the-central-west-region/#B_Filing_Court_Documents

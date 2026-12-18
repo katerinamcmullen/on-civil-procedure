@@ -1,0 +1,65 @@
+issue_id: issue.toronto-construction-written-motion-and-filing-route
+name: Toronto construction written-motion and filing route
+scope: >-
+  Without-notice, consent, and unopposed eligibility, written-or-appearance
+  choice, file-number treatment, Toronto and non-Toronto channels, urgency,
+  filing prerequisites, and possible oral conversion for a construction-lien
+  motion before an associate judge.
+stages:
+  - selecting and filing a construction-lien written-motion route
+postures:
+  - the motion is without notice, on consent, or confirmed unopposed
+  - an existing lien action does or does not exist
+  - a non-Toronto action seeks leave for a Toronto hearing
+  - the motion is urgent or may require oral adjudication
+factual_forks:
+  - Every affected person must consent or confirm non-opposition on those routes.
+  - Appearance and written routes are available, with non-urgent writing encouraged.
+  - A written motion waits for bookmarked and searchable filed material.
+  - An existing action controls the file; otherwise the court assigns a general number.
+  - >-
+    A non-Toronto action uses only the construction email, identifies that
+    status, and later files its material and any endorsement where the action began.
+  - >-
+    Urgency adds the request form, time-sensitive portal flag, an explanation
+    including pending dates, possible rejection, and construction-email notice.
+  - The associate judge may convert the matter to an oral hearing.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.toronto-construction-motion-and-hearing-materials
+  - relation: affects
+    target_kind: issue
+    target_id: issue.motion-notice-service-and-without-notice-orders
+  - relation: affects
+    target_kind: issue
+    target_id: issue.ontario-courts-public-portal
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-construction-11-to-13-written-motion-route
+completeness_items:
+  - Without-notice, all-affected-person consent, and confirmed-unopposed routes.
+  - Appearance alternative and encouraged non-urgent writing.
+  - Filed, bookmarked, searchable material before hearing.
+  - Existing action and no-action file-number treatment.
+  - Toronto, no-action, and non-Toronto filing channels and later local filing.
+  - Urgency additions and possible oral conversion.
+limits:
+  - >-
+    This room does not interpret the Act, identify every affected person,
+    establish consent or non-opposition, determine urgency, leave, or oral need.
+  - >-
+    It does not give notice, obtain consent, prepare, bookmark, file, email,
+    assign a file number, convert, schedule, hear, or decide a motion.
+coverage: reviewed
+as_of_date: 2025-10-14
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-toronto-region/#J_Procedures_for_Actions_Governed_by_the_Construction_Act

@@ -1,0 +1,60 @@
+issue_id: issue.simplified-procedure-summary-trial-and-judgment
+name: Simplified procedure summary trial and judgment
+scope: >-
+  Managed trial sequence, evidence by affidavit and Rule 31.11, examinations,
+  time variation, notice, attendance, and judgment under Rule 76.12.
+aliases:
+  - Rule 76 summary trial sequence
+  - evidence by affidavit cross-examination simplified trial
+  - five-day maximum and ten-day examination notice
+stages:
+  - conducting simplified trial
+postures:
+  - parties present affidavit and Rule 31.11 evidence
+  - a party intends to examine an affidavit deponent
+  - the judge considers varying allocated time
+entry_cues:
+  - opening evidence examination reply and argument
+  - trial management plan controls
+  - deponent attendance arranged by filing party
+  - judgment after conclusion
+governing_tests:
+  - What sequence does the approved management plan require for openings, plaintiff and defence evidence, examinations, reply, and argument?
+  - Is plaintiff reply evidence supported by trial-judge leave?
+  - Does any varied allocation preserve the five-day trial maximum?
+  - Did an examining party give at least 10 days notice so the filing party could arrange the deponent’s attendance?
+  - Has trial concluded, requiring judgment?
+factual_forks:
+  - Each side presents affidavit and Rule 31.11 evidence followed by adverse cross-examination and possible re-examination.
+  - Plaintiff reply evidence needs leave.
+  - The judge may move time within the plan but not beyond a five-day trial.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.simplified-procedure-trial-management-plan
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.simplified-procedure-cost-and-disbursement-caps
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.simplified-procedure-low-award-cost-consequences
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-76.12
+completeness_items:
+  - Managed trial sequence under subrule 76.12 (1).
+  - Time variation within five-day ceiling under subrule 76.12 (2).
+  - Ten-day examination notice and attendance under subrule 76.12 (3).
+  - Judgment after trial under subrule 76.12 (4).
+limits:
+  - >-
+    This room does not admit evidence, grant reply leave, allocate or vary
+    trial time, determine notice sufficiency, or decide the judgment.
+  - >-
+    It does not present evidence, conduct examinations or argument, arrange
+    attendance, or issue judgment.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK744

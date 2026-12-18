@@ -1,0 +1,74 @@
+issue_id: issue.directing-a-reference
+name: Directing a reference
+scope: >-
+  The references governed by Rules 54 and 55, when a judge may direct a
+  reference, who may conduct it, and the required and permitted contents of
+  the directing order under Rules 54.01 to 54.04.
+aliases:
+  - Rule 54 directing a reference
+  - Rule 54.02 reference of proceeding or issue
+  - Rule 54.04 order directing reference
+stages:
+  - during the proceeding
+  - disposition
+postures:
+  - a reference of the whole proceeding or an issue is proposed
+  - a listed accounts, sale, appointment, conduct, or enforcement issue is in dispute
+  - the person who may conduct the reference is being identified
+  - an order directing the reference is being settled
+entry_cues:
+  - Rule 54.01 application of Rules 54 and 55
+  - Rule 54.02 grounds and listed issue references
+  - Rule 54.03 choice of referee and remuneration
+  - Rule 54.04 contents and effect of the directing order
+governing_tests:
+  - Is the reference directed under Rule 54.02, another rule, or a statute?
+  - Is a right to have the issue tried by a jury engaged?
+  - Does a ground or listed issue in Rule 54.02 authorize the reference?
+  - Is the proposed referee within a category permitted by Rule 54.03?
+  - Does the directing order identify the reference and who will conduct it?
+factual_forks:
+  - A whole-proceeding or issue reference under subrule 54.02 (1) requires one of three stated grounds.
+  - A reference under subrule 54.02 (2) is limited to five listed issue types.
+  - A person agreed on by the parties becomes an officer of the directing court for the reference.
+  - An associate judge's or registrar's directing order cannot require a report back.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.judgment-orders-and-costs
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.motions-and-reports-on-a-reference
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.reference-directions-and-participation
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-54.01
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-54.02
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-54.03
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-54.04
+completeness_items:
+  - The application of Rules 54 and 55 under Rule 54.01.
+  - The three grounds and five listed issue types under Rule 54.02, subject to any jury-trial right.
+  - Permitted referees and agreed-referee remuneration under Rule 54.03.
+  - Required and permitted order contents, report-back limit, and referee powers under Rule 54.04.
+limits:
+  - >-
+    This room does not decide whether consent exists, an examination or
+    investigation is prolonged or inconvenient, an issue is substantial, or
+    a jury-trial right applies.
+  - >-
+    It does not direct a reference, select or remunerate a referee, interpret
+    an authorizing statute, or cover the conduct of a reference under Rule 55.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK520

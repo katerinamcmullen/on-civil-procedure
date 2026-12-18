@@ -1,0 +1,72 @@
+issue_id: issue.court-of-appeal-leave-motion
+name: Court of Appeal leave motion
+scope: >-
+  Written procedure, notice, materials, authority books, response, reply,
+  hearing, grant, joined-appeal routes, and the single-judge statutory exclusion
+  for Court of Appeal leave under Rule 61.03.1.
+aliases:
+  - Rule 61.03.1 leave to appeal
+  - Court of Appeal written leave motion
+  - Court of Appeal leave sequence
+stages:
+  - seeking leave before an appeal
+  - exchanging written leave materials
+  - after leave is granted
+postures:
+  - the moving party seeks Court of Appeal leave
+  - the responding party delivers a factum or supplemental record
+  - a new issue may require a reply factum
+  - leave is sought from a single judge under BIA paragraph 193 (e) or CCAA section 13
+entry_cues:
+  - written leave motion without attendance
+  - fifteen-day service and five-day filing
+  - thirty twenty-five and conditional ten-day materials
+  - oral hearing ordered after written review
+  - BIA or CCAA single-judge leave uses Rule 61.16 instead
+governing_tests:
+  - Does Rule 61.03.1 govern this Court of Appeal leave route?
+  - Were the notice, moving materials, response, and any conditional reply delivered in sequence?
+  - Were optional books of authorities served and filed with proof of service?
+  - Is this a BIA or CCAA single-judge leave motion excluded by subrule (20)?
+  - Did the court order an oral hearing or grant leave?
+  - Is this an ordinary leave motion or a joined-appeal route?
+factual_forks:
+  - A reply is available only when the response raises an unaddressed issue.
+  - The written default may become an oral hearing by court order.
+  - Joined appeals use the hearing panel rather than the ordinary subrules (1) to (16) sequence.
+  - BIA paragraph 193 (e) and CCAA section 13 single-judge leave motions use Rule 61.16 with necessary modifications.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.appeals-and-review
+  - relation: alternative_to
+    target_kind: issue
+    target_id: issue.divisional-court-leave-motion
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.appeal-commencement-and-jurisdiction-notice
+  - relation: affects
+    target_kind: issue
+    target_id: issue.appeal-delay-dismissal
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-61.03.1
+completeness_items:
+  - Written default, notice, and filing under subrules 61.03.1 (1) to (3).
+  - Moving, responding, and reply materials, including books of authorities, under subrules 61.03.1 (4) to (13).
+  - Hearing date, oral-hearing exception, and post-leave notice under subrules 61.03.1 (14) to (16).
+  - Joined appeal and cross-appeal routes under subrules 61.03.1 (17) to (19).
+  - Single-judge BIA and CCAA exclusion under subrule 61.03.1 (20).
+limits:
+  - >-
+    This room does not decide whether Court of Appeal leave is required or
+    available, whether another statute changes the period, or whether leave
+    should be granted.
+  - >-
+    It does not calculate dates, draft or file materials, select evidence, or
+    interpret the external statutes mentioned by the Rule.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK608

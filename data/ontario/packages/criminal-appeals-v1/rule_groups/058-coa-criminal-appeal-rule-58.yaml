@@ -1,0 +1,186 @@
+rule_group_id: rule-group.coa-criminal-appeal-rules-58
+authority_id: authority.coa-criminal-appeal-rules
+number: '58'
+title: APPEAL BOOKS
+order: 58
+status: in_force
+official_locator: https://www.ontariocourts.ca/coa/criminal-appeal-rules/#58_APPEAL_BOOKS
+provisions:
+- number: '58'
+  title: APPEAL BOOKS
+  order: 58
+  status: in_force
+  text: |-
+    Preparation of Appeal Book by Attorney General
+    (1) The Registrar shall request the Attorney General to prepare the appeal books for the use of the court and the appellant.
+    Contents of Appeal Book
+    (2) The appeal book shall contain, in the following order:
+    (a) A table of contents describing each document by its nature and date, and in the case of an exhibit, by exhibit number or letter;
+    (b) A copy of the notice of appeal and any supplementary notice of appeal;
+    (c) A copy of the information or indictment, including all endorsements;
+    (d) A copy of the formal order or decision appealed from, if any, as signed and entered;
+    (e) A copy of the reasons for judgment and any other rulings relevant to an issue on the appeal, if not included in the transcripts ordered, together with a further typed or printed copy if the reasons and/or ruling(s) are/is handwritten;
+    (f) Copies of any exhibits capable of reproduction, whether in paper or electronic format, filed at the trial that are relevant to an issue on the appeal;
+    (g) Where the appeal is or includes an appeal against sentence, copies of the pre-sentence report (if any), the criminal record of the person who has been sentenced (if any), and any exhibits capable of reproduction, whether in paper or electronic format, filed on the sentencing proceedings that are relevant to an issue on the appeal;
+    (h) Where the appeal is from the decision of a Superior Court of Justice judge not sitting as a trial judge, a copy of all material relevant to the application or appeal that was before the Superior Court of Justice, including the reasons for judgment from the Ontario Court of Justice that were reviewed by or appealed to the Superior Court of Justice (with a further typed or printed copy if the reasons are handwritten), the notice of appeal or application, the factums and the transcript of the proceedings in the Ontario Court of Justice as it was submitted on appeal or application to the Superior Court of Justice.
+    (i) A copy of all transcripts ordered and obtained under rule 57; and
+    (j) A copy of any notice of constitutional question served in accordance with s. 109 of the Courts of Justice Act and proof of service upon the Attorney General and the Attorney General of Canada.
+    Attorney General to Provide Copies of Appeal Books
+    (3) The Attorney General shall deliver the appeal book to the appellant and file the appeal book with the Registrar.
+    Registrar May Excuse Compliance
+    (4) A judge or the Registrar may, in an appropriate case, excuse the Attorney General from complying with some or all of the requirements of this rule.
+  text_sha256: 7097c9ae0b49506ae0dff1c7df795788cfd2f7d5cd29ee5626ecf219cb35a276
+  official_locator: https://www.ontariocourts.ca/coa/criminal-appeal-rules/#58_APPEAL_BOOKS
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 58 (1)
+    heading: Preparation of Appeal Book by Attorney General
+    heading_source_line: 1
+    text: (1) The Registrar shall request the Attorney General to prepare the appeal books for the use
+      of the court and the appellant.
+    text_sha256: 8b35ac2dedbd1d21f6ee1bd842c524ce366613a8818c1f320c2cac6c79cebc3b
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 58 (2)
+    heading: Contents of Appeal Book
+    heading_source_line: 3
+    text: '(2) The appeal book shall contain, in the following order:'
+    text_sha256: 0faee09256fd41fb826ed54efa35fff252ffa5e16313b72d0543e534a9ad455d
+    source_lines:
+    - 4
+  - key: subrule-2.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-2
+    pinpoint: rule 58 (2) (a)
+    text: (a) A table of contents describing each document by its nature and date, and in the case of
+      an exhibit, by exhibit number or letter;
+    text_sha256: cbe7acf45da1fa2b6568dcf79b29954568bdb614b9b1827e961fedabf8423eac
+    source_lines:
+    - 5
+  - key: subrule-2.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-2
+    pinpoint: rule 58 (2) (b)
+    text: (b) A copy of the notice of appeal and any supplementary notice of appeal;
+    text_sha256: d96193c5f923bddbad39dbeab280be2c69c92da018238518d77dc0b04a9ecd22
+    source_lines:
+    - 6
+  - key: subrule-2.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-2
+    pinpoint: rule 58 (2) (c)
+    text: (c) A copy of the information or indictment, including all endorsements;
+    text_sha256: 25983a94758955ee201d3a935f6c0360d3e7108ba3407751a9443828cbef8db1
+    source_lines:
+    - 7
+  - key: subrule-2.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-2
+    pinpoint: rule 58 (2) (d)
+    text: (d) A copy of the formal order or decision appealed from, if any, as signed and entered;
+    text_sha256: fb8372342509a61a265c67311ff33814b44aaf5de1f63a29ab3d793e05268b51
+    source_lines:
+    - 8
+  - key: subrule-2.clause-e
+    kind: clause
+    label: (e)
+    parent_key: subrule-2
+    pinpoint: rule 58 (2) (e)
+    text: (e) A copy of the reasons for judgment and any other rulings relevant to an issue on the appeal,
+      if not included in the transcripts ordered, together with a further typed or printed copy if the
+      reasons and/or ruling(s) are/is handwritten;
+    text_sha256: 4306a682952646b851f336aed0d3e154b94d3e942e99186d5deec94c50b07850
+    source_lines:
+    - 9
+  - key: subrule-2.clause-f
+    kind: clause
+    label: (f)
+    parent_key: subrule-2
+    pinpoint: rule 58 (2) (f)
+    text: (f) Copies of any exhibits capable of reproduction, whether in paper or electronic format, filed
+      at the trial that are relevant to an issue on the appeal;
+    text_sha256: 76b60698bdd1e03155c0b08c8a1461a9de38c08d23410a4f5b4581bbda0cf222
+    source_lines:
+    - 10
+  - key: subrule-2.clause-g
+    kind: clause
+    label: (g)
+    parent_key: subrule-2
+    pinpoint: rule 58 (2) (g)
+    text: (g) Where the appeal is or includes an appeal against sentence, copies of the pre-sentence report
+      (if any), the criminal record of the person who has been sentenced (if any), and any exhibits capable
+      of reproduction, whether in paper or electronic format, filed on the sentencing proceedings that
+      are relevant to an issue on the appeal;
+    text_sha256: d0152697f38fa9859b87740a82e319a54ce67c0d51a748b7e5583fa60040e5dc
+    source_lines:
+    - 11
+  - key: subrule-2.clause-h
+    kind: clause
+    label: (h)
+    parent_key: subrule-2
+    pinpoint: rule 58 (2) (h)
+    text: (h) Where the appeal is from the decision of a Superior Court of Justice judge not sitting as
+      a trial judge, a copy of all material relevant to the application or appeal that was before the
+      Superior Court of Justice, including the reasons for judgment from the Ontario Court of Justice
+      that were reviewed by or appealed to the Superior Court of Justice (with a further typed or printed
+      copy if the reasons are handwritten), the notice of appeal or application, the factums and the transcript
+      of the proceedings in the Ontario Court of Justice as it was submitted on appeal or application
+      to the Superior Court of Justice.
+    text_sha256: 176b80aa0be625cfa0aedfbfd721c7b6e28520911d16bd8eacb8443aeb20408b
+    source_lines:
+    - 12
+  - key: subrule-2.clause-i
+    kind: clause
+    label: (i)
+    parent_key: subrule-2
+    pinpoint: rule 58 (2) (i)
+    text: (i) A copy of all transcripts ordered and obtained under rule 57; and
+    text_sha256: 686bda85bc105571bac6fa5744925980623f1a52ac05e26ec8758bf18aa4e99b
+    source_lines:
+    - 13
+  - key: subrule-2.clause-j
+    kind: clause
+    label: (j)
+    parent_key: subrule-2
+    pinpoint: rule 58 (2) (j)
+    text: (j) A copy of any notice of constitutional question served in accordance with s. 109 of the
+      Courts of Justice Act and proof of service upon the Attorney General and the Attorney General of
+      Canada.
+    text_sha256: 9c5797a58dd8fec74d44fe36998619f795afe7a9569159e8059c642dd85fa908
+    source_lines:
+    - 14
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 58 (3)
+    heading: Attorney General to Provide Copies of Appeal Books
+    heading_source_line: 15
+    text: (3) The Attorney General shall deliver the appeal book to the appellant and file the appeal
+      book with the Registrar.
+    text_sha256: 940e8875168e58f729bde962d8c86f9cfa9a44a954861d47161e6d87245210b7
+    source_lines:
+    - 16
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 58 (4)
+    heading: Registrar May Excuse Compliance
+    heading_source_line: 17
+    text: (4) A judge or the Registrar may, in an appropriate case, excuse the Attorney General from complying
+      with some or all of the requirements of this rule.
+    text_sha256: 83397a42c5df4fe2142d844983e70067eabb30ae12e3554b800e02876bc90dcb
+    source_lines:
+    - 18
+as_of_date: &id001 2026-09-01
+verified_on: *id001
+verification_status: verified
+official_source: https://www.ontariocourts.ca/coa/criminal-appeal-rules/#58_APPEAL_BOOKS

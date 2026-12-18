@@ -1,0 +1,59 @@
+issue_id: issue.sheriff-seized-property-ownership-claim
+name: Sheriff-seized property ownership claim
+scope: >-
+  Notice of a third-party claim to property or proceeds taken or intended to be
+  taken by a sheriff, creditor responses, and release on admissions under
+  subrules 60.13 (1) to (3).
+aliases:
+  - Rule 60.13 ownership claim
+  - third-party claim to seized property
+  - sheriff property claim and creditor response
+stages:
+  - before or after a sheriff takes property
+  - after the sheriff receives a third-party claim
+  - during creditor admission or dispute responses
+postures:
+  - a person claims property or proceeds targeted against another person
+  - the sheriff notifies creditors with filed enforcement processes
+  - creditors admit, dispute, or do not respond to the claim
+entry_cues:
+  - property or proceeds taken or intended to be taken by a sheriff
+  - claimant notice and address for service
+  - creditor notice and seven-day written response
+  - release of property after the required admissions
+governing_tests:
+  - Does the claim concern property or proceeds targeted in enforcement against another person?
+  - Did the claimant give the sheriff notice of the claim and an address for service?
+  - Did the sheriff notify every creditor with a filed enforcement process?
+  - Which creditors admitted, disputed, or did not respond within seven days after receipt?
+factual_forks:
+  - The claim may concern property already taken or only intended to be taken.
+  - Every creditor with a filed enforcement process receives notice and has a seven-day response period.
+  - Release follows either unanimous admissions or the directing creditor's admission without another creditor's dispute.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.enforcement
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.sheriff-property-claim-interpleader-route
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-60.13
+completeness_items:
+  - Claimant notice and address for service under subrule 60.13 (1).
+  - Sheriff notice and creditor response under subrule 60.13 (2).
+  - The two admission routes to release under subrule 60.13 (3).
+limits:
+  - >-
+    This room does not determine ownership, whether a claim is valid, whether
+    notice was received, or whether a creditor response amounts to an admission
+    or dispute.
+  - >-
+    It does not give notice, calculate the seven-day period, release property,
+    or commence an interpleader proceeding.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK596

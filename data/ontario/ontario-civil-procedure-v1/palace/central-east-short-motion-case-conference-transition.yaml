@@ -1,0 +1,63 @@
+issue_id: issue.central-east-short-motion-case-conference-transition
+name: Central East short-motion case-conference transition
+scope: >-
+  The abolition of the mandatory short-motion case conference and the
+  cancellation, conversion, aide-memoire, default, costs, and appearance rules
+  for a conference already scheduled solely to obtain a short-motion date.
+stages:
+  - resolving a previously scheduled short-motion case conference
+postures:
+  - a case conference was scheduled solely to obtain a short-motion date
+  - both parties consent to cancellation or conversion
+  - the conference remains scheduled and an aide memoire is due
+factual_forks:
+  - The mandatory conference requirement no longer applies.
+  - Timely consent may cancel the conference or convert it to a short motion.
+  - Without timely cancellation or conversion, the conference proceeds.
+  - A timely aide memoire from a party keeps the conference on the list.
+  - A defaulting party may face costs.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: alternative_to
+    target_kind: issue
+    target_id: issue.central-east-short-motion-and-application
+  - relation: affects
+    target_kind: issue
+    target_id: issue.central-east-civil-case-conference-request-and-readiness
+  - relation: affects
+    target_kind: issue
+    target_id: issue.case-center-scope-uploads-and-deadlines
+  - relation: affects
+    target_kind: issue
+    target_id: issue.computation-and-extension-of-time
+  - relation: affects
+    target_kind: issue
+    target_id: issue.costs-discretion-and-factors
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-east-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-east-pd-40-to-42
+completeness_items:
+  - Abolition of the mandatory conference before obtaining a short-motion date.
+  - Consent cancellation and conversion routes and their 15-business-day deadline.
+  - Default continuation of the existing conference.
+  - Seven-day aide-memoire content, filing, and Case Center requirements.
+  - Cancellation, hearing, and possible costs consequences for non-filing.
+  - Party, registrar, and judicial appearance times under the transition.
+limits:
+  - >-
+    This room does not determine consent, calculate a deadline, assess an aide
+    memoire, or decide whether costs should be awarded.
+  - >-
+    It does not cancel, convert, schedule, file, upload, join, vet, hear, or
+    award costs, and it does not provide a template or form.
+coverage: reviewed
+as_of_date: 2026-07-07
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-for-the-central-east-region/#5_Short_MotionsApplications_One_hour_or_less

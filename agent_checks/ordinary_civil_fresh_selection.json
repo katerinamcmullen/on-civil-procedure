@@ -1,0 +1,48 @@
+{
+  "version": "ordinary-civil-fresh-selection-v1",
+  "selection_basis": "One challenge-stratified random draw from the 258 unused eligible questions in the frozen development bank; retain the preceding pilot\u2019s challenge counts. Chosen before reading this draw\u2019s oracles or generating answers. No replacement based on expected difficulty, source gaps or results. Fresh to candidate execution, not an independent or representative holdout.",
+  "random_seed": 20260905,
+  "challenge_counts": {
+    "ambiguous": 6,
+    "false": 5,
+    "mixed": 5,
+    "true": 14
+  },
+  "excluded_previous_selection": "ordinary_civil_pilot.json",
+  "diagnostic_only_scenarios": {
+    "ordinary-12": "Needs an independent LTB answer oracle.",
+    "ordinary-44": "Needs destination and treaty evidence for comparative scoring."
+  },
+  "scenario_ids": [
+    "ordinary-04",
+    "ordinary-14",
+    "ordinary-23",
+    "ordinary-24",
+    "ordinary-33",
+    "ordinary-38",
+    "ordinary-39",
+    "ordinary-40",
+    "ordinary-59",
+    "ordinary-63",
+    "ordinary-65",
+    "ordinary-68",
+    "ordinary-98",
+    "ordinary-99",
+    "ordinary-102",
+    "ordinary-109",
+    "ordinary-118",
+    "ordinary-125",
+    "ordinary-127",
+    "ordinary-130",
+    "ordinary-133",
+    "ordinary-153",
+    "ordinary-173",
+    "ordinary-180",
+    "ordinary-189",
+    "ordinary-207",
+    "ordinary-250",
+    "ordinary-284",
+    "ordinary-288",
+    "ordinary-299"
+  ]
+}

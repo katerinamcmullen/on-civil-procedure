@@ -1,0 +1,55 @@
+issue_id: issue.toronto-commercial-list-scheduling-record-and-timetable
+name: Toronto Commercial List scheduling record and timetable
+scope: >-
+  Court title, complete scheduling submission, signatures, urgent notice, case
+  timetable, schedule-dispute, built-in timing, recovery, and cost-consequence
+  requirements for Commercial List attendances.
+stages:
+  - requesting a Commercial List attendance
+  - establishing or maintaining a case timetable
+postures:
+  - a hearing, scheduling appointment, or case conference is requested
+  - not all counsel can sign the same scheduling submission
+  - the timetable is unavailable initially, disputed, or missed
+factual_forks:
+  - Every attendance uses a complete scheduling submission with signatures or an explanation.
+  - A case-managed or requested matter should use a case timetable.
+  - An unresolved schedule goes to the supervising judge in chambers.
+  - A missed timetable is restored promptly and may produce costs consequences.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.toronto-commercial-list-dates-urgency-and-time-estimates
+  - relation: affects
+    target_kind: issue
+    target_id: issue.timetable-amendment-and-noncompliance
+  - relation: affects
+    target_kind: issue
+    target_id: issue.toronto-ocpp-and-case-center-routing
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-commercial-18-to-22-scheduling-record-and-timetable
+completeness_items:
+  - Commercial List court title and hearing-recipient wording.
+  - Complete scheduling submission, signatures, explanation, and urgent notice.
+  - Case timetable trigger, timing, and next-attendance delivery.
+  - Dispute, advance completion, slippage allowance, recovery, and costs routes.
+limits:
+  - >-
+    This room does not assess completeness, signatures, urgency, agreement,
+    timing adequacy, noncompliance, or costs.
+  - >-
+    It does not provide a form, prepare or submit a request or timetable,
+    schedule chambers, restore a deadline, or award costs.
+coverage: reviewed
+as_of_date: 2025-10-14
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-toronto-region/#G7_Court_Documents

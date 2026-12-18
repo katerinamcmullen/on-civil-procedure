@@ -1,0 +1,52 @@
+issue_id: issue.additional-estate-mediation-session
+name: Additional estate mediation session
+scope: >-
+  Consensual additional-session order, necessary directions, and adapted reuse
+  of the applicable selection-through-outcome rules under Rules 75.1.13 and
+  75.2.10.
+aliases:
+  - additional estate mediation session
+  - consent order for another mediation
+  - repeat mandatory mediation procedure
+  - repeat court-ordered estate mediation procedure
+stages:
+  - considering further mediation at any stage
+postures:
+  - all designated parties consent to another session
+entry_cues:
+  - consent of designated parties
+  - court order at any stage
+  - previous mediation rules with modifications
+governing_tests:
+  - Do all designated parties consent to an additional mediation session?
+  - What directions are necessary in the additional-session order?
+  - >-
+    What necessary modifications apply to the route’s
+    selection-through-outcome rules for the additional session?
+factual_forks:
+  - Party consent permits the court to order another session at any stage.
+  - The selection-through-outcome rules apply again with necessary modifications.
+edges:
+  - relation: remedy_for
+    target_kind: issue
+    target_id: issue.unresolved-estate-mediation-next-steps
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-75.1.13
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-75.2.10
+completeness_items:
+  - Consent order and necessary directions under subrules 75.1.13 (1), (2) and 75.2.10 (1), (2).
+  - Adapted reuse of each route’s later rules under subrules 75.1.13 (3) and 75.2.10 (3).
+limits:
+  - >-
+    This room does not obtain consent, decide whether another session is
+    useful, supply necessary directions, or determine the modifications.
+  - >-
+    It does not make an order or conduct another mediation.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK720

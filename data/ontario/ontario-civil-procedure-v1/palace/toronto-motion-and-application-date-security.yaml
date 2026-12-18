@@ -1,0 +1,60 @@
+issue_id: issue.toronto-motion-and-application-date-security
+name: Toronto motion and application hearing-date security
+scope: >-
+  The Toronto filing or issuance steps required within 10 business days after
+  requisitioning a judge motion or application date, or an associate-judge
+  short-motion date, so that the scheduled date is not vacated.
+stages:
+  - securing a requisitioned Toronto civil hearing date
+postures:
+  - a short-motion, long-motion or application date is requisitioned before a judge
+  - a short-motion date is requisitioned before an associate judge
+  - the required filing or issuance has not occurred within 10 business days
+factual_forks:
+  - >-
+    The judge route covers short motions, long motions and applications, with
+    filing and fee payment for a motion or issuance for an application.
+  - >-
+    The associate-judge route covers short motions and requires filing the
+    motion notice with payment of the motion fee.
+  - The stated consequence of missing either route is that the date is vacated.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.toronto-motion-confirmation-timing
+  - relation: affects
+    target_kind: issue
+    target_id: issue.motion-county-and-hearing-date
+  - relation: affects
+    target_kind: issue
+    target_id: issue.application-place-date-and-counterapplication
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-civil-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-judge-motion-date-security
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-associate-judge-motion-date-security
+completeness_items:
+  - The judge route for short motions, long motions and applications.
+  - The distinct associate-judge short-motion route.
+  - The filing, fee, issuance, 10-business-day and vacating consequences.
+limits:
+  - >-
+    This room does not requisition or schedule a date, calculate the
+    10-business-day period, file a notice, pay a fee, issue an application, or
+    decide whether a date was vacated.
+  - >-
+    It does not supply forms, portal actions, fee amounts, available dates, or
+    current court-office instructions.
+coverage: reviewed
+as_of_date: 2025-10-14
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-toronto-region/

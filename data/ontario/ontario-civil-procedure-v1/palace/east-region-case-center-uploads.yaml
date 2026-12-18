@@ -1,0 +1,66 @@
+issue_id: issue.east-region-case-center-uploads
+name: East Region Case Center uploads
+scope: >-
+  The East Region Case Center compliance consequences, invitation forwarding,
+  accepted-filing boundary, external caselaw links, and Word-only upload rule
+  for endorsement sheets and draft orders.
+stages:
+  - preparing and maintaining Case Center materials in an East Region civil proceeding
+postures:
+  - representation or contact information changes
+  - a party wants to upload or refer to an unfiled document
+  - a factum links to caselaw
+  - an endorsement sheet or draft order is uploaded
+factual_forks:
+  - Non-compliance may stop the scheduled hearing or attract sanctions or terms.
+  - Case Center invitations must reach new counsel and opposing parties.
+  - Only accepted court documents may be uploaded.
+  - Caselaw links use an external, non-password-protected source.
+  - Endorsement sheets and draft orders need only a Word version.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: affects
+    target_kind: issue
+    target_id: issue.case-center-scope-uploads-and-deadlines
+  - relation: affects
+    target_kind: issue
+    target_id: issue.case-center-format-compendium-and-file-distinction
+  - relation: affects
+    target_kind: issue
+    target_id: issue.provincial-case-center-upload-controls
+  - relation: affects
+    target_kind: issue
+    target_id: issue.factum-argument-citations-and-electronic-format
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-east-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-east-pd-14-to-15-case-center-compliance
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-east-pd-16-to-17-case-center-access-and-filing
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-east-pd-18-case-center-links-and-word-files
+completeness_items:
+  - Provincial and Guide requirements and regional non-compliance consequences.
+  - Invitation forwarding after representation or contact changes.
+  - Accepted-filing boundary and disclosure of an unfiled reference.
+  - External, non-password-protected caselaw links.
+  - Word-only endorsement-sheet and draft-order uploads.
+limits:
+  - >-
+    This room does not determine compliance, filing acceptance, sanctions,
+    representation, link validity, or whether a document may be considered.
+  - >-
+    It does not forward an invitation, prepare, file, link, convert, upload,
+    download, reject, or hear a document.
+coverage: reviewed
+as_of_date: 2025-06-30
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/practice-direction-for-the-east-region/#C_Uploading_Materials_to_Case_Center

@@ -1,0 +1,55 @@
+issue_id: issue.southwest-special-appointment-readiness
+name: Southwest special-appointment readiness
+scope: >-
+  The over-60-minute special-appointment threshold, combined estimates for
+  related motions and costs, readiness information, and judicial resolution of
+  scheduling or timetable disputes.
+stages:
+  - obtaining a Southwest special appointment for a motion or application
+postures:
+  - total submissions including related motions and costs exceed 60 minutes
+  - all parties are ready now or can identify a readiness date
+  - remaining steps or scheduling terms are disputed
+factual_forks:
+  - Total submissions include related motions and costs.
+  - An over-60-minute motion or application needs a special appointment.
+  - All parties provide readiness, total-time, reporting, and remaining-step information.
+  - The trial coordinator supplies a date after all parties complete the Certificate of Readiness of Special Appointment.
+  - The presiding judge resolves scheduling and timetable disputes.
+  - Counsel and self-represented parties are expected to follow the resulting terms strictly and remain ready for the date.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.southwest-special-appointment-factum-and-date-control
+  - relation: affects
+    target_kind: issue
+    target_id: issue.provincial-hearing-time-estimate-consequences
+  - relation: affects
+    target_kind: issue
+    target_id: issue.motion-record-contents-and-supplemental-materials
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-southwest-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-southwest-pd-27-to-29-civil-part-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-southwest-pd-36-to-37-special-appointment-readiness
+completeness_items:
+  - Combined duration threshold and special-appointment branch.
+  - Joint readiness, reporting, duration, and outstanding-step information.
+  - Trial-coordinator scheduling and judicial dispute resolution.
+  - Compliance and date-readiness consequence.
+limits:
+  - This room does not calculate duration or determine readiness, reporting needs, or disputed terms.
+  - It does not prepare submissions, resolve disputes, schedule, or conduct a hearing.
+coverage: reviewed
+as_of_date: 2026-05-01
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-for-the-southwest-region-2/#C_Special_Appointments_for_Motions_and_Applications

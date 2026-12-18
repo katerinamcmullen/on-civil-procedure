@@ -1,0 +1,46 @@
+issue_id: issue.counterclaim-election-after-action-discontinuance
+name: Counterclaim election after action discontinuance
+scope: >-
+  A counterclaiming defendant's thirty-day election to proceed after the action
+  is discontinued and the consequence of no election under Rule 23.02.
+aliases:
+  - action discontinued defendant counterclaim election proceed
+  - prescribed election within thirty days
+  - counterclaim deemed discontinued without costs
+stages:
+  - deciding whether a counterclaim continues after action discontinuance
+postures:
+  - the action was discontinued against a defendant who counterclaimed
+entry_cues:
+  - election to proceed with counterclaim
+  - thirty days after discontinuance
+  - no election and deemed discontinuance
+governing_tests:
+  - Was the action discontinued against a defendant who counterclaimed?
+  - Was the prescribed election delivered within thirty days afterward?
+  - If not, has the counterclaim been deemed discontinued without costs?
+factual_forks:
+  - A timely election continues the counterclaim.
+  - No timely election produces deemed discontinuance without costs.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.plaintiff-discontinuance-routes-and-disability-leave
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-23.02
+completeness_items:
+  - Action discontinuance, defendant, counterclaim, election, delivery, and period.
+  - No-election, deemed-discontinuance, and without-costs consequences.
+limits:
+  - >-
+    This room does not determine discontinuance, counterclaim status, valid
+    delivery, period computation, election strategy, or costs entitlement.
+  - >-
+    It does not prepare or deliver an election, continue or discontinue a
+    counterclaim, calculate a date, award costs, or make an order.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK193

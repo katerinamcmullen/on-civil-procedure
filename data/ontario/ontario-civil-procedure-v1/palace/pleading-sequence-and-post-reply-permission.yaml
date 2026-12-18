@@ -1,0 +1,55 @@
+issue_id: issue.pleading-sequence-and-post-reply-permission
+name: Pleading sequence and post-reply permission
+scope: >-
+  The pleadings used in an action and its counterclaims, crossclaims, and third
+  party claims, plus permission for a pleading after a reply under Rule 25.01.
+aliases:
+  - Rule 25 pleadings required or permitted
+  - statement of claim defence and reply sequence
+  - counterclaim crossclaim third party pleadings
+  - pleading after reply consent or leave
+stages:
+  - identifying pleadings in an action
+  - considering a pleading after a reply
+postures:
+  - an action or related claim requires a pleading
+  - a party proposes to deliver another pleading after a reply
+entry_cues:
+  - action claim defence reply
+  - counterclaim defence and reply
+  - crossclaim defence and reply
+  - third party claim defence and reply
+  - post-reply pleading permission
+governing_tests:
+  - Which action or related-claim pleading sequence applies?
+  - Has a reply already been delivered?
+  - Does the opposite party consent to a later pleading?
+  - Has the court granted leave for a later pleading?
+factual_forks:
+  - The action and each kind of related claim have their own pleading sequence.
+  - A pleading after a reply requires consent or leave.
+edges:
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.pleading-form-service-and-added-parties
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.pleading-material-facts-law-alternatives-and-notice
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-25.01
+completeness_items:
+  - Every action, counterclaim, crossclaim, and third-party pleading category.
+  - Reply, subsequent pleading, opposite-party consent, and court leave.
+limits:
+  - >-
+    This room does not decide whether a document is a pleading, whether a reply
+    or later pleading is necessary, or whether consent or leave should be given.
+  - >-
+    It does not draft, serve, deliver, accept, or reject a pleading, obtain
+    consent, bring a motion, or grant leave.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK227

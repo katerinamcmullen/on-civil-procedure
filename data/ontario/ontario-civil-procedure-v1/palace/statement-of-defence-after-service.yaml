@@ -1,0 +1,70 @@
+issue_id: issue.statement-of-defence-after-service
+name: Defence after service of a statement of claim
+scope: >-
+  The ordinary Ontario-service path from service of a statement of claim to
+  delivery of a statement of defence, including the distinction between expiry
+  of the prescribed period and being noted in default.
+aliases:
+  - defence deadline after service in ontario
+  - twenty days to defend a claim
+  - form 18a statement of defence
+  - missed defence deadline and default
+stages:
+  - pleadings
+  - before noting default
+postures:
+  - defendant served with a statement of claim in Ontario
+  - defence not yet delivered
+  - prescribed defence period may have expired
+entry_cues:
+  - when a defence is due after service in Ontario
+  - which form is used for a statement of defence
+  - whether expiry of the defence period automatically causes default
+misconception_cues:
+  - i am automatically in default when the defence deadline passes
+governing_tests:
+  - Was the defendant served with the statement of claim in Ontario?
+  - Was a notice of intent to defend delivered within the prescribed time?
+  - Has the defendant already been noted in default?
+factual_forks:
+  - The place where the defendant was served changes the period in rule 18.01.
+  - Timely delivery of Form 18B adds time under rule 18.02.
+  - Rule 19.01 distinguishes expiry of the period from being noted in default.
+procedural_consequences:
+  - >-
+    If no defence is delivered in time, the plaintiff may take the separate
+    step described in rule 19.01 (1) to require that the defendant be noted in
+    default.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.pleadings-and-default
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-18.01
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-19.01-1-and-5
+  - relation: triggers_deadline
+    target_kind: deadline
+    target_id: deadline.statement-of-defence-ontario-service
+completeness_items:
+  - The ordinary rule 18.01 (a) period after service in Ontario.
+  - The rule 18.02 notice-of-intent branch.
+  - The rule 19.01 distinction between period expiry and noting default.
+  - The official Form 18A link.
+  - The bounded 2026 formula for the unmodified Ontario-service branch.
+limits:
+  - >-
+    This room does not determine when or whether service was legally effective,
+    and it does not cover service outside Ontario.
+  - >-
+    It does not select an effective service date or cover extensions,
+    abridgments, agreements, orders changing time, parties under disability,
+    counterclaims against new parties, default judgment, relief from default,
+    or the merits or legal sufficiency of a defence.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK158

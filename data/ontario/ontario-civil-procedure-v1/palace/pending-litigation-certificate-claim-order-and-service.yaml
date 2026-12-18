@@ -1,0 +1,72 @@
+issue_id: issue.pending-litigation-certificate-claim-order-and-service
+name: Pending-litigation certificate claim, order, and service
+scope: >-
+  Rule 42.01 procedure for claiming and obtaining a certificate of pending
+  litigation, including court-order issuance, land description, a motion
+  without notice, and prompt service of the order and supporting materials.
+aliases:
+  - Rule 42.01 certificate of pending litigation
+  - claim certificate in originating process or pleading
+  - land description sufficient for registration
+  - certificate motion without notice
+  - serve certificate order and motion evidence forthwith
+stages:
+  - commencing a land-related proceeding
+  - seeking and serving a certificate order
+postures:
+  - a party claims an interest in land
+  - a certificate is sought from the registrar under a court order
+  - the certificate order was obtained without notice
+entry_cues:
+  - registrar issues only under court order
+  - claim included in commencing document
+  - description of land sufficient for registration
+  - motion may be made without notice
+  - order notice affidavits and other hearing documents served forthwith
+governing_tests:
+  - Is there a court order authorizing the registrar to issue the certificate?
+  - Was the claim included in the originating process or commencing pleading?
+  - Is the land description sufficient for registration?
+  - Was the motion made without notice?
+  - Were the order and all motion materials served forthwith on every affected party?
+factual_forks:
+  - Registrar issuance depends on a court order.
+  - The certificate claim and registrable land description belong in the commencing document.
+  - The order motion may proceed without notice but triggers prompt post-order service.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.remedies-and-discretionary-relief
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.pending-litigation-certificate-discharge-and-factums
+  - relation: affects
+    target_kind: issue
+    target_id: issue.commencing-proceedings
+  - relation: affects
+    target_kind: issue
+    target_id: issue.without-notice-full-disclosure-and-order-relief
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-42.01
+completeness_items:
+  - The registrar, certificate, and court-order issuance requirements in subrule 42.01 (1).
+  - >-
+    Claim, originating-process or pleading placement, land description, and
+    registration-sufficiency requirements in subrule 42.01 (2).
+  - The without-notice motion route in subrule 42.01 (3).
+  - >-
+    Forthwith service of the order, notice, affidavits, and all other hearing
+    documents on every party against whom a land interest is claimed.
+limits:
+  - >-
+    This room does not determine entitlement, an interest in land, description
+    sufficiency, notice requirements beyond this Rule, service validity, or registration.
+  - >-
+    It does not draft a claim, identify land, bring or decide a motion, issue or
+    register a certificate, serve materials, apply external law, or link forms.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK418

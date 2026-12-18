@@ -1,0 +1,66 @@
+issue_id: issue.relief-from-representation-order-binding-effect
+name: Relief from representation-order binding effect
+scope: >-
+  Relief for a person or estate otherwise bound through a Rule 10 representation,
+  settlement approval, or continuation order when a Rule 10.03 ground is proved.
+aliases:
+  - person estate not bound representation order relief
+  - fraud nondisclosure material facts representation
+  - interests different from represented at hearing
+  - other sufficient reason set aside approval order
+stages:
+  - seeking relief from Rule 10 binding effect
+postures:
+  - a person or estate is bound through one of the stated Rule 10 routes
+  - fraud or material nondisclosure affected the order or approval
+  - actual interests differed from those represented at the hearing
+  - another sufficient reason supports setting aside the result
+entry_cues:
+  - order in same or subsequent proceeding
+  - representation or continuation order
+  - approved settlement
+  - person or estate should not be bound
+governing_tests:
+  - Which Rule 10 order or approval produced the binding effect?
+  - Was it obtained through fraud or non-disclosure of material facts?
+  - Were the person's or estate's interests different from those represented at the hearing?
+  - Is there another sufficient reason to set the order or approval aside?
+  - Is relief sought in the same or a later proceeding?
+factual_forks:
+  - Relief applies across every binding route listed in Rule 10.03.
+  - >-
+    Fraud or material non-disclosure, different interests, and other sufficient
+    reason are alternatives.
+  - The judge may grant relief in the original or a subsequent proceeding.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.parties-and-joinder
+  - relation: remedy_for
+    target_kind: issue
+    target_id: issue.unascertained-interested-person-representation-order
+  - relation: remedy_for
+    target_kind: issue
+    target_id: issue.represented-nonparty-settlement-approval
+  - relation: remedy_for
+    target_kind: issue
+    target_id: issue.unrepresented-deceased-estate-proceeding-order
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-10.03
+completeness_items:
+  - Every source of binding effect listed in Rule 10.03.
+  - Same-proceeding and subsequent-proceeding routes.
+  - Fraud or non-disclosure, different-interest, and sufficient-reason grounds.
+limits:
+  - >-
+    This room does not determine fraud, materiality, represented interests,
+    sufficient reason, standing, proof, entitlement, or effect of relief.
+  - >-
+    It does not investigate facts, set aside an order or approval, release a
+    person or estate from binding effect, or make an order.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK94

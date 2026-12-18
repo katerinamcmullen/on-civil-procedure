@@ -1,0 +1,62 @@
+issue_id: issue.represented-nonparty-settlement-approval
+name: Represented nonparty settlement approval
+scope: >-
+  Judge approval and binding effect of a proposed settlement affecting interested
+  persons who are not parties in a Rule 10.01 proceeding.
+aliases:
+  - settlement interested persons not parties representation order
+  - representative assents to settlement
+  - same interest parties assent benefit undue expense delay
+  - approved settlement binds represented nonparties
+stages:
+  - seeking settlement approval for interested nonparties
+postures:
+  - a settlement is proposed in a Rule 10.01 proceeding
+  - some interested persons are not parties
+  - an appointed representative or parties with the same interest assent
+  - service would cause undue expense or delay
+entry_cues:
+  - approve settlement on behalf of absent interested persons
+  - representative assent
+  - same-interest party assent
+  - benefit and service-burden findings
+governing_tests:
+  - Is the proposed settlement in a proceeding described by subrule 10.01 (1)?
+  - Which interested persons are not parties?
+  - Did an appointed representative assent on their behalf?
+  - Alternatively, did parties with the same interest assent?
+  - Is the settlement for the absent persons' benefit?
+  - Would requiring service cause undue expense or delay?
+  - Is the approved settlement binding subject to Rule 10.03?
+factual_forks:
+  - Assent may come through an appointed representative or same-interest parties.
+  - Approval requires both benefit and undue-expense-or-delay findings.
+  - Binding effect remains subject to the relief route in Rule 10.03.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.unascertained-interested-person-representation-order
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.relief-from-representation-order-binding-effect
+  - relation: affects
+    target_kind: issue
+    target_id: issue.settlement-and-offers
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-10.01
+completeness_items:
+  - Both assent routes, benefit finding, and service-burden finding under subrule 10.01 (3).
+  - Binding effect and Rule 10.03 qualification under subrule 10.01 (4).
+limits:
+  - >-
+    This room does not identify shared interests, assess assent, benefit, expense,
+    delay, settlement fairness, service necessity, or binding effect.
+  - >-
+    It does not negotiate or approve a settlement, dispense with service, bind
+    a person, or make an order.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK92

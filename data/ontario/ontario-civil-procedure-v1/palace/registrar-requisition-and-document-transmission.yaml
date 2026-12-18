@@ -1,0 +1,60 @@
+issue_id: issue.registrar-requisition-and-document-transmission
+name: Registrar requisition and document transmission
+scope: >-
+  Requiring a registrar duty by requisition and moving court documents or
+  officer-held exhibits to another location and back under Rules 4.08 and 4.10.
+aliases:
+  - requisition registrar duty prescribed fee
+  - send court documents exhibits another location
+  - registrar transmission party requisition fee
+  - return hearing documents commencement court office
+stages:
+  - requiring an available registrar duty
+  - transmitting material for a hearing elsewhere
+  - returning material after the hearing
+postures:
+  - a party is entitled under the Rules to require a registrar duty
+  - filed documents or officer-held exhibits are needed at another location
+  - material used at another hearing location must return after completion
+entry_cues:
+  - prescribed requisition and fee if any
+  - party requests inter-office transmission
+  - documents or exhibits needed elsewhere
+  - completed hearing and return to commencement office
+governing_tests:
+  - Is the party entitled under the Rules to require the registrar's duty?
+  - Was the prescribed requisition filed and any prescribed fee paid?
+  - Are filed documents or officer-held exhibits required at another location?
+  - Has the out-of-location hearing ended, requiring return to the commencement office?
+factual_forks:
+  - A requisition invokes only a registrar duty to which the party is otherwise entitled.
+  - Outbound transmission follows party requisition and fee.
+  - Return transmission follows completion of the hearing at the other location.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.forms-and-filing
+  - relation: affects
+    target_kind: issue
+    target_id: issue.certified-court-copies-and-rules-notices
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-4.08
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-4.10
+completeness_items:
+  - Entitlement, requisition, and fee under Rule 4.08.
+  - Outbound document and exhibit transmission under subrule 4.10 (1).
+  - Return to the commencement office after the hearing under subrule 4.10 (2).
+limits:
+  - >-
+    This room does not establish entitlement to a registrar duty, provide the
+    prescribed form, calculate a fee, locate material, or determine necessity.
+  - >-
+    It does not requisition, transmit, receive, return, or file material.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK48

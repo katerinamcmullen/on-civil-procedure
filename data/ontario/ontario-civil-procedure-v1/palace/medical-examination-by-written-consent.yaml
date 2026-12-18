@@ -1,0 +1,53 @@
+issue_id: issue.medical-examination-by-written-consent
+name: Medical examination by written consent
+scope: >-
+  The Rule 33.08 route for a physical or mental examination conducted with the
+  parties' written consent, applying Rules 33.01 to 33.07 except to the extent
+  the consent waives them.
+aliases:
+  - Rule 33.08 examination by consent
+  - written consent to physical or mental examination
+  - waiver of Rule 33 requirements by consent
+stages:
+  - before a medical examination
+postures:
+  - the parties propose an examination without a contested order
+  - a written consent waives part of the ordinary Rule 33 route
+entry_cues:
+  - physical or mental examination by written consent
+  - whether Rules 33.01 to 33.07 apply
+  - extent of waiver in the written consent
+governing_tests:
+  - Is there written consent by the parties to the examination?
+  - Which Rules 33.01 to 33.07 requirements, if any, does the consent waive?
+factual_forks:
+  - Written consent engages the ordinary Rule 33 requirements.
+  - Only requirements waived by the written consent are displaced.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.discovery-and-documentary-production
+  - relation: affects
+    target_kind: issue
+    target_id: issue.medical-examination-motion-order-and-scope
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.medical-examination-information-and-attendance
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-33.08
+completeness_items:
+  - Written consent as the examination route under Rule 33.08.
+  - Application of Rules 33.01 to 33.07 except to the extent waived.
+limits:
+  - >-
+    This room does not decide whether consent is valid, interpret its terms, or
+    determine what has been waived.
+  - >-
+    It does not create consent, arrange an examination, decide professional
+    duties, or cover official forms.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK331

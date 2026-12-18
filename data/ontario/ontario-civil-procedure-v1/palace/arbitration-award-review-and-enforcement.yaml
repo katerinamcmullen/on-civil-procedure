@@ -1,0 +1,65 @@
+issue_id: issue.arbitration-award-review-and-enforcement
+name: Arbitration award review and enforcement
+scope: >-
+  The Arbitration Act, 1991 application boundary and sections 45 to 50 routes
+  for appealing, setting aside, challenging the validity of, or enforcing a
+  Canadian arbitral award.
+aliases:
+  - appeal or set aside Ontario arbitral award
+  - declaration that arbitration is invalid
+  - enforce Canadian arbitration award
+stages:
+  - after an arbitral award governed by the Act
+postures:
+  - a party seeks to appeal or set aside an award
+  - a non-participant seeks an invalidity declaration
+  - a person entitled to an award seeks court enforcement
+entry_cues:
+  - whether the Arbitration Act 1991 applies
+  - appeal setting aside or invalidity declaration
+  - thirty-day limit and enforcement application
+governing_tests:
+  - Does section 2 make the Act applicable to the arbitration?
+  - Is the route an appeal, setting-aside application, or invalidity declaration?
+  - What do sections 47 to 50 require for timing, further appeal, and enforcement?
+factual_forks:
+  - Review depends on the agreement, statutory ground, participation, and timing.
+  - Further appeal requires Court of Appeal leave.
+  - Enforcement differs for awards made in Ontario and elsewhere in Canada.
+edges:
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.arbitration-act-1991-2
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.arbitration-act-1991-45
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.arbitration-act-1991-46
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.arbitration-act-1991-47
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.arbitration-act-1991-48
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.arbitration-act-1991-49
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.arbitration-act-1991-50
+completeness_items:
+  - Appeal, setting-aside, invalidity, time-limit, and further-appeal routes.
+  - Enforcement application, evidence, judgment, stay, and remedial powers.
+limits:
+  - >-
+    This room does not apply where the International Commercial Arbitration Act
+    governs and does not decide whether a review or enforcement ground is met.
+  - >-
+    It does not calculate time, draft materials, review an award, enter judgment,
+    or enforce a judgment.
+coverage: reviewed
+as_of_date: 2026-08-25
+verified_on: 2026-08-29
+verification_status: verified
+official_source: https://www.ontario.ca/laws/statute/91a17#BK2

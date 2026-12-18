@@ -1,0 +1,49 @@
+issue_id: issue.toronto-estates-trial-witness-statements
+name: Toronto Estates trial witness statements
+scope: >-
+  Judicial permission, advance exchange, substitution extent, and cross-
+  examination availability for sworn witness statements at an Estates trial.
+stages:
+  - proposing sworn statements as trial evidence-in-chief
+postures:
+  - a witness statement would replace all or part of examination-in-chief
+  - no prior order excuses trial cross-examination availability
+factual_forks:
+  - The court permits the route only in appropriate circumstances.
+  - Substitution may be complete or partial.
+  - Statements are exchanged well before the hearing.
+  - Witnesses remain available for trial cross-examination absent prior order.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: affects
+    target_kind: issue
+    target_id: issue.evidence-by-witnesses-and-affidavit
+  - relation: affects
+    target_kind: issue
+    target_id: issue.trial-witness-attendance
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-estates-70-sworn-witness-statements
+completeness_items:
+  - Appropriate-circumstances permission.
+  - Whole or partial examination-in-chief substitution.
+  - Advance exchange to every party and counsel.
+  - Prior-order exception and trial cross-examination availability.
+limits:
+  - >-
+    This room does not determine appropriateness, substitution extent, exchange
+    sufficiency, witness availability, credibility, admissibility, or an order.
+  - >-
+    It does not prepare, swear, exchange, admit, examine, cross-examine, or
+    decide witness evidence.
+coverage: reviewed
+as_of_date: 2025-10-14
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-toronto-region/#E_Evidence_at_Trial

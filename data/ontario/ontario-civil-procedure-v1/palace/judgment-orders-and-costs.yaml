@@ -1,0 +1,48 @@
+issue_id: issue.judgment-orders-and-costs
+name: Judgment, orders, and costs
+scope: >-
+  Questions about reasons, judgments, formal orders, and costs in an Ontario
+  Superior Court civil proceeding, including drafting and processing an order
+  and the procedural status of the resulting record.
+aliases:
+  - reasons judgment and formal order
+  - drafting or settling an order
+  - issued or entered order
+  - costs award or assessment
+stages:
+  - during the proceeding
+  - disposition
+  - post-disposition
+postures:
+  - reasons, a judgment, or an endorsement have been released
+  - a formal order is being drafted, reviewed, issued, or entered
+  - costs remain to be addressed
+  - correction, clarification, or satisfaction is being considered
+entry_cues:
+  - whether the concern is about reasons, a judgment, or a formal order
+  - what stage the order has reached
+  - whether the wording of a draft order is disputed
+  - whether costs are being fixed, assessed, or challenged
+  - whether a later step depends on the procedural status of the order
+rule_groups:
+  - "54"
+  - "55"
+  - "56"
+  - "57"
+  - "58"
+  - "59"
+  - "72"
+limits:
+  - >-
+    This room does not determine the legal effect or correct terms of a
+    judgment or order, whether an order is ready for issuance or entry, or
+    entitlement to or the amount of costs.
+  - >-
+    It does not draft an order or costs material, calculate interest or costs,
+    authorize a correction or variation, or decide appeal or enforcement
+    readiness.
+coverage: skeleton
+as_of_date: 2026-07-30
+verified_on: 2026-08-04
+verification_status: needs_review
+official_source: https://www.ontario.ca/laws/regulation/900194

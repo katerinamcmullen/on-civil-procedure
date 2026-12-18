@@ -1,0 +1,78 @@
+issue_id: issue.provincial-conference-and-scheduling-hearing-modes
+name: Provincial conference and scheduling hearing modes
+scope: >-
+  Province-wide virtual defaults for case conferences, both kinds of pre-trial
+  conference, and trial or long-motion scheduling court appearances under
+  paragraph 56 (i) to (iv).
+aliases:
+  - Ontario civil case conference virtual default
+  - pre-trial settlement conference virtual appearance
+  - scheduling-only pretrial virtual hearing
+  - long motion scheduling court virtual appearance
+stages:
+  - arranging a case conference or pre-trial conference
+  - attending trial or long-motion scheduling court
+postures:
+  - a case conference is being arranged
+  - a pre-trial addresses scheduling settlement or trial management
+  - a scheduling court appearance concerns a trial or long motion
+entry_cues:
+  - case conference appearance mode
+  - scheduling-only pre-trial
+  - settlement and trial-management pre-trial
+  - trial or long-motion scheduling court
+governing_tests:
+  - Is the event a case conference, pre-trial or scheduling court appearance?
+  - If it is a pre-trial, does it concern scheduling, settlement or both?
+  - Has the court ordered a mode other than the virtual default?
+  - Does a regional direction add a relevant process?
+factual_forks:
+  - Each listed conference or scheduling appearance defaults to virtual.
+  - A court order may displace the virtual default.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.provincial-civil-hearing-mode-framework
+  - relation: affects
+    target_kind: issue
+    target_id: issue.rule-50-case-conference-route-agenda-and-powers
+  - relation: affects
+    target_kind: issue
+    target_id: issue.action-pretrial-conference-scheduling
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-civil-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-civil-pd-50
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-civil-pd-51-to-54
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-civil-pd-55
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-civil-pd-56-framework
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-civil-pd-56-1-to-4
+completeness_items:
+  - Case-conference virtual default and court-order qualification.
+  - Scheduling-only pre-trial virtual default.
+  - Settlement and combined trial-management pre-trial virtual defaults.
+  - Trial and long-motion scheduling court virtual default.
+  - Common provincial discretion and regional-overlay qualifications.
+limits:
+  - >-
+    This room does not classify another kind of event, choose a mode, decide
+    whether a court order applies, or interpret a regional direction.
+  - >-
+    It does not schedule, adjourn, conduct or provide connection details for a
+    conference or scheduling court appearance.
+coverage: reviewed
+as_of_date: 2026-03-17
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/filing-procedures/provincial/consolidated-civil-provincial-practice-direction/#3_Presumptive_Guidelines

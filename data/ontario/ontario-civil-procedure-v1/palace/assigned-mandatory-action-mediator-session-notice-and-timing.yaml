@@ -1,0 +1,55 @@
+issue_id: issue.assigned-mandatory-action-mediator-session-notice-and-timing
+name: Assigned mandatory action-mediator session notice and timing
+scope: >-
+  The assigned mediator's immediate scheduling, 20-day participant notice,
+  90-day session period, and coordinator-copy duty under Rule 24.1.09 (7) to
+  (8).
+aliases:
+  - assigned mediator fixes session immediately
+  - at least 20 days notice place date time attendance method obligatory
+  - session within 90 days appointment
+  - notice copy mediation coordinator
+stages:
+  - scheduling a session after mediator assignment
+postures:
+  - the mediation coordinator has assigned a mediator
+entry_cues:
+  - immediate date fixing
+  - prescribed participant notice
+  - 90 days after appointment
+  - copy to coordinator
+governing_tests:
+  - Did the assigned mediator fix a date immediately?
+  - Did every party receive the prescribed notice at least twenty days before it?
+  - Does the notice state place, date, time, attendance method, and obligation?
+  - Is the session within ninety days after appointment unless otherwise ordered?
+  - Did the assigned mediator give the coordinator a copy of the notice?
+factual_forks:
+  - Assignment triggers immediate scheduling and participant notice.
+  - The notice lead time and appointment-to-session period are separate.
+  - A court order may alter the ninety-day period.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.mandatory-action-mediator-selection-filing-and-assignment
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.mandatory-action-mediation-statements-and-preparation
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-24.1.09
+completeness_items:
+  - Immediacy, every recipient, notice lead, and every notice-content field.
+  - Appointment trigger, session period, court exception, and coordinator copy.
+limits:
+  - >-
+    This room does not determine appointment validity, date calculation,
+    notice service, attendance method, court-order scope, or compliance.
+  - >-
+    It does not fix a session, prepare or serve notice, calculate a date, give
+    a copy, compel attendance, update a proceeding, or make an order.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK217

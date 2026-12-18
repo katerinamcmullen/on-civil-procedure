@@ -1,0 +1,74 @@
+issue_id: issue.oral-discovery-examinees-and-duration
+name: Oral discovery examinees and duration
+scope: >-
+  Selection of parties and representatives for examination for discovery,
+  including organizational and special examinees and limits on multiple
+  examinations, together with the ordinary seven-hour total for oral
+  examinations under Rules 31.03 and 31.05.1.
+aliases:
+  - Rule 31.03 who may be examined
+  - Rule 31.05.1 seven-hour discovery limit
+  - corporate representative examination for discovery
+  - special examinees and multiple examinations
+stages:
+  - before examination for discovery
+  - examination for discovery
+postures:
+  - a party is selecting a person to examine
+  - a corporation partnership or sole proprietorship is to be examined
+  - multiple representatives or aligned parties may be examined
+  - a party is planning or conducting oral examinations
+entry_cues:
+  - whether an adverse party may be examined again
+  - who may be examined for an organization or special party
+  - consent or leave for multiple representatives
+  - whether total oral discovery may exceed seven hours
+governing_tests:
+  - >-
+    Is the proposed examinee a party adverse in interest or a person permitted
+    by subrules 31.03 (2) to (8)?
+  - Is the party seeking a repeat or multiple examination that requires consent or leave?
+  - Would the examining party exceed seven hours across all oral examinations?
+factual_forks:
+  - An adverse party is examinable once as of right and again only with leave.
+  - Corporate, partnership, and sole-proprietorship examinees follow distinct selection rules.
+  - >-
+    Rule 31.03 separately addresses parties under disability, assignors,
+    bankrupts, and nominal parties.
+  - Consent or leave may permit oral examinations beyond the seven-hour total.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.discovery-and-documentary-production
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.discovery-initiation-and-examination-order
+  - relation: affects
+    target_kind: issue
+    target_id: issue.nonparty-examination-for-discovery-with-leave
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-31.03
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-31.05.1
+completeness_items:
+  - >-
+    The adverse-party, organizational, special-examinee, and
+    multiple-examination rules in Rule 31.03.
+  - The seven-hour total, consent and leave routes, and leave factors in Rule 31.05.1.
+limits:
+  - >-
+    This room does not decide whether interests are adverse or aligned, a
+    person is competent, multiple examinations are oppressive, vexatious, or
+    unnecessary, or consent or leave exists.
+  - >-
+    It does not track examination time, determine what time counts toward the
+    seven-hour total, predict leave, or cover initiation, attendance, written
+    discovery, simplified procedure, scope of questioning, answers,
+    transcripts, or official forms.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK311

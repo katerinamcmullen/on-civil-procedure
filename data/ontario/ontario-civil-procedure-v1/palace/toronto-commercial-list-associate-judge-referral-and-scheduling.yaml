@@ -1,0 +1,52 @@
+issue_id: issue.toronto-commercial-list-associate-judge-referral-and-scheduling
+name: Toronto Commercial List associate-judge referral and scheduling
+scope: >-
+  Commercial List judge referral, two-hour short-motion route, half-day or
+  series assignment, continuity, and registrar scheduling for a civil motion
+  before a Toronto associate judge.
+stages:
+  - referring and scheduling a civil Commercial List motion before an associate judge
+postures:
+  - a Commercial List judge has or has not referred the motion
+  - the motion is two hours or less, half a day or longer, or part of a series
+factual_forks:
+  - Civil associate-judge treatment requires prior Commercial List judge referral.
+  - A referred motion of two hours or less may be booked as a short motion.
+  - A half-day-or-longer motion or useful series requires Team Lead assignment.
+  - The assigned associate judge's registrar arranges scheduling.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: affects
+    target_kind: issue
+    target_id: issue.toronto-specialist-and-managed-associate-judge-motions
+  - relation: affects
+    target_kind: issue
+    target_id: issue.toronto-associate-judge-short-motions
+  - relation: affects
+    target_kind: issue
+    target_id: issue.toronto-associate-judge-long-and-status-motions
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-commercial-48-to-49-associate-judge-civil-referral
+completeness_items:
+  - Prior Commercial List judge referral for the civil route.
+  - Two-hour-or-less short motion.
+  - Half-day-or-longer and continuity-benefiting series assignment.
+  - Team Lead assignment and assigned registrar scheduling.
+limits:
+  - >-
+    This room does not decide referral, duration, assignment, continuity
+    benefit, jurisdiction, or availability.
+  - >-
+    It does not refer, assign, contact a registrar, book, hear, or decide a motion.
+coverage: reviewed
+as_of_date: 2025-10-14
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-toronto-region/#G14_Commercial_List_Motions_before_an_Associate_Judge

@@ -1,0 +1,55 @@
+issue_id: issue.application-originating-process-and-statutory-route
+name: Application originating process and statutory route
+scope: >-
+  Applicable prescribed notice or estate-certificate application as originating
+  process, and application commencement when authorized by statute, under
+  Rule 14.05 (1) and (2).
+aliases:
+  - application commenced notice application prescribed
+  - estate trustee small estate certificate originating process
+  - statute authorizes application Superior Court
+  - application to judge of court
+stages:
+  - selecting originating process for an application
+postures:
+  - a notice of application is the applicable process
+  - an estate-trustee or small-estate certificate application is applicable
+  - a statute authorizes application to the court or a judge
+entry_cues:
+  - use applicable prescribed notice of application
+  - use applicable prescribed certificate application
+  - statutory authorization for application route
+governing_tests:
+  - Is a prescribed notice of application or a listed certificate application applicable?
+  - Does a statute authorize commencement by application?
+  - Is the authorized application to the Superior Court or a judge of that court?
+factual_forks:
+  - The originating process may be a prescribed notice or a listed certificate application.
+  - Statutory authorization may permit application to the court or a judge.
+edges:
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.rule-authorized-application-relief-categories
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.originating-process-information-for-court-use
+  - relation: affects
+    target_kind: issue
+    target_id: issue.motions-and-applications
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-14.05
+completeness_items:
+  - Every notice and certificate originating-process category under subrule 14.05 (1).
+  - Statutory authorization and both authorized recipients under subrule 14.05 (2).
+limits:
+  - >-
+    This room does not determine which listed originating process applies,
+    interpret a statute, validate process, or establish jurisdiction.
+  - >-
+    It does not prepare, commence, issue, file, or adjudicate an application.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK122

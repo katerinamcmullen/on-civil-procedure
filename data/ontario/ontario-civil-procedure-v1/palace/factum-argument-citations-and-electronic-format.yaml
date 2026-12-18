@@ -1,0 +1,62 @@
+issue_id: issue.factum-argument-citations-and-electronic-format
+name: Factum argument, citations, authenticity, and electronic format
+scope: >-
+  Concise argument, citation pinpoints, authenticity and quotation-accuracy
+  certification, signature routes and presumption, and electronic bookmarks and
+  hyperlinks under Rule 4.06.1 (1) to (3).
+aliases:
+  - factum concise facts law citation paragraph provision page
+  - factum authenticity and accurate quotation certification
+  - factum certification lawyer authorized signer self-represented party
+  - authentic authority government CanLII court commercial publisher
+  - electronic factum bookmarks hyperlinks
+stages:
+  - preparing and electronically filing a factum
+postures:
+  - a Rules-required factum is prepared
+  - counsel or a self-represented party certifies authenticity and quotation accuracy
+  - an authority comes from a listed publication source
+  - a factum is filed electronically
+entry_cues:
+  - concise argument stating relied-on facts and law
+  - paragraph provision or page pinpoint
+  - signed authenticity and quotation-accuracy certification
+  - section bookmarks and free-source authority hyperlinks
+governing_tests:
+  - Does the factum concisely state the relied-on facts and law?
+  - Does every citation identify the relevant paragraph, provision, or page?
+  - Does the statement certify authority authenticity and quotation accuracy?
+  - Was it signed by counsel, a specifically authorized person, or a self-represented party?
+  - Does a listed publication source engage the rebuttable authenticity presumption?
+  - Does an electronic factum include appropriate bookmarks and required links?
+factual_forks:
+  - Listed publication sources are presumed authentic absent contrary evidence.
+  - Electronic factums add bookmark and hyperlink requirements.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.forms-and-filing
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.book-of-authorities-requirement-and-content
+  - relation: affects
+    target_kind: issue
+    target_id: issue.case-center-format-compendium-and-file-distinction
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-4.06.1
+completeness_items:
+  - Concise argument and citation pinpoints under subrules 4.06.1 (1) and (2).
+  - Authenticity and quotation-accuracy certification, all signature routes, and the presumption under subrules 4.06.1 (2.1), (2.1.1), and (2.2).
+  - Electronic bookmarks and authority hyperlinks under subrule 4.06.1 (3).
+limits:
+  - >-
+    This room does not draft an argument, assess concision, validate a citation
+    or link, authenticate an authority, identify contrary evidence, or authorize a signer.
+  - >-
+    It does not sign, certify, bookmark, hyperlink, serve, or file a factum.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK46

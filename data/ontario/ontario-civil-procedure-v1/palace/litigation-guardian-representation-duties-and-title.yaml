@@ -1,0 +1,72 @@
+issue_id: issue.litigation-guardian-representation-duties-and-title
+name: Litigation guardian representation, duties, and title
+scope: >-
+  Representation of a party under disability, the litigation guardian's powers,
+  protective and lawyer-instruction duties, and the proceeding title under
+  Rule 7.01.
+aliases:
+  - party under disability litigation guardian required
+  - litigation guardian powers duties protect interests lawyer
+  - minor proceeding title litigation guardian
+  - registrar revise title party under disability
+stages:
+  - commencing continuing or defending for a party under disability
+postures:
+  - a party under disability requires representation
+  - an external guardianship application may use the stated respondent exception
+  - a litigation guardian acts and instructs counsel
+  - the proceeding title must identify the party and guardian
+entry_cues:
+  - litigation guardian unless court or statute otherwise
+  - anything required or authorized may be done by guardian
+  - diligent protection of interests
+  - minor or other party-under-disability title
+  - registrar title revision by requisition or order
+governing_tests:
+  - >-
+    Does a court order, statute, or the stated external-application exception
+    alter the ordinary guardian requirement?
+  - What act may the litigation guardian perform for the party?
+  - Is the guardian diligently protecting the party's interests?
+  - Must the guardian retain and instruct a lawyer?
+  - Does the title use the correct minor or other-disability description?
+  - Has a qualifying requisition or court order required the registrar to revise the title?
+factual_forks:
+  - The ordinary guardian requirement is subject to court orders and statutory exceptions.
+  - >-
+    The Children's Lawyer and Public Guardian and Trustee are excepted from the
+    lawyer-representation requirement.
+  - Proceeding-title language differs for a minor and another party under disability.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.parties-and-joinder
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.litigation-guardian-selection-framework
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.judge-leave-for-default-or-discontinuance-under-disability
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.settlement-approval-for-party-under-disability
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-7.01
+completeness_items:
+  - >-
+    Ordinary representation rule and stated external-application exception
+    under subrules 7.01 (1) and (2).
+  - Guardian power, protective duty, and lawyer requirement under subrules 7.01 (3) to (5).
+  - Both title formats and registrar revision routes under subrules 7.01 (6) and (7).
+limits:
+  - >-
+    This room does not determine disability, interpret an external statute,
+    assess diligence, select a guardian or lawyer, or validate a proceeding title.
+  - >-
+    It does not appoint, retain, instruct, requisition, revise, commence, continue, or defend.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK68

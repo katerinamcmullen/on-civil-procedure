@@ -1,0 +1,56 @@
+issue_id: issue.toronto-simplified-discovery-motion
+name: Toronto simplified-procedure discovery motion
+scope: >-
+  Toronto's 60-minute total for a simplified-procedure discovery motion,
+  exceptional-leave branch, and Rule 34.12 encouragement.
+stages:
+  - scheduling and arguing a simplified-procedure discovery motion
+postures:
+  - the motion concerns examination-for-discovery issues
+  - all parties can or cannot finish argument within 60 minutes
+  - exceptional leave for more time may be sought
+  - an objection could be handled under Rule 34.12
+factual_forks:
+  - The scheduled total is no more than 60 minutes for all parties.
+  - More time requires exceptional leave from the presiding associate judge.
+  - Parties are encouraged to answer objected-to questions under Rule 34.12.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: affects
+    target_kind: issue
+    target_id: issue.simplified-procedure-discovery-limits
+  - relation: affects
+    target_kind: issue
+    target_id: issue.oral-examination-reexamination-and-objections
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-civil-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-civil-50-simplified-discovery-motions
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-34.12
+completeness_items:
+  - Simplified-procedure and discovery-issue scope.
+  - Sixty-minute total for all parties.
+  - Exceptional-leave route.
+  - Rule 34.12 encouragement and shared discovery limits.
+limits:
+  - >-
+    This room does not determine simplified-procedure coverage, classify an
+    issue, estimate argument, find exceptional circumstances, or decide leave.
+  - >-
+    It does not answer a question, waive an objection, request, schedule, time,
+    hear, or decide a motion.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-toronto-region/#D3_Civil_Matters_before_an_Associate_Judge

@@ -1,0 +1,58 @@
+issue_id: issue.service-outside-ontario-process-content-and-companion-materials
+name: Service outside Ontario process content and companion materials
+scope: >-
+  Required facts and Rule 17.02 reference for no-leave service, and required
+  leave order and supporting evidence for leave-based service under Rule 17.04.
+aliases:
+  - no leave originating process disclose facts specific Rule 17.02 provision
+  - outside service with leave serve process order supporting material together
+  - service outside Ontario additional requirements
+  - process content companion materials leave
+stages:
+  - assembling the authorized outside-service package
+postures:
+  - service proceeds without leave under Rule 17.02
+  - service proceeds under a court leave order
+entry_cues:
+  - disclose connecting facts in process
+  - specifically cite relied-on Rule 17.02 provision
+  - serve leave order with originating process
+  - include every supporting item used for leave
+governing_tests:
+  - Is outside service proceeding with or without leave?
+  - Without leave, does the process disclose the supporting facts?
+  - Does it name the relied-on Rule 17.02 provision?
+  - With leave, are the originating process, order, and supporting evidence served together?
+factual_forks:
+  - The no-leave route adds facts and a specific Rule reference to the process.
+  - The leave route adds the order and all evidence used to obtain it to service.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.service-outside-ontario-originating-process-scope
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.service-outside-non-convention-state-manner
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.service-outside-convention-state-manner
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-17.04
+completeness_items:
+  - Every no-leave fact-disclosure and specific-reference element under subrule 17.04 (1).
+  - >-
+    Every leave-based process, order, evidentiary, and joint-service element
+    under subrule 17.04 (2).
+limits:
+  - >-
+    This room does not assess pleaded facts, select a Rule 17.02 category,
+    authenticate an order or supporting item, or determine effective outside service.
+  - >-
+    It does not draft or amend process, create or link form records, serve
+    materials, obtain leave, apply foreign procedure, or file a document.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK154

@@ -1,0 +1,79 @@
+issue_id: issue.security-for-costs-order-and-compliance
+name: Security for costs order and compliance
+scope: >-
+  The effect of a security order, default, variation, compliance notice, and
+  security imposed as a condition of relief under Rules 56.05 to 56.09.
+aliases:
+  - Rule 56.05 effect of security order
+  - Rule 56.06 default in giving security
+  - Rule 56.09 security as term of relief
+stages:
+  - after a security order
+  - compliance or default
+  - conditional relief
+postures:
+  - a plaintiff or applicant has been ordered to give security
+  - the ordered security has not been given
+  - the amount of security may need to change
+  - security has been given and compliance notice is required
+  - security is proposed as a condition of granting relief
+entry_cues:
+  - Rule 56.05 stay on steps and appeal exception
+  - Rule 56.06 dismissal motion and end of stay
+  - Rules 56.07 and 56.08 variation and compliance notice
+  - Rule 56.09 security as a term of relief
+governing_tests:
+  - Has the ordered security been given or has the court permitted another step?
+  - Which defendant or respondent obtained the order and seeks dismissal on default?
+  - Does another security order keep the stay in place?
+  - Has notice of compliance been given promptly to every required recipient?
+  - Does the court have discretion to impose terms as a condition of granting relief?
+factual_forks:
+  - An appeal from the security order is excepted from the ordinary bar on taking steps.
+  - Dismissal on default is discretionary and operates against the party who obtained the order.
+  - Another security order may preserve the stay after dismissal against one party.
+  - A conditional-relief order can reach any party despite Rules 56.01 and 56.02.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.judgment-orders-and-costs
+  - relation: affects
+    target_kind: issue
+    target_id: issue.appeals-and-review
+  - relation: affects
+    target_kind: issue
+    target_id: issue.remedies-and-discretionary-relief
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-56.05
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-56.06
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-56.07
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-56.08
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-56.09
+completeness_items:
+  - Bar on taking steps, appeal route, and court-order exception under Rule 56.05.
+  - Default dismissal and the remaining-stay condition under Rule 56.06.
+  - Variation and notice of compliance under Rules 56.07 and 56.08.
+  - Security as a condition of relief and incorporated provisions under Rule 56.09.
+limits:
+  - >-
+    This room does not determine whether security was adequately given, permit
+    a step, decide an appeal or dismissal motion, vary the amount, or assess
+    whether notice was effective.
+  - >-
+    It does not determine whether relief should be granted, what terms are
+    just, or how Rules 56.04 to 56.08 apply with necessary modifications in a
+    particular conditional-relief order.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK545

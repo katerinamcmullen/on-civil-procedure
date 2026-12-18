@@ -1,0 +1,50 @@
+issue_id: issue.timetable-amendment-and-noncompliance
+name: Timetable amendment and non-compliance
+scope: >-
+  Written-agreement amendments, protected set-down dates, and remedies for
+  timetable breach under Rule 3.04.
+aliases:
+  - amend court ordered timetable by written agreement
+  - order prohibits parties changing timetable
+  - cannot change set down or restore trial list date
+  - timetable breach stay dismiss strike defence
+stages:
+  - changing or enforcing a procedural timetable
+postures:
+  - parties agree to amend an ordered or previously amended timetable
+  - a party failed to comply with a timetable
+entry_cues:
+  - express prohibition on party amendment
+  - action set-down or trial-list restoration date
+  - other party motion for timetable remedy
+governing_tests:
+  - Was the timetable established by order or agreement later amended by order?
+  - Does the order expressly prohibit party amendment?
+  - Would the agreement alter the action's set-down or restoration deadline?
+  - Which stay, dismissal, defence-striking, or other just remedy is sought for breach?
+factual_forks:
+  - Written agreement may amend either covered timetable unless the order expressly prohibits it.
+  - Party agreement cannot alter the protected action set-down or restoration date.
+  - Non-compliance remedies require another party's motion.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.computation-and-extension-of-time
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-3.04
+completeness_items:
+  - Both written-agreement amendment routes under subrules 3.04 (1) and (2).
+  - Protected action date under subrule 3.04 (3).
+  - All non-compliance remedies and motion trigger under subrule 3.04 (4).
+limits:
+  - >-
+    This room does not interpret an order or timetable, modify a protected date,
+    determine breach or prejudice, or choose a remedy.
+  - >-
+    It does not amend a timetable, move, stay, dismiss, or strike a defence.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK32

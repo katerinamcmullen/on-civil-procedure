@@ -1,0 +1,124 @@
+rule_group_id: rule-group.coa-criminal-appeal-rules-9
+authority_id: authority.coa-criminal-appeal-rules
+number: '9'
+title: EXTENSION OR ABRIDGMENT OF TIME
+order: 9
+status: in_force
+official_locator: https://www.ontariocourts.ca/coa/criminal-appeal-rules/#9_EXTENSION_OR_ABRIDGMENT_OF_TIME
+provisions:
+- number: '9'
+  title: EXTENSION OR ABRIDGMENT OF TIME
+  order: 9
+  status: in_force
+  text: |-
+    (1) This rule does not apply to applications for extensions of time in inmate appeals, which are governed by rule 55.
+    (2) This rule does not apply to applications to extend the surrender date in release orders, which are governed by subrules 22(19)-(21).
+    (3) The time to appeal and for doing any other act in connection with an appeal for which a time is prescribed may be extended or abridged by the court or a judge, before or after the expiration of the time prescribed.
+    Notice
+    (4) Notice of an application to extend or abridge time shall be given to the opposing party unless otherwise directed or ordered by the court or a judge.
+    Consent
+    (5) If the opposing party consents to the application for an extension of time, the consent shall be provided in writing and filed with the court.
+    Applications on Consent
+    (6) Where the opposing party is consenting to an extension of time, either a judge or the Registrar may grant the extension of time.
+    (7) The maximum length for an extension granted on consent is 30 days from the date of the order granting the extension.
+    (8) An extension of time may only be granted once by the Registrar. Subsequent extensions can only be granted by the court or a judge.
+    Contested Application
+    (9) Where the opposing party is not consenting to an extension of time, the party seeking the extension shall bring a motion before a judge on notice in accordance with these rules and any applicable practice direction.
+  text_sha256: d00f9cc33d621caaac2a8adb3ebda264867fd2f37e7c0a11698642ea370822c8
+  official_locator: https://www.ontariocourts.ca/coa/criminal-appeal-rules/#9_EXTENSION_OR_ABRIDGMENT_OF_TIME
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 9 (1)
+    text: (1) This rule does not apply to applications for extensions of time in inmate appeals, which
+      are governed by rule 55.
+    text_sha256: 9dbe5541b7cac18bac17d03ba01b7dbf484083d5284c50de469921dd2efd0720
+    source_lines:
+    - 1
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 9 (2)
+    text: (2) This rule does not apply to applications to extend the surrender date in release orders,
+      which are governed by subrules 22(19)-(21).
+    text_sha256: db4c18499c7ea14d001b7fcbcf91e2e30e767262fe426543810771b6ca7898be
+    source_lines:
+    - 2
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 9 (3)
+    text: (3) The time to appeal and for doing any other act in connection with an appeal for which a
+      time is prescribed may be extended or abridged by the court or a judge, before or after the expiration
+      of the time prescribed.
+    text_sha256: 596ca4ba34bcc1b5fa4715cb517ecb49b29081e47feda98bc249db6cf22fac8c
+    source_lines:
+    - 3
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 9 (4)
+    heading: Notice
+    heading_source_line: 4
+    text: (4) Notice of an application to extend or abridge time shall be given to the opposing party
+      unless otherwise directed or ordered by the court or a judge.
+    text_sha256: 7aa7949cd38f25b7ae60d99cbb68892869373516753e0fe6c6832894ba05f2a6
+    source_lines:
+    - 5
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 9 (5)
+    heading: Consent
+    heading_source_line: 6
+    text: (5) If the opposing party consents to the application for an extension of time, the consent
+      shall be provided in writing and filed with the court.
+    text_sha256: 79bbce022634522b8291a01d59747e3148fc115111ab426d4e693c6acfed4a60
+    source_lines:
+    - 7
+  - key: subrule-6
+    kind: subrule
+    label: (6)
+    pinpoint: rule 9 (6)
+    heading: Applications on Consent
+    heading_source_line: 8
+    text: (6) Where the opposing party is consenting to an extension of time, either a judge or the Registrar
+      may grant the extension of time.
+    text_sha256: 66d7df1d545fb7841caab7e86d00aa11687f07795a8695bc457237fc59036945
+    source_lines:
+    - 9
+  - key: subrule-7
+    kind: subrule
+    label: (7)
+    pinpoint: rule 9 (7)
+    text: (7) The maximum length for an extension granted on consent is 30 days from the date of the order
+      granting the extension.
+    text_sha256: 9103736e61c4c36dada10617c8ef9a8216bbc65d4a9bf9087d488b1d83264267
+    source_lines:
+    - 10
+  - key: subrule-8
+    kind: subrule
+    label: (8)
+    pinpoint: rule 9 (8)
+    text: (8) An extension of time may only be granted once by the Registrar. Subsequent extensions can
+      only be granted by the court or a judge.
+    text_sha256: e2e4be2c96b17a0256c05996ba12d7f76c989dff88e408e485db89d833b8cec8
+    source_lines:
+    - 11
+  - key: subrule-9
+    kind: subrule
+    label: (9)
+    pinpoint: rule 9 (9)
+    heading: Contested Application
+    heading_source_line: 12
+    text: (9) Where the opposing party is not consenting to an extension of time, the party seeking the
+      extension shall bring a motion before a judge on notice in accordance with these rules and any applicable
+      practice direction.
+    text_sha256: b08fc0cde8644e837ed0c214e0848c5a86f05f92783129f792212b6971968f33
+    source_lines:
+    - 13
+as_of_date: &id001 2026-09-01
+verified_on: *id001
+verification_status: verified
+official_source: https://www.ontariocourts.ca/coa/criminal-appeal-rules/#9_EXTENSION_OR_ABRIDGMENT_OF_TIME

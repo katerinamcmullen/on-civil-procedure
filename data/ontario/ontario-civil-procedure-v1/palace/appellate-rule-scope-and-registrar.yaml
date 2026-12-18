@@ -1,0 +1,62 @@
+issue_id: issue.appellate-rule-scope-and-registrar
+name: Appellate Rule scope and Registrar
+scope: >-
+  The proceedings governed by Rule 61 and the court-specific meaning of
+  Registrar under Rules 61.01 and 61.02.
+aliases:
+  - Rule 61 application
+  - appellate court Registrar
+  - stated case special case and reference
+stages:
+  - identifying the appellate procedure
+  - before an appeal or related appellate proceeding is advanced
+postures:
+  - a party must determine whether Rule 61 supplies the procedure
+  - the applicable appellate Registrar must be identified
+entry_cues:
+  - appeal to an appellate court
+  - stated case special case or reference
+  - Court of Appeal or Divisional Court Registrar
+governing_tests:
+  - Is the proceeding an appeal or one of the three proceedings to which Rule 61 applies with necessary modifications?
+  - Does a stated Rule 62 exception displace the ordinary Rule 61 procedure?
+  - Which appellate court is involved for the defined Registrar?
+factual_forks:
+  - Ordinary appellate appeals use Rules 61.02 to 61.16 subject to the stated Rule 62 exceptions.
+  - The three other listed proceeding types use Rule 61 with necessary modifications.
+  - The defined Registrar differs between the Court of Appeal and Divisional Court.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.appeals-and-review
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.divisional-court-leave-motion
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.court-of-appeal-leave-motion
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.appeal-commencement-and-jurisdiction-notice
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-61.01
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-61.02
+completeness_items:
+  - Rule 61 application and stated exceptions under Rule 61.01.
+  - Modified application to the three listed appellate proceedings under Rule 61.01.
+  - Court-specific Registrar definition under Rule 61.02.
+limits:
+  - >-
+    This room does not decide whether an appeal exists, which court has
+    jurisdiction, whether leave is required, or how another statute applies.
+  - >-
+    It does not interpret the external statutory provisions mentioned in the
+    Rule or provide a court-specific practice direction.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK604

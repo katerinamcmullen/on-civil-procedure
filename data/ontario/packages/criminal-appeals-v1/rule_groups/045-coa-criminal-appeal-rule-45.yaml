@@ -1,0 +1,198 @@
+rule_group_id: rule-group.coa-criminal-appeal-rules-45
+authority_id: authority.coa-criminal-appeal-rules
+number: '45'
+title: FAILURE TO PERFECT THE APPEAL
+order: 45
+status: in_force
+official_locator: https://www.ontariocourts.ca/coa/criminal-appeal-rules/#45_FAILURE_TO_PERFECT_THE_APPEAL
+provisions:
+- number: '45'
+  title: FAILURE TO PERFECT THE APPEAL
+  order: 45
+  status: in_force
+  text: |-
+    (1) Where an appellant fails to comply with any provision of rule 44:
+    (a) The Registrar may:
+    (i) Place the matter, on notice to the parties, before a judge presiding in a status court to give direction on how the appellant must proceed; or
+    (ii) Serve notice on the appellant that the appeal will be placed before the court to be dismissed as abandoned unless the default is cured within ten days after service of the notice; or
+    (b) The respondent may:
+    (i) On notice to the appellant, make a motion to a judge for directions; or
+    (ii) On notice to the appellant, request the Registrar to serve on the appellant the notice referred to in subrule 45(1)(a)(ii).
+    (2) Where the appellant does not cure the default within ten days after service of the notice under subrule 45(1)(a)(ii), or within such longer period as a judge may allow, the Registrar shall, on notice to the parties, place the appeal before the court to be dismissed as abandoned.
+    (3) Where the appeal has remained unperfected for 60 days past the time limits set out in these rules, the Registrar shall serve the notice referred to in subrule 45(1)(a)(ii).
+    (4) The court, in considering an appeal referred to it under subrule 45(2) may:
+    (a) Dismiss the appeal as abandoned;
+    (b) If the appellant was granted release from custody pending the appeal, revoke the release order and direct that a warrant issue for the arrest of the appellant;
+    (c) Permit the appeal to remain on the list of pending appeals upon such conditions, if any, as the court considers fit, including conditions respecting the time limits for filing the transcript, the appeal book and the factum; or
+    (d) Make any other order that the interests of justice require.
+    (5) The Registrar shall serve the parties with a copy of an order dismissing the appeal as an abandoned appeal, or any other order issued under subrule 45(4).
+    (6) Unless a judge otherwise directs or orders, service of a notice or order by the Registrar on an unrepresented appellant who is not in custody under subrules 45(1)(a)(ii), (2), (3) and (5) shall be by registered mail to the address for the appellant as set out in the notice of appeal or as filed with the Registrar.
+    (7) Where an appeal is dismissed as abandoned pursuant to this rule and a transcript has been ordered but not completed, the Registrar shall forthwith notify any authorized court transcriptionist who has filed a certificate of transcript order (Form 14) that the appeal has been dismissed.
+  text_sha256: 85bd42a2453b95178b3ef4e89e5b68981b7db3a54ce3b70111a07b4a5770bff2
+  official_locator: https://www.ontariocourts.ca/coa/criminal-appeal-rules/#45_FAILURE_TO_PERFECT_THE_APPEAL
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 45 (1)
+    text: '(1) Where an appellant fails to comply with any provision of rule 44:'
+    text_sha256: 0d1600a6f96d6a77178111241ecf44b7f55f637fdf593c77178884e3b5d1f25e
+    source_lines:
+    - 1
+  - key: subrule-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1
+    pinpoint: rule 45 (1) (a)
+    text: '(a) The Registrar may:'
+    text_sha256: 0eca9eb1c540487ef77938c8576033737a8feae07e696c389f45f255fd3dede4
+    source_lines:
+    - 2
+  - key: subrule-1.clause-a.subclause-i
+    kind: subclause
+    label: (i)
+    parent_key: subrule-1.clause-a
+    pinpoint: rule 45 (1) (a) (i)
+    text: (i) Place the matter, on notice to the parties, before a judge presiding in a status court to
+      give direction on how the appellant must proceed; or
+    text_sha256: 9acb59d15f6d799565c8fa83dfd6bfd8abafffa5623f8115db7a2eec9e83f6ca
+    source_lines:
+    - 3
+  - key: subrule-1.clause-a.subclause-ii
+    kind: subclause
+    label: (ii)
+    parent_key: subrule-1.clause-a
+    pinpoint: rule 45 (1) (a) (ii)
+    text: (ii) Serve notice on the appellant that the appeal will be placed before the court to be dismissed
+      as abandoned unless the default is cured within ten days after service of the notice; or
+    text_sha256: 204e08de4d46c9d3e370a59c97e8adb0da8005d45e34b2a3ce068178d4636984
+    source_lines:
+    - 4
+  - key: subrule-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1
+    pinpoint: rule 45 (1) (b)
+    text: '(b) The respondent may:'
+    text_sha256: 1e35ac135a41065e4b6e22a39a7c224a9fd041eb92b9bd226f4b1b54225cfb10
+    source_lines:
+    - 5
+  - key: subrule-1.clause-b.subclause-i
+    kind: subclause
+    label: (i)
+    parent_key: subrule-1.clause-b
+    pinpoint: rule 45 (1) (b) (i)
+    text: (i) On notice to the appellant, make a motion to a judge for directions; or
+    text_sha256: acc8c5525411cdd84b93e4e336e5e1d09f25a0b50c8ba1d2b718f2164be4aeb5
+    source_lines:
+    - 6
+  - key: subrule-1.clause-b.subclause-ii
+    kind: subclause
+    label: (ii)
+    parent_key: subrule-1.clause-b
+    pinpoint: rule 45 (1) (b) (ii)
+    text: (ii) On notice to the appellant, request the Registrar to serve on the appellant the notice
+      referred to in subrule 45(1)(a)(ii).
+    text_sha256: 1062207df96cf1ce1d79fc3a5b6e8b0779b80a0eecad19e027bffa7b273f4f2b
+    source_lines:
+    - 7
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 45 (2)
+    text: (2) Where the appellant does not cure the default within ten days after service of the notice
+      under subrule 45(1)(a)(ii), or within such longer period as a judge may allow, the Registrar shall,
+      on notice to the parties, place the appeal before the court to be dismissed as abandoned.
+    text_sha256: 1ceb51a2fbd21d0397d0fcdc390d4c22f6ec9b8897c899ed6b4154e41be6918c
+    source_lines:
+    - 8
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 45 (3)
+    text: (3) Where the appeal has remained unperfected for 60 days past the time limits set out in these
+      rules, the Registrar shall serve the notice referred to in subrule 45(1)(a)(ii).
+    text_sha256: 03c239f7d01233c9b687a8969579182aa16d727691264e9f573a647b78f6d7b0
+    source_lines:
+    - 9
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 45 (4)
+    text: '(4) The court, in considering an appeal referred to it under subrule 45(2) may:'
+    text_sha256: 13655ae2ee9cd6022cf0953c9fb99db13e2df8bad5f887cb5ba70454c0970565
+    source_lines:
+    - 10
+  - key: subrule-4.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-4
+    pinpoint: rule 45 (4) (a)
+    text: (a) Dismiss the appeal as abandoned;
+    text_sha256: da916067e04b0a9a596229f35c26e83f823f5ab3adfbd5e335c4bc11d5e2ebb8
+    source_lines:
+    - 11
+  - key: subrule-4.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-4
+    pinpoint: rule 45 (4) (b)
+    text: (b) If the appellant was granted release from custody pending the appeal, revoke the release
+      order and direct that a warrant issue for the arrest of the appellant;
+    text_sha256: 4344dd99564222840140e6e3b4417cda24c2f1c5b8e8536bcc6ece06ea4149a4
+    source_lines:
+    - 12
+  - key: subrule-4.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-4
+    pinpoint: rule 45 (4) (c)
+    text: (c) Permit the appeal to remain on the list of pending appeals upon such conditions, if any,
+      as the court considers fit, including conditions respecting the time limits for filing the transcript,
+      the appeal book and the factum; or
+    text_sha256: f9b7aa56f906cd89b6e225e5a9e7ce8c0515c375f9e7b1752416d4fb827c88e6
+    source_lines:
+    - 13
+  - key: subrule-4.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-4
+    pinpoint: rule 45 (4) (d)
+    text: (d) Make any other order that the interests of justice require.
+    text_sha256: d68f4e469f5622ce0b29f45e61b22c3b9b583cd6034763b81369afd0b9efa0d5
+    source_lines:
+    - 14
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 45 (5)
+    text: (5) The Registrar shall serve the parties with a copy of an order dismissing the appeal as an
+      abandoned appeal, or any other order issued under subrule 45(4).
+    text_sha256: 4199b32b2571cd5473d45f0fd763e0c3f18d240dfd2806463ce0aae8208b0f09
+    source_lines:
+    - 15
+  - key: subrule-6
+    kind: subrule
+    label: (6)
+    pinpoint: rule 45 (6)
+    text: (6) Unless a judge otherwise directs or orders, service of a notice or order by the Registrar
+      on an unrepresented appellant who is not in custody under subrules 45(1)(a)(ii), (2), (3) and (5)
+      shall be by registered mail to the address for the appellant as set out in the notice of appeal
+      or as filed with the Registrar.
+    text_sha256: ca616bb068ecb7d45f1f99e081885b8279f3ac13d7613d985c3dd4d6467f09e3
+    source_lines:
+    - 16
+  - key: subrule-7
+    kind: subrule
+    label: (7)
+    pinpoint: rule 45 (7)
+    text: (7) Where an appeal is dismissed as abandoned pursuant to this rule and a transcript has been
+      ordered but not completed, the Registrar shall forthwith notify any authorized court transcriptionist
+      who has filed a certificate of transcript order (Form 14) that the appeal has been dismissed.
+    text_sha256: 346ada65088a0e0b261fe7e59b7620ea3b1cd1aebb9d88f50bb603d8b58028e2
+    source_lines:
+    - 17
+as_of_date: &id001 2026-09-01
+verified_on: *id001
+verification_status: verified
+official_source: https://www.ontariocourts.ca/coa/criminal-appeal-rules/#45_FAILURE_TO_PERFECT_THE_APPEAL

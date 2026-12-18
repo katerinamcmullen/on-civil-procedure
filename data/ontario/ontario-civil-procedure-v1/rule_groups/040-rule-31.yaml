@@ -1,0 +1,1257 @@
+rule_group_id: rule-group.rules-31
+authority_id: authority.rules-of-civil-procedure
+number: '31'
+title: EXAMINATION FOR DISCOVERY
+order: 40
+status: in_force
+official_locator: https://www.ontario.ca/laws/regulation/900194#BK308
+provisions:
+- number: '31.01'
+  title: Definition
+  order: 269
+  status: in_force
+  text: |-
+    31.01 In rules 31.02 to 31.11,
+    “document” has the same meaning as in clause 30.01 (1) (a). R.R.O. 1990, Reg. 194, r. 31.01.
+  text_sha256: ef72ccf9ddf1a8db5c720726e3d43661d47d03c5aec818304108d344ef5cf3ba
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK309
+  root_source_lines:
+  - 1
+  passages:
+  - key: definition-document
+    kind: definition
+    label: document
+    pinpoint: rule 31.01, definition “document”
+    text: “document” has the same meaning as in clause 30.01 (1) (a). R.R.O. 1990, Reg. 194, r. 31.01.
+    text_sha256: 1b593fbc65dd23d25e1ce7b82467aeba6a7339c865337cc336ac1e195d774dcb
+    source_lines:
+    - 2
+- number: '31.02'
+  title: Form of Examination
+  order: 270
+  status: in_force
+  text: |-
+    31.02 (1) Subject to subrule (2), an examination for discovery may take the form of an oral examination or, at the option of the examining party, an examination by written questions and answers, but the examining party is not entitled to subject a person to both forms of examination except with leave of the court. R.R.O. 1990, Reg. 194, r. 31.02 (1).
+    (2) Where more than one party is entitled to examine a person, the examination for discovery shall take the form of an oral examination, unless all the parties entitled to examine the person agree otherwise. R.R.O. 1990, Reg. 194, r. 31.02 (2).
+  text_sha256: ca308b33f136df99ddf3da5dfd8d8f42debfeb6648f166195dbe9eb545cc2d23
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK310
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 31.02 (1)
+    text: 31.02 (1) Subject to subrule (2), an examination for discovery may take the form of an oral
+      examination or, at the option of the examining party, an examination by written questions and answers,
+      but the examining party is not entitled to subject a person to both forms of examination except
+      with leave of the court. R.R.O. 1990, Reg. 194, r. 31.02 (1).
+    text_sha256: cd0fe872181d83a8eef07810a3dfc0abf18607e6e24e558d5444682c98b08574
+    source_lines:
+    - 1
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 31.02 (2)
+    text: (2) Where more than one party is entitled to examine a person, the examination for discovery
+      shall take the form of an oral examination, unless all the parties entitled to examine the person
+      agree otherwise. R.R.O. 1990, Reg. 194, r. 31.02 (2).
+    text_sha256: 5ff7b36e4e8ad9eb78e6d05280d2fe42731c8be3f52c75347199dca15bc7a894
+    source_lines:
+    - 2
+- number: '31.03'
+  title: Who may Examine and be Examined
+  order: 271
+  status: in_force
+  text: |-
+    Generally
+    31.03 (1) A party to an action may examine for discovery any other party adverse in interest, once, and may examine that party more than once only with leave of the court, but a party may examine more than one person as permitted by subrules (2) to (8). R.R.O. 1990, Reg. 194, r. 31.03 (1); O. Reg. 438/08, s. 28 (1).
+    On Behalf of Corporation
+    (2) Where a corporation may be examined for discovery,
+    (a) the examining party may examine any officer, director or employee on behalf of the corporation, but the court on motion of the corporation before the examination may order the examining party to examine another officer, director or employee; and
+    (b) the examining party may examine more than one officer, director or employee only with the consent of the parties or the leave of the court. O. Reg. 132/04, s. 7.
+    On Behalf of Partnership or Sole Proprietorship
+    (3) Where an action is brought by or against a partnership or a sole proprietorship using the firm name,
+    (a) each person who was, or is alleged to have been, a partner or the sole proprietor, as the case may be, at a material time, may be examined on behalf of the partnership or sole proprietorship; and
+    (b) the examining party may examine one or more employees of the partnership or sole proprietorship only with the consent of the parties or the leave of the court. O. Reg. 132/04, s. 7.
+    Requirements for Leave
+    (4) Before making an order under clause (2) (b) or (3) (b), the court shall satisfy itself that,
+    (a) satisfactory answers respecting all of the issues raised cannot be obtained from only one person without undue expense and inconvenience; and
+    (b) examination of more than one person would likely expedite the conduct of the action. O. Reg. 438/08, s. 28 (2).
+    In Place of Person under Disability
+    (5) Where an action is brought by or against a party under disability,
+    (a) the litigation guardian may be examined in place of the person under disability; or
+    (b) at the option of the examining party, the person under disability may be examined if he or she is competent to give evidence,
+    but where the litigation guardian is the Children’s Lawyer or the Public Guardian and Trustee, the litigation guardian may be examined only with leave of the court. R.R.O. 1990, Reg. 194, r. 31.03 (5); O. Reg. 69/95, ss. 18-20.
+    Assignee
+    (6) Where an action is brought by or against an assignee, the assignor may be examined in addition to the assignee. R.R.O. 1990, Reg. 194, r. 31.03 (6).
+    Trustee in Bankruptcy
+    (7) Where an action is brought by or against a trustee of the estate of a bankrupt, the bankrupt may be examined in addition to the trustee. R.R.O. 1990, Reg. 194, r. 31.03 (7).
+    Nominal Party
+    (8) Where an action is brought or defended for the immediate benefit of a person who is not a party, the person may be examined in addition to the party bringing or defending the action. R.R.O. 1990, Reg. 194, r. 31.03 (8).
+    Limiting Multiple Examinations
+    (9) Where a party is entitled to examine for discovery,
+    (a) more than one person under this rule; or
+    (b) multiple parties who are in the same interest,
+    but the court is satisfied that multiple examinations would be oppressive, vexatious or unnecessary, the court may impose such limits on the right of discovery as are just. R.R.O. 1990, Reg. 194, r. 31.03 (9).
+  text_sha256: 84de37bfdc42b0965d85adba84957f07d31d8e56fb8aeb02f517f252c26b9d6b
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK311
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 31.03 (1)
+    heading: Generally
+    heading_source_line: 1
+    text: 31.03 (1) A party to an action may examine for discovery any other party adverse in interest,
+      once, and may examine that party more than once only with leave of the court, but a party may examine
+      more than one person as permitted by subrules (2) to (8). R.R.O. 1990, Reg. 194, r. 31.03 (1); O.
+      Reg. 438/08, s. 28 (1).
+    text_sha256: c3f381567f477b35162f944173ebbdb34c91464905fae5ad0add1edee65b3cd0
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 31.03 (2)
+    heading: On Behalf of Corporation
+    heading_source_line: 3
+    text: (2) Where a corporation may be examined for discovery,
+    text_sha256: 0cf607e2bae6cf15a1afcc7520d216250523379de4cbf0d1aacde77e4a531a3d
+    source_lines:
+    - 4
+  - key: subrule-2.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-2
+    pinpoint: rule 31.03 (2) (a)
+    text: (a) the examining party may examine any officer, director or employee on behalf of the corporation,
+      but the court on motion of the corporation before the examination may order the examining party
+      to examine another officer, director or employee; and
+    text_sha256: 83265b08fd79a0ce901e31202ed767eaca5744961c1d5a5e1b3ed7bf029f0c5b
+    source_lines:
+    - 5
+  - key: subrule-2.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-2
+    pinpoint: rule 31.03 (2) (b)
+    text: (b) the examining party may examine more than one officer, director or employee only with the
+      consent of the parties or the leave of the court. O. Reg. 132/04, s. 7.
+    text_sha256: 16ba0979fd9b11dc3047f1ba705eb920816fdcdda283f739a49b54bf8bcc2e45
+    source_lines:
+    - 6
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 31.03 (3)
+    heading: On Behalf of Partnership or Sole Proprietorship
+    heading_source_line: 7
+    text: (3) Where an action is brought by or against a partnership or a sole proprietorship using the
+      firm name,
+    text_sha256: 727b79b26bcfe18efeec8a6087e3f85b3f860caaa1a360ce6bffc9543a5ab05f
+    source_lines:
+    - 8
+  - key: subrule-3.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-3
+    pinpoint: rule 31.03 (3) (a)
+    text: (a) each person who was, or is alleged to have been, a partner or the sole proprietor, as the
+      case may be, at a material time, may be examined on behalf of the partnership or sole proprietorship;
+      and
+    text_sha256: 114936eea024744e57f49c067527546915c55d90c56672547a1e36cb6dea6b15
+    source_lines:
+    - 9
+  - key: subrule-3.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-3
+    pinpoint: rule 31.03 (3) (b)
+    text: (b) the examining party may examine one or more employees of the partnership or sole proprietorship
+      only with the consent of the parties or the leave of the court. O. Reg. 132/04, s. 7.
+    text_sha256: a9b0354f9e1fcf204a62582a7f56ebcc4ca5daa31d04f04faec4e37855914f63
+    source_lines:
+    - 10
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 31.03 (4)
+    heading: Requirements for Leave
+    heading_source_line: 11
+    text: (4) Before making an order under clause (2) (b) or (3) (b), the court shall satisfy itself that,
+    text_sha256: 5b848d5dd3b86837401007859fd12ee96fd5a3c552964d17d598a2d14f7fa3b7
+    source_lines:
+    - 12
+  - key: subrule-4.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-4
+    pinpoint: rule 31.03 (4) (a)
+    text: (a) satisfactory answers respecting all of the issues raised cannot be obtained from only one
+      person without undue expense and inconvenience; and
+    text_sha256: 094d8991a621e0649f2be253ad7e77cefe993dfa717698520e8191b353540e53
+    source_lines:
+    - 13
+  - key: subrule-4.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-4
+    pinpoint: rule 31.03 (4) (b)
+    text: (b) examination of more than one person would likely expedite the conduct of the action. O.
+      Reg. 438/08, s. 28 (2).
+    text_sha256: cfc8ee9c410fe3a75eb4f33bbed4f8abf4d43f8ea87caf2e9e7f55f2e15d4fb3
+    source_lines:
+    - 14
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 31.03 (5)
+    heading: In Place of Person under Disability
+    heading_source_line: 15
+    text: |-
+      (5) Where an action is brought by or against a party under disability,
+      but where the litigation guardian is the Children’s Lawyer or the Public Guardian and Trustee, the litigation guardian may be examined only with leave of the court. R.R.O. 1990, Reg. 194, r. 31.03 (5); O. Reg. 69/95, ss. 18-20.
+    text_sha256: 897739cbe37bf8ead035b64517bd5e96de499c0af42cb5fc0a97a109a79ff66f
+    source_lines:
+    - 16
+    - 19
+  - key: subrule-5.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-5
+    pinpoint: rule 31.03 (5) (a)
+    text: (a) the litigation guardian may be examined in place of the person under disability; or
+    text_sha256: 9844ffd6e22ce0022459a29b69cf65a8a3593022129dcd073fd60e69d43fca43
+    source_lines:
+    - 17
+  - key: subrule-5.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-5
+    pinpoint: rule 31.03 (5) (b)
+    text: (b) at the option of the examining party, the person under disability may be examined if he
+      or she is competent to give evidence,
+    text_sha256: e4d4454815a39c8c837f9fd18cca574150fb2de0f7d9780686be745116dfc6f7
+    source_lines:
+    - 18
+  - key: subrule-6
+    kind: subrule
+    label: (6)
+    pinpoint: rule 31.03 (6)
+    heading: Assignee
+    heading_source_line: 20
+    text: (6) Where an action is brought by or against an assignee, the assignor may be examined in addition
+      to the assignee. R.R.O. 1990, Reg. 194, r. 31.03 (6).
+    text_sha256: 42ee52fe04fd2c46bfc3d3eb369c330a42758b4b5f041d381cc9e54b73c82c58
+    source_lines:
+    - 21
+  - key: subrule-7
+    kind: subrule
+    label: (7)
+    pinpoint: rule 31.03 (7)
+    heading: Trustee in Bankruptcy
+    heading_source_line: 22
+    text: (7) Where an action is brought by or against a trustee of the estate of a bankrupt, the bankrupt
+      may be examined in addition to the trustee. R.R.O. 1990, Reg. 194, r. 31.03 (7).
+    text_sha256: 055dd9542c42938f9a214e0158c411ceec932217502e07ce095ba6fac94cce2e
+    source_lines:
+    - 23
+  - key: subrule-8
+    kind: subrule
+    label: (8)
+    pinpoint: rule 31.03 (8)
+    heading: Nominal Party
+    heading_source_line: 24
+    text: (8) Where an action is brought or defended for the immediate benefit of a person who is not
+      a party, the person may be examined in addition to the party bringing or defending the action. R.R.O.
+      1990, Reg. 194, r. 31.03 (8).
+    text_sha256: c6012b6fa0af145deb0be77f45c3929b4c3dce81ea5ce314703789dc8b1b2af0
+    source_lines:
+    - 25
+  - key: subrule-9
+    kind: subrule
+    label: (9)
+    pinpoint: rule 31.03 (9)
+    heading: Limiting Multiple Examinations
+    heading_source_line: 26
+    text: |-
+      (9) Where a party is entitled to examine for discovery,
+      but the court is satisfied that multiple examinations would be oppressive, vexatious or unnecessary, the court may impose such limits on the right of discovery as are just. R.R.O. 1990, Reg. 194, r. 31.03 (9).
+    text_sha256: c5cdb06d7b46639e649b9b29c5bd5cf3507ba33db8249f629d86b41b19855660
+    source_lines:
+    - 27
+    - 30
+  - key: subrule-9.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-9
+    pinpoint: rule 31.03 (9) (a)
+    text: (a) more than one person under this rule; or
+    text_sha256: 7e8f074c4585a6faa1f7fb3a2d3a7d0cff4644646b7e14ccafb393c8f0dca158
+    source_lines:
+    - 28
+  - key: subrule-9.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-9
+    pinpoint: rule 31.03 (9) (b)
+    text: (b) multiple parties who are in the same interest,
+    text_sha256: af1133332c6f827aa45e7b4a214ac93fda4450a0f3e1e925fe9cf44d8b5dd776
+    source_lines:
+    - 29
+- number: '31.04'
+  title: When Examination may be Initiated
+  order: 272
+  status: in_force
+  text: |-
+    Examination of Plaintiff
+    31.04 (1) A party who seeks to examine a plaintiff for discovery may serve a notice of examination under rule 34.04 or written questions under rule 35.01 only after delivering a statement of defence and, unless the parties agree otherwise, serving an affidavit of documents. R.R.O. 1990, Reg. 194, r. 31.04 (1).
+    Examination of Defendant
+    (2) A party who seeks to examine a defendant for discovery may serve a notice of examination under rule 34.04 or written questions under rule 35.01 only after,
+    (a) the defendant has delivered a statement of defence and, unless the parties agree otherwise, the examining party has served an affidavit of documents; or
+    (b) the defendant has been noted in default. R.R.O. 1990, Reg. 194, r. 31.04 (2).
+    Completion of Examination
+    (3) The party who first serves on another party a notice of examination under rule 34.04 or written questions under rule 35.01 may examine first and may complete the examination before being examined by another party, unless the court orders otherwise. R.R.O. 1990, Reg. 194, r. 31.04 (3).
+  text_sha256: cac34229c13ea9cec3e6b41ecaed9769992ab6ea2fff749fae150f3e931ba132
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK312
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 31.04 (1)
+    heading: Examination of Plaintiff
+    heading_source_line: 1
+    text: 31.04 (1) A party who seeks to examine a plaintiff for discovery may serve a notice of examination
+      under rule 34.04 or written questions under rule 35.01 only after delivering a statement of defence
+      and, unless the parties agree otherwise, serving an affidavit of documents. R.R.O. 1990, Reg. 194,
+      r. 31.04 (1).
+    text_sha256: d2620884dde277f8f27b17f54e830593b6205c161dd6b1bf8499ec8c6e7cab80
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 31.04 (2)
+    heading: Examination of Defendant
+    heading_source_line: 3
+    text: (2) A party who seeks to examine a defendant for discovery may serve a notice of examination
+      under rule 34.04 or written questions under rule 35.01 only after,
+    text_sha256: dd29382dd34e347d9f7a0cac0c25773121bcbc527faa3049f9d669ceb7b96c1e
+    source_lines:
+    - 4
+  - key: subrule-2.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-2
+    pinpoint: rule 31.04 (2) (a)
+    text: (a) the defendant has delivered a statement of defence and, unless the parties agree otherwise,
+      the examining party has served an affidavit of documents; or
+    text_sha256: b1ea48c68c1098fe95e25b1e331f155a1750ac73e1de32c182140dd8f7021790
+    source_lines:
+    - 5
+  - key: subrule-2.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-2
+    pinpoint: rule 31.04 (2) (b)
+    text: (b) the defendant has been noted in default. R.R.O. 1990, Reg. 194, r. 31.04 (2).
+    text_sha256: 6a0efd1ae3d01dcc3ad62c6f99795f7d03ac1b524df108b8fff850d49e95a371
+    source_lines:
+    - 6
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 31.04 (3)
+    heading: Completion of Examination
+    heading_source_line: 7
+    text: (3) The party who first serves on another party a notice of examination under rule 34.04 or
+      written questions under rule 35.01 may examine first and may complete the examination before being
+      examined by another party, unless the court orders otherwise. R.R.O. 1990, Reg. 194, r. 31.04 (3).
+    text_sha256: 2d794d0921f089c169ed06e099baa5ea972e0260151e1c8669e1efd7f4804cd6
+    source_lines:
+    - 8
+- number: '31.05'
+  title: Oral Examination by more than one Party
+  order: 273
+  status: in_force
+  text: |-
+    31.05 Unless the court orders or the parties agree otherwise, where more than one party is entitled to examine a party or other person for discovery without leave, there shall be only one oral examination, which may be initiated by any party adverse to the party,
+    (a) who is to be examined; or
+    (b) on behalf or in place of whom, or in addition to whom, a person is to be examined. R.R.O. 1990, Reg. 194, r. 31.05; O. Reg. 260/05, s. 6.
+  text_sha256: a2f075873c05444827a66f670f5f88b9ce708d2c3936601ac609cb863532755c
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK313
+  root_source_lines:
+  - 1
+  passages:
+  - key: clause-a
+    kind: clause
+    label: (a)
+    pinpoint: rule 31.05 (a)
+    text: (a) who is to be examined; or
+    text_sha256: 25542d5ddf09bb4ef68ec7f1e04b790798b17fbedfb2bd0219e28f15985f6bfc
+    source_lines:
+    - 2
+  - key: clause-b
+    kind: clause
+    label: (b)
+    pinpoint: rule 31.05 (b)
+    text: (b) on behalf or in place of whom, or in addition to whom, a person is to be examined. R.R.O.
+      1990, Reg. 194, r. 31.05; O. Reg. 260/05, s. 6.
+    text_sha256: b3bc242d90955667d8285b31a64113c14ca8bd463ff73f2c52cbcff7ed025a25
+    source_lines:
+    - 3
+- number: 31.05.1
+  title: Time Limit
+  order: 274
+  status: in_force
+  text: |-
+    Not to Exceed Seven Hours
+    31.05.1 (1) No party shall, in conducting oral examinations for discovery, exceed a total of seven hours of examination, regardless of the number of parties or other persons to be examined, except with the consent of the parties or with leave of the court. O. Reg. 438/08, s. 29.
+    Considerations for Leave
+    (2) In determining whether leave should be granted under subrule (1), the court shall consider,
+    (a) the amount of money in issue;
+    (b) the complexity of the issues of fact or law;
+    (c) the amount of time that ought reasonably to be required in the action for oral examinations;
+    (d) the financial position of each party;
+    (e) the conduct of any party, including a party’s unresponsiveness in any examinations for discovery held previously in the action, such as failure to answer questions on grounds other than privilege or the questions being obviously irrelevant, failure to provide complete answers to questions, or providing answers that are evasive, irrelevant, unresponsive or unduly lengthy;
+    (f) a party’s denial or refusal to admit anything that should have been admitted; and
+    (g) any other reason that should be considered in the interest of justice. O. Reg. 438/08, s. 29.
+  text_sha256: d274ccf58db338a1b2b216b8bc020e5b3d2441b819502b032a4ca1c1cc4ef862
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK314
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 31.05.1 (1)
+    heading: Not to Exceed Seven Hours
+    heading_source_line: 1
+    text: 31.05.1 (1) No party shall, in conducting oral examinations for discovery, exceed a total of
+      seven hours of examination, regardless of the number of parties or other persons to be examined,
+      except with the consent of the parties or with leave of the court. O. Reg. 438/08, s. 29.
+    text_sha256: 37b9e0934698ffd5bea6769fddbe00d8d2f9d69ae7ec37617c23eaac8b02d968
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 31.05.1 (2)
+    heading: Considerations for Leave
+    heading_source_line: 3
+    text: (2) In determining whether leave should be granted under subrule (1), the court shall consider,
+    text_sha256: 73637b27a302ac7271c7f2fd3b4f056eca13029bde0e474da698c28e57b7ddff
+    source_lines:
+    - 4
+  - key: subrule-2.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-2
+    pinpoint: rule 31.05.1 (2) (a)
+    text: (a) the amount of money in issue;
+    text_sha256: 09d97c5d5497182730b728d52a068fa9b198be32d4f82012a31b28b95f881c17
+    source_lines:
+    - 5
+  - key: subrule-2.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-2
+    pinpoint: rule 31.05.1 (2) (b)
+    text: (b) the complexity of the issues of fact or law;
+    text_sha256: c8685473e666c20a97b70e8ab6ff8c7c9e985c7a1fbf5693c750bd11811590fa
+    source_lines:
+    - 6
+  - key: subrule-2.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-2
+    pinpoint: rule 31.05.1 (2) (c)
+    text: (c) the amount of time that ought reasonably to be required in the action for oral examinations;
+    text_sha256: 703140589eecde7004df20cfc8c645efff8c5a4a270c26f374cd9741f51fa912
+    source_lines:
+    - 7
+  - key: subrule-2.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-2
+    pinpoint: rule 31.05.1 (2) (d)
+    text: (d) the financial position of each party;
+    text_sha256: e81bd2070935abcc7583d0e08326182ed451be29a1e39c3694698cebaa0ceaff
+    source_lines:
+    - 8
+  - key: subrule-2.clause-e
+    kind: clause
+    label: (e)
+    parent_key: subrule-2
+    pinpoint: rule 31.05.1 (2) (e)
+    text: (e) the conduct of any party, including a party’s unresponsiveness in any examinations for discovery
+      held previously in the action, such as failure to answer questions on grounds other than privilege
+      or the questions being obviously irrelevant, failure to provide complete answers to questions, or
+      providing answers that are evasive, irrelevant, unresponsive or unduly lengthy;
+    text_sha256: c37ca1e72f432bd704e691a4006974bd440d9388ee07c2c24310631c59ec83e5
+    source_lines:
+    - 9
+  - key: subrule-2.clause-f
+    kind: clause
+    label: (f)
+    parent_key: subrule-2
+    pinpoint: rule 31.05.1 (2) (f)
+    text: (f) a party’s denial or refusal to admit anything that should have been admitted; and
+    text_sha256: 5d9b3e86853b01797e28a0dc3896d100996e20edc2fea8e355c5367bbad98174
+    source_lines:
+    - 10
+  - key: subrule-2.clause-g
+    kind: clause
+    label: (g)
+    parent_key: subrule-2
+    pinpoint: rule 31.05.1 (2) (g)
+    text: (g) any other reason that should be considered in the interest of justice. O. Reg. 438/08, s.
+      29.
+    text_sha256: 08c54edc9cb30e8ff653d2c0ca4c815e0262773330b48daf6ed7380f0a0dfc86
+    source_lines:
+    - 11
+- number: '31.06'
+  title: Scope of Examination
+  order: 275
+  status: in_force
+  text: |-
+    General
+    31.06 (1) A person examined for discovery shall answer, to the best of his or her knowledge, information and belief, any proper question relevant to any matter in issue in the action or to any matter made discoverable by subrules (2) to (4) and no question may be objected to on the ground that,
+    (a) the information sought is evidence;
+    (b) the question constitutes cross-examination, unless the question is directed solely to the credibility of the witness; or
+    (c) the question constitutes cross-examination on the affidavit of documents of the party being examined. R.R.O. 1990, Reg. 194, r. 31.06 (1); O. Reg. 438/08, s. 30 (1).
+    Identity of Persons Having Knowledge
+    (2) A party may on an examination for discovery obtain disclosure of the names and addresses of persons who might reasonably be expected to have knowledge of transactions or occurrences in issue in the action, unless the court orders otherwise. R.R.O. 1990, Reg. 194, r. 31.06 (2).
+    Expert Opinions
+    (3) A party may on an examination for discovery obtain disclosure of the findings, opinions and conclusions of an expert engaged by or on behalf of the party being examined that are relevant to a matter in issue in the action and of the expert’s name and address, but the party being examined need not disclose the information or the name and address of the expert where,
+    (a) the findings, opinions and conclusions of the expert relevant to any matter in issue in the action were made or formed in preparation for contemplated or pending litigation and for no other purpose; and
+    (b) the party being examined undertakes not to call the expert as a witness at the trial. R.R.O. 1990, Reg. 194, r. 31.06 (3); O. Reg. 438/08, s. 30 (2); O. Reg. 453/09, s. 1.
+    Insurance Policies
+    (4) A party may on an examination for discovery obtain disclosure of,
+    (a) the existence and contents of any insurance policy under which an insurer may be liable to satisfy all or part of a judgment in the action or to indemnify or reimburse a party for money paid in satisfaction of all or part of the judgment; and
+    (b) the amount of money available under the policy, and any conditions affecting its availability. R.R.O. 1990, Reg. 194, r. 31.06 (4).
+    (5) No information concerning the insurance policy is admissible in evidence unless it is relevant to an issue in the action. R.R.O. 1990, Reg. 194, r. 31.06 (5).
+    Divided Discovery
+    (6) Where information may become relevant only after the determination of an issue in the action and the disclosure of the information before the issue is determined would seriously prejudice a party, the court on the party’s motion may grant leave to withhold the information until after the issue has been determined. R.R.O. 1990, Reg. 194, r. 31.06 (6).
+  text_sha256: 8b93c42a5e884c799f076607385130f410c746d1b487d679b457d6eb120a367f
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK315
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 31.06 (1)
+    heading: General
+    heading_source_line: 1
+    text: 31.06 (1) A person examined for discovery shall answer, to the best of his or her knowledge,
+      information and belief, any proper question relevant to any matter in issue in the action or to
+      any matter made discoverable by subrules (2) to (4) and no question may be objected to on the ground
+      that,
+    text_sha256: 41bc9235a5ff1aec305fb28930dc95c7b8b4e932a8c29acb7ad7b3cfbf690b04
+    source_lines:
+    - 2
+  - key: subrule-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1
+    pinpoint: rule 31.06 (1) (a)
+    text: (a) the information sought is evidence;
+    text_sha256: 0617234622c4fe4a25229e30f86e28dba4f72fec1633fe17b8cf7ea903dcb2c9
+    source_lines:
+    - 3
+  - key: subrule-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1
+    pinpoint: rule 31.06 (1) (b)
+    text: (b) the question constitutes cross-examination, unless the question is directed solely to the
+      credibility of the witness; or
+    text_sha256: d0af0bb89937cddafcb506e0360aec9c01de2ed2a9dcde80d9d788b58aa97a6f
+    source_lines:
+    - 4
+  - key: subrule-1.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-1
+    pinpoint: rule 31.06 (1) (c)
+    text: (c) the question constitutes cross-examination on the affidavit of documents of the party being
+      examined. R.R.O. 1990, Reg. 194, r. 31.06 (1); O. Reg. 438/08, s. 30 (1).
+    text_sha256: ee3d54d6fb63404124ff9d9d4f89eb75b1cf6b4428ae2b14b85d7cb3a211aa84
+    source_lines:
+    - 5
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 31.06 (2)
+    heading: Identity of Persons Having Knowledge
+    heading_source_line: 6
+    text: (2) A party may on an examination for discovery obtain disclosure of the names and addresses
+      of persons who might reasonably be expected to have knowledge of transactions or occurrences in
+      issue in the action, unless the court orders otherwise. R.R.O. 1990, Reg. 194, r. 31.06 (2).
+    text_sha256: 9e73ee3f75b513f14b9c966a89609ac5c4eb4ce40083ebc188d3a838dd9d2d0d
+    source_lines:
+    - 7
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 31.06 (3)
+    heading: Expert Opinions
+    heading_source_line: 8
+    text: (3) A party may on an examination for discovery obtain disclosure of the findings, opinions
+      and conclusions of an expert engaged by or on behalf of the party being examined that are relevant
+      to a matter in issue in the action and of the expert’s name and address, but the party being examined
+      need not disclose the information or the name and address of the expert where,
+    text_sha256: 93cbb4ce1d0f9e842bf47b37a24f826379c4c59dfac3af0160b7a5c46e96114a
+    source_lines:
+    - 9
+  - key: subrule-3.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-3
+    pinpoint: rule 31.06 (3) (a)
+    text: (a) the findings, opinions and conclusions of the expert relevant to any matter in issue in
+      the action were made or formed in preparation for contemplated or pending litigation and for no
+      other purpose; and
+    text_sha256: 636b9dd6464e54bf5ef0e9f3a6c904b5e4a5a5e275d2f7cfbc29c726065bd6cd
+    source_lines:
+    - 10
+  - key: subrule-3.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-3
+    pinpoint: rule 31.06 (3) (b)
+    text: (b) the party being examined undertakes not to call the expert as a witness at the trial. R.R.O.
+      1990, Reg. 194, r. 31.06 (3); O. Reg. 438/08, s. 30 (2); O. Reg. 453/09, s. 1.
+    text_sha256: 88929c9228db0331b9eadce258df4bf69d1d1f2bf3ff7c5353bb90f64aae71ae
+    source_lines:
+    - 11
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 31.06 (4)
+    heading: Insurance Policies
+    heading_source_line: 12
+    text: (4) A party may on an examination for discovery obtain disclosure of,
+    text_sha256: 54ae0b870b58bab4a857d825a9999aabf474b1bf1c6af36ea93fcffd592b5d08
+    source_lines:
+    - 13
+  - key: subrule-4.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-4
+    pinpoint: rule 31.06 (4) (a)
+    text: (a) the existence and contents of any insurance policy under which an insurer may be liable
+      to satisfy all or part of a judgment in the action or to indemnify or reimburse a party for money
+      paid in satisfaction of all or part of the judgment; and
+    text_sha256: 8c30c694b31be584dc041eccf0caf8511ecd422a77909b5b0e684991a0b49e05
+    source_lines:
+    - 14
+  - key: subrule-4.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-4
+    pinpoint: rule 31.06 (4) (b)
+    text: (b) the amount of money available under the policy, and any conditions affecting its availability.
+      R.R.O. 1990, Reg. 194, r. 31.06 (4).
+    text_sha256: 30f0690a8016ff2dd7c7c3736e422af8c7acb881b4f7817a9b751112f3fc0bf5
+    source_lines:
+    - 15
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 31.06 (5)
+    text: (5) No information concerning the insurance policy is admissible in evidence unless it is relevant
+      to an issue in the action. R.R.O. 1990, Reg. 194, r. 31.06 (5).
+    text_sha256: 2847a9040fe2efab9707f8992d979e747e4463cb7628a3a7ee94367768e80d88
+    source_lines:
+    - 16
+  - key: subrule-6
+    kind: subrule
+    label: (6)
+    pinpoint: rule 31.06 (6)
+    heading: Divided Discovery
+    heading_source_line: 17
+    text: (6) Where information may become relevant only after the determination of an issue in the action
+      and the disclosure of the information before the issue is determined would seriously prejudice a
+      party, the court on the party’s motion may grant leave to withhold the information until after the
+      issue has been determined. R.R.O. 1990, Reg. 194, r. 31.06 (6).
+    text_sha256: 31a620763ccf8adca9d22939bec4fc1530b8c0144d35d2c2e989adc596f24de8
+    source_lines:
+    - 18
+- number: '31.07'
+  title: Failure to Answer on Discovery
+  order: 276
+  status: in_force
+  text: |-
+    Failure to Answer Questions
+    31.07 (1) A party, or a person examined for discovery on behalf of or in place of a party, fails to answer a question if,
+    (a) the party or other person refuses to answer the question, whether on the grounds of privilege or otherwise;
+    (b) the party or other person indicates that the question will be considered or taken under advisement, but no answer is provided within 60 days after the response; or
+    (c) the party or other person undertakes to answer the question, but no answer is provided within 60 days after the response. O. Reg. 260/05, s. 7.
+    Effect of Failure to Answer
+    (2) If a party, or a person examined for discovery on behalf of or in place of a party, fails to answer a question as described in subrule (1), the party may not introduce at the trial the information that was not provided, except with leave of the trial judge. O. Reg. 260/05, s. 7.
+    Additional Sanction
+    (3) The sanction provided by subrule (2) is in addition to the sanctions provided by rule 34.15 (sanctions for default in examination). O. Reg. 260/05, s. 7.
+    Obligatory Status of Undertakings
+    (4) For greater certainty, nothing in these rules relieves a party or other person who undertakes to answer a question from the obligation to honour the undertaking. O. Reg. 260/05, s. 7.
+  text_sha256: 61f486bf27eef66ebeb58314d876507723012b6bc1778d312b76a666277f87de
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK316
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 31.07 (1)
+    heading: Failure to Answer Questions
+    heading_source_line: 1
+    text: 31.07 (1) A party, or a person examined for discovery on behalf of or in place of a party, fails
+      to answer a question if,
+    text_sha256: 8fb4b0a8d80263f4af7455f1e418a6c168d65f3ed50c04a410aace7b9b6f50f0
+    source_lines:
+    - 2
+  - key: subrule-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1
+    pinpoint: rule 31.07 (1) (a)
+    text: (a) the party or other person refuses to answer the question, whether on the grounds of privilege
+      or otherwise;
+    text_sha256: 0d9b8f9264c46587ee58d6393792372b171a404c8e5eddf4e45566cefd3da7b4
+    source_lines:
+    - 3
+  - key: subrule-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1
+    pinpoint: rule 31.07 (1) (b)
+    text: (b) the party or other person indicates that the question will be considered or taken under
+      advisement, but no answer is provided within 60 days after the response; or
+    text_sha256: bf5e9dd5b096e38bd62b6861e8040baf113084e9ce1cb55239004012c6d04582
+    source_lines:
+    - 4
+  - key: subrule-1.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-1
+    pinpoint: rule 31.07 (1) (c)
+    text: (c) the party or other person undertakes to answer the question, but no answer is provided within
+      60 days after the response. O. Reg. 260/05, s. 7.
+    text_sha256: f12527c2f8c463a698ac2d63154881bf87d05485c51cba8f8ff37af1652762c6
+    source_lines:
+    - 5
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 31.07 (2)
+    heading: Effect of Failure to Answer
+    heading_source_line: 6
+    text: (2) If a party, or a person examined for discovery on behalf of or in place of a party, fails
+      to answer a question as described in subrule (1), the party may not introduce at the trial the information
+      that was not provided, except with leave of the trial judge. O. Reg. 260/05, s. 7.
+    text_sha256: 9ce364d617ceab7dea8d015a37ae03c7b58a7c715699e6f45f9c80c9a88e9111
+    source_lines:
+    - 7
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 31.07 (3)
+    heading: Additional Sanction
+    heading_source_line: 8
+    text: (3) The sanction provided by subrule (2) is in addition to the sanctions provided by rule 34.15
+      (sanctions for default in examination). O. Reg. 260/05, s. 7.
+    text_sha256: 0b92e3d83b10ecd4dbfe9541c07ed86a9b65ddf5e94f6e122a659b5e76e3ba77
+    source_lines:
+    - 9
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 31.07 (4)
+    heading: Obligatory Status of Undertakings
+    heading_source_line: 10
+    text: (4) For greater certainty, nothing in these rules relieves a party or other person who undertakes
+      to answer a question from the obligation to honour the undertaking. O. Reg. 260/05, s. 7.
+    text_sha256: 1991663212bc322dde6cf3c22ed7e672483ed005d7b70bd6ec64eeaccd4a0690
+    source_lines:
+    - 11
+- number: '31.08'
+  title: Effect of Lawyer Answering
+  order: 277
+  status: in_force
+  text: 31.08 Questions on an oral examination for discovery shall be answered by the person being examined
+    but, where there is no objection, the question may be answered by his or her lawyer and the answer
+    shall be deemed to be the answer of the person being examined unless, before the conclusion of the
+    examination, the person repudiates, contradicts or qualifies the answer. R.R.O. 1990, Reg. 194, r.
+    31.08; O. Reg. 575/07, s. 4.
+  text_sha256: 45d7a56cc31da8ec560f4868fffffb129de086e4c73516c012d5d33a824459b5
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK317
+- number: '31.09'
+  title: Information Subsequently Obtained
+  order: 278
+  status: in_force
+  text: |-
+    Duty to Correct Answers
+    31.09 (1) Where a party has been examined for discovery or a person has been examined for discovery on behalf or in place of, or in addition to the party, and the party subsequently discovers that the answer to a question on the examination,
+    (a) was incorrect or incomplete when made; or
+    (b) is no longer correct and complete,
+    the party shall forthwith provide the information in writing to every other party. R.R.O. 1990, Reg. 194, r. 31.09 (1).
+    Consequences of Correcting Answers
+    (2) Where a party provides information in writing under subrule (1),
+    (a) the writing may be treated at a hearing as if it formed part of the original examination of the person examined; and
+    (b) any adverse party may require that the information be verified by affidavit of the party or be the subject of further examination for discovery. R.R.O. 1990, Reg. 194, r. 31.09 (2).
+    Sanction for Failing to Correct Answers
+    (3) Where a party has failed to comply with subrule (1) or a requirement under clause (2) (b), and the information subsequently discovered is,
+    (a) favourable to the party’s case, the party may not introduce the information at the trial, except with leave of the trial judge; or
+    (b) not favourable to the party’s case, the court may make such order as is just. R.R.O. 1990, Reg. 194, r. 31.09 (3).
+  text_sha256: 325216e5ded227dc89afac5b8c7b389066bc4ada1507d41fb5305099b9137cde
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK318
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 31.09 (1)
+    heading: Duty to Correct Answers
+    heading_source_line: 1
+    text: |-
+      31.09 (1) Where a party has been examined for discovery or a person has been examined for discovery on behalf or in place of, or in addition to the party, and the party subsequently discovers that the answer to a question on the examination,
+      the party shall forthwith provide the information in writing to every other party. R.R.O. 1990, Reg. 194, r. 31.09 (1).
+    text_sha256: fd13a3bfbb8165bfefbd6be3fc8a4425a15217b8241c4010c67dfa2ee32db596
+    source_lines:
+    - 2
+    - 5
+  - key: subrule-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1
+    pinpoint: rule 31.09 (1) (a)
+    text: (a) was incorrect or incomplete when made; or
+    text_sha256: 576be8880b0abefa20d725c16c48e505dcd0d417db04c36382dd557b101a901a
+    source_lines:
+    - 3
+  - key: subrule-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1
+    pinpoint: rule 31.09 (1) (b)
+    text: (b) is no longer correct and complete,
+    text_sha256: 7ccb2de47dfd8798575730e5403566ada9aaeb7016ce7754a32a7e6a277d8d0a
+    source_lines:
+    - 4
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 31.09 (2)
+    heading: Consequences of Correcting Answers
+    heading_source_line: 6
+    text: (2) Where a party provides information in writing under subrule (1),
+    text_sha256: 6712e86df92d0298bdaaac089674ea82b36717ba990f75b74835a4570efee72c
+    source_lines:
+    - 7
+  - key: subrule-2.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-2
+    pinpoint: rule 31.09 (2) (a)
+    text: (a) the writing may be treated at a hearing as if it formed part of the original examination
+      of the person examined; and
+    text_sha256: ef524ecb9d672ae97c79fa5c394cfb3339cb27f68a39c61e5af55477bf05b1be
+    source_lines:
+    - 8
+  - key: subrule-2.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-2
+    pinpoint: rule 31.09 (2) (b)
+    text: (b) any adverse party may require that the information be verified by affidavit of the party
+      or be the subject of further examination for discovery. R.R.O. 1990, Reg. 194, r. 31.09 (2).
+    text_sha256: 63568361268281a493ee1bbddcc22962a1ab0bb640dac94f85bfe59689ba20a4
+    source_lines:
+    - 9
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 31.09 (3)
+    heading: Sanction for Failing to Correct Answers
+    heading_source_line: 10
+    text: (3) Where a party has failed to comply with subrule (1) or a requirement under clause (2) (b),
+      and the information subsequently discovered is,
+    text_sha256: 6ffe20b314c833aac4b9a9bc69d6266e5539a01d462c78ae94c1da1f5df88034
+    source_lines:
+    - 11
+  - key: subrule-3.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-3
+    pinpoint: rule 31.09 (3) (a)
+    text: (a) favourable to the party’s case, the party may not introduce the information at the trial,
+      except with leave of the trial judge; or
+    text_sha256: 0c98ac36c5d8b0974410656adfa9831f33705297dc0590711e938d4512244270
+    source_lines:
+    - 12
+  - key: subrule-3.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-3
+    pinpoint: rule 31.09 (3) (b)
+    text: (b) not favourable to the party’s case, the court may make such order as is just. R.R.O. 1990,
+      Reg. 194, r. 31.09 (3).
+    text_sha256: be5360edb37e931e1bcec88f3b36b48f027196d2a296edcce60f84c126fc861b
+    source_lines:
+    - 13
+- number: '31.10'
+  title: Discovery of Non-Parties with Leave
+  order: 279
+  status: in_force
+  text: |-
+    General
+    31.10 (1) The court may grant leave, on such terms respecting costs and other matters as are just, to examine for discovery any person who there is reason to believe has information relevant to a material issue in the action, other than an expert engaged by or on behalf of a party in preparation for contemplated or pending litigation. R.R.O. 1990, Reg. 194, r. 31.10 (1).
+    Test for Granting Leave
+    (2) An order under subrule (1) shall not be made unless the court is satisfied that,
+    (a) the moving party has been unable to obtain the information from other persons whom the moving party is entitled to examine for discovery, or from the person the party seeks to examine;
+    (b) it would be unfair to require the moving party to proceed to trial without having the opportunity of examining the person; and
+    (c) the examination will not,
+    (i) unduly delay the commencement of the trial of the action,
+    (ii) entail unreasonable expense for other parties, or
+    (iii) result in unfairness to the person the moving party seeks to examine. R.R.O. 1990, Reg. 194, r. 31.10 (2).
+    Costs Consequences for Examining Party
+    (3) A party who examines a person orally under this rule shall serve every party who attended or was represented on the examination with the transcript free of charge, unless the court orders otherwise. R.R.O. 1990, Reg. 194, r. 31.10 (3).
+    (4) The examining party is not entitled to recover the costs of the examination from another party unless the court expressly orders otherwise. R.R.O. 1990, Reg. 194, r. 31.10 (4).
+    Limitation on Use at Trial
+    (5) The evidence of a person examined under this rule may not be read into evidence at trial under subrule 31.11 (1). R.R.O. 1990, Reg. 194, r. 31.10 (5).
+  text_sha256: c4dc260ceb010d5447e2246c2d6b2ff3912d0e9e504eb6e6f0421fbafbbc3bc8
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK319
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 31.10 (1)
+    heading: General
+    heading_source_line: 1
+    text: 31.10 (1) The court may grant leave, on such terms respecting costs and other matters as are
+      just, to examine for discovery any person who there is reason to believe has information relevant
+      to a material issue in the action, other than an expert engaged by or on behalf of a party in preparation
+      for contemplated or pending litigation. R.R.O. 1990, Reg. 194, r. 31.10 (1).
+    text_sha256: d22bd21afefd32a613bc5feaf0bb684094aadfb80aa7941348554e72353bc9e8
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 31.10 (2)
+    heading: Test for Granting Leave
+    heading_source_line: 3
+    text: (2) An order under subrule (1) shall not be made unless the court is satisfied that,
+    text_sha256: e20ec0a8059115e1ed6039722abf8d006a8a4e9ea40526d73c77f4721f5c74ad
+    source_lines:
+    - 4
+  - key: subrule-2.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-2
+    pinpoint: rule 31.10 (2) (a)
+    text: (a) the moving party has been unable to obtain the information from other persons whom the moving
+      party is entitled to examine for discovery, or from the person the party seeks to examine;
+    text_sha256: 51a3427fd8c932aed1d6b6a6e6c3c0c237f34674e56ded4292af4fdefa922fcf
+    source_lines:
+    - 5
+  - key: subrule-2.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-2
+    pinpoint: rule 31.10 (2) (b)
+    text: (b) it would be unfair to require the moving party to proceed to trial without having the opportunity
+      of examining the person; and
+    text_sha256: 7f595f6b4f5edf41074873651ba48310e4f4d823119673c8c176b3a9febf5a06
+    source_lines:
+    - 6
+  - key: subrule-2.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-2
+    pinpoint: rule 31.10 (2) (c)
+    text: (c) the examination will not,
+    text_sha256: 9e41ea3cc2a8fed8833787b75e04baa7affee6088adf87238e50ae25587687c7
+    source_lines:
+    - 7
+  - key: subrule-2.clause-c.subclause-i
+    kind: subclause
+    label: (i)
+    parent_key: subrule-2.clause-c
+    pinpoint: rule 31.10 (2) (c) (i)
+    text: (i) unduly delay the commencement of the trial of the action,
+    text_sha256: c865e4fdc284c44659bf916c8f3ba79b397aefa263689d8d0a3f8a4c64c69556
+    source_lines:
+    - 8
+  - key: subrule-2.clause-c.subclause-ii
+    kind: subclause
+    label: (ii)
+    parent_key: subrule-2.clause-c
+    pinpoint: rule 31.10 (2) (c) (ii)
+    text: (ii) entail unreasonable expense for other parties, or
+    text_sha256: 625b1226d3afa535ac81debd131851349c4cf3ce12d3f8e0337f506bb4ce177a
+    source_lines:
+    - 9
+  - key: subrule-2.clause-c.subclause-iii
+    kind: subclause
+    label: (iii)
+    parent_key: subrule-2.clause-c
+    pinpoint: rule 31.10 (2) (c) (iii)
+    text: (iii) result in unfairness to the person the moving party seeks to examine. R.R.O. 1990, Reg.
+      194, r. 31.10 (2).
+    text_sha256: 98391ef59a618964f05ac2d17175020724d3ff377d664b8121a6d52744a6c038
+    source_lines:
+    - 10
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 31.10 (3)
+    heading: Costs Consequences for Examining Party
+    heading_source_line: 11
+    text: (3) A party who examines a person orally under this rule shall serve every party who attended
+      or was represented on the examination with the transcript free of charge, unless the court orders
+      otherwise. R.R.O. 1990, Reg. 194, r. 31.10 (3).
+    text_sha256: 1c737c4bdc6e4620103d414243668284b5b2d44233d62eafda207a697b598e18
+    source_lines:
+    - 12
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 31.10 (4)
+    text: (4) The examining party is not entitled to recover the costs of the examination from another
+      party unless the court expressly orders otherwise. R.R.O. 1990, Reg. 194, r. 31.10 (4).
+    text_sha256: 9f0526a49689c77fc48b485778bc7a5ddefff0d2bee63c25c3b65b70033645ee
+    source_lines:
+    - 13
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 31.10 (5)
+    heading: Limitation on Use at Trial
+    heading_source_line: 14
+    text: (5) The evidence of a person examined under this rule may not be read into evidence at trial
+      under subrule 31.11 (1). R.R.O. 1990, Reg. 194, r. 31.10 (5).
+    text_sha256: c3eb713ad90aa6b78dc3f9add275aae6d0fa5cf7cef8622ab6e2af45f5d85b20
+    source_lines:
+    - 15
+- number: '31.11'
+  title: Use of Examination for Discovery at Trial
+  order: 280
+  status: in_force
+  text: |-
+    Reading in Examination of Party
+    31.11 (1) At the trial of an action, a party may read into evidence as part of the party’s own case against an adverse party any part of the evidence given on the examination for discovery of,
+    (a) the adverse party; or
+    (b) a person examined for discovery on behalf or in place of, or in addition to the adverse party, unless the trial judge orders otherwise,
+    if the evidence is otherwise admissible, whether the party or other person has already given evidence or not. R.R.O. 1990, Reg. 194, r. 31.11 (1); O. Reg. 260/05, s. 8.
+    Impeachment
+    (2) The evidence given on an examination for discovery may be used for the purpose of impeaching the testimony of the deponent as a witness in the same manner as any previous inconsistent statement by that witness. R.R.O. 1990, Reg. 194, r. 31.11 (2).
+    Qualifying Answers
+    (3) Where only part of the evidence given on an examination for discovery is read into or used in evidence, at the request of an adverse party the trial judge may direct the introduction of any other part of the evidence that qualifies or explains the part first introduced. R.R.O. 1990, Reg. 194, r. 31.11 (3).
+    Rebuttal
+    (4) A party who reads into evidence as part of the party’s own case evidence given on an examination for discovery of an adverse party, or a person examined for discovery on behalf or in place of or in addition to an adverse party, may rebut that evidence by introducing any other admissible evidence. R.R.O. 1990, Reg. 194, r. 31.11 (4).
+    Party under Disability
+    (5) The evidence given on the examination for discovery of a party under disability may be read into or used in evidence at the trial only with leave of the trial judge. R.R.O. 1990, Reg. 194, r. 31.11 (5).
+    Unavailability of Deponent
+    (6) Where a person examined for discovery,
+    (a) has died;
+    (b) is unable to testify because of infirmity or illness;
+    (c) for any other sufficient reason cannot be compelled to attend at the trial; or
+    (d) refuses to take an oath or make an affirmation or to answer any proper question,
+    any party may, with leave of the trial judge, read into evidence all or part of the evidence given on the examination for discovery as the evidence of the person examined, to the extent that it would be admissible if the person were testifying in court. R.R.O. 1990, Reg. 194, r. 31.11 (6).
+    (7) In deciding whether to grant leave under subrule (6), the trial judge shall consider,
+    (a) the extent to which the person was cross-examined on the examination for discovery;
+    (b) the importance of the evidence in the proceeding;
+    (c) the general principle that evidence should be presented orally in court; and
+    (d) any other relevant factor. R.R.O. 1990, Reg. 194, r. 31.11 (7).
+    Subsequent Action
+    (8) Where an action has been discontinued or dismissed and another action involving the same subject matter is subsequently brought between the same parties or their representatives or successors in interest, the evidence given on an examination for discovery taken in the former action may be read into or used in evidence at the trial of the subsequent action as if it had been taken in the subsequent action. R.R.O. 1990, Reg. 194, r. 31.11 (8).
+  text_sha256: 52dc52f48289e5a6332df487ebb31a33a445d3cf710186e3fe29933d001da054
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK320
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 31.11 (1)
+    heading: Reading in Examination of Party
+    heading_source_line: 1
+    text: |-
+      31.11 (1) At the trial of an action, a party may read into evidence as part of the party’s own case against an adverse party any part of the evidence given on the examination for discovery of,
+      if the evidence is otherwise admissible, whether the party or other person has already given evidence or not. R.R.O. 1990, Reg. 194, r. 31.11 (1); O. Reg. 260/05, s. 8.
+    text_sha256: 340ddeae983eb3d10f4d0de5e2d86842645d0430ba542aef3c918c03167a7331
+    source_lines:
+    - 2
+    - 5
+  - key: subrule-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1
+    pinpoint: rule 31.11 (1) (a)
+    text: (a) the adverse party; or
+    text_sha256: d3709bc3a2bb7377083cdb4650842fa1ac5d7c3cb62537b11eed4ee121a611e5
+    source_lines:
+    - 3
+  - key: subrule-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1
+    pinpoint: rule 31.11 (1) (b)
+    text: (b) a person examined for discovery on behalf or in place of, or in addition to the adverse
+      party, unless the trial judge orders otherwise,
+    text_sha256: abe10e8c91d229ce60583c3f3eadf5ec7d96d7b7764b9313fc767288b3e9cd9a
+    source_lines:
+    - 4
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 31.11 (2)
+    heading: Impeachment
+    heading_source_line: 6
+    text: (2) The evidence given on an examination for discovery may be used for the purpose of impeaching
+      the testimony of the deponent as a witness in the same manner as any previous inconsistent statement
+      by that witness. R.R.O. 1990, Reg. 194, r. 31.11 (2).
+    text_sha256: c9f1737024a9655e93446864b14ef2a592274d4a7d667872d7dbea03644dc5fc
+    source_lines:
+    - 7
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 31.11 (3)
+    heading: Qualifying Answers
+    heading_source_line: 8
+    text: (3) Where only part of the evidence given on an examination for discovery is read into or used
+      in evidence, at the request of an adverse party the trial judge may direct the introduction of any
+      other part of the evidence that qualifies or explains the part first introduced. R.R.O. 1990, Reg.
+      194, r. 31.11 (3).
+    text_sha256: ab06737575bf775938e13d5505e5c8fd9e4a599a64e53cc95cde3c7634d8d112
+    source_lines:
+    - 9
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 31.11 (4)
+    heading: Rebuttal
+    heading_source_line: 10
+    text: (4) A party who reads into evidence as part of the party’s own case evidence given on an examination
+      for discovery of an adverse party, or a person examined for discovery on behalf or in place of or
+      in addition to an adverse party, may rebut that evidence by introducing any other admissible evidence.
+      R.R.O. 1990, Reg. 194, r. 31.11 (4).
+    text_sha256: a4258b79bfbbcd8ebe8cfc96b47128feb365d169a374c0516706a685762fdb62
+    source_lines:
+    - 11
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 31.11 (5)
+    heading: Party under Disability
+    heading_source_line: 12
+    text: (5) The evidence given on the examination for discovery of a party under disability may be read
+      into or used in evidence at the trial only with leave of the trial judge. R.R.O. 1990, Reg. 194,
+      r. 31.11 (5).
+    text_sha256: 701fc70c0219c8cd2e22770e664236f07b94ce2d1d1b0f8a9954bb7c66792566
+    source_lines:
+    - 13
+  - key: subrule-6
+    kind: subrule
+    label: (6)
+    pinpoint: rule 31.11 (6)
+    heading: Unavailability of Deponent
+    heading_source_line: 14
+    text: |-
+      (6) Where a person examined for discovery,
+      any party may, with leave of the trial judge, read into evidence all or part of the evidence given on the examination for discovery as the evidence of the person examined, to the extent that it would be admissible if the person were testifying in court. R.R.O. 1990, Reg. 194, r. 31.11 (6).
+    text_sha256: 7360aed9f971e29bc7afec4c094f560ec92cdd5210905f55f54265a56a817e96
+    source_lines:
+    - 15
+    - 20
+  - key: subrule-6.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-6
+    pinpoint: rule 31.11 (6) (a)
+    text: (a) has died;
+    text_sha256: 568cf40c68b2ab70cbef74f934982f9d1c8e8295902321de20165deeb956cb7c
+    source_lines:
+    - 16
+  - key: subrule-6.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-6
+    pinpoint: rule 31.11 (6) (b)
+    text: (b) is unable to testify because of infirmity or illness;
+    text_sha256: 7ab5e2e64cac1f3019d16619341feac803119fbbe211ac461b9beea744eb1e34
+    source_lines:
+    - 17
+  - key: subrule-6.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-6
+    pinpoint: rule 31.11 (6) (c)
+    text: (c) for any other sufficient reason cannot be compelled to attend at the trial; or
+    text_sha256: d693935a3399b35de328f8e853b09083f926f3d7a6596d102d53b91471f5cf99
+    source_lines:
+    - 18
+  - key: subrule-6.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-6
+    pinpoint: rule 31.11 (6) (d)
+    text: (d) refuses to take an oath or make an affirmation or to answer any proper question,
+    text_sha256: b552aa16bf6359558b8750aaf5dd9ba6af5aad2605d6ef8a13573c8b11141a6c
+    source_lines:
+    - 19
+  - key: subrule-7
+    kind: subrule
+    label: (7)
+    pinpoint: rule 31.11 (7)
+    text: (7) In deciding whether to grant leave under subrule (6), the trial judge shall consider,
+    text_sha256: 8a327fdbe90f637025da4fbec9a29fb09d60fd81e81c319f161c69bc7ae08f5f
+    source_lines:
+    - 21
+  - key: subrule-7.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-7
+    pinpoint: rule 31.11 (7) (a)
+    text: (a) the extent to which the person was cross-examined on the examination for discovery;
+    text_sha256: 2d79fda40fc66c99eaa453e344ccad3f57b107062cc851e951fde0a7902166b0
+    source_lines:
+    - 22
+  - key: subrule-7.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-7
+    pinpoint: rule 31.11 (7) (b)
+    text: (b) the importance of the evidence in the proceeding;
+    text_sha256: 011ee2d590ae71427a1f3c73da3ccc215caa763ef2f0b0d4a976142cc2c4ab66
+    source_lines:
+    - 23
+  - key: subrule-7.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-7
+    pinpoint: rule 31.11 (7) (c)
+    text: (c) the general principle that evidence should be presented orally in court; and
+    text_sha256: d743674e80266861bbb62a5a1fe174a25368d8b661d02853b29db6e69b0c228d
+    source_lines:
+    - 24
+  - key: subrule-7.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-7
+    pinpoint: rule 31.11 (7) (d)
+    text: (d) any other relevant factor. R.R.O. 1990, Reg. 194, r. 31.11 (7).
+    text_sha256: 2f8535af493791bda135bb9b246b895fa63e14d2e303535aa36093eb69b30e92
+    source_lines:
+    - 25
+  - key: subrule-8
+    kind: subrule
+    label: (8)
+    pinpoint: rule 31.11 (8)
+    heading: Subsequent Action
+    heading_source_line: 26
+    text: (8) Where an action has been discontinued or dismissed and another action involving the same
+      subject matter is subsequently brought between the same parties or their representatives or successors
+      in interest, the evidence given on an examination for discovery taken in the former action may be
+      read into or used in evidence at the trial of the subsequent action as if it had been taken in the
+      subsequent action. R.R.O. 1990, Reg. 194, r. 31.11 (8).
+    text_sha256: ab39e7aadcecd35de9b25d94cf7814bd27b4e3a03317ad9d7ef67a4affc970e5
+    source_lines:
+    - 27
+as_of_date: 2026-09-01
+verified_on: 2026-09-03
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK308

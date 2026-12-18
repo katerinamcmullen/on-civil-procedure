@@ -1,0 +1,127 @@
+rule_group_id: rule-group.coa-criminal-appeal-rules-34
+authority_id: authority.coa-criminal-appeal-rules
+number: '34'
+title: NOTICE OF APPEAL IN SOLICITOR APPEALS
+order: 34
+status: in_force
+official_locator: https://www.ontariocourts.ca/coa/criminal-appeal-rules/#34_NOTICE_OF_APPEAL_IN_SOLICITOR_APPEALS
+provisions:
+- number: '34'
+  title: NOTICE OF APPEAL IN SOLICITOR APPEALS
+  order: 34
+  status: in_force
+  text: |-
+    Notice of Appeal – Solicitor appeal
+    (1) A solicitor appeal, whether the appellant is the convicted person or the Attorney General, shall be commenced by a notice of appeal in Form 12.
+    Where Appeal Commenced as an Inmate Appeal
+    (2) Where an appeal is commenced as an inmate appeal and the appellant subsequently becomes represented by a lawyer with respect to all parts of the appeal, in addition to serving and filing a notice of change in representation in Form 9 pursuant to rule 14, the lawyer shall also serve and file a new notice of appeal in Form 12 within 15 days after being retained or appointed, whereupon the inmate appeal shall be deemed to be withdrawn and the appeal shall continue as a solicitor appeal governed by this part.
+    (3) Where an appeal is commenced as an inmate appeal and the appellant subsequently becomes represented by a lawyer but only with respect to part of the appeal:
+    (a) In addition to serving and filing a notice of change in representation in Form 9 pursuant to rule 14, the lawyer shall serve and file a new notice of appeal in Form 12 pertaining to the part of the appeal on which the lawyer is representing the appellant within 15 days after being retained or appointed, whereupon the inmate appeal pertaining to the part of the appeal on which the lawyer is now representing the appellant shall be deemed to be withdrawn; and
+    (b) The appeal will be considered to be a hybrid appeal, such that the solicitor component of the appeal will be governed by this part and the inmate component of the appeal shall be governed by Part V.
+    (4) Unless otherwise directed or ordered by the court or a judge, the solicitor component and the inmate component of a hybrid appeal shall be heard by the same panel.
+    (5) In a hybrid appeal, the party(ies) responsible for the preparation of the materials to be filed on the various components of the appeal shall consolidate the materials to the extent feasible.
+    (6) Appeal books prepared, served and filed for an inmate appeal prior to the conversion of the appeal into a solicitor appeal in whole or in part may be used on the solicitor appeal without the need to serve and file again.
+    (7) A judge may make any such order in respect of the matters referred to in subrules 34(4)-(6) as is considered just in order to secure the fair and expeditious conduct of the appeal.
+  text_sha256: f2b15bb6e6bd6d34a3e963b8b1d57b7a203298b5426194abf6e986790ab8977d
+  official_locator: https://www.ontariocourts.ca/coa/criminal-appeal-rules/#34_NOTICE_OF_APPEAL_IN_SOLICITOR_APPEALS
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 34 (1)
+    heading: Notice of Appeal – Solicitor appeal
+    heading_source_line: 1
+    text: (1) A solicitor appeal, whether the appellant is the convicted person or the Attorney General,
+      shall be commenced by a notice of appeal in Form 12.
+    text_sha256: 7b1894ccd13bcdae0c839357af92779482494368d4dfb721f697aa6eb972e35e
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 34 (2)
+    heading: Where Appeal Commenced as an Inmate Appeal
+    heading_source_line: 3
+    text: (2) Where an appeal is commenced as an inmate appeal and the appellant subsequently becomes
+      represented by a lawyer with respect to all parts of the appeal, in addition to serving and filing
+      a notice of change in representation in Form 9 pursuant to rule 14, the lawyer shall also serve
+      and file a new notice of appeal in Form 12 within 15 days after being retained or appointed, whereupon
+      the inmate appeal shall be deemed to be withdrawn and the appeal shall continue as a solicitor appeal
+      governed by this part.
+    text_sha256: f06764f9ac6da1136b20abaf5189f676608420b9a5d6bb32826ebecedcb54689
+    source_lines:
+    - 4
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 34 (3)
+    text: '(3) Where an appeal is commenced as an inmate appeal and the appellant subsequently becomes
+      represented by a lawyer but only with respect to part of the appeal:'
+    text_sha256: b0bcba845388978b9f26696d7d3b7facacc72d8652a1eb6911a16b9f227bbf45
+    source_lines:
+    - 5
+  - key: subrule-3.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-3
+    pinpoint: rule 34 (3) (a)
+    text: (a) In addition to serving and filing a notice of change in representation in Form 9 pursuant
+      to rule 14, the lawyer shall serve and file a new notice of appeal in Form 12 pertaining to the
+      part of the appeal on which the lawyer is representing the appellant within 15 days after being
+      retained or appointed, whereupon the inmate appeal pertaining to the part of the appeal on which
+      the lawyer is now representing the appellant shall be deemed to be withdrawn; and
+    text_sha256: ead2f8c32cd519ca056eab8dc565c9907b44ab72300217ae69ac0cd06f7e08b6
+    source_lines:
+    - 6
+  - key: subrule-3.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-3
+    pinpoint: rule 34 (3) (b)
+    text: (b) The appeal will be considered to be a hybrid appeal, such that the solicitor component of
+      the appeal will be governed by this part and the inmate component of the appeal shall be governed
+      by Part V.
+    text_sha256: 74e4413cb3169cb208672325c8a9878368c4cb9cf677cf43e8efdad4a5be35a4
+    source_lines:
+    - 7
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 34 (4)
+    text: (4) Unless otherwise directed or ordered by the court or a judge, the solicitor component and
+      the inmate component of a hybrid appeal shall be heard by the same panel.
+    text_sha256: 56cd12f0dea25bc33bf50fb838b54302e6c4e837af86f19d2a9e7cc6b5de96ef
+    source_lines:
+    - 8
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 34 (5)
+    text: (5) In a hybrid appeal, the party(ies) responsible for the preparation of the materials to be
+      filed on the various components of the appeal shall consolidate the materials to the extent feasible.
+    text_sha256: 8a23a0f23ba32705d19d6fcefe01bf4317330cd5e91ebe310384494acff8e7af
+    source_lines:
+    - 9
+  - key: subrule-6
+    kind: subrule
+    label: (6)
+    pinpoint: rule 34 (6)
+    text: (6) Appeal books prepared, served and filed for an inmate appeal prior to the conversion of
+      the appeal into a solicitor appeal in whole or in part may be used on the solicitor appeal without
+      the need to serve and file again.
+    text_sha256: 5eb73833f3e8a0744d836fa6b3a417d8098695d413f4c6afb265d2552d9d9d71
+    source_lines:
+    - 10
+  - key: subrule-7
+    kind: subrule
+    label: (7)
+    pinpoint: rule 34 (7)
+    text: (7) A judge may make any such order in respect of the matters referred to in subrules 34(4)-(6)
+      as is considered just in order to secure the fair and expeditious conduct of the appeal.
+    text_sha256: c65738bdbf4dc0b9499f4de679fbdb63ad643e2e8f5d4bc15907e05697591f17
+    source_lines:
+    - 11
+as_of_date: &id001 2026-09-01
+verified_on: *id001
+verification_status: verified
+official_source: https://www.ontariocourts.ca/coa/criminal-appeal-rules/#34_NOTICE_OF_APPEAL_IN_SOLICITOR_APPEALS

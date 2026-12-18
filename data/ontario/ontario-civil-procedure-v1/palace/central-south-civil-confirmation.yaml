@@ -1,0 +1,91 @@
+issue_id: issue.central-south-civil-confirmation
+name: Central South civil confirmation
+scope: >-
+  The Central South requirements for confirming civil motions and applications,
+  including party-specific filing times, pre-filing consultation, confirmation
+  content, the unconfirmed-motion consequence, and revision after resolution or
+  a proposed adjournment.
+stages:
+  - confirming a Central South civil motion or application
+  - updating a confirmation after the motion is resolved or an adjournment is sought
+postures:
+  - a long or short motion or application is set for hearing
+  - neither party filed a confirmation
+  - a confirmation must identify issues, materials and submission time
+  - a filed confirmation no longer reflects whether the motion will proceed
+factual_forks:
+  - Confirmation is required for long and short matters even on a specific date.
+  - Moving-party, responding-party and joint confirmations use different routes.
+  - >-
+    Pre-filing consultation is qualified where self-represented parties are
+    prohibited from communicating by court order.
+  - An unconfirmed motion may not proceed; the source does not say that it never will.
+  - >-
+    Failure to update the trial coordinator and Case Centre leaves consequences
+    to the motion judge's discretion.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: affects
+    target_kind: issue
+    target_id: issue.noticed-motion-confirmation-and-consequences
+  - relation: affects
+    target_kind: issue
+    target_id: issue.application-confirmation-and-no-hearing-consequence
+  - relation: affects
+    target_kind: issue
+    target_id: issue.computation-and-extension-of-time
+  - relation: affects
+    target_kind: issue
+    target_id: issue.provincial-hearing-time-estimate-consequences
+  - relation: affects
+    target_kind: issue
+    target_id: issue.case-center-scope-uploads-and-deadlines
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-south-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-south-pd-148-confirmations-required
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-south-pd-149-confirmation-deadlines
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-south-pd-150-pre-filing-consultation
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-south-pd-151-unconfirmed-motion
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-south-pd-152-to-153-confirmation-content
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-south-pd-154-to-156-confirmation-delivery
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-south-pd-157-revised-confirmation
+completeness_items:
+  - Applicability to all long and short civil motions and applications.
+  - Moving-party, responding-party and joint filing times in paragraph 149.
+  - Consultation and its court-ordered no-contact qualification.
+  - The may-not-proceed consequence when neither party files confirmation.
+  - Specific issues, cited materials, time estimate and issue-abandonment content.
+  - Regional subject line, Trial Coordinator address, and Case Center upload.
+  - Immediate notice and revision after resolution or a proposed adjournment.
+  - Motion-judge discretion over consequences for revision failure.
+limits:
+  - >-
+    This room does not choose the responsible party, calculate a date, decide
+    whether consultation is permitted, or determine whether a motion proceeds.
+  - >-
+    It does not assess a time estimate, infer issue abandonment, predict a
+    consequence, notify the trial coordinator, upload to Case Centre, or provide
+    a confirmation form.
+coverage: reviewed
+as_of_date: 2025-12-02
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-for-the-central-south-region/#G_Civil_Confirmations

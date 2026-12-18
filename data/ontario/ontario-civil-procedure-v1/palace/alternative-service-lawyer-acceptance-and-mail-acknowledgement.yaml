@@ -1,0 +1,56 @@
+issue_id: issue.alternative-service-lawyer-acceptance-and-mail-acknowledgement
+name: Alternative service by lawyer acceptance or acknowledged mail
+scope: >-
+  The Rule 16.03 alternative-service framework, service through a lawyer or
+  office employee with endorsed acceptance and authority, and acknowledged
+  mail service to a last known address under subrules (1) to (4).
+aliases:
+  - alternative personal service lawyer accepts endorsement date authority
+  - leave copy lawyer employee office acceptance effective
+  - mail last known address acknowledgment receipt card
+  - mail service effective sender receives acknowledgment
+stages:
+  - selecting an alternative to personal service
+postures:
+  - a Rule or order permits alternative service
+  - a represented party's lawyer may accept service
+  - the sender considers acknowledged mail
+entry_cues:
+  - lawyer or office employee receives copy
+  - lawyer endorses acceptance and date
+  - deemed client authority
+  - acknowledgment card returned to sender
+governing_tests:
+  - Does a Rule or order permit an alternative to personal service?
+  - Was the copy left with the lawyer or an employee in the lawyer's office?
+  - Did the lawyer endorse acceptance and its date?
+  - Did the lawyer have represented authority through acceptance?
+  - Did the mailing include the acknowledgment card and use the last known address?
+  - On what date did the sender receive the card?
+factual_forks:
+  - Lawyer delivery becomes effective only through a dated endorsement.
+  - Acceptance represents client authority to the court.
+  - Acknowledged mail becomes effective only when the sender receives the card.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.originating-process-personal-alternative-and-deemed-service
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-16.03
+completeness_items:
+  - Authorization and governing-rule condition under subrule 16.03 (1).
+  - Every recipient, endorsement, effective-date, and authority element under subrules (2) and (3).
+  - Every document, card, address, and effective-date element under subrule (4).
+limits:
+  - >-
+    This room does not determine authorization, lawyer authority, endorsement
+    validity, address accuracy, receipt, effective service, or a deemed date.
+  - >-
+    It does not accept service, endorse or mail a document, create or link a
+    form record, receive a card, contact a lawyer, or update a proceeding.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK141

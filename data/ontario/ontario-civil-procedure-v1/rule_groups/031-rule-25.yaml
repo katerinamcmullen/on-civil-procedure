@@ -1,0 +1,688 @@
+rule_group_id: rule-group.rules-25
+authority_id: authority.rules-of-civil-procedure
+number: '25'
+title: PLEADINGS IN AN ACTION
+order: 31
+status: in_force
+official_locator: https://www.ontario.ca/laws/regulation/900194#BK226
+provisions:
+- number: '25.01'
+  title: Pleadings Required or Permitted
+  order: 197
+  status: in_force
+  text: |-
+    Action Commenced by Statement of Claim or Notice of Action
+    25.01 (1) In an action commenced by statement of claim or notice of action, pleadings shall consist of the statement of claim (Form 14A, 14B or 14D), statement of defence (Form 18A) and reply (Form 25A), if any. R.R.O. 1990, Reg. 194, r. 25.01 (1).
+    Counterclaim
+    (2) In a counterclaim, pleadings shall consist of the counterclaim (Form 27A or 27B), defence to counterclaim (Form 27C) and reply to defence to counterclaim (Form 27D), if any. R.R.O. 1990, Reg. 194, r. 25.01 (2).
+    Crossclaim
+    (3) In a crossclaim, pleadings shall consist of the crossclaim (Form 28A), defence to crossclaim (Form 28B) and reply to defence to crossclaim (Form 28C), if any. R.R.O. 1990, Reg. 194, r. 25.01 (3).
+    Third Party Claim
+    (4) In a third party claim, pleadings shall consist of the third party claim (Form 29A), third party defence (Form 29B) and reply to third party defence (Form 29C), if any. R.R.O. 1990, Reg. 194, r. 25.01 (4).
+    Pleading Subsequent to Reply
+    (5) No pleading subsequent to a reply shall be delivered without the consent of the opposite party or leave of the court. R.R.O. 1990, Reg. 194, r. 25.01 (5); O. Reg. 427/01, s. 11.
+  text_sha256: 17796dbcc648c0e96e25aec4df4ac4c5d227f1a9d836ff38855af53d10d3dc25
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK227
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 25.01 (1)
+    heading: Action Commenced by Statement of Claim or Notice of Action
+    heading_source_line: 1
+    text: 25.01 (1) In an action commenced by statement of claim or notice of action, pleadings shall
+      consist of the statement of claim (Form 14A, 14B or 14D), statement of defence (Form 18A) and reply
+      (Form 25A), if any. R.R.O. 1990, Reg. 194, r. 25.01 (1).
+    text_sha256: 45e857e807e384141344e279455ec2aba69103c9f6bb4dfd40587b3c8d454009
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 25.01 (2)
+    heading: Counterclaim
+    heading_source_line: 3
+    text: (2) In a counterclaim, pleadings shall consist of the counterclaim (Form 27A or 27B), defence
+      to counterclaim (Form 27C) and reply to defence to counterclaim (Form 27D), if any. R.R.O. 1990,
+      Reg. 194, r. 25.01 (2).
+    text_sha256: df119098b30e4bdc1e993c5fcd00670579b35400da83af955a5c9e86e1cbb4f9
+    source_lines:
+    - 4
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 25.01 (3)
+    heading: Crossclaim
+    heading_source_line: 5
+    text: (3) In a crossclaim, pleadings shall consist of the crossclaim (Form 28A), defence to crossclaim
+      (Form 28B) and reply to defence to crossclaim (Form 28C), if any. R.R.O. 1990, Reg. 194, r. 25.01
+      (3).
+    text_sha256: f97bd53812ccae4d6ca29bda6b52eca404b1c80727fe8398f5a54b4b7cc682b7
+    source_lines:
+    - 6
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 25.01 (4)
+    heading: Third Party Claim
+    heading_source_line: 7
+    text: (4) In a third party claim, pleadings shall consist of the third party claim (Form 29A), third
+      party defence (Form 29B) and reply to third party defence (Form 29C), if any. R.R.O. 1990, Reg.
+      194, r. 25.01 (4).
+    text_sha256: 946891f1811ab4458f76e79e871d7215c78cfe2ae347773bf23b84b027cc55ab
+    source_lines:
+    - 8
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 25.01 (5)
+    heading: Pleading Subsequent to Reply
+    heading_source_line: 9
+    text: (5) No pleading subsequent to a reply shall be delivered without the consent of the opposite
+      party or leave of the court. R.R.O. 1990, Reg. 194, r. 25.01 (5); O. Reg. 427/01, s. 11.
+    text_sha256: 276cd4c3aba8a19390134b3869ccf4eef70b34e5891c8413378105da8aedc93b
+    source_lines:
+    - 10
+- number: '25.02'
+  title: Form of Pleadings
+  order: 198
+  status: in_force
+  text: 25.02 Pleadings shall be divided into paragraphs numbered consecutively, and each allegation shall,
+    so far as is practical, be contained in a separate paragraph. R.R.O. 1990, Reg. 194, r. 25.02.
+  text_sha256: 13dc8721706122586011561f065f73b835307f6ad203cfb72ebc3c84fa282f13
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK228
+- number: '25.03'
+  title: Service of Pleadings
+  order: 199
+  status: in_force
+  text: |-
+    Who is to be Served
+    25.03 (1) Every pleading shall be served,
+    (a) initially on every opposite party and on every other party who has delivered a pleading or a notice of intention to defend in the main action or in a counterclaim, crossclaim or third or subsequent party claim in the main action; and
+    (b) subsequently on every other party forthwith after the party delivers a pleading or a notice of intention to defend in the main action or in a counterclaim, crossclaim or third or subsequent party claim in the main action. R.R.O. 1990, Reg. 194, r. 25.03 (1).
+    Service on Added Parties
+    (2) Where a person is added as a party to an action, the party doing so shall serve on the added party all the pleadings previously delivered in the main action and in any counterclaim, crossclaim or third or subsequent party claim in the main action, unless the court orders otherwise. R.R.O. 1990, Reg. 194, r. 25.03 (2).
+    Where Personal Service Not Required
+    (3) Where a pleading is an originating process, personal service on parties other than an opposite party is not required. R.R.O. 1990, Reg. 194, r. 25.03 (3).
+    (4) Revoked: O. Reg. 260/05, s. 4.
+  text_sha256: eda1ccd30b6349b4ac7792150784520bbf083fb153be9dbab6a82dbf9107381b
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK229
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 25.03 (1)
+    heading: Who is to be Served
+    heading_source_line: 1
+    text: 25.03 (1) Every pleading shall be served,
+    text_sha256: 0ff04dab8c8aca265479474e277adc5aeeb3bc6dac71382e374dae6cc3ef49f7
+    source_lines:
+    - 2
+  - key: subrule-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1
+    pinpoint: rule 25.03 (1) (a)
+    text: (a) initially on every opposite party and on every other party who has delivered a pleading
+      or a notice of intention to defend in the main action or in a counterclaim, crossclaim or third
+      or subsequent party claim in the main action; and
+    text_sha256: aeb640a3ce519d0aa60f99ccafe95f650adbefa700a1ecade58e8d7eb1cca644
+    source_lines:
+    - 3
+  - key: subrule-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1
+    pinpoint: rule 25.03 (1) (b)
+    text: (b) subsequently on every other party forthwith after the party delivers a pleading or a notice
+      of intention to defend in the main action or in a counterclaim, crossclaim or third or subsequent
+      party claim in the main action. R.R.O. 1990, Reg. 194, r. 25.03 (1).
+    text_sha256: 0c3e5553cab93595bbb755b098344c0eeaee0aaad99aed501941121ff0f8ab5b
+    source_lines:
+    - 4
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 25.03 (2)
+    heading: Service on Added Parties
+    heading_source_line: 5
+    text: (2) Where a person is added as a party to an action, the party doing so shall serve on the added
+      party all the pleadings previously delivered in the main action and in any counterclaim, crossclaim
+      or third or subsequent party claim in the main action, unless the court orders otherwise. R.R.O.
+      1990, Reg. 194, r. 25.03 (2).
+    text_sha256: 473a423bf26ebc821f53c2821a04631d469a084185d7544600fd09f44b4fe781
+    source_lines:
+    - 6
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 25.03 (3)
+    heading: Where Personal Service Not Required
+    heading_source_line: 7
+    text: (3) Where a pleading is an originating process, personal service on parties other than an opposite
+      party is not required. R.R.O. 1990, Reg. 194, r. 25.03 (3).
+    text_sha256: 7a3aeb7458a9cb852d40642067375ed02a6a9564e2b7c8d3a5cc1755e78e3fe6
+    source_lines:
+    - 8
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 25.03 (4)
+    text: '(4) Revoked: O. Reg. 260/05, s. 4.'
+    text_sha256: 70211b312beb1a03ea0c8c23f6a4a63cc7b48269907aa92251862881f68030f8
+    source_lines:
+    - 9
+- number: '25.04'
+  title: Time for Delivery of Pleadings
+  order: 200
+  status: in_force
+  text: |-
+    Statement of Claim
+    25.04 (1) The time for service of a statement of claim is prescribed by rule 14.08. R.R.O. 1990, Reg. 194, r. 25.04 (1).
+    Statement of Defence
+    (2) The time for delivery of a statement of defence is prescribed by rule 18.01. R.R.O. 1990, Reg. 194, r. 25.04 (2).
+    Reply
+    (3) A reply, if any, shall be delivered within ten days after service of the statement of defence except where the defendant counterclaims, in which case a reply and defence to counterclaim, if any, shall be delivered within twenty days after service of the statement of defence and counterclaim. R.R.O. 1990, Reg. 194, r. 25.04 (3).
+    In a Counterclaim
+    (4) The time for delivery of pleadings in a counterclaim is prescribed by Rule 27. R.R.O. 1990, Reg. 194, r. 25.04 (4).
+    In a Crossclaim
+    (5) The time for delivery of pleadings in a crossclaim is prescribed by Rule 28. R.R.O. 1990, Reg. 194, r. 25.04 (5).
+    In a Third Party Claim
+    (6) The time for delivery of pleadings in a third party claim is prescribed by Rule 29. R.R.O. 1990, Reg. 194, r. 25.04 (6).
+  text_sha256: 7ab1fb065b81716d9618b438be9f436ca95f026c3cc4e0e600dac05048c415c4
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK230
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 25.04 (1)
+    heading: Statement of Claim
+    heading_source_line: 1
+    text: 25.04 (1) The time for service of a statement of claim is prescribed by rule 14.08. R.R.O. 1990,
+      Reg. 194, r. 25.04 (1).
+    text_sha256: 153a77ddfbaa346a215dc886750c814661c97869df23750aea5d7a8cfe61049c
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 25.04 (2)
+    heading: Statement of Defence
+    heading_source_line: 3
+    text: (2) The time for delivery of a statement of defence is prescribed by rule 18.01. R.R.O. 1990,
+      Reg. 194, r. 25.04 (2).
+    text_sha256: aad60bfe3e1db2684c7489489a3b8362fcf699e6e726fa9a1e8113ab4b5af2a7
+    source_lines:
+    - 4
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 25.04 (3)
+    heading: Reply
+    heading_source_line: 5
+    text: (3) A reply, if any, shall be delivered within ten days after service of the statement of defence
+      except where the defendant counterclaims, in which case a reply and defence to counterclaim, if
+      any, shall be delivered within twenty days after service of the statement of defence and counterclaim.
+      R.R.O. 1990, Reg. 194, r. 25.04 (3).
+    text_sha256: 5a711ee2b148a89d06984c1d0281d70dc33d8a6cb6b963016a6da7bfceb6320c
+    source_lines:
+    - 6
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 25.04 (4)
+    heading: In a Counterclaim
+    heading_source_line: 7
+    text: (4) The time for delivery of pleadings in a counterclaim is prescribed by Rule 27. R.R.O. 1990,
+      Reg. 194, r. 25.04 (4).
+    text_sha256: 726c59d643e036b38f2f96a88a3d4b946a3b92d851bccabea037b3657b342c8c
+    source_lines:
+    - 8
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 25.04 (5)
+    heading: In a Crossclaim
+    heading_source_line: 9
+    text: (5) The time for delivery of pleadings in a crossclaim is prescribed by Rule 28. R.R.O. 1990,
+      Reg. 194, r. 25.04 (5).
+    text_sha256: 8971b9be1925b4669ae2c437b8898b1c4390cb2fe89eaa6047cbbb55f2faf14b
+    source_lines:
+    - 10
+  - key: subrule-6
+    kind: subrule
+    label: (6)
+    pinpoint: rule 25.04 (6)
+    heading: In a Third Party Claim
+    heading_source_line: 11
+    text: (6) The time for delivery of pleadings in a third party claim is prescribed by Rule 29. R.R.O.
+      1990, Reg. 194, r. 25.04 (6).
+    text_sha256: 02c37c573dce6a4428480c5959a97ba796501fccfd3d3362bee1fc9d7dfbb9eb
+    source_lines:
+    - 12
+- number: '25.05'
+  title: Close of Pleadings
+  order: 201
+  status: in_force
+  text: |-
+    25.05 Pleadings in an action are closed when,
+    (a) the plaintiff has delivered a reply to every defence in the action or the time for delivery of a reply has expired; and
+    (b) every defendant who is in default in delivering a defence in the action has been noted in default. R.R.O. 1990, Reg. 194, r. 25.05.
+  text_sha256: d14e0546f97f4a4d0b4c6bb5a70b26217f792f58e383fa7f5603d2d28f4135e3
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK231
+  root_source_lines:
+  - 1
+  passages:
+  - key: clause-a
+    kind: clause
+    label: (a)
+    pinpoint: rule 25.05 (a)
+    text: (a) the plaintiff has delivered a reply to every defence in the action or the time for delivery
+      of a reply has expired; and
+    text_sha256: 8d891ca4a4a982c3dbbfb12626a253378c5174dede4aa1b6c87c1eeb09d8b4cb
+    source_lines:
+    - 2
+  - key: clause-b
+    kind: clause
+    label: (b)
+    pinpoint: rule 25.05 (b)
+    text: (b) every defendant who is in default in delivering a defence in the action has been noted in
+      default. R.R.O. 1990, Reg. 194, r. 25.05.
+    text_sha256: 94851455a7eb407e8ea2c5ab6cbd6eba62877b02dd5b4182b51055364f3aa1fb
+    source_lines:
+    - 3
+- number: '25.06'
+  title: Rules of Pleading — Applicable to all Pleadings
+  order: 202
+  status: in_force
+  text: |-
+    Material Facts
+    25.06 (1) Every pleading shall contain a concise statement of the material facts on which the party relies for the claim or defence, but not the evidence by which those facts are to be proved. R.R.O. 1990, Reg. 194, r. 25.06 (1).
+    Pleading Law
+    (2) A party may raise any point of law in a pleading, but conclusions of law may be pleaded only if the material facts supporting them are pleaded. R.R.O. 1990, Reg. 194, r. 25.06 (2).
+    Condition Precedent
+    (3) Allegations of the performance or occurrence of all conditions precedent to the assertion of a claim or defence of a party are implied in the party’s pleading and need not be set out, and an opposite party who intends to contest the performance or occurrence of a condition precedent shall specify in the opposite party’s pleading the condition and its non-performance or non-occurrence. R.R.O. 1990, Reg. 194, r. 25.06 (3).
+    Inconsistent Pleading
+    (4) A party may make inconsistent allegations in a pleading where the pleading makes it clear that they are being pleaded in the alternative. R.R.O. 1990, Reg. 194, r. 25.06 (4).
+    (5) An allegation that is inconsistent with an allegation made in a party’s previous pleading or that raises a new ground of claim shall not be made in a subsequent pleading but by way of amendment to the previous pleading. R.R.O. 1990, Reg. 194, r. 25.06 (5).
+    Notice
+    (6) Where notice to a person is alleged, it is sufficient to allege notice as a fact unless the form or a precise term of the notice is material. R.R.O. 1990, Reg. 194, r. 25.06 (6).
+    Documents or Conversations
+    (7) The effect of a document or the purport of a conversation, if material, shall be pleaded as briefly as possible, but the precise words of the document or conversation need not be pleaded unless those words are themselves material. R.R.O. 1990, Reg. 194, r. 25.06 (7).
+    Nature of Act or Condition of Mind
+    (8) Where fraud, misrepresentation, breach of trust, malice or intent is alleged, the pleading shall contain full particulars, but knowledge may be alleged as a fact without pleading the circumstances from which it is to be inferred. O. Reg. 61/96, s. 1.
+    Claim for Relief
+    (9) Where a pleading contains a claim for relief, the nature of the relief claimed shall be specified and, where damages are claimed,
+    (a) the amount claimed for each claimant in respect of each claim shall be stated; and
+    (b) the amounts and particulars of special damages need only be pleaded to the extent that they are known at the date of the pleading, but notice of any further amounts and particulars shall be delivered forthwith after they become known and, in any event, not less than ten days before trial. R.R.O. 1990, Reg. 194, r. 25.06 (9).
+  text_sha256: 6acf7832efce7a42f143e2d9d14b8b75a5ad4d3f62fdd938ef583a0df4e0268c
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK232
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 25.06 (1)
+    heading: Material Facts
+    heading_source_line: 1
+    text: 25.06 (1) Every pleading shall contain a concise statement of the material facts on which the
+      party relies for the claim or defence, but not the evidence by which those facts are to be proved.
+      R.R.O. 1990, Reg. 194, r. 25.06 (1).
+    text_sha256: 725c0fd4c85e770ea6a6e3a61ff5f8040965d053de993b8a4ab28daf4a517fdc
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 25.06 (2)
+    heading: Pleading Law
+    heading_source_line: 3
+    text: (2) A party may raise any point of law in a pleading, but conclusions of law may be pleaded
+      only if the material facts supporting them are pleaded. R.R.O. 1990, Reg. 194, r. 25.06 (2).
+    text_sha256: cd352deacef5499e95461a32226f143a2b155c7ed153430b3ccec02e5e65de7e
+    source_lines:
+    - 4
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 25.06 (3)
+    heading: Condition Precedent
+    heading_source_line: 5
+    text: (3) Allegations of the performance or occurrence of all conditions precedent to the assertion
+      of a claim or defence of a party are implied in the party’s pleading and need not be set out, and
+      an opposite party who intends to contest the performance or occurrence of a condition precedent
+      shall specify in the opposite party’s pleading the condition and its non-performance or non-occurrence.
+      R.R.O. 1990, Reg. 194, r. 25.06 (3).
+    text_sha256: b1535daf5705b7ed151a4c1ede5677875e37995b66f2d47c77bbad983df2e1a9
+    source_lines:
+    - 6
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 25.06 (4)
+    heading: Inconsistent Pleading
+    heading_source_line: 7
+    text: (4) A party may make inconsistent allegations in a pleading where the pleading makes it clear
+      that they are being pleaded in the alternative. R.R.O. 1990, Reg. 194, r. 25.06 (4).
+    text_sha256: 7096949094a44bb66f89c8e43ddd275add6828a4c3faee308ef9afc59c664335
+    source_lines:
+    - 8
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 25.06 (5)
+    text: (5) An allegation that is inconsistent with an allegation made in a party’s previous pleading
+      or that raises a new ground of claim shall not be made in a subsequent pleading but by way of amendment
+      to the previous pleading. R.R.O. 1990, Reg. 194, r. 25.06 (5).
+    text_sha256: 840ff543a19e954c2ef9a6240504faf605af5f46ac75da4e154b3241d2042d75
+    source_lines:
+    - 9
+  - key: subrule-6
+    kind: subrule
+    label: (6)
+    pinpoint: rule 25.06 (6)
+    heading: Notice
+    heading_source_line: 10
+    text: (6) Where notice to a person is alleged, it is sufficient to allege notice as a fact unless
+      the form or a precise term of the notice is material. R.R.O. 1990, Reg. 194, r. 25.06 (6).
+    text_sha256: 4bff9764973203ce18cad43820e8cd6147401040f5c643de05720cde3f54bb83
+    source_lines:
+    - 11
+  - key: subrule-7
+    kind: subrule
+    label: (7)
+    pinpoint: rule 25.06 (7)
+    heading: Documents or Conversations
+    heading_source_line: 12
+    text: (7) The effect of a document or the purport of a conversation, if material, shall be pleaded
+      as briefly as possible, but the precise words of the document or conversation need not be pleaded
+      unless those words are themselves material. R.R.O. 1990, Reg. 194, r. 25.06 (7).
+    text_sha256: fd7d8c0541a0e5daf9866f7763221f26e9ffe5ff3bf38cc87e49b7f3c8348f50
+    source_lines:
+    - 13
+  - key: subrule-8
+    kind: subrule
+    label: (8)
+    pinpoint: rule 25.06 (8)
+    heading: Nature of Act or Condition of Mind
+    heading_source_line: 14
+    text: (8) Where fraud, misrepresentation, breach of trust, malice or intent is alleged, the pleading
+      shall contain full particulars, but knowledge may be alleged as a fact without pleading the circumstances
+      from which it is to be inferred. O. Reg. 61/96, s. 1.
+    text_sha256: 86ae815f22f37a33d0e23682d70551f4dc1b775c6820c3fb4bf6a456c65321ac
+    source_lines:
+    - 15
+  - key: subrule-9
+    kind: subrule
+    label: (9)
+    pinpoint: rule 25.06 (9)
+    heading: Claim for Relief
+    heading_source_line: 16
+    text: (9) Where a pleading contains a claim for relief, the nature of the relief claimed shall be
+      specified and, where damages are claimed,
+    text_sha256: 95b5506cb1a10dde76500c614b010a01fe9b76e2103977a3be0b57e03cf21944
+    source_lines:
+    - 17
+  - key: subrule-9.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-9
+    pinpoint: rule 25.06 (9) (a)
+    text: (a) the amount claimed for each claimant in respect of each claim shall be stated; and
+    text_sha256: 239e4d79eed3fcbe9639df48296848d32ca1154ab01a93b326c6179f1b7bab73
+    source_lines:
+    - 18
+  - key: subrule-9.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-9
+    pinpoint: rule 25.06 (9) (b)
+    text: (b) the amounts and particulars of special damages need only be pleaded to the extent that they
+      are known at the date of the pleading, but notice of any further amounts and particulars shall be
+      delivered forthwith after they become known and, in any event, not less than ten days before trial.
+      R.R.O. 1990, Reg. 194, r. 25.06 (9).
+    text_sha256: 6268ee3b886a1fb56b66a3ee1c8d1ed53e8162c80e22f6e1d958c298fb53524c
+    source_lines:
+    - 19
+- number: '25.07'
+  title: Rules of Pleading — Applicable to Defences
+  order: 203
+  status: in_force
+  text: |-
+    Admissions
+    25.07 (1) In a defence, a party shall admit every allegation of fact in the opposite party’s pleading that the party does not dispute. R.R.O. 1990, Reg. 194, r. 25.07 (1).
+    Denials
+    (2) Subject to subrule (6), all allegations of fact that are not denied in a party’s defence shall be deemed to be admitted unless the party pleads having no knowledge in respect of the fact. R.R.O. 1990, Reg. 194, r. 25.07 (2).
+    Different Version of Facts
+    (3) Where a party intends to prove a version of the facts different from that pleaded by the opposite party, a denial of the version so pleaded is not sufficient, but the party shall plead the party’s own version of the facts in the defence. R.R.O. 1990, Reg. 194, r. 25.07 (3).
+    Affirmative Defences
+    (4) In a defence, a party shall plead any matter on which the party intends to rely to defeat the claim of the opposite party and which, if not specifically pleaded, might take the opposite party by surprise or raise an issue that has not been raised in the opposite party’s pleading. R.R.O. 1990, Reg. 194, r. 25.07 (4).
+    Effect of Denial of Agreement
+    (5) Where an agreement is alleged in a pleading, a denial of the agreement by the opposite party shall be construed only as a denial of the making of the agreement or of the facts from which the agreement may be implied by law, and not as a denial of the legality or sufficiency in law of the agreement. R.R.O. 1990, Reg. 194, r. 25.07 (5).
+    Damages
+    (6) In an action for damages, the amount of damages shall be deemed to be in issue unless specifically admitted. R.R.O. 1990, Reg. 194, r. 25.07 (6).
+  text_sha256: 10280c0409ef87bb9f5040db49d8336af99da3f713b5b15ec371aefaf067da19
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK233
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 25.07 (1)
+    heading: Admissions
+    heading_source_line: 1
+    text: 25.07 (1) In a defence, a party shall admit every allegation of fact in the opposite party’s
+      pleading that the party does not dispute. R.R.O. 1990, Reg. 194, r. 25.07 (1).
+    text_sha256: 7e3ee8eba0a6f846733fab7984b84f8591bd077695f0556972e7cff0c8199654
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 25.07 (2)
+    heading: Denials
+    heading_source_line: 3
+    text: (2) Subject to subrule (6), all allegations of fact that are not denied in a party’s defence
+      shall be deemed to be admitted unless the party pleads having no knowledge in respect of the fact.
+      R.R.O. 1990, Reg. 194, r. 25.07 (2).
+    text_sha256: d431323a169348fdb0218102895f2eb056a89c000ec02ebf4a09e2ec37451f4e
+    source_lines:
+    - 4
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 25.07 (3)
+    heading: Different Version of Facts
+    heading_source_line: 5
+    text: (3) Where a party intends to prove a version of the facts different from that pleaded by the
+      opposite party, a denial of the version so pleaded is not sufficient, but the party shall plead
+      the party’s own version of the facts in the defence. R.R.O. 1990, Reg. 194, r. 25.07 (3).
+    text_sha256: dc23efb15148fbe0b24d7649a4cd2abe2969acda1e80d250ca948be8ed5e4494
+    source_lines:
+    - 6
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 25.07 (4)
+    heading: Affirmative Defences
+    heading_source_line: 7
+    text: (4) In a defence, a party shall plead any matter on which the party intends to rely to defeat
+      the claim of the opposite party and which, if not specifically pleaded, might take the opposite
+      party by surprise or raise an issue that has not been raised in the opposite party’s pleading. R.R.O.
+      1990, Reg. 194, r. 25.07 (4).
+    text_sha256: 6ab43688ea2c091b05a0f1c7da2a6f9f5bf34d61a8d74a489e593a0adb9c7522
+    source_lines:
+    - 8
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 25.07 (5)
+    heading: Effect of Denial of Agreement
+    heading_source_line: 9
+    text: (5) Where an agreement is alleged in a pleading, a denial of the agreement by the opposite party
+      shall be construed only as a denial of the making of the agreement or of the facts from which the
+      agreement may be implied by law, and not as a denial of the legality or sufficiency in law of the
+      agreement. R.R.O. 1990, Reg. 194, r. 25.07 (5).
+    text_sha256: 81f7253aba7a513c908d7217c4e8f3557dfb6049ad353d5ced98176ce6971486
+    source_lines:
+    - 10
+  - key: subrule-6
+    kind: subrule
+    label: (6)
+    pinpoint: rule 25.07 (6)
+    heading: Damages
+    heading_source_line: 11
+    text: (6) In an action for damages, the amount of damages shall be deemed to be in issue unless specifically
+      admitted. R.R.O. 1990, Reg. 194, r. 25.07 (6).
+    text_sha256: e06adcd32a774c689997659231ba74e9bd3554cae7bb7a10621423bbd3ac4d05
+    source_lines:
+    - 12
+- number: '25.08'
+  title: Where a Reply Is Necessary
+  order: 204
+  status: in_force
+  text: |-
+    Different Version of Facts
+    25.08 (1) A party who intends to prove a version of the facts different from that pleaded in the opposite party’s defence shall deliver a reply setting out the different version, unless it has already been pleaded in the claim. R.R.O. 1990, Reg. 194, r. 25.08 (1).
+    Affirmative Reply
+    (2) A party who intends to reply in response to a defence on any matter that might, if not specifically pleaded, take the opposite party by surprise or raise an issue that has not been raised by a previous pleading shall deliver a reply setting out that matter, subject to subrule 25.06 (5) (inconsistent claims or new claims). R.R.O. 1990, Reg. 194, r. 25.08 (2).
+    Reply Only Where Required
+    (3) A party shall not deliver a reply except where required to do so by subrule (1) or (2). R.R.O. 1990, Reg. 194, r. 25.08 (3).
+    Deemed Denial of Allegations Where No Reply
+    (4) A party who does not deliver a reply within the prescribed time shall be deemed to deny the allegations of fact made in the defence of the opposite party. R.R.O. 1990, Reg. 194, r. 25.08 (4).
+  text_sha256: fab00ba1426909fe44077c2c965e1fd49751323c2d30bfd231d4647b9a0c2658
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK234
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 25.08 (1)
+    heading: Different Version of Facts
+    heading_source_line: 1
+    text: 25.08 (1) A party who intends to prove a version of the facts different from that pleaded in
+      the opposite party’s defence shall deliver a reply setting out the different version, unless it
+      has already been pleaded in the claim. R.R.O. 1990, Reg. 194, r. 25.08 (1).
+    text_sha256: fb0353a3f4b0a4c4dc6eea79f21a943c0c7baea6b2d8167f4e2e8fbbaa0b3c39
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 25.08 (2)
+    heading: Affirmative Reply
+    heading_source_line: 3
+    text: (2) A party who intends to reply in response to a defence on any matter that might, if not specifically
+      pleaded, take the opposite party by surprise or raise an issue that has not been raised by a previous
+      pleading shall deliver a reply setting out that matter, subject to subrule 25.06 (5) (inconsistent
+      claims or new claims). R.R.O. 1990, Reg. 194, r. 25.08 (2).
+    text_sha256: 72c1a311d01e7b72fc6c746846203d7da867bde59f1b85e9b810f8d225690037
+    source_lines:
+    - 4
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 25.08 (3)
+    heading: Reply Only Where Required
+    heading_source_line: 5
+    text: (3) A party shall not deliver a reply except where required to do so by subrule (1) or (2).
+      R.R.O. 1990, Reg. 194, r. 25.08 (3).
+    text_sha256: 42d3372a7a5990da200b518a62693b957f431b6a55a34cc0b4ad357c928d2e48
+    source_lines:
+    - 6
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 25.08 (4)
+    heading: Deemed Denial of Allegations Where No Reply
+    heading_source_line: 7
+    text: (4) A party who does not deliver a reply within the prescribed time shall be deemed to deny
+      the allegations of fact made in the defence of the opposite party. R.R.O. 1990, Reg. 194, r. 25.08
+      (4).
+    text_sha256: 80788815f770d55feb48c14a01b0f0078aff974bfe372903fb11b74cb1b62a85
+    source_lines:
+    - 8
+- number: '25.09'
+  title: Rules of Pleading — Applicable to Replies
+  order: 205
+  status: in_force
+  text: |-
+    Admissions
+    25.09 (1) A party who delivers a reply shall admit every allegation of fact in the opposite party’s defence that the party does not dispute. R.R.O. 1990, Reg. 194, r. 25.09 (1).
+    Effect of Denial of Agreement
+    (2) Where an agreement is alleged in a defence, a denial of the agreement in the opposite party’s reply, or a deemed denial under subrule 25.08 (4), shall be construed only as a denial of the making of the agreement or of the facts from which the agreement may be implied by law, and not as a denial of the legality or sufficiency in law of the agreement. R.R.O. 1990, Reg. 194, r. 25.09 (2).
+  text_sha256: 4e3a36291dfbb1f00b07ccbf3bb4d4ed7cd69af1fe3de7661b508aa9d84881f8
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK235
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 25.09 (1)
+    heading: Admissions
+    heading_source_line: 1
+    text: 25.09 (1) A party who delivers a reply shall admit every allegation of fact in the opposite
+      party’s defence that the party does not dispute. R.R.O. 1990, Reg. 194, r. 25.09 (1).
+    text_sha256: 1e5e0cf76cbeb63f07cd71c6c83cc2e40c86d4f22b382d57e4b60468e7a85b04
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 25.09 (2)
+    heading: Effect of Denial of Agreement
+    heading_source_line: 3
+    text: (2) Where an agreement is alleged in a defence, a denial of the agreement in the opposite party’s
+      reply, or a deemed denial under subrule 25.08 (4), shall be construed only as a denial of the making
+      of the agreement or of the facts from which the agreement may be implied by law, and not as a denial
+      of the legality or sufficiency in law of the agreement. R.R.O. 1990, Reg. 194, r. 25.09 (2).
+    text_sha256: d42fc2aa3b4beed68fac1f7e5ba0b8df097d36077b4d28113c53061b8db2b492
+    source_lines:
+    - 4
+- number: '25.10'
+  title: Particulars
+  order: 206
+  status: in_force
+  text: 25.10 Where a party demands particulars of an allegation in the pleading of an opposite party,
+    and the opposite party fails to supply them within seven days, the court may order particulars to
+    be delivered within a specified time. R.R.O. 1990, Reg. 194, r. 25.10.
+  text_sha256: f6bd198666c8fa1f7328a14acd7488a23d7766d76904da6acad729007e8b62aa
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK236
+- number: '25.11'
+  title: Striking out a Pleading or Other Document
+  order: 207
+  status: in_force
+  text: |-
+    25.11 The court may strike out or expunge all or part of a pleading or other document, with or without leave to amend, on the ground that the pleading or other document,
+    (a) may prejudice or delay the fair trial of the action;
+    (b) is scandalous, frivolous or vexatious; or
+    (c) is an abuse of the process of the court. R.R.O. 1990, Reg. 194, r. 25.11.
+  text_sha256: 42c16806c13f41d36f8f328133adaabd90b4580cfb379e4ade3411f8c3db9aaa
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK237
+  root_source_lines:
+  - 1
+  passages:
+  - key: clause-a
+    kind: clause
+    label: (a)
+    pinpoint: rule 25.11 (a)
+    text: (a) may prejudice or delay the fair trial of the action;
+    text_sha256: 352ac9c7f67c45a2c3c074c755552daa5e38b1e883b310336ea3ca0a7a74dcbf
+    source_lines:
+    - 2
+  - key: clause-b
+    kind: clause
+    label: (b)
+    pinpoint: rule 25.11 (b)
+    text: (b) is scandalous, frivolous or vexatious; or
+    text_sha256: 66fdecf7f3d30653a438b353fc294fb5021b30eaf65eb8bfdffcb1aa8d5bfbc2
+    source_lines:
+    - 3
+  - key: clause-c
+    kind: clause
+    label: (c)
+    pinpoint: rule 25.11 (c)
+    text: (c) is an abuse of the process of the court. R.R.O. 1990, Reg. 194, r. 25.11.
+    text_sha256: a16d25415170d8d521ade5b0efed50702537f82cd159f4667c64ebd71403132c
+    source_lines:
+    - 4
+as_of_date: 2026-09-01
+verified_on: 2026-09-03
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK226

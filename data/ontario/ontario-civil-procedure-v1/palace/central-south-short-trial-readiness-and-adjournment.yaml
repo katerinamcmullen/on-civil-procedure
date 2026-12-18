@@ -1,0 +1,54 @@
+issue_id: issue.central-south-short-trial-readiness-and-adjournment
+name: Central South short-trial readiness and adjournment
+scope: >-
+  Ready-when-called status, trial updates, judicial adjournment route, and
+  designated readiness courts for Central South short trials.
+stages:
+  - maintaining readiness after placement on trial sittings
+  - seeking a short-trial adjournment
+postures:
+  - an action has been placed on trial sittings
+  - trial status changes or an adjournment may be needed
+  - a designated readiness court is approaching
+factual_forks:
+  - Placement deems parties ready to proceed when called.
+  - Every adjournment request is communicated immediately.
+  - Consent does not remove the need for a judge's adjournment order.
+  - Only four listed courthouses have the described readiness court.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.central-south-short-trial-scheduling-court
+  - relation: affects
+    target_kind: issue
+    target_id: issue.trial-list-placement-readiness-and-progression
+  - relation: affects
+    target_kind: issue
+    target_id: issue.trial-attendance-and-adjournment
+  - relation: affects
+    target_kind: issue
+    target_id: issue.rule-50-case-conference-route-agenda-and-powers
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-south-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-south-pd-176-to-181
+completeness_items:
+  - Rule 48.07 readiness and proceed-when-called requirement.
+  - Every listed trial-status update.
+  - Immediate notice, case conference, possible motion, and judicial order.
+  - Four readiness-court locations, attendance, purpose, and calendar.
+limits:
+  - >-
+    This room does not assess readiness, status, settlement, adjournment need,
+    jury agreement, interpreter need, conflict, or whether a motion is required.
+  - >-
+    It does not notify, request or conduct a conference, move, adjourn, order,
+    confirm readiness, or attend court.
+coverage: reviewed
+as_of_date: 2025-12-02
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-for-the-central-south-region/#Adjournment_of_Cases_Set_Down_for_Short_Trials

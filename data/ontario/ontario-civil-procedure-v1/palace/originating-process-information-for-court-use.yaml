@@ -1,0 +1,62 @@
+issue_id: issue.originating-process-information-for-court-use
+name: Originating-process information for court use
+scope: >-
+  Filing the prescribed information-for-court-use document with specified action
+  or application originating process, and electronic-portal exceptions under
+  subrules 14.03 (4.1) and 14.05 (1.1).
+aliases:
+  - information for court use filed with claim notice action
+  - information document notice application
+  - Civil Claims Online Portal exception
+  - Civil Submissions Ontario Courts Public Portal exception
+stages:
+  - filing supporting administrative information at commencement
+postures:
+  - a specified statement of claim or notice of action is filed
+  - a specified notice of application is filed
+  - the originating process is filed through an identified electronic portal
+entry_cues:
+  - prescribed information document filed together
+  - action portal exception includes three portals
+  - application portal exception includes two portals
+governing_tests:
+  - Is a specified statement of claim, notice of action, or notice of application being filed?
+  - Was it filed electronically through a portal identified for that process?
+  - If no portal exception applies, was the prescribed information document filed together?
+factual_forks:
+  - The action route covers specified claims and notices of action.
+  - The application route covers specified notices of application.
+  - The electronic exceptions differ between actions and applications.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.forms-and-filing
+  - relation: affects
+    target_kind: issue
+    target_id: issue.civil-claims-online-portal
+  - relation: affects
+    target_kind: issue
+    target_id: issue.civil-submissions-online-portal
+  - relation: affects
+    target_kind: issue
+    target_id: issue.ontario-courts-public-portal
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-14.03
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-14.05
+completeness_items:
+  - Every action-process trigger and all three portal exceptions under subrule 14.03 (4.1).
+  - Every application-process trigger and both portal exceptions under subrule 14.05 (1.1).
+limits:
+  - >-
+    This room does not decide whether the prescribed form is required, validate
+    a filing, operate a portal, determine technical availability, or assess an exception.
+  - >-
+    It does not prepare, upload, file, issue, or accept any document.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK120

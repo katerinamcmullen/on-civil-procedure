@@ -1,0 +1,51 @@
+issue_id: issue.simplified-procedure-trial-management-plan
+name: Simplified procedure trial management plan
+scope: >-
+  Pre-trial scheduling and the parties’ 30-day witness and five-day allocation
+  plan under Rule 76.10 (1) and (2).
+aliases:
+  - simplified trial management plan thirty days
+  - Rule 76 five-day trial allocation
+  - list every lay and expert witness pretrial
+stages:
+  - preparing for the pre-trial conference
+postures:
+  - parties must agree on a proposed management plan
+entry_cues:
+  - pre-trial scheduled under Rule 50.02
+  - every intended witness listed
+  - openings evidence cross-examination re-examination argument
+  - total trial time no more than five days
+governing_tests:
+  - Has the pre-trial conference been scheduled under Rule 50.02?
+  - Did the parties agree on a proposed plan at least 30 days before the conference?
+  - Does the plan list every intended witness, including experts?
+  - Does its allocation cover each party’s openings, evidence, examinations, and argument without exceeding five days total?
+factual_forks:
+  - The witness list covers both lay and expert evidence.
+  - The parties allocate all listed trial activities within a combined five-day maximum.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.simplified-procedure-scope-and-other-rules
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.simplified-pretrial-materials-and-trial-planning
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-76.10
+completeness_items:
+  - Rule 50.02 scheduling under subrule 76.10 (1).
+  - Agreement timing, witness list, allocated activities, and five-day ceiling under subrule 76.10 (2).
+limits:
+  - >-
+    This room does not schedule a conference, select witnesses, estimate
+    evidence or argument time, resolve disagreement, or calculate a date from
+    incomplete facts.
+  - >-
+    It does not negotiate, approve, or file a trial management plan.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK742

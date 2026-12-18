@@ -1,0 +1,356 @@
+rule_group_id: rule-group.scj-criminal-rules-21
+authority_id: authority.scj-criminal-rules
+number: '21'
+title: Release of Exhibits for Scientific Testing
+order: 11
+status: in_force
+official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+provisions:
+- number: '21.01'
+  title: Application of the Rule
+  order: 51
+  status: in_force
+  text: 21.01 This rule applies to applications on behalf of the accused or the prosecutor for the release
+    of an exhibit for the purpose of a scientific or other test or examination under section 605(1) of
+    the Criminal Code.
+  text_sha256: c71a474916c040ff6ce9245d24439cf7cb824d8d1ab611f647aef826c8f18933
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+- number: '21.02'
+  title: To Whom Application Made
+  order: 52
+  status: in_force
+  text: 21.02 Applications under rule 21.01 shall be made to a judge of the Court in the place in which
+    the accused is being or is to be tried on the indictment to which the application relates.
+  text_sha256: 24774114acb812fc9607d9e287ba2043375b409a45cb20d79252f0053d8353af
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+- number: '21.03'
+  title: Filing and Service of Notice
+  order: 53
+  status: in_force
+  text: |-
+    General Rule
+    21.03 (1) Service of the notice of application under this rule and the supporting materials required by rule 21.04 shall be made on the prosecutor or accused, as the case may be, in accordance with rule 5, at least 2 clear days prior to the date fixed for the hearing of the application.
+    Filing with Proof of Service
+    (2) The notice of application and supporting materials, together with proof of service thereof, shall be filed with the court office in the place where the application is to be heard, and uploaded, at least 1 day before the date fixed for the hearing of the application.
+  text_sha256: 4f221582e079ec943a14ed04e9f662a0adcc3d750115f1e038fffb3423e04a76
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 21.03 (1)
+    heading: General Rule
+    heading_source_line: 1
+    text: 21.03 (1) Service of the notice of application under this rule and the supporting materials
+      required by rule 21.04 shall be made on the prosecutor or accused, as the case may be, in accordance
+      with rule 5, at least 2 clear days prior to the date fixed for the hearing of the application.
+    text_sha256: b1770ef0e25f25a10703601c6f28b9810e1f1a03123436d64d053fb3f1e43ab5
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 21.03 (2)
+    heading: Filing with Proof of Service
+    heading_source_line: 3
+    text: (2) The notice of application and supporting materials, together with proof of service thereof,
+      shall be filed with the court office in the place where the application is to be heard, and uploaded,
+      at least 1 day before the date fixed for the hearing of the application.
+    text_sha256: ce7da084bd46a0378c1b1dd0caac78e8f24b64c1fb5e9901c05c38ae675a478d
+    source_lines:
+    - 4
+- number: '21.04'
+  title: Material for Use on Application
+  order: 54
+  status: in_force
+  text: |-
+    21.04 (1) The notice of application in Form 1 under this rule shall be accompanied by:
+    (a) an affidavit by or on behalf of the applicant deposing to the matters described in subrule 21.04(2); and,
+    (b) an affidavit of the person or an authorized representative of the agency whom it is proposed shall conduct the test or examination deposing to the matters described in subrule 21.04(3).
+    Affidavit of or on Behalf of the Applicant
+    (2) The affidavit of or on behalf of the applicant required by subrule 21.04(1)(a) shall contain:
+    (a) the particulars of the charge in respect of which the application is made, including a statement of the date upon which trial proceedings are scheduled to or did commence;
+    (b) particulars of the exhibit which it is sought to have ordered released for the purpose of a scientific or other test or examination;
+    (c) a description of the relevance of the exhibit, and the proposed examination or testing, to the issues raised at trial;
+    (d) a statement of the manner in which and steps by which the applicant will endeavour to ensure the safeguarding of the exhibit and its preservation for use at trial;
+    (e) where the application has not been brought until at or after the commencement of the trial proceedings, a statement of the reasons why it was not earlier brought and whether, if granted, the testing or examination procedure will disrupt or delay the trial proceedings; and,
+    (f) whether any issue is being or will be taken by the applicant with respect to the continuity of the exhibits being tested or examined, and whether prior or subsequent to such examination or testing as is proposed.
+    Affidavit of or on Behalf of Examiner
+    (3) The affidavit of the person or an authorized representative of the agency whom it is proposed shall conduct the test or examination, required under subrule 21.04(1)(b), shall contain:
+    (a) a statement of the capacity in which the deponent makes the affidavit, whether as examiner or authorized representative of the examining agency;
+    (b) where the affiant is an authorized representative of the examining agency, a statement of the scope of their authority and the basis and extent of their knowledge of the testing or examination techniques to be employed in the proposed examination;
+    (c) a detailed description of the nature, purpose, extent and duration of the testing or examination proposed including, where practicable, the scientific techniques, procedures and equipment to be used;
+    (d) a description of the location or facility in which the testing or examination is to be conducted;
+    (e) a reasonable estimate of the length of time required to complete the test or examination proposed;
+    (f) a statement of whether the examiner, testing agency or applicant will permit attendance by duly qualified representatives of the respondent at or during the examination or testing or furnish the results thereof to such persons;
+    (g) a statement whether, within a reasonable time after the completion of such testing or examination, the applicant shall advise the respondent whether it is proposed to adduce the results thereof at trial;
+    (h) where the examiner or testing agency is not within the jurisdiction of the Court, a statement whether such person who will examine or test the exhibit will attend to give evidence at trial or upon commission, if ordered; and,
+    (i) a description of the steps and procedures to be taken to ensure the safeguarding of the exhibit and its preservation, in an unaltered state, for use at the trial.
+    Factum May be Required
+    (4) A judge may require that factums complying with rule 33 be filed and uploaded on applications under this rule.
+  text_sha256: 42a8e883528c9898df3f2f7daaffb73413a69179df9761b178e5a189b91e25ec
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 21.04 (1)
+    text: '21.04 (1) The notice of application in Form 1 under this rule shall be accompanied by:'
+    text_sha256: 458d2683f2d6038022decc394e80454acbdf296b46ae6ad00ae4e3d30c0cebc7
+    source_lines:
+    - 1
+  - key: subrule-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1
+    pinpoint: rule 21.04 (1) (a)
+    text: (a) an affidavit by or on behalf of the applicant deposing to the matters described in subrule
+      21.04(2); and,
+    text_sha256: c612debb75dbbd8a7b0658cd87150af6a26090f530bae2ceabc6564c2c7a1816
+    source_lines:
+    - 2
+  - key: subrule-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1
+    pinpoint: rule 21.04 (1) (b)
+    text: (b) an affidavit of the person or an authorized representative of the agency whom it is proposed
+      shall conduct the test or examination deposing to the matters described in subrule 21.04(3).
+    text_sha256: 592821053393d26201e5685b3086b3a0d5c393c38fcdc31e8ff99fb2c134377f
+    source_lines:
+    - 3
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 21.04 (2)
+    heading: Affidavit of or on Behalf of the Applicant
+    heading_source_line: 4
+    text: '(2) The affidavit of or on behalf of the applicant required by subrule 21.04(1)(a) shall contain:'
+    text_sha256: 63f2c046ef8993fd9c0a577e56289c05445de6b27af5884d770e2394381d9897
+    source_lines:
+    - 5
+  - key: subrule-2.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-2
+    pinpoint: rule 21.04 (2) (a)
+    text: (a) the particulars of the charge in respect of which the application is made, including a statement
+      of the date upon which trial proceedings are scheduled to or did commence;
+    text_sha256: dc446434bd164470d135ffe5cd7bb9d771d0939e515f84960d5b37ab4796d732
+    source_lines:
+    - 6
+  - key: subrule-2.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-2
+    pinpoint: rule 21.04 (2) (b)
+    text: (b) particulars of the exhibit which it is sought to have ordered released for the purpose of
+      a scientific or other test or examination;
+    text_sha256: acf30ea1656986a40a4371adc2a5e1221c02536bf739f3035aedca3bb3b8e5be
+    source_lines:
+    - 7
+  - key: subrule-2.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-2
+    pinpoint: rule 21.04 (2) (c)
+    text: (c) a description of the relevance of the exhibit, and the proposed examination or testing,
+      to the issues raised at trial;
+    text_sha256: 8c9e244f38dc04bc808b1a01ab2ff7ef9e89ebb51b3f006ee1d7b011bc9c4737
+    source_lines:
+    - 8
+  - key: subrule-2.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-2
+    pinpoint: rule 21.04 (2) (d)
+    text: (d) a statement of the manner in which and steps by which the applicant will endeavour to ensure
+      the safeguarding of the exhibit and its preservation for use at trial;
+    text_sha256: bc819e3db1c32c366ef3d8e5a9b0b0e6ec369632fc3f3338ebda83a555ebe883
+    source_lines:
+    - 9
+  - key: subrule-2.clause-e
+    kind: clause
+    label: (e)
+    parent_key: subrule-2
+    pinpoint: rule 21.04 (2) (e)
+    text: (e) where the application has not been brought until at or after the commencement of the trial
+      proceedings, a statement of the reasons why it was not earlier brought and whether, if granted,
+      the testing or examination procedure will disrupt or delay the trial proceedings; and,
+    text_sha256: e492229ee04b806ed778c6e330c22d236e0d74bcc34c3d9eb3ede2eabd695f33
+    source_lines:
+    - 10
+  - key: subrule-2.clause-f
+    kind: clause
+    label: (f)
+    parent_key: subrule-2
+    pinpoint: rule 21.04 (2) (f)
+    text: (f) whether any issue is being or will be taken by the applicant with respect to the continuity
+      of the exhibits being tested or examined, and whether prior or subsequent to such examination or
+      testing as is proposed.
+    text_sha256: 1cce32f6754f235b3fa9a48f94358cda1812f83fa4c6143beccc18af1d99c8b3
+    source_lines:
+    - 11
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 21.04 (3)
+    heading: Affidavit of or on Behalf of Examiner
+    heading_source_line: 12
+    text: '(3) The affidavit of the person or an authorized representative of the agency whom it is proposed
+      shall conduct the test or examination, required under subrule 21.04(1)(b), shall contain:'
+    text_sha256: 2c5f49b01c913d594ed32fc86df2628e0949fcdd9e7eeab883e2b3e344b82be3
+    source_lines:
+    - 13
+  - key: subrule-3.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-3
+    pinpoint: rule 21.04 (3) (a)
+    text: (a) a statement of the capacity in which the deponent makes the affidavit, whether as examiner
+      or authorized representative of the examining agency;
+    text_sha256: 9d71b3582996af197778acfa3514aa4dbf9d4414d9f3761126e12f554e41c927
+    source_lines:
+    - 14
+  - key: subrule-3.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-3
+    pinpoint: rule 21.04 (3) (b)
+    text: (b) where the affiant is an authorized representative of the examining agency, a statement of
+      the scope of their authority and the basis and extent of their knowledge of the testing or examination
+      techniques to be employed in the proposed examination;
+    text_sha256: 1295194ba44a31bdd1031a9ff62c8d8b1fdc9166be35ce87bb910e6ff2103056
+    source_lines:
+    - 15
+  - key: subrule-3.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-3
+    pinpoint: rule 21.04 (3) (c)
+    text: (c) a detailed description of the nature, purpose, extent and duration of the testing or examination
+      proposed including, where practicable, the scientific techniques, procedures and equipment to be
+      used;
+    text_sha256: e28736b3629552b956b5fcf5b45c896ad817af20a184651415d50c042f9bd869
+    source_lines:
+    - 16
+  - key: subrule-3.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-3
+    pinpoint: rule 21.04 (3) (d)
+    text: (d) a description of the location or facility in which the testing or examination is to be conducted;
+    text_sha256: 31da55ac1951de409ffb828568950652c4c39d65dbf317f7717754c3b65996db
+    source_lines:
+    - 17
+  - key: subrule-3.clause-e
+    kind: clause
+    label: (e)
+    parent_key: subrule-3
+    pinpoint: rule 21.04 (3) (e)
+    text: (e) a reasonable estimate of the length of time required to complete the test or examination
+      proposed;
+    text_sha256: 9fa10c0973da190098f8e7d3ed09078eb56e45379859e098cba6d4dd7e6fe6b4
+    source_lines:
+    - 18
+  - key: subrule-3.clause-f
+    kind: clause
+    label: (f)
+    parent_key: subrule-3
+    pinpoint: rule 21.04 (3) (f)
+    text: (f) a statement of whether the examiner, testing agency or applicant will permit attendance
+      by duly qualified representatives of the respondent at or during the examination or testing or furnish
+      the results thereof to such persons;
+    text_sha256: dcb32e7ef948a14337fc53d0c476a30538e064d594b92674e5c2213f25a9fd79
+    source_lines:
+    - 19
+  - key: subrule-3.clause-g
+    kind: clause
+    label: (g)
+    parent_key: subrule-3
+    pinpoint: rule 21.04 (3) (g)
+    text: (g) a statement whether, within a reasonable time after the completion of such testing or examination,
+      the applicant shall advise the respondent whether it is proposed to adduce the results thereof at
+      trial;
+    text_sha256: 68e85ecb040a9a9b1d7116f63723e36d734d9dd3ce2b6b707b934cab15367d42
+    source_lines:
+    - 20
+  - key: subrule-3.clause-h
+    kind: clause
+    label: (h)
+    parent_key: subrule-3
+    pinpoint: rule 21.04 (3) (h)
+    text: (h) where the examiner or testing agency is not within the jurisdiction of the Court, a statement
+      whether such person who will examine or test the exhibit will attend to give evidence at trial or
+      upon commission, if ordered; and,
+    text_sha256: d7b1eb2b08ff1f4900cc7343bbda018f914dd7528462610e43aefc8ab6128731
+    source_lines:
+    - 21
+  - key: subrule-3.clause-i
+    kind: clause
+    label: (i)
+    parent_key: subrule-3
+    pinpoint: rule 21.04 (3) (i)
+    text: (i) a description of the steps and procedures to be taken to ensure the safeguarding of the
+      exhibit and its preservation, in an unaltered state, for use at the trial.
+    text_sha256: 9f59d547a644765a03bb8e03507e63dda95943257f7e16ea8ee64e749fa4bcf8
+    source_lines:
+    - 22
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 21.04 (4)
+    heading: Factum May be Required
+    heading_source_line: 23
+    text: (4) A judge may require that factums complying with rule 33 be filed and uploaded on applications
+      under this rule.
+    text_sha256: 500ff22df41aefbdd692e30de0583e3e62dcf74393b35c54d216e51bccd820bb
+    source_lines:
+    - 24
+- number: '21.05'
+  title: Consent in Writing
+  order: 55
+  status: in_force
+  text: 21.05 The respondent may consent in writing to the order sought, upon terms included in a draft
+    order in Form 11, and a judge may grant such order without the attendance of counsel.
+  text_sha256: 37672e5bfd2cc8846463898cf83b4f036c3966ed554268d6dba5d9bd11842958
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+- number: '21.06'
+  title: Order Directing Release of Exhibits
+  order: 56
+  status: in_force
+  text: |-
+    Form of Order
+    21.06 (1) An order directing the release of exhibits for the purpose of a scientific test or other examination under section 605(1) of the Criminal Code and this rule shall be in Form 11.
+    Sufficiency of Order
+    (2) An order in Form 11 shall be sufficient authority for the person with custody of the exhibit to be tested or examined to release the exhibit for such purpose and thereafter to regain custody thereof in accordance with its terms.
+  text_sha256: cb34ef7b35766a1ad259efa6088124e6e8000bfb5ac9f80e8eab65abbd2d55ad
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 21.06 (1)
+    heading: Form of Order
+    heading_source_line: 1
+    text: 21.06 (1) An order directing the release of exhibits for the purpose of a scientific test or
+      other examination under section 605(1) of the Criminal Code and this rule shall be in Form 11.
+    text_sha256: d8489abfa53c23a4cb3995239fd0e475977cdf683217751e6a1323597523bd89
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 21.06 (2)
+    heading: Sufficiency of Order
+    heading_source_line: 3
+    text: (2) An order in Form 11 shall be sufficient authority for the person with custody of the exhibit
+      to be tested or examined to release the exhibit for such purpose and thereafter to regain custody
+      thereof in accordance with its terms.
+    text_sha256: 483d7883548fb363680b71a8ca93baaf1844b33e19591e7a3ff689f8d8e89f56
+    source_lines:
+    - 4
+as_of_date: &id001 2026-09-01
+verified_on: *id001
+verification_status: verified
+official_source: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf

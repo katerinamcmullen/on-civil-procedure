@@ -1,0 +1,131 @@
+rule_group_id: rule-group.family-rules-1.2
+authority_id: authority.family-law-rules
+number: '1.2'
+title: REDACTIONS AND OMISSIONS
+order: 3
+status: in_force
+official_locator: https://www.ontario.ca/laws/regulation/990114#BK4
+provisions:
+- number: '1.2'
+  title: Redactions and omissions
+  order: 3
+  status: in_force
+  text: |-
+    Requirement to redact, omit
+    1.2 (1) After serving but before filing a document under these rules, including a financial statement (Form 13 or 13.1) or net family property statement (Form 13B or 13C), the party filing the document shall redact or omit from it and from any documents attached to it all identifying financial account numbers and personal identification numbers. O. Reg. 373/20, s. 1.
+    Examples
+    (2) Examples of information required to be redacted and omitted under subrule (1) include,
+    (a) social insurance numbers;
+    (b) bank or investment account numbers;
+    (c) credit card account numbers; and
+    (d) account numbers for mortgages, lines of credit or other loans. O. Reg. 373/20, s. 1.
+    Duty re unredacted documents
+    (3) A party who files a document in which information is redacted or omitted before filing shall,
+    (a) retain the complete, unredacted document;
+    (b) ensure that the complete, unredacted document is accessible in every hearing and conference in the case following the filing of the document; and
+    (c) if requested to do so by a judge at a hearing or conference, provide the complete, unredacted document to the judge. O. Reg. 373/20, s. 1.
+  text_sha256: 21e20599d5c38889d0765b7d92fc3ca050a3cde6595b6f2da61594e05905d73d
+  official_locator: https://www.ontario.ca/laws/regulation/990114#BK5
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 1.2 (1)
+    heading: Requirement to redact, omit
+    heading_source_line: 1
+    text: 1.2 (1) After serving but before filing a document under these rules, including a financial
+      statement (Form 13 or 13.1) or net family property statement (Form 13B or 13C), the party filing
+      the document shall redact or omit from it and from any documents attached to it all identifying
+      financial account numbers and personal identification numbers. O. Reg. 373/20, s. 1.
+    text_sha256: ada7593375e2c5bf6f28bfb6cc2887d3fb39c8d7565a46b8f7bfdf253a002164
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 1.2 (2)
+    heading: Examples
+    heading_source_line: 3
+    text: (2) Examples of information required to be redacted and omitted under subrule (1) include,
+    text_sha256: 1e3b6eb54dedbbbe14018ecc4d52ba6b52983140adefb9962e28d2242dbf953a
+    source_lines:
+    - 4
+  - key: subrule-2.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-2
+    pinpoint: rule 1.2 (2) (a)
+    text: (a) social insurance numbers;
+    text_sha256: 7f6616ab8caed5f76e2192c4c7d796b4ac1fe6a87493649b168343920eb457b4
+    source_lines:
+    - 5
+  - key: subrule-2.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-2
+    pinpoint: rule 1.2 (2) (b)
+    text: (b) bank or investment account numbers;
+    text_sha256: 5a0e2e616fd5e7a725e7977fe4c9675a4d1a284ebc01affbf251a2e494d21e06
+    source_lines:
+    - 6
+  - key: subrule-2.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-2
+    pinpoint: rule 1.2 (2) (c)
+    text: (c) credit card account numbers; and
+    text_sha256: 099419fae1fb89fe83036a4e7ab6e4e5025873f155a134c2090d88b47257b564
+    source_lines:
+    - 7
+  - key: subrule-2.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-2
+    pinpoint: rule 1.2 (2) (d)
+    text: (d) account numbers for mortgages, lines of credit or other loans. O. Reg. 373/20, s. 1.
+    text_sha256: 9554dc75dc869d5013a2299fc732b4b9d7f3490ededa826c54e8f3f833b0cdcd
+    source_lines:
+    - 8
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 1.2 (3)
+    heading: Duty re unredacted documents
+    heading_source_line: 9
+    text: (3) A party who files a document in which information is redacted or omitted before filing shall,
+    text_sha256: 0c8ba9f48fc713b5b3b3d9403575529c61c7cd36c019676a96d59cdd27f2ad55
+    source_lines:
+    - 10
+  - key: subrule-3.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-3
+    pinpoint: rule 1.2 (3) (a)
+    text: (a) retain the complete, unredacted document;
+    text_sha256: f4f952286fe2a89e34eed862b0a3661f8ef2d7691549fa9e7f4aff26f76a4359
+    source_lines:
+    - 11
+  - key: subrule-3.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-3
+    pinpoint: rule 1.2 (3) (b)
+    text: (b) ensure that the complete, unredacted document is accessible in every hearing and conference
+      in the case following the filing of the document; and
+    text_sha256: 87036301ffdc4e099d898bd42f0ec606938620fedaaf23dffe7950427bfcea3e
+    source_lines:
+    - 12
+  - key: subrule-3.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-3
+    pinpoint: rule 1.2 (3) (c)
+    text: (c) if requested to do so by a judge at a hearing or conference, provide the complete, unredacted
+      document to the judge. O. Reg. 373/20, s. 1.
+    text_sha256: e411ada965ce2553c96731fb6e52eea6db763c7e0048ed8bc87deddb0fdf3f72
+    source_lines:
+    - 13
+as_of_date: 2026-08-26
+verified_on: 2026-08-30
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/990114#BK4

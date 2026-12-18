@@ -1,0 +1,62 @@
+issue_id: issue.passing-accounts-filing-service-and-representation
+name: Passing accounts filing, service, and representation
+scope: >-
+  Initial filing, court notice, service on interested persons and
+  representatives, service periods, and representation under Rule 74.18 (1)
+  to (6).
+aliases:
+  - Rule 74.18 application to pass accounts
+  - serve estate beneficiaries passing accounts
+  - passing accounts sixty or seventy-five days
+stages:
+  - starting a passing-of-accounts application
+  - serving interested persons
+  - arranging representation where needed
+postures:
+  - an estate trustee applies to pass accounts
+  - a contingent or vested interested person must be served
+  - an interested person is represented or is unknown or under disability
+entry_cues:
+  - verified estate accounts and appointment certificate
+  - court-issued notice and draft judgment
+  - service in or outside Ontario
+  - Public Guardian and Trustee Children’s Lawyer attorney or guardian
+governing_tests:
+  - Were the verified accounts, appointment certificate, and latest related judgment filed?
+  - Did the court issue the notice of application?
+  - Were all contingent or vested interested persons served with the notice and draft judgment?
+  - Did a representative receive the additional initiating documents where required?
+  - Was service completed at least 60 days before the hearing in Ontario or 75 days outside Ontario?
+  - Is court-appointed representation available for an unknown or disabled person lacking another representative?
+factual_forks:
+  - Ontario service requires at least 60 days before the hearing; outside-Ontario service requires at least 75 days.
+  - Public representatives and private property representatives receive different specified materials.
+  - The court may appoint representation only where the stated statutory representative and litigation-guardian conditions are absent.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.passing-accounts-applicability-and-accounting-scope
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.passing-accounts-responses-and-participation
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-74.18
+completeness_items:
+  - Applicant filings and court issuance under subrules 74.18 (1) and (2).
+  - Service on interested persons and their representatives under subrules 74.18 (3) to (3.2).
+  - Ontario and outside-Ontario service periods under subrules 74.18 (4) and (5).
+  - Court-appointed representation conditions under subrule 74.18 (6).
+limits:
+  - >-
+    This room does not identify every interested person, determine valid
+    service, assess disability or representation authority, or extend or
+    shorten a service period.
+  - >-
+    It does not file an application, issue a notice, serve documents, or
+    appoint a representative.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK689

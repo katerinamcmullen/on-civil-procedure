@@ -1,0 +1,55 @@
+issue_id: issue.third-party-claim-trial-listing-and-timing
+name: Third party claim trial listing and timing
+scope: >-
+  Listing after close of third-party-claim pleadings and placement and trial
+  timing relative to the main action under Rule 29.08.
+aliases:
+  - Rule 29 trial of third party claim
+  - list third party claim for trial after pleadings close
+  - place immediately after main action on trial list
+  - try at or immediately after main action
+stages:
+  - listing and trying a third party claim
+postures:
+  - pleadings in the third party claim have closed
+  - the third party claim must be placed and tried relative to the main action
+  - a different trial arrangement may be requested
+entry_cues:
+  - list for trial as action without undue delay
+  - immediately after main action on trial list
+  - at or immediately after main-action trial
+  - unless court orders otherwise
+governing_tests:
+  - Have pleadings in the third party claim closed?
+  - Was the claim listed for trial as an action without undue delay?
+  - Was it placed immediately after the main action on the trial list?
+  - Has the court ordered a different trial arrangement?
+factual_forks:
+  - Closing of third-party-claim pleadings starts the listing obligation.
+  - The claim is placed immediately after the main action on the trial list.
+  - It is ordinarily tried at or immediately after the main-action trial.
+  - A court order may establish another trial route.
+edges:
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.third-party-claim-plaintiff-prejudice-or-delay-protection
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-29.08
+completeness_items:
+  - >-
+    Close of third-party-claim pleadings, listing as an action, incorporated
+    Rule 48 route, no undue delay, and trial-list position.
+  - Main-action trial, at-trial and immediately-after alternatives, and contrary order.
+limits:
+  - >-
+    This room does not determine whether pleadings have closed, apply Rule 48's
+    other requirements, assess undue delay, or decide trial readiness or scheduling.
+  - >-
+    It does not list, schedule, or conduct a trial, make an order, decide a
+    claim, or update a proceeding.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK276

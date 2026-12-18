@@ -1,0 +1,58 @@
+issue_id: issue.application-disposition-and-trial-direction
+name: Application disposition and trial direction
+scope: >-
+  The Rule 38.10 (1) alternatives for granting, dismissing, or adjourning an
+  application in whole or part on terms, or directing the whole application or
+  an issue to proceed to trial with just directions.
+aliases:
+  - Rule 38.10 disposition of application
+  - grant dismiss or adjourn application whole or part on terms
+  - whole application or issue proceeds to trial
+  - judge gives just trial directions
+stages:
+  - disposing of an application
+postures:
+  - an application is being decided
+  - the whole application or an issue may require trial
+entry_cues:
+  - grant relief dismiss or adjourn
+  - whole or part with or without terms
+  - whole application or issue sent to trial
+  - just directions for trial
+governing_tests:
+  - Should relief be granted or the application dismissed or adjourned?
+  - Should disposition cover the whole application or part and include terms?
+  - Should the whole application or one issue proceed to trial?
+  - What directions for that trial are just?
+factual_forks:
+  - Ordinary disposition and a trial direction are alternative judicial routes.
+  - Either disposition route may concern the whole matter or only part.
+  - A trial direction may address the whole application or one issue.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.motions-and-applications
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.application-trial-treatment-and-estate-exception
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.application-judgment-challenge
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-38.10
+completeness_items:
+  - Every relief, dismissal, adjournment, scope, and terms branch in clause 38.10 (1) (a).
+  - Whole-application, issue, trial, and just-directions branches in clause 38.10 (1) (b).
+limits:
+  - >-
+    This room does not decide entitlement, disposition, scope, terms, trial
+    necessity, the issue to be tried, or what directions are just.
+  - >-
+    It does not grant relief, dismiss or adjourn an application, direct or
+    schedule a trial, make an order, or predict an outcome.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK395

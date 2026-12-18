@@ -1,0 +1,55 @@
+issue_id: issue.estate-reconstitution-stay-dismissal-and-terms
+name: Estate reconstitution stay, dismissal, and terms
+scope: >-
+  Bar on further steps pending proper constitution, consequences of delay, and
+  just terms on a Rule 9.03 reconstitution order.
+aliases:
+  - no further step until estate proceeding properly constituted
+  - reasonable time reconstitute dismiss proceeding
+  - court other just order estate defect
+  - representative distributed estate good faith no personal liability term
+stages:
+  - controlling a proceeding pending estate reconstitution
+postures:
+  - an estate proceeding falls within Rule 9.03 (2) to (5)
+  - proper constitution remains outstanding
+  - a reasonable time may have elapsed
+  - the court makes a reconstitution order on terms
+entry_cues:
+  - prohibition on further steps
+  - dismissal or other just order after delay
+  - just terms on corrective order
+  - protect good-faith distributions made without knowledge of proceeding
+governing_tests:
+  - Does the proceeding fall within subrule 9.03 (2), (3), (4), or (5)?
+  - Has the proceeding been properly constituted before a further step is taken?
+  - Has a reasonable time elapsed without proper constitution?
+  - What dismissal or other just order is considered?
+  - What just terms should accompany the reconstitution order?
+  - Did a representative deal with estate property in good faith without knowing of the proceeding?
+factual_forks:
+  - No further step may be taken before proper constitution.
+  - Unreasonable delay permits dismissal or another just order.
+  - Terms may protect good-faith estate dealings made without knowledge of the proceeding.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.improperly-constituted-estate-proceeding-reconstitution
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-9.03
+completeness_items:
+  - Further-step bar and delay consequences under subrule 9.03 (6).
+  - General terms power and stated good-faith protection under subrule 9.03 (7).
+limits:
+  - >-
+    This room does not determine proper constitution, reasonable time, just
+    disposition, good faith, knowledge, distribution, or personal liability.
+  - >-
+    It does not stay or dismiss a proceeding, permit a step, impose a term,
+    protect a representative, or make an order.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK90

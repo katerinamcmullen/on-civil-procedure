@@ -1,0 +1,63 @@
+issue_id: issue.order-on-admission-and-deemed-undertaking
+name: Order on admission and collateral-use limit
+scope: >-
+  Rule 51.06's two motion routes for an order based on an admission, their
+  proceeding limits, and the Rule 30.1 constraint on collateral use.
+aliases:
+  - Rule 51.06 order based on admission
+  - affidavit discovery examination admission motion
+  - pleading request to admit deemed admission immediate order
+  - admission collateral use another proceeding Rule 30.1
+stages:
+  - seeking an order on an admission
+postures:
+  - an admission was made in an affidavit or examination under oath
+  - an admission was made in a pleading or request response
+  - an admission was deemed under Rule 51.03
+  - use of the admission in another proceeding is proposed
+entry_cues:
+  - motion without waiting for other questions
+  - same or another proceeding
+  - same proceeding only
+  - order to which a party may be entitled
+  - just order and Rule 30.1 restriction
+governing_tests:
+  - In what record or examination was the admission made or deemed?
+  - Is the motion brought in the same proceeding or another proceeding?
+  - May the party seek an order before other questions are determined?
+  - What order on the admission is claimed, and would it be just?
+  - Does the Rule 30.1 constraint apply to proposed use in another proceeding?
+factual_forks:
+  - Sworn-record admissions support a motion in the same or another proceeding.
+  - Pleading and request-to-admit admissions support a motion in the same proceeding.
+  - Neither route requires waiting for determination of other questions.
+  - Rule 30.1 governs collateral use when its constraint applies.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.motions-and-applications
+  - relation: affects
+    target_kind: issue
+    target_id: issue.deemed-undertaking-discovery-use
+  - relation: affects
+    target_kind: issue
+    target_id: issue.judgment-orders-and-costs
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-51.06
+completeness_items:
+  - Every affidavit, discovery, representative, sworn-examination, and venue branch.
+  - Every pleading, express request, deemed request, same-proceeding, and motion element.
+  - Entitlement, timing, judicial discretion, just-order, and Rule 30.1 limits.
+limits:
+  - >-
+    This room does not determine whether a statement is an admission, whether
+    a party is entitled to an order, whether an order is just, or admissibility.
+  - >-
+    It does not bring or decide a motion, make an order, determine another
+    question, authorize collateral use, or resolve Rule 30.1 relief.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK495

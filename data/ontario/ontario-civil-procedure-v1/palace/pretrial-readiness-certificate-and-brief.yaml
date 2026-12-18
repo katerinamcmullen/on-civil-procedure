@@ -1,0 +1,76 @@
+issue_id: issue.pretrial-readiness-certificate-and-brief
+name: Pre-trial readiness certificate and brief
+scope: >-
+  Rules 50.03.1 and 50.04 on the action expert-readiness certificate and every
+  party's concise, nonargumentative pre-trial conference brief.
+aliases:
+  - Rules 50.03.1 and 50.04 pre-trial materials
+  - certificate readiness expert report timing thirty days
+  - rescheduled pre-trial new certificate deadline
+  - conference brief five days proof service no argument
+  - issues witnesses remaining steps separate hearing position
+stages:
+  - preparing for a pre-trial conference
+postures:
+  - an action conference is at least thirty days away
+  - a party intends to call expert evidence
+  - an expert report was late despite an extension
+  - a conference was rescheduled
+  - a party prepares its brief at least five days before conference
+entry_cues:
+  - each party delivers prescribed readiness certificate
+  - expert intention timeliness and reason for late report
+  - extension does not displace certificate duty
+  - concise statements without argument
+  - file brief with proof of service
+governing_tests:
+  - Is this an action, and when is the current pre-trial conference date?
+  - Does the party intend to call experts, and was each required report timely served?
+  - If not timely, does the certificate state why?
+  - Was the conference rescheduled or report time extended?
+  - Does the brief concisely address each applicable listed subject without argument?
+  - Was the brief filed with proof of service at least five days before conference?
+factual_forks:
+  - Expert intent determines whether report-specific certificate details are required.
+  - A report extension does not displace the readiness-certificate requirement.
+  - Rescheduling moves the certificate requirement to the new conference date.
+  - Action witness details differ from application readiness details in the brief.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.trial-and-evidence
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.pretrial-attendance-authority-and-agenda
+  - relation: affects
+    target_kind: issue
+    target_id: issue.expert-reports-and-testimony
+  - relation: affects
+    target_kind: issue
+    target_id: issue.separate-issue-hearing
+  - relation: affects
+    target_kind: issue
+    target_id: issue.computation-and-extension-of-time
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-50.03.1
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-50.04
+completeness_items:
+  - Every party, deadline, expert, report, timing, reason, extension, and rescheduling element.
+  - >-
+    Filing, proof, style, and every action, application, witness, step, and
+    separate-hearing subject.
+limits:
+  - >-
+    This room does not calculate dates, determine expert intent or report
+    compliance, assess a reason, identify witnesses or steps, or evaluate a brief.
+  - >-
+    It does not prepare, deliver, serve, or file materials, prove service,
+    extend time, reschedule, or link official forms.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK478

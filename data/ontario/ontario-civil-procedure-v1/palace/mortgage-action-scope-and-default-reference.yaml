@@ -1,0 +1,64 @@
+issue_id: issue.mortgage-action-scope-and-default-reference
+name: Mortgage action scope and default reference
+scope: >-
+  The meaning of subsequent encumbrancer in Rule 64 and the permitted local
+  recipients of a mortgage reference directed by default judgment under Rules
+  64.01 and 64.02.
+aliases:
+  - Rule 64 mortgage action entry point
+  - subsequent encumbrancer definition
+  - mortgage default judgment reference
+stages:
+  - commencing a mortgage action
+  - default judgment
+  - directing a mortgage reference
+postures:
+  - a lien, charge, or encumbrance follows the mortgage in issue
+  - default judgment directs a reference in a mortgage action
+  - the proper local judge, associate judge, or registrar must be identified
+entry_cues:
+  - Rule 64.01 subsequent encumbrancer
+  - Rule 64.02 default judgment with reference
+  - county where the mortgage action was commenced
+governing_tests:
+  - Is the asserted interest subsequent to the mortgage in question in the action?
+  - Was the reference directed by default judgment in a mortgage action?
+  - Is the proposed referee a listed judicial officer or registrar sitting in the county where the action began?
+factual_forks:
+  - The Rule 64 definition turns on the priority of the interest relative to the mortgage in issue.
+  - A default-judgment mortgage reference has a specific local recipient rule.
+  - Foreclosure, sale, and redemption actions take different downstream routes.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.judgment-orders-and-costs
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.mortgage-foreclosure-parties-redemption-and-default
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.mortgage-sale-action
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.mortgage-redemption-action
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-64.01
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-64.02
+completeness_items:
+  - The Rule 64.01 definition used throughout Rules 64.02 to 64.06.
+  - The recipients and county restriction for a default-judgment mortgage reference under Rule 64.02.
+limits:
+  - >-
+    This room does not determine the existence, validity, amount, or priority
+    of a lien, charge, encumbrance, or mortgage.
+  - >-
+    It does not enter default judgment, direct a reference, select among the
+    listed recipients, or address mortgage remedies outside Rule 64.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK633

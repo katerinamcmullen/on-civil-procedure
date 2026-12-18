@@ -1,0 +1,61 @@
+issue_id: issue.foreign-estate-appointment-resealing-or-ancillary-certificate
+name: Foreign estate appointment resealing or ancillary certificate
+scope: >-
+  Confirmation by resealing for appointments from listed jurisdictions and
+  ancillary appointment for other outside-Ontario jurisdictions under Rules
+  74.08 and 74.09.
+aliases:
+  - Rule 74.08 reseal foreign estate appointment
+  - Rule 74.09 ancillary estate trustee appointment
+  - foreign grant probate Ontario certificate
+stages:
+  - classifying the foreign jurisdiction
+  - filing sealed appointment records
+  - issuing resealed confirmation or ancillary certificate
+postures:
+  - an appointment was granted in the UK, Canada, or a British possession
+  - an with-will appointment came from another outside-Ontario jurisdiction
+  - sealed originals or certified copies are available
+entry_cues:
+  - confirmation by resealing
+  - United Kingdom province territory or British possession
+  - ancillary appointment from other jurisdiction
+  - sealed copies security and court-directed material
+governing_tests:
+  - Does the granting jurisdiction fall within Rule 74.08's resealing list or Rule 74.09's ancillary residual category?
+  - For resealing, are two certified copies or the original plus one certified copy under seal included?
+  - For ancillary appointment, are two certified sealed copies included?
+  - Has required security and additional court-directed material been addressed?
+  - Does the resulting confirmation or certificate use the prescribed form?
+factual_forks:
+  - Listed UK, Canadian, and British-possession appointments use confirmation by resealing.
+  - A with-will appointment from another outside-Ontario jurisdiction uses the ancillary route.
+  - Resealing permits an original-plus-certified-copy combination; ancillary appointment specifies two certified copies.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.estate-non-contentious-definitions
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-74.08
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-74.09
+completeness_items:
+  - Listed resealing jurisdictions, permitted sealed record combinations, security, and directed material under subrule 74.08 (1).
+  - Prescribed resealing confirmation under subrule 74.08 (2).
+  - Residual outside-Ontario with-will jurisdiction, two sealed copies, security, and directed material under subrule 74.09 (1).
+  - Prescribed ancillary certificate under subrule 74.09 (2).
+limits:
+  - >-
+    This room does not determine jurisdictional competence, classify a British
+    possession, authenticate foreign records, recognize a foreign appointment,
+    or determine security.
+  - >-
+    It does not obtain sealed copies, grant resealing or ancillary appointment,
+    issue a certificate, or model prescribed forms or the Estates Act.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK677

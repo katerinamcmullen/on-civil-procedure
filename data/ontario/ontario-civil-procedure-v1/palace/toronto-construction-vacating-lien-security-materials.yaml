@@ -1,0 +1,57 @@
+issue_id: issue.toronto-construction-vacating-lien-security-materials
+name: Toronto construction vacating-lien security materials
+scope: >-
+  Supporting evidence, security, fiat, draft-order, copy, colour-scan,
+  signature, seal, electronic-bond acceptance, file-number, and urgency
+  requirements for a motion to vacate a lien by posting security.
+stages:
+  - assembling material to vacate a construction lien by posting security
+postures:
+  - security is a bond, letter of credit, certified cheque, or bank draft
+  - a bond was issued electronically
+  - an existing lien court file does or does not exist
+factual_forks:
+  - The motion includes supporting evidence and distinct security, fiat, and draft-order copies.
+  - A high-quality colour scan preserves schedules, signatures, officers, and seals.
+  - A corporate principal without a seal uses identifying and authority-to-bind information.
+  - An electronic bond includes its original electronic form and advance Accountant acceptance.
+  - The existing lien file is used, or a general file number is assigned.
+  - Urgent or time-sensitive submission is encouraged.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.toronto-construction-vacating-order-posting-and-service
+  - relation: affects
+    target_kind: issue
+    target_id: issue.motion-record-contents-and-supplemental-materials
+  - relation: affects
+    target_kind: issue
+    target_id: issue.draft-order-preparation-and-content
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-construction-16-1-to-16-4-vacating-material-and-security
+completeness_items:
+  - Supporting evidence, security copy, fiat, dual-format draft order, and separate copies.
+  - Colour-scan, schedules, signatures, officers, and seals.
+  - Corporate-principal no-seal information.
+  - Electronic-bond original and Accountant acceptance.
+  - Existing-file, no-file, and encouraged urgency treatment.
+limits:
+  - >-
+    This room does not interpret the Act, assess security sufficiency,
+    authenticity, scan quality, authority to bind, acceptance, or urgency.
+  - >-
+    It does not draft, copy, scan, sign, seal, obtain acceptance, prepare,
+    submit, post, approve, vacate, or decide a lien or motion.
+coverage: reviewed
+as_of_date: 2025-10-14
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-toronto-region/#J_Procedures_for_Actions_Governed_by_the_Construction_Act

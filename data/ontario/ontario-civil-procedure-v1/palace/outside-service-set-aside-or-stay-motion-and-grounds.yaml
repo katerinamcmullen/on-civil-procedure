@@ -1,0 +1,66 @@
+issue_id: issue.outside-service-set-aside-or-stay-motion-and-grounds
+name: Outside-service set-aside or stay motion and grounds
+scope: >-
+  A pre-defence motion to set aside outside service and its authorizing order or
+  stay the proceeding, and the court's unauthorized-service, leave-order, and
+  inconvenient-forum grounds under Rule 17.06 (1) and (2).
+aliases:
+  - served outside Ontario move before defence set aside service order
+  - notice intent defend appearance timing challenge
+  - stay proceeding outside service unauthorized
+  - leave order set aside Ontario inconvenient forum
+stages:
+  - challenging service outside Ontario before defensive participation
+postures:
+  - a party was served with originating process outside Ontario
+  - no defence, intent notice, or appearance has yet been delivered
+  - service authorization, leave, or forum convenience is challenged
+entry_cues:
+  - set aside service and authorizing order
+  - stay proceeding
+  - pre-defence motion
+  - unauthorized service or improper leave
+  - Ontario not convenient forum
+governing_tests:
+  - Was the party served with originating process outside Ontario?
+  - Has the party delivered a defence, intent notice, or appearance?
+  - Is the party seeking set-aside relief, a stay, or both?
+  - Was outside service unauthorized by the Rules?
+  - Should the leave order be set aside?
+  - Is Ontario not a convenient forum for the proceeding?
+factual_forks:
+  - The challenge must precede any of three specified defensive documents.
+  - The party may seek set-aside relief or a stay.
+  - The court may grant that relief or another just order on any of three grounds.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.service-outside-ontario-originating-process-scope
+  - relation: affects
+    target_kind: issue
+    target_id: issue.jurisdiction-and-forum
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.outside-service-validation-and-no-jurisdictional-submission
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-17.06
+completeness_items:
+  - >-
+    Every party, document, timing, set-aside, authorizing-order, and stay
+    element under subrule 17.06 (1).
+  - >-
+    Every court power and unauthorized-service, leave-order, and forum ground
+    under subrule 17.06 (2).
+limits:
+  - >-
+    This room does not determine authorization, defensive delivery, leave
+    validity, forum convenience, prejudice, just relief, or motion success.
+  - >-
+    It does not deliver a defence, bring a motion, set aside service or an
+    order, stay a proceeding, decide forum, or make an order.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK156

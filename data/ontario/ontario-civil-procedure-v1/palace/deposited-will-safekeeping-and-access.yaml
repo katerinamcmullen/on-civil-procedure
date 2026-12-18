@@ -1,0 +1,64 @@
+issue_id: issue.deposited-will-safekeeping-and-access
+name: Deposited will safekeeping and access
+scope: >-
+  Eligible depositors, optional execution affidavit, sealed-envelope record,
+  lifetime and post-death inspection, and archival transfer under Rule 74.02
+  (1) to (6) and (8).
+aliases:
+  - Rule 74.02 deposit will for safekeeping
+  - inspect deposited will after death
+  - registrar sealed will and Archivist
+stages:
+  - depositing a will or codicil
+  - safekeeping during the testator's life
+  - inspection after death
+  - archival transfer
+postures:
+  - a testator or authorized person seeks to deposit a will or codicil
+  - a retiring or deceased lawyer or ceased trust corporation held it
+  - someone seeks lifetime or post-death inspection or copying
+  - the deposit has been held for at least 125 years
+entry_cues:
+  - six eligible depositor categories
+  - optional affidavit of execution
+  - sealed envelope and endorsed identifying details
+  - lifetime restriction and post-death proof request
+governing_tests:
+  - Does the depositor fall within one of the six permitted categories?
+  - Was any execution affidavit deposited at the same time?
+  - Was the will or codicil sealed in the depositor's presence with all required endorsements?
+  - Is access sought during the testator's life or after proof of death?
+  - Has the 125-year Archivist transfer point been reached?
+factual_forks:
+  - Eligibility depends on the depositor's relationship to the testator, former custodian, or court authorization.
+  - Lifetime removal, copying, or inspection is confined to the testator, property guardian, or court order.
+  - After death, any person may inspect or copy after filing the required birth-date request and proof of death.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.estate-non-contentious-definitions
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.deposited-will-postdeath-delivery-and-records
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-74.02
+completeness_items:
+  - Six eligible depositor categories under subrule 74.02 (1).
+  - Optional contemporaneous execution affidavit under subrule 74.02 (2).
+  - Sealing and envelope endorsements under subrule 74.02 (3); revoked subrule (4) is excluded.
+  - Lifetime and post-death access routes under subrules 74.02 (5) and (6).
+  - Archival transfer after 125 years under subrule 74.02 (8).
+limits:
+  - >-
+    This room does not determine testamentary validity, authority, identity,
+    guardianship, proof-of-death sufficiency, or entitlement under the Estates
+    Act.
+  - >-
+    It does not accept, seal, inspect, copy, remove, or archive a will, prepare
+    an affidavit, or model the prescribed form or referenced statutes.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK671

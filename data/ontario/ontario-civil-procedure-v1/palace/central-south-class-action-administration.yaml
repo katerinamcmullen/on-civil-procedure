@@ -1,0 +1,46 @@
+issue_id: issue.central-south-class-action-administration
+name: Central South class-action administration
+scope: >-
+  Provincial-direction reference, designated-judge information, and written
+  Regional Manager notice when a Central South class action begins or is imminent.
+stages:
+  - commencing a class action in Central South
+postures:
+  - a class action has been or is about to be commenced in the region
+factual_forks:
+  - Provincial Part II supplies the province-wide class proceeding practice.
+  - The Regional Manager supplies the two designated judges' names.
+  - Written notice applies both after commencement and immediately before it.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: affects
+    target_kind: issue
+    target_id: issue.class-proceeding-defined-terms-and-title
+  - relation: affects
+    target_kind: issue
+    target_id: issue.provincial-civil-practice-direction-filing-boundary
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-south-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-south-pd-200-to-201
+completeness_items:
+  - Province-wide Part II reference.
+  - Two designated judges and source for their current names.
+  - Written notice before or after regional commencement.
+limits:
+  - >-
+    This room does not determine whether a proceeding is a class action, select
+    a judge, or assess timing or notice sufficiency.
+  - >-
+    It does not commence, file, notify, assign, case-manage, certify, or decide
+    a class action.
+coverage: reviewed
+as_of_date: 2025-12-02
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-for-the-central-south-region/#L_Class_Actions_Proceedings_under_the_Class_Proceedings_Act_1992

@@ -1,0 +1,68 @@
+issue_id: issue.documentary-discovery-scope
+name: Scope of documentary discovery
+scope: >-
+  The Rule 30.01 definitions and Rule 30.02 disclosure and production framework
+  for documents in an ordinary Ontario Superior Court action, including the
+  court's corporate-group production power.
+aliases:
+  - Rule 30.01 document and power definitions
+  - Rule 30.02 scope of documentary discovery
+  - affiliated corporation document production
+stages:
+  - documentary discovery
+postures:
+  - documents are being identified for disclosure or production
+  - documents may be held by a related corporation
+entry_cues:
+  - what counts as a document or as being in a party's power
+  - distinction between disclosure and production for inspection
+  - treatment of privileged documents under Rule 30.02
+  - documents held by a subsidiary, affiliate, or controlled corporation
+governing_tests:
+  - Does the material fall within the inclusive Rule 30.01 document definition?
+  - Is disclosure or production for inspection being considered?
+  - Is the document currently or formerly within the party's possession, control, or power?
+  - Is a discretionary corporate-group order under subrule 30.02 (4) being considered?
+factual_forks:
+  - Rule 30.01 defines document and when a document is deemed to be in a party's power.
+  - Subrule 30.01 (2) supplies the corporate relationship definitions used by subrule 30.02 (4).
+  - Subrule 30.02 (1) requires disclosure whether or not privilege is claimed.
+  - Subrule 30.02 (2) makes production request-based and subject to a privilege claim.
+  - Subrule 30.02 (4) is a discretionary court-order route for specified related corporations.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.discovery-and-documentary-production
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.affidavit-of-documents-and-continuing-disclosure
+  - relation: affects
+    target_kind: issue
+    target_id: issue.nonparty-document-production-with-leave
+  - relation: affects
+    target_kind: issue
+    target_id: issue.responding-insurance-disclosure-and-discovery
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-30.01
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-30.02
+completeness_items:
+  - The document, power, subsidiary, and affiliation definitions in Rule 30.01.
+  - The disclosure and production distinction in subrules 30.02 (1) and (2).
+  - The discretionary corporate-group route in subrule 30.02 (4).
+limits:
+  - >-
+    This room does not decide relevance, possession, control, power, privilege,
+    or whether facts establish a subsidiary, affiliation, or direct or
+    indirect control.
+  - >-
+    It does not predict whether the court will make an order or cover responding
+    insurance, inspection mechanics, examination topics, simplified procedure,
+    deadlines, sanctions, or official forms.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK296

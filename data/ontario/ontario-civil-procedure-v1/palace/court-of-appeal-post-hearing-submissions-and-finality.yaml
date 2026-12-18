@@ -1,0 +1,80 @@
+issue_id: issue.court-of-appeal-post-hearing-submissions-and-finality
+name: Court of Appeal post-hearing submissions and finality
+scope: >-
+  The Court of Appeal routes for court-requested submissions, newly decided
+  authorities, exceptional submissions while an appeal is under reserve, and
+  the finality and screening limits that apply after reasons are released.
+stages:
+  - after a Court of Appeal hearing while the appeal is under reserve
+  - after reasons for judgment are released
+postures:
+  - the court requests further submissions
+  - a newly decided authority may affect a reserved appeal
+  - a party seeks permission to make additional submissions
+  - a party seeks to challenge a panel order or decision after reasons
+factual_forks:
+  - A new authority may be sent without submissions or accompanied by a request to address its impact.
+  - Other party-initiated submissions while under reserve require exceptional circumstances and panel permission.
+  - A court-requested submission follows the timetable supplied through the Executive Legal Officer.
+  - After reasons, Rules 37.14 and 59.06 supply the stated narrow exceptions to panel finality.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.appeals-and-review
+  - relation: affects
+    target_kind: issue
+    target_id: issue.appellate-motions-and-order-review
+  - relation: affects
+    target_kind: issue
+    target_id: issue.motion-order-challenge-forum
+  - relation: affects
+    target_kind: issue
+    target_id: issue.order-amendment-variation-and-satisfaction
+  - relation: affects
+    target_kind: issue
+    target_id: issue.facially-frivolous-vexatious-or-abusive-motions
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.coa-civil-pd-19-1
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.coa-civil-pd-19-2
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.coa-civil-pd-19-3
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.coa-civil-pd-19-4
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.coa-civil-pd-19-5
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.coa-civil-pd-19-6
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.coa-civil-pd-19-7
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.coa-civil-pd-19-8
+completeness_items:
+  - General bar against unsolicited post-hearing material.
+  - Court-requested submissions and timetable.
+  - New-authority delivery without submissions and permission request with submissions.
+  - Exceptional additional-submissions request while under reserve.
+  - Finality after reasons and the normal Supreme Court leave route.
+  - Rules 37.14 and 59.06 panel-order exceptions and Rule 2.1.02 screening.
+limits:
+  - >-
+    This room does not decide whether an authority is new or material, whether
+    circumstances are exceptional, whether a panel will receive submissions,
+    or whether a post-order motion is available or should succeed.
+  - >-
+    It does not prepare, send, serve or file material, contact the court,
+    calculate a timetable, bring a motion, or provide a form.
+coverage: reviewed
+as_of_date: 2026-04-09
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/coa/how-to-proceed-court/practice-directions-guidelines/practice-direction-civil/#19_POST-HEARING_SUBMISSIONS

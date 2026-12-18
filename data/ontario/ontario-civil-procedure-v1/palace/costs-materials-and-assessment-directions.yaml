@@ -1,0 +1,72 @@
+issue_id: issue.costs-materials-and-assessment-directions
+name: Costs materials and assessment directions
+scope: >-
+  Bills of costs, costs outlines, the process for fixing costs, and court
+  directions to an assessment officer under subrules 57.01 (5) to (7) and
+  Rule 57.02.
+aliases:
+  - Rule 57.01 bill of costs and costs outline
+  - Rule 57.02 assessment officer directions
+  - process for fixing costs
+stages:
+  - preparing costs materials
+  - fixing costs
+  - directing a costs assessment
+postures:
+  - costs were awarded after a trial, dispositive motion, or application
+  - parties have not agreed on appropriate costs for a step
+  - the court selects a process for fixing costs
+  - costs are to be assessed and directions are requested or considered
+entry_cues:
+  - subrule 57.01 (5) bill of costs
+  - subrule 57.01 (6) three-page costs outline
+  - subrule 57.01 (7) simplest fixing process
+  - Rule 57.02 recorded assessment directions
+governing_tests:
+  - Did the costs award follow a trial, dispositive motion, or application hearing?
+  - Have the parties agreed on appropriate costs for the step?
+  - Has each costs-seeking party delivered the required outline and brought it to the hearing?
+  - Are costs being fixed directly or sent for assessment?
+  - Which assessment direction was made, refused, or left to the officer's discretion?
+factual_forks:
+  - A costs outline is not required where the parties agreed on appropriate costs for the step.
+  - Costs may be fixed on written submissions without party attendance.
+  - Requested assessment directions must be recorded whether made, refused, or left to the assessment officer.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.judgment-orders-and-costs
+  - relation: affects
+    target_kind: issue
+    target_id: issue.trial-and-evidence
+  - relation: affects
+    target_kind: issue
+    target_id: issue.motions-and-applications
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.costs-assessment-initiation
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-57.01
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-57.02
+completeness_items:
+  - Bill-of-costs service and filing after the three listed hearing types.
+  - Costs-outline recipients, hearing use, agreement exception, and three-page limit.
+  - The required fixing-process standard and written-submission route.
+  - Available directions and three recorded outcomes under Rule 57.02.
+limits:
+  - >-
+    This room does not prepare, serve, or file costs materials, determine
+    whether a motion disposed of a proceeding, or decide whether parties
+    agreed on appropriate costs.
+  - >-
+    It does not choose a fixing process, receive submissions, make or interpret
+    assessment directions, assess costs, or provide the prescribed bill and
+    outline forms.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK551

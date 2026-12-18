@@ -1,0 +1,51 @@
+rule_group_id: rule-group.coa-criminal-appeal-rules-63
+authority_id: authority.coa-criminal-appeal-rules
+number: '63'
+title: APPLICATION
+order: 63
+status: in_force
+official_locator: https://www.ontariocourts.ca/coa/criminal-appeal-rules/#63_APPLICATION
+provisions:
+- number: '63'
+  title: APPLICATION
+  order: 63
+  status: in_force
+  text: |-
+    (1) This part applies to appeals from orders made under Part XX.1 – Mental Disorder of the Code.
+    (2) This part does not apply to appeals under Part XXI – Appeals – Indictable Offences of the Code from a finding that an accused is not criminally responsible under s. 16 of the Code or unfit to stand trial under s. 2 of the Code.
+    (3) Except where otherwise specified or inconsistent with this part, the remainder of the rules apply to appeals from orders made under Part XX.1 – Mental Disorder of the Code as appropriate and with necessary modifications.
+  text_sha256: 7cb0365cbed5d5a5b87522e8cfde4099672bd8e1d4299cdd9c2aa72817494e3f
+  official_locator: https://www.ontariocourts.ca/coa/criminal-appeal-rules/#63_APPLICATION
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 63 (1)
+    text: (1) This part applies to appeals from orders made under Part XX.1 – Mental Disorder of the Code.
+    text_sha256: 5fbada362d15b8a1b95a31d4bd69280cc78054baf0c4083d58df1d84c793d357
+    source_lines:
+    - 1
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 63 (2)
+    text: (2) This part does not apply to appeals under Part XXI – Appeals – Indictable Offences of the
+      Code from a finding that an accused is not criminally responsible under s. 16 of the Code or unfit
+      to stand trial under s. 2 of the Code.
+    text_sha256: 478638a4680fc84fd30ed06460f9d918c90b2f747deb53acc12b4cfb37e17d96
+    source_lines:
+    - 2
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 63 (3)
+    text: (3) Except where otherwise specified or inconsistent with this part, the remainder of the rules
+      apply to appeals from orders made under Part XX.1 – Mental Disorder of the Code as appropriate and
+      with necessary modifications.
+    text_sha256: 07a92075e5a16bbcfd4de02eab4fcb1a4b017512f170dd14e7e331f279f9f823
+    source_lines:
+    - 3
+as_of_date: &id001 2026-09-01
+verified_on: *id001
+verification_status: verified
+official_source: https://www.ontariocourts.ca/coa/criminal-appeal-rules/#63_APPLICATION

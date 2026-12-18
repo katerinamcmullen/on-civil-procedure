@@ -1,0 +1,52 @@
+issue_id: issue.northwest-pretrial-and-early-resolution-materials
+name: Northwest pre-trial and early resolution materials
+scope: >-
+  Shared conference-brief page limit and filing deadline, added-document
+  hyperlinking, filing and upload, invitation delay, and early-filing guidance.
+stages:
+  - preparing material for a Northwest pre-trial or early resolution conference
+postures:
+  - a conference brief and additional review documents are being prepared
+  - the Case Center invitation may arrive after filing
+factual_forks:
+  - Both conference types use a 15-page brief limit.
+  - Both briefs are filed at least five days ahead.
+  - Additional documents are hyperlinked, filed, and uploaded.
+  - Individual upload of each additional document is preferred.
+  - Filing triggers an invitation but processing may delay it.
+  - Filing earlier than five days reduces preparation risk.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.northwest-trial-date-placement-and-management
+  - relation: affects
+    target_kind: issue
+    target_id: issue.pretrial-readiness-certificate-and-brief
+  - relation: affects
+    target_kind: issue
+    target_id: issue.case-center-scope-uploads-and-deadlines
+  - relation: affects
+    target_kind: issue
+    target_id: issue.case-center-format-compendium-and-file-distinction
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-northwest-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-northwest-pd-27-to-29-pretrial-materials
+completeness_items:
+  - Two conference types, 15-page limit, and five-day filing timing.
+  - Additional-document hyperlink, filing, upload, and separate-upload preference.
+  - Invitation trigger, possible delay, and early-filing guidance.
+limits:
+  - This room does not calculate timing or determine page, hyperlink, or document sufficiency.
+  - It does not draft, file, invite, upload, review, or conduct a conference.
+coverage: reviewed
+as_of_date: 2025-09-29
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-for-the-northwest-region/#B_Pre-trials_and_Early_Resolution_Conferences_in_Civil_Proceedings

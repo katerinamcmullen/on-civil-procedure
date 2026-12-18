@@ -1,0 +1,55 @@
+issue_id: issue.lawyer-of-record-continuing-duty-after-removal-motion
+name: Lawyer-of-record continuing duty after removal motion
+scope: >-
+  The two routes that end a lawyer's continuing status as lawyer of record,
+  including the removal-order and service-and-filing conditions under Rule 15.05.
+aliases:
+  - lawyer remains lawyer of record until notice or removal complete
+  - client delivers representation notice Rule 15.03
+  - removal order entered service filing requirements satisfied
+  - lawyer duty continues after removal motion
+stages:
+  - determining when lawyer-of-record status ends
+postures:
+  - the client changes representation under Rule 15.03
+  - the lawyer obtained a removal order
+  - some post-removal service or filing step may remain incomplete
+entry_cues:
+  - remains lawyer of record
+  - client-delivered representation notice
+  - entered removal order
+  - completed service and proof filing
+governing_tests:
+  - Has the client delivered a notice under Rule 15.03?
+  - Has an order removing the lawyer been entered?
+  - Were the required motion materials served on the client and other recipients?
+  - Were the required proofs filed and the order served as prescribed?
+factual_forks:
+  - A qualifying client notice ends the continuing status through one route.
+  - >-
+    A removal order alone is insufficient; the specified service and filing
+    requirements must also be satisfied.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.lawyer-removal-motion-notice-and-disability-prerequisite
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-15.05
+completeness_items:
+  - Client-notice route under clause 15.05 (a).
+  - >-
+    Entered-order condition and every incorporated service, proof, and filing
+    subrule under clause 15.05 (b).
+limits:
+  - >-
+    This room does not determine whether a notice was delivered, an order was
+    entered, service was effective, proof was adequate, or status has changed.
+  - >-
+    It does not deliver notice, enter an order, serve or file materials, end a
+    retainer, update a record, or discharge professional obligations.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK134

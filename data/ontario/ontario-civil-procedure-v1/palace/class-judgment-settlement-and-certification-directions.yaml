@@ -1,0 +1,59 @@
+issue_id: issue.class-judgment-settlement-and-certification-directions
+name: Class judgment, settlement, and certification directions
+scope: >-
+  Required payment and distribution directions in specified class judgments or
+  approval orders, and procedural directions in certification or decertification
+  orders, under Rule 12.05.
+aliases:
+  - class judgment distribution costs lawyer agreement fund levy directions
+  - settlement approval discontinuance abandonment order directions
+  - certify multiple proceedings pleading directions
+  - decertification order procedural matters
+stages:
+  - settling the contents of a class-proceeding judgment or order
+postures:
+  - judgment is given in a proceeding under the defined Act
+  - settlement, discontinuance, or abandonment approval is ordered under a stated route
+  - two or more proceedings are certified together
+  - a class proceeding is decertified
+entry_cues:
+  - directions for award distribution and distribution costs
+  - lawyer-representative agreement payment
+  - proceeding costs and Fund levy payment
+  - pleading and other procedural directions
+governing_tests:
+  - Is the document a class judgment or one of the specified approval orders?
+  - Does it direct distribution of awards and payment of distribution costs?
+  - >-
+    Does it address enforceable lawyer-agreement amounts, proceeding costs, and
+    the stated Fund levy?
+  - Does a certification or decertification order require pleading and procedural directions?
+factual_forks:
+  - The payment directions apply to a class judgment and the listed approval orders.
+  - Every listed distribution, lawyer-agreement, costs, and levy category must be addressed.
+  - Certification of multiple proceedings and decertification require procedural directions.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.class-proceeding-defined-terms-and-title
+  - relation: affects
+    target_kind: issue
+    target_id: issue.judgment-orders-and-costs
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-12.05
+completeness_items:
+  - Every judgment or approval-order trigger and payment category under subrule 12.05 (1).
+  - Certification and decertification triggers and direction scope under subrule 12.05 (2).
+limits:
+  - >-
+    This room does not interpret the external Act, determine awards, agreements,
+    costs, levies, certification, decertification, or appropriate directions.
+  - >-
+    It does not draft or enter a judgment, approve settlement or discontinuance,
+    distribute money, calculate amounts, certify, or decertify a proceeding.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK104

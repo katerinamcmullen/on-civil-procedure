@@ -1,0 +1,55 @@
+issue_id: issue.class-member-discovery-treatment-and-exclusions
+name: Class-member discovery treatment and exclusions
+scope: >-
+  Treatment of a class member examined for discovery under the stated external
+  statutory route, including reading in and inapplicable discovery or examination
+  provisions, under Rule 12.03.
+aliases:
+  - class member examined for discovery in addition to party
+  - read class member discovery at trial
+  - nonparty discovery rule excluded class member
+  - oral examination sanction excluded class member discovery
+stages:
+  - examining or using discovery from a class member
+postures:
+  - a class member is examined under the route identified in Rule 12.03
+  - discovery evidence may be read in under Rule 31.11
+  - nonparty-discovery or oral-examination sanctions are considered
+entry_cues:
+  - class member examined in addition to the party
+  - reading examination into evidence
+  - Rule 31.10 does not apply
+  - clause 34.15 (1) (b) does not apply
+governing_tests:
+  - Was the class member examined under the statutory route identified in Rule 12.03?
+  - Is the examination being considered for reading in under subrule 31.11 (1)?
+  - Is Rule 31.10 being invoked against the examined class member?
+  - Is clause 34.15 (1) (b) being invoked for that examination?
+factual_forks:
+  - The class-member examination is treated as additional to the party for reading-in purposes.
+  - The stated nonparty-discovery rule and examination sanction do not apply.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.class-proceeding-defined-terms-and-title
+  - relation: affects
+    target_kind: issue
+    target_id: issue.discovery-and-documentary-production
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-12.03
+completeness_items:
+  - Additional-to-party treatment for subrule 31.11 (1) under subrule 12.03 (1).
+  - Both inapplicable provisions under subrule 12.03 (2).
+limits:
+  - >-
+    This room does not interpret the external Act, authorize an examination,
+    assess admissibility, determine class membership, or resolve misconduct.
+  - >-
+    It does not conduct discovery, compel or excuse attendance, read evidence
+    into the record, impose a sanction, or make an order.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK102

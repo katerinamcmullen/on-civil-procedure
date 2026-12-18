@@ -1,0 +1,51 @@
+issue_id: issue.estate-certificate-authentication
+name: Estate certificate authentication
+scope: >-
+  Written request and domestic certificate-of-grant or international
+  exemplification authentication under Rule 74.14.1.
+aliases:
+  - Rule 74.14.1 authenticate estate certificate
+  - certificate of grant for Canada
+  - exemplification certificate outside Canada
+stages:
+  - after certificate issuance
+  - requesting authentication
+postures:
+  - an issued appointment certificate needs authentication for Canadian use
+  - an issued appointment certificate needs authentication outside Canada
+entry_cues:
+  - written request to issuing court registrar
+  - certificate of grant signed by registrar
+  - exemplification signed by registrar and judge
+governing_tests:
+  - Was the appointment certificate issued under Rule 74?
+  - Is authentication intended for use in Canada or outside Canada?
+  - Was the written request directed to the registrar of the issuing court?
+  - Does the selected authentication bear the required signatures?
+factual_forks:
+  - Canadian use calls for a registrar-signed certificate of grant.
+  - Use outside Canada calls for an exemplification certificate signed by both registrar and judge.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.estate-certificate-issuance-refusal-and-referral
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-74.14.1
+completeness_items:
+  - Written request to the issuing-court registrar under Rule 74.14.1.
+  - Registrar-signed certificate of grant for Canadian use under clause 74.14.1 (a).
+  - Registrar-and-judge-signed exemplification for use outside Canada under clause 74.14.1 (b).
+limits:
+  - >-
+    This room does not determine whether authentication is required, whether a
+    destination accepts either record, or any legalization, apostille,
+    translation, or foreign-law requirement.
+  - >-
+    It does not make a request, authenticate or sign a certificate, or advise
+    on use in another jurisdiction.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK684

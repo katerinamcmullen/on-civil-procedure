@@ -1,0 +1,48 @@
+issue_id: issue.civil-case-management-purpose-and-responsibility
+name: Civil case management purpose and party responsibility
+scope: >-
+  Need-based court intervention, continuing party responsibility, and local
+  considerations under Rule 77.01.
+aliases:
+  - Rule 77 case management purpose
+  - parties remain responsible for moving case to trial
+  - degree of court intervention and local practice
+stages:
+  - considering civil case management
+postures:
+  - a proceeding may need court intervention
+  - the parties are managing a case assigned under Rule 77
+entry_cues:
+  - demonstrated need for case management
+  - appropriate degree of court intervention
+  - party responsibility for expeditious progress
+  - local practices customs or judicial resources
+governing_tests:
+  - What need for court intervention has been demonstrated?
+  - What degree of case management is appropriate under Rule 77?
+  - Which responsibilities remain with the parties?
+  - Which local considerations inform judicial case management?
+factual_forks:
+  - Assignment does not transfer primary responsibility for progress from the parties to the court.
+  - Local practices and judicial resources may affect the nature and extent of management.
+edges:
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.civil-case-management-application-and-exclusions
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-77.01
+completeness_items:
+  - Need-based and proportionate intervention under subrule 77.01 (1).
+  - Party responsibility and local considerations under subrule 77.01 (2).
+limits:
+  - >-
+    This room does not decide whether a proceeding should be assigned or what
+    intervention is appropriate on particular facts.
+  - >-
+    It does not manage a proceeding, set a timetable, or apply local practices.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK749

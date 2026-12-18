@@ -1,0 +1,68 @@
+issue_id: issue.examination-in-aid-debtor-scope-and-frequency
+name: Examination in aid debtor scope and frequency
+scope: >-
+  Eligible enforcement creditors and debtors, examination topics,
+  representatives, frequency, and service under subrules 60.18 (1) to (4) and
+  (7).
+aliases:
+  - Rule 60.18 examination in aid
+  - debtor income and property examination
+  - enforcement examination twelve months
+stages:
+  - after nonpayment or nonperformance of an order
+  - preparing an examination in aid of execution
+  - serving a party to be examined
+postures:
+  - a creditor examines an individual debtor
+  - an officer, director, partner, or sole proprietor is examined for a business debtor
+  - another examination is proposed within twelve months in the same proceeding
+entry_cues:
+  - reasons for nonpayment or nonperformance
+  - income, property, debts, dispositions, means, and intention to obey
+  - corporate, partnership, or sole-proprietor representative
+  - one examination per twelve months unless the court orders otherwise
+  - personal or alternative-to-personal service
+governing_tests:
+  - Does the expanded creditor and debtor definition apply to a possession, delivery, or sequestration writ?
+  - Which listed enforcement topic is pertinent to the proposed debtor examination?
+  - Who may be examined for a corporation, partnership, or sole proprietorship?
+  - Was another examination of this debtor held in the same proceeding within twelve months?
+  - Was the party served personally or by an alternative to personal service?
+factual_forks:
+  - Creditor and debtor include persons connected to possession, delivery, and sequestration writs.
+  - An individual debtor and a qualifying business representative use the same listed subject-matter scope.
+  - A second examination within twelve months requires a court order.
+  - Service on a party bypasses service on the lawyer and uses personal or alternative service.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.enforcement
+  - relation: affects
+    target_kind: issue
+    target_id: issue.examination-in-aid-concealment-and-nondebtor-orders
+  - relation: affects
+    target_kind: issue
+    target_id: issue.service
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-60.18
+completeness_items:
+  - Expanded creditor and debtor definitions under subrule 60.18 (1).
+  - Seven debtor-examination subjects under subrule 60.18 (2).
+  - Business-debtor representatives under subrule 60.18 (3).
+  - Twelve-month frequency limit and court-order exception under subrule 60.18 (4).
+  - Party service under subrule 60.18 (7).
+limits:
+  - >-
+    This room does not decide whether a person falls within an expanded
+    definition, whether a subject is pertinent, who may represent a debtor,
+    whether the court should permit another examination, or whether service is
+    valid.
+  - >-
+    It does not schedule or conduct an examination, answer questions, seek a
+    court order, calculate the twelve-month period, or serve notice.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK601

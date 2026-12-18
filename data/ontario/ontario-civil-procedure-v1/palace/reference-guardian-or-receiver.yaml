@@ -1,0 +1,51 @@
+issue_id: issue.reference-guardian-or-receiver
+name: Guardian or receiver appointed on a reference
+scope: >-
+  Security before a referee reports on a guardian or receiver appointment and
+  the consequences of failing to pass accounts or pay money under Rule 55.07.
+aliases:
+  - Rule 55.07 guardian or receiver reference
+  - security for guardian or receiver appointment
+  - appointee failure to account or pay
+stages:
+  - appointment on a reference
+  - security approval
+  - passing accounts
+postures:
+  - the directing order requires the referee to appoint a guardian or receiver
+  - the required security has not been settled, approved, or filed
+  - an appointee has not passed accounts or paid money into court as required
+entry_cues:
+  - subrule 55.07 (1) security before appointment report
+  - subrule 55.07 (2) compensation and interest consequences
+governing_tests:
+  - Does the directing order require security for the appointment?
+  - Has required security been settled, approved, and filed with the Accountant?
+  - Was the appointee required to pass accounts or pay money into court?
+  - Has the appointee complied before the passing of accounts?
+factual_forks:
+  - The pre-report security requirement applies only to security required by the directing order.
+  - Non-compliance with an accounting or payment requirement permits, but does not compel, compensation disallowance or an interest charge.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.judgment-orders-and-costs
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-55.07
+completeness_items:
+  - Settlement, approval, and filing of required security before the appointment report under subrule 55.07 (1).
+  - Available compensation and interest consequences on passing accounts under subrule 55.07 (2).
+limits:
+  - >-
+    This room does not select or appoint a guardian or receiver, determine the
+    nature or sufficiency of security, or file security with the Accountant.
+  - >-
+    It does not pass accounts, determine non-compliance, disallow compensation,
+    calculate interest, or decide whether either discretionary consequence is
+    appropriate.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK538

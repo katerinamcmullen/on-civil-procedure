@@ -1,0 +1,50 @@
+issue_id: issue.written-settlement-offer-costs-discretion
+name: Written settlement-offer costs discretion
+scope: >-
+  Rule 49.13's residual power to consider a written settlement offer, its date,
+  and its terms when exercising costs discretion despite three other Rule 49 rules.
+aliases:
+  - Rule 49.13 court costs discretion written offer
+  - consider settlement offer date and terms
+  - written offer without Rule 49.10 costs entitlement
+  - despite Rules 49.03 49.10 and 49.11
+stages:
+  - exercising costs discretion
+postures:
+  - a written offer exists but prescribed costs consequences may not apply
+  - the court is determining costs
+entry_cues:
+  - any written offer to settle
+  - date offer was made
+  - offer terms
+  - residual discretion despite timing comparison or multiple-defendant rules
+governing_tests:
+  - Was the offer to settle made in writing?
+  - When was it made and what were its terms?
+  - How should those features be considered in the court's costs discretion?
+factual_forks:
+  - The power concerns consideration in discretion, not automatic costs entitlement.
+  - Timing, judgment comparison, or multiple-defendant rules do not remove the power.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.settlement-and-offers
+  - relation: affects
+    target_kind: issue
+    target_id: issue.costs-discretion-and-factors
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-49.13
+completeness_items:
+  - Written-offer requirement, date, terms, costs discretion, and all three overrides.
+limits:
+  - >-
+    This room does not determine writing, date, terms, weight, relevance, costs
+    amount, entitlement, scale, or how discretion should be exercised.
+  - >-
+    It does not make or evaluate an offer, submit costs materials, or award costs.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK472

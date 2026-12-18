@@ -1,0 +1,274 @@
+rule_group_id: rule-group.rules-3
+authority_id: authority.rules-of-civil-procedure
+number: '3'
+title: TIME
+order: 5
+status: in_force
+official_locator: https://www.ontario.ca/laws/regulation/900194#BK28
+provisions:
+- number: '3.01'
+  title: Computation
+  order: 25
+  status: in_force
+  text: |-
+    3.01 (1) In the computation of time under these rules or an order, except where a contrary intention appears,
+    (a) where there is a reference to a number of days between two events, they shall be counted by excluding the day on which the first event happens and including the day on which the second event happens, even if they are described as clear days or the words “at least” are used;
+    (b) where a period of seven days or less is prescribed, holidays shall not be counted;
+    (c) where the time for doing an act expires on a holiday, the act may be done on the next day that is not a holiday; and
+    (d) service of a document, other than an originating process, made after 4 p.m. or at any time on a holiday shall be deemed to have been made on the next day that is not a holiday. R.R.O. 1990, Reg. 194, r. 3.01 (1); O. Reg. 394/09, s. 3; O. Reg. 438/08, s. 4.
+    (2) Where a time of day is mentioned in these rules or in any document in a proceeding, the time referred to shall be taken as the time observed locally. R.R.O. 1990, Reg. 194, r. 3.01 (2).
+  text_sha256: 938f26f233d78063ade912226ed6a547cb9291c8e946783d187f216304cb53c1
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK29
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 3.01 (1)
+    text: 3.01 (1) In the computation of time under these rules or an order, except where a contrary intention
+      appears,
+    text_sha256: c93c40b9373e834a8feb4bdaf8218ae8bbea12e35efb3916fe89d74b54439b04
+    source_lines:
+    - 1
+  - key: subrule-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1
+    pinpoint: rule 3.01 (1) (a)
+    text: (a) where there is a reference to a number of days between two events, they shall be counted
+      by excluding the day on which the first event happens and including the day on which the second
+      event happens, even if they are described as clear days or the words “at least” are used;
+    text_sha256: 39941789c55d161fb8f1c07ef171621979a720a4a9e54c2f3128f2551672444c
+    source_lines:
+    - 2
+  - key: subrule-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1
+    pinpoint: rule 3.01 (1) (b)
+    text: (b) where a period of seven days or less is prescribed, holidays shall not be counted;
+    text_sha256: 2a61f3d41761cb5d5cd0800f73bdebb7f61e8ac5bffa5e6f601b7663d772abd2
+    source_lines:
+    - 3
+  - key: subrule-1.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-1
+    pinpoint: rule 3.01 (1) (c)
+    text: (c) where the time for doing an act expires on a holiday, the act may be done on the next day
+      that is not a holiday; and
+    text_sha256: 4dbb6cf35a44bf043b757fa43ad55c7b96c651b0d8cab1baae4f8800cfe811fd
+    source_lines:
+    - 4
+  - key: subrule-1.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-1
+    pinpoint: rule 3.01 (1) (d)
+    text: (d) service of a document, other than an originating process, made after 4 p.m. or at any time
+      on a holiday shall be deemed to have been made on the next day that is not a holiday. R.R.O. 1990,
+      Reg. 194, r. 3.01 (1); O. Reg. 394/09, s. 3; O. Reg. 438/08, s. 4.
+    text_sha256: c24d89612e161117d85dcd0fcbd1157e1b32e2e1597a83c63c80e9c377263899
+    source_lines:
+    - 5
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 3.01 (2)
+    text: (2) Where a time of day is mentioned in these rules or in any document in a proceeding, the
+      time referred to shall be taken as the time observed locally. R.R.O. 1990, Reg. 194, r. 3.01 (2).
+    text_sha256: 5b2e3e432f2153c8d296179b1dfaf7e4fad6c3834747d28a083e67a3dfd6c738
+    source_lines:
+    - 6
+- number: '3.02'
+  title: Extension or Abridgment
+  order: 26
+  status: in_force
+  text: |-
+    General Powers of Court
+    3.02 (1) Subject to subrule (3), the court may by order extend or abridge any time prescribed by these rules or an order, on such terms as are just. R.R.O. 1990, Reg. 194, r. 3.02 (1).
+    (2) A motion for an order extending time may be made before or after the expiration of the time prescribed. R.R.O. 1990, Reg. 194, r. 3.02 (2).
+    Times in Appeals
+    (3) An order under subrule (1) extending or abridging a time prescribed by these rules and relating to an appeal to an appellate court may be made only by a judge of the appellate court. R.R.O. 1990, Reg. 194, r. 3.02 (3).
+    Consent in Writing
+    (4) A time prescribed by these rules for serving, filing or delivering a document may be extended or abridged by filing a consent. O. Reg. 555/96, s. 1; O. Reg. 427/01, s. 2; O. Reg. 438/08, s. 5.
+  text_sha256: b98a7b0b3a6c272e4848cde2df1673c7a171a39206a99c4c3d92c607bda33df0
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK30
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 3.02 (1)
+    heading: General Powers of Court
+    heading_source_line: 1
+    text: 3.02 (1) Subject to subrule (3), the court may by order extend or abridge any time prescribed
+      by these rules or an order, on such terms as are just. R.R.O. 1990, Reg. 194, r. 3.02 (1).
+    text_sha256: 1cc1d5569c2acfe230052d27b2b3eda1e8788ffa32a1e02e70a81a36688fa2a0
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 3.02 (2)
+    text: (2) A motion for an order extending time may be made before or after the expiration of the time
+      prescribed. R.R.O. 1990, Reg. 194, r. 3.02 (2).
+    text_sha256: e06d6760678f804d96a282e70d9d3f11414bb4c203ea39152473ee7c483a15a3
+    source_lines:
+    - 3
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 3.02 (3)
+    heading: Times in Appeals
+    heading_source_line: 4
+    text: (3) An order under subrule (1) extending or abridging a time prescribed by these rules and relating
+      to an appeal to an appellate court may be made only by a judge of the appellate court. R.R.O. 1990,
+      Reg. 194, r. 3.02 (3).
+    text_sha256: 9c5c91f5c10d8221f330bb7cc723d669661b50243e97ca4f8d1ae64ece1725f8
+    source_lines:
+    - 5
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 3.02 (4)
+    heading: Consent in Writing
+    heading_source_line: 6
+    text: (4) A time prescribed by these rules for serving, filing or delivering a document may be extended
+      or abridged by filing a consent. O. Reg. 555/96, s. 1; O. Reg. 427/01, s. 2; O. Reg. 438/08, s.
+      5.
+    text_sha256: e20b4bd50cb880cae5a23926b9ca02bc73e58762ce76f9c75d27c469039d4b0a
+    source_lines:
+    - 7
+- number: '3.03'
+  title: When Proceedings May Be Heard
+  order: 27
+  status: in_force
+  text: |-
+    Hearings Throughout the Year
+    3.03 (1) Proceedings may be heard throughout the year, except that from December 24th to the following January 6th no trial of an action shall be held unless the consent of all parties is filed or the court orders otherwise. O. Reg. 770/92, s. 3; O. Reg. 427/01, s. 3.
+    In Absence of Opposite Party
+    (2) No motion, reference, examination, assessment of costs or other matter, except a motion made without notice, shall proceed before a judge, associate judge or other officer in the absence of the opposite party until fifteen minutes after the time fixed for it. R.R.O. 1990, Reg. 194, r. 3.03 (2); O. Reg. 711/20, s. 7; O. Reg. 383/21, s. 15.
+  text_sha256: 50320b8ef4900e51c4e08dfe399b1e8b2fc315a295fd6eddd93daae3545e5bbb
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK31
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 3.03 (1)
+    heading: Hearings Throughout the Year
+    heading_source_line: 1
+    text: 3.03 (1) Proceedings may be heard throughout the year, except that from December 24th to the
+      following January 6th no trial of an action shall be held unless the consent of all parties is filed
+      or the court orders otherwise. O. Reg. 770/92, s. 3; O. Reg. 427/01, s. 3.
+    text_sha256: 382de36f8fc34a6e4fc7fb7867ffb57cb5717915408114560c747968e532be38
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 3.03 (2)
+    heading: In Absence of Opposite Party
+    heading_source_line: 3
+    text: (2) No motion, reference, examination, assessment of costs or other matter, except a motion
+      made without notice, shall proceed before a judge, associate judge or other officer in the absence
+      of the opposite party until fifteen minutes after the time fixed for it. R.R.O. 1990, Reg. 194,
+      r. 3.03 (2); O. Reg. 711/20, s. 7; O. Reg. 383/21, s. 15.
+    text_sha256: 4dfb8b0a29de27985ccf91bf7753d9737ffebd80458dee3334d4380fbb789d04
+    source_lines:
+    - 4
+- number: '3.04'
+  title: Timetables
+  order: 28
+  status: in_force
+  text: |-
+    Amendment
+    3.04 (1) Parties may, by written agreement, amend a timetable established by order of a judge or associate judge, unless the order expressly prohibits amendment by the parties. O. Reg. 438/08, s. 6; O. Reg. 383/21, s. 15.
+    Same
+    (2) Parties may, by written agreement, amend a timetable established by written agreement of the parties and amended by the order of a judge or associate judge, unless the order expressly prohibits amendment by the parties. O. Reg. 438/08, s. 6; O. Reg. 383/21, s. 15.
+    Limitation
+    (3) Despite subrules (1) and (2), in the case of an action, an agreement to amend a timetable shall not amend the date before which the action shall be set down for trial or restored to a trial list, as the case may be. O. Reg. 438/08, s. 6.
+    Non-Compliance
+    (4) If a party fails to comply with a timetable, a judge or associate judge may, on any other party’s motion,
+    (a) stay the party’s proceeding;
+    (b) dismiss the party’s proceeding or strike out the party’s defence; or
+    (c) make such other order as is just. O. Reg. 438/08, s. 6; O. Reg. 383/21, s. 15.
+  text_sha256: aea53fa85bbf230dfba97cf1a467e91447b29b8f16a1f22333f2e1d45aaef071
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK32
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 3.04 (1)
+    heading: Amendment
+    heading_source_line: 1
+    text: 3.04 (1) Parties may, by written agreement, amend a timetable established by order of a judge
+      or associate judge, unless the order expressly prohibits amendment by the parties. O. Reg. 438/08,
+      s. 6; O. Reg. 383/21, s. 15.
+    text_sha256: 9a6e60bf14156d05695eebadcb189b39223cc31213ead54fd3f873105deef21b
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 3.04 (2)
+    heading: Same
+    heading_source_line: 3
+    text: (2) Parties may, by written agreement, amend a timetable established by written agreement of
+      the parties and amended by the order of a judge or associate judge, unless the order expressly prohibits
+      amendment by the parties. O. Reg. 438/08, s. 6; O. Reg. 383/21, s. 15.
+    text_sha256: 7be7d3cdc036b18196a7ef5ba9922f19d33851b54ee9ae7058470c46e85d059a
+    source_lines:
+    - 4
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 3.04 (3)
+    heading: Limitation
+    heading_source_line: 5
+    text: (3) Despite subrules (1) and (2), in the case of an action, an agreement to amend a timetable
+      shall not amend the date before which the action shall be set down for trial or restored to a trial
+      list, as the case may be. O. Reg. 438/08, s. 6.
+    text_sha256: 64237c6f1d06863869e345965f772f7f2bd1a729f0d4ff387df2e58d28182588
+    source_lines:
+    - 6
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 3.04 (4)
+    heading: Non-Compliance
+    heading_source_line: 7
+    text: (4) If a party fails to comply with a timetable, a judge or associate judge may, on any other
+      party’s motion,
+    text_sha256: 44cae4c4f7ac36f435df031f7ecacd8abbef22290c84077bab5252f6159c3678
+    source_lines:
+    - 8
+  - key: subrule-4.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-4
+    pinpoint: rule 3.04 (4) (a)
+    text: (a) stay the party’s proceeding;
+    text_sha256: 5553d7c1fc97d7cc235a64f8fab6335303885493b39ccc414ce25e39fe5bc73f
+    source_lines:
+    - 9
+  - key: subrule-4.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-4
+    pinpoint: rule 3.04 (4) (b)
+    text: (b) dismiss the party’s proceeding or strike out the party’s defence; or
+    text_sha256: 3130d77ba12be9616d0ed06a90e1fea1802ace3ef6714f4eb2e526388c897383
+    source_lines:
+    - 10
+  - key: subrule-4.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-4
+    pinpoint: rule 3.04 (4) (c)
+    text: (c) make such other order as is just. O. Reg. 438/08, s. 6; O. Reg. 383/21, s. 15.
+    text_sha256: 71a34964f3d4fd34afaea5ef365233caa23f60db536dc62942899b60884ac1a3
+    source_lines:
+    - 11
+as_of_date: 2026-09-01
+verified_on: 2026-09-03
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK28

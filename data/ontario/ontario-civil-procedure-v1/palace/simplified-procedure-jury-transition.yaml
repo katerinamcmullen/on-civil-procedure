@@ -1,0 +1,42 @@
+issue_id: issue.simplified-procedure-jury-transition
+name: Simplified procedure jury transition
+scope: >-
+  Pre-January 1, 2020 jury notices excluded from the later Rule 76 jury regime
+  under Rule 76.14.
+aliases:
+  - simplified action jury notice before January 1 2020
+  - Rule 76 jury transition
+  - older jury notice exception
+stages:
+  - determining whether current jury-related Rule 76 provisions apply
+postures:
+  - a jury notice was delivered before January 1, 2020
+entry_cues:
+  - clauses 76.01 (1) (d) and 76.02 (5) (e)
+  - subrule 76.02 (7) (c)
+  - Rule 76.02.1 does not apply
+governing_tests:
+  - Was the jury notice delivered before January 1, 2020?
+  - Which later jury-related scope, continuation, re-entry, and prohibition provisions are therefore displaced?
+factual_forks:
+  - The transition turns entirely on pre-January 1, 2020 delivery of the jury notice.
+edges:
+  - relation: exception_to
+    target_kind: issue
+    target_id: issue.simplified-procedure-jury-restriction-and-exception
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-76.14
+completeness_items:
+  - Trigger date and displaced provisions under Rule 76.14.
+limits:
+  - >-
+    This room does not determine when a notice was delivered, validate the
+    notice, reconstruct prior law, or decide trial mode.
+  - >-
+    It does not deliver, preserve, strike, or act on a jury notice.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK747

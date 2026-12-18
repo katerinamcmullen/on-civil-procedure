@@ -1,0 +1,83 @@
+issue_id: issue.document-production-and-court-control
+name: Party document production and court controls
+scope: >-
+  Production and copying after disclosure under subrules 30.04 (4) to (8),
+  including production at examination and trial and the court's production,
+  privilege-inspection, and divided-disclosure powers, together with safe
+  keeping under Rule 30.11 and production after an admission under subrule
+  34.10 (4).
+aliases:
+  - Rule 30.04 documents at examination and trial
+  - court ordered document production and privilege inspection
+  - copying inspected documents
+  - divided disclosure or production
+  - Rule 30.11 safe keeping of documents
+  - Rule 34.10 admitted document production
+stages:
+  - documentary discovery
+  - oral examination
+  - trial
+postures:
+  - disclosed documents must be brought to an examination or trial
+  - court-ordered production or inspection of a privilege claim is considered
+  - a party wants to copy a document produced for inspection
+  - delayed disclosure or production is sought to avoid serious prejudice
+  - safe keeping of a relevant document is considered
+  - a person admits control of another document during an examination
+entry_cues:
+  - automatic production at examination for discovery or trial
+  - production ordered by the court
+  - inspection by the court to determine a privilege claim
+  - copying a reproducible inspected document
+  - divided disclosure or production
+  - deposit with the registrar and later inspection
+  - production after admitting another document on examination
+governing_tests:
+  - Must the listed or previously inspected documents be produced at examination or trial?
+  - Is a court order for party production or inspection of a privilege claim considered?
+  - Can the inspected document be reproduced and who bears copying cost?
+  - Could earlier disclosure or production cause serious prejudice?
+  - Is safe keeping with the registrar considered?
+  - Was another relevant, non-privileged document admitted during an examination?
+factual_forks:
+  - >-
+    The parties may agree that automatic production at examination or trial
+    will operate differently.
+  - Copying is available only if the inspected document can be reproduced.
+  - >-
+    Divided disclosure requires both later possible relevance and serious
+    prejudice from earlier disclosure.
+  - A document deposited for safe keeping may later be inspected only with leave.
+  - Rule 34.10 distinguishes a document present at the examination from one not present.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.discovery-and-documentary-production
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-30.04
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-30.11
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-34.10-4
+completeness_items:
+  - Production at examination and trial under subrule 30.04 (4).
+  - Court-ordered production and privilege inspection under subrules 30.04 (5) and (6).
+  - Copying and divided disclosure or production under subrules 30.04 (7) and (8).
+  - Deposit and later inspection under Rule 30.11.
+  - The two production branches for another admitted document under subrule 34.10 (4).
+limits:
+  - >-
+    This room does not decide privilege, relevance, admissibility, possession,
+    control, power, reproducibility, convenience, serious prejudice, or leave.
+  - >-
+    It does not predict whether the court will make an order, validate a
+    privilege claim, or permit delayed disclosure. It does not calculate the
+    Rule 34.10 period or cover other examination procedure or official forms.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK298

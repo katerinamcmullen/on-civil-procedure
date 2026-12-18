@@ -1,0 +1,54 @@
+issue_id: issue.partition-proceeding-availability-and-minor-notice
+name: Partition proceeding availability and minor notice
+scope: >-
+  Commencement of a partition proceeding by a person entitled to compel
+  partition and required notice when a minor is involved under Rule 66.01.
+aliases:
+  - Rule 66.01 partition proceeding
+  - partition action or application
+  - minor partition sale notice Children’s Lawyer
+stages:
+  - commencing partition or sale proceedings
+  - giving notice for a minor
+postures:
+  - a person claims entitlement to compel partition of land
+  - the proceeding may be brought as an action or application
+  - partition or sale is sought by or for a minor
+entry_cues:
+  - entitled to compel partition
+  - action or application under the Partition Act
+  - notice to the Children’s Lawyer
+governing_tests:
+  - Is the claimant entitled to compel partition of the land under the referenced statute?
+  - Is an action or application the selected procedural vehicle?
+  - Is partition or sale sought by or on behalf of a minor?
+  - Has the required notice to the Children’s Lawyer been addressed?
+factual_forks:
+  - Rule 66.01 permits either an action or an application for a person with the underlying entitlement.
+  - A minor's involvement activates a specific notice requirement.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.remedies-and-discretionary-relief
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.partition-judgment-and-sale-proceeds
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-66.01
+completeness_items:
+  - Availability of an action or application for a person entitled to compel partition under subrule 66.01 (1).
+  - Notice to the Children’s Lawyer for partition or sale by or for a minor under subrule 66.01 (2).
+limits:
+  - >-
+    This room does not determine entitlement under the Partition Act, title,
+    ownership shares, whether partition or sale should occur, or which
+    originating process is preferable.
+  - >-
+    It does not commence a proceeding, serve notice, represent a minor, or
+    model the Partition Act as a separate authority.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK644

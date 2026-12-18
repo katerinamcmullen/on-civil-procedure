@@ -1,0 +1,44 @@
+issue_id: issue.mandatory-action-mediation-exemption-order
+name: Mandatory action-mediation exemption order
+scope: >-
+  The court's power, on a party's motion, to exempt an action from Rule 24.1
+  under Rule 24.1.05.
+aliases:
+  - exempt action from Rule 24.1 mediation
+  - party motion mandatory mediation exemption order
+stages:
+  - seeking exemption from mandatory action mediation
+postures:
+  - a party moves to exempt the action from Rule 24.1
+entry_cues:
+  - party exemption motion
+  - court exemption order
+governing_tests:
+  - Has a party moved to exempt the action from Rule 24.1?
+  - Has the court made the exemption order?
+factual_forks:
+  - The Rule states the motion route and court power without a separate test.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.mandatory-action-mediation-geographic-and-transfer-scope
+  - relation: exception_to
+    target_kind: issue
+    target_id: issue.mandatory-action-mediation-geographic-and-transfer-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-24.1.05
+completeness_items:
+  - Party motion, court power, exemption order, action, and Rule 24.1.
+limits:
+  - >-
+    This room does not supply an exemption test, determine motion procedure,
+    predict discretion, or decide whether mediation should occur.
+  - >-
+    It does not bring a motion, exempt an action, schedule or cancel mediation,
+    or make an order.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK213

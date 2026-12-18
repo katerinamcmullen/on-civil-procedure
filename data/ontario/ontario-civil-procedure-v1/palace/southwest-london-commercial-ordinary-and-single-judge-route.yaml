@@ -1,0 +1,54 @@
+issue_id: issue.southwest-london-commercial-ordinary-and-single-judge-route
+name: Southwest London ordinary and single-judge commercial route
+scope: >-
+  Regular-list and over-60-minute special-appointment branches for
+  non-time-sensitive London commercial motions and applications, plus possible
+  single-judge management under Rule 37.15.
+stages:
+  - scheduling a non-time-sensitive London commercial matter
+postures:
+  - a non-time-sensitive matter is at or below 60 minutes
+  - a non-time-sensitive matter exceeds 60 minutes including costs
+  - one judge is sought for all motions in the proceeding
+factual_forks:
+  - A non-time-sensitive matter starts on a regular motions date.
+  - An over-60-minute non-time-sensitive matter uses special-appointment readiness.
+  - Rule 37.15 permits consideration of one judge for all motions in the proceeding.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: alternative_to
+    target_kind: issue
+    target_id: issue.southwest-london-commercial-time-sensitive-routing
+  - relation: affects
+    target_kind: issue
+    target_id: issue.southwest-short-motion-adjournment-and-confirmation
+  - relation: affects
+    target_kind: issue
+    target_id: issue.southwest-special-appointment-readiness
+  - relation: affects
+    target_kind: issue
+    target_id: issue.complicated-proceeding-motion-assignment
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-southwest-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-southwest-pd-27-to-29-civil-part-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-southwest-pd-48-to-50-commercial-procedure
+completeness_items:
+  - Regular-date branch for non-time-sensitive matters.
+  - Over-60-minute special-appointment branch.
+  - Rule 37.15 single-judge option.
+limits:
+  - This room does not determine non-time-sensitivity, hearing duration, scheduling entitlement, or single-judge assignment.
+  - It does not prepare submissions, schedule, assign a judge, or hear a matter.
+coverage: reviewed
+as_of_date: 2026-05-01
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-for-the-southwest-region-2/#B_Procedure

@@ -1,0 +1,41 @@
+issue_id: issue.northeast-mortgage-commencement
+name: Northeast mortgage commencement
+scope: >-
+  The seven Northeast court locations designated under Rule 13.1.01(3) for
+  commencement of a mortgage proceeding concerning regional property.
+stages:
+  - selecting a Northeast mortgage-proceeding commencement location
+postures:
+  - the mortgaged property is located anywhere in the Northeast Region
+factual_forks:
+  - North Bay, Parry Sound, Sudbury, and Haileybury are designated.
+  - Sault Ste. Marie, Cochrane, and Gore Bay are designated.
+  - The designation applies to property anywhere in the region.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: affects
+    target_kind: issue
+    target_id: issue.place-of-commencement-and-mortgage-county
+  - relation: affects
+    target_kind: issue
+    target_id: issue.mortgage-action-scope-and-default-reference
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-northeast-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-northeast-pd-15-mortgage-commencement
+completeness_items:
+  - Rule 13.1.01(3) source and region-wide property scope.
+  - All seven designated court locations.
+limits:
+  - This room does not determine property location, mortgage scope, or proper commencement.
+  - It does not select a location, issue, file, commence, transfer, or hear a proceeding.
+coverage: reviewed
+as_of_date: 2026-05-01
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-for-the-northeast-region/#D_Mortgage_Proceedings

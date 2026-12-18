@@ -1,0 +1,60 @@
+issue_id: issue.simplified-procedure-route-change-and-valuation-costs
+name: Simplified procedure route-change and valuation costs
+scope: >-
+  Amendment and unsuccessful property-value objection costs, valuation burden,
+  related claims, and historical thresholds under Rule 76.13 (1) and (7) to
+  (11).
+aliases:
+  - substantial indemnity costs changing into simplified procedure
+  - defendant wrong property value objection Rule 76 costs
+  - fifty thousand hundred thousand historical simplified thresholds
+stages:
+  - after a pleading amendment changes the procedural route
+  - after a failed property-value objection
+postures:
+  - amended pleadings cause Rule 76 to apply
+  - a defendant objected that property exceeded $200,000 but the court found otherwise
+  - an older action uses a historical threshold
+entry_cues:
+  - avoidable opposing costs before amendment
+  - plaintiff burden to prove commencement-date property value
+  - counterclaim crossclaim third party claim modifications
+  - 2002 to 2010 or 2010 to 2020 transition
+governing_tests:
+  - Did a Rule 76.02 (7) pleading amendment cause simplified procedure to apply?
+  - What opposing costs before amendment would have been avoided by original compliance?
+  - Did a defendant’s over-$200,000 property objection fail on the commencement-date value?
+  - Has the plaintiff proved that value was at or below the applicable threshold?
+  - Is the relevant claim a counterclaim, crossclaim, or third party claim requiring modifications?
+  - Does the commencement date substitute the historical $50,000 or $100,000 threshold?
+factual_forks:
+  - Route-changing amendment ordinarily shifts avoidable prior costs on substantial indemnity to the amending party.
+  - An unsuccessful defendant property-value objection ordinarily shifts avoidable extra costs on the same basis.
+  - Related claims use the provisions with modifications, and older actions substitute lower thresholds.
+edges:
+  - relation: affects
+    target_kind: issue
+    target_id: issue.simplified-procedure-entry-reentry-and-abandonment
+  - relation: affects
+    target_kind: issue
+    target_id: issue.simplified-procedure-exit-to-ordinary-procedure
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-76.13
+completeness_items:
+  - Amendment-triggered costs under subrule 76.13 (1).
+  - Failed property-value objection and burden under subrules 76.13 (7) and (8).
+  - Related-claim modifications under subrule 76.13 (9).
+  - $50,000 and $100,000 historical thresholds under subrules 76.13 (10) and (11).
+limits:
+  - >-
+    This room does not calculate avoidable or substantial-indemnity costs,
+    value property, allocate the burden on evidence, or decide whether the
+    court should order otherwise.
+  - >-
+    It does not amend a pleading, object, prove value, or award costs.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK746

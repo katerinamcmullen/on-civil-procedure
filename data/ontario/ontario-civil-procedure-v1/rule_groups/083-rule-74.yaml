@@ -1,0 +1,3646 @@
+rule_group_id: rule-group.rules-74
+authority_id: authority.rules-of-civil-procedure
+number: '74'
+title: ESTATES — NON-CONTENTIOUS PROCEEDINGS
+order: 83
+status: in_force
+official_locator: https://www.ontario.ca/laws/regulation/900194#BK669
+provisions:
+- number: '74.01'
+  title: Definitions
+  order: 591
+  status: in_force
+  text: |-
+    74.01 In this Rule and in Rules 74.1 and 75,
+    “estate trustee” means an executor, administrator or administrator with the will annexed; (“fiduciaire de la succession”)
+    “estate trustee during litigation” means an administrator appointed pending an action; (“fiduciaire de la succession pour la durée du litige”)
+    “estate trustee with a will” means an executor or an administrator with the will annexed; (“fiduciaire de la succession testamentaire”)
+    “estate trustee without a will” means an administrator; (“fiduciaire de la succession non testamentaire”)
+    “objection to issuing of certificate of appointment” means a caveat; (“opposition à la délivrance d’un certificat de nomination”)
+    “proof of death” means documentary evidence of a person’s death, including a death certificate issued by the Registrar General, a certificate in respect of the death issued by a funeral director, or an order made under the Declarations of Death Act, 2002 declaring that the person has died. (“preuve de décès”) O. Reg. 484/94, s. 12; O. Reg. 193/15, s. 7; O. Reg. 111/21, s. 7; O. Reg. 383/21, s. 6.
+  text_sha256: 8367756801e81857d8947073e3a2fbc6a333aad0233a4e3a1d304dbdb4f1c170
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK670
+  root_source_lines:
+  - 1
+  passages:
+  - key: definition-estate-trustee
+    kind: definition
+    label: estate trustee
+    pinpoint: rule 74.01, definition “estate trustee”
+    text: “estate trustee” means an executor, administrator or administrator with the will annexed; (“fiduciaire
+      de la succession”)
+    text_sha256: 3611f1b0a5b478480fba0a3dddaccdf3f92069d3df9cd673e7ee461775a9580a
+    source_lines:
+    - 2
+  - key: definition-estate-trustee-during-litigation
+    kind: definition
+    label: estate trustee during litigation
+    pinpoint: rule 74.01, definition “estate trustee during litigation”
+    text: “estate trustee during litigation” means an administrator appointed pending an action; (“fiduciaire
+      de la succession pour la durée du litige”)
+    text_sha256: 951109b5a22fef62036ded9571cfa0e58d731315869568522f64ac19458af67b
+    source_lines:
+    - 3
+  - key: definition-estate-trustee-with-a-will
+    kind: definition
+    label: estate trustee with a will
+    pinpoint: rule 74.01, definition “estate trustee with a will”
+    text: “estate trustee with a will” means an executor or an administrator with the will annexed; (“fiduciaire
+      de la succession testamentaire”)
+    text_sha256: be60fa0be4414120f03510295eae41deccface45763c2fc49aea588cc8ff8c53
+    source_lines:
+    - 4
+  - key: definition-estate-trustee-without-a-will
+    kind: definition
+    label: estate trustee without a will
+    pinpoint: rule 74.01, definition “estate trustee without a will”
+    text: “estate trustee without a will” means an administrator; (“fiduciaire de la succession non testamentaire”)
+    text_sha256: 18a470c52ae9118f1e5a898d78a0a1a7ff38ad66d82e97bfca2c576e98e7fab3
+    source_lines:
+    - 5
+  - key: definition-objection-to-issuing-of-certificate-o-727aa4f22f
+    kind: definition
+    label: objection to issuing of certificate of appointment
+    pinpoint: rule 74.01, definition “objection to issuing of certificate of appointment”
+    text: “objection to issuing of certificate of appointment” means a caveat; (“opposition à la délivrance
+      d’un certificat de nomination”)
+    text_sha256: b8de8681c57cfb8dd67ec5946430d61dddaafcf71e9b5aeb99785faaff0b699a
+    source_lines:
+    - 6
+  - key: definition-proof-of-death
+    kind: definition
+    label: proof of death
+    pinpoint: rule 74.01, definition “proof of death”
+    text: “proof of death” means documentary evidence of a person’s death, including a death certificate
+      issued by the Registrar General, a certificate in respect of the death issued by a funeral director,
+      or an order made under the Declarations of Death Act, 2002 declaring that the person has died. (“preuve
+      de décès”) O. Reg. 484/94, s. 12; O. Reg. 193/15, s. 7; O. Reg. 111/21, s. 7; O. Reg. 383/21, s.
+      6.
+    text_sha256: 812a591c084f4ac6a27c5c70eb09b82dd6c9b76ade6b1ab170eae364a283f11f
+    source_lines:
+    - 7
+- number: '74.02'
+  title: Deposit of Wills and Codicils for Safekeeping
+  order: 592
+  status: in_force
+  text: |-
+    74.02 (1) A registrar shall not receive and keep a will or codicil under section 2 of the Estates Act unless the deposit is made by,
+    (a) the testator;
+    (b) a person authorized by the testator in writing;
+    (c) a lawyer who held the will or codicil at the time of retirement from practice;
+    (d) the estate trustee of a lawyer who held the will or codicil at the time of the lawyer’s death;
+    (e) the representative of a trust corporation that held the will or codicil when it ceased to do business in Ontario; or
+    (f) a person authorized by the court to deposit the will or codicil. O. Reg. 484/94, s. 12; O. Reg. 575/07, s. 31.
+    (2) An affidavit of execution of the will or codicil (Form 74D) may be deposited at the same time as the will or codicil. O. Reg. 484/94, s. 12; O. Reg. 709/21, s. 3.
+    (3) The registrar shall cause every will or codicil that is deposited for safekeeping to be enclosed in an envelope that is securely sealed in the presence of the depositor, and shall cause to be endorsed on the envelope the date of the deposit, the name and address of the depositor and of the testator and estate trustee or trustees named in the will, the date of birth of the testator and the date of the will or codicil. O. Reg. 484/94, s. 12.
+    (4) Revoked: O. Reg. 690/20, s. 1 (1).
+    Access to Deposited Will or Codicil
+    (5) No person, except the testator in person or a guardian of the testator’s property, or except by order of the court, shall remove, copy or inspect a will or codicil on deposit during the testator’s lifetime. O. Reg. 484/94, s. 12; O. Reg. 69/95, s. 10.
+    (6) After the death of the testator, any person may copy or inspect a will or codicil of the testator on deposit, on filing a written request stating the testator’s date of birth and proof of death. O. Reg. 484/94, s. 12; O. Reg. 193/15, s. 8 (1).
+    Request for Delivery of Will or Codicil to Estate Trustee, Person Named by Court
+    (7) After the death of the testator, the registrar may, on the filing of the following documents, deliver the will or codicil of the testator that is on deposit to an estate trustee named in the will or to such other person as the court may direct:
+    1. A request for the delivery, stating the testator’s date of birth.
+    2. Proof of death.
+    3. If no order directing delivery of the will or codicil has been made, an authorization signed by every estate trustee named in the will specifying the estate trustee as the person to whom the will or codicil is to be delivered.
+    4. If an order directing delivery of the will or codicil has been made, a copy of the order. O. Reg. 203/17, s. 1.
+    Request for Delivery of Will or Codicil to Estate Trustee’s Lawyer
+    (7.1) After the death of the testator, the registrar may, on the filing of the following documents, deliver the will or codicil of the testator that is on deposit to the lawyer for an estate trustee named in the will:
+    1. A request for the delivery, stating the testator’s date of birth.
+    2. Proof of death.
+    3. Subject to subrule (7.2), an authorization, signed by every estate trustee named in the will, specifying the estate trustee’s lawyer as the person to whom the will or codicil is to be delivered. O. Reg. 203/17, s. 1.
+    Same
+    (7.2) The following documents may be filed instead of the authorization referred to in paragraph 3 of subrule (7.1):
+    1. An authorization signed by every estate trustee named in the will specifying the estate trustee as the person to whom the will or codicil is to be delivered.
+    2. An authorization signed by the estate trustee specifying his or her lawyer as the person to whom the will or codicil is to be delivered. O. Reg. 203/17, s. 1.
+    Authorization
+    (7.3) If an estate trustee is not available to provide his or her signature for the purposes of an authorization under subrule (7) or (7.1) or paragraph 1 of subrule (7.2), the requirement to provide an authorization signed by every estate trustee named in the will may be satisfied by filing an authorization signed by every available estate trustee, together with a written explanation satisfactory to the registrar as to the reason for each missing signature. O. Reg. 203/17, s. 1.
+    Proof of Identification
+    (7.4) The registrar may, before delivering a will or codicil to a person, require that the person provide such proof of identification as the registrar specifies. O. Reg. 203/17, s. 1.
+    Duties of Registrar on Delivery of Will or Codicil
+    (7.5) In delivering a will or codicil under subrule (7) or (7.1), the registrar shall retain,
+    (a) a copy of the will and any codicil, certified to be a true copy by the registrar;
+    (b) the receipt of the person to whom the will or codicil was delivered;
+    (c) a copy of any authorizations filed under the subrule; and
+    (d) a copy of any order directing the delivery of the will or codicil. O. Reg. 203/17, s. 1; O. Reg. 690/20, s. 1 (2).
+    Archivist of Ontario
+    (8) The registrar shall deposit with the Archivist of Ontario wills and codicils that have been held for safekeeping for 125 years or more. O. Reg. 484/94, s. 12.
+  text_sha256: 5aa91f2c2d5ffe17038b7409de6a199e8e8fc265c6c75f1af1100f9566ccc5ee
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK671
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 74.02 (1)
+    text: 74.02 (1) A registrar shall not receive and keep a will or codicil under section 2 of the Estates
+      Act unless the deposit is made by,
+    text_sha256: 72a4da60f3a1b73d73cdee10344a4a29af1591836be5bd623c4689db46c6fd3a
+    source_lines:
+    - 1
+  - key: subrule-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1
+    pinpoint: rule 74.02 (1) (a)
+    text: (a) the testator;
+    text_sha256: 6248c09291cd09515ca4036c8c120edf4bc3b6812b7c15c433475fc5f8475e03
+    source_lines:
+    - 2
+  - key: subrule-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1
+    pinpoint: rule 74.02 (1) (b)
+    text: (b) a person authorized by the testator in writing;
+    text_sha256: e3acf4d997afbe75e4efbb78bef5732c36cc732b44a92077844265c6d66c6977
+    source_lines:
+    - 3
+  - key: subrule-1.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-1
+    pinpoint: rule 74.02 (1) (c)
+    text: (c) a lawyer who held the will or codicil at the time of retirement from practice;
+    text_sha256: 06fc7fefb96b171b6d3befc0b2e7f45abe180a676d5665d6974cdfbde18c9346
+    source_lines:
+    - 4
+  - key: subrule-1.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-1
+    pinpoint: rule 74.02 (1) (d)
+    text: (d) the estate trustee of a lawyer who held the will or codicil at the time of the lawyer’s
+      death;
+    text_sha256: ace5ded5476444666435a7adf511afedc515c16599e184715b51aae642da1391
+    source_lines:
+    - 5
+  - key: subrule-1.clause-e
+    kind: clause
+    label: (e)
+    parent_key: subrule-1
+    pinpoint: rule 74.02 (1) (e)
+    text: (e) the representative of a trust corporation that held the will or codicil when it ceased to
+      do business in Ontario; or
+    text_sha256: 12aeebc36947084b05deffb14e59ed0fbaeb78606b08dddf8400d3ccf9f8ba09
+    source_lines:
+    - 6
+  - key: subrule-1.clause-f
+    kind: clause
+    label: (f)
+    parent_key: subrule-1
+    pinpoint: rule 74.02 (1) (f)
+    text: (f) a person authorized by the court to deposit the will or codicil. O. Reg. 484/94, s. 12;
+      O. Reg. 575/07, s. 31.
+    text_sha256: 6642fbe9b38f3b637025b1927ab26a683cb498c08ed937c637baa942171879c6
+    source_lines:
+    - 7
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 74.02 (2)
+    text: (2) An affidavit of execution of the will or codicil (Form 74D) may be deposited at the same
+      time as the will or codicil. O. Reg. 484/94, s. 12; O. Reg. 709/21, s. 3.
+    text_sha256: 312eadecab547e6e9004d63c70949664aa6edf3a4fe0d815a2cc89c7f71188e1
+    source_lines:
+    - 8
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 74.02 (3)
+    text: (3) The registrar shall cause every will or codicil that is deposited for safekeeping to be
+      enclosed in an envelope that is securely sealed in the presence of the depositor, and shall cause
+      to be endorsed on the envelope the date of the deposit, the name and address of the depositor and
+      of the testator and estate trustee or trustees named in the will, the date of birth of the testator
+      and the date of the will or codicil. O. Reg. 484/94, s. 12.
+    text_sha256: 2209a21bd852688dcf1a704ee7e7bde00750d5f708cc87b3a83fbad69db8dafd
+    source_lines:
+    - 9
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 74.02 (4)
+    text: '(4) Revoked: O. Reg. 690/20, s. 1 (1).'
+    text_sha256: c297c9d4d458ebed7d1da12b503e2f5eff1a9e4245def98a2498b3124832ef40
+    source_lines:
+    - 10
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 74.02 (5)
+    heading: Access to Deposited Will or Codicil
+    heading_source_line: 11
+    text: (5) No person, except the testator in person or a guardian of the testator’s property, or except
+      by order of the court, shall remove, copy or inspect a will or codicil on deposit during the testator’s
+      lifetime. O. Reg. 484/94, s. 12; O. Reg. 69/95, s. 10.
+    text_sha256: 9e072be11a5925a6040b05ad371c76c4e33b4b3524c2b7f43c6c9ffce6498e8e
+    source_lines:
+    - 12
+  - key: subrule-6
+    kind: subrule
+    label: (6)
+    pinpoint: rule 74.02 (6)
+    text: (6) After the death of the testator, any person may copy or inspect a will or codicil of the
+      testator on deposit, on filing a written request stating the testator’s date of birth and proof
+      of death. O. Reg. 484/94, s. 12; O. Reg. 193/15, s. 8 (1).
+    text_sha256: 151fb201a23371a233a6474420c0f49dff64cd172a8dea9cf8d474d21d650094
+    source_lines:
+    - 13
+  - key: subrule-7
+    kind: subrule
+    label: (7)
+    pinpoint: rule 74.02 (7)
+    heading: Request for Delivery of Will or Codicil to Estate Trustee, Person Named by Court
+    heading_source_line: 14
+    text: '(7) After the death of the testator, the registrar may, on the filing of the following documents,
+      deliver the will or codicil of the testator that is on deposit to an estate trustee named in the
+      will or to such other person as the court may direct:'
+    text_sha256: 46a172d142fd031530e62864f93fe36c660b19d26bfefc4b951a9dd001de2d90
+    source_lines:
+    - 15
+  - key: subrule-7.paragraph-1
+    kind: paragraph
+    label: '1.'
+    parent_key: subrule-7
+    pinpoint: rule 74.02 (7), paragraph 1
+    text: 1. A request for the delivery, stating the testator’s date of birth.
+    text_sha256: e915896d8549e1d12d54bbe24063bb0a97b01da7b97b2835008ce88c1e9af763
+    source_lines:
+    - 16
+  - key: subrule-7.paragraph-2
+    kind: paragraph
+    label: '2.'
+    parent_key: subrule-7
+    pinpoint: rule 74.02 (7), paragraph 2
+    text: 2. Proof of death.
+    text_sha256: 19514e53798714b988f45a22e3edb4d3ddaf2dfa7ea5937e65b279aca82ab103
+    source_lines:
+    - 17
+  - key: subrule-7.paragraph-3
+    kind: paragraph
+    label: '3.'
+    parent_key: subrule-7
+    pinpoint: rule 74.02 (7), paragraph 3
+    text: 3. If no order directing delivery of the will or codicil has been made, an authorization signed
+      by every estate trustee named in the will specifying the estate trustee as the person to whom the
+      will or codicil is to be delivered.
+    text_sha256: bc7bf03e78e402adbfe46339e4765eb6c0b09d8fde082e11bce1708f0c23a194
+    source_lines:
+    - 18
+  - key: subrule-7.paragraph-4
+    kind: paragraph
+    label: '4.'
+    parent_key: subrule-7
+    pinpoint: rule 74.02 (7), paragraph 4
+    text: 4. If an order directing delivery of the will or codicil has been made, a copy of the order.
+      O. Reg. 203/17, s. 1.
+    text_sha256: 99bca1fdde1cb4ffcfc6c424b10ed8a0b91153f776756f238b8cfd03fa030b02
+    source_lines:
+    - 19
+  - key: subrule-7-1
+    kind: subrule
+    label: (7.1)
+    pinpoint: rule 74.02 (7.1)
+    heading: Request for Delivery of Will or Codicil to Estate Trustee’s Lawyer
+    heading_source_line: 20
+    text: '(7.1) After the death of the testator, the registrar may, on the filing of the following documents,
+      deliver the will or codicil of the testator that is on deposit to the lawyer for an estate trustee
+      named in the will:'
+    text_sha256: 92a880bbdfbc917987c776cfab721b2f90d5a5febf497bdcaacdf1045a12c8c1
+    source_lines:
+    - 21
+  - key: subrule-7-1.paragraph-1
+    kind: paragraph
+    label: '1.'
+    parent_key: subrule-7-1
+    pinpoint: rule 74.02 (7.1), paragraph 1
+    text: 1. A request for the delivery, stating the testator’s date of birth.
+    text_sha256: e915896d8549e1d12d54bbe24063bb0a97b01da7b97b2835008ce88c1e9af763
+    source_lines:
+    - 22
+  - key: subrule-7-1.paragraph-2
+    kind: paragraph
+    label: '2.'
+    parent_key: subrule-7-1
+    pinpoint: rule 74.02 (7.1), paragraph 2
+    text: 2. Proof of death.
+    text_sha256: 19514e53798714b988f45a22e3edb4d3ddaf2dfa7ea5937e65b279aca82ab103
+    source_lines:
+    - 23
+  - key: subrule-7-1.paragraph-3
+    kind: paragraph
+    label: '3.'
+    parent_key: subrule-7-1
+    pinpoint: rule 74.02 (7.1), paragraph 3
+    text: 3. Subject to subrule (7.2), an authorization, signed by every estate trustee named in the will,
+      specifying the estate trustee’s lawyer as the person to whom the will or codicil is to be delivered.
+      O. Reg. 203/17, s. 1.
+    text_sha256: b68b5e5022d8f62e9234ec051de4ca55d3ecc268efcdaa4a0a40e30a9569255e
+    source_lines:
+    - 24
+  - key: subrule-7-2
+    kind: subrule
+    label: (7.2)
+    pinpoint: rule 74.02 (7.2)
+    heading: Same
+    heading_source_line: 25
+    text: '(7.2) The following documents may be filed instead of the authorization referred to in paragraph
+      3 of subrule (7.1):'
+    text_sha256: a79b6525605c7a9d40e453391c5677af50b4ae633f17ddcc86a378a640fddfe8
+    source_lines:
+    - 26
+  - key: subrule-7-2.paragraph-1
+    kind: paragraph
+    label: '1.'
+    parent_key: subrule-7-2
+    pinpoint: rule 74.02 (7.2), paragraph 1
+    text: 1. An authorization signed by every estate trustee named in the will specifying the estate trustee
+      as the person to whom the will or codicil is to be delivered.
+    text_sha256: 216292c20cd7a383a6b409e76f231cde8bdfc6c249564f5512c6305f94d5582e
+    source_lines:
+    - 27
+  - key: subrule-7-2.paragraph-2
+    kind: paragraph
+    label: '2.'
+    parent_key: subrule-7-2
+    pinpoint: rule 74.02 (7.2), paragraph 2
+    text: 2. An authorization signed by the estate trustee specifying his or her lawyer as the person
+      to whom the will or codicil is to be delivered. O. Reg. 203/17, s. 1.
+    text_sha256: bad760ab1a167381fbd72289f3b2517401a41eb576584fc5bd49191bf125eacb
+    source_lines:
+    - 28
+  - key: subrule-7-3
+    kind: subrule
+    label: (7.3)
+    pinpoint: rule 74.02 (7.3)
+    heading: Authorization
+    heading_source_line: 29
+    text: (7.3) If an estate trustee is not available to provide his or her signature for the purposes
+      of an authorization under subrule (7) or (7.1) or paragraph 1 of subrule (7.2), the requirement
+      to provide an authorization signed by every estate trustee named in the will may be satisfied by
+      filing an authorization signed by every available estate trustee, together with a written explanation
+      satisfactory to the registrar as to the reason for each missing signature. O. Reg. 203/17, s. 1.
+    text_sha256: bd419b3a9c1e0657113ae8baf4c4c209a4bec926e288cfde3cf243615bca2ffd
+    source_lines:
+    - 30
+  - key: subrule-7-4
+    kind: subrule
+    label: (7.4)
+    pinpoint: rule 74.02 (7.4)
+    heading: Proof of Identification
+    heading_source_line: 31
+    text: (7.4) The registrar may, before delivering a will or codicil to a person, require that the person
+      provide such proof of identification as the registrar specifies. O. Reg. 203/17, s. 1.
+    text_sha256: e91dc050bc8adb414495544396205f5bb986f20eb7f70a7f08712aeccc2f0542
+    source_lines:
+    - 32
+  - key: subrule-7-5
+    kind: subrule
+    label: (7.5)
+    pinpoint: rule 74.02 (7.5)
+    heading: Duties of Registrar on Delivery of Will or Codicil
+    heading_source_line: 33
+    text: (7.5) In delivering a will or codicil under subrule (7) or (7.1), the registrar shall retain,
+    text_sha256: 79d1428f42b9177fdaa62ef56be8da2833bee8931512892b11f995fcfa4cee92
+    source_lines:
+    - 34
+  - key: subrule-7-5.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-7-5
+    pinpoint: rule 74.02 (7.5) (a)
+    text: (a) a copy of the will and any codicil, certified to be a true copy by the registrar;
+    text_sha256: 9f7cf368a5c2d1a3ef2e3a8d164de5316cfca29445acf5892a33aabd7140d9fb
+    source_lines:
+    - 35
+  - key: subrule-7-5.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-7-5
+    pinpoint: rule 74.02 (7.5) (b)
+    text: (b) the receipt of the person to whom the will or codicil was delivered;
+    text_sha256: 01f0c3365c06a4fbeb3d368cdbb0e038c754fa3a97839c14d412ab8146868d44
+    source_lines:
+    - 36
+  - key: subrule-7-5.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-7-5
+    pinpoint: rule 74.02 (7.5) (c)
+    text: (c) a copy of any authorizations filed under the subrule; and
+    text_sha256: 8413368109a987e8e7a628f66fe0d0e7e0f57264037683b0087e88b89b051451
+    source_lines:
+    - 37
+  - key: subrule-7-5.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-7-5
+    pinpoint: rule 74.02 (7.5) (d)
+    text: (d) a copy of any order directing the delivery of the will or codicil. O. Reg. 203/17, s. 1;
+      O. Reg. 690/20, s. 1 (2).
+    text_sha256: 72759af71d2d89a0542662d50a5f128f580b4ab7f149c2f260be726a3533327c
+    source_lines:
+    - 38
+  - key: subrule-8
+    kind: subrule
+    label: (8)
+    pinpoint: rule 74.02 (8)
+    heading: Archivist of Ontario
+    heading_source_line: 39
+    text: (8) The registrar shall deposit with the Archivist of Ontario wills and codicils that have been
+      held for safekeeping for 125 years or more. O. Reg. 484/94, s. 12.
+    text_sha256: 0fbd9abeb12c7b98dc1c3a678b10e88e206005cd5fcb413aac6b2775355a017c
+    source_lines:
+    - 40
+- number: '74.03'
+  title: Request for Notice of Commencement of Proceeding
+  order: 593
+  status: in_force
+  text: |-
+    74.03 (1) At any time before a certificate of appointment of estate trustee has been issued, a person who appears to have a financial interest in the estate and who desires to be informed of the commencement of a proceeding in the estate may file with the registrar a request for notice (Form 74P), and thereafter is entitled to receive notice of the commencement of any proceeding in the estate until a certificate of appointment of estate trustee is issued, unless the court orders otherwise. O. Reg. 484/94, s. 12; O. Reg. 24/00, s. 11; O. Reg. 383/21, s. 16; O. Reg. 709/21, s. 4.
+    (2) Notice by the registrar under subrule (1) may be sent by regular lettermail to the address shown in the request for notice. O. Reg. 484/94, s. 12.
+    (3) A request for notice expires three years after it is filed but a further request may be filed at any time before a certificate of appointment of estate trustee for the estate is issued. O. Reg. 484/94, s. 12; O. Reg. 383/21, s. 16.
+  text_sha256: dabd8c6f5e853ec6a02444c828fb04f48e945bf0c4f38a0418f94115c8c38215
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK672
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 74.03 (1)
+    text: 74.03 (1) At any time before a certificate of appointment of estate trustee has been issued,
+      a person who appears to have a financial interest in the estate and who desires to be informed of
+      the commencement of a proceeding in the estate may file with the registrar a request for notice
+      (Form 74P), and thereafter is entitled to receive notice of the commencement of any proceeding in
+      the estate until a certificate of appointment of estate trustee is issued, unless the court orders
+      otherwise. O. Reg. 484/94, s. 12; O. Reg. 24/00, s. 11; O. Reg. 383/21, s. 16; O. Reg. 709/21, s.
+      4.
+    text_sha256: 207454966a4b38dcf5e3f12f478e390ac3ff96ffb8cd57cd6fbe1826e95ea58d
+    source_lines:
+    - 1
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 74.03 (2)
+    text: (2) Notice by the registrar under subrule (1) may be sent by regular lettermail to the address
+      shown in the request for notice. O. Reg. 484/94, s. 12.
+    text_sha256: 51836fc1e7319229cc0b2eef9ad8f937a16efc8ce8a823683d695cbf16c0cb53
+    source_lines:
+    - 2
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 74.03 (3)
+    text: (3) A request for notice expires three years after it is filed but a further request may be
+      filed at any time before a certificate of appointment of estate trustee for the estate is issued.
+      O. Reg. 484/94, s. 12; O. Reg. 383/21, s. 16.
+    text_sha256: 8f5b3b0b3d0a2a6317367b841d7168854ccf24c8f68c40ce366e70e1a59c9aa1
+    source_lines:
+    - 3
+- number: '74.04'
+  title: Certificate of Appointment of Estate Trustee
+  order: 594
+  status: in_force
+  text: |-
+    Application
+    74.04 (1) A person may seek a certificate of appointment of estate trustee by filing an application for a certificate of appointment of estate trustee (Form 74A) together with,
+    (a) proof of service in accordance with subrules (2) to (6) which, despite rule 16.09, shall be in Form 74B (affidavit of service) or 74B.1 (lawyer’s certificate of service);
+    (b) proof of death;
+    (c) a draft certificate of appointment of estate trustee (Form 74C), with a copy of the will, if any, including any codicils, attached to it;
+    (c.1) any court order directing the issuance of the certificate;
+    (d) if there is a will, the original of the will and of any codicils, attached and marked as an exhibit to,
+    (i) if the will or codicil is not in holograph form,
+    (A) an affidavit of execution (Form 74D) of the will or codicil,
+    (B) if the will or codicil contains an alteration, erasure, obliteration or interlineation that has not been attested, an affidavit as to the condition of the will or codicil at the time of execution (Form 74E), or
+    (C) if each of the witnesses to the will or codicil has died or cannot be found, such other evidence of due execution as the court may require, or
+    (ii) if the will or codicil is in holograph form, an affidavit attesting that the handwriting and signature in the will or codicil are those of the deceased (Form 74F);
+    (e) a renunciation in Form 74G, from the following persons:
+    (i) if there is a will, from every living person who is named in the will or codicil as estate trustee who has not joined in the application and is entitled to do so, or
+    (ii) if there is no will, from every person who is entitled in priority or is in equal right to be named as estate trustee and who has not joined in the application;
+    (f) if there is no will, or if there is a will but the applicant is not named as an estate trustee in the will or a codicil, a consent to the applicant’s appointment in Form 74G by persons who are entitled to share in the distribution of the estate and who together have a majority interest in the value of the assets of the estate at the date of death;
+    (g) in the case of an application for a certificate of appointment of estate trustee with a will limited to the assets referred to in the will, a draft order in Form 74I granting the certificate of appointment;
+    (h) any security required by the Estates Act; and
+    (i) such additional or other material as the court directs. O. Reg. 709/21, s. 5; O. Reg. 435/22, s. 1; O. Reg. 520/22, s. 4; O. Reg. 388/23, s. 1.
+    Notification Requirements
+    (2) The applicant shall serve the following documents on every person entitled to share in the distribution of the estate, including charities and contingent beneficiaries:
+    1. The application for a certificate of appointment of estate trustee (Form 74A), including any attachments.
+    2. If there is a will,
+    i. in the case of a person entitled only to a specified item of property or a stated or determinable amount of money, a copy of the will and of any codicils, or of the applicable portion of the will or codicils, or
+    ii. in the case of any other beneficiary, a copy of the will and of any codicils. O. Reg. 709/21, s. 5.
+    Minors
+    (3) If a person who is entitled to share in the distribution of the estate is less than 18 years of age, the documents listed in subrule (2) shall not be served on the person but shall instead be served on a parent or guardian and on the Children’s Lawyer. O. Reg. 709/21, s. 5.
+    Unborn or Unascertained Persons
+    (4) If there may be unborn or unascertained beneficiaries, the documents listed in subrule (2) shall also be served on the Children’s Lawyer. O. Reg. 709/21, s. 5.
+    Mentally Incapable Person
+    (5) If a person who is entitled to share in the distribution of the estate is mentally incapable within the meaning of section 6 of the Substitute Decisions Act, 1992 in respect of an issue in the proceeding, the documents listed in subrule (2) shall also be served on,
+    (a) if there is a guardian with authority to act in the proceeding, the guardian;
+    (b) if there is no guardian with authority to act in the proceeding but there is an attorney under a power of attorney with authority to act in the proceeding, the attorney; or
+    (c) if there is neither a guardian nor an attorney with authority to act in the proceeding, the Public Guardian and Trustee. O. Reg. 709/21, s. 5.
+    Children’s Lawyer, Public Guardian and Trustee
+    (6) If under subrule (3), (4) or (5), the documents listed in subrule (2) are required to be served on the Children’s Lawyer or the Public Guardian and Trustee and there is a will, the applicant will serve, in addition to a copy of the will and of any codicils, a statement of the estimated value of the interest in the estate of the adult described in the application as lacking capacity or the minor, as the case may be, if that value is not disclosed in the application. O. Reg. 709/21, s. 5.
+    Method of Service
+    (7) Documents to be served on a person under this rule shall be served by,
+    (a) personal service;
+    (b) email, to the last email address for service provided by the person or, if no such email address has been provided, to the person’s last known email address; or
+    (c) mail or courier, to the person’s last known address. O. Reg. 709/21, s. 5.
+  text_sha256: b98f8fe7dc575c849b7116d2f75c5d5969b69ab9f1328e6f4c458701a2facd07
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK673
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 74.04 (1)
+    heading: Application
+    heading_source_line: 1
+    text: 74.04 (1) A person may seek a certificate of appointment of estate trustee by filing an application
+      for a certificate of appointment of estate trustee (Form 74A) together with,
+    text_sha256: 0b69cddc6879809989759a9cbc75fc848551da53e9f22d427e437a8aa40a6cf2
+    source_lines:
+    - 2
+  - key: subrule-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1
+    pinpoint: rule 74.04 (1) (a)
+    text: (a) proof of service in accordance with subrules (2) to (6) which, despite rule 16.09, shall
+      be in Form 74B (affidavit of service) or 74B.1 (lawyer’s certificate of service);
+    text_sha256: 0929d22df2190941f7f0bc6f00d12af9c908caf0157ce6a256e55ce616f67eef
+    source_lines:
+    - 3
+  - key: subrule-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1
+    pinpoint: rule 74.04 (1) (b)
+    text: (b) proof of death;
+    text_sha256: 118838bdaeabe84d9e250d68f201649bca01c843227d11d6f11322ff42415600
+    source_lines:
+    - 4
+  - key: subrule-1.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-1
+    pinpoint: rule 74.04 (1) (c)
+    text: (c) a draft certificate of appointment of estate trustee (Form 74C), with a copy of the will,
+      if any, including any codicils, attached to it;
+    text_sha256: d765609a0bf29dbfebb2aa5461127ab27976741757ba9cc2eeb308b9f085c2b2
+    source_lines:
+    - 5
+  - key: subrule-1.clause-c-1
+    kind: clause
+    label: (c.1)
+    parent_key: subrule-1
+    pinpoint: rule 74.04 (1) (c.1)
+    text: (c.1) any court order directing the issuance of the certificate;
+    text_sha256: 6278817b63f2743e80b19eea49b31dbd1120b04add765e667aff3cf97739b8d8
+    source_lines:
+    - 6
+  - key: subrule-1.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-1
+    pinpoint: rule 74.04 (1) (d)
+    text: (d) if there is a will, the original of the will and of any codicils, attached and marked as
+      an exhibit to,
+    text_sha256: d2bed4d3174c97f331eef1eea4f289ca015b02a29b665a9695ecb39ebe501056
+    source_lines:
+    - 7
+  - key: subrule-1.clause-d.subclause-i
+    kind: subclause
+    label: (i)
+    parent_key: subrule-1.clause-d
+    pinpoint: rule 74.04 (1) (d) (i)
+    text: (i) if the will or codicil is not in holograph form,
+    text_sha256: 6132db7366a08d93c480defad4d322343615b50eb391e1d1069bd02151962626
+    source_lines:
+    - 8
+  - key: subrule-1.clause-d.subclause-i.subclause-a
+    kind: subclause
+    label: (A)
+    parent_key: subrule-1.clause-d.subclause-i
+    pinpoint: rule 74.04 (1) (d) (i) (A)
+    text: (A) an affidavit of execution (Form 74D) of the will or codicil,
+    text_sha256: c8c09174960f91d495cee770a7a7f987e7f9b7ffb1840b432303993550e910b0
+    source_lines:
+    - 9
+  - key: subrule-1.clause-d.subclause-i.subclause-b
+    kind: subclause
+    label: (B)
+    parent_key: subrule-1.clause-d.subclause-i
+    pinpoint: rule 74.04 (1) (d) (i) (B)
+    text: (B) if the will or codicil contains an alteration, erasure, obliteration or interlineation that
+      has not been attested, an affidavit as to the condition of the will or codicil at the time of execution
+      (Form 74E), or
+    text_sha256: 705623c7d79d86827520ff59576b1d1120f7854dbaa07e37f69298b3be20b694
+    source_lines:
+    - 10
+  - key: subrule-1.clause-d.subclause-i.subclause-c
+    kind: subclause
+    label: (C)
+    parent_key: subrule-1.clause-d.subclause-i
+    pinpoint: rule 74.04 (1) (d) (i) (C)
+    text: (C) if each of the witnesses to the will or codicil has died or cannot be found, such other
+      evidence of due execution as the court may require, or
+    text_sha256: 7f7cf61a309374d811ab7dc1ba84b28178b3cd60faf229addcf3070e0beb1bc7
+    source_lines:
+    - 11
+  - key: subrule-1.clause-d.subclause-ii
+    kind: subclause
+    label: (ii)
+    parent_key: subrule-1.clause-d
+    pinpoint: rule 74.04 (1) (d) (ii)
+    text: (ii) if the will or codicil is in holograph form, an affidavit attesting that the handwriting
+      and signature in the will or codicil are those of the deceased (Form 74F);
+    text_sha256: afdbe6b68c9c35dbda9f347805bc1192e33bbbf3d08cc470f794ca8922d57003
+    source_lines:
+    - 12
+  - key: subrule-1.clause-e
+    kind: clause
+    label: (e)
+    parent_key: subrule-1
+    pinpoint: rule 74.04 (1) (e)
+    text: '(e) a renunciation in Form 74G, from the following persons:'
+    text_sha256: 7557250f0db7b24d61abd19bdd0024ba744fb2e975c840079fc292e0b3c2349a
+    source_lines:
+    - 13
+  - key: subrule-1.clause-e.subclause-i
+    kind: subclause
+    label: (i)
+    parent_key: subrule-1.clause-e
+    pinpoint: rule 74.04 (1) (e) (i)
+    text: (i) if there is a will, from every living person who is named in the will or codicil as estate
+      trustee who has not joined in the application and is entitled to do so, or
+    text_sha256: 18402bd948192b03bf1784ba08ab99e5392373baa4638dbe9f9d5ce080f1230e
+    source_lines:
+    - 14
+  - key: subrule-1.clause-e.subclause-ii
+    kind: subclause
+    label: (ii)
+    parent_key: subrule-1.clause-e
+    pinpoint: rule 74.04 (1) (e) (ii)
+    text: (ii) if there is no will, from every person who is entitled in priority or is in equal right
+      to be named as estate trustee and who has not joined in the application;
+    text_sha256: 4396bd003f4b906f43af449223d0ee086ad036be42690acc2fdb7790755e26ef
+    source_lines:
+    - 15
+  - key: subrule-1.clause-f
+    kind: clause
+    label: (f)
+    parent_key: subrule-1
+    pinpoint: rule 74.04 (1) (f)
+    text: (f) if there is no will, or if there is a will but the applicant is not named as an estate trustee
+      in the will or a codicil, a consent to the applicant’s appointment in Form 74G by persons who are
+      entitled to share in the distribution of the estate and who together have a majority interest in
+      the value of the assets of the estate at the date of death;
+    text_sha256: b2261e8c175e9349b50a2b16dff9e35af882e1ae1b5c166fa458b2e8bc287404
+    source_lines:
+    - 16
+  - key: subrule-1.clause-g
+    kind: clause
+    label: (g)
+    parent_key: subrule-1
+    pinpoint: rule 74.04 (1) (g)
+    text: (g) in the case of an application for a certificate of appointment of estate trustee with a
+      will limited to the assets referred to in the will, a draft order in Form 74I granting the certificate
+      of appointment;
+    text_sha256: 804c2b59512c88e418c6600d70694b38cc0fda91d229b547e046d15f3163305b
+    source_lines:
+    - 17
+  - key: subrule-1.clause-h
+    kind: clause
+    label: (h)
+    parent_key: subrule-1
+    pinpoint: rule 74.04 (1) (h)
+    text: (h) any security required by the Estates Act; and
+    text_sha256: 581722704e15e83496c0fd33c2e1c57d15114ae1a411213d93d62a60f9c0eb10
+    source_lines:
+    - 18
+  - key: subrule-1.clause-i
+    kind: clause
+    label: (i)
+    parent_key: subrule-1
+    pinpoint: rule 74.04 (1) (i)
+    text: (i) such additional or other material as the court directs. O. Reg. 709/21, s. 5; O. Reg. 435/22,
+      s. 1; O. Reg. 520/22, s. 4; O. Reg. 388/23, s. 1.
+    text_sha256: 74c37d3fa3c14852ba6fadcc6a82a792cc212481b812e7ecd3004c2be5039577
+    source_lines:
+    - 19
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 74.04 (2)
+    heading: Notification Requirements
+    heading_source_line: 20
+    text: '(2) The applicant shall serve the following documents on every person entitled to share in
+      the distribution of the estate, including charities and contingent beneficiaries:'
+    text_sha256: 54aff207b1e2ab10d005576f0f595e9ed4b7d0ee5f31bce67919a0e518984f13
+    source_lines:
+    - 21
+  - key: subrule-2.paragraph-1
+    kind: paragraph
+    label: '1.'
+    parent_key: subrule-2
+    pinpoint: rule 74.04 (2), paragraph 1
+    text: 1. The application for a certificate of appointment of estate trustee (Form 74A), including
+      any attachments.
+    text_sha256: b73b92b4263adb03822deec18419588783cd84874ff402ba12d905edb09fef25
+    source_lines:
+    - 22
+  - key: subrule-2.paragraph-2
+    kind: paragraph
+    label: '2.'
+    parent_key: subrule-2
+    pinpoint: rule 74.04 (2), paragraph 2
+    text: 2. If there is a will,
+    text_sha256: ba6181d0dcccce9b4db26e7c50fc4b052d291bf2c2895ccbdb3928db511c6cd7
+    source_lines:
+    - 23
+  - key: subrule-2.paragraph-2.paragraph-i
+    kind: paragraph
+    label: i.
+    parent_key: subrule-2.paragraph-2
+    pinpoint: rule 74.04 (2), paragraph 2/i
+    text: i. in the case of a person entitled only to a specified item of property or a stated or determinable
+      amount of money, a copy of the will and of any codicils, or of the applicable portion of the will
+      or codicils, or
+    text_sha256: ccf1bdf9cfa98680aacc3ee415a3038596273d18540317fcdfb2e532b6772dc4
+    source_lines:
+    - 24
+  - key: subrule-2.paragraph-2.paragraph-ii
+    kind: paragraph
+    label: ii.
+    parent_key: subrule-2.paragraph-2
+    pinpoint: rule 74.04 (2), paragraph 2/ii
+    text: ii. in the case of any other beneficiary, a copy of the will and of any codicils. O. Reg. 709/21,
+      s. 5.
+    text_sha256: 4a131a684b25ba6b11ba6b8677e71f8e5985c8eef31c1de417b7dd81be8ec02c
+    source_lines:
+    - 25
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 74.04 (3)
+    heading: Minors
+    heading_source_line: 26
+    text: (3) If a person who is entitled to share in the distribution of the estate is less than 18 years
+      of age, the documents listed in subrule (2) shall not be served on the person but shall instead
+      be served on a parent or guardian and on the Children’s Lawyer. O. Reg. 709/21, s. 5.
+    text_sha256: f2bd85fa8fb10b6f376e9af885c01db41001596d719e3aa55f0f5ce25fad1044
+    source_lines:
+    - 27
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 74.04 (4)
+    heading: Unborn or Unascertained Persons
+    heading_source_line: 28
+    text: (4) If there may be unborn or unascertained beneficiaries, the documents listed in subrule (2)
+      shall also be served on the Children’s Lawyer. O. Reg. 709/21, s. 5.
+    text_sha256: 10c26157236d0b8f7b3d3b8a264b51d79004941b2ac082e26f5d08894ed299c9
+    source_lines:
+    - 29
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 74.04 (5)
+    heading: Mentally Incapable Person
+    heading_source_line: 30
+    text: (5) If a person who is entitled to share in the distribution of the estate is mentally incapable
+      within the meaning of section 6 of the Substitute Decisions Act, 1992 in respect of an issue in
+      the proceeding, the documents listed in subrule (2) shall also be served on,
+    text_sha256: 7b88cb207143fbf15ff1b7192584189f9da1281a8b13a36149bfeaca8696a982
+    source_lines:
+    - 31
+  - key: subrule-5.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-5
+    pinpoint: rule 74.04 (5) (a)
+    text: (a) if there is a guardian with authority to act in the proceeding, the guardian;
+    text_sha256: d81fc7090abd35acd7b72d12a8887ce59206037bb7e8377ddfd130925749760f
+    source_lines:
+    - 32
+  - key: subrule-5.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-5
+    pinpoint: rule 74.04 (5) (b)
+    text: (b) if there is no guardian with authority to act in the proceeding but there is an attorney
+      under a power of attorney with authority to act in the proceeding, the attorney; or
+    text_sha256: 9d2bbdb188cfa643f7071343370067687d124e05c93594d07165aa807fe917f5
+    source_lines:
+    - 33
+  - key: subrule-5.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-5
+    pinpoint: rule 74.04 (5) (c)
+    text: (c) if there is neither a guardian nor an attorney with authority to act in the proceeding,
+      the Public Guardian and Trustee. O. Reg. 709/21, s. 5.
+    text_sha256: 3383b9a7e1fa3fd534edc21355c16dca69cb915c0182d825deda431e425018ce
+    source_lines:
+    - 34
+  - key: subrule-6
+    kind: subrule
+    label: (6)
+    pinpoint: rule 74.04 (6)
+    heading: Children’s Lawyer, Public Guardian and Trustee
+    heading_source_line: 35
+    text: (6) If under subrule (3), (4) or (5), the documents listed in subrule (2) are required to be
+      served on the Children’s Lawyer or the Public Guardian and Trustee and there is a will, the applicant
+      will serve, in addition to a copy of the will and of any codicils, a statement of the estimated
+      value of the interest in the estate of the adult described in the application as lacking capacity
+      or the minor, as the case may be, if that value is not disclosed in the application. O. Reg. 709/21,
+      s. 5.
+    text_sha256: 39c932bdf53092dfe41afbafd6f8705374f8045d1a8c9f9e20fc6b4f2c680cec
+    source_lines:
+    - 36
+  - key: subrule-7
+    kind: subrule
+    label: (7)
+    pinpoint: rule 74.04 (7)
+    heading: Method of Service
+    heading_source_line: 37
+    text: (7) Documents to be served on a person under this rule shall be served by,
+    text_sha256: 6251c583f58a218795517057c9b7b6294e7a635ace1f151eafa4d3d8d1e817c9
+    source_lines:
+    - 38
+  - key: subrule-7.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-7
+    pinpoint: rule 74.04 (7) (a)
+    text: (a) personal service;
+    text_sha256: 8c323ae603a2684687dda6e914a446e4c9c10fdc51e9c8f2b8672a76354a0d71
+    source_lines:
+    - 39
+  - key: subrule-7.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-7
+    pinpoint: rule 74.04 (7) (b)
+    text: (b) email, to the last email address for service provided by the person or, if no such email
+      address has been provided, to the person’s last known email address; or
+    text_sha256: b984a47c4977e636572f4d3c2340761d9ee8e65d158ba788a30ed8f29c0c783c
+    source_lines:
+    - 40
+  - key: subrule-7.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-7
+    pinpoint: rule 74.04 (7) (c)
+    text: (c) mail or courier, to the person’s last known address. O. Reg. 709/21, s. 5.
+    text_sha256: b9839a7e278063dda3741dbcf4694a18ba0813b57131e0958ed3d056e4773264
+    source_lines:
+    - 41
+- number: '74.05'
+  title: Revoked
+  order: 595
+  status: revoked
+  text: '74.05 Revoked: O. Reg. 709/21, s. 5.'
+  text_sha256: 76ca7aeb0ebce42b6107930f2092359fc8f2287d00e2f3977b9f79daa9593479
+  official_locator: https://www.ontario.ca/laws/regulation/900194
+- number: 74.05.1
+  title: Certificate of Appointment of Foreign Estate Trustee’s Nominee as Estate Trustee without a Will
+  order: 596
+  status: in_force
+  text: |-
+    Application
+    74.05.1 (1) An application for a certificate of appointment of foreign estate trustee’s nominee as estate trustee without a will shall be in Form 74J and shall be accompanied by,
+    (a) a nomination (Form 74K) of the applicant by the estate trustee appointed in the jurisdiction where the deceased was domiciled at the date of death;
+    (b) a copy of the document appointing the foreign estate trustee, certified under the seal of the court that granted it;
+    (c) a certificate under the seal of the court that granted the foreign document, issued within a reasonable amount of time before the date of the application and stating that the foreign document remains effective as of the date of the certificate;
+    (d) the security required by the Estates Act; and
+    (e) such additional or other material as the court directs. O. Reg. 332/96, s. 3; O. Reg. 709/21, s. 6 (1, 2).
+    Certificate
+    (2) The certificate of appointment of foreign estate trustee’s nominee as estate trustee without a will shall be in Form 74C. O. Reg. 709/21, s. 6 (3).
+  text_sha256: 8eb63e96be401481fa1dcf94e89756f1b2b953162221f81cd75f71159dd6b71e
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK674
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 74.05.1 (1)
+    heading: Application
+    heading_source_line: 1
+    text: 74.05.1 (1) An application for a certificate of appointment of foreign estate trustee’s nominee
+      as estate trustee without a will shall be in Form 74J and shall be accompanied by,
+    text_sha256: 6483a0cdca352d314eaf3dfff04b3df9bc603061c209c5fab7e5f1b36e460015
+    source_lines:
+    - 2
+  - key: subrule-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1
+    pinpoint: rule 74.05.1 (1) (a)
+    text: (a) a nomination (Form 74K) of the applicant by the estate trustee appointed in the jurisdiction
+      where the deceased was domiciled at the date of death;
+    text_sha256: f14a45ec68c2dbc97a80eafc40ee3a039b9f8be867282eecf96eb3b05d2119b6
+    source_lines:
+    - 3
+  - key: subrule-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1
+    pinpoint: rule 74.05.1 (1) (b)
+    text: (b) a copy of the document appointing the foreign estate trustee, certified under the seal of
+      the court that granted it;
+    text_sha256: 38e8549f6032e0f2f74530bc679500b3827441f3df667f56cfbe23ce67395c3c
+    source_lines:
+    - 4
+  - key: subrule-1.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-1
+    pinpoint: rule 74.05.1 (1) (c)
+    text: (c) a certificate under the seal of the court that granted the foreign document, issued within
+      a reasonable amount of time before the date of the application and stating that the foreign document
+      remains effective as of the date of the certificate;
+    text_sha256: cad07c6497ce9f11fb1c9ee7762ccf6a8a1572b69013192a6ebe33936d81483a
+    source_lines:
+    - 5
+  - key: subrule-1.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-1
+    pinpoint: rule 74.05.1 (1) (d)
+    text: (d) the security required by the Estates Act; and
+    text_sha256: d42b4160f5e668667aec0f50ffa77382571f875324e435339e501026d5f74a92
+    source_lines:
+    - 6
+  - key: subrule-1.clause-e
+    kind: clause
+    label: (e)
+    parent_key: subrule-1
+    pinpoint: rule 74.05.1 (1) (e)
+    text: (e) such additional or other material as the court directs. O. Reg. 332/96, s. 3; O. Reg. 709/21,
+      s. 6 (1, 2).
+    text_sha256: 6a9ba3f337a990507f673040a1da5f249958f05665efbe29894a378f321eea4c
+    source_lines:
+    - 7
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 74.05.1 (2)
+    heading: Certificate
+    heading_source_line: 8
+    text: (2) The certificate of appointment of foreign estate trustee’s nominee as estate trustee without
+      a will shall be in Form 74C. O. Reg. 709/21, s. 6 (3).
+    text_sha256: af5f1eb8ba71f9868babdd334e5a83072217db1e757932fe28332f3a1b30d43f
+    source_lines:
+    - 9
+- number: '74.06'
+  title: Certificate of Appointment of Succeeding Estate Trustee with a Will
+  order: 597
+  status: in_force
+  text: |-
+    Application
+    74.06 (1) An application for a certificate of appointment of estate trustee to succeed an estate trustee with a will or for a certificate of appointment of estate trustee to succeed an estate trustee with a will limited to the assets referred to in the will shall be in Form 74J, and shall be accompanied by,
+    (a) the original certificate of appointment or, if the original certificate has been lost, a copy of it certified by the court;
+    (b) a renunciation in Form 74G from every living person who is named in the will or codicil as an estate trustee and who has not joined in the application and is entitled to do so;
+    (c) if the applicant is not named as an estate trustee in the will or codicil, consent to the application in Form 74G by persons who are entitled to share in the distribution of the remaining estate and who together have a majority interest in the value of the assets remaining in the estate at the date of the application;
+    (d) in the case of an application for a certificate of appointment of succeeding estate trustee with a will limited to the assets referred to in the will, a draft order (Form 74I) granting the certificate of appointment;
+    (e) any security required by the Estates Act; and
+    (f) such additional or other material as the court directs. O. Reg. 709/21, s. 7; O. Reg. 388/23, s. 2.
+    Certificate
+    (2) A certificate of appointment of succeeding estate trustee with a will or certificate of appointment of succeeding estate trustee with a will limited to the assets referred to in the will shall be in Form 74C. O. Reg. 709/21, s. 7.
+  text_sha256: 2b7a284081a382b3614fd808520adf83edfc5e24517bac06264f51851530d3e5
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK675
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 74.06 (1)
+    heading: Application
+    heading_source_line: 1
+    text: 74.06 (1) An application for a certificate of appointment of estate trustee to succeed an estate
+      trustee with a will or for a certificate of appointment of estate trustee to succeed an estate trustee
+      with a will limited to the assets referred to in the will shall be in Form 74J, and shall be accompanied
+      by,
+    text_sha256: 767f91c97efe295217ecf7a4013532be0be8c0d301459988c5ec0d59954964b4
+    source_lines:
+    - 2
+  - key: subrule-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1
+    pinpoint: rule 74.06 (1) (a)
+    text: (a) the original certificate of appointment or, if the original certificate has been lost, a
+      copy of it certified by the court;
+    text_sha256: 4a054a9a10504315ec660edeebb6f1d5b4b1947a4b398e35483496c3505b32d7
+    source_lines:
+    - 3
+  - key: subrule-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1
+    pinpoint: rule 74.06 (1) (b)
+    text: (b) a renunciation in Form 74G from every living person who is named in the will or codicil
+      as an estate trustee and who has not joined in the application and is entitled to do so;
+    text_sha256: 74e7ecf7114e462d59e268d4f411a5be6a0c3b367ed7b5e1f0781dee52f68461
+    source_lines:
+    - 4
+  - key: subrule-1.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-1
+    pinpoint: rule 74.06 (1) (c)
+    text: (c) if the applicant is not named as an estate trustee in the will or codicil, consent to the
+      application in Form 74G by persons who are entitled to share in the distribution of the remaining
+      estate and who together have a majority interest in the value of the assets remaining in the estate
+      at the date of the application;
+    text_sha256: 17a82d380d36541b0a13873aba10c14ad36ade36d0707d4bfde2a753e4139476
+    source_lines:
+    - 5
+  - key: subrule-1.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-1
+    pinpoint: rule 74.06 (1) (d)
+    text: (d) in the case of an application for a certificate of appointment of succeeding estate trustee
+      with a will limited to the assets referred to in the will, a draft order (Form 74I) granting the
+      certificate of appointment;
+    text_sha256: e2dd6e23cfa2c376f42e15d6fd53bf801ea988046810584643f89e9562b9f997
+    source_lines:
+    - 6
+  - key: subrule-1.clause-e
+    kind: clause
+    label: (e)
+    parent_key: subrule-1
+    pinpoint: rule 74.06 (1) (e)
+    text: (e) any security required by the Estates Act; and
+    text_sha256: 723a6fe24598b44264c46ae319338a64cd2eece6a2b6dc8685c2de43bc83a6e1
+    source_lines:
+    - 7
+  - key: subrule-1.clause-f
+    kind: clause
+    label: (f)
+    parent_key: subrule-1
+    pinpoint: rule 74.06 (1) (f)
+    text: (f) such additional or other material as the court directs. O. Reg. 709/21, s. 7; O. Reg. 388/23,
+      s. 2.
+    text_sha256: 2ec3e26084d6d816c4b9715a62a7c677b57c428989418347ca6d7869b143ea92
+    source_lines:
+    - 8
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 74.06 (2)
+    heading: Certificate
+    heading_source_line: 9
+    text: (2) A certificate of appointment of succeeding estate trustee with a will or certificate of
+      appointment of succeeding estate trustee with a will limited to the assets referred to in the will
+      shall be in Form 74C. O. Reg. 709/21, s. 7.
+    text_sha256: 84770d6e01c738ab5d0a1f645fd3090f0b75b1a8518def8acd754edbd3199f94
+    source_lines:
+    - 10
+- number: '74.07'
+  title: Certificate of Appointment of Succeeding Estate Trustee without a Will
+  order: 598
+  status: in_force
+  text: |-
+    74.07 (1) An application for a certificate of appointment of estate trustee to succeed an estate trustee without a will shall be in Form 74J, and shall be accompanied by,
+    (a) the original certificate of appointment or, if the original certificate has been lost, a copy of it certified by the court;
+    (b) consent to the application in Form 74G by persons who are entitled to share in the distribution of the remaining estate and who together have a majority interest in the value of the assets remaining in the estate at the date of the application;
+    (c) the security required by the Estates Act; and
+    (d) such additional or other material as the court directs. O. Reg. 484/94, s. 12; O. Reg. 709/21, s. 8 (1, 2); O. Reg. 388/23, s. 3.
+    (2) The certificate of appointment of succeeding estate trustee without a will shall be in Form 74C. O. Reg. 484/94, s. 12; O. Reg. 55/12, s. 11; O. Reg. 709/21, s. 8 (3).
+  text_sha256: 9dbe94d3b7edabcde836b0c1c14609b49d2a10e056c907e8689ad92f247b91fc
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK676
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 74.07 (1)
+    text: 74.07 (1) An application for a certificate of appointment of estate trustee to succeed an estate
+      trustee without a will shall be in Form 74J, and shall be accompanied by,
+    text_sha256: 33a6556b5cd4ca6be6b51c35876b86393289cf798db7fa6ee17014db869b5e29
+    source_lines:
+    - 1
+  - key: subrule-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1
+    pinpoint: rule 74.07 (1) (a)
+    text: (a) the original certificate of appointment or, if the original certificate has been lost, a
+      copy of it certified by the court;
+    text_sha256: 4a054a9a10504315ec660edeebb6f1d5b4b1947a4b398e35483496c3505b32d7
+    source_lines:
+    - 2
+  - key: subrule-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1
+    pinpoint: rule 74.07 (1) (b)
+    text: (b) consent to the application in Form 74G by persons who are entitled to share in the distribution
+      of the remaining estate and who together have a majority interest in the value of the assets remaining
+      in the estate at the date of the application;
+    text_sha256: 9ed3f580ac6e3db3a0eac7fc9a5928605c911cf7661d2b6ca89a698611864145
+    source_lines:
+    - 3
+  - key: subrule-1.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-1
+    pinpoint: rule 74.07 (1) (c)
+    text: (c) the security required by the Estates Act; and
+    text_sha256: edc2a8ba1d2e7c231cd62df1fb0e14bcb2397c9c77f14d6637108aa9bf58e369
+    source_lines:
+    - 4
+  - key: subrule-1.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-1
+    pinpoint: rule 74.07 (1) (d)
+    text: (d) such additional or other material as the court directs. O. Reg. 484/94, s. 12; O. Reg. 709/21,
+      s. 8 (1, 2); O. Reg. 388/23, s. 3.
+    text_sha256: c194f9f18a5ab6c430c7d9aea0ff88c9bd525d9021c991d3c2874dce22436ec0
+    source_lines:
+    - 5
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 74.07 (2)
+    text: (2) The certificate of appointment of succeeding estate trustee without a will shall be in Form
+      74C. O. Reg. 484/94, s. 12; O. Reg. 55/12, s. 11; O. Reg. 709/21, s. 8 (3).
+    text_sha256: 3b5dc111d9eab15fda7d6659f59e2ab9a795d8e3a6947b6d1cdb9e3eeb6c2446
+    source_lines:
+    - 6
+- number: '74.08'
+  title: Confirmation by Resealing of Appointment of Estate Trustee with or without a Will
+  order: 599
+  status: in_force
+  text: |-
+    74.08 (1) An application for confirmation by resealing of the appointment of an estate trustee with or without a will that was granted by a court of competent jurisdiction in the United Kingdom, in a province or territory of Canada or in any British possession shall be in Form 74J, and shall be accompanied by,
+    (a) two certified copies of the document under the seal of the court that granted it, or the original document and one certified copy under the seal of the court that granted it;
+    (b) the security required by the Estates Act; and
+    (c) such additional or other material as the court directs. O. Reg. 484/94, s. 12; O. Reg. 740/94, s. 2; O. Reg. 653/00, s. 7; O. Reg. 709/21, s. 9 (1).
+    (2) A confirmation by resealing of the appointment of an estate trustee with or without a will shall be in Form 74C. O. Reg. 484/94, s. 12; O. Reg. 709/21, s. 9 (2).
+  text_sha256: 56790aea44968a6817d68238932497500dfcd7ba055f52a95fc0f33aca694391
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK677
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 74.08 (1)
+    text: 74.08 (1) An application for confirmation by resealing of the appointment of an estate trustee
+      with or without a will that was granted by a court of competent jurisdiction in the United Kingdom,
+      in a province or territory of Canada or in any British possession shall be in Form 74J, and shall
+      be accompanied by,
+    text_sha256: bfbd507d5069ef2566ede2d97fffacac35bf246064f80974130f9025711c348a
+    source_lines:
+    - 1
+  - key: subrule-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1
+    pinpoint: rule 74.08 (1) (a)
+    text: (a) two certified copies of the document under the seal of the court that granted it, or the
+      original document and one certified copy under the seal of the court that granted it;
+    text_sha256: adcea615a7efd47f5a38cae14c7a82e2f5363d8c2d141b8822fce44b89f15827
+    source_lines:
+    - 2
+  - key: subrule-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1
+    pinpoint: rule 74.08 (1) (b)
+    text: (b) the security required by the Estates Act; and
+    text_sha256: 11e29a46c2cddf5421e70414661020b121ab75c17efc87ed8ab0f98eb68a202f
+    source_lines:
+    - 3
+  - key: subrule-1.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-1
+    pinpoint: rule 74.08 (1) (c)
+    text: (c) such additional or other material as the court directs. O. Reg. 484/94, s. 12; O. Reg. 740/94,
+      s. 2; O. Reg. 653/00, s. 7; O. Reg. 709/21, s. 9 (1).
+    text_sha256: a9f429b140327c9d5248ef39a17783868a57062332353a0ca33393c82f1ea03d
+    source_lines:
+    - 4
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 74.08 (2)
+    text: (2) A confirmation by resealing of the appointment of an estate trustee with or without a will
+      shall be in Form 74C. O. Reg. 484/94, s. 12; O. Reg. 709/21, s. 9 (2).
+    text_sha256: 5f34ca0ddde2f2e6dcbe2f63b503376206be98b0fed5ec9afd7e853ca5a8983f
+    source_lines:
+    - 5
+- number: '74.09'
+  title: Certificate of Ancillary Appointment of Estate Trustee with a Will
+  order: 600
+  status: in_force
+  text: |-
+    74.09 (1) An application for a certificate of ancillary appointment of estate trustee with a will where the applicant has been appointed by a court having jurisdiction outside Ontario, other than a jurisdiction referred to in rule 74.08, shall be in Form 74J, and shall be accompanied by,
+    (a) two certified copies of the document under the seal of the court that granted it;
+    (b) the security required by the Estates Act; and
+    (c) such additional or other material as the court directs. O. Reg. 484/94, s. 12; O. Reg. 740/94, s. 3; O. Reg. 653/00, s. 8; O. Reg. 709/21, s. 10 (1).
+    (2) A certificate of ancillary appointment of estate trustee with a will shall be in Form 74C. O. Reg. 709/21, s. 10 (2).
+  text_sha256: 6a76021c0f93e401b1f253f6ae8d660b7fe6601a1f6cbb642c6174522a2fef27
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK678
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 74.09 (1)
+    text: 74.09 (1) An application for a certificate of ancillary appointment of estate trustee with a
+      will where the applicant has been appointed by a court having jurisdiction outside Ontario, other
+      than a jurisdiction referred to in rule 74.08, shall be in Form 74J, and shall be accompanied by,
+    text_sha256: 497dd6515bb18234023f289448eca5153ca3d205a2b14523921d3e36fb2fb4f5
+    source_lines:
+    - 1
+  - key: subrule-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1
+    pinpoint: rule 74.09 (1) (a)
+    text: (a) two certified copies of the document under the seal of the court that granted it;
+    text_sha256: 9b9d86f5f9db40dad6ca7e6f5429b8b8b3c821571ff6d7e353e1929c62768ff1
+    source_lines:
+    - 2
+  - key: subrule-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1
+    pinpoint: rule 74.09 (1) (b)
+    text: (b) the security required by the Estates Act; and
+    text_sha256: 11e29a46c2cddf5421e70414661020b121ab75c17efc87ed8ab0f98eb68a202f
+    source_lines:
+    - 3
+  - key: subrule-1.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-1
+    pinpoint: rule 74.09 (1) (c)
+    text: (c) such additional or other material as the court directs. O. Reg. 484/94, s. 12; O. Reg. 740/94,
+      s. 3; O. Reg. 653/00, s. 8; O. Reg. 709/21, s. 10 (1).
+    text_sha256: 818302c6514ddf6e6448d9f49b04c7ffd84ecdee3d048c14fbcb7b134340aeaa
+    source_lines:
+    - 4
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 74.09 (2)
+    text: (2) A certificate of ancillary appointment of estate trustee with a will shall be in Form 74C.
+      O. Reg. 709/21, s. 10 (2).
+    text_sha256: d8759a88e33067723a9d16547a17cf9623c4a12ed3ff6b32ab28932dd1fb8fd1
+    source_lines:
+    - 5
+- number: '74.10'
+  title: Certificate of Appointment of Estate Trustee during Litigation
+  order: 601
+  status: in_force
+  text: |-
+    74.10 (1) An application for a certificate of appointment of estate trustee during litigation shall be in Form 74J, and shall be accompanied by,
+    (a) a copy of the order appointing the applicant as estate trustee during litigation;
+    (b) the security required by the Estates Act; and
+    (c) such additional or other material as the court directs. O. Reg. 484/94, s. 12; O. Reg. 383/21, s. 16; O. Reg. 709/21, s. 11 (1).
+    (2) A certificate of appointment of estate trustee during litigation shall be in Form 74C. O. Reg. 484/94, s. 12; O. Reg. 383/21, s. 16; O. Reg. 709/21, s. 11 (2).
+  text_sha256: 6cd60f3c9edd1334bac1b44ab734bf0de1e1de81a8ebbb57c5b71489b794dd15
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK679
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 74.10 (1)
+    text: 74.10 (1) An application for a certificate of appointment of estate trustee during litigation
+      shall be in Form 74J, and shall be accompanied by,
+    text_sha256: ba7eff6778051760d138d8d4094d7be5edaf57cb5d0e7bef3aa3c43cbea26196
+    source_lines:
+    - 1
+  - key: subrule-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1
+    pinpoint: rule 74.10 (1) (a)
+    text: (a) a copy of the order appointing the applicant as estate trustee during litigation;
+    text_sha256: 3e47ad50252bcf35b9d0a7772e48daa60a2fdcd915c553d1cc8d67e2aa462174
+    source_lines:
+    - 2
+  - key: subrule-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1
+    pinpoint: rule 74.10 (1) (b)
+    text: (b) the security required by the Estates Act; and
+    text_sha256: 11e29a46c2cddf5421e70414661020b121ab75c17efc87ed8ab0f98eb68a202f
+    source_lines:
+    - 3
+  - key: subrule-1.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-1
+    pinpoint: rule 74.10 (1) (c)
+    text: (c) such additional or other material as the court directs. O. Reg. 484/94, s. 12; O. Reg. 383/21,
+      s. 16; O. Reg. 709/21, s. 11 (1).
+    text_sha256: 60846c0b57692f97ea3f73317542ee9b4e60c0faa6cb68122614e905e082dbb8
+    source_lines:
+    - 4
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 74.10 (2)
+    text: (2) A certificate of appointment of estate trustee during litigation shall be in Form 74C. O.
+      Reg. 484/94, s. 12; O. Reg. 383/21, s. 16; O. Reg. 709/21, s. 11 (2).
+    text_sha256: 6d28b3765f64f56b97b61e9db95f9064bc6cf46df9283577c13d312f8c42595d
+    source_lines:
+    - 5
+- number: '74.11'
+  title: Bonds
+  order: 602
+  status: in_force
+  text: |-
+    74.11 (1) Unless the court orders otherwise,
+    (a) the bond required by section 35 of the Estates Act shall be the bond of an insurer licensed under the Insurance Act to write surety and fidelity insurance in Ontario (Form 74L) or of one or more personal sureties (Form 74M);
+    (b) a registrar of the court or a lawyer shall not be a personal surety;
+    (c) a personal surety must be a resident of Ontario who is not a minor;
+    (d) one personal surety is sufficient where the value of the assets of the estate does not exceed $100,000;
+    (e) the security required for a succeeding estate trustee shall be based on the value of the assets of the estate remaining to be administered at the time the application for a certificate of appointment as succeeding estate trustee is made; and
+    (f) the security required for confirmation by resealing of the appointment of an estate trustee, or for an ancillary appointment of an estate trustee, shall be based on the value of the assets of the estate over which the estate trustee seeks jurisdiction in Ontario. O. Reg. 484/94, s. 12; O. Reg. 24/00, s. 13; O. Reg. 575/07, s. 1; O. Reg. 709/21, s. 12.
+    (2) Any person, including a creditor, who has a contingent or vested interest in an estate may at any time, on notice to the estate trustee or applicant for a certificate of appointment of estate trustee or confirmation of appointment, move for an order to have a bond filed or the amount of an existing bond increased or reduced. O. Reg. 484/94, s. 12; O. Reg. 435/22, s. 2 (1).
+    Order Dispensing with Bond or Reducing Bond Amount
+    (3) An applicant for a certificate of appointment of estate trustee or confirmation of appointment may make a motion for an order,
+    (a) under subsection 37 (2) of the Estates Act, dispensing with the requirement to give the bond or reducing the amount of the bond required to be given; or
+    (b) under subsection 52 (3) of the Estates Act, permitting like security to be given covering the assets in Ontario as in the case of an application for a certificate of appointment of estate trustee. O. Reg. 435/22, s. 2 (2).
+    Procedures
+    (4) For greater certainty, Rule 37 applies with respect to a motion referred to in subrule (2) or (3). O. Reg. 435/22, s. 2 (2).
+    Request on Consent
+    (5) An applicant for a certificate of appointment of estate trustee or confirmation of appointment may, in the following circumstances, request an order referred to in subrule (3) without making a motion by filing the documents listed in subrule (6) together with the application for the certificate or confirmation of the appointment (Form 74A, 74J or 74.1A):
+    1. The request is made on consent of the persons who are entitled to share in the distribution of the estate.
+    2. None of the persons entitled to share in the distribution of the estate is,
+    i. a minor, or
+    ii. a person who is mentally incapable within the meaning of section 6 of the Substitute Decisions Act, 1992 in respect of an issue in the proceeding, unless there is a guardian or attorney acting under a power of attorney with authority to act in the proceeding. O. Reg. 435/22, s. 2 (2).
+    (6) The following documents shall be filed together with the application:
+    1. A draft order (Form 74I).
+    2. Consent to the order in Form 74G from each person who is entitled to share in the distribution of the estate.
+    3. An affidavit (Form 4D) setting out,
+    i. that the application identifies each of the persons entitled to share in the distribution of the estate and the deceased’s last occupation,
+    ii. the debts of the deceased at the time of death, including any obligations under an order or support agreement, and, in respect of each debt, whether the debt has been paid,
+    iii. whether the deceased operated a business at the time of death and, if so, whether any debts of that business have been or may be claimed against the estate and a description of each such debt and its amount,
+    iv. if all the debts of the estate have not been paid,
+    A. the value of the assets of the estate,
+    B. the particulars of each debt of the estate, including the debt amount and the name of the creditor, and
+    C. with respect to each creditor, whether any arrangements have been made with the creditor to pay the debt, and what security the applicant proposes to put in place in order to protect the creditor,
+    v. whether the consents required by paragraph 2 are being filed together with the application, and
+    vi. whether any of the persons entitled to share in the distribution of the estate is,
+    A. a minor, or
+    B. a person who is mentally incapable within the meaning of section 6 of the Substitute Decisions Act, 1992 in respect of an issue in the proceeding and without a guardian or attorney acting under a power of attorney with authority to act in the proceeding. O. Reg. 435/22, s. 2 (2); O. Reg. 388/23, s. 4.
+  text_sha256: 74437556277f8d61e799d6432f6d07de5a3fd2d1c277783899c2304f9f28f0c8
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK680
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 74.11 (1)
+    text: 74.11 (1) Unless the court orders otherwise,
+    text_sha256: b078442510da062accce2feb2b2231c1c22672ef7cd003839286e72ea1073e5c
+    source_lines:
+    - 1
+  - key: subrule-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1
+    pinpoint: rule 74.11 (1) (a)
+    text: (a) the bond required by section 35 of the Estates Act shall be the bond of an insurer licensed
+      under the Insurance Act to write surety and fidelity insurance in Ontario (Form 74L) or of one or
+      more personal sureties (Form 74M);
+    text_sha256: c0fd2650b4c280e033997498532cc9bab3e6f8ed3f4e2012b5ca4c204f886ed7
+    source_lines:
+    - 2
+  - key: subrule-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1
+    pinpoint: rule 74.11 (1) (b)
+    text: (b) a registrar of the court or a lawyer shall not be a personal surety;
+    text_sha256: 073ac21993e3bf43af4a92585282a11064f0bb6a44a21da1c036cc9a69249ba9
+    source_lines:
+    - 3
+  - key: subrule-1.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-1
+    pinpoint: rule 74.11 (1) (c)
+    text: (c) a personal surety must be a resident of Ontario who is not a minor;
+    text_sha256: 614d6b35de1e5acf266bf4477d6b8309b1f7bc359ff1b323000d096f61c1133e
+    source_lines:
+    - 4
+  - key: subrule-1.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-1
+    pinpoint: rule 74.11 (1) (d)
+    text: (d) one personal surety is sufficient where the value of the assets of the estate does not exceed
+      $100,000;
+    text_sha256: 5f2c26d5842763a282661d05b232ff554d65eb9af574f0cf2319e88eb1ce2b4c
+    source_lines:
+    - 5
+  - key: subrule-1.clause-e
+    kind: clause
+    label: (e)
+    parent_key: subrule-1
+    pinpoint: rule 74.11 (1) (e)
+    text: (e) the security required for a succeeding estate trustee shall be based on the value of the
+      assets of the estate remaining to be administered at the time the application for a certificate
+      of appointment as succeeding estate trustee is made; and
+    text_sha256: dd1ec8e837bc7510944eea72d0e9c821c092d72e1f42c4bde5bc94a42bf35c23
+    source_lines:
+    - 6
+  - key: subrule-1.clause-f
+    kind: clause
+    label: (f)
+    parent_key: subrule-1
+    pinpoint: rule 74.11 (1) (f)
+    text: (f) the security required for confirmation by resealing of the appointment of an estate trustee,
+      or for an ancillary appointment of an estate trustee, shall be based on the value of the assets
+      of the estate over which the estate trustee seeks jurisdiction in Ontario. O. Reg. 484/94, s. 12;
+      O. Reg. 24/00, s. 13; O. Reg. 575/07, s. 1; O. Reg. 709/21, s. 12.
+    text_sha256: 66755e78b1c5b7ed988e8bc0c9aa5803bc88c86512d8416ee3171e61cb8fa07a
+    source_lines:
+    - 7
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 74.11 (2)
+    text: (2) Any person, including a creditor, who has a contingent or vested interest in an estate may
+      at any time, on notice to the estate trustee or applicant for a certificate of appointment of estate
+      trustee or confirmation of appointment, move for an order to have a bond filed or the amount of
+      an existing bond increased or reduced. O. Reg. 484/94, s. 12; O. Reg. 435/22, s. 2 (1).
+    text_sha256: 32698e5f272b2fc24b4643cda9940c9f45ea1e820f719e96e871cc08586eb0c3
+    source_lines:
+    - 8
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 74.11 (3)
+    heading: Order Dispensing with Bond or Reducing Bond Amount
+    heading_source_line: 9
+    text: (3) An applicant for a certificate of appointment of estate trustee or confirmation of appointment
+      may make a motion for an order,
+    text_sha256: 6dd142ab11b571df9a05194694f5d401120bc650d7363a3de98e598da3816e0f
+    source_lines:
+    - 10
+  - key: subrule-3.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-3
+    pinpoint: rule 74.11 (3) (a)
+    text: (a) under subsection 37 (2) of the Estates Act, dispensing with the requirement to give the
+      bond or reducing the amount of the bond required to be given; or
+    text_sha256: eb1f5e3abee2bb6c90b71b6c8165d8a0e575c47f3934cae0ab71fc1f7fa97024
+    source_lines:
+    - 11
+  - key: subrule-3.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-3
+    pinpoint: rule 74.11 (3) (b)
+    text: (b) under subsection 52 (3) of the Estates Act, permitting like security to be given covering
+      the assets in Ontario as in the case of an application for a certificate of appointment of estate
+      trustee. O. Reg. 435/22, s. 2 (2).
+    text_sha256: 7e58cfde36b53bd9146596b2358a97c9f484b319d672bb2b6c90c794e002c956
+    source_lines:
+    - 12
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 74.11 (4)
+    heading: Procedures
+    heading_source_line: 13
+    text: (4) For greater certainty, Rule 37 applies with respect to a motion referred to in subrule (2)
+      or (3). O. Reg. 435/22, s. 2 (2).
+    text_sha256: 592b42bd7380be6fcc749dc1e9564bbdeb0afc20ee8177da9d88842108c2c1db
+    source_lines:
+    - 14
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 74.11 (5)
+    heading: Request on Consent
+    heading_source_line: 15
+    text: '(5) An applicant for a certificate of appointment of estate trustee or confirmation of appointment
+      may, in the following circumstances, request an order referred to in subrule (3) without making
+      a motion by filing the documents listed in subrule (6) together with the application for the certificate
+      or confirmation of the appointment (Form 74A, 74J or 74.1A):'
+    text_sha256: 14fcb6ab5125279bfc4af32ceeff781afe2204a91b73f90c2bd00d3cbb33ec14
+    source_lines:
+    - 16
+  - key: subrule-5.paragraph-1
+    kind: paragraph
+    label: '1.'
+    parent_key: subrule-5
+    pinpoint: rule 74.11 (5), paragraph 1
+    text: 1. The request is made on consent of the persons who are entitled to share in the distribution
+      of the estate.
+    text_sha256: d1ce00bd1bb93eaad28a9d4882a70a45b32aa420cf6a0a9f537c2a8fff3e7615
+    source_lines:
+    - 17
+  - key: subrule-5.paragraph-2
+    kind: paragraph
+    label: '2.'
+    parent_key: subrule-5
+    pinpoint: rule 74.11 (5), paragraph 2
+    text: 2. None of the persons entitled to share in the distribution of the estate is,
+    text_sha256: d319563acc776f9c574408f2fb3554d77131260dd2b1c9614d6db7beadc3fef3
+    source_lines:
+    - 18
+  - key: subrule-5.paragraph-2.paragraph-i
+    kind: paragraph
+    label: i.
+    parent_key: subrule-5.paragraph-2
+    pinpoint: rule 74.11 (5), paragraph 2/i
+    text: i. a minor, or
+    text_sha256: 5b8216ee166a664365b6c37fd68eeead5d2e72275c6fb723e58e9cfac1b97399
+    source_lines:
+    - 19
+  - key: subrule-5.paragraph-2.paragraph-ii
+    kind: paragraph
+    label: ii.
+    parent_key: subrule-5.paragraph-2
+    pinpoint: rule 74.11 (5), paragraph 2/ii
+    text: ii. a person who is mentally incapable within the meaning of section 6 of the Substitute Decisions
+      Act, 1992 in respect of an issue in the proceeding, unless there is a guardian or attorney acting
+      under a power of attorney with authority to act in the proceeding. O. Reg. 435/22, s. 2 (2).
+    text_sha256: 304555d9a75589acb2409f9795f0ce388d5074aa13c91ea917160ea6e2bd1d3d
+    source_lines:
+    - 20
+  - key: subrule-6
+    kind: subrule
+    label: (6)
+    pinpoint: rule 74.11 (6)
+    text: '(6) The following documents shall be filed together with the application:'
+    text_sha256: 5aeb8693ed77d1d72180a0b6a83506798bd35dc087bfa092003802a6169f041f
+    source_lines:
+    - 21
+  - key: subrule-6.paragraph-1
+    kind: paragraph
+    label: '1.'
+    parent_key: subrule-6
+    pinpoint: rule 74.11 (6), paragraph 1
+    text: 1. A draft order (Form 74I).
+    text_sha256: cd6e0a467f22b10b96a8077792c1746ab70e38300e3850c8f63de4a59901ccc0
+    source_lines:
+    - 22
+  - key: subrule-6.paragraph-2
+    kind: paragraph
+    label: '2.'
+    parent_key: subrule-6
+    pinpoint: rule 74.11 (6), paragraph 2
+    text: 2. Consent to the order in Form 74G from each person who is entitled to share in the distribution
+      of the estate.
+    text_sha256: 4e4c19275b7216375f883d791539a91198cd050b6f5537f711e2effbc7311e18
+    source_lines:
+    - 23
+  - key: subrule-6.paragraph-3
+    kind: paragraph
+    label: '3.'
+    parent_key: subrule-6
+    pinpoint: rule 74.11 (6), paragraph 3
+    text: 3. An affidavit (Form 4D) setting out,
+    text_sha256: 96b734ba108cd8fedc65ffecf68ff06ead4110b550af32f53cb952878b55aba6
+    source_lines:
+    - 24
+  - key: subrule-6.paragraph-3.paragraph-i
+    kind: paragraph
+    label: i.
+    parent_key: subrule-6.paragraph-3
+    pinpoint: rule 74.11 (6), paragraph 3/i
+    text: i. that the application identifies each of the persons entitled to share in the distribution
+      of the estate and the deceased’s last occupation,
+    text_sha256: d71a4af5e52efd595ad01db68090350363719598e384dac1b16f25ea50e89221
+    source_lines:
+    - 25
+  - key: subrule-6.paragraph-3.paragraph-ii
+    kind: paragraph
+    label: ii.
+    parent_key: subrule-6.paragraph-3
+    pinpoint: rule 74.11 (6), paragraph 3/ii
+    text: ii. the debts of the deceased at the time of death, including any obligations under an order
+      or support agreement, and, in respect of each debt, whether the debt has been paid,
+    text_sha256: ec9f7bd4a344ca40e21e16c5016e603f6997d73f8f163742223d9089a0154105
+    source_lines:
+    - 26
+  - key: subrule-6.paragraph-3.paragraph-iii
+    kind: paragraph
+    label: iii.
+    parent_key: subrule-6.paragraph-3
+    pinpoint: rule 74.11 (6), paragraph 3/iii
+    text: iii. whether the deceased operated a business at the time of death and, if so, whether any debts
+      of that business have been or may be claimed against the estate and a description of each such debt
+      and its amount,
+    text_sha256: 40a902ee75299056bf2f6f2c4f09bb53add863392075a69986a7b23787bbde1d
+    source_lines:
+    - 27
+  - key: subrule-6.paragraph-3.paragraph-iv
+    kind: paragraph
+    label: iv.
+    parent_key: subrule-6.paragraph-3
+    pinpoint: rule 74.11 (6), paragraph 3/iv
+    text: iv. if all the debts of the estate have not been paid,
+    text_sha256: 2e10d01279c93a312c932edcf88fa6d7a836a4486b6813f0437afc41a4410808
+    source_lines:
+    - 28
+  - key: subrule-6.paragraph-3.paragraph-iv.paragraph-a
+    kind: paragraph
+    label: A.
+    parent_key: subrule-6.paragraph-3.paragraph-iv
+    pinpoint: rule 74.11 (6), paragraph 3/iv/A
+    text: A. the value of the assets of the estate,
+    text_sha256: 6fabf1698d936dfb495ac6e11a9282054eec666fe6076b631799d3926e6d9e94
+    source_lines:
+    - 29
+  - key: subrule-6.paragraph-3.paragraph-iv.paragraph-b
+    kind: paragraph
+    label: B.
+    parent_key: subrule-6.paragraph-3.paragraph-iv
+    pinpoint: rule 74.11 (6), paragraph 3/iv/B
+    text: B. the particulars of each debt of the estate, including the debt amount and the name of the
+      creditor, and
+    text_sha256: b96a8dc44cf75824c14c3d11c4af663358199248e54a15737a2d100069e37ee5
+    source_lines:
+    - 30
+  - key: subrule-6.paragraph-3.paragraph-iv.paragraph-c
+    kind: paragraph
+    label: C.
+    parent_key: subrule-6.paragraph-3.paragraph-iv
+    pinpoint: rule 74.11 (6), paragraph 3/iv/C
+    text: C. with respect to each creditor, whether any arrangements have been made with the creditor
+      to pay the debt, and what security the applicant proposes to put in place in order to protect the
+      creditor,
+    text_sha256: a2bc8acbddb4b28205903761bfdb4d59a4643da6c074f02babf3aba45ba0c8c3
+    source_lines:
+    - 31
+  - key: subrule-6.paragraph-3.paragraph-v
+    kind: paragraph
+    label: v.
+    parent_key: subrule-6.paragraph-3
+    pinpoint: rule 74.11 (6), paragraph 3/v
+    text: v. whether the consents required by paragraph 2 are being filed together with the application,
+      and
+    text_sha256: db0a66c058421d67961fdda0775e86c4abac500915e1ef6ffce7ed91c3138e4b
+    source_lines:
+    - 32
+  - key: subrule-6.paragraph-3.paragraph-vi
+    kind: paragraph
+    label: vi.
+    parent_key: subrule-6.paragraph-3
+    pinpoint: rule 74.11 (6), paragraph 3/vi
+    text: vi. whether any of the persons entitled to share in the distribution of the estate is,
+    text_sha256: 64b256fc9d8896a9c154e25965ebc5b23b8507788074107237deabc8b79cf276
+    source_lines:
+    - 33
+  - key: subrule-6.paragraph-3.paragraph-vi.paragraph-a
+    kind: paragraph
+    label: A.
+    parent_key: subrule-6.paragraph-3.paragraph-vi
+    pinpoint: rule 74.11 (6), paragraph 3/vi/A
+    text: A. a minor, or
+    text_sha256: 215517dfbc355b9921e4943e656fda1d5ee346ca950f9d2d68fb617845556cf3
+    source_lines:
+    - 34
+  - key: subrule-6.paragraph-3.paragraph-vi.paragraph-b
+    kind: paragraph
+    label: B.
+    parent_key: subrule-6.paragraph-3.paragraph-vi
+    pinpoint: rule 74.11 (6), paragraph 3/vi/B
+    text: B. a person who is mentally incapable within the meaning of section 6 of the Substitute Decisions
+      Act, 1992 in respect of an issue in the proceeding and without a guardian or attorney acting under
+      a power of attorney with authority to act in the proceeding. O. Reg. 435/22, s. 2 (2); O. Reg. 388/23,
+      s. 4.
+    text_sha256: 747d28314f6ec13bbb954039677a08851e182811f7db04540bf7271130e3e370
+    source_lines:
+    - 35
+- number: '74.12'
+  title: Procedure on Applications for Certificates of Appointment of Estate Trustees
+  order: 603
+  status: in_force
+  text: |-
+    74.12 (1) If the registrar determines that a will or codicil has been deposited in the Superior Court of Justice that prevents confirmation under clause 16 (c) or (d) of the Estates Act, the registrar shall send a copy of the application, together with a notice in Form 74N, to the estate trustee named in the deposited will or codicil by regular lettermail to the last address on record with the court. O. Reg. 690/20, s. 4; O. Reg. 248/21, s. 14; O. Reg. 709/21, s. 13.
+    (2), (3) Revoked: O. Reg. 690/20, s. 4.
+    Establishing Date of Execution
+    (4) If a will is not dated or is dated imperfectly, the date of execution may be established by the evidence of an attesting witness or, where the evidence as to the date of execution cannot be obtained, evidence that the execution took place between two specific dates or that a search has been made and no will that could be of a later date has been found. O. Reg. 484/94, s. 12.
+    Registrar’s Notes
+    (5) If a judge makes an order voiding a devise or bequest of a beneficial interest under a will or codicil, or declaring that a person named in the application as a person who is entitled to share in the distribution of the estate does not have an interest in the estate, the registrar shall note that fact, and the date on which the order was made, on the certificate of appointment. O. Reg. 435/22, s. 3.
+    (6) Revoked: O. Reg. 435/22, s. 3.
+  text_sha256: 0894277b107bff3b36df575ae462ec54dec548615a0298fddbe5a0e0bdcc95dc
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK681
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 74.12 (1)
+    text: 74.12 (1) If the registrar determines that a will or codicil has been deposited in the Superior
+      Court of Justice that prevents confirmation under clause 16 (c) or (d) of the Estates Act, the registrar
+      shall send a copy of the application, together with a notice in Form 74N, to the estate trustee
+      named in the deposited will or codicil by regular lettermail to the last address on record with
+      the court. O. Reg. 690/20, s. 4; O. Reg. 248/21, s. 14; O. Reg. 709/21, s. 13.
+    text_sha256: 39979b8e2f198c7bd4097afe2348095de5ce3c7871ef6f30b621201b84a0bf33
+    source_lines:
+    - 1
+  - key: subrule-2-and-3
+    kind: subrule
+    label: (2), (3)
+    pinpoint: rule 74.12 (2), (3)
+    text: '(2), (3) Revoked: O. Reg. 690/20, s. 4.'
+    text_sha256: 9ea21f0ad597873ede157baef88016edb7be6e5b4296af19e456fce34c8b0616
+    source_lines:
+    - 2
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 74.12 (4)
+    heading: Establishing Date of Execution
+    heading_source_line: 3
+    text: (4) If a will is not dated or is dated imperfectly, the date of execution may be established
+      by the evidence of an attesting witness or, where the evidence as to the date of execution cannot
+      be obtained, evidence that the execution took place between two specific dates or that a search
+      has been made and no will that could be of a later date has been found. O. Reg. 484/94, s. 12.
+    text_sha256: 7e908744c323e29ff94ed3bc0e254e8651da42b74eb82656d51597ee96dff792
+    source_lines:
+    - 4
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 74.12 (5)
+    heading: Registrar’s Notes
+    heading_source_line: 5
+    text: (5) If a judge makes an order voiding a devise or bequest of a beneficial interest under a will
+      or codicil, or declaring that a person named in the application as a person who is entitled to share
+      in the distribution of the estate does not have an interest in the estate, the registrar shall note
+      that fact, and the date on which the order was made, on the certificate of appointment. O. Reg.
+      435/22, s. 3.
+    text_sha256: 0a073bfa3c2541c4faa676339ebd74b29d34148f2438ed5fcbc2f9f8a63c398b
+    source_lines:
+    - 6
+  - key: subrule-6
+    kind: subrule
+    label: (6)
+    pinpoint: rule 74.12 (6)
+    text: '(6) Revoked: O. Reg. 435/22, s. 3.'
+    text_sha256: 1d535e18dccd4ce3f3b0d9d31ec793112fa5260b88bbb7d0411e77d55f2db431
+    source_lines:
+    - 7
+- number: '74.13'
+  title: Deposit Equal to Tax
+  order: 604
+  status: in_force
+  text: |-
+    Deposit Payable at Time of Application
+    74.13 (1) The deposit equal to tax referred to in the Estate Administration Tax Act, 1998 shall be paid at the time an application for a certificate of appointment of estate trustee is made. O. Reg. 24/00, s. 14; O. Reg. 383/21, s. 16.
+    Exception
+    (2) The court may issue the certificate of appointment where the applicant,
+    (a) files with the court an affidavit as to the estimated value of the estate at the time of the application and pays the deposit equal to tax calculated on the estimated value; and
+    (b) provides an undertaking to the court that the applicant will, within six months after giving the undertaking, file a sworn statement of the total value of the estate and pay the additional tax payable if the actual value is higher than the estimated value. O. Reg. 24/00, s. 14.
+    (3) The court may issue the certificate of appointment without the payment of a deposit equal to tax if the applicant has obtained an order under subsection 4 (1) of the Estate Administration Tax Act, 1998. O. Reg. 24/00, s. 14.
+    (4) Where an undertaking given under subrule (2) is not fulfilled or the terms of an order under subsection 4 (1) of the Estate Administration Tax Act, 1998 are not complied with, the court may, on the request of the registrar, make an order for compliance. O. Reg. 24/00, s. 14.
+  text_sha256: 03efc0880cf1df6f3b2af5561527a53ff62cccf4f62c1597c8c028967f829aa3
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK682
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 74.13 (1)
+    heading: Deposit Payable at Time of Application
+    heading_source_line: 1
+    text: 74.13 (1) The deposit equal to tax referred to in the Estate Administration Tax Act, 1998 shall
+      be paid at the time an application for a certificate of appointment of estate trustee is made. O.
+      Reg. 24/00, s. 14; O. Reg. 383/21, s. 16.
+    text_sha256: d2a049160cf10f4110ca242f7181817633518cb7a3cc6d32a2667eee552eb048
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 74.13 (2)
+    heading: Exception
+    heading_source_line: 3
+    text: (2) The court may issue the certificate of appointment where the applicant,
+    text_sha256: b2c905f1045b6f4a87214f55748938c0750ed1c00583bd9701d351f5efb00e26
+    source_lines:
+    - 4
+  - key: subrule-2.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-2
+    pinpoint: rule 74.13 (2) (a)
+    text: (a) files with the court an affidavit as to the estimated value of the estate at the time of
+      the application and pays the deposit equal to tax calculated on the estimated value; and
+    text_sha256: 8d7b1e7d3ae386930525764745c1511f198ec392276f31373ef20d6f356299d1
+    source_lines:
+    - 5
+  - key: subrule-2.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-2
+    pinpoint: rule 74.13 (2) (b)
+    text: (b) provides an undertaking to the court that the applicant will, within six months after giving
+      the undertaking, file a sworn statement of the total value of the estate and pay the additional
+      tax payable if the actual value is higher than the estimated value. O. Reg. 24/00, s. 14.
+    text_sha256: 5f13895329c72fdcea0ec3456b3bbeb11542d0e61d5cb5341591b02505594c06
+    source_lines:
+    - 6
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 74.13 (3)
+    text: (3) The court may issue the certificate of appointment without the payment of a deposit equal
+      to tax if the applicant has obtained an order under subsection 4 (1) of the Estate Administration
+      Tax Act, 1998. O. Reg. 24/00, s. 14.
+    text_sha256: 55af1c3f890c5aa843f9ce9294bdc5264952b38bdb06188db1e771f0b79012e7
+    source_lines:
+    - 7
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 74.13 (4)
+    text: (4) Where an undertaking given under subrule (2) is not fulfilled or the terms of an order under
+      subsection 4 (1) of the Estate Administration Tax Act, 1998 are not complied with, the court may,
+      on the request of the registrar, make an order for compliance. O. Reg. 24/00, s. 14.
+    text_sha256: ae77014b9fe75847a9cdef8f274d8a252902bc52e7e367885990d6efc6d20e5c
+    source_lines:
+    - 8
+- number: '74.14'
+  title: Issuance of Certificate of Appointment of Estate Trustee
+  order: 605
+  status: in_force
+  text: |-
+    74.14 (1) The registrar may issue a certificate of appointment of estate trustee (Form 74C),
+    (a) if the registrar is satisfied that,
+    (i) issuance is not prevented under section 16 of the Estates Act,
+    (ii) the application for the certificate contains the information, evidence and supporting documentation required by these rules or under any Act, and
+    (iii) the applicant has met the requirements of subrule 74.13 (1) or (2), or has obtained an order under subsection 4 (1) of the Estate Administration Tax Act, 1998; or
+    (b) if directed to do so by a judge. O. Reg. 690/20, s. 5; O. Reg. 709/21, s. 14 (1).
+    Request by Registrar
+    (2) In making a determination for the purposes of clause (1) (a), the registrar may request that the applicant provide to the registrar any required information, or file any required evidence or documentation. O. Reg. 690/20, s. 5.
+    Refusal
+    (3) If the registrar is not satisfied that the conditions set out in clause (1) (a) have been met, the registrar shall, subject to subrule (4), refuse to issue the certificate. O. Reg. 690/20, s. 5.
+    Referral to Judge
+    (4) The registrar shall refer an application for a certificate of appointment of estate trustee to a judge for determination if, in the registrar’s opinion, the application raises an issue that requires determination by a judge. O. Reg. 690/20, s. 5.
+    Notice of Refusal
+    (5) If the registrar refuses under subrule (3) to issue the certificate, the registrar shall send a notice in Form 74O to the applicant or the applicant’s lawyer by,
+    (a) regular lettermail to the mailing address shown in the application; or
+    (b) email to the email address most recently indicated for the applicant or the applicant’s lawyer in the applicable court file, if any, or, in the case of a lawyer whose email address is not indicated in the court file, the email address for the lawyer as published on the Law Society of Ontario’s website. O. Reg. 690/20, s. 5; O. Reg. 709/21, s. 14 (2); O. Reg. 435/22, s. 4.
+  text_sha256: 830a55590931c17f867e691723109fe620bed8b3641e952df96170c090ef4118
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK683
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 74.14 (1)
+    text: 74.14 (1) The registrar may issue a certificate of appointment of estate trustee (Form 74C),
+    text_sha256: 567cfe27ba6a8d112cd7ffa2cd558d1ef07cef6ed5b80934d60bd85d2942477c
+    source_lines:
+    - 1
+  - key: subrule-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1
+    pinpoint: rule 74.14 (1) (a)
+    text: (a) if the registrar is satisfied that,
+    text_sha256: 4398bcff6cbf4e6809c6a58d40dcb48727040640b25389bf14cf717a8eff8b15
+    source_lines:
+    - 2
+  - key: subrule-1.clause-a.subclause-i
+    kind: subclause
+    label: (i)
+    parent_key: subrule-1.clause-a
+    pinpoint: rule 74.14 (1) (a) (i)
+    text: (i) issuance is not prevented under section 16 of the Estates Act,
+    text_sha256: c1ca5c5d92546cf06f66fe9d1f528fd3fd324ec8b1574a31e405892f27e6fc5e
+    source_lines:
+    - 3
+  - key: subrule-1.clause-a.subclause-ii
+    kind: subclause
+    label: (ii)
+    parent_key: subrule-1.clause-a
+    pinpoint: rule 74.14 (1) (a) (ii)
+    text: (ii) the application for the certificate contains the information, evidence and supporting documentation
+      required by these rules or under any Act, and
+    text_sha256: 2bb0f515081929eac256377b1b8057c200a14837435273738a67e4ef557490fc
+    source_lines:
+    - 4
+  - key: subrule-1.clause-a.subclause-iii
+    kind: subclause
+    label: (iii)
+    parent_key: subrule-1.clause-a
+    pinpoint: rule 74.14 (1) (a) (iii)
+    text: (iii) the applicant has met the requirements of subrule 74.13 (1) or (2), or has obtained an
+      order under subsection 4 (1) of the Estate Administration Tax Act, 1998; or
+    text_sha256: 2bd239cac104bf32b8792459e82b19efab02781e1350c667cce5ad45785778da
+    source_lines:
+    - 5
+  - key: subrule-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1
+    pinpoint: rule 74.14 (1) (b)
+    text: (b) if directed to do so by a judge. O. Reg. 690/20, s. 5; O. Reg. 709/21, s. 14 (1).
+    text_sha256: a97d5db2a934e3369e1cc6fdb564fdcae766357787e586a6c41be46ed0d9b8c9
+    source_lines:
+    - 6
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 74.14 (2)
+    heading: Request by Registrar
+    heading_source_line: 7
+    text: (2) In making a determination for the purposes of clause (1) (a), the registrar may request
+      that the applicant provide to the registrar any required information, or file any required evidence
+      or documentation. O. Reg. 690/20, s. 5.
+    text_sha256: 81a5ccb95c1850833f4f9df9995e739859b9ababe3bb7bc7192ee48fdd08fab2
+    source_lines:
+    - 8
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 74.14 (3)
+    heading: Refusal
+    heading_source_line: 9
+    text: (3) If the registrar is not satisfied that the conditions set out in clause (1) (a) have been
+      met, the registrar shall, subject to subrule (4), refuse to issue the certificate. O. Reg. 690/20,
+      s. 5.
+    text_sha256: 5ecbaca599ed54c0bf8ecd9271176a11af4289c3b4466bb4541f5f128065adb9
+    source_lines:
+    - 10
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 74.14 (4)
+    heading: Referral to Judge
+    heading_source_line: 11
+    text: (4) The registrar shall refer an application for a certificate of appointment of estate trustee
+      to a judge for determination if, in the registrar’s opinion, the application raises an issue that
+      requires determination by a judge. O. Reg. 690/20, s. 5.
+    text_sha256: 7cad9ba6c6755362877dabd4ca48e540504739f5d516ecce29ac76fd92838e3a
+    source_lines:
+    - 12
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 74.14 (5)
+    heading: Notice of Refusal
+    heading_source_line: 13
+    text: (5) If the registrar refuses under subrule (3) to issue the certificate, the registrar shall
+      send a notice in Form 74O to the applicant or the applicant’s lawyer by,
+    text_sha256: e4e97834e3ad65b44be326f03cbd3ea3df0a0dfbb0f22d7e49f16fdb14252125
+    source_lines:
+    - 14
+  - key: subrule-5.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-5
+    pinpoint: rule 74.14 (5) (a)
+    text: (a) regular lettermail to the mailing address shown in the application; or
+    text_sha256: 099d171d413d9b3df8132265722a12f6e2d4b1cf4a3f7963d955ff4cb809de11
+    source_lines:
+    - 15
+  - key: subrule-5.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-5
+    pinpoint: rule 74.14 (5) (b)
+    text: (b) email to the email address most recently indicated for the applicant or the applicant’s
+      lawyer in the applicable court file, if any, or, in the case of a lawyer whose email address is
+      not indicated in the court file, the email address for the lawyer as published on the Law Society
+      of Ontario’s website. O. Reg. 690/20, s. 5; O. Reg. 709/21, s. 14 (2); O. Reg. 435/22, s. 4.
+    text_sha256: 9b293bb884ed87c0c37236b6d5f2cc250ca3db2e162a30552275f940b3982b29
+    source_lines:
+    - 16
+- number: 74.14.1
+  title: Authentication of Certificate of Appointment
+  order: 606
+  status: in_force
+  text: |-
+    74.14.1 Authentication of a certificate of appointment issued under this Rule may be obtained by making a written request to the registrar of the court that issued the certificate of appointment for,
+    (a) a certificate of grant, to be signed by the registrar, if the authentication is intended for use in Canada; or
+    (b) an exemplification certificate, to be signed by the registrar and a judge of the court, if the authentication is intended for use outside Canada. O. Reg. 193/15, s. 11.
+  text_sha256: f39237493d33ad5d74c69bd48a9685b5c77dfa828f360bd220cf15b2a44df4ce
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK684
+  root_source_lines:
+  - 1
+  passages:
+  - key: clause-a
+    kind: clause
+    label: (a)
+    pinpoint: rule 74.14.1 (a)
+    text: (a) a certificate of grant, to be signed by the registrar, if the authentication is intended
+      for use in Canada; or
+    text_sha256: abf132224e70dd7331e6337e79584b6f3cebc5f06aaf1651225630c66f7450a8
+    source_lines:
+    - 2
+  - key: clause-b
+    kind: clause
+    label: (b)
+    pinpoint: rule 74.14.1 (b)
+    text: (b) an exemplification certificate, to be signed by the registrar and a judge of the court,
+      if the authentication is intended for use outside Canada. O. Reg. 193/15, s. 11.
+    text_sha256: be417b5c17364fa7b9ba666baf826a08751124d1b708170f2b6a4a1c25a6f848
+    source_lines:
+    - 3
+- number: 74.14.2
+  title: Confirmation of Estate Trustees
+  order: 607
+  status: in_force
+  text: |-
+    74.14.2 (1) This rule applies if,
+    (a) there has been a change of estate trustees as a result of,
+    (i) a devolution of executorship on the death of an estate trustee with a will,
+    (ii) the death of an estate trustee, if one or more surviving estate trustees continue to be authorized to act, or
+    (iii) a court order; or
+    (b) there has been no change of estate trustees. O. Reg. 193/15, s. 11.
+    (2) Confirmation of the status of a person as an estate trustee may be obtained by making a written request to the registrar of the court that issued the applicable certificate of appointment for a court status certificate providing the confirmation, to be signed by the registrar. O. Reg. 193/15, s. 11.
+    (3) If the request is for a court status certificate confirming the status of a person as an estate trustee by devolution of executorship on the death of an estate trustee with a will, the request shall be accompanied by,
+    (a) a copy, certified by the court, of every certificate of appointment of estate trustee issued in relation to that will and not subsequently revoked;
+    (b) a copy, certified by the court, of every certificate of appointment of estate trustee issued in relation to the deceased estate trustee’s will and not subsequently revoked; and
+    (c) an affidavit setting out the circumstances authorizing the person to act as an estate trustee, with proof of death of the deceased estate trustee attached as an exhibit to the affidavit. O. Reg. 193/15, s. 11.
+    (4) If the request is for a court status certificate confirming the status of a surviving estate trustee under a certificate of appointment of estate trustee with a will after the death of another estate trustee appointed by the same certificate of appointment, the request shall be accompanied by an affidavit confirming the death of the estate trustee and the circumstances under which the surviving estate trustee continues to be authorized to act, with proof of death of the deceased estate trustee attached as an exhibit to the affidavit. O. Reg. 193/15, s. 11.
+    (5) If the request is for a court status certificate confirming the person or persons acting as an estate trustee under a certificate of appointment after a court has ordered the appointment, removal or replacement of an estate trustee, the request shall be accompanied by a copy of the order. O. Reg. 193/15, s. 11.
+  text_sha256: 5ca16dbb204c159c75253d286f7015b237ef80da52cd78d6d9abe99126775bf8
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK685
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 74.14.2 (1)
+    text: 74.14.2 (1) This rule applies if,
+    text_sha256: 665fa4dc85bc2aa093b436f8810b2e8ef259672566fd58a1c4301e1aa562ffd5
+    source_lines:
+    - 1
+  - key: subrule-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1
+    pinpoint: rule 74.14.2 (1) (a)
+    text: (a) there has been a change of estate trustees as a result of,
+    text_sha256: e1b4ae4d3dcd3cb5f4276b9a399b1a587177b7e427de2ad031ba4bf085ac7229
+    source_lines:
+    - 2
+  - key: subrule-1.clause-a.subclause-i
+    kind: subclause
+    label: (i)
+    parent_key: subrule-1.clause-a
+    pinpoint: rule 74.14.2 (1) (a) (i)
+    text: (i) a devolution of executorship on the death of an estate trustee with a will,
+    text_sha256: 75f580a131a23490908237a705cfcbdf60b90a7d745b13484255081f16ea32f1
+    source_lines:
+    - 3
+  - key: subrule-1.clause-a.subclause-ii
+    kind: subclause
+    label: (ii)
+    parent_key: subrule-1.clause-a
+    pinpoint: rule 74.14.2 (1) (a) (ii)
+    text: (ii) the death of an estate trustee, if one or more surviving estate trustees continue to be
+      authorized to act, or
+    text_sha256: 3515e1c10190ce8ba4b5d65512137f86a6a944b6fcefc1d6c4062a751f17533e
+    source_lines:
+    - 4
+  - key: subrule-1.clause-a.subclause-iii
+    kind: subclause
+    label: (iii)
+    parent_key: subrule-1.clause-a
+    pinpoint: rule 74.14.2 (1) (a) (iii)
+    text: (iii) a court order; or
+    text_sha256: 39c1b98aa5cb7b6f693d6fb57c6947158a0c5c9876185aabc2db8b068073e0c8
+    source_lines:
+    - 5
+  - key: subrule-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1
+    pinpoint: rule 74.14.2 (1) (b)
+    text: (b) there has been no change of estate trustees. O. Reg. 193/15, s. 11.
+    text_sha256: 14dbc0c9951286b6555bd35b4bee199b3afa189e987e31312fe3918803ef6733
+    source_lines:
+    - 6
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 74.14.2 (2)
+    text: (2) Confirmation of the status of a person as an estate trustee may be obtained by making a
+      written request to the registrar of the court that issued the applicable certificate of appointment
+      for a court status certificate providing the confirmation, to be signed by the registrar. O. Reg.
+      193/15, s. 11.
+    text_sha256: 0da9595681167bfcd38855d3a96b25a97be39227ae85f17ae6f851b3e1dd84a0
+    source_lines:
+    - 7
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 74.14.2 (3)
+    text: (3) If the request is for a court status certificate confirming the status of a person as an
+      estate trustee by devolution of executorship on the death of an estate trustee with a will, the
+      request shall be accompanied by,
+    text_sha256: 574639b44d68e7cd8f720311e41a224ad9da6b8af64e664b7b58cb27f0d4192c
+    source_lines:
+    - 8
+  - key: subrule-3.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-3
+    pinpoint: rule 74.14.2 (3) (a)
+    text: (a) a copy, certified by the court, of every certificate of appointment of estate trustee issued
+      in relation to that will and not subsequently revoked;
+    text_sha256: 3958f879983dd45c4ac305db86a4fa6d6dda6bcea3872d4af30a8e4aa664dce6
+    source_lines:
+    - 9
+  - key: subrule-3.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-3
+    pinpoint: rule 74.14.2 (3) (b)
+    text: (b) a copy, certified by the court, of every certificate of appointment of estate trustee issued
+      in relation to the deceased estate trustee’s will and not subsequently revoked; and
+    text_sha256: d2feac08d969f822f57ce11dde846a4f38e1a7e7403f0545fc8e73a9aa9b2f66
+    source_lines:
+    - 10
+  - key: subrule-3.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-3
+    pinpoint: rule 74.14.2 (3) (c)
+    text: (c) an affidavit setting out the circumstances authorizing the person to act as an estate trustee,
+      with proof of death of the deceased estate trustee attached as an exhibit to the affidavit. O. Reg.
+      193/15, s. 11.
+    text_sha256: 7f968f6f585502b1bc79558854df44d04737ade40e9bac8e217d51a3951adb9c
+    source_lines:
+    - 11
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 74.14.2 (4)
+    text: (4) If the request is for a court status certificate confirming the status of a surviving estate
+      trustee under a certificate of appointment of estate trustee with a will after the death of another
+      estate trustee appointed by the same certificate of appointment, the request shall be accompanied
+      by an affidavit confirming the death of the estate trustee and the circumstances under which the
+      surviving estate trustee continues to be authorized to act, with proof of death of the deceased
+      estate trustee attached as an exhibit to the affidavit. O. Reg. 193/15, s. 11.
+    text_sha256: 15b62926a2df5a961b441a5d9c5887337269b7f9d3cd22733077caa75dd450ed
+    source_lines:
+    - 12
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 74.14.2 (5)
+    text: (5) If the request is for a court status certificate confirming the person or persons acting
+      as an estate trustee under a certificate of appointment after a court has ordered the appointment,
+      removal or replacement of an estate trustee, the request shall be accompanied by a copy of the order.
+      O. Reg. 193/15, s. 11.
+    text_sha256: 60e93209931437d194e8a9d1a21e0c7806676673b45d04093f6a03db338553fa
+    source_lines:
+    - 13
+- number: '74.15'
+  title: Orders for Assistance
+  order: 608
+  status: in_force
+  text: |-
+    Kinds of Orders
+    74.15 (1) In addition to a motion under section 9 of the Estates Act, any person who appears to have a financial interest in an estate may move,
+    Order to Accept or Refuse Appointment
+    (a) for an order requiring any person to accept or refuse an appointment as an estate trustee with a will;
+    (b) for an order requiring any person to accept or refuse an appointment as an estate trustee without a will;
+    Order to Consent or Object to Proposed Appointment
+    (c) for an order requiring any person to consent or object to a proposed appointment of an estate trustee;
+    Order to File Statement of Assets of the Estate
+    (d) for an order requiring an estate trustee to file with the court a statement of the nature and value, at the date of death, of each of the assets of the estate to be administered by the estate trustee;
+    Order for Further Particulars
+    (e) after receiving the statement described in clause (d), for an order for further particulars by supplementary affidavit or otherwise as the court directs;
+    Order to Beneficiary Witness
+    (f) for an order requiring a beneficiary or the spouse of a beneficiary who witnessed the will or codicil, or who signed the will or codicil for the testator, to satisfy the court that the beneficiary or spouse did not exercise improper or undue influence on the testator;
+    Order to Former Spouse
+    (g) for an order requiring a former spouse of the deceased to take part in a determination under subsection 17 (2) of the Succession Law Reform Act of the validity of the appointment of the former spouse as estate trustee, a devise or bequest of a beneficial interest to the former spouse or the conferring of a general or special power of appointment on him or her;
+    Order to Pass Accounts
+    (h) for an order requiring an estate trustee to pass accounts; and
+    Order for Other Matters
+    (i) for an order providing for any other matter that the court directs. O. Reg. 484/94, s. 12; O. Reg. 248/21, s. 11; O. Reg. 709/21, s. 15 (1-7).
+    Notice of motion
+    (2) A motion under subrule (1) may be made without notice, except a motion under clause (1) (e), which requires 10 days notice to the estate trustee. O. Reg. 484/94, s. 12.
+    Service
+    (3) An order referred to in subrule (1) and an order for production under section 9 of the Estates Act shall be served by personal service, by an alternative to personal service or as the court directs. O. Reg. 484/94, s. 12.
+    Examination
+    (4) The court may require any person to be examined under oath for the purpose of deciding a motion under subrule (1). O. Reg. 484/94, s. 12.
+    Form of Orders
+    (5) An order under subrule (1) shall be in Form 74I. O. Reg. 709/21, s. 15 (8).
+  text_sha256: c90e714c9be866f7c449de2dc89685955b8d28b74790431c7b21ae794c4282f1
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK686
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 74.15 (1)
+    heading: Kinds of Orders
+    heading_source_line: 1
+    text: 74.15 (1) In addition to a motion under section 9 of the Estates Act, any person who appears
+      to have a financial interest in an estate may move,
+    text_sha256: fb022b26f3daf67c830509439b5351103d65282978bc6ecbb5eaf8e98d7b370a
+    source_lines:
+    - 2
+  - key: subrule-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1
+    pinpoint: rule 74.15 (1) (a)
+    heading: Order to Accept or Refuse Appointment
+    heading_source_line: 3
+    text: (a) for an order requiring any person to accept or refuse an appointment as an estate trustee
+      with a will;
+    text_sha256: 68c872642959de8856fa18e7e9cf4e7a88710fd24355dd48c8e8eff748ed364d
+    source_lines:
+    - 4
+  - key: subrule-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1
+    pinpoint: rule 74.15 (1) (b)
+    text: (b) for an order requiring any person to accept or refuse an appointment as an estate trustee
+      without a will;
+    text_sha256: d4b71759aebf33d76ed5bb666f94eaf34bace8602ea75b957bb69e1dceb9893b
+    source_lines:
+    - 5
+  - key: subrule-1.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-1
+    pinpoint: rule 74.15 (1) (c)
+    heading: Order to Consent or Object to Proposed Appointment
+    heading_source_line: 6
+    text: (c) for an order requiring any person to consent or object to a proposed appointment of an estate
+      trustee;
+    text_sha256: b36e9047a119c758569a59f7bd2efbef80bd059e8f411cabd46b838016dbc954
+    source_lines:
+    - 7
+  - key: subrule-1.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-1
+    pinpoint: rule 74.15 (1) (d)
+    heading: Order to File Statement of Assets of the Estate
+    heading_source_line: 8
+    text: (d) for an order requiring an estate trustee to file with the court a statement of the nature
+      and value, at the date of death, of each of the assets of the estate to be administered by the estate
+      trustee;
+    text_sha256: 472da2dd7fd1bc613a85e16cef95baf87d5850ae12fbd3280d45bfade6e55a51
+    source_lines:
+    - 9
+  - key: subrule-1.clause-e
+    kind: clause
+    label: (e)
+    parent_key: subrule-1
+    pinpoint: rule 74.15 (1) (e)
+    heading: Order for Further Particulars
+    heading_source_line: 10
+    text: (e) after receiving the statement described in clause (d), for an order for further particulars
+      by supplementary affidavit or otherwise as the court directs;
+    text_sha256: 2954ef9ec2e98c9cf78304f6b951ff48fc74174350ec3a059b2f5735d19d6b70
+    source_lines:
+    - 11
+  - key: subrule-1.clause-f
+    kind: clause
+    label: (f)
+    parent_key: subrule-1
+    pinpoint: rule 74.15 (1) (f)
+    heading: Order to Beneficiary Witness
+    heading_source_line: 12
+    text: (f) for an order requiring a beneficiary or the spouse of a beneficiary who witnessed the will
+      or codicil, or who signed the will or codicil for the testator, to satisfy the court that the beneficiary
+      or spouse did not exercise improper or undue influence on the testator;
+    text_sha256: c0da24f32ebfb446dd85e1d3d338da53546944a840b6094323c47c3d0ddf14ca
+    source_lines:
+    - 13
+  - key: subrule-1.clause-g
+    kind: clause
+    label: (g)
+    parent_key: subrule-1
+    pinpoint: rule 74.15 (1) (g)
+    heading: Order to Former Spouse
+    heading_source_line: 14
+    text: (g) for an order requiring a former spouse of the deceased to take part in a determination under
+      subsection 17 (2) of the Succession Law Reform Act of the validity of the appointment of the former
+      spouse as estate trustee, a devise or bequest of a beneficial interest to the former spouse or the
+      conferring of a general or special power of appointment on him or her;
+    text_sha256: 4d9e0ce1373a70317ecf61262445d26049f3742665b4e167d8e85dc5ef89a016
+    source_lines:
+    - 15
+  - key: subrule-1.clause-h
+    kind: clause
+    label: (h)
+    parent_key: subrule-1
+    pinpoint: rule 74.15 (1) (h)
+    heading: Order to Pass Accounts
+    heading_source_line: 16
+    text: (h) for an order requiring an estate trustee to pass accounts; and
+    text_sha256: 4db36d759d67ca2f0e3d87c7ecd4675df92bf9801e551a63cf701c0d62251db7
+    source_lines:
+    - 17
+  - key: subrule-1.clause-i
+    kind: clause
+    label: (i)
+    parent_key: subrule-1
+    pinpoint: rule 74.15 (1) (i)
+    heading: Order for Other Matters
+    heading_source_line: 18
+    text: (i) for an order providing for any other matter that the court directs. O. Reg. 484/94, s. 12;
+      O. Reg. 248/21, s. 11; O. Reg. 709/21, s. 15 (1-7).
+    text_sha256: 03e24a51a6af123fbe130ef67e5a6429d2524ff62e92e80ba09b6ee7306a98e9
+    source_lines:
+    - 19
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 74.15 (2)
+    heading: Notice of motion
+    heading_source_line: 20
+    text: (2) A motion under subrule (1) may be made without notice, except a motion under clause (1)
+      (e), which requires 10 days notice to the estate trustee. O. Reg. 484/94, s. 12.
+    text_sha256: 4c236abc15496a0795e39993bdb7174a1f3c821b461d5fbaf61f835eca0334dd
+    source_lines:
+    - 21
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 74.15 (3)
+    heading: Service
+    heading_source_line: 22
+    text: (3) An order referred to in subrule (1) and an order for production under section 9 of the Estates
+      Act shall be served by personal service, by an alternative to personal service or as the court directs.
+      O. Reg. 484/94, s. 12.
+    text_sha256: 8e78b2a9048ddd561e5345a91043841dd5f9ad7a954ad43a808002f4649ec6b7
+    source_lines:
+    - 23
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 74.15 (4)
+    heading: Examination
+    heading_source_line: 24
+    text: (4) The court may require any person to be examined under oath for the purpose of deciding a
+      motion under subrule (1). O. Reg. 484/94, s. 12.
+    text_sha256: 73c74dbfa29552c65708f9e7a564d79e6ec2f4a17846c357ce73eb17f8eb078a
+    source_lines:
+    - 25
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 74.15 (5)
+    heading: Form of Orders
+    heading_source_line: 26
+    text: (5) An order under subrule (1) shall be in Form 74I. O. Reg. 709/21, s. 15 (8).
+    text_sha256: 2089331369a680f1ea9a474468ef52a7e6bb8a4f188ad98d01b17542208cecde
+    source_lines:
+    - 27
+- number: '74.16'
+  title: Passing of Estate Accounts
+  order: 609
+  status: in_force
+  text: 74.16 Rules 74.17 and 74.18 apply to accounts of estate trustees and, with necessary modifications,
+    to accounts of trustees other than estate trustees, persons acting under a power of attorney, guardians
+    of the property of mentally incapable persons, guardians of the property of a minor and persons having
+    similar duties who are directed by the court to prepare accounts relating to their management of assets
+    or money. O. Reg. 484/94, s. 12; O. Reg. 69/95, s. 13.
+  text_sha256: c118f1bc4a8135366c5f00abdee772db7a62da2433edb8d4eb8603d07b52e326
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK687
+- number: '74.17'
+  title: Form of Accounts
+  order: 610
+  status: in_force
+  text: |-
+    74.17 (1) Estate trustees shall keep accurate records of the assets and transactions in the estate and accounts filed with the court shall include,
+    (a) on a first passing of accounts, a statement of the assets at the date of death, cross-referenced to entries in the accounts that show the disposition or partial disposition of the assets;
+    (b) on any subsequent passing of accounts, a statement of the assets on the date the accounts for the period were opened, cross-referenced to entries in the accounts that show the disposition or partial disposition of the assets, and a statement of the investments, if any, on the date the accounts for the period were opened;
+    (c) an account of all money received, but excluding investment transactions recorded under clause (e);
+    (d) an account of all money disbursed, including payments for trustee’s compensation and payments made under a court order, but excluding investment transactions recorded under clause (e);
+    (e) where the estate trustee has made investments, an account setting out,
+    (i) all money paid out to purchase investments,
+    (ii) all money received by way of repayments or realization on the investments in whole or in part, and
+    (iii) the balance of all the investments in the estate at the closing date of the accounts;
+    (f) a statement of all the assets in the estate that are unrealized at the closing date of the accounts;
+    (g) a statement of all money and investments in the estate at the closing date of the accounts;
+    (h) a statement of all the liabilities of the estate, contingent or otherwise, at the closing date of the accounts;
+    (i) a statement of the compensation claimed by the estate trustee and, where the statement of compensation includes a management fee based on the value of the assets of the estate, a statement setting out the method of determining the value of the assets; and
+    (j) such other statements and information as the court requires. O. Reg. 484/94, s. 12.
+    (2) The accounts required by clauses (1) (c), (d) and (e) shall show the balance forward for each account. O. Reg. 484/94, s. 12.
+    (3) Where a will or trust deals separately with capital and income, the accounts shall be divided to show separately receipts and disbursements in respect of capital and income. O. Reg. 484/94, s. 12.
+  text_sha256: 064eab612fc01e6ee22bd9410661b1f1947953ebbe23633c64eabeb18128e0d3
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK688
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 74.17 (1)
+    text: 74.17 (1) Estate trustees shall keep accurate records of the assets and transactions in the
+      estate and accounts filed with the court shall include,
+    text_sha256: 0f51b5f86e80303a9aabf27897e675c63510960977de9e24f62ec8be845140b8
+    source_lines:
+    - 1
+  - key: subrule-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1
+    pinpoint: rule 74.17 (1) (a)
+    text: (a) on a first passing of accounts, a statement of the assets at the date of death, cross-referenced
+      to entries in the accounts that show the disposition or partial disposition of the assets;
+    text_sha256: 0aaaf5d3fcaff1bd2f7325a0a4d9484ab6890473aaec44849c949d6b3679149b
+    source_lines:
+    - 2
+  - key: subrule-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1
+    pinpoint: rule 74.17 (1) (b)
+    text: (b) on any subsequent passing of accounts, a statement of the assets on the date the accounts
+      for the period were opened, cross-referenced to entries in the accounts that show the disposition
+      or partial disposition of the assets, and a statement of the investments, if any, on the date the
+      accounts for the period were opened;
+    text_sha256: 80ce85c3e60bbc3bdea94b6fd858ab71e782c9ea791d347027fc732c032659bb
+    source_lines:
+    - 3
+  - key: subrule-1.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-1
+    pinpoint: rule 74.17 (1) (c)
+    text: (c) an account of all money received, but excluding investment transactions recorded under clause
+      (e);
+    text_sha256: 31349d4bc103f1395606c907a3570787badecb5164754997e5f000b169d145cf
+    source_lines:
+    - 4
+  - key: subrule-1.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-1
+    pinpoint: rule 74.17 (1) (d)
+    text: (d) an account of all money disbursed, including payments for trustee’s compensation and payments
+      made under a court order, but excluding investment transactions recorded under clause (e);
+    text_sha256: 690558c362164de547a3ae18c955f6d66799e0cd942c8ddab75643846850977b
+    source_lines:
+    - 5
+  - key: subrule-1.clause-e
+    kind: clause
+    label: (e)
+    parent_key: subrule-1
+    pinpoint: rule 74.17 (1) (e)
+    text: (e) where the estate trustee has made investments, an account setting out,
+    text_sha256: bdeabcf7274fd3ab4565f399b75748ca850491012a070e56a583fcfad2de1761
+    source_lines:
+    - 6
+  - key: subrule-1.clause-e.subclause-i
+    kind: subclause
+    label: (i)
+    parent_key: subrule-1.clause-e
+    pinpoint: rule 74.17 (1) (e) (i)
+    text: (i) all money paid out to purchase investments,
+    text_sha256: 435d1ada797fa8a706e51d7a38131612f7004fc4d5c0c7e16ffa2445f5016179
+    source_lines:
+    - 7
+  - key: subrule-1.clause-e.subclause-ii
+    kind: subclause
+    label: (ii)
+    parent_key: subrule-1.clause-e
+    pinpoint: rule 74.17 (1) (e) (ii)
+    text: (ii) all money received by way of repayments or realization on the investments in whole or in
+      part, and
+    text_sha256: 2b46d15fd1c175ce3dc0236449088e38a549c054bafccd51db413f93a613c141
+    source_lines:
+    - 8
+  - key: subrule-1.clause-e.subclause-iii
+    kind: subclause
+    label: (iii)
+    parent_key: subrule-1.clause-e
+    pinpoint: rule 74.17 (1) (e) (iii)
+    text: (iii) the balance of all the investments in the estate at the closing date of the accounts;
+    text_sha256: b0c5b508c141f6cba026338741b04392df2212167925e7c9761ab4019c61599e
+    source_lines:
+    - 9
+  - key: subrule-1.clause-f
+    kind: clause
+    label: (f)
+    parent_key: subrule-1
+    pinpoint: rule 74.17 (1) (f)
+    text: (f) a statement of all the assets in the estate that are unrealized at the closing date of the
+      accounts;
+    text_sha256: 87cf6c3dab4e02bd339fc2b0b4a50f6c2774c8ce3924e8a49b2a0b772052acdb
+    source_lines:
+    - 10
+  - key: subrule-1.clause-g
+    kind: clause
+    label: (g)
+    parent_key: subrule-1
+    pinpoint: rule 74.17 (1) (g)
+    text: (g) a statement of all money and investments in the estate at the closing date of the accounts;
+    text_sha256: 6c49e0c4e5ce19dbcc8131d81792d991d34c81cbae6b9d52d56a64e32bc3dff4
+    source_lines:
+    - 11
+  - key: subrule-1.clause-h
+    kind: clause
+    label: (h)
+    parent_key: subrule-1
+    pinpoint: rule 74.17 (1) (h)
+    text: (h) a statement of all the liabilities of the estate, contingent or otherwise, at the closing
+      date of the accounts;
+    text_sha256: 18dca17f9e915b23d8b25851ec6abc596b73fdcfea5b584ece04a88c16d1f005
+    source_lines:
+    - 12
+  - key: subrule-1.clause-i
+    kind: clause
+    label: (i)
+    parent_key: subrule-1
+    pinpoint: rule 74.17 (1) (i)
+    text: (i) a statement of the compensation claimed by the estate trustee and, where the statement of
+      compensation includes a management fee based on the value of the assets of the estate, a statement
+      setting out the method of determining the value of the assets; and
+    text_sha256: be98126acaaef18991394a8884c7a0e3158f2e53c5bc7c92993f6acfdca6f72e
+    source_lines:
+    - 13
+  - key: subrule-1.clause-j
+    kind: clause
+    label: (j)
+    parent_key: subrule-1
+    pinpoint: rule 74.17 (1) (j)
+    text: (j) such other statements and information as the court requires. O. Reg. 484/94, s. 12.
+    text_sha256: 5d208e1ae795127dbb36ca2d92a7c9423bb992414a295851cdfe47d458b93287
+    source_lines:
+    - 14
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 74.17 (2)
+    text: (2) The accounts required by clauses (1) (c), (d) and (e) shall show the balance forward for
+      each account. O. Reg. 484/94, s. 12.
+    text_sha256: d3ea207f5aeb9f22ffa7044838ed628397369e51a21b3550a5ca53b82c466077
+    source_lines:
+    - 15
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 74.17 (3)
+    text: (3) Where a will or trust deals separately with capital and income, the accounts shall be divided
+      to show separately receipts and disbursements in respect of capital and income. O. Reg. 484/94,
+      s. 12.
+    text_sha256: 3d77354eff77eed48f33b9bbb9d0c4833c95dbd45b7ea36b72ceee338fce9d2b
+    source_lines:
+    - 16
+- number: '74.18'
+  title: Application to Pass Accounts
+  order: 611
+  status: in_force
+  text: |-
+    Material to be Filed
+    74.18 (1) On the application of an estate trustee to pass accounts, the estate trustee shall file,
+    (a) the estate accounts for the relevant period verified by affidavit of the estate trustee (Form 74.43);
+    (b) a copy of the certificate of appointment of estate trustee;
+    (c) a copy of the latest judgment, if any, of the court relating to the passing of accounts. O. Reg. 484/94, s. 12; O. Reg. 383/21, s. 7.
+    Notice of Application
+    (2) On receiving the material referred to in subrule (1), the court shall issue a notice of the application to pass accounts (Form 74.44). O. Reg. 484/94, s. 12.
+    Service
+    (3) The applicant shall serve, by a method listed in subrule 74.04 (7), the notice of application and a copy of a draft of the judgment sought on each person who has a contingent or vested interest in the estate. O. Reg. 520/22, s. 5 (1).
+    (3.1) Where the Public Guardian and Trustee or the Children’s Lawyer represents a person who has a contingent or vested interest in the estate, the Public Guardian and Trustee or the Children’s Lawyer shall be served with the documents referred to in subrules (1) and (3). O. Reg. 377/95, s. 6.
+    (3.2) Where a person other than the Public Guardian and Trustee acts as an attorney under a continuing power of attorney for property or as a guardian of property for a person under disability who has a contingent or vested interest in the estate, the attorney or guardian shall be served with the documents referred to in subrules (1) and (3). O. Reg. 193/15, s. 12 (1).
+    (4) Where the person is served in Ontario, the documents shall be served at least 60 days before the hearing date specified in the notice of application. O. Reg. 484/94, s. 12; O. Reg. 55/12, s. 12 (1); O. Reg. 193/15, s. 12 (2).
+    (5) Where the person is served outside Ontario, the documents shall be served at least 75 days before the hearing date specified in the notice of application. O. Reg. 484/94, s. 12; O. Reg. 55/12, s. 12 (2); O. Reg. 193/15, s. 12 (3).
+    Person under Disability or Unknown
+    (6) If a person referred to in subrule (3) is under disability or is unknown, the court may appoint someone to represent the person on the passing of the accounts if,
+    (a) neither the Public Guardian and Trustee nor the Children’s Lawyer is authorized under any Act to represent the person; and
+    (b) there is no litigation guardian to act for the person on the passing of the accounts. O. Reg. 193/15, s. 12 (4).
+    Notice of Objection to Accounts
+    (7) A person who is served with documents under subrule (3) or (3.2) and who wishes to object to the accounts shall, at least 35 days before the hearing date specified in the notice of application, serve on the applicant, and file with proof of service, a notice of objection to accounts (Form 74.45). O. Reg. 193/15, s. 12 (4).
+    Request for Further Notice
+    (8) A person who is served with documents under subrule (3) or (3.2) and who does not object to the accounts but wishes to receive notice of any further step in the application, including a request for costs or a request for increased costs, shall, at least 35 days before the hearing date specified in the notice of application, serve on the applicant, and file with proof of service, a request for further notice in passing of accounts (Form 74.45.1). O. Reg. 193/15, s. 12 (4).
+    (8.1) Unless the court orders otherwise, a person who serves and files a request for further notice in passing of accounts is entitled to,
+    (a) receive notice of any further step in the application;
+    (b) receive any further document in the application;
+    (c) file material relating to costs under subrule (8.6), (11) or (11.2); and
+    (d) in the event of a hearing, be heard at the hearing, examine a witness and cross-examine on an affidavit, but with respect only to a request for increased costs under subrule (11). O. Reg. 193/15, s. 12 (4).
+    No Response
+    (8.2) Unless the court orders otherwise, a person who is served with documents under subrule (3) or (3.2) but does not serve and file either a notice of objection to accounts or a request for further notice in passing of accounts, is not entitled to,
+    (a) receive notice of any further step in the application;
+    (b) receive any further document in the application;
+    (c) file material on the application; or
+    (d) in the event of a hearing, be heard at the hearing, examine a witness or cross-examine on an affidavit. O. Reg. 193/15, s. 12 (4).
+    Response to Application — Public Guardian and Trustee or Children’s Lawyer
+    (8.3) If the Public Guardian and Trustee or the Children’s Lawyer is served with documents under subrule (3.1), the Public Guardian and Trustee or the Children’s Lawyer, as the case may be, shall, at least 30 days before the hearing date specified in the notice of application, serve on the applicant and file with proof of service,
+    (a) a notice of objection to accounts (Form 74.45);
+    (b) a request for further notice in passing of accounts (Form 74.45.1);
+    (c) a notice of no objection to accounts (Form 74.46); or
+    (d) a notice of non-participation in passing of accounts (Form 74.46.1). O. Reg. 193/15, s. 12 (4).
+    Withdrawal of Objection
+    (8.4) A person who wishes to withdraw a notice of objection to accounts shall, at least 15 days before the hearing date of the application, serve on the applicant, and file with proof of service, a notice of withdrawal of objection (Form 74.48). O. Reg. 193/15, s. 12 (4).
+    When Hearing not Required
+    (8.5) An applicant may seek judgment on the passing of accounts without a hearing under subrule (9) if,
+    (a) no notices of objection to accounts are filed; or
+    (b) every notice of objection to accounts that was filed is withdrawn before the deadline set out in that subrule. O. Reg. 193/15, s. 12 (4).
+    Request for Costs
+    (8.6) Subject to subrule (11), any person served with documents under subrule (3), (3.1) or (3.2) who wishes to seek costs shall, at least 10 days before the hearing date of the application, serve on the applicant a request for costs (Form 74.49 or 74.49.1) and file the request with proof of service. O. Reg. 193/15, s. 12 (4).
+    Judgment on Passing of Accounts Granted Without Hearing
+    (9) The court may grant a judgment on passing accounts without a hearing if, at least five days before the hearing date of the application, the applicant files with the court,
+    (a) a record containing,
+    (i) proof of service of the documents specified in subrule (3), (3.1) or (3.2) in Form 16B (affidavit of service) or 16B.1 (lawyer’s certificate of service),
+    (ii) the notices of no objection to accounts or notices of non-participation in passing of accounts of the Children’s Lawyer and Public Guardian and Trustee, if served,
+    (iii) an affidavit (Form 74.47) of the applicant or applicant’s lawyer stating that a copy of the accounts was provided to each person who was served with the notice of application and requested a copy, that the time for filing notices of objection to accounts has expired and that no notice of objection to accounts was received from any person served, or that, if a notice of objection was received, it was withdrawn as evidenced by a notice of withdrawal of objection (Form 74.48) attached to the affidavit,
+    (iv) requests (Form 74.49 or 74.49.1), if any, for costs of the persons served,
+    (iv.1) any requests for increased costs (Form 74.49.2 or 74.49.3), costs outlines (Form 57B) and responses to requests for increased costs received under subrule (11.2), and
+    (v) the certificate of a lawyer stating that all documents required by subclauses (i) to (iv.1) are included in the record;
+    (b) a draft of the judgment sought, in duplicate; and
+    (c) if the Children’s Lawyer or the Public Guardian and Trustee was served with documents under subrule (3.1) and did not serve a notice of non-participation in passing of accounts, a copy of the draft judgment approved by the Children’s Lawyer or the Public Guardian and Trustee, as the case may be. O. Reg. 484/94, s. 12; O. Reg. 69/95, ss. 19, 20; O. Reg. 332/96, s. 4 (2, 3); O. Reg. 575/07, s. 1; O. Reg. 193/15, s. 12 (5-9); O. Reg. 520/22, s. 5 (2).
+    Costs
+    (10) Where the court grants judgment on passing accounts without a hearing, the costs awarded shall be assessed in accordance with Tariff C, except as provided under subrules (11) to (11.4). O. Reg. 55/12, s. 12 (5); O. Reg. 193/15, s. 12 (10).
+    Request for Increased Costs
+    (11) Where the applicant or a person served with documents under subrule (3), (3.1) or (3.2) seeks costs greater than the amount allowed in Tariff C, he or she shall, before the deadline referred to in subrule (11.1), serve on the persons referred to in subrule (11.1),
+    (a) a request for increased costs (Form 74.49.2 or 74.49.3) specifying the amount of the costs being sought; and
+    (b) a costs outline (Form 57B). O. Reg. 55/12, s. 12 (5); O. Reg. 193/15, s. 12 (11).
+    (11.1) Unless the court orders otherwise, the documents referred to in subrule (11) shall be served on the applicant and on the following persons, as applicable, at least 15 days before the hearing date of the application:
+    1. Every person who has served and filed a notice of objection to accounts in accordance with subrule (7), even if he or she has since withdrawn it.
+    2. Every person who has served and filed a request for further notice in passing of accounts in accordance with subrule (8).
+    3. The Public Guardian and Trustee or Children’s Lawyer, as the case may be, if the Public Guardian and Trustee or the Children’s Lawyer was served with documents under subrule (3.1) and did not serve and file a notice of non-participation in passing of accounts. O. Reg. 193/15, s. 12 (12).
+    (11.2) Any objection or consent to a request for increased costs shall be made by returning the completed Form 74.49.2 or 74.49.3, as the case may be, to the person making the request so that he or she receives it at least 10 days before the hearing date of the application. O. Reg. 55/12, s. 12 (5); O. Reg. 193/15, s. 12 (13).
+    (11.3) Where a request for increased costs is served under subrule (11), the person making the request shall, at least five days before the hearing date of the application, file with the court a supplementary record containing,
+    (a) the documents served under that subrule, together with proof of service of those documents in Form 16B (affidavit of service) or 16B.1 (lawyer’s certificate of service); and
+    (b) an affidavit containing,
+    (i) a summary of the responses to the request for increased costs received under subrule (11.2), and a list of the persons who failed to respond, and
+    (ii) the factors that contributed to the increased costs. O. Reg. 55/12, s. 12 (5); O. Reg. 193/15, s. 12 (14); O. Reg. 520/22, s. 5 (3).
+    Judgment on Increased Costs Granted Without Hearing
+    (11.4) The court may, on consideration of the documents referred to in subrule (11.3), grant judgment on a request for increased costs without a hearing, and may, for the purpose, order the person making the request to provide any additional information that the court specifies. O. Reg. 55/12, s. 12 (5).
+    Contested Passing of Accounts (Hearing)
+    (11.5) If one or more notices of objection to accounts are filed and not withdrawn, the applicant shall, at least 10 days before the hearing date of the application, serve on the persons referred to in subrule (11.6),
+    (a) a consolidation of all the remaining notices of objection to accounts; and
+    (b) a reply to notice of objection to accounts (Form 74.49.4). O. Reg. 193/15, s. 12 (15); O. Reg. 72/25, s. 1 (1).
+    (11.6) The documents referred to in subrule (11.5) shall be served on,
+    (a) every person who has served and filed a notice of objection to accounts in accordance with subrule (7) and not withdrawn it;
+    (b) every person who has served and filed a request for further notice in passing of accounts in accordance with subrule (8); and
+    (c) the Public Guardian and Trustee or Children’s Lawyer, as the case may be, if the Public Guardian and Trustee or the Children’s Lawyer was served with documents under subrule (3.1) and did not serve and file a notice of non-participation in passing of accounts. O. Reg. 193/15, s. 12 (15).
+    (11.7) If the application to pass accounts proceeds to a hearing, the applicant shall, at least five days before the hearing date, file with the court a record containing,
+    (a) the application to pass accounts;
+    (b) the documents referred to in subrule (11.5) together with proof of service;
+    (c) any responses to the applicant’s reply to notice of objection to accounts by the persons on whom the reply was served;
+    (d) in the case of any notice of objection to accounts that is withdrawn after the documents referred to in subrule (11.5) were served and filed, a copy of the notice of withdrawal of objection (Form 74.48);
+    (e) the notices of non-participation in passing of accounts of the Public Guardian and Trustee and the Children’s Lawyer, if served;
+    (f) any requests for further notice in passing of accounts (Form 74.45.1);
+    (g) any requests for costs (Form 74.49 or 74.49.1) of persons served under subrule (11.5);
+    (h) any requests for increased costs (Form 74.49.2 or 74.49.3), costs outlines (Form 57B) and responses to requests for increased costs received under subrule (11.2); and
+    (i) a draft order for directions or of the judgment sought, as the case may be. O. Reg. 193/15, s. 12 (15); O. Reg. 72/25, s. 1 (2).
+    (11.8) If the applicant and every person referred to under subrule (11.6), as applicable, agree to all of the terms of a draft order, the applicant shall indicate that it is a joint draft order. O. Reg. 193/15, s. 12 (15).
+    (11.9) If the applicant and every person referred to under subrule (11.6), as applicable, fail to agree to all of the terms of a draft order,
+    (a) the applicant shall indicate that it is the applicant’s draft order; and
+    (b) any person referred to in clause (11.6) (a) may file an alternative draft order at least three days before the hearing date of the application or, with leave of the court, at the hearing. O. Reg. 193/15, s. 12 (15).
+    (12) No objection shall be raised at a hearing on a passing of accounts that was not raised in a notice of objection to accounts, unless the court orders otherwise. O. Reg. 484/94, s. 12; O. Reg. 55/12, s. 12 (6).
+    (13) At the hearing, the court may assess, or refer to an assessment officer, any bill of costs, account or charge of lawyers employed by the applicant or by a person who filed a notice of objection or a request for further notice in passing of accounts. O. Reg. 193/15, s. 12 (16).
+    Trial may be Directed
+    (13.1) On the hearing of the application, the court may order that the application or any issue proceed to trial and give such directions as are just, including directions,
+    (a) respecting the issues to be tried and each party’s position on each issue;
+    (b) respecting the timing and scope of any applicable disclosure;
+    (c) respecting the witnesses each party intends to call, the issues to be addressed by each witness and the length of each witness’ testimony; and
+    (d) respecting the procedure to be followed at the trial, including methods of adducing evidence. O. Reg. 193/15, s. 12 (17).
+    Directions regarding mediation
+    (13.2) In making an order under subrule (13.1), the court may, in addition to giving any direction under that subrule,
+    (a) give any direction that may be given under subrule 75.1.05 (4), in the case of a proceeding that is subject to Rule 75.1 (mandatory mediation); or
+    (b) in the case of a proceeding that is not subject to Rule 75.1, order that a mediation session be conducted in accordance with Rule 75.2, and, for the purpose, give any direction that may be given under subrule 75.1.05 (4). O. Reg. 193/15, s. 12 (17).
+    Form of Judgment
+    (14) The judgment on a passing of accounts shall be in Form 74.50 or 74.51. O. Reg. 484/94, s. 12.
+  text_sha256: 85992b7d68647f7deb1f624c369efdd2b02a02fc7da8f3941c22cfc5d3c539a1
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK689
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 74.18 (1)
+    heading: Material to be Filed
+    heading_source_line: 1
+    text: 74.18 (1) On the application of an estate trustee to pass accounts, the estate trustee shall
+      file,
+    text_sha256: c21da249f6cd9ba52067b55b2075c9727f658405cf9da8563eb8948f324082d8
+    source_lines:
+    - 2
+  - key: subrule-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1
+    pinpoint: rule 74.18 (1) (a)
+    text: (a) the estate accounts for the relevant period verified by affidavit of the estate trustee
+      (Form 74.43);
+    text_sha256: 9b367d83741c92cb1f39a7a7b7652a404c1b8eb2e7efe5a52c91dc40f2eb7470
+    source_lines:
+    - 3
+  - key: subrule-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1
+    pinpoint: rule 74.18 (1) (b)
+    text: (b) a copy of the certificate of appointment of estate trustee;
+    text_sha256: 31f41fd9624c70963c7060a588f6c43f2d841657391a54189ca831f4d3f9d0f0
+    source_lines:
+    - 4
+  - key: subrule-1.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-1
+    pinpoint: rule 74.18 (1) (c)
+    text: (c) a copy of the latest judgment, if any, of the court relating to the passing of accounts.
+      O. Reg. 484/94, s. 12; O. Reg. 383/21, s. 7.
+    text_sha256: 2cb33288ba3721acb690b349f26579f581d252e79f544076ce5efa328b156e71
+    source_lines:
+    - 5
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 74.18 (2)
+    heading: Notice of Application
+    heading_source_line: 6
+    text: (2) On receiving the material referred to in subrule (1), the court shall issue a notice of
+      the application to pass accounts (Form 74.44). O. Reg. 484/94, s. 12.
+    text_sha256: 141c9191de473c7e861e10a32a9c258825fdb32b69d6ae38d10cde6b0677737d
+    source_lines:
+    - 7
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 74.18 (3)
+    heading: Service
+    heading_source_line: 8
+    text: (3) The applicant shall serve, by a method listed in subrule 74.04 (7), the notice of application
+      and a copy of a draft of the judgment sought on each person who has a contingent or vested interest
+      in the estate. O. Reg. 520/22, s. 5 (1).
+    text_sha256: 0c2e482c6f65c1bc051f3d9e8ddaa16a3491e6ae88a6dcf605b77c7d41df21da
+    source_lines:
+    - 9
+  - key: subrule-3-1
+    kind: subrule
+    label: (3.1)
+    pinpoint: rule 74.18 (3.1)
+    text: (3.1) Where the Public Guardian and Trustee or the Children’s Lawyer represents a person who
+      has a contingent or vested interest in the estate, the Public Guardian and Trustee or the Children’s
+      Lawyer shall be served with the documents referred to in subrules (1) and (3). O. Reg. 377/95, s.
+      6.
+    text_sha256: 11c5f515a61fd50393f3076281033bd44f44babdd2a91eb4458120917375b873
+    source_lines:
+    - 10
+  - key: subrule-3-2
+    kind: subrule
+    label: (3.2)
+    pinpoint: rule 74.18 (3.2)
+    text: (3.2) Where a person other than the Public Guardian and Trustee acts as an attorney under a
+      continuing power of attorney for property or as a guardian of property for a person under disability
+      who has a contingent or vested interest in the estate, the attorney or guardian shall be served
+      with the documents referred to in subrules (1) and (3). O. Reg. 193/15, s. 12 (1).
+    text_sha256: 4e3fe2dfc80ed5c73cb2c0dfa6ac7aa18f88853ee29104a1e61f0bce72c1d56e
+    source_lines:
+    - 11
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 74.18 (4)
+    text: (4) Where the person is served in Ontario, the documents shall be served at least 60 days before
+      the hearing date specified in the notice of application. O. Reg. 484/94, s. 12; O. Reg. 55/12, s.
+      12 (1); O. Reg. 193/15, s. 12 (2).
+    text_sha256: 72f74e4e4835d648b2e7dc63efb3e02223d07cb97fd5034e7070a20dc3d62379
+    source_lines:
+    - 12
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 74.18 (5)
+    text: (5) Where the person is served outside Ontario, the documents shall be served at least 75 days
+      before the hearing date specified in the notice of application. O. Reg. 484/94, s. 12; O. Reg. 55/12,
+      s. 12 (2); O. Reg. 193/15, s. 12 (3).
+    text_sha256: 31c3c3e9c00578d10794ae5d446682463c1cea312fb3e56e54765e4d3c2fb140
+    source_lines:
+    - 13
+  - key: subrule-6
+    kind: subrule
+    label: (6)
+    pinpoint: rule 74.18 (6)
+    heading: Person under Disability or Unknown
+    heading_source_line: 14
+    text: (6) If a person referred to in subrule (3) is under disability or is unknown, the court may
+      appoint someone to represent the person on the passing of the accounts if,
+    text_sha256: 7cf4d02a31099986130663730a121f48a8499155d02fb6a3f4eea01ea41332d0
+    source_lines:
+    - 15
+  - key: subrule-6.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-6
+    pinpoint: rule 74.18 (6) (a)
+    text: (a) neither the Public Guardian and Trustee nor the Children’s Lawyer is authorized under any
+      Act to represent the person; and
+    text_sha256: 435b4fc6b6892e284d6e99aa7308e907ed90a47f7ff3f68f238164e5723720ab
+    source_lines:
+    - 16
+  - key: subrule-6.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-6
+    pinpoint: rule 74.18 (6) (b)
+    text: (b) there is no litigation guardian to act for the person on the passing of the accounts. O.
+      Reg. 193/15, s. 12 (4).
+    text_sha256: 409c04e916db6ab6b25ea3afeafb2c16f4a931eab85ded945acdb782718ee3a7
+    source_lines:
+    - 17
+  - key: subrule-7
+    kind: subrule
+    label: (7)
+    pinpoint: rule 74.18 (7)
+    heading: Notice of Objection to Accounts
+    heading_source_line: 18
+    text: (7) A person who is served with documents under subrule (3) or (3.2) and who wishes to object
+      to the accounts shall, at least 35 days before the hearing date specified in the notice of application,
+      serve on the applicant, and file with proof of service, a notice of objection to accounts (Form
+      74.45). O. Reg. 193/15, s. 12 (4).
+    text_sha256: e4caa2604c28eb07c82d2f110d3dafe07bc5bf22c6fe1cd9b45c95786c14b38c
+    source_lines:
+    - 19
+  - key: subrule-8
+    kind: subrule
+    label: (8)
+    pinpoint: rule 74.18 (8)
+    heading: Request for Further Notice
+    heading_source_line: 20
+    text: (8) A person who is served with documents under subrule (3) or (3.2) and who does not object
+      to the accounts but wishes to receive notice of any further step in the application, including a
+      request for costs or a request for increased costs, shall, at least 35 days before the hearing date
+      specified in the notice of application, serve on the applicant, and file with proof of service,
+      a request for further notice in passing of accounts (Form 74.45.1). O. Reg. 193/15, s. 12 (4).
+    text_sha256: 20ae6a4855d97d6173eb6efb69a5eccf0a3db3a88c6ae85dbed934ab1f8a5c4b
+    source_lines:
+    - 21
+  - key: subrule-8-1
+    kind: subrule
+    label: (8.1)
+    pinpoint: rule 74.18 (8.1)
+    text: (8.1) Unless the court orders otherwise, a person who serves and files a request for further
+      notice in passing of accounts is entitled to,
+    text_sha256: 30373368a4ef3e7530d7a04cf2eb4536e5eb00f33ef0d50690bd52f10a9e6ca9
+    source_lines:
+    - 22
+  - key: subrule-8-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-8-1
+    pinpoint: rule 74.18 (8.1) (a)
+    text: (a) receive notice of any further step in the application;
+    text_sha256: 2e2427027b7700a4ea0847c85764a07cb1999f6090d3bd52d1deae22d4e4218d
+    source_lines:
+    - 23
+  - key: subrule-8-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-8-1
+    pinpoint: rule 74.18 (8.1) (b)
+    text: (b) receive any further document in the application;
+    text_sha256: 5d82b37b1db0ef9d535d991535c73427f43d30710847d02a739db33e5645ee75
+    source_lines:
+    - 24
+  - key: subrule-8-1.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-8-1
+    pinpoint: rule 74.18 (8.1) (c)
+    text: (c) file material relating to costs under subrule (8.6), (11) or (11.2); and
+    text_sha256: 04657e19c9f3a58312c4138681824cde4c197e40853aa57153511eacef439094
+    source_lines:
+    - 25
+  - key: subrule-8-1.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-8-1
+    pinpoint: rule 74.18 (8.1) (d)
+    text: (d) in the event of a hearing, be heard at the hearing, examine a witness and cross-examine
+      on an affidavit, but with respect only to a request for increased costs under subrule (11). O. Reg.
+      193/15, s. 12 (4).
+    text_sha256: 68a2c197ae4b5831b4fe071b2bdd7bfc317ef2700ee6e0c4aef809174287c6d6
+    source_lines:
+    - 26
+  - key: subrule-8-2
+    kind: subrule
+    label: (8.2)
+    pinpoint: rule 74.18 (8.2)
+    heading: No Response
+    heading_source_line: 27
+    text: (8.2) Unless the court orders otherwise, a person who is served with documents under subrule
+      (3) or (3.2) but does not serve and file either a notice of objection to accounts or a request for
+      further notice in passing of accounts, is not entitled to,
+    text_sha256: 4f2f3bd65222840eee1d3e2cd0c1cf9abf14c3b3ea5fd2ffd6cbe5efcc12de6b
+    source_lines:
+    - 28
+  - key: subrule-8-2.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-8-2
+    pinpoint: rule 74.18 (8.2) (a)
+    text: (a) receive notice of any further step in the application;
+    text_sha256: 2e2427027b7700a4ea0847c85764a07cb1999f6090d3bd52d1deae22d4e4218d
+    source_lines:
+    - 29
+  - key: subrule-8-2.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-8-2
+    pinpoint: rule 74.18 (8.2) (b)
+    text: (b) receive any further document in the application;
+    text_sha256: 5d82b37b1db0ef9d535d991535c73427f43d30710847d02a739db33e5645ee75
+    source_lines:
+    - 30
+  - key: subrule-8-2.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-8-2
+    pinpoint: rule 74.18 (8.2) (c)
+    text: (c) file material on the application; or
+    text_sha256: ce619c8267ba0048b45877f7b40ea02a489fba8ca03b6cbcc218fc7c1ad35252
+    source_lines:
+    - 31
+  - key: subrule-8-2.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-8-2
+    pinpoint: rule 74.18 (8.2) (d)
+    text: (d) in the event of a hearing, be heard at the hearing, examine a witness or cross-examine on
+      an affidavit. O. Reg. 193/15, s. 12 (4).
+    text_sha256: c92d9a42ca1c3c77f272d8116588ce9a21444c41ca48022d2b1f45492a413c24
+    source_lines:
+    - 32
+  - key: subrule-8-3
+    kind: subrule
+    label: (8.3)
+    pinpoint: rule 74.18 (8.3)
+    heading: Response to Application — Public Guardian and Trustee or Children’s Lawyer
+    heading_source_line: 33
+    text: (8.3) If the Public Guardian and Trustee or the Children’s Lawyer is served with documents under
+      subrule (3.1), the Public Guardian and Trustee or the Children’s Lawyer, as the case may be, shall,
+      at least 30 days before the hearing date specified in the notice of application, serve on the applicant
+      and file with proof of service,
+    text_sha256: a2d2b8d6e3bb60674b3ff9c0d14ecad51f75ab41c886ab35178e403c82ea0174
+    source_lines:
+    - 34
+  - key: subrule-8-3.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-8-3
+    pinpoint: rule 74.18 (8.3) (a)
+    text: (a) a notice of objection to accounts (Form 74.45);
+    text_sha256: 7ae2c44187a558d66a1bf3ed66b5c55f2b226b5647067414ec8bc6ad2b311c8c
+    source_lines:
+    - 35
+  - key: subrule-8-3.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-8-3
+    pinpoint: rule 74.18 (8.3) (b)
+    text: (b) a request for further notice in passing of accounts (Form 74.45.1);
+    text_sha256: 1bcaf794f6283a64aa6a18f0dcb65a76ec302bc38e13ec46a1ec491d42f37d69
+    source_lines:
+    - 36
+  - key: subrule-8-3.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-8-3
+    pinpoint: rule 74.18 (8.3) (c)
+    text: (c) a notice of no objection to accounts (Form 74.46); or
+    text_sha256: fe56dfca2c1011fd2ad888a54cf6182f718f39fba85e01ce55e3862387619335
+    source_lines:
+    - 37
+  - key: subrule-8-3.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-8-3
+    pinpoint: rule 74.18 (8.3) (d)
+    text: (d) a notice of non-participation in passing of accounts (Form 74.46.1). O. Reg. 193/15, s.
+      12 (4).
+    text_sha256: ef126718ef135bdc33cbcc68a9efc2b998d0c2271e80007030901e2f88106c5a
+    source_lines:
+    - 38
+  - key: subrule-8-4
+    kind: subrule
+    label: (8.4)
+    pinpoint: rule 74.18 (8.4)
+    heading: Withdrawal of Objection
+    heading_source_line: 39
+    text: (8.4) A person who wishes to withdraw a notice of objection to accounts shall, at least 15 days
+      before the hearing date of the application, serve on the applicant, and file with proof of service,
+      a notice of withdrawal of objection (Form 74.48). O. Reg. 193/15, s. 12 (4).
+    text_sha256: ca7803c601fcc2775e132719bd9b60cfe4f9962134179b223ab287030e19925d
+    source_lines:
+    - 40
+  - key: subrule-8-5
+    kind: subrule
+    label: (8.5)
+    pinpoint: rule 74.18 (8.5)
+    heading: When Hearing not Required
+    heading_source_line: 41
+    text: (8.5) An applicant may seek judgment on the passing of accounts without a hearing under subrule
+      (9) if,
+    text_sha256: f54a03e9f869f71ebdc1dff9b8a6556e33ac60e839329e7ce67aaf893c308617
+    source_lines:
+    - 42
+  - key: subrule-8-5.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-8-5
+    pinpoint: rule 74.18 (8.5) (a)
+    text: (a) no notices of objection to accounts are filed; or
+    text_sha256: 0171ac051690f5654d64815bf1c841c7b1b598569ce1b32ae7c7bcbbedc01ede
+    source_lines:
+    - 43
+  - key: subrule-8-5.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-8-5
+    pinpoint: rule 74.18 (8.5) (b)
+    text: (b) every notice of objection to accounts that was filed is withdrawn before the deadline set
+      out in that subrule. O. Reg. 193/15, s. 12 (4).
+    text_sha256: bff5eb7277a15d51eb03621b8f93c2a38ce5b6bbf76ecdab8675cc5dc8463e91
+    source_lines:
+    - 44
+  - key: subrule-8-6
+    kind: subrule
+    label: (8.6)
+    pinpoint: rule 74.18 (8.6)
+    heading: Request for Costs
+    heading_source_line: 45
+    text: (8.6) Subject to subrule (11), any person served with documents under subrule (3), (3.1) or
+      (3.2) who wishes to seek costs shall, at least 10 days before the hearing date of the application,
+      serve on the applicant a request for costs (Form 74.49 or 74.49.1) and file the request with proof
+      of service. O. Reg. 193/15, s. 12 (4).
+    text_sha256: 01bd5c055836078e5bbb10243dff6c7f37ea8b228f89f33d3cceef8f0aa0fa97
+    source_lines:
+    - 46
+  - key: subrule-9
+    kind: subrule
+    label: (9)
+    pinpoint: rule 74.18 (9)
+    heading: Judgment on Passing of Accounts Granted Without Hearing
+    heading_source_line: 47
+    text: (9) The court may grant a judgment on passing accounts without a hearing if, at least five days
+      before the hearing date of the application, the applicant files with the court,
+    text_sha256: ec6e9ceea2b8d60f47c1a6974d6cf7e7532a1b41bf38ac2f444cb24fc63d3ed7
+    source_lines:
+    - 48
+  - key: subrule-9.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-9
+    pinpoint: rule 74.18 (9) (a)
+    text: (a) a record containing,
+    text_sha256: dd71ce37226c70ac2b517c77c9f0e03e96c53deb775e4d62772ba14da5c35ff6
+    source_lines:
+    - 49
+  - key: subrule-9.clause-a.subclause-i
+    kind: subclause
+    label: (i)
+    parent_key: subrule-9.clause-a
+    pinpoint: rule 74.18 (9) (a) (i)
+    text: (i) proof of service of the documents specified in subrule (3), (3.1) or (3.2) in Form 16B (affidavit
+      of service) or 16B.1 (lawyer’s certificate of service),
+    text_sha256: dcdd18b58d0200cab7d5eabf574c2c2ddae1bc54c4bb6203f7aa2fcc11aa5f9d
+    source_lines:
+    - 50
+  - key: subrule-9.clause-a.subclause-ii
+    kind: subclause
+    label: (ii)
+    parent_key: subrule-9.clause-a
+    pinpoint: rule 74.18 (9) (a) (ii)
+    text: (ii) the notices of no objection to accounts or notices of non-participation in passing of accounts
+      of the Children’s Lawyer and Public Guardian and Trustee, if served,
+    text_sha256: 2f462ff0d8c962f0ec966e8d2e413d3fe8611af6176befbfd647659bac3f2209
+    source_lines:
+    - 51
+  - key: subrule-9.clause-a.subclause-iii
+    kind: subclause
+    label: (iii)
+    parent_key: subrule-9.clause-a
+    pinpoint: rule 74.18 (9) (a) (iii)
+    text: (iii) an affidavit (Form 74.47) of the applicant or applicant’s lawyer stating that a copy of
+      the accounts was provided to each person who was served with the notice of application and requested
+      a copy, that the time for filing notices of objection to accounts has expired and that no notice
+      of objection to accounts was received from any person served, or that, if a notice of objection
+      was received, it was withdrawn as evidenced by a notice of withdrawal of objection (Form 74.48)
+      attached to the affidavit,
+    text_sha256: f61d0269cebb6a16c24cfb6e55e035a1e13dff2f39f8cd581909abfaf804902c
+    source_lines:
+    - 52
+  - key: subrule-9.clause-a.subclause-iv
+    kind: subclause
+    label: (iv)
+    parent_key: subrule-9.clause-a
+    pinpoint: rule 74.18 (9) (a) (iv)
+    text: (iv) requests (Form 74.49 or 74.49.1), if any, for costs of the persons served,
+    text_sha256: b0972755c59e791353b7b4a6c8c2f41338b68b9d44df27efbae264c46e68ce94
+    source_lines:
+    - 53
+  - key: subrule-9.clause-a.subclause-iv-1
+    kind: subclause
+    label: (iv.1)
+    parent_key: subrule-9.clause-a
+    pinpoint: rule 74.18 (9) (a) (iv.1)
+    text: (iv.1) any requests for increased costs (Form 74.49.2 or 74.49.3), costs outlines (Form 57B)
+      and responses to requests for increased costs received under subrule (11.2), and
+    text_sha256: 07c719f528bb9b28956ad8665a588dc3aad9242931e7f4f3451fcdd6ada4e1f7
+    source_lines:
+    - 54
+  - key: subrule-9.clause-a.subclause-v
+    kind: subclause
+    label: (v)
+    parent_key: subrule-9.clause-a
+    pinpoint: rule 74.18 (9) (a) (v)
+    text: (v) the certificate of a lawyer stating that all documents required by subclauses (i) to (iv.1)
+      are included in the record;
+    text_sha256: d47d6c2995c6a1cba78b7f109a7aaa2ea96eaf277c8fba3e139ba6f7907f7b5c
+    source_lines:
+    - 55
+  - key: subrule-9.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-9
+    pinpoint: rule 74.18 (9) (b)
+    text: (b) a draft of the judgment sought, in duplicate; and
+    text_sha256: b88050be75c96b6ab29999de875272f49c5fa1f405aa01fc017a77ce0e2c2d21
+    source_lines:
+    - 56
+  - key: subrule-9.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-9
+    pinpoint: rule 74.18 (9) (c)
+    text: (c) if the Children’s Lawyer or the Public Guardian and Trustee was served with documents under
+      subrule (3.1) and did not serve a notice of non-participation in passing of accounts, a copy of
+      the draft judgment approved by the Children’s Lawyer or the Public Guardian and Trustee, as the
+      case may be. O. Reg. 484/94, s. 12; O. Reg. 69/95, ss. 19, 20; O. Reg. 332/96, s. 4 (2, 3); O. Reg.
+      575/07, s. 1; O. Reg. 193/15, s. 12 (5-9); O. Reg. 520/22, s. 5 (2).
+    text_sha256: 0b87a5f07a79592c20de9ab5bc1126571668be390050ef7d0bc5b6508ea1ec7b
+    source_lines:
+    - 57
+  - key: subrule-10
+    kind: subrule
+    label: (10)
+    pinpoint: rule 74.18 (10)
+    heading: Costs
+    heading_source_line: 58
+    text: (10) Where the court grants judgment on passing accounts without a hearing, the costs awarded
+      shall be assessed in accordance with Tariff C, except as provided under subrules (11) to (11.4).
+      O. Reg. 55/12, s. 12 (5); O. Reg. 193/15, s. 12 (10).
+    text_sha256: 8fabc6636c3347f562b8c46f3113f1578e8559a73be6050955de4ee56bbe2469
+    source_lines:
+    - 59
+  - key: subrule-11
+    kind: subrule
+    label: (11)
+    pinpoint: rule 74.18 (11)
+    heading: Request for Increased Costs
+    heading_source_line: 60
+    text: (11) Where the applicant or a person served with documents under subrule (3), (3.1) or (3.2)
+      seeks costs greater than the amount allowed in Tariff C, he or she shall, before the deadline referred
+      to in subrule (11.1), serve on the persons referred to in subrule (11.1),
+    text_sha256: ad977940da2fa526663d23191b6ed4be7a6e0077f73d291c94ec3a346517f703
+    source_lines:
+    - 61
+  - key: subrule-11.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-11
+    pinpoint: rule 74.18 (11) (a)
+    text: (a) a request for increased costs (Form 74.49.2 or 74.49.3) specifying the amount of the costs
+      being sought; and
+    text_sha256: af588b0369fe79f2dbc16ea96b53d736fd3d375beda0cc1472b0de18082a547a
+    source_lines:
+    - 62
+  - key: subrule-11.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-11
+    pinpoint: rule 74.18 (11) (b)
+    text: (b) a costs outline (Form 57B). O. Reg. 55/12, s. 12 (5); O. Reg. 193/15, s. 12 (11).
+    text_sha256: 45eedf440249003d04001b54f10dddbf5074b1dfdf333130adfee5743b1129eb
+    source_lines:
+    - 63
+  - key: subrule-11-1
+    kind: subrule
+    label: (11.1)
+    pinpoint: rule 74.18 (11.1)
+    text: '(11.1) Unless the court orders otherwise, the documents referred to in subrule (11) shall be
+      served on the applicant and on the following persons, as applicable, at least 15 days before the
+      hearing date of the application:'
+    text_sha256: 815f980358da1810eec02725e9fc1d5789e0f206e6307d87ac629102601063cc
+    source_lines:
+    - 64
+  - key: subrule-11-1.paragraph-1
+    kind: paragraph
+    label: '1.'
+    parent_key: subrule-11-1
+    pinpoint: rule 74.18 (11.1), paragraph 1
+    text: 1. Every person who has served and filed a notice of objection to accounts in accordance with
+      subrule (7), even if he or she has since withdrawn it.
+    text_sha256: 89d83cb44aa83e6a161dbfb308e91d47b3bf7c075dd262fc689c0df85f6d18f3
+    source_lines:
+    - 65
+  - key: subrule-11-1.paragraph-2
+    kind: paragraph
+    label: '2.'
+    parent_key: subrule-11-1
+    pinpoint: rule 74.18 (11.1), paragraph 2
+    text: 2. Every person who has served and filed a request for further notice in passing of accounts
+      in accordance with subrule (8).
+    text_sha256: 3962fe4a6d7d0a29afc3f48e0e4c5ec36214602adf50b1628bc4eb130bfa1e94
+    source_lines:
+    - 66
+  - key: subrule-11-1.paragraph-3
+    kind: paragraph
+    label: '3.'
+    parent_key: subrule-11-1
+    pinpoint: rule 74.18 (11.1), paragraph 3
+    text: 3. The Public Guardian and Trustee or Children’s Lawyer, as the case may be, if the Public Guardian
+      and Trustee or the Children’s Lawyer was served with documents under subrule (3.1) and did not serve
+      and file a notice of non-participation in passing of accounts. O. Reg. 193/15, s. 12 (12).
+    text_sha256: 554185ce63a8563bb29bb46a831d41edf2793c65ee604a4381f0afd24efcca8d
+    source_lines:
+    - 67
+  - key: subrule-11-2
+    kind: subrule
+    label: (11.2)
+    pinpoint: rule 74.18 (11.2)
+    text: (11.2) Any objection or consent to a request for increased costs shall be made by returning
+      the completed Form 74.49.2 or 74.49.3, as the case may be, to the person making the request so that
+      he or she receives it at least 10 days before the hearing date of the application. O. Reg. 55/12,
+      s. 12 (5); O. Reg. 193/15, s. 12 (13).
+    text_sha256: 6290ef6b58a9d5a5bff0249d040e2445263087d6999a425e7089210435ec26b8
+    source_lines:
+    - 68
+  - key: subrule-11-3
+    kind: subrule
+    label: (11.3)
+    pinpoint: rule 74.18 (11.3)
+    text: (11.3) Where a request for increased costs is served under subrule (11), the person making the
+      request shall, at least five days before the hearing date of the application, file with the court
+      a supplementary record containing,
+    text_sha256: 208dad4a0698c7a21cc3a6b8c8d2c3aaa905bde51c7b8af9914967427298127b
+    source_lines:
+    - 69
+  - key: subrule-11-3.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-11-3
+    pinpoint: rule 74.18 (11.3) (a)
+    text: (a) the documents served under that subrule, together with proof of service of those documents
+      in Form 16B (affidavit of service) or 16B.1 (lawyer’s certificate of service); and
+    text_sha256: eec4697c847f62a384a41c1f5d08b2365f93f05d442f812f4ff40567e649ec07
+    source_lines:
+    - 70
+  - key: subrule-11-3.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-11-3
+    pinpoint: rule 74.18 (11.3) (b)
+    text: (b) an affidavit containing,
+    text_sha256: 5fa3fb29267d277c52e1117cbb5234c7fb13e8f9182887e3cca42ddae196c931
+    source_lines:
+    - 71
+  - key: subrule-11-3.clause-b.subclause-i
+    kind: subclause
+    label: (i)
+    parent_key: subrule-11-3.clause-b
+    pinpoint: rule 74.18 (11.3) (b) (i)
+    text: (i) a summary of the responses to the request for increased costs received under subrule (11.2),
+      and a list of the persons who failed to respond, and
+    text_sha256: 9e8fea78184bd2b52120d09715d1991b7b2f91580594918dee9a72c2860a9acd
+    source_lines:
+    - 72
+  - key: subrule-11-3.clause-b.subclause-ii
+    kind: subclause
+    label: (ii)
+    parent_key: subrule-11-3.clause-b
+    pinpoint: rule 74.18 (11.3) (b) (ii)
+    text: (ii) the factors that contributed to the increased costs. O. Reg. 55/12, s. 12 (5); O. Reg.
+      193/15, s. 12 (14); O. Reg. 520/22, s. 5 (3).
+    text_sha256: f0d766ff61ac84a210913bb120835dcdfdd161611843e6c298dad6cbaf676d39
+    source_lines:
+    - 73
+  - key: subrule-11-4
+    kind: subrule
+    label: (11.4)
+    pinpoint: rule 74.18 (11.4)
+    heading: Judgment on Increased Costs Granted Without Hearing
+    heading_source_line: 74
+    text: (11.4) The court may, on consideration of the documents referred to in subrule (11.3), grant
+      judgment on a request for increased costs without a hearing, and may, for the purpose, order the
+      person making the request to provide any additional information that the court specifies. O. Reg.
+      55/12, s. 12 (5).
+    text_sha256: 40445fe5d09c19e935c0e49be7b176bee75b6a5b1df094f7912e169b8eb3bb8c
+    source_lines:
+    - 75
+  - key: subrule-11-5
+    kind: subrule
+    label: (11.5)
+    pinpoint: rule 74.18 (11.5)
+    heading: Contested Passing of Accounts (Hearing)
+    heading_source_line: 76
+    text: (11.5) If one or more notices of objection to accounts are filed and not withdrawn, the applicant
+      shall, at least 10 days before the hearing date of the application, serve on the persons referred
+      to in subrule (11.6),
+    text_sha256: 030b3820205110012b69dde8c28188313b7415368e123a3c51217be3f72f3636
+    source_lines:
+    - 77
+  - key: subrule-11-5.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-11-5
+    pinpoint: rule 74.18 (11.5) (a)
+    text: (a) a consolidation of all the remaining notices of objection to accounts; and
+    text_sha256: 5891885e52ef4e07b0795e504e2cef6e65ce2d3bebeac4fb3cdbc04148674723
+    source_lines:
+    - 78
+  - key: subrule-11-5.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-11-5
+    pinpoint: rule 74.18 (11.5) (b)
+    text: (b) a reply to notice of objection to accounts (Form 74.49.4). O. Reg. 193/15, s. 12 (15); O.
+      Reg. 72/25, s. 1 (1).
+    text_sha256: 365bdb7eb958059090aa1a52ffd71ebd0273450d5db882d8a0dcc14368939fc8
+    source_lines:
+    - 79
+  - key: subrule-11-6
+    kind: subrule
+    label: (11.6)
+    pinpoint: rule 74.18 (11.6)
+    text: (11.6) The documents referred to in subrule (11.5) shall be served on,
+    text_sha256: cb19f5651cf077297c55a3b1d66d8861e97f286ab8e03bf3ba2d6f0b95585035
+    source_lines:
+    - 80
+  - key: subrule-11-6.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-11-6
+    pinpoint: rule 74.18 (11.6) (a)
+    text: (a) every person who has served and filed a notice of objection to accounts in accordance with
+      subrule (7) and not withdrawn it;
+    text_sha256: 8d69e8fd007050e9a3f760a5b0d96e992828e0698cf7c7c5ef487177bd6d38d9
+    source_lines:
+    - 81
+  - key: subrule-11-6.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-11-6
+    pinpoint: rule 74.18 (11.6) (b)
+    text: (b) every person who has served and filed a request for further notice in passing of accounts
+      in accordance with subrule (8); and
+    text_sha256: 07837fda3bc60342e3be19ad11b2a7ea356ab20b165be7843eb4bb2d4e2ada93
+    source_lines:
+    - 82
+  - key: subrule-11-6.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-11-6
+    pinpoint: rule 74.18 (11.6) (c)
+    text: (c) the Public Guardian and Trustee or Children’s Lawyer, as the case may be, if the Public
+      Guardian and Trustee or the Children’s Lawyer was served with documents under subrule (3.1) and
+      did not serve and file a notice of non-participation in passing of accounts. O. Reg. 193/15, s.
+      12 (15).
+    text_sha256: 4724bd8455cf29dab36859fe1b36263e70263eddf282a79b2135ce3fa791f251
+    source_lines:
+    - 83
+  - key: subrule-11-7
+    kind: subrule
+    label: (11.7)
+    pinpoint: rule 74.18 (11.7)
+    text: (11.7) If the application to pass accounts proceeds to a hearing, the applicant shall, at least
+      five days before the hearing date, file with the court a record containing,
+    text_sha256: 24e518035e028c59e5a5bada8a96a0046a99053e4f757980cde2ebddf798b7b8
+    source_lines:
+    - 84
+  - key: subrule-11-7.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-11-7
+    pinpoint: rule 74.18 (11.7) (a)
+    text: (a) the application to pass accounts;
+    text_sha256: 1ff804e14f05c9aa482b6ceb9b16e08493a696265ef79611330d59d15b3d7122
+    source_lines:
+    - 85
+  - key: subrule-11-7.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-11-7
+    pinpoint: rule 74.18 (11.7) (b)
+    text: (b) the documents referred to in subrule (11.5) together with proof of service;
+    text_sha256: 60c1d15700182fe8dee1150074d595d8b2f319e9621fd79a23257bef81c54d5c
+    source_lines:
+    - 86
+  - key: subrule-11-7.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-11-7
+    pinpoint: rule 74.18 (11.7) (c)
+    text: (c) any responses to the applicant’s reply to notice of objection to accounts by the persons
+      on whom the reply was served;
+    text_sha256: 8b20f478eeb95825a3dbb35e573ad9ef9410c65b087541e2f09d7a58619ca2cb
+    source_lines:
+    - 87
+  - key: subrule-11-7.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-11-7
+    pinpoint: rule 74.18 (11.7) (d)
+    text: (d) in the case of any notice of objection to accounts that is withdrawn after the documents
+      referred to in subrule (11.5) were served and filed, a copy of the notice of withdrawal of objection
+      (Form 74.48);
+    text_sha256: acc744f736e8d7cb421b00c9853fd312669d60e75237b3fa09d618f534554207
+    source_lines:
+    - 88
+  - key: subrule-11-7.clause-e
+    kind: clause
+    label: (e)
+    parent_key: subrule-11-7
+    pinpoint: rule 74.18 (11.7) (e)
+    text: (e) the notices of non-participation in passing of accounts of the Public Guardian and Trustee
+      and the Children’s Lawyer, if served;
+    text_sha256: e247bde3c63d546bb9847dcb2a0e33089974ee52415055f364e962b9f15342e4
+    source_lines:
+    - 89
+  - key: subrule-11-7.clause-f
+    kind: clause
+    label: (f)
+    parent_key: subrule-11-7
+    pinpoint: rule 74.18 (11.7) (f)
+    text: (f) any requests for further notice in passing of accounts (Form 74.45.1);
+    text_sha256: fbecd097de815340751516c552aac89861a8975817b1cb5e4c6c69c7b7cf2d4b
+    source_lines:
+    - 90
+  - key: subrule-11-7.clause-g
+    kind: clause
+    label: (g)
+    parent_key: subrule-11-7
+    pinpoint: rule 74.18 (11.7) (g)
+    text: (g) any requests for costs (Form 74.49 or 74.49.1) of persons served under subrule (11.5);
+    text_sha256: a0fb89f21b66391606618ee3c58e47bfeb10a329ec1a71cefbfe5d971fbab9cc
+    source_lines:
+    - 91
+  - key: subrule-11-7.clause-h
+    kind: clause
+    label: (h)
+    parent_key: subrule-11-7
+    pinpoint: rule 74.18 (11.7) (h)
+    text: (h) any requests for increased costs (Form 74.49.2 or 74.49.3), costs outlines (Form 57B) and
+      responses to requests for increased costs received under subrule (11.2); and
+    text_sha256: 9fe4c65e7bfda58a3de38225aa6c44e285a7f92b46732a33b17fece6365271a8
+    source_lines:
+    - 92
+  - key: subrule-11-7.clause-i
+    kind: clause
+    label: (i)
+    parent_key: subrule-11-7
+    pinpoint: rule 74.18 (11.7) (i)
+    text: (i) a draft order for directions or of the judgment sought, as the case may be. O. Reg. 193/15,
+      s. 12 (15); O. Reg. 72/25, s. 1 (2).
+    text_sha256: e936cd49ec7230ac27cd3ddb0ad218c5a5405a2b12ca1776e61cb202fb8656df
+    source_lines:
+    - 93
+  - key: subrule-11-8
+    kind: subrule
+    label: (11.8)
+    pinpoint: rule 74.18 (11.8)
+    text: (11.8) If the applicant and every person referred to under subrule (11.6), as applicable, agree
+      to all of the terms of a draft order, the applicant shall indicate that it is a joint draft order.
+      O. Reg. 193/15, s. 12 (15).
+    text_sha256: 8f4f56f5905c244eafefacf4d0948d2001cee418f99bdf1db0f017ae1b3f9a8c
+    source_lines:
+    - 94
+  - key: subrule-11-9
+    kind: subrule
+    label: (11.9)
+    pinpoint: rule 74.18 (11.9)
+    text: (11.9) If the applicant and every person referred to under subrule (11.6), as applicable, fail
+      to agree to all of the terms of a draft order,
+    text_sha256: 9cdf0f28094ad60815fd3a2fe179235d3972fd7bdaaf69a3a962fd64fca13864
+    source_lines:
+    - 95
+  - key: subrule-11-9.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-11-9
+    pinpoint: rule 74.18 (11.9) (a)
+    text: (a) the applicant shall indicate that it is the applicant’s draft order; and
+    text_sha256: ce194a8ec7503905b8bce8c0bcd97f4a0379169a4f345423756d648d8e8d4aba
+    source_lines:
+    - 96
+  - key: subrule-11-9.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-11-9
+    pinpoint: rule 74.18 (11.9) (b)
+    text: (b) any person referred to in clause (11.6) (a) may file an alternative draft order at least
+      three days before the hearing date of the application or, with leave of the court, at the hearing.
+      O. Reg. 193/15, s. 12 (15).
+    text_sha256: ba6bbc47f8f620a279c6ca29e9e13bc1a098a54e2d45694b4aca01fe264a682f
+    source_lines:
+    - 97
+  - key: subrule-12
+    kind: subrule
+    label: (12)
+    pinpoint: rule 74.18 (12)
+    text: (12) No objection shall be raised at a hearing on a passing of accounts that was not raised
+      in a notice of objection to accounts, unless the court orders otherwise. O. Reg. 484/94, s. 12;
+      O. Reg. 55/12, s. 12 (6).
+    text_sha256: 5fc33f6494e1fc86f0fbded0c14338c799a281975f6b32098ca12aed606e34a9
+    source_lines:
+    - 98
+  - key: subrule-13
+    kind: subrule
+    label: (13)
+    pinpoint: rule 74.18 (13)
+    text: (13) At the hearing, the court may assess, or refer to an assessment officer, any bill of costs,
+      account or charge of lawyers employed by the applicant or by a person who filed a notice of objection
+      or a request for further notice in passing of accounts. O. Reg. 193/15, s. 12 (16).
+    text_sha256: 1c87538991f201fdaeaeec04112ba7846305de6c80635d8c8ce060459fc5e1c8
+    source_lines:
+    - 99
+  - key: subrule-13-1
+    kind: subrule
+    label: (13.1)
+    pinpoint: rule 74.18 (13.1)
+    heading: Trial may be Directed
+    heading_source_line: 100
+    text: (13.1) On the hearing of the application, the court may order that the application or any issue
+      proceed to trial and give such directions as are just, including directions,
+    text_sha256: c20d7ef875aa89f71d36147b76737694b31c7452ae32ede5af1bf68f76806b9b
+    source_lines:
+    - 101
+  - key: subrule-13-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-13-1
+    pinpoint: rule 74.18 (13.1) (a)
+    text: (a) respecting the issues to be tried and each party’s position on each issue;
+    text_sha256: 951ee8b0cd1b4478220e324f04d3e6b6f030275c2311363f09a58b8ff379e6d3
+    source_lines:
+    - 102
+  - key: subrule-13-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-13-1
+    pinpoint: rule 74.18 (13.1) (b)
+    text: (b) respecting the timing and scope of any applicable disclosure;
+    text_sha256: f57c57b46936fedae4e6ad2e1aa2c29570a9a4968350a1e3a6629e0fa33a4356
+    source_lines:
+    - 103
+  - key: subrule-13-1.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-13-1
+    pinpoint: rule 74.18 (13.1) (c)
+    text: (c) respecting the witnesses each party intends to call, the issues to be addressed by each
+      witness and the length of each witness’ testimony; and
+    text_sha256: 04183580d6bb11b112c11b8182d6adc7c5629be83bb81ec25c844031d4d64610
+    source_lines:
+    - 104
+  - key: subrule-13-1.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-13-1
+    pinpoint: rule 74.18 (13.1) (d)
+    text: (d) respecting the procedure to be followed at the trial, including methods of adducing evidence.
+      O. Reg. 193/15, s. 12 (17).
+    text_sha256: 6418c70ae8a0aab381cb3c0d861d5dee64a58459fb90d49a0a5f4751458da8d5
+    source_lines:
+    - 105
+  - key: subrule-13-2
+    kind: subrule
+    label: (13.2)
+    pinpoint: rule 74.18 (13.2)
+    heading: Directions regarding mediation
+    heading_source_line: 106
+    text: (13.2) In making an order under subrule (13.1), the court may, in addition to giving any direction
+      under that subrule,
+    text_sha256: 973d0efc7b636693d8e633ace27bd985214eb4acd2773e64be10574a4ec97924
+    source_lines:
+    - 107
+  - key: subrule-13-2.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-13-2
+    pinpoint: rule 74.18 (13.2) (a)
+    text: (a) give any direction that may be given under subrule 75.1.05 (4), in the case of a proceeding
+      that is subject to Rule 75.1 (mandatory mediation); or
+    text_sha256: aa5297404c556801cf22900debeb6ad685ffbfedf8c3dfdda32127001f3aaab5
+    source_lines:
+    - 108
+  - key: subrule-13-2.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-13-2
+    pinpoint: rule 74.18 (13.2) (b)
+    text: (b) in the case of a proceeding that is not subject to Rule 75.1, order that a mediation session
+      be conducted in accordance with Rule 75.2, and, for the purpose, give any direction that may be
+      given under subrule 75.1.05 (4). O. Reg. 193/15, s. 12 (17).
+    text_sha256: befaee185fc78ccf1740cdfd32c14f8678fbc5d52bf51361b4179837ae43ffc7
+    source_lines:
+    - 109
+  - key: subrule-14
+    kind: subrule
+    label: (14)
+    pinpoint: rule 74.18 (14)
+    heading: Form of Judgment
+    heading_source_line: 110
+    text: (14) The judgment on a passing of accounts shall be in Form 74.50 or 74.51. O. Reg. 484/94,
+      s. 12.
+    text_sha256: 6c69d52baf9ce551e9d65119d7d241141f4842a719a82370aae87a5018784962
+    source_lines:
+    - 111
+as_of_date: 2026-09-01
+verified_on: 2026-09-03
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK669

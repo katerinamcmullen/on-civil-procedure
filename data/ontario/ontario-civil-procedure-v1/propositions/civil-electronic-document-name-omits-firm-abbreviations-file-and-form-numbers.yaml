@@ -1,0 +1,21 @@
+proposition_id: proposition.civil-electronic-document-name-omits-firm-abbreviations-file-and-form-numbers
+statement: >-
+  A civil electronic document name under the provincial civil, Toronto civil,
+  or Divisional Court direction omits firm-specific naming conventions,
+  abbreviations, file numbers, and form numbers.
+role: limiting
+authority_refs:
+  - authority_id: authority.scj-consolidated-civil-provincial-practice-direction
+    provision_id: provision.scj-civil-pd-9
+  - authority_id: authority.scj-divisional-court-consolidated-practice-direction
+    provision_id: provision.scj-divisional-pd-32-document-name-exclusions
+  - authority_id: authority.scj-toronto-consolidated-practice-direction
+    provision_id: provision.scj-toronto-pd-civil-9-to-10-document-naming
+issue_ids:
+  - issue.provincial-electronic-document-naming
+  - issue.case-center-format-compendium-and-file-distinction
+as_of_date: 2026-06-08
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/filing-procedures/provincial/consolidated-civil-provincial-practice-direction/#2_Document_Naming_Protocol

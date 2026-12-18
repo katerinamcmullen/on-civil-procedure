@@ -1,0 +1,49 @@
+issue_id: issue.contentious-estate-pleadings-and-nonparticipation
+name: Contentious estate pleadings and non-participation
+scope: >-
+  Defence, counterclaim, submission, reply, and the consequence of filing none
+  after a directed statement of claim under Rule 75.07.
+aliases:
+  - respond to estate statement of claim
+  - estate defence counterclaim or submission of rights
+  - no pleading not party estate proceeding
+stages:
+  - pleading after an estate directions order
+postures:
+  - a defendant has received the directed statement of claim
+  - a plaintiff considers a reply or counterclaim defence
+  - a served person files no defence or submission
+entry_cues:
+  - statement of defence and counterclaim
+  - submission of rights to court
+  - reply and defence to counterclaim
+  - settlement consent not required
+governing_tests:
+  - Did the directions order require delivery of a statement of claim?
+  - Did the served defendant file and serve a defence, defence and counterclaim, or submission of rights with proof?
+  - Is a reply or reply and defence to counterclaim appropriate?
+  - If no permitted response was filed, what non-party and settlement-consent consequences follow?
+factual_forks:
+  - A served defendant may defend, counterclaim, or submit rights to the court.
+  - Filing none means the person is not a party and the person’s consent is unnecessary for settlement, agreement, or consent judgment.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.contentious-estate-directions
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-75.07
+completeness_items:
+  - Defendant and plaintiff pleading choices under subrules 75.07 (1) and (2).
+  - Non-party and settlement-consent consequence under subrule 75.07 (4).
+limits:
+  - >-
+    This room does not determine a pleading’s merits, whether a response was
+    validly served or filed, or whether a settlement should be accepted.
+  - >-
+    It does not draft, serve, or file pleadings or conclude a settlement.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK704

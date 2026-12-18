@@ -1,0 +1,67 @@
+issue_id: issue.action-pretrial-conference-scheduling
+name: Action pre-trial conference scheduling
+scope: >-
+  Rule 50.02's party and registrar scheduling routes, trial-relative date
+  window, additional judicial conference, contrary directions, and transition.
+aliases:
+  - Rule 50.02 action pre-trial conference schedule
+  - schedule within one hundred eighty days after set-down
+  - registrar schedules if parties do not
+  - thirty to one hundred twenty days before trial or sitting
+  - additional pre-trial judge initiative or party request
+stages:
+  - after an action is set down for trial
+  - scheduling a pre-trial conference
+postures:
+  - parties seek a mutually acceptable date with the registrar
+  - one hundred eighty days passed without party scheduling
+  - a court order or practice direction changes ordinary timing
+  - a judge considers an additional pre-trial conference
+entry_cues:
+  - party scheduling within one hundred eighty days
+  - registrar scheduling and notice after party default
+  - thirty-to-one-hundred-twenty-day window before later trial date
+  - pre-March 31 2022 set-down transition
+governing_tests:
+  - When was the action set down and did the parties schedule within one hundred eighty days?
+  - Is the selected time acceptable to all parties?
+  - If parties did not schedule, did the registrar set a compliant date and give notice?
+  - Is the conference thirty to one hundred twenty days before the later trial marker?
+  - Does an order, practice direction, additional-conference direction, or transition apply?
+factual_forks:
+  - Parties schedule first; the registrar schedules and notifies after their default.
+  - The ordinary window is measured from the later of a fixed trial or expected sitting.
+  - A judge may direct an additional conference at any time.
+  - Actions set down before March 31, 2022 retain the former Rule 50.02.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.trial-and-evidence
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.pretrial-readiness-certificate-and-brief
+  - relation: affects
+    target_kind: issue
+    target_id: issue.trial-list-placement-readiness-and-progression
+  - relation: affects
+    target_kind: issue
+    target_id: issue.computation-and-extension-of-time
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-50.02
+completeness_items:
+  - Party and registrar routes, all timing, acceptability, notice, and prior-order elements.
+  - Both later-date markers, ordinary window, order and practice-direction exceptions.
+  - Additional-conference and transition branches.
+limits:
+  - >-
+    This room does not calculate dates, establish set-down or trial markers,
+    determine acceptability, interpret an order or direction, or apply former text.
+  - >-
+    It does not contact the registrar, schedule, notify, reschedule, direct, or
+    conduct a conference.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK476

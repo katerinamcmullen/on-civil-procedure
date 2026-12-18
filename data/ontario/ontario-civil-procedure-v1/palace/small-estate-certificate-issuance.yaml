@@ -1,0 +1,57 @@
+issue_id: issue.small-estate-certificate-issuance
+name: Small estate certificate issuance
+scope: >-
+  Registrar or judge issuance, information requests, refusal, referral, and
+  refusal notice under Rule 74.1.04.
+aliases:
+  - issue small estate certificate
+  - registrar refuses small estate certificate
+  - refer small estate application to judge
+stages:
+  - registrar review of a small-estate application
+  - issuance refusal or judicial referral
+postures:
+  - the registrar is assessing the issuance conditions
+  - more evidence or information is requested
+  - the application is refused or raises an issue for a judge
+entry_cues:
+  - proof estate was small at death
+  - required information evidence and tax compliance
+  - registrar requests more material
+  - refusal notice or judge direction
+governing_tests:
+  - Is issuance permitted under the referenced statutory limit?
+  - Is there evidence that the estate was small as of death?
+  - Does the application contain all information, evidence, and supporting documentation required by law?
+  - Is the Rule 74.13 tax condition or referenced statutory-order route satisfied?
+  - Has a judge directed issuance, or does an issue require judicial determination?
+factual_forks:
+  - The registrar may issue when every listed condition is met or when a judge directs issuance.
+  - Missing satisfaction leads to refusal unless the application is referred for judicial determination.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.small-estate-definition-and-rule-choice
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.small-estate-certificate-amendment
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-74.1.04
+completeness_items:
+  - Registrar and judge-directed issuance routes under subrule 74.1.04 (1).
+  - Registrar request for further material under subrule 74.1.04 (2).
+  - Refusal, judicial referral, and refusal notice delivery under subrules 74.1.04 (3) to (5).
+limits:
+  - >-
+    This room does not value an estate, determine statutory eligibility,
+    assess evidence or tax compliance, or decide whether an issue requires a
+    judge.
+  - >-
+    It adds no tax or estates statute authority and does not issue, refuse, or
+    send a certificate or notice.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK694

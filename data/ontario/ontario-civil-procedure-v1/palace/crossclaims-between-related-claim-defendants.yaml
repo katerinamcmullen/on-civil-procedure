@@ -1,0 +1,50 @@
+issue_id: issue.crossclaims-between-related-claim-defendants
+name: Crossclaims between related-claim defendants
+scope: >-
+  Application of Rules 28.01 through 28.10, with necessary modifications, to
+  crossclaims between co-defendants to a counterclaim or between third parties
+  to a third party claim under Rule 28.11.
+aliases:
+  - Rule 28 crossclaim between counterclaim defendants
+  - crossclaim between third parties
+  - Rules 28.01 to 28.10 necessary modifications
+stages:
+  - identifying whether the Rule 28 route extends to related-claim defendants
+postures:
+  - co-defendants to a counterclaim seek to crossclaim against each other
+  - third parties to a third party claim seek to crossclaim against each other
+entry_cues:
+  - counterclaim co-defendants crossclaim
+  - third-party co-defendants crossclaim
+  - necessary modifications to ordinary crossclaim rules
+governing_tests:
+  - Are the prospective crossclaimants co-defendants to a counterclaim?
+  - Are they third parties to a third party claim?
+  - What modifications are necessary when applying Rules 28.01 through 28.10?
+factual_forks:
+  - Counterclaim co-defendants may use the Rule 28 crossclaim route.
+  - Third parties to a third party claim may use the same route.
+  - The ordinary crossclaim rules apply with modifications required by the role.
+edges:
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.crossclaim-availability-and-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-28.11
+completeness_items:
+  - >-
+    Co-defendants to a counterclaim, third parties to a third party claim,
+    crossclaim assertion, Rules 28.01 through 28.10, and necessary modifications.
+limits:
+  - >-
+    This room does not determine party roles, classify a claim, or specify every
+    modification required by a later Rule 28 route.
+  - >-
+    It does not draft, deliver, or serve a pleading, assert or decide a claim,
+    make an order, or update a proceeding.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK267

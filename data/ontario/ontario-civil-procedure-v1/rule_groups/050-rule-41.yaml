@@ -1,0 +1,113 @@
+rule_group_id: rule-group.rules-41
+authority_id: authority.rules-of-civil-procedure
+number: '41'
+title: APPOINTMENT OF RECEIVER
+order: 50
+status: in_force
+official_locator: https://www.ontario.ca/laws/regulation/900194#BK410
+provisions:
+- number: '41.01'
+  title: Definition
+  order: 362
+  status: in_force
+  text: |-
+    41.01 In rules 41.02 to 41.06,
+    “receiver” means a receiver or receiver and manager. R.R.O. 1990, Reg. 194, r. 41.01.
+  text_sha256: 354c278073b3c93574ce028c3560b7ce1a0062dbc447a1959010ce93b34ec925
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK411
+  root_source_lines:
+  - 1
+  passages:
+  - key: definition-receiver
+    kind: definition
+    label: receiver
+    pinpoint: rule 41.01, definition “receiver”
+    text: “receiver” means a receiver or receiver and manager. R.R.O. 1990, Reg. 194, r. 41.01.
+    text_sha256: 638fd8698532a5fece4efaa2ef5d92bb48d4b8a4c26d2e6ac2abb4d99d77aeb0
+    source_lines:
+    - 2
+- number: '41.02'
+  title: How Obtained
+  order: 363
+  status: in_force
+  text: 41.02 The appointment of a receiver under section 101 of the Courts of Justice Act may be obtained
+    on motion to a judge in a pending or intended proceeding. R.R.O. 1990, Reg. 194, r. 41.02.
+  text_sha256: cbec8feb2326f485612c3acb44cfa101491ec3881f7ab0516a89e145478bf410
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK412
+- number: '41.03'
+  title: Form of Order
+  order: 364
+  status: in_force
+  text: |-
+    41.03 An order appointing a receiver shall,
+    (a) name the person appointed or refer that issue in accordance with Rule 54;
+    (b) specify the amount and terms of the security, if any, to be furnished by the receiver for the proper performance of the receiver’s duties, or refer that issue in accordance with Rule 54;
+    (c) state whether the receiver is also appointed as manager and, if necessary, define the scope of the receiver’s managerial powers; and
+    (d) contain such directions and impose such terms as are just. R.R.O. 1990, Reg. 194, r. 41.03.
+  text_sha256: 222d7877074f5484bb63d4f63eaf802f7ef5314a16600ad840e274c8cd869fce
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK413
+  root_source_lines:
+  - 1
+  passages:
+  - key: clause-a
+    kind: clause
+    label: (a)
+    pinpoint: rule 41.03 (a)
+    text: (a) name the person appointed or refer that issue in accordance with Rule 54;
+    text_sha256: cb1f5671d773876dbb32de9dc3e6eed86ee5e968cef309f164ffbe3420f873c8
+    source_lines:
+    - 2
+  - key: clause-b
+    kind: clause
+    label: (b)
+    pinpoint: rule 41.03 (b)
+    text: (b) specify the amount and terms of the security, if any, to be furnished by the receiver for
+      the proper performance of the receiver’s duties, or refer that issue in accordance with Rule 54;
+    text_sha256: a2e93ff060a7152abdfb30c8fd3eae63e825d65795766f24dd6336356d8e54cd
+    source_lines:
+    - 3
+  - key: clause-c
+    kind: clause
+    label: (c)
+    pinpoint: rule 41.03 (c)
+    text: (c) state whether the receiver is also appointed as manager and, if necessary, define the scope
+      of the receiver’s managerial powers; and
+    text_sha256: 4124598083b29aff9fc23ef6b114014669d3f2c4d34f09cc1b074b4bfe2aac3f
+    source_lines:
+    - 4
+  - key: clause-d
+    kind: clause
+    label: (d)
+    pinpoint: rule 41.03 (d)
+    text: (d) contain such directions and impose such terms as are just. R.R.O. 1990, Reg. 194, r. 41.03.
+    text_sha256: 250a322f2f15dea21615d42f8c389860f529fe7aad2192a57eb5c8fd326311bb
+    source_lines:
+    - 5
+- number: '41.04'
+  title: Reference of Conduct of Receivership
+  order: 365
+  status: in_force
+  text: 41.04 An order appointing a receiver may refer the conduct of all or part of the receivership
+    in accordance with Rule 54. R.R.O. 1990, Reg. 194, r. 41.04.
+  text_sha256: b7a5da08ae5b6e6bb5ab9db0ee4c6aa5314acd86464067aa2b7ebd5a40d5860e
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK414
+- number: '41.05'
+  title: Directions
+  order: 366
+  status: in_force
+  text: 41.05 A receiver may obtain directions at any time on motion to a judge, unless there has been
+    a reference of the conduct of the receivership, in which case the motion shall be made to the referee.
+    R.R.O. 1990, Reg. 194, r. 41.05.
+  text_sha256: 02fdc27e4abecf96530f97de5de6e76e3cb3472263921ec5410a668eb326a5a6
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK415
+- number: '41.06'
+  title: Discharge
+  order: 367
+  status: in_force
+  text: 41.06 A receiver may be discharged only by the order of a judge. R.R.O. 1990, Reg. 194, r. 41.06.
+  text_sha256: 678ad7270268cdaf584e1d83f4709caa24bbf0cdafc79d3efe5a9a0ada4af807
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK416
+as_of_date: 2026-09-01
+verified_on: 2026-09-03
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK410

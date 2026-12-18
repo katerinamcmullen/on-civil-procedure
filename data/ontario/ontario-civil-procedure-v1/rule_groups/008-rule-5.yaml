@@ -1,0 +1,394 @@
+rule_group_id: rule-group.rules-5
+authority_id: authority.rules-of-civil-procedure
+number: '5'
+title: JOINDER OF CLAIMS AND PARTIES
+order: 8
+status: in_force
+official_locator: https://www.ontario.ca/laws/regulation/900194#BK56
+provisions:
+- number: '5.01'
+  title: Joinder of Claims
+  order: 49
+  status: in_force
+  text: |-
+    5.01 (1) A plaintiff or applicant may in the same proceeding join any claims the plaintiff or applicant has against an opposite party. R.R.O. 1990, Reg. 194, r. 5.01 (1).
+    (2) A plaintiff or applicant may sue in different capacities and a defendant or respondent may be sued in different capacities in the same proceeding. R.R.O. 1990, Reg. 194, r. 5.01 (2).
+    (3) Where there is more than one defendant or respondent, it is not necessary for each to have an interest in all the relief claimed or in each claim included in the proceeding. R.R.O. 1990, Reg. 194, r. 5.01 (3).
+  text_sha256: aa9709be276f876728618a6a17ef4337f7553f990c12a85c5b6d5f2225d4e59a
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK57
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 5.01 (1)
+    text: 5.01 (1) A plaintiff or applicant may in the same proceeding join any claims the plaintiff or
+      applicant has against an opposite party. R.R.O. 1990, Reg. 194, r. 5.01 (1).
+    text_sha256: 3e713c5e5c4e35da1b0331467e03552d511e1eb1005433735e22ea3b99293dc0
+    source_lines:
+    - 1
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 5.01 (2)
+    text: (2) A plaintiff or applicant may sue in different capacities and a defendant or respondent may
+      be sued in different capacities in the same proceeding. R.R.O. 1990, Reg. 194, r. 5.01 (2).
+    text_sha256: 45af84cc6ab9d9932f1585b496417d31bf23e28661742df1b203faef9b1cb2a1
+    source_lines:
+    - 2
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 5.01 (3)
+    text: (3) Where there is more than one defendant or respondent, it is not necessary for each to have
+      an interest in all the relief claimed or in each claim included in the proceeding. R.R.O. 1990,
+      Reg. 194, r. 5.01 (3).
+    text_sha256: bc41dd5478a1f1cdc9db4158200bdd1d582f1b83952bcf078d3ccbea25472ae7
+    source_lines:
+    - 3
+- number: '5.02'
+  title: Joinder of Parties
+  order: 50
+  status: in_force
+  text: |-
+    Multiple Plaintiffs or Applicants
+    5.02 (1) Two or more persons who are represented by the same lawyer of record may join as plaintiffs or applicants in the same proceeding where,
+    (a) they assert, whether jointly, severally or in the alternative, any claims to relief arising out of the same transaction or occurrence, or series of transactions or occurrences;
+    (b) a common question of law or fact may arise in the proceeding; or
+    (c) it appears that their joining in the same proceeding may promote the convenient administration of justice. R.R.O. 1990, Reg. 194, r. 5.02 (1); O. Reg. 575/07, s. 9.
+    Multiple Defendants or Respondents
+    (2) Two or more persons may be joined as defendants or respondents where,
+    (a) there are asserted against them, whether jointly, severally or in the alternative, any claims to relief arising out of the same transaction or occurrence, or series of transactions or occurrences;
+    (b) a common question of law or fact may arise in the proceeding;
+    (c) there is doubt as to the person or persons from whom the plaintiff or applicant is entitled to relief;
+    (d) damage or loss has been caused to the same plaintiff or applicant by more than one person, whether or not there is any factual connection between the several claims apart from the involvement of the plaintiff or applicant, and there is doubt as to the person or persons from whom the plaintiff or applicant is entitled to relief or the respective amounts for which each may be liable; or
+    (e) it appears that their being joined in the same proceeding may promote the convenient administration of justice. R.R.O. 1990, Reg. 194, r. 5.02 (2).
+  text_sha256: dc7f146036f31a61f45913f2643f5f68a16192833f9ed1d5568e4b1bf85b92c4
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK58
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 5.02 (1)
+    heading: Multiple Plaintiffs or Applicants
+    heading_source_line: 1
+    text: 5.02 (1) Two or more persons who are represented by the same lawyer of record may join as plaintiffs
+      or applicants in the same proceeding where,
+    text_sha256: 7dcbde364f8f84776a0995199ec88d246a71d9f902c604b445cd061ba6d1dd79
+    source_lines:
+    - 2
+  - key: subrule-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1
+    pinpoint: rule 5.02 (1) (a)
+    text: (a) they assert, whether jointly, severally or in the alternative, any claims to relief arising
+      out of the same transaction or occurrence, or series of transactions or occurrences;
+    text_sha256: 88609c89a25a7c756f03d1fd4caf408d3a9b65d7c8a48998d17b20657f182e9e
+    source_lines:
+    - 3
+  - key: subrule-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1
+    pinpoint: rule 5.02 (1) (b)
+    text: (b) a common question of law or fact may arise in the proceeding; or
+    text_sha256: aebd020f7274b42df9ada0467b75bd122f8e607814a53fa2226f6ebbf7ed9522
+    source_lines:
+    - 4
+  - key: subrule-1.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-1
+    pinpoint: rule 5.02 (1) (c)
+    text: (c) it appears that their joining in the same proceeding may promote the convenient administration
+      of justice. R.R.O. 1990, Reg. 194, r. 5.02 (1); O. Reg. 575/07, s. 9.
+    text_sha256: bf1eab6aad1d250166a375455d432c257e725a4e1839e9d88e2ed0595c2be17c
+    source_lines:
+    - 5
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 5.02 (2)
+    heading: Multiple Defendants or Respondents
+    heading_source_line: 6
+    text: (2) Two or more persons may be joined as defendants or respondents where,
+    text_sha256: 55a4094764bb4c70bec2595633583747fc24a170be637c779eadfa9adc851dcb
+    source_lines:
+    - 7
+  - key: subrule-2.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-2
+    pinpoint: rule 5.02 (2) (a)
+    text: (a) there are asserted against them, whether jointly, severally or in the alternative, any claims
+      to relief arising out of the same transaction or occurrence, or series of transactions or occurrences;
+    text_sha256: e37472fad9b516c0a9be98da91dbebffc8e046cc9f2dbf4eabad53946dd41da3
+    source_lines:
+    - 8
+  - key: subrule-2.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-2
+    pinpoint: rule 5.02 (2) (b)
+    text: (b) a common question of law or fact may arise in the proceeding;
+    text_sha256: fda12a441d73ede698948ee2ebf980dc4d8b767ac8487a3c5dc0e61a18bde2c5
+    source_lines:
+    - 9
+  - key: subrule-2.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-2
+    pinpoint: rule 5.02 (2) (c)
+    text: (c) there is doubt as to the person or persons from whom the plaintiff or applicant is entitled
+      to relief;
+    text_sha256: 4add00fa964b2d262e912c356d32963da7c5501189b1deb4bf4488ddf6affbda
+    source_lines:
+    - 10
+  - key: subrule-2.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-2
+    pinpoint: rule 5.02 (2) (d)
+    text: (d) damage or loss has been caused to the same plaintiff or applicant by more than one person,
+      whether or not there is any factual connection between the several claims apart from the involvement
+      of the plaintiff or applicant, and there is doubt as to the person or persons from whom the plaintiff
+      or applicant is entitled to relief or the respective amounts for which each may be liable; or
+    text_sha256: 6de9466b78cc0af9e348ce5f5c809b2ae686ef738c101876ddd4ebc14107e410
+    source_lines:
+    - 11
+  - key: subrule-2.clause-e
+    kind: clause
+    label: (e)
+    parent_key: subrule-2
+    pinpoint: rule 5.02 (2) (e)
+    text: (e) it appears that their being joined in the same proceeding may promote the convenient administration
+      of justice. R.R.O. 1990, Reg. 194, r. 5.02 (2).
+    text_sha256: 235bdcc0ae3836fbdbc1a9c805efc842ac0a1336e72eeb5ee9c73f3a3cc284f3
+    source_lines:
+    - 12
+- number: '5.03'
+  title: Joinder of Necessary Parties
+  order: 51
+  status: in_force
+  text: |-
+    General Rule
+    5.03 (1) Every person whose presence is necessary to enable the court to adjudicate effectively and completely on the issues in a proceeding shall be joined as a party to the proceeding. R.R.O. 1990, Reg. 194, r. 5.03 (1).
+    Claim by Person Jointly Entitled
+    (2) A plaintiff or applicant who claims relief to which any other person is jointly entitled with the plaintiff or applicant shall join, as a party to the proceeding, each person so entitled. R.R.O. 1990, Reg. 194, r. 5.03 (2).
+    Claim by Assignee of Chose in Action
+    (3) In a proceeding by the assignee of a debt or other chose in action, the assignor shall be joined as a party unless,
+    (a) the assignment is absolute and not by way of charge only; and
+    (b) notice in writing has been given to the person liable in respect of the debt or chose in action that it has been assigned to the assignee. R.R.O. 1990, Reg. 194, r. 5.03 (3).
+    Power of Court to Add Parties
+    (4) The court may order that any person who ought to have been joined as a party or whose presence as a party is necessary to enable the court to adjudicate effectively and completely on the issues in the proceeding shall be added as a party. R.R.O. 1990, Reg. 194, r. 5.03 (4).
+    Party Added as Defendant or Respondent
+    (5) A person who is required to be joined as a party under subrule (1), (2) or (3) and who does not consent to be joined as a plaintiff or applicant shall be made a defendant or respondent. R.R.O. 1990, Reg. 194, r. 5.03 (5).
+    Relief Against Joinder of Party
+    (6) The court may by order relieve against the requirement of joinder under this rule. R.R.O. 1990, Reg. 194, r. 5.03 (6).
+  text_sha256: 2deff0cdd19e393fe68c9ca00b0a33521073f9de8176a2ab21e90a5f9e2b4bfa
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK59
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 5.03 (1)
+    heading: General Rule
+    heading_source_line: 1
+    text: 5.03 (1) Every person whose presence is necessary to enable the court to adjudicate effectively
+      and completely on the issues in a proceeding shall be joined as a party to the proceeding. R.R.O.
+      1990, Reg. 194, r. 5.03 (1).
+    text_sha256: c9b1ad82133c0521029343a91ecad9b8d295e5788e8edb46e3b75dd307ddf207
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 5.03 (2)
+    heading: Claim by Person Jointly Entitled
+    heading_source_line: 3
+    text: (2) A plaintiff or applicant who claims relief to which any other person is jointly entitled
+      with the plaintiff or applicant shall join, as a party to the proceeding, each person so entitled.
+      R.R.O. 1990, Reg. 194, r. 5.03 (2).
+    text_sha256: da887f0b96f5db517255d003c9d50172f755334ff97bb4e2764daead6b59725c
+    source_lines:
+    - 4
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 5.03 (3)
+    heading: Claim by Assignee of Chose in Action
+    heading_source_line: 5
+    text: (3) In a proceeding by the assignee of a debt or other chose in action, the assignor shall be
+      joined as a party unless,
+    text_sha256: 5054dcb6ac356134da2c2d1b84e40d8256924f6574c3b910a901cb16e8b22fdf
+    source_lines:
+    - 6
+  - key: subrule-3.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-3
+    pinpoint: rule 5.03 (3) (a)
+    text: (a) the assignment is absolute and not by way of charge only; and
+    text_sha256: 79d6de698f176dee678e8206236334a88c482dc4811b955882dc52641661cb92
+    source_lines:
+    - 7
+  - key: subrule-3.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-3
+    pinpoint: rule 5.03 (3) (b)
+    text: (b) notice in writing has been given to the person liable in respect of the debt or chose in
+      action that it has been assigned to the assignee. R.R.O. 1990, Reg. 194, r. 5.03 (3).
+    text_sha256: c9a3e0220d3f532d72978609faaf684a8eee0acad4820fe41ae3e8b1244c2407
+    source_lines:
+    - 8
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 5.03 (4)
+    heading: Power of Court to Add Parties
+    heading_source_line: 9
+    text: (4) The court may order that any person who ought to have been joined as a party or whose presence
+      as a party is necessary to enable the court to adjudicate effectively and completely on the issues
+      in the proceeding shall be added as a party. R.R.O. 1990, Reg. 194, r. 5.03 (4).
+    text_sha256: 0b80425dcbd7bd9018ccc591aa900a0929d3db05d278b74225d09cbf0dcd52e9
+    source_lines:
+    - 10
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 5.03 (5)
+    heading: Party Added as Defendant or Respondent
+    heading_source_line: 11
+    text: (5) A person who is required to be joined as a party under subrule (1), (2) or (3) and who does
+      not consent to be joined as a plaintiff or applicant shall be made a defendant or respondent. R.R.O.
+      1990, Reg. 194, r. 5.03 (5).
+    text_sha256: c00679cb120a7e737b6e93e764dff7a0155a593766ad0b216a866e3d40a5814c
+    source_lines:
+    - 12
+  - key: subrule-6
+    kind: subrule
+    label: (6)
+    pinpoint: rule 5.03 (6)
+    heading: Relief Against Joinder of Party
+    heading_source_line: 13
+    text: (6) The court may by order relieve against the requirement of joinder under this rule. R.R.O.
+      1990, Reg. 194, r. 5.03 (6).
+    text_sha256: c6120ba92a0fe5dc7849e7a91e25890184f243f809f6919bc452cbca277afdb7
+    source_lines:
+    - 14
+- number: '5.04'
+  title: Misjoinder, Non-Joinder and Parties Incorrectly Named
+  order: 52
+  status: in_force
+  text: |-
+    Proceeding not to be Defeated
+    5.04 (1) No proceeding shall be defeated by reason of the misjoinder or non-joinder of any party and the court may, in a proceeding, determine the issues in dispute so far as they affect the rights of the parties to the proceeding and pronounce judgment without prejudice to the rights of all persons who are not parties. R.R.O. 1990, Reg. 194, r. 5.04 (1).
+    Adding, Deleting or Substituting Parties
+    (2) At any stage of a proceeding the court may by order add, delete or substitute a party or correct the name of a party incorrectly named, on such terms as are just, unless prejudice would result that could not be compensated for by costs or an adjournment. R.R.O. 1990, Reg. 194, r. 5.04 (2).
+    Adding Plaintiff or Applicant
+    (3) No person shall be added as a plaintiff or applicant unless the person’s consent is filed. R.R.O. 1990, Reg. 194, r. 5.04 (3).
+  text_sha256: 1cee8c0425ba48aa74bb8feda1c4eddba97bc2ca4ce3ab075e99b467a1ed54b9
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK60
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 5.04 (1)
+    heading: Proceeding not to be Defeated
+    heading_source_line: 1
+    text: 5.04 (1) No proceeding shall be defeated by reason of the misjoinder or non-joinder of any party
+      and the court may, in a proceeding, determine the issues in dispute so far as they affect the rights
+      of the parties to the proceeding and pronounce judgment without prejudice to the rights of all persons
+      who are not parties. R.R.O. 1990, Reg. 194, r. 5.04 (1).
+    text_sha256: 31c3e888ba6bab84ba1c91e07d034611175203a111409e7cf960dc67ea5f3a54
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 5.04 (2)
+    heading: Adding, Deleting or Substituting Parties
+    heading_source_line: 3
+    text: (2) At any stage of a proceeding the court may by order add, delete or substitute a party or
+      correct the name of a party incorrectly named, on such terms as are just, unless prejudice would
+      result that could not be compensated for by costs or an adjournment. R.R.O. 1990, Reg. 194, r. 5.04
+      (2).
+    text_sha256: f846bed0d6042806dddff0c3d7b3e7ace99a129ee07998bbcabd303b47a0a829
+    source_lines:
+    - 4
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 5.04 (3)
+    heading: Adding Plaintiff or Applicant
+    heading_source_line: 5
+    text: (3) No person shall be added as a plaintiff or applicant unless the person’s consent is filed.
+      R.R.O. 1990, Reg. 194, r. 5.04 (3).
+    text_sha256: b8fc4c25dcfe1235617daf88b06f806c9e16119e46163b59273b0b9d289082e6
+    source_lines:
+    - 6
+- number: '5.05'
+  title: Relief against Joinder
+  order: 53
+  status: in_force
+  text: |-
+    5.05 Where it appears that the joinder of multiple claims or parties in the same proceeding may unduly complicate or delay the hearing or cause undue prejudice to a party, the court may,
+    (a) order separate hearings;
+    (b) require one or more of the claims to be asserted, if at all, in another proceeding;
+    (c) order that a party be compensated by costs for having to attend, or be relieved from attending, any part of a hearing in which the party has no interest;
+    (d) stay the proceeding against a defendant or respondent, pending the hearing of the proceeding against another defendant or respondent, on condition that the party against whom the proceeding is stayed is bound by the findings made at the hearing against the other defendant or respondent; or
+    (e) make such other order as is just. R.R.O. 1990, Reg. 194, r. 5.05.
+  text_sha256: dfbfedf8f8f7b94f512bb640e56b9eebd42c487e3dd318e6723dfc8b365d9120
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK61
+  root_source_lines:
+  - 1
+  passages:
+  - key: clause-a
+    kind: clause
+    label: (a)
+    pinpoint: rule 5.05 (a)
+    text: (a) order separate hearings;
+    text_sha256: 8d913afa3d50a065ccba56e96496edd3b9bd821f2f661203da0a0ddd6258a424
+    source_lines:
+    - 2
+  - key: clause-b
+    kind: clause
+    label: (b)
+    pinpoint: rule 5.05 (b)
+    text: (b) require one or more of the claims to be asserted, if at all, in another proceeding;
+    text_sha256: 20750c6ca11ff7cfe62fc2e222191dfe725da863c376f1376df4bb3d12d92b76
+    source_lines:
+    - 3
+  - key: clause-c
+    kind: clause
+    label: (c)
+    pinpoint: rule 5.05 (c)
+    text: (c) order that a party be compensated by costs for having to attend, or be relieved from attending,
+      any part of a hearing in which the party has no interest;
+    text_sha256: a49c61c6d467b049cd8a426e8ab77cfa0d3ab23a5f2ec52ca5e8699e7dc61bf4
+    source_lines:
+    - 4
+  - key: clause-d
+    kind: clause
+    label: (d)
+    pinpoint: rule 5.05 (d)
+    text: (d) stay the proceeding against a defendant or respondent, pending the hearing of the proceeding
+      against another defendant or respondent, on condition that the party against whom the proceeding
+      is stayed is bound by the findings made at the hearing against the other defendant or respondent;
+      or
+    text_sha256: 5f91b15797e0c9c8028d19d13044502be1079d25d90af3ed5116aa3d4878b683
+    source_lines:
+    - 5
+  - key: clause-e
+    kind: clause
+    label: (e)
+    pinpoint: rule 5.05 (e)
+    text: (e) make such other order as is just. R.R.O. 1990, Reg. 194, r. 5.05.
+    text_sha256: 0de4fb2ccae48a59621ab18636acdc5bf4f599a0f458454709ab5a489b128e7d
+    source_lines:
+    - 6
+as_of_date: 2026-09-01
+verified_on: 2026-09-03
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK56

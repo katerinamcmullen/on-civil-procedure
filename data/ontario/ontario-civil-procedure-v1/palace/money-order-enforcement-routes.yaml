@@ -1,0 +1,73 @@
+issue_id: issue.money-order-enforcement-routes
+name: Money-order enforcement routes
+scope: >-
+  The Rule 60 creditor and debtor meanings, available methods for enforcing a
+  money order, and the special enforcement routes for an unpaid costs
+  assessment certificate under Rules 60.01 and 60.02.
+aliases:
+  - Rules 60.01 and 60.02 money enforcement
+  - creditor debtor and enforcement methods
+  - unpaid assessment certificate enforcement
+stages:
+  - after a money order
+  - after a costs assessment certificate
+  - selecting an enforcement route
+postures:
+  - a person is entitled to enforce payment or recovery of money
+  - an order debtor has not paid
+  - assessed costs remain unpaid seven days after certificate signature
+  - an authorized Teranet user seeks a seizure-and-sale writ for enforceable costs
+entry_cues:
+  - Rule 60 creditor and debtor
+  - seizure and sale, garnishment, sequestration, or receiver
+  - costs certificate unpaid for seven days
+  - electronic declaration for costs enforcement
+governing_tests:
+  - Does the person fit the Rule 60 creditor or debtor definition?
+  - Is the order for payment or recovery of money?
+  - Is enforcement based on an unpaid certificate of assessment without a costs order?
+  - Which listed method or other lawful method is being considered?
+factual_forks:
+  - The four listed methods supplement rather than displace other enforcement methods provided by law.
+  - Certificate-based costs enforcement requires seven days without payment plus prescribed filing evidence.
+  - An authorized Teranet user may use an electronic declaration for the seizure-and-sale route.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.enforcement
+  - relation: affects
+    target_kind: issue
+    target_id: issue.judgment-orders-and-costs
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.seizure-and-sale-issuance
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.garnishment-issuance-and-renewal
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.sequestration-leave-scope-and-variation
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-60.01
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-60.02
+completeness_items:
+  - Creditor and debtor definitions for Rules 60.02 to 60.19 under Rule 60.01.
+  - Four listed money-order methods and preservation of other lawful methods under subrule 60.02 (1).
+  - Unpaid costs-certificate enforcement under subrule 60.02 (2).
+  - Electronic declaration route under subrule 60.02 (3).
+limits:
+  - >-
+    This room does not determine whether an order or certificate is
+    enforceable, what amount remains owing, or which enforcement method is
+    available or advisable on particular facts.
+  - >-
+    It does not prepare an affidavit or declaration, calculate the seven-day
+    period, issue a writ, garnish, sequester property, or appoint a receiver.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK583

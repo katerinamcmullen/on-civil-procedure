@@ -1,0 +1,15 @@
+proposition_id: proposition.guardian-or-receiver-appointment-report-waits-for-required-security
+statement: >-
+  When the directing order requires the referee to appoint a guardian or
+  receiver, the referee cannot report on the appointment until any security
+  required by that order is settled, approved, and filed with the Accountant.
+role: limiting
+authority_refs:
+  - authority_id: authority.rules-of-civil-procedure
+    provision_id: provision.rules-55.07
+issue_ids:
+  - issue.reference-guardian-or-receiver
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK538

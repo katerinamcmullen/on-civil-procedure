@@ -1,0 +1,52 @@
+issue_id: issue.toronto-commercial-list-expert-witnesses
+name: Toronto Commercial List expert witnesses
+scope: >-
+  Regional compliance reminder and counsel-to-expert communication for Rules
+  4.1 and 53.03 notice, signed report, report content, and expert duties.
+stages:
+  - preparing an intended expert witness for a Commercial List matter
+postures:
+  - counsel intends to call expert evidence
+  - the expert needs the governing duty and report language
+factual_forks:
+  - Rule 53.03 controls notice, signed-report, and report-content requirements.
+  - Counsel brings Rule 4.1 duties to the expert's attention.
+  - Best practice supplies the language of both relevant Rules.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: affects
+    target_kind: issue
+    target_id: issue.expert-evidence-duty
+  - relation: affects
+    target_kind: issue
+    target_id: issue.expert-reports-and-testimony
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-commercial-76-expert-witnesses
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-4.1.01
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-53.03
+completeness_items:
+  - Rule 53.03 notice, signed report, and mandatory report content.
+  - Rule 4.1 expert duties.
+  - Counsel's attention requirement and best-practice delivery of rule language.
+limits:
+  - >-
+    This room does not decide expert need, qualification, compliance, content,
+    admissibility, weight, duty satisfaction, or best-practice sufficiency.
+  - >-
+    It does not retain, instruct, draft, sign, serve, file, call, or evaluate an expert.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-toronto-region/#G19_Expert_Witnesses

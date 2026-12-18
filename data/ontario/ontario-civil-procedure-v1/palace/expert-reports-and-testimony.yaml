@@ -1,0 +1,62 @@
+issue_id: issue.expert-reports-and-testimony
+name: Expert reports and testimony
+scope: >-
+  Service, content, scheduling, supplementation, testimony limits, and stated
+  time-adjustment routes for expert reports under Rule 53.03.
+aliases:
+  - Rule 53.03 Expert Witnesses
+  - Rule 53.03 expert report
+stages:
+  - trial preparation
+  - pre-trial conference
+  - trial
+postures:
+  - a party intends to call an expert witness at trial
+  - an expert is responding to another party's expert
+  - an expert report schedule is required after the action is set down
+  - proposed expert testimony was not set out in a served report
+  - a report service period may need to be extended or abridged
+entry_cues:
+  - Rule 53.03 expert report service
+  - Rule 53.03 expert report content
+  - Rule 53.03 supplementary report
+  - Rule 53.03 authenticity and quotation-accuracy certification
+governing_tests:
+  - Is the expert being called initially or in response to another party's expert?
+  - Does the report contain the information required by subrule 53.03 (2.1)?
+  - Was a report-service schedule agreed after the action was set down?
+  - Is the substance of the proposed testimony set out in a permitted report?
+  - Is a stated route available to extend or abridge the service period?
+factual_forks:
+  - Initial and responding expert reports have different pre-trial service periods.
+  - Current report content includes authenticity certification, doubt details, and quotation-accuracy certification.
+  - Setting an action down starts the period for agreeing on a report schedule.
+  - Supplementary and responding supplementary reports have different trial-based periods.
+  - Written consent cannot extend time in a way that affects the scheduled trial date.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.trial-and-evidence
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-53.03
+completeness_items:
+  - Initial and responding expert-report service under subrules 53.03 (1) and (2).
+  - Current report content, including authenticity, doubt, and quotation-accuracy provisions, under subrules 53.03 (2.1) and (2.1.1).
+  - The post-set-down schedule under subrule 53.03 (2.2).
+  - Trial-testimony limits and supplementary reports under subrule 53.03 (3).
+  - Extension and abridgment routes under subrule 53.03 (4).
+limits:
+  - >-
+    This room does not decide whether a witness is an expert, whether an
+    opinion is admissible, whether a source is authentic, or whether leave
+    should be granted.
+  - >-
+    It does not calculate a service date, determine compliance with an
+    agreed schedule, select a Form 53 version for an unstated date, or cover
+    expert duties and case-law boundaries outside Rule 53.03.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK511

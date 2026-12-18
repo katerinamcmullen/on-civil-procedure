@@ -1,0 +1,61 @@
+issue_id: issue.lawyer-of-record-service-methods-and-effective-dates
+name: Lawyer-of-record service methods and effective dates
+scope: >-
+  Live mail, office-delivery, physical and electronic exchange, courier, and
+  email methods for serving a lawyer of record, including their stated
+  effective-date rules under Rule 16.05.
+aliases:
+  - serve lawyer office mail leave employee courier email
+  - physical document exchange date stamp presence depositor
+  - electronic document exchange lawyer member after four next day
+  - document exchange following day holiday next nonholiday
+stages:
+  - serving a represented party through the lawyer of record
+postures:
+  - the lawyer's office receives mail, delivery, courier, or email
+  - a physical document exchange is used
+  - a subscribed electronic document exchange is used
+  - an effective date depends on time or a holiday
+entry_cues:
+  - lawyer's office delivery method
+  - date-stamped exchange copy
+  - subscribed electronic exchange
+  - last provided or last known email address
+  - following day or next non-holiday
+governing_tests:
+  - Is the recipient the party's lawyer of record?
+  - Which live mail, office, exchange, courier, or email method was used?
+  - For physical exchange, were both copies date stamped in the depositor's presence?
+  - For electronic exchange or email, was service between 4 p.m. and midnight?
+  - For physical exchange, is the following day a holiday?
+factual_forks:
+  - Six listed clauses supply live service methods, with one clause revoked.
+  - Late-day electronic service shifts to the following day.
+  - Physical exchange shifts past a holiday to the next non-holiday.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.ordinary-document-recipient-and-delivery-methods
+  - relation: affects
+    target_kind: issue
+    target_id: issue.mail-service-method-effective-date-and-early-filing
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-16.05
+completeness_items:
+  - >-
+    Every live method, recipient, address, stamp, membership, and late-day rule
+    under subrule 16.05 (1).
+  - Every physical-exchange effective-date and holiday branch under subrule 16.05 (2).
+limits:
+  - >-
+    This room does not identify a lawyer or address, verify office or exchange
+    facts, determine a holiday, validate service, or calculate an effective date.
+  - >-
+    It does not serve, mail, courier or email a document, date stamp a copy,
+    join an exchange, calculate a date, or create proof of service.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK143

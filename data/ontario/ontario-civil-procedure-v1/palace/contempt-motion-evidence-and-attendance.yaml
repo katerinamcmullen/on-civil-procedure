@@ -1,0 +1,68 @@
+issue_id: issue.contempt-motion-evidence-and-attendance
+name: Contempt motion, evidence, and attendance
+scope: >-
+  The forum, personal-service default, affidavit restriction, and arrest-warrant
+  conditions for a Rule 60.11 enforcement contempt motion under subrules (1)
+  to (4).
+aliases:
+  - Rule 60.11 contempt motion
+  - personal service and non-contentious information and belief
+  - contempt hearing arrest warrant
+stages:
+  - after disobedience of a non-monetary order
+  - commencing the contempt motion
+  - securing attendance at the hearing
+postures:
+  - a person allegedly disobeyed an act or abstention order
+  - motion notice must be served
+  - the supporting affidavit uses information and belief
+  - the person is unlikely to attend voluntarily
+entry_cues:
+  - motion to judge in the same proceeding
+  - personal service unless otherwise ordered
+  - non-contentious information-and-belief facts
+  - attendance necessary in the interest of justice
+governing_tests:
+  - Is the enforced order for a non-payment act or abstention?
+  - Is the motion before a judge in the proceeding where the order was made?
+  - Was notice personally served or did the court order another route?
+  - Does information and belief concern only non-contentious facts with source and belief specified?
+  - Is attendance necessary in the interest of justice and voluntary attendance unlikely?
+factual_forks:
+  - Alternative service is unavailable unless the court orders otherwise.
+  - Information and belief is confined to non-contentious supporting facts.
+  - Arrest requires both the interest-of-justice attendance need and likely non-attendance.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.enforcement
+  - relation: affects
+    target_kind: issue
+    target_id: issue.motions-and-applications
+  - relation: affects
+    target_kind: issue
+    target_id: issue.service
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.contempt-orders-and-substitute-performance
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-60.11
+completeness_items:
+  - Judge and same-proceeding motion requirement under subrule 60.11 (1).
+  - Personal-service default under subrule 60.11 (2).
+  - Supporting-affidavit restriction under subrule 60.11 (3).
+  - Arrest-warrant conditions under subrule 60.11 (4).
+limits:
+  - >-
+    This room does not interpret the enforced order, find disobedience or
+    contempt, assess contentiousness or evidence, authorize service, or decide
+    whether attendance or arrest is necessary.
+  - >-
+    It does not bring or serve a motion, prepare an affidavit, obtain or
+    execute a warrant, or advise on liberty consequences.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK594

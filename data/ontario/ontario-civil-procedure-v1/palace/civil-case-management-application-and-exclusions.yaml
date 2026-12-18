@@ -1,0 +1,52 @@
+issue_id: issue.civil-case-management-application-and-exclusions
+name: Civil case management application and exclusions
+scope: >-
+  Geographic, commencement, assignment, subject-matter, class-proceeding, and
+  conflict rules governing Rule 77 under Rule 77.02.
+aliases:
+  - Rule 77 Ottawa Toronto Essex application
+  - civil case management exclusions estates mortgage simplified construction bankruptcy
+  - denied class certification case management
+stages:
+  - determining whether Rule 77 may apply
+postures:
+  - a proceeding was commenced in or transferred to Ottawa Toronto or Essex
+  - a proceeding falls within a listed exclusion
+  - class certification was denied or granted
+entry_cues:
+  - on or after January 1 2010
+  - assigned to case management by order
+  - Commercial List vexatious estate mortgage simplified or statutory exclusion
+  - conflict between Rule 77 and another Rule
+governing_tests:
+  - Was the proceeding commenced in or transferred to Ottawa, Toronto, or Essex on or after January 1, 2010?
+  - Was it assigned by an order under the Rules?
+  - Does a listed subject-matter exclusion apply?
+  - Was class certification denied or was the proceeding certified?
+  - Does a Rule 77 provision conflict with another Rule?
+factual_forks:
+  - Geographic and date criteria alone do not assign a proceeding to case management.
+  - Denied class certification permits Rule 77; certified class proceedings are excluded.
+  - A Rule 77 provision prevails over a conflicting provision in another Rule.
+edges:
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.civil-case-management-assignment-and-criteria
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-77.02
+completeness_items:
+  - Geographic, date, and assignment requirements under subrule 77.02 (1).
+  - Subject-matter and class-proceeding exclusions under subrules 77.02 (2) and (3).
+  - Conflict priority under subrule 77.02 (4).
+limits:
+  - >-
+    This room does not determine the legal character of a proceeding, class
+    certification, transfer, or whether an assignment order exists.
+  - >-
+    It does not assign a proceeding or resolve conflicts between provisions.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK750

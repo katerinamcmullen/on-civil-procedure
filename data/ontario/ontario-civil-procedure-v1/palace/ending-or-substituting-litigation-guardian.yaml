@@ -1,0 +1,58 @@
+issue_id: issue.ending-or-substituting-litigation-guardian
+name: Ending or substituting a litigation guardian
+scope: >-
+  Continuing without a litigation guardian after disability ends, substituting
+  a guardian who is not protecting the party's best interests, and associated
+  directions under Rule 7.06.
+aliases:
+  - minor reaches majority continue without litigation guardian
+  - party ceases disability motion without notice
+  - substitute guardian not best interests
+  - amend title extend pleadings time guardian removal
+stages:
+  - ending or changing litigation-guardian representation
+postures:
+  - a minor represented by a guardian reaches majority
+  - a party under another disability ceases to be under disability
+  - the current guardian is not acting in the party's best interests
+  - title and document times require consequential directions
+entry_cues:
+  - affidavit proving age of majority and registrar order to continue
+  - without-notice motion after another disability ends
+  - substitute public office or other proper person
+  - serve continuation order forthwith
+governing_tests:
+  - Did a represented minor reach majority and was the required affidavit filed?
+  - Did another represented party cease to be under disability?
+  - Is the route a registrar order or a without-notice motion?
+  - Was the continuation order served forthwith on every other party and the guardian?
+  - Is the current guardian failing to act in the party's best interests?
+  - What title-revision or document-time directions are appropriate?
+factual_forks:
+  - Reaching majority uses an affidavit and registrar order.
+  - Ending another disability uses a without-notice motion.
+  - A best-interests failure permits substitution rather than continuation without a guardian.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.litigation-guardian-representation-duties-and-title
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-7.06
+completeness_items:
+  - >-
+    Majority and other ended-disability continuation routes and order service
+    under subrule 7.06 (1).
+  - Best-interests substitution power and every replacement category under subrule 7.06 (2).
+  - Title and service-or-filing-time directions under subrule 7.06 (3).
+limits:
+  - >-
+    This room does not determine age, disability, best interests, fitness,
+    affidavit sufficiency, proper service, appropriate directions, or timing.
+  - >-
+    It does not file evidence, move, continue, substitute, revise, extend, or serve an order.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK74

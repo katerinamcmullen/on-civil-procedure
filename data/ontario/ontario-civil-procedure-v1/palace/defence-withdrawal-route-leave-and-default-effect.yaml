@@ -1,0 +1,58 @@
+issue_id: issue.defence-withdrawal-route-leave-and-default-effect
+name: Defence withdrawal route, leave, and default effect
+scope: >-
+  Delivery, related-claim leave, and whole-defence default consequences under
+  Rule 23.06, apart from the separate admission-withdrawal test.
+aliases:
+  - defendant withdraw all part statement defence
+  - prescribed withdrawal notice all parties
+  - crossclaim third party claim court leave withdraw defence
+  - whole defence withdrawn deemed noted default
+stages:
+  - withdrawing all or part of a defence
+  - identifying consequences of whole-defence withdrawal
+postures:
+  - a defendant proposes to withdraw a defence as to a plaintiff
+  - the defendant has crossclaimed or made a third party claim
+  - the whole defence was withdrawn
+entry_cues:
+  - delivery of prescribed withdrawal notice
+  - related claim and court leave
+  - whole-defence withdrawal and deemed default
+governing_tests:
+  - What part of the defence and which plaintiff are affected?
+  - Was the prescribed notice delivered to every party?
+  - Has the defendant crossclaimed or made a third party claim?
+  - Was the whole defence withdrawn, triggering deemed default?
+factual_forks:
+  - A defendant may withdraw all or part as to any plaintiff at any time.
+  - A crossclaim or third party claim adds a court-leave requirement.
+  - Withdrawing the whole defence deems the defendant noted in default.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.pleadings-and-default
+  - relation: affects
+    target_kind: issue
+    target_id: issue.admission-withdrawal-by-consent-or-court-leave
+  - relation: affects
+    target_kind: issue
+    target_id: issue.default-admissions-step-bar-and-consent
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-23.06
+completeness_items:
+  - Defendant, defence scope, plaintiff, timing, prescribed notice, delivery, and recipients.
+  - Crossclaim, third party claim, court leave, whole defence, and deemed default.
+limits:
+  - >-
+    This room does not determine valid delivery, leave, defence scope,
+    related-claim status, admission withdrawal, or later default relief.
+  - >-
+    It does not prepare or deliver a notice, withdraw a defence, seek or grant
+    leave, note or set aside default, update a proceeding, or make an order.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK197

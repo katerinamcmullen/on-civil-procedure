@@ -1,0 +1,20 @@
+proposition_id: proposition.twenty-day-defence-period-computation
+statement: >-
+  For the twenty-day period in rule 18.01 (a), the day of service is excluded
+  and the twentieth day is included. Holidays within the period are counted,
+  but if the twentieth day is a holiday the act may be done on the next day
+  that is not a holiday.
+role: supporting
+authority_refs:
+  - authority_id: authority.rules-of-civil-procedure
+    provision_id: provision.rules-1.03-holiday
+  - authority_id: authority.rules-of-civil-procedure
+    provision_id: provision.rules-3.01-1
+  - authority_id: authority.rules-of-civil-procedure
+    provision_id: provision.rules-18.01
+issue_ids:
+  - issue.statement-of-defence-after-service
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK29

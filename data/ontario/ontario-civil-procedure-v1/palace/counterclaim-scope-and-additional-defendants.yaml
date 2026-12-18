@@ -1,0 +1,60 @@
+issue_id: issue.counterclaim-scope-and-additional-defendants
+name: Counterclaim scope and additional defendants
+scope: >-
+  Rights and claims a defendant may assert against the plaintiff and joinder of
+  another necessary or proper counterclaim defendant under Rule 27.01.
+aliases:
+  - Rule 27 where counterclaim available
+  - defendant counterclaims any right against plaintiff
+  - contribution or indemnity counterclaim
+  - join necessary or proper counterclaim defendant
+stages:
+  - framing a counterclaim in the main action
+postures:
+  - a defendant has a right or claim against the plaintiff
+  - contribution or indemnity is sought concerning another party's claim
+  - another person may belong in the counterclaim
+entry_cues:
+  - claim by defendant against plaintiff
+  - contribution or indemnity
+  - another person joined to counterclaim
+  - necessary or proper party
+  - existing party or nonparty
+governing_tests:
+  - Does the defendant assert a right or claim against the plaintiff?
+  - Does the asserted claim seek contribution or indemnity for another party's claim?
+  - Is another person necessary or proper to the counterclaim?
+  - Is that person already a party to the main action?
+factual_forks:
+  - Any right or claim against the plaintiff may be asserted by counterclaim.
+  - The scope expressly includes the listed contribution-or-indemnity claim.
+  - >-
+    A necessary or proper additional defendant may be joined whether or not
+    already a main-action party.
+edges:
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.counterclaim-document-and-new-party-issuance
+  - relation: affects
+    target_kind: issue
+    target_id: issue.party-lineup-correction-and-consent
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-27.01
+completeness_items:
+  - Defendant, main action, any right or claim, plaintiff, and listed claim.
+  - >-
+    Plaintiff-counterclaim prerequisite, other person, defendant role,
+    necessary or proper status, and main-action party status.
+limits:
+  - >-
+    This room does not determine whether a right or claim exists, apply an
+    external contribution or indemnity standard, or decide necessary-party status.
+  - >-
+    It does not draft or deliver a counterclaim, add a party, determine
+    liability, grant relief, or decide a claim.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK246

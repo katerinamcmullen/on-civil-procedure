@@ -1,0 +1,139 @@
+rule_group_id: rule-group.rules-42
+authority_id: authority.rules-of-civil-procedure
+number: '42'
+title: CERTIFICATE OF PENDING LITIGATION
+order: 51
+status: in_force
+official_locator: https://www.ontario.ca/laws/regulation/900194#BK417
+provisions:
+- number: '42.01'
+  title: Issuing of Certificate
+  order: 368
+  status: in_force
+  text: |-
+    Court Order Required
+    42.01 (1) A certificate of pending litigation (Form 42A) under section 103 of the Courts of Justice Act may be issued by a registrar only under an order of the court. R.R.O. 1990, Reg. 194, r. 42.01 (1).
+    Claim for Certificate to be in Originating Process
+    (2) A party who seeks a certificate of pending litigation shall include a claim for it in the originating process or pleading that commences the proceeding, together with a description of the land in question sufficient for registration. R.R.O. 1990, Reg. 194, r. 42.01 (2).
+    Motion Without Notice
+    (3) A motion for an order under subrule (1) may be made without notice. R.R.O. 1990, Reg. 194, r. 42.01 (3).
+    Order to be Served Forthwith
+    (4) A party who obtains an order under subrule (1) shall forthwith serve it, together with a copy of the notice of motion and all affidavits and other documents used at the hearing of the motion, on all parties against whom an interest in land is claimed in the proceeding. O. Reg. 219/91, s. 4.
+  text_sha256: b63300173157f93c104d08f4313edff5abefb4c70d792125c3177994fcd316dc
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK418
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 42.01 (1)
+    heading: Court Order Required
+    heading_source_line: 1
+    text: 42.01 (1) A certificate of pending litigation (Form 42A) under section 103 of the Courts of
+      Justice Act may be issued by a registrar only under an order of the court. R.R.O. 1990, Reg. 194,
+      r. 42.01 (1).
+    text_sha256: 5653998b396619661f2522c7caa4f8cf5d2c5f0a5fd2cd39b2f14bb5c080a2b5
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 42.01 (2)
+    heading: Claim for Certificate to be in Originating Process
+    heading_source_line: 3
+    text: (2) A party who seeks a certificate of pending litigation shall include a claim for it in the
+      originating process or pleading that commences the proceeding, together with a description of the
+      land in question sufficient for registration. R.R.O. 1990, Reg. 194, r. 42.01 (2).
+    text_sha256: 982d56449f92d055fc9c57b1e3c711c3abfc4fd12840a42a927e5ba2bb31764b
+    source_lines:
+    - 4
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 42.01 (3)
+    heading: Motion Without Notice
+    heading_source_line: 5
+    text: (3) A motion for an order under subrule (1) may be made without notice. R.R.O. 1990, Reg. 194,
+      r. 42.01 (3).
+    text_sha256: 78e71e02a1e8cf9f9b8002f889f7825add6006fe9894bf8cfa1cc45ab5e304fc
+    source_lines:
+    - 6
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 42.01 (4)
+    heading: Order to be Served Forthwith
+    heading_source_line: 7
+    text: (4) A party who obtains an order under subrule (1) shall forthwith serve it, together with a
+      copy of the notice of motion and all affidavits and other documents used at the hearing of the motion,
+      on all parties against whom an interest in land is claimed in the proceeding. O. Reg. 219/91, s.
+      4.
+    text_sha256: 8b28745e02ebafd0cdf0fd71a6067844cf748814601d346345bab4fd59d17083
+    source_lines:
+    - 8
+- number: '42.02'
+  title: Discharge of Certificate
+  order: 369
+  status: in_force
+  text: |-
+    42.02 (1) An order discharging a certificate of pending litigation under subsection 103 (6) of the Courts of Justice Act may be obtained on motion to the court. R.R.O. 1990, Reg. 194, r. 42.02 (1).
+    Factum
+    (2) Each party to a motion under subrule (1) shall, unless the motion is made on consent, serve on every other party to the motion a factum that meets the requirements of rule 4.06.1. O. Reg. 14/04, s. 24; O. Reg. 300/24, s. 11.
+    (3) The moving party’s factum shall be served and filed with proof of service in the court office where the motion is to be heard at least seven days before the hearing. O. Reg. 394/09, s. 19.
+    (4) The responding party’s factum shall be served and filed with proof of service in the court office where the motion is to be heard at least four days before the hearing. O. Reg. 394/09, s. 19.
+    (5) Revoked: O. Reg. 394/09, s. 19.
+  text_sha256: b2864d0149ab3b4cd0806a8ed588100ebfb7d29be05380dbe1d55855cd991cad
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK419
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 42.02 (1)
+    text: 42.02 (1) An order discharging a certificate of pending litigation under subsection 103 (6)
+      of the Courts of Justice Act may be obtained on motion to the court. R.R.O. 1990, Reg. 194, r. 42.02
+      (1).
+    text_sha256: 9f12822fe0fffc71aad30110482b49f9092fec49d941a42eea903412a6106638
+    source_lines:
+    - 1
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 42.02 (2)
+    heading: Factum
+    heading_source_line: 2
+    text: (2) Each party to a motion under subrule (1) shall, unless the motion is made on consent, serve
+      on every other party to the motion a factum that meets the requirements of rule 4.06.1. O. Reg.
+      14/04, s. 24; O. Reg. 300/24, s. 11.
+    text_sha256: f1f8dfafecd1c91d7b91f1b723c08e12a2e550b3d69747baed80c0788ab83f04
+    source_lines:
+    - 3
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 42.02 (3)
+    text: (3) The moving party’s factum shall be served and filed with proof of service in the court office
+      where the motion is to be heard at least seven days before the hearing. O. Reg. 394/09, s. 19.
+    text_sha256: 09154ec7ca855c9550acc4bd35ef0f4c23777cf7c01497aac9144a7fa870b0bc
+    source_lines:
+    - 4
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 42.02 (4)
+    text: (4) The responding party’s factum shall be served and filed with proof of service in the court
+      office where the motion is to be heard at least four days before the hearing. O. Reg. 394/09, s.
+      19.
+    text_sha256: 7a6bbde69f8184fc15d928db9ef17d4bdde3044431f8f188113d2c9d5646a775
+    source_lines:
+    - 5
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 42.02 (5)
+    text: '(5) Revoked: O. Reg. 394/09, s. 19.'
+    text_sha256: 2b4f94eb6e77561740bd9d143f85e664c546482f28802915319b73e7cea88443
+    source_lines:
+    - 6
+as_of_date: 2026-09-01
+verified_on: 2026-09-03
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK417

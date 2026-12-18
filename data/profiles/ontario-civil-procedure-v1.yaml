@@ -1,0 +1,14 @@
+schema_version: '1'
+profile_id: profile.ontario-civil-procedure-v1
+release_id: release.ontario-civil-procedure-v1
+packages:
+- package_id: package.ontario-civil-procedure-v1
+  source: ../ontario/ontario-civil-procedure-v1
+- package_id: package.ontario-shared-court-v1
+  source: ../ontario/packages/shared-court-v1
+- package_id: package.ontario-civil-shared-court-v1
+  source: ../ontario/packages/civil-shared-court-v1
+- package_id: package.ontario-civil-specialist-v1
+  source: ../ontario/packages/civil-specialist-v1
+- package_id: package.canada-insolvency-procedure-v1
+  source: ../canada/packages/insolvency-procedure-v1

@@ -1,0 +1,59 @@
+issue_id: issue.summary-judgment-trial-witness-and-expert-directions
+name: Summary-judgment trial witness and expert directions
+scope: >-
+  Witness-summary, oral-time, affidavit, video, expert-meeting,
+  cross-examination, and expert-cost directions under Rule 20.05 (2) (h) to
+  (k), (4), and (5).
+aliases:
+  - trial witness evidence summary oral examination time limit
+  - affidavit evidence video conference witness
+  - experts meet without prejudice joint statement proportionate
+  - deponent trial appearance cross examination expert meeting own costs
+stages:
+  - shaping witness and expert evidence for trial
+postures:
+  - an action is ordered to proceed to trial
+  - witness or expert evidence requires management
+entry_cues:
+  - anticipated witness-evidence summary
+  - oral evidence time limit or affidavit evidence
+  - video-conference examination
+  - expert meeting and joint statement
+  - deponent trial appearance for cross-examination
+governing_tests:
+  - What summary, time, mode, or trial-appearance direction is proportionate?
+  - Would an expert meeting produce proportionate benefits?
+  - Is agreement reasonably possible or is opinion disagreement unexplained?
+  - Is the deponent's trial appearance reasonably required for cross-examination?
+factual_forks:
+  - Witness evidence may be summarized, time-limited, sworn, or remote.
+  - Expert-meeting relief requires proportionality plus one of two conditions.
+  - An ordered expert meeting leaves each party responsible for its own costs.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.summary-judgment-trial-order-facts-and-expedited-route
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.summary-judgment-trial-management-payment-and-security-directions
+  - relation: affects
+    target_kind: issue
+    target_id: issue.trial-and-evidence
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-20.05
+completeness_items:
+  - Every witness and expert direction in clauses 20.05 (2) (h) to (k).
+  - Both expert-meeting conditions, affidavit consideration, and costs consequence.
+limits:
+  - >-
+    This room does not assess evidence, witnesses, experts, proportionality,
+    agreement prospects, cross-examination need, mode, time, or costs amount.
+  - >-
+    It does not prepare evidence, convene experts, cross-examine, conduct a
+    trial or video conference, fix costs, or make an order.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK176

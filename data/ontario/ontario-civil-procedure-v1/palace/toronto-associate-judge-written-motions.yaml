@@ -1,0 +1,54 @@
+issue_id: issue.toronto-associate-judge-written-motions
+name: Toronto associate-judge written motions
+scope: >-
+  Toronto written motions before an associate judge, including eligible
+  postures, the party-and-position list, and searchable portal filing.
+stages:
+  - selecting and preparing an associate-judge written-motion route
+postures:
+  - the motion is without notice
+  - every party consents
+  - every applicable respondent, proposed party, and non-party confirms no opposition
+factual_forks:
+  - Any stated posture may use the written route.
+  - The moving party supplies a separate party, counsel, and position list.
+  - The motion may be filed in searchable PDF through the portal.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: affects
+    target_kind: issue
+    target_id: issue.written-motion-routes-and-response
+  - relation: affects
+    target_kind: issue
+    target_id: issue.motion-adjudicator-jurisdiction
+  - relation: affects
+    target_kind: issue
+    target_id: issue.provincial-motion-and-application-hearing-modes
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-civil-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-civil-40-associate-judge-written-motions
+completeness_items:
+  - Without-notice, all-party-consent, and confirmed-unopposed eligibility.
+  - Applicable responding parties, proposed parties, and non-parties.
+  - Separate party, counsel, and position list.
+  - Searchable portal filing and shared written-motion rules.
+limits:
+  - >-
+    This room does not determine notice, consent, opposition, affected persons,
+    position accuracy, searchability, jurisdiction, or hearing mode.
+  - >-
+    It does not prepare, list, serve, file, upload, hear, or decide a motion.
+coverage: reviewed
+as_of_date: 2025-10-14
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-toronto-region/#D3_Civil_Matters_before_an_Associate_Judge

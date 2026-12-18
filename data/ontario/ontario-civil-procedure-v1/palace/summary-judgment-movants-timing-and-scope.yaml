@@ -1,0 +1,59 @@
+issue_id: issue.summary-judgment-movants-timing-and-scope
+name: Summary-judgment movants, timing, and scope
+scope: >-
+  Plaintiff and defendant routes to summary judgment on all or part of a claim,
+  including the plaintiff's special-urgency leave route, under Rule 20.01.
+aliases:
+  - plaintiff defendant move summary judgment all part claim
+  - summary judgment after defence or notice motion
+  - special urgency leave serve motion with claim
+  - defendant summary judgment dismiss claim
+stages:
+  - selecting and commencing a summary-judgment motion
+postures:
+  - the defendant delivered a statement of defence
+  - the defendant was served with a summary-judgment motion notice
+  - special urgency is asserted before ordinary motion timing
+entry_cues:
+  - plaintiff seeks judgment on all or part of claim
+  - defendant seeks dismissal of all or part of claim
+  - supporting affidavit material or other evidence
+  - without-notice leave based on special urgency
+governing_tests:
+  - Which party seeks summary judgment and for what scope of the claim?
+  - Has the required defence delivery or motion-notice event occurred?
+  - Does the motion have supporting affidavit material or other evidence?
+  - Is special urgency shown for the early without-notice leave route?
+factual_forks:
+  - Plaintiff and defendant motions have different timing gateways.
+  - The plaintiff may seek judgment while the defendant may seek dismissal.
+  - Special urgency permits an earlier leave request subject to just directions.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.motions-and-applications
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.summary-judgment-evidence-and-responding-burden
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.summary-judgment-improper-use-costs-sanctions
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-20.01
+completeness_items:
+  - Plaintiff timing, evidence, claim-scope, and ordinary motion route.
+  - Special urgency, without-notice leave, simultaneous service, and just directions.
+  - Defendant timing, evidence, dismissal, and claim-scope route.
+limits:
+  - >-
+    This room does not determine defence delivery, notice, urgency, evidence
+    sufficiency, motion entitlement, claim scope, or litigation strategy.
+  - >-
+    It does not serve material, grant leave, bring or decide a motion, dismiss
+    a claim, grant judgment, give directions, or make an order.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK172

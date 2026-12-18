@@ -1,0 +1,50 @@
+issue_id: issue.contentious-estate-lawyer-of-record
+name: Contentious estate lawyer of record
+scope: >-
+  Steps that make a lawyer the party’s lawyer of record and adapted Rule 15.02
+  treatment under Rule 75.09.
+aliases:
+  - lawyer of record estate objection
+  - estate certificate return lawyer
+  - estate directions lawyer Rule 15.02
+stages:
+  - taking a first contentious-estate step for a party
+postures:
+  - a lawyer acts on an objection return motion or directions motion
+entry_cues:
+  - filing notice of objection
+  - moving for return of certificate
+  - moving for directions
+  - originating-process treatment
+governing_tests:
+  - Did the lawyer file an objection or move for certificate return or directions on the party’s behalf?
+  - How does Rule 15.02 apply with necessary modifications to that notice or motion?
+factual_forks:
+  - Any one of the three listed steps establishes the lawyer-of-record status.
+edges:
+  - relation: affects
+    target_kind: issue
+    target_id: issue.estate-certificate-objection-and-appearance
+  - relation: affects
+    target_kind: issue
+    target_id: issue.return-and-suspension-of-estate-certificate
+  - relation: affects
+    target_kind: issue
+    target_id: issue.contentious-estate-directions
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-75.09
+completeness_items:
+  - Three status-triggering steps under subrule 75.09 (1).
+  - Adapted originating-process treatment under subrule 75.09 (2).
+limits:
+  - >-
+    This room does not decide retainer, authority, removal, substitution, or
+    the detailed application of Rule 15.02.
+  - >-
+    It does not take a procedural step or alter representation status.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK707

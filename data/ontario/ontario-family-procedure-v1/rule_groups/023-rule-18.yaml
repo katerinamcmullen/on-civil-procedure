@@ -1,0 +1,284 @@
+rule_group_id: rule-group.family-rules-18
+authority_id: authority.family-law-rules
+number: '18'
+title: OFFERS TO SETTLE
+order: 23
+status: in_force
+official_locator: https://www.ontario.ca/laws/regulation/990114#BK44
+provisions:
+- number: '18'
+  title: Offers to settle
+  order: 23
+  status: in_force
+  text: |-
+    Definition
+    18. (1) In this rule,
+    “offer” means an offer to settle one or more claims in a case, motion, appeal or enforcement, and includes a counter-offer. O. Reg. 114/99, r. 18 (1).
+    Application
+    (2) This rule applies to an offer made at any time, even before the case is started. O. Reg. 114/99, r. 18 (2).
+    Making an offer
+    (3) A party may serve an offer on any other party. O. Reg. 114/99, r. 18 (3).
+    Required signatures
+    (4) An offer must be signed personally by the party making it and by their licensed representative. O. Reg. 172/25, s. 9.
+    Withdrawing an offer
+    (5) A party who made an offer may withdraw it by serving a notice of withdrawal, at any time before the offer is accepted. O. Reg. 114/99, r. 18 (5).
+    Time-limited offer
+    (6) An offer that is not accepted within the time set out in the offer is considered to have been withdrawn. O. Reg. 114/99, r. 18 (6).
+    Offer expires when court begins to give decision
+    (7) An offer may not be accepted after the court begins to give a decision that disposes of a claim dealt with in the offer. O. Reg. 114/99, r. 18 (7).
+    Confidentiality of offer
+    (8) The terms of an offer,
+    (a) shall not be mentioned in any document filed in the continuing record; and
+    (b) shall not be mentioned to the judge hearing the claim dealt with in the offer, until the judge has dealt with all the issues in dispute except costs. O. Reg. 114/99, r. 18 (8).
+    Accepting an offer
+    (9) The only valid way of accepting an offer is by serving an acceptance on the party who made the offer, at any time before,
+    (a) the offer is withdrawn; or
+    (b) the court begins to give a decision that disposes of a claim dealt with in the offer. O. Reg. 114/99, r. 18 (9).
+    Offer remains open despite rejection or counter-offer
+    (10) A party may accept an offer in accordance with subrule (9) even if the party has previously rejected the offer or made a counter-offer. O. Reg. 114/99, r. 18 (10).
+    Costs not dealt with in offer
+    (11) If an accepted offer does not deal with costs, either party is entitled to ask the court for costs. O. Reg. 114/99, r. 18 (11).
+    Offers involving special party or child party
+    (12) An offer may be made, withdrawn or accepted by a special party or a child party, but neither a party’s acceptance of a special party’s or child party’s offer nor the special party’s or child party’s acceptance of another party’s offer are binding on the special party or child party until the court approves. O. Reg. 250/19, s. 6.
+    Costs consequences
+    (12.1) The making, withdrawal, acceptance and rejection of offers are subject to the costs consequences provided for under rule 24. O. Reg. 10/25, s. 3 (1).
+    Failure to carry out terms of accepted offer
+    (13) If a party to an accepted offer does not carry out the terms of the offer, the other party may,
+    (a) make a motion to turn the parts of the offer within the court’s jurisdiction into an order; or
+    (b) continue the case as if the offer had never been accepted. O. Reg. 114/99, r. 18 (13).
+    (14)-(16) Revoked: O. Reg. 10/25, s. 3 (2).
+  text_sha256: 10861920bf94b8589267ee4038dc8d77c8612ea39cb943b8746b7ac0ccca3db1
+  official_locator: https://www.ontario.ca/laws/regulation/990114#BK45
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 18 (1)
+    heading: Definition
+    heading_source_line: 1
+    text: 18. (1) In this rule,
+    text_sha256: e97f2c44007f181b126136da6e824de085fe4e25a484166d83a1b5afbed94e62
+    source_lines:
+    - 2
+  - key: subrule-1.definition-offer
+    kind: definition
+    label: offer
+    parent_key: subrule-1
+    pinpoint: rule 18 (1), definition “offer”
+    text: “offer” means an offer to settle one or more claims in a case, motion, appeal or enforcement,
+      and includes a counter-offer. O. Reg. 114/99, r. 18 (1).
+    text_sha256: faa9d2d0026b3766269293ddcdfd3e86103e791eb9628c79f86b881a60886a7f
+    source_lines:
+    - 3
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 18 (2)
+    heading: Application
+    heading_source_line: 4
+    text: (2) This rule applies to an offer made at any time, even before the case is started. O. Reg.
+      114/99, r. 18 (2).
+    text_sha256: 0b570fc231372e4f440d717ad5f19cc7408bd475a6823608ecd4fa731efdb7bb
+    source_lines:
+    - 5
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 18 (3)
+    heading: Making an offer
+    heading_source_line: 6
+    text: (3) A party may serve an offer on any other party. O. Reg. 114/99, r. 18 (3).
+    text_sha256: f11bb9aad5b12ce26f399951fbb2b81927c8542ae3c6e686bd488a5d0fa97964
+    source_lines:
+    - 7
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 18 (4)
+    heading: Required signatures
+    heading_source_line: 8
+    text: (4) An offer must be signed personally by the party making it and by their licensed representative.
+      O. Reg. 172/25, s. 9.
+    text_sha256: dbd8bb1371a85a30e03b935444a5ec3188d2883af8abe8bde3ca8d7ce3594673
+    source_lines:
+    - 9
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 18 (5)
+    heading: Withdrawing an offer
+    heading_source_line: 10
+    text: (5) A party who made an offer may withdraw it by serving a notice of withdrawal, at any time
+      before the offer is accepted. O. Reg. 114/99, r. 18 (5).
+    text_sha256: c714a2bb2bca74dbbb70a895ddc82963dfae7c77e63ac842619b41551a7bff7c
+    source_lines:
+    - 11
+  - key: subrule-6
+    kind: subrule
+    label: (6)
+    pinpoint: rule 18 (6)
+    heading: Time-limited offer
+    heading_source_line: 12
+    text: (6) An offer that is not accepted within the time set out in the offer is considered to have
+      been withdrawn. O. Reg. 114/99, r. 18 (6).
+    text_sha256: 847641a7598634fe0f44814135b4ab77e0451a1db37ceb60a3be97d87c6d1800
+    source_lines:
+    - 13
+  - key: subrule-7
+    kind: subrule
+    label: (7)
+    pinpoint: rule 18 (7)
+    heading: Offer expires when court begins to give decision
+    heading_source_line: 14
+    text: (7) An offer may not be accepted after the court begins to give a decision that disposes of
+      a claim dealt with in the offer. O. Reg. 114/99, r. 18 (7).
+    text_sha256: 53957d94a44cbf223ab3d23dab6d67690bc127ed471905f13b255b8d1b83b7c9
+    source_lines:
+    - 15
+  - key: subrule-8
+    kind: subrule
+    label: (8)
+    pinpoint: rule 18 (8)
+    heading: Confidentiality of offer
+    heading_source_line: 16
+    text: (8) The terms of an offer,
+    text_sha256: 3e3eb466a942e727840b7ab96898645b9f789c3eff17407351d657df0e91eca9
+    source_lines:
+    - 17
+  - key: subrule-8.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-8
+    pinpoint: rule 18 (8) (a)
+    text: (a) shall not be mentioned in any document filed in the continuing record; and
+    text_sha256: decb8ed7f400d0046844e442fc71a9dac73dd7fd60516e9919a0a84e4edd11b6
+    source_lines:
+    - 18
+  - key: subrule-8.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-8
+    pinpoint: rule 18 (8) (b)
+    text: (b) shall not be mentioned to the judge hearing the claim dealt with in the offer, until the
+      judge has dealt with all the issues in dispute except costs. O. Reg. 114/99, r. 18 (8).
+    text_sha256: 842a49911a88aa46186a3386fc1d85352446bd75ca0606d87cc4133ca631bcf6
+    source_lines:
+    - 19
+  - key: subrule-9
+    kind: subrule
+    label: (9)
+    pinpoint: rule 18 (9)
+    heading: Accepting an offer
+    heading_source_line: 20
+    text: (9) The only valid way of accepting an offer is by serving an acceptance on the party who made
+      the offer, at any time before,
+    text_sha256: 8c7580fe67121c6831947ab18257229eebbd731ab5d83845fbaef737e9470e3a
+    source_lines:
+    - 21
+  - key: subrule-9.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-9
+    pinpoint: rule 18 (9) (a)
+    text: (a) the offer is withdrawn; or
+    text_sha256: b83bbfd7c550c3fdc0c61e2b31795f43aa496e17e07b8f53c1e616555ec5ed9e
+    source_lines:
+    - 22
+  - key: subrule-9.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-9
+    pinpoint: rule 18 (9) (b)
+    text: (b) the court begins to give a decision that disposes of a claim dealt with in the offer. O.
+      Reg. 114/99, r. 18 (9).
+    text_sha256: 24a7bcd269135b920443f202ea03bf932739f1dbed672f52e83a7af647f79c4a
+    source_lines:
+    - 23
+  - key: subrule-10
+    kind: subrule
+    label: (10)
+    pinpoint: rule 18 (10)
+    heading: Offer remains open despite rejection or counter-offer
+    heading_source_line: 24
+    text: (10) A party may accept an offer in accordance with subrule (9) even if the party has previously
+      rejected the offer or made a counter-offer. O. Reg. 114/99, r. 18 (10).
+    text_sha256: 64160b70dbde3eb7f3c762f145399994063e43a14d610d914f40146ff54c2b6e
+    source_lines:
+    - 25
+  - key: subrule-11
+    kind: subrule
+    label: (11)
+    pinpoint: rule 18 (11)
+    heading: Costs not dealt with in offer
+    heading_source_line: 26
+    text: (11) If an accepted offer does not deal with costs, either party is entitled to ask the court
+      for costs. O. Reg. 114/99, r. 18 (11).
+    text_sha256: c079c5c66d17c83f74a1f73ee815c49b42076648da9c51d5f3a43439c50fad35
+    source_lines:
+    - 27
+  - key: subrule-12
+    kind: subrule
+    label: (12)
+    pinpoint: rule 18 (12)
+    heading: Offers involving special party or child party
+    heading_source_line: 28
+    text: (12) An offer may be made, withdrawn or accepted by a special party or a child party, but neither
+      a party’s acceptance of a special party’s or child party’s offer nor the special party’s or child
+      party’s acceptance of another party’s offer are binding on the special party or child party until
+      the court approves. O. Reg. 250/19, s. 6.
+    text_sha256: 3a5d4bdafb506eaa99f49bd78375c8aa20a6ff4a7962ab0a00dd728694ce2a0b
+    source_lines:
+    - 29
+  - key: subrule-12-1
+    kind: subrule
+    label: (12.1)
+    pinpoint: rule 18 (12.1)
+    heading: Costs consequences
+    heading_source_line: 30
+    text: (12.1) The making, withdrawal, acceptance and rejection of offers are subject to the costs consequences
+      provided for under rule 24. O. Reg. 10/25, s. 3 (1).
+    text_sha256: 23acea3c9039cfe74741c2c9ea00dbf29e0c23d82c4d211670ae47439f7b5da6
+    source_lines:
+    - 31
+  - key: subrule-13
+    kind: subrule
+    label: (13)
+    pinpoint: rule 18 (13)
+    heading: Failure to carry out terms of accepted offer
+    heading_source_line: 32
+    text: (13) If a party to an accepted offer does not carry out the terms of the offer, the other party
+      may,
+    text_sha256: 7c21c5e59a8787ad95b05b64fb8de0b028b1c8fe3fc7a2b20182188925d0fdda
+    source_lines:
+    - 33
+  - key: subrule-13.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-13
+    pinpoint: rule 18 (13) (a)
+    text: (a) make a motion to turn the parts of the offer within the court’s jurisdiction into an order;
+      or
+    text_sha256: fc5beddf078da2e68e35657dd7018936c476a2f2413e1681cbf485e9587ada42
+    source_lines:
+    - 34
+  - key: subrule-13.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-13
+    pinpoint: rule 18 (13) (b)
+    text: (b) continue the case as if the offer had never been accepted. O. Reg. 114/99, r. 18 (13).
+    text_sha256: f8c202ecf6ce39643922ad5a5e5f56c4a9ca02e820ca923d95ae5570a462996f
+    source_lines:
+    - 35
+  - key: subrule-14-to-16
+    kind: subrule
+    label: (14)-(16)
+    pinpoint: rule 18 (14)-(16)
+    text: '(14)-(16) Revoked: O. Reg. 10/25, s. 3 (2).'
+    text_sha256: 0e3f113c5af6e13e6d84aaed394b6fccb227e6018a4e0b60293a27d495ba98b2
+    source_lines:
+    - 36
+as_of_date: 2026-08-26
+verified_on: 2026-08-30
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/990114#BK44

@@ -1,0 +1,73 @@
+issue_id: issue.toronto-mandatory-mediation-readiness-gate
+name: Toronto mandatory-mediation readiness gate
+scope: >-
+  Toronto Rule 24.1 coverage and timing, the trial-record and simplified-
+  readiness filing gate, exemption route, and stay until mediation.
+stages:
+  - after the first defence
+  - setting an ordinary or simplified action down for trial
+  - seeking an exemption or enforcement of mandatory mediation
+postures:
+  - an action was commenced in or transferred to Toronto
+  - a Rule 24.1 exclusion may apply
+  - mediation concluded or remains outstanding
+  - an exemption or timing-extension order exists or is sought
+factual_forks:
+  - Rule 24.1 applies subject to its exclusions.
+  - The ordinary session deadline is 180 days after the first defence.
+  - Trial-readiness filing requires completion or a qualifying order.
+  - An agreed postponement beyond 180 days does not remove the filing gate.
+  - An exemption motion ordinarily goes to an associate judge.
+  - A judge may stay further steps without leave until mediation occurs.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: affects
+    target_kind: issue
+    target_id: issue.mandatory-action-mediation-geographic-and-transfer-scope
+  - relation: affects
+    target_kind: issue
+    target_id: issue.mandatory-action-mediation-exclusions-and-special-participation
+  - relation: affects
+    target_kind: issue
+    target_id: issue.mandatory-action-mediation-session-timing-and-adjustment
+  - relation: affects
+    target_kind: issue
+    target_id: issue.mandatory-action-mediation-exemption-order
+  - relation: affects
+    target_kind: issue
+    target_id: issue.mandatory-action-mediation-report-agreement-and-settlement-notice
+  - relation: affects
+    target_kind: issue
+    target_id: issue.trial-set-down-eligibility
+  - relation: affects
+    target_kind: issue
+    target_id: issue.simplified-procedure-trial-readiness
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-civil-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-civil-37-mandatory-mediation
+completeness_items:
+  - Toronto coverage, Rule 24.1 exclusions, and 180-day baseline.
+  - Ordinary and simplified trial-readiness filing gate.
+  - Completion, exemption, and post-set-down-extension branches.
+  - Consensual-postponement limit, exemption decision-maker, and stay power.
+limits:
+  - >-
+    This room does not determine coverage, an exclusion, deadline adjustment,
+    completion, filing sufficiency, exemption, extension, or whether to stay steps.
+  - >-
+    It does not calculate a date, mediate, certify, file, accept, exempt, extend,
+    stay, permit, set down, or decide an action.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-toronto-region/#D2_Civil_Matters_before_a_Judge

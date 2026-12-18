@@ -1,0 +1,987 @@
+rule_group_id: rule-group.rules-48
+authority_id: authority.rules-of-civil-procedure
+number: '48'
+title: LISTING FOR TRIAL
+order: 57
+status: in_force
+official_locator: https://www.ontario.ca/laws/regulation/900194#BK444
+provisions:
+- number: '48.01'
+  title: When and by Whom Action may be Set down for Trial
+  order: 388
+  status: in_force
+  text: 48.01 After the close of pleadings, any party to an action or to a counterclaim or crossclaim
+    in the action who is not in default under these rules or an order of the court and who is ready for
+    trial may set the action down for trial, together with any counterclaim or crossclaim. R.R.O. 1990,
+    Reg. 194, r. 48.01.
+  text_sha256: 08c408e8e92e682f76efca74d4343f84b46d16508b91a079f2dd233b049d17f7
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK445
+- number: '48.02'
+  title: How Action is Set down for Trial
+  order: 389
+  status: in_force
+  text: |-
+    Defended Action
+    48.02 (1) Where an action is defended, a party who wishes to set it down for trial may do so by serving a trial record prepared in accordance with rule 48.03 on every party to the action or to a counterclaim or crossclaim in the action and on any third or subsequent party and forthwith filing the trial record with proof of service. O. Reg. 396/91, s. 5.
+    Undefended Action
+    (2) Where the court orders the trial of an undefended action, a party who wishes to set it down for trial may do so by filing a trial record prepared in accordance with rule 48.03. O. Reg. 396/91, s. 5.
+    Defended Third Party Claim
+    (3) Where an action is a defended third party claim, a party who wishes to set it down for trial shall, in addition to complying with subrule (1), serve the trial record in the third party claim on the plaintiff in the main action within the time for service on the parties to the third party claim and shall forthwith file proof of service. O. Reg. 396/91, s. 5.
+    Undefended Third Party Claim
+    (4) Where an action is an undefended third party claim, a party who wishes to set it down for trial shall serve the trial record in the third party claim on the plaintiff in the main action and shall forthwith file proof of service. O. Reg. 396/91, s. 5.
+    Trial at Another Place
+    (5) Where an action is to be tried at a place other than where it was commenced, the party filing the trial record shall by requisition require the court file, including the trial record, to be sent to the court office at the place of trial. O. Reg. 396/91, s. 5.
+  text_sha256: 2932d44709f739a738303d65faaaed1cb2fce73a55a01cc3d9029510c5abd1d4
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK446
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 48.02 (1)
+    heading: Defended Action
+    heading_source_line: 1
+    text: 48.02 (1) Where an action is defended, a party who wishes to set it down for trial may do so
+      by serving a trial record prepared in accordance with rule 48.03 on every party to the action or
+      to a counterclaim or crossclaim in the action and on any third or subsequent party and forthwith
+      filing the trial record with proof of service. O. Reg. 396/91, s. 5.
+    text_sha256: a0628adbcf5b415a8874c6b7cc4a4dc6029f741abd4f48cb990d6cc2fef02985
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 48.02 (2)
+    heading: Undefended Action
+    heading_source_line: 3
+    text: (2) Where the court orders the trial of an undefended action, a party who wishes to set it down
+      for trial may do so by filing a trial record prepared in accordance with rule 48.03. O. Reg. 396/91,
+      s. 5.
+    text_sha256: 1f9393f4c1205459712c077201f5d06dd99288fa1b5f5733bc0fe1091690dc71
+    source_lines:
+    - 4
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 48.02 (3)
+    heading: Defended Third Party Claim
+    heading_source_line: 5
+    text: (3) Where an action is a defended third party claim, a party who wishes to set it down for trial
+      shall, in addition to complying with subrule (1), serve the trial record in the third party claim
+      on the plaintiff in the main action within the time for service on the parties to the third party
+      claim and shall forthwith file proof of service. O. Reg. 396/91, s. 5.
+    text_sha256: 4133dcf6ee61c7e2d14c4fa70eea927b973ace44df360e99d89dc6b1eaa2834a
+    source_lines:
+    - 6
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 48.02 (4)
+    heading: Undefended Third Party Claim
+    heading_source_line: 7
+    text: (4) Where an action is an undefended third party claim, a party who wishes to set it down for
+      trial shall serve the trial record in the third party claim on the plaintiff in the main action
+      and shall forthwith file proof of service. O. Reg. 396/91, s. 5.
+    text_sha256: 83d594f930f27d165986d01cfbb96615bf093d9dc2ea0fbf1bec6de449d16332
+    source_lines:
+    - 8
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 48.02 (5)
+    heading: Trial at Another Place
+    heading_source_line: 9
+    text: (5) Where an action is to be tried at a place other than where it was commenced, the party filing
+      the trial record shall by requisition require the court file, including the trial record, to be
+      sent to the court office at the place of trial. O. Reg. 396/91, s. 5.
+    text_sha256: 211d435f6e6ad95ae356c38ff2ea9be45231dc41991cd35db5c8805ebe817b62
+    source_lines:
+    - 10
+- number: '48.03'
+  title: Trial Record
+  order: 390
+  status: in_force
+  text: |-
+    48.03 (1) The trial record shall contain, in the following order,
+    (a) a table of contents, describing each document by its nature and date;
+    (b) a copy of any jury notice;
+    (c) a copy of the pleadings, including those relating to any counterclaim or crossclaim;
+    (d) Revoked: O. Reg. 131/04, s. 12 (1).
+    (e) a copy of any demand or order for particulars of a pleading and the particulars delivered in response;
+    (f) a copy of any notice of amounts and particulars of special damages delivered under clause 25.06 (9) (b);
+    (g) a copy of any order respecting the trial, including an order made under Rule 6.1; and
+    (h) a certificate signed by the lawyer setting the action down, stating,
+    (i) that the record contains the documents required by clauses (a) to (g),
+    (ii) that the time for delivery of pleadings has expired,
+    (iii) where applicable, that a defendant who has failed to deliver a statement of defence has been noted in default, and
+    (iv) where applicable, that judgment has been obtained or that the action has been discontinued or dismissed against a defendant. R.R.O. 1990, Reg. 194, r. 48.03 (1); O. Reg. 131/04, s. 12 (1, 2); O. Reg. 575/07, s. 1; O. Reg. 438/08, s. 42 (1).
+    (2) It is the responsibility of the party who filed the trial record to place with the record, before the trial, a copy of,
+    (a) any notice of amounts and particulars of special damages delivered after the filing of the trial record;
+    (b) any order respecting the trial made after the filing of the trial record;
+    (c) any order under rule 50.07;
+    (c.1) the pre-trial conference report under rule 50.08; and
+    (d) in an undefended action, any affidavit to be used in evidence.
+    (e), (f) Revoked: O. Reg. 131/04, s. 12 (3).
+    R.R.O. 1990, Reg. 194, r. 48.03 (2); O. Reg. 69/95, s. 19; O. Reg. 131/04, s. 12 (3); O. Reg. 575/07, s. 22; O. Reg. 438/08, s. 42 (2); O. Reg. 18/22, s. 1.
+  text_sha256: bc1ecb9ad9a047846825af7e9d940f0feff60aa0d8967f6fe10de72473b9ce0b
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK447
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 48.03 (1)
+    text: 48.03 (1) The trial record shall contain, in the following order,
+    text_sha256: b7c1f1f856f4d9c69527d7b4e6a1a18d8621efb81fa8e1ced990e1aee9dc8d9c
+    source_lines:
+    - 1
+  - key: subrule-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1
+    pinpoint: rule 48.03 (1) (a)
+    text: (a) a table of contents, describing each document by its nature and date;
+    text_sha256: 3042d9b7383ceddf46d0997f11acdeb00adc4a8d3dedb28167f74c98de5e5a61
+    source_lines:
+    - 2
+  - key: subrule-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1
+    pinpoint: rule 48.03 (1) (b)
+    text: (b) a copy of any jury notice;
+    text_sha256: d3687938b84cfa6b7d08e3c3e7b2fc6c078dd3eade8d32a6cf3ca967132da779
+    source_lines:
+    - 3
+  - key: subrule-1.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-1
+    pinpoint: rule 48.03 (1) (c)
+    text: (c) a copy of the pleadings, including those relating to any counterclaim or crossclaim;
+    text_sha256: 0cc509058661cdd56434736b27cde1d9d0a6646966bdb3820d63ed26a326afdd
+    source_lines:
+    - 4
+  - key: subrule-1.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-1
+    pinpoint: rule 48.03 (1) (d)
+    text: '(d) Revoked: O. Reg. 131/04, s. 12 (1).'
+    text_sha256: 1effbcc5a6930381a7b653e2037f908b9abf15a5e33290b4ef6183654fdd79f0
+    source_lines:
+    - 5
+  - key: subrule-1.clause-e
+    kind: clause
+    label: (e)
+    parent_key: subrule-1
+    pinpoint: rule 48.03 (1) (e)
+    text: (e) a copy of any demand or order for particulars of a pleading and the particulars delivered
+      in response;
+    text_sha256: 854a073724c863012ed86ec9c9d2014b2bb41aedb234618b01a72acd3f3a1a62
+    source_lines:
+    - 6
+  - key: subrule-1.clause-f
+    kind: clause
+    label: (f)
+    parent_key: subrule-1
+    pinpoint: rule 48.03 (1) (f)
+    text: (f) a copy of any notice of amounts and particulars of special damages delivered under clause
+      25.06 (9) (b);
+    text_sha256: c88e7c465d6a4a85e575a2a850aed289c490a164c97958759c4800fc4d3a739f
+    source_lines:
+    - 7
+  - key: subrule-1.clause-g
+    kind: clause
+    label: (g)
+    parent_key: subrule-1
+    pinpoint: rule 48.03 (1) (g)
+    text: (g) a copy of any order respecting the trial, including an order made under Rule 6.1; and
+    text_sha256: 3413fe90a1450a001a0e9b4edde7fc8491439d759544bc944a96051a179ce2a7
+    source_lines:
+    - 8
+  - key: subrule-1.clause-h
+    kind: clause
+    label: (h)
+    parent_key: subrule-1
+    pinpoint: rule 48.03 (1) (h)
+    text: (h) a certificate signed by the lawyer setting the action down, stating,
+    text_sha256: 3d6107270a8575e4acda6501915d52cc581aae4404a63c9a04e64174e6a96c27
+    source_lines:
+    - 9
+  - key: subrule-1.clause-h.subclause-i
+    kind: subclause
+    label: (i)
+    parent_key: subrule-1.clause-h
+    pinpoint: rule 48.03 (1) (h) (i)
+    text: (i) that the record contains the documents required by clauses (a) to (g),
+    text_sha256: 2629b978abe8131877e56000521e02a03b311eea45b768e107ce782f9d7264ab
+    source_lines:
+    - 10
+  - key: subrule-1.clause-h.subclause-ii
+    kind: subclause
+    label: (ii)
+    parent_key: subrule-1.clause-h
+    pinpoint: rule 48.03 (1) (h) (ii)
+    text: (ii) that the time for delivery of pleadings has expired,
+    text_sha256: 6ab258023c1c23af09a0d804b81527658524987299de4ea14975f890f227083c
+    source_lines:
+    - 11
+  - key: subrule-1.clause-h.subclause-iii
+    kind: subclause
+    label: (iii)
+    parent_key: subrule-1.clause-h
+    pinpoint: rule 48.03 (1) (h) (iii)
+    text: (iii) where applicable, that a defendant who has failed to deliver a statement of defence has
+      been noted in default, and
+    text_sha256: 72aa78517a3f883f60c256eb03993cabf940d528345d0b452eb61c9f7fbe7e42
+    source_lines:
+    - 12
+  - key: subrule-1.clause-h.subclause-iv
+    kind: subclause
+    label: (iv)
+    parent_key: subrule-1.clause-h
+    pinpoint: rule 48.03 (1) (h) (iv)
+    text: (iv) where applicable, that judgment has been obtained or that the action has been discontinued
+      or dismissed against a defendant. R.R.O. 1990, Reg. 194, r. 48.03 (1); O. Reg. 131/04, s. 12 (1,
+      2); O. Reg. 575/07, s. 1; O. Reg. 438/08, s. 42 (1).
+    text_sha256: 46cffbeb3f45e2e1212fbcbf1c953e0518c15e0c0f22e9055ddf93a4e4b1413d
+    source_lines:
+    - 13
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 48.03 (2)
+    text: |-
+      (2) It is the responsibility of the party who filed the trial record to place with the record, before the trial, a copy of,
+      R.R.O. 1990, Reg. 194, r. 48.03 (2); O. Reg. 69/95, s. 19; O. Reg. 131/04, s. 12 (3); O. Reg. 575/07, s. 22; O. Reg. 438/08, s. 42 (2); O. Reg. 18/22, s. 1.
+    text_sha256: 7f4b8582df424dd59cf2007bceeb17f10d159dfdc10ce7664c008c1f11d88b6f
+    source_lines:
+    - 14
+    - 21
+  - key: subrule-2.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-2
+    pinpoint: rule 48.03 (2) (a)
+    text: (a) any notice of amounts and particulars of special damages delivered after the filing of the
+      trial record;
+    text_sha256: 0984605808e8ba7435d7ced6544a6266907afde88addbc27ad37c8f83c6ed8d7
+    source_lines:
+    - 15
+  - key: subrule-2.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-2
+    pinpoint: rule 48.03 (2) (b)
+    text: (b) any order respecting the trial made after the filing of the trial record;
+    text_sha256: 996f48f39b8c5f2f5495b578fb8653d364a234c1d48687a1edb07fd064372a04
+    source_lines:
+    - 16
+  - key: subrule-2.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-2
+    pinpoint: rule 48.03 (2) (c)
+    text: (c) any order under rule 50.07;
+    text_sha256: 37934bf4cd1aab4fdea4b98e01fdbc753d962d392c1f2e07668e4f005ae9d067
+    source_lines:
+    - 17
+  - key: subrule-2.clause-c-1
+    kind: clause
+    label: (c.1)
+    parent_key: subrule-2
+    pinpoint: rule 48.03 (2) (c.1)
+    text: (c.1) the pre-trial conference report under rule 50.08; and
+    text_sha256: bb8021f55ca7fab5a4c0e73537e7a73cf1f05867b246f72911e52c495b1c66c0
+    source_lines:
+    - 18
+  - key: subrule-2.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-2
+    pinpoint: rule 48.03 (2) (d)
+    text: (d) in an undefended action, any affidavit to be used in evidence.
+    text_sha256: 5e4f45eb0e3e6f95ead545f3ac486c244aa4581a596712c55bfae4c5ef33cd76
+    source_lines:
+    - 19
+  - key: subrule-2.clause-e-and-f
+    kind: clause
+    label: (e), (f)
+    parent_key: subrule-2
+    pinpoint: rule 48.03 (2) (e), (f)
+    text: '(e), (f) Revoked: O. Reg. 131/04, s. 12 (3).'
+    text_sha256: 59cd990938de74d9d5fc93398436be5aefd3bb0299cada3cce3686e313ca476c
+    source_lines:
+    - 20
+- number: '48.04'
+  title: Consequences of Setting down
+  order: 391
+  status: in_force
+  text: |-
+    48.04 (1) Subject to subrule (3), a party who has set an action down for trial shall not initiate or continue any motion or form of discovery without leave of the court. O. Reg. 343/21, s. 1.
+    (2) Subrule (1) does not,
+    (a) relieve a party from complying with undertakings given by the party on an examination for discovery;
+    (b) relieve a party from any obligation imposed by,
+    (0.i) rule 29.1.03 (requirement for discovery plan),
+    (i) rule 30.07 (disclosure of documents or errors subsequently discovered),
+    (ii) rule 30.09 (abandonment of claim of privilege),
+    (iii) rule 31.07 (failure to answer on discovery),
+    (iv) rule 31.09 (disclosure of information subsequently obtained),
+    (v) rule 51.03 (duty to respond to request to admit),
+    (vi) rule 53.03 (service of report of expert witness); or
+    (vii) Revoked: O. Reg. 131/04, s. 13.
+    (c) preclude a party from resorting to rule 51.02 (request to admit facts or documents). R.R.O. 1990, Reg. 194, r. 48.04 (2); O. Reg. 131/04, s. 13; O. Reg. 260/05, s. 10; O. Reg. 438/08, s. 43.
+    (3) Leave of the court is not required for,
+    (a) a motion to compel compliance with any obligation imposed by a rule listed in clause (2) (b); or
+    (b) a motion under rule 6.1.01 for a separate hearing on one or more issues in a proceeding, including separate hearings on the issues of liability and damages. O. Reg. 175/24, s. 2.
+  text_sha256: aabb95228782e76dfc5546caa504c21575a3b1fab90b3cc11862d203abc581ea
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK448
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 48.04 (1)
+    text: 48.04 (1) Subject to subrule (3), a party who has set an action down for trial shall not initiate
+      or continue any motion or form of discovery without leave of the court. O. Reg. 343/21, s. 1.
+    text_sha256: 32bff5d317d14ff2247a45ca8794576e3cbbc3f600125ec4fcccb54499ef7f2d
+    source_lines:
+    - 1
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 48.04 (2)
+    text: (2) Subrule (1) does not,
+    text_sha256: 774ff574145d7d0e85848d97c7a2d07e7443e1cdee2b289ca70901f3bfb4ed9a
+    source_lines:
+    - 2
+  - key: subrule-2.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-2
+    pinpoint: rule 48.04 (2) (a)
+    text: (a) relieve a party from complying with undertakings given by the party on an examination for
+      discovery;
+    text_sha256: 4d4e6cbb922e2f05d15177224d643ec2dc4b3cbde2439a3be1838d6c243e600f
+    source_lines:
+    - 3
+  - key: subrule-2.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-2
+    pinpoint: rule 48.04 (2) (b)
+    text: (b) relieve a party from any obligation imposed by,
+    text_sha256: 5d6417c29dc5c63eb9b7922229c6509cafbf52e4ea7411c3a6f7dc15c358d7d6
+    source_lines:
+    - 4
+  - key: subrule-2.clause-b.subclause-0-i
+    kind: subclause
+    label: (0.i)
+    parent_key: subrule-2.clause-b
+    pinpoint: rule 48.04 (2) (b) (0.i)
+    text: (0.i) rule 29.1.03 (requirement for discovery plan),
+    text_sha256: 4480b5b307a21497464e46a57b54397a746e94aec126971b393cc8e39fcc0c07
+    source_lines:
+    - 5
+  - key: subrule-2.clause-b.subclause-i
+    kind: subclause
+    label: (i)
+    parent_key: subrule-2.clause-b
+    pinpoint: rule 48.04 (2) (b) (i)
+    text: (i) rule 30.07 (disclosure of documents or errors subsequently discovered),
+    text_sha256: 413b2d7ca7a02687d493f39e86fbe43096b30d837f80fb34935c044e6581df25
+    source_lines:
+    - 6
+  - key: subrule-2.clause-b.subclause-ii
+    kind: subclause
+    label: (ii)
+    parent_key: subrule-2.clause-b
+    pinpoint: rule 48.04 (2) (b) (ii)
+    text: (ii) rule 30.09 (abandonment of claim of privilege),
+    text_sha256: bf64a40702b100d188a8bf83ca28936a116cb5d4b611297cb1dbd1df738c97cd
+    source_lines:
+    - 7
+  - key: subrule-2.clause-b.subclause-iii
+    kind: subclause
+    label: (iii)
+    parent_key: subrule-2.clause-b
+    pinpoint: rule 48.04 (2) (b) (iii)
+    text: (iii) rule 31.07 (failure to answer on discovery),
+    text_sha256: 14929ee9c8420da7cea48ae5814d4da26328a6a3da93001a3b6bcfcdb2186499
+    source_lines:
+    - 8
+  - key: subrule-2.clause-b.subclause-iv
+    kind: subclause
+    label: (iv)
+    parent_key: subrule-2.clause-b
+    pinpoint: rule 48.04 (2) (b) (iv)
+    text: (iv) rule 31.09 (disclosure of information subsequently obtained),
+    text_sha256: 576d7c68f0e1a0a16c19b0ccf8730cb7da970107148ba894290a3f83b8e3dd42
+    source_lines:
+    - 9
+  - key: subrule-2.clause-b.subclause-v
+    kind: subclause
+    label: (v)
+    parent_key: subrule-2.clause-b
+    pinpoint: rule 48.04 (2) (b) (v)
+    text: (v) rule 51.03 (duty to respond to request to admit),
+    text_sha256: 7908b59b1aafdc3a5de114ecfe15f3f2c2dfce87162605634898c6cf0bae5b06
+    source_lines:
+    - 10
+  - key: subrule-2.clause-b.subclause-vi
+    kind: subclause
+    label: (vi)
+    parent_key: subrule-2.clause-b
+    pinpoint: rule 48.04 (2) (b) (vi)
+    text: (vi) rule 53.03 (service of report of expert witness); or
+    text_sha256: 54af7116adda3c806e1818d9792879371108ce7639fd60f1792b6988a641f16e
+    source_lines:
+    - 11
+  - key: subrule-2.clause-b.subclause-vii
+    kind: subclause
+    label: (vii)
+    parent_key: subrule-2.clause-b
+    pinpoint: rule 48.04 (2) (b) (vii)
+    text: '(vii) Revoked: O. Reg. 131/04, s. 13.'
+    text_sha256: 3d99ab15e0c7c2d64cf82a69ba4c29ce3e1d6f891159cfee86abef879ff985a8
+    source_lines:
+    - 12
+  - key: subrule-2.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-2
+    pinpoint: rule 48.04 (2) (c)
+    text: (c) preclude a party from resorting to rule 51.02 (request to admit facts or documents). R.R.O.
+      1990, Reg. 194, r. 48.04 (2); O. Reg. 131/04, s. 13; O. Reg. 260/05, s. 10; O. Reg. 438/08, s. 43.
+    text_sha256: 26005d6a007cab9a2a81c05b43c2691093e7fd5dd3b8e62c6764036471168481
+    source_lines:
+    - 13
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 48.04 (3)
+    text: (3) Leave of the court is not required for,
+    text_sha256: 246b5a11512eb6d491565059ac4b4c909d7df237f7be7812ca372c0524bc413c
+    source_lines:
+    - 14
+  - key: subrule-3.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-3
+    pinpoint: rule 48.04 (3) (a)
+    text: (a) a motion to compel compliance with any obligation imposed by a rule listed in clause (2)
+      (b); or
+    text_sha256: c863436dc668109e88ec0cce9e446ad0c2f763b6def96154dcfe3602168b1f65
+    source_lines:
+    - 15
+  - key: subrule-3.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-3
+    pinpoint: rule 48.04 (3) (b)
+    text: (b) a motion under rule 6.1.01 for a separate hearing on one or more issues in a proceeding,
+      including separate hearings on the issues of liability and damages. O. Reg. 175/24, s. 2.
+    text_sha256: 4854a2106d1a1022ee8654951ce5d8ea0d772339f2210dbb447d503dd6c85800
+    source_lines:
+    - 16
+- number: '48.05'
+  title: Placing Action on Trial List
+  order: 392
+  status: in_force
+  text: |-
+    48.05 (1) On the setting down of an action for trial, the registrar at the place of trial shall place the action on the appropriate trial list. O. Reg. 343/21, s. 2.
+    (2) In placing an action on a trial list, the registrar shall take into account any applicable pre-trial conference scheduling requirements in rule 50.02. O. Reg. 18/22, s. 2.
+  text_sha256: d1b8cde6147c10d3fdca7f73fb88909251dac966c570ce161c89f18f0d09de7a
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK449
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 48.05 (1)
+    text: 48.05 (1) On the setting down of an action for trial, the registrar at the place of trial shall
+      place the action on the appropriate trial list. O. Reg. 343/21, s. 2.
+    text_sha256: a87084d00112d0f5eaefc7f1a7e0da6716138d87d3949751f1d7e4c73352515b
+    source_lines:
+    - 1
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 48.05 (2)
+    text: (2) In placing an action on a trial list, the registrar shall take into account any applicable
+      pre-trial conference scheduling requirements in rule 50.02. O. Reg. 18/22, s. 2.
+    text_sha256: a0c2aa78df6ffdb4a512a5c51f1da4183c04fd6a867d284d9f9f37076a80c893
+    source_lines:
+    - 2
+- number: '48.06'
+  title: Revoked
+  order: 393
+  status: revoked
+  text: '48.06 Revoked: O. Reg. 343/21, s. 2.'
+  text_sha256: 2b89e5b756d544dc59f6d1d8680b3c8d876ef017e0a65700abba04b30bdd7b68
+  official_locator: https://www.ontario.ca/laws/regulation/900194
+- number: '48.07'
+  title: Consequences of Action being Placed on Trial List
+  order: 394
+  status: in_force
+  text: |-
+    48.07 Where an action is placed on a trial list,
+    (a) all parties shall be deemed to be ready for trial; and
+    (b) Revoked: O. Reg. 438/08, s. 44.
+    (c) the trial shall proceed when the action is reached on the trial list unless a judge orders otherwise. R.R.O. 1990, Reg. 194, r. 48.07; O. Reg. 438/08, s. 44.
+  text_sha256: d62506196ecf989ab41a0aadd242e692b97529b80beae7534ce3c8813917e849
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK450
+  root_source_lines:
+  - 1
+  passages:
+  - key: clause-a
+    kind: clause
+    label: (a)
+    pinpoint: rule 48.07 (a)
+    text: (a) all parties shall be deemed to be ready for trial; and
+    text_sha256: 846e7eb65775f77906a2598e7141c82e7330f05374642a27518f5659e8c484ec
+    source_lines:
+    - 2
+  - key: clause-b
+    kind: clause
+    label: (b)
+    pinpoint: rule 48.07 (b)
+    text: '(b) Revoked: O. Reg. 438/08, s. 44.'
+    text_sha256: b5fff0dd678a37bee27a2f31a145345607fbbc3aad84b1fd3cf93d8012568d26
+    source_lines:
+    - 3
+  - key: clause-c
+    kind: clause
+    label: (c)
+    pinpoint: rule 48.07 (c)
+    text: (c) the trial shall proceed when the action is reached on the trial list unless a judge orders
+      otherwise. R.R.O. 1990, Reg. 194, r. 48.07; O. Reg. 438/08, s. 44.
+    text_sha256: 1806336d1b9736b6815950d612c6067b74a3f6895937d6075a042937a9cc670a
+    source_lines:
+    - 4
+- number: '48.08'
+  title: Separate Trial Lists
+  order: 395
+  status: in_force
+  text: |-
+    48.08 (1) Actions to be tried with a jury shall be placed on a trial list of jury actions and actions to be tried without a jury shall be placed on a trial list of non-jury actions. R.R.O. 1990, Reg. 194, r. 48.08 (1).
+    (2) Where the next scheduled sitting in a place outside Toronto is for the trial of jury actions, the trial list of non-jury actions shall be added at the end of the trial list of jury actions. R.R.O. 1990, Reg. 194, r. 48.08 (2).
+  text_sha256: 41cbd0bf771b185dec2856fa65d2c2eead57304d1c6813ae75062ec3fb277862
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK451
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 48.08 (1)
+    text: 48.08 (1) Actions to be tried with a jury shall be placed on a trial list of jury actions and
+      actions to be tried without a jury shall be placed on a trial list of non-jury actions. R.R.O. 1990,
+      Reg. 194, r. 48.08 (1).
+    text_sha256: fdbc0c040fdc8e51a125eca98d16acd19c2bd0565b846177350dec2a24de58ba
+    source_lines:
+    - 1
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 48.08 (2)
+    text: (2) Where the next scheduled sitting in a place outside Toronto is for the trial of jury actions,
+      the trial list of non-jury actions shall be added at the end of the trial list of jury actions.
+      R.R.O. 1990, Reg. 194, r. 48.08 (2).
+    text_sha256: c83dd2e11954cc6fe21446ad97fbc8995dfd4a33781980908c8c84d5c1bdab07
+    source_lines:
+    - 2
+- number: '48.09'
+  title: Separate Speedy Trial List
+  order: 396
+  status: in_force
+  text: 48.09 The registrar shall keep a separate speedy trial list on which only actions for which a
+    speedy trial has been ordered shall be listed. R.R.O. 1990, Reg. 194, r. 48.09.
+  text_sha256: 8076e397df6287dc30c6edae4f61e75049add535a7a26ad76000fc946010d781
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK452
+- number: '48.10'
+  title: Actions Traversed or Remaining on List at Conclusion of Sitting
+  order: 397
+  status: in_force
+  text: 48.10 Unless a judge orders otherwise, all actions traversed to the next sitting and all actions
+    remaining on the trial list at the conclusion of a sitting shall stand in the same order at the beginning
+    of the next appropriate trial list. R.R.O. 1990, Reg. 194, r. 48.10.
+  text_sha256: 1026e2499d686e0ff0787e3bd3667674054a2a2fd7bc47917ee5e6d0507c1665
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK453
+- number: '48.11'
+  title: Actions Struck off Trial List
+  order: 398
+  status: in_force
+  text: |-
+    48.11 Where an action is struck off a trial list, it shall not thereafter be placed on any trial list except,
+    (a) in the case of an action struck off the list by a judge, with leave of a judge; or
+    (b) in any other case, with leave of the court. O. Reg. 55/08, s. 4.
+  text_sha256: 928401fc3f4ad880a6f05d82e42b85c4c6da353009a4094fcbcb2005e0966fab
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK454
+  root_source_lines:
+  - 1
+  passages:
+  - key: clause-a
+    kind: clause
+    label: (a)
+    pinpoint: rule 48.11 (a)
+    text: (a) in the case of an action struck off the list by a judge, with leave of a judge; or
+    text_sha256: 06ded4433c40636874f0c72d9aa18462da864a6c2b87d044f9e3d085632a7662
+    source_lines:
+    - 2
+  - key: clause-b
+    kind: clause
+    label: (b)
+    pinpoint: rule 48.11 (b)
+    text: (b) in any other case, with leave of the court. O. Reg. 55/08, s. 4.
+    text_sha256: d79682f2870f37bca06e8ed7b1a9a8613891f6292b96e6b1d6e45b094f7daa95
+    source_lines:
+    - 3
+- number: '48.12'
+  title: Duty to Inform Registrar of Settlement
+  order: 399
+  status: in_force
+  text: 48.12 Every party to an action, whether it is placed on a trial list or not, shall promptly inform
+    the registrar of any settlement of the action and shall confirm in writing that the action has been
+    settled. R.R.O. 1990, Reg. 194, r. 48.12.
+  text_sha256: 274130a6adbf8c904056592e2745db1b43b41b7f835844e9facf8b9e97414359
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK455
+- number: '48.13'
+  title: Application of the Rule
+  order: 400
+  status: in_force
+  text: 48.13 Rules 48.01 to 48.12 apply to any proceeding in which the court has directed the trial of
+    an issue, unless the court orders otherwise. R.R.O. 1990, Reg. 194, r. 48.13.
+  text_sha256: 8929217d7ea9a4c6473656f5c9c0db587628c34a3feea5203c4e8d085db11492
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK456
+- number: '48.14'
+  title: Dismissal of Action for Delay
+  order: 401
+  status: in_force
+  text: |-
+    48.14 (1) Unless the court orders otherwise, the registrar shall dismiss an action for delay in either of the following circumstances, subject to subrules (4) to (8):
+    1. The action has not been set down for trial or terminated by any means by the fifth anniversary of the commencement of the action.
+    2. The action was struck off a trial list and has not been restored to a trial list or otherwise terminated by any means by the second anniversary of being struck off. O. Reg. 170/14, s. 10; O. Reg. 487/16, s. 8 (1).
+    Exceptions
+    (1.1) Subrule (1) does not apply to,
+    (a) actions placed on the Commercial List established by practice direction in the Toronto Region; and
+    (b) actions under the Class Proceedings Act, 1992. O. Reg. 487/16, s. 8 (2).
+    Form of Order, Electronic Issuance
+    (1.2) An order made under subrule (1) shall be in Form 48D. O. Reg. 487/16, s. 8 (2); O. Reg. 689/20, s. 31.
+    Order to be Served
+    (2) The registrar shall serve an order made under subrule (1) on the parties. O. Reg. 170/14, s. 10; O. Reg. 487/16, s. 8 (3).
+    Order to Client
+    (3) A lawyer who is served with an order made under subrule (1) shall promptly give a copy of the order to his or her client. O. Reg. 170/14, s. 10.
+    Timetable
+    (4) Subrule (1) does not apply if, at least 30 days before the expiry of the applicable period referred to in that subrule, a party files the following documents:
+    1. A timetable, signed by all the parties, that,
+    i. identifies the steps to be completed before the action may be set down for trial or restored to a trial list, as the case may be,
+    ii. shows the date or dates by which the steps will be completed, and
+    iii. shows a date, which shall be no more than two years after the day the applicable period referred to in subrule (1) expires, before which the action shall be set down for trial or restored to a trial list.
+    2. A draft order establishing the timetable. O. Reg. 170/14, s. 10.
+    Status Hearing
+    (5) If the parties do not consent to a timetable under subrule (4), any party may, before the expiry of the applicable period referred to in subrule (1), bring a motion for a status hearing. O. Reg. 170/14, s. 10.
+    (6) For the purposes of subrule (5), the hearing of the motion shall be convened as a status hearing. O. Reg. 170/14, s. 10.
+    (7) At a status hearing, the plaintiff shall show cause why the action should not be dismissed for delay, and the court may,
+    (a) dismiss the action for delay; or
+    (b) if the court is satisfied that the action should proceed,
+    (i) set deadlines for the completion of the remaining steps necessary to have the action set down for trial or restored to a trial list, as the case may be, and order that it be set down for trial or restored to a trial list within a specified time,
+    (ii) adjourn the status hearing on such terms as are just,
+    (iii) if Rule 77 may apply to the action, assign the action for case management under that Rule, subject to the direction of the regional senior judge, or
+    (iv) make such other order as is just. O. Reg. 170/14, s. 10.
+    Party Under Disability
+    (8) Subrule (1) does not apply if, at the time the registrar would otherwise be required under that subrule to dismiss an action for delay, the plaintiff is under a disability. O. Reg. 170/14, s. 10.
+    Effect of Dismissal
+    (9) Rules 24.03 to 24.05 (effect of dismissal for delay), other than subrule 24.04 (1.1), apply to an action dismissed under subrule (1). O. Reg. 170/14, s. 10; O. Reg. 487/16, s. 8 (4).
+    Setting Aside
+    (10) The dismissal of an action under subrule (1) may be set aside under rule 37.14. O. Reg. 170/14, s. 10.
+    (11)-(13) Revoked: O. Reg. 487/16, s. 8 (5).
+  text_sha256: e790593a502abe52d639805842fcb163cb3c15e6cfced44495e987298a07a248
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK457
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 48.14 (1)
+    text: '48.14 (1) Unless the court orders otherwise, the registrar shall dismiss an action for delay
+      in either of the following circumstances, subject to subrules (4) to (8):'
+    text_sha256: 557b02f8377d544889a0f91728c02a015933d5b8671f366b97b7f5e1483cdbac
+    source_lines:
+    - 1
+  - key: subrule-1.paragraph-1
+    kind: paragraph
+    label: '1.'
+    parent_key: subrule-1
+    pinpoint: rule 48.14 (1), paragraph 1
+    text: 1. The action has not been set down for trial or terminated by any means by the fifth anniversary
+      of the commencement of the action.
+    text_sha256: 314194e320f601bfd8e690968d3e0e932f2ea9fb0e05646310bc1b0dd6b3f7b4
+    source_lines:
+    - 2
+  - key: subrule-1.paragraph-2
+    kind: paragraph
+    label: '2.'
+    parent_key: subrule-1
+    pinpoint: rule 48.14 (1), paragraph 2
+    text: 2. The action was struck off a trial list and has not been restored to a trial list or otherwise
+      terminated by any means by the second anniversary of being struck off. O. Reg. 170/14, s. 10; O.
+      Reg. 487/16, s. 8 (1).
+    text_sha256: db8d52513ed051bed4e0b2d40a29589d948ef5ac0c8e9c30322a2bf73f0501bd
+    source_lines:
+    - 3
+  - key: subrule-1-1
+    kind: subrule
+    label: (1.1)
+    pinpoint: rule 48.14 (1.1)
+    heading: Exceptions
+    heading_source_line: 4
+    text: (1.1) Subrule (1) does not apply to,
+    text_sha256: bab9e83666b0b347542ae64637832773aa2a223b021c8ec8819642fb5806edad
+    source_lines:
+    - 5
+  - key: subrule-1-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1-1
+    pinpoint: rule 48.14 (1.1) (a)
+    text: (a) actions placed on the Commercial List established by practice direction in the Toronto Region;
+      and
+    text_sha256: 2eeaafae37a4582319c936a5bd89c690047faa619f7accd41ea1935d219cd0d0
+    source_lines:
+    - 6
+  - key: subrule-1-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1-1
+    pinpoint: rule 48.14 (1.1) (b)
+    text: (b) actions under the Class Proceedings Act, 1992. O. Reg. 487/16, s. 8 (2).
+    text_sha256: b4aac701fb67f8c32f6fe79cff03c91fff4efaa4c6ab4cd987be32197f11b6fb
+    source_lines:
+    - 7
+  - key: subrule-1-2
+    kind: subrule
+    label: (1.2)
+    pinpoint: rule 48.14 (1.2)
+    heading: Form of Order, Electronic Issuance
+    heading_source_line: 8
+    text: (1.2) An order made under subrule (1) shall be in Form 48D. O. Reg. 487/16, s. 8 (2); O. Reg.
+      689/20, s. 31.
+    text_sha256: 948b98c2091ad3c82cb1a438bbaae2a4e030d72195d94652c187cfd7936666b2
+    source_lines:
+    - 9
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 48.14 (2)
+    heading: Order to be Served
+    heading_source_line: 10
+    text: (2) The registrar shall serve an order made under subrule (1) on the parties. O. Reg. 170/14,
+      s. 10; O. Reg. 487/16, s. 8 (3).
+    text_sha256: 9691f42c00610a7129c864726b6a45e50aa7718ac0165388ba29b11bc55fbea0
+    source_lines:
+    - 11
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 48.14 (3)
+    heading: Order to Client
+    heading_source_line: 12
+    text: (3) A lawyer who is served with an order made under subrule (1) shall promptly give a copy of
+      the order to his or her client. O. Reg. 170/14, s. 10.
+    text_sha256: f73de80fd9a7099bfd1d78f867e3ac8de10d7f9211dc9bd985ed208c5cd1bf55
+    source_lines:
+    - 13
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 48.14 (4)
+    heading: Timetable
+    heading_source_line: 14
+    text: '(4) Subrule (1) does not apply if, at least 30 days before the expiry of the applicable period
+      referred to in that subrule, a party files the following documents:'
+    text_sha256: bb775f241fb94407ec4211f593ef0b6a600cb0a51740784b35ddb4af2cf90d67
+    source_lines:
+    - 15
+  - key: subrule-4.paragraph-1
+    kind: paragraph
+    label: '1.'
+    parent_key: subrule-4
+    pinpoint: rule 48.14 (4), paragraph 1
+    text: 1. A timetable, signed by all the parties, that,
+    text_sha256: b1ad9f425a769644a2db72d33394f42195739ddd7c2dc9404a93428fc38f6e36
+    source_lines:
+    - 16
+  - key: subrule-4.paragraph-1.paragraph-i
+    kind: paragraph
+    label: i.
+    parent_key: subrule-4.paragraph-1
+    pinpoint: rule 48.14 (4), paragraph 1/i
+    text: i. identifies the steps to be completed before the action may be set down for trial or restored
+      to a trial list, as the case may be,
+    text_sha256: 458a70465611d398bcef19497b33c195eed9ce60f872a54ed03b2a1a0087f7a5
+    source_lines:
+    - 17
+  - key: subrule-4.paragraph-1.paragraph-ii
+    kind: paragraph
+    label: ii.
+    parent_key: subrule-4.paragraph-1
+    pinpoint: rule 48.14 (4), paragraph 1/ii
+    text: ii. shows the date or dates by which the steps will be completed, and
+    text_sha256: 66c3c74304b14e7eae754822b61d17912415a453c63e25c5140f2acaaca01bc6
+    source_lines:
+    - 18
+  - key: subrule-4.paragraph-1.paragraph-iii
+    kind: paragraph
+    label: iii.
+    parent_key: subrule-4.paragraph-1
+    pinpoint: rule 48.14 (4), paragraph 1/iii
+    text: iii. shows a date, which shall be no more than two years after the day the applicable period
+      referred to in subrule (1) expires, before which the action shall be set down for trial or restored
+      to a trial list.
+    text_sha256: baf3ae7216ab691f8a69dc8c9f10887afe77113804ef8eb602f3b38cf9ce5c4e
+    source_lines:
+    - 19
+  - key: subrule-4.paragraph-2
+    kind: paragraph
+    label: '2.'
+    parent_key: subrule-4
+    pinpoint: rule 48.14 (4), paragraph 2
+    text: 2. A draft order establishing the timetable. O. Reg. 170/14, s. 10.
+    text_sha256: 77603458a8aa4e92400fa502bf9af23c4ba715f566a7d968d9152cd9d9fdb056
+    source_lines:
+    - 20
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 48.14 (5)
+    heading: Status Hearing
+    heading_source_line: 21
+    text: (5) If the parties do not consent to a timetable under subrule (4), any party may, before the
+      expiry of the applicable period referred to in subrule (1), bring a motion for a status hearing.
+      O. Reg. 170/14, s. 10.
+    text_sha256: 0a937c891ab635e74b7c0dbf5dfe5a01573e2e0c5e1f10705954c48082edf7ee
+    source_lines:
+    - 22
+  - key: subrule-6
+    kind: subrule
+    label: (6)
+    pinpoint: rule 48.14 (6)
+    text: (6) For the purposes of subrule (5), the hearing of the motion shall be convened as a status
+      hearing. O. Reg. 170/14, s. 10.
+    text_sha256: 1b2eb8ad2f025fada990e3a40c1ad41f5fcab2beadbd6c5ec681639584cd3f17
+    source_lines:
+    - 23
+  - key: subrule-7
+    kind: subrule
+    label: (7)
+    pinpoint: rule 48.14 (7)
+    text: (7) At a status hearing, the plaintiff shall show cause why the action should not be dismissed
+      for delay, and the court may,
+    text_sha256: 3aeab904042139d3e33de4a844ac3338b73c31df7f259078697f801886c3dc5f
+    source_lines:
+    - 24
+  - key: subrule-7.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-7
+    pinpoint: rule 48.14 (7) (a)
+    text: (a) dismiss the action for delay; or
+    text_sha256: 669ab67760bda5398fe94757740b3ecbfa9ee1f11fe5569ec81e54c4145d1511
+    source_lines:
+    - 25
+  - key: subrule-7.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-7
+    pinpoint: rule 48.14 (7) (b)
+    text: (b) if the court is satisfied that the action should proceed,
+    text_sha256: 3873caf76100df8335c2e3e40e0ba5c5103858f9120bf5e97b8bafb37de8da23
+    source_lines:
+    - 26
+  - key: subrule-7.clause-b.subclause-i
+    kind: subclause
+    label: (i)
+    parent_key: subrule-7.clause-b
+    pinpoint: rule 48.14 (7) (b) (i)
+    text: (i) set deadlines for the completion of the remaining steps necessary to have the action set
+      down for trial or restored to a trial list, as the case may be, and order that it be set down for
+      trial or restored to a trial list within a specified time,
+    text_sha256: 8f51abdaf153dc2f52250b2cc90a6263cd15f5672c2ce76f5a58dd1f67a7a6af
+    source_lines:
+    - 27
+  - key: subrule-7.clause-b.subclause-ii
+    kind: subclause
+    label: (ii)
+    parent_key: subrule-7.clause-b
+    pinpoint: rule 48.14 (7) (b) (ii)
+    text: (ii) adjourn the status hearing on such terms as are just,
+    text_sha256: d503dbb668219882bcc1da1fc14ce0f4ba75f5076467c368612689896b125bf8
+    source_lines:
+    - 28
+  - key: subrule-7.clause-b.subclause-iii
+    kind: subclause
+    label: (iii)
+    parent_key: subrule-7.clause-b
+    pinpoint: rule 48.14 (7) (b) (iii)
+    text: (iii) if Rule 77 may apply to the action, assign the action for case management under that Rule,
+      subject to the direction of the regional senior judge, or
+    text_sha256: 9e8bf388e3959449b7c438c650bc6e83f05a99568db82d320bad96a5155569a3
+    source_lines:
+    - 29
+  - key: subrule-7.clause-b.subclause-iv
+    kind: subclause
+    label: (iv)
+    parent_key: subrule-7.clause-b
+    pinpoint: rule 48.14 (7) (b) (iv)
+    text: (iv) make such other order as is just. O. Reg. 170/14, s. 10.
+    text_sha256: 371358c4385527d3c32aad4b5ce1b8905534a0c8bdc610bb18c6ad136f570d7b
+    source_lines:
+    - 30
+  - key: subrule-8
+    kind: subrule
+    label: (8)
+    pinpoint: rule 48.14 (8)
+    heading: Party Under Disability
+    heading_source_line: 31
+    text: (8) Subrule (1) does not apply if, at the time the registrar would otherwise be required under
+      that subrule to dismiss an action for delay, the plaintiff is under a disability. O. Reg. 170/14,
+      s. 10.
+    text_sha256: 0cd7b527d1851c57a9a4d7aceba297082d4a4d3b4a2f06d60fc473659337720b
+    source_lines:
+    - 32
+  - key: subrule-9
+    kind: subrule
+    label: (9)
+    pinpoint: rule 48.14 (9)
+    heading: Effect of Dismissal
+    heading_source_line: 33
+    text: (9) Rules 24.03 to 24.05 (effect of dismissal for delay), other than subrule 24.04 (1.1), apply
+      to an action dismissed under subrule (1). O. Reg. 170/14, s. 10; O. Reg. 487/16, s. 8 (4).
+    text_sha256: 2c684623c776dd1f9e71569d0b52c8ee02ad6a1fd2591ebaa239afc1dbd48505
+    source_lines:
+    - 34
+  - key: subrule-10
+    kind: subrule
+    label: (10)
+    pinpoint: rule 48.14 (10)
+    heading: Setting Aside
+    heading_source_line: 35
+    text: (10) The dismissal of an action under subrule (1) may be set aside under rule 37.14. O. Reg.
+      170/14, s. 10.
+    text_sha256: 235bf0c67ce96dbecfdd9836038966b1bdfc2c996a7d6a7d42416f544b902065
+    source_lines:
+    - 36
+  - key: subrule-11-to-13
+    kind: subrule
+    label: (11)-(13)
+    pinpoint: rule 48.14 (11)-(13)
+    text: '(11)-(13) Revoked: O. Reg. 487/16, s. 8 (5).'
+    text_sha256: 3d14067a729cb70fa51966ac8509f9fde7cf8554b5532daacb4917b1a4130f48
+    source_lines:
+    - 37
+- number: '48.15'
+  title: Revoked
+  order: 402
+  status: revoked
+  text: '48.15 Revoked: O. Reg. 170/14, s. 10.'
+  text_sha256: 5f3db4cfddf1371b6bf121b1f7814a868faa1de0c1727b945d0797c3d9545ac4
+  official_locator: https://www.ontario.ca/laws/regulation/900194
+as_of_date: 2026-09-01
+verified_on: 2026-09-03
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK444

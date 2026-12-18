@@ -1,0 +1,625 @@
+rule_group_id: rule-group.scj-criminal-rules-1
+authority_id: authority.scj-criminal-rules
+number: '1'
+title: Citation, Application and Interpretation
+order: 1
+status: in_force
+official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+provisions:
+- number: '1.01'
+  title: Citation
+  order: 1
+  status: in_force
+  text: |-
+    Short Title
+    1.01 These rules may be cited as the Criminal Proceedings Rules for the Superior Court of Justice (Ontario).
+  text_sha256: bea5c6753ce66c4efb35f97899bca517acd816f2c89954aae456f7d47b2115ab
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+- number: '1.02'
+  title: Application of Rules
+  order: 2
+  status: in_force
+  text: |-
+    Superior Court of Justice
+    1.02 (1) These rules are enacted pursuant to subsection 482(1) of the Criminal Code and apply to prosecutions, proceedings, applications and appeals, as the case may be, within the jurisdiction of the Superior Court of Justice, initiated in relation to any matter of a criminal nature or arising from or incidental to any such prosecution, proceeding, application or appeal.
+    Transitional Provisions
+    (2) These rules come into force on May 27, 2024.
+    (3) Any rules previously issued for the Superior Court of Justice are repealed including the Criminal Proceeding Rules for the Superior Court of Justice (Ontario) SI/2012-7 and the Ontario Review of Parole Ineligibility Rules (Rule 50), SOR/2013-249.
+  text_sha256: 228bcee254cea2fdd20f31e9b2071e41f60b42611d689c9fcb97839f3aec01a2
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 1.02 (1)
+    heading: Superior Court of Justice
+    heading_source_line: 1
+    text: 1.02 (1) These rules are enacted pursuant to subsection 482(1) of the Criminal Code and apply
+      to prosecutions, proceedings, applications and appeals, as the case may be, within the jurisdiction
+      of the Superior Court of Justice, initiated in relation to any matter of a criminal nature or arising
+      from or incidental to any such prosecution, proceeding, application or appeal.
+    text_sha256: 3cd3b7d35f332d667faca35eb77bf3352dceb6f9f5e5bce10d451b515906d815
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 1.02 (2)
+    heading: Transitional Provisions
+    heading_source_line: 3
+    text: (2) These rules come into force on May 27, 2024.
+    text_sha256: 56f004e45573010393a2c2468d5fa4366e84b3034fc80ea7530680782707c290
+    source_lines:
+    - 4
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 1.02 (3)
+    text: (3) Any rules previously issued for the Superior Court of Justice are repealed including the
+      Criminal Proceeding Rules for the Superior Court of Justice (Ontario) SI/2012-7 and the Ontario
+      Review of Parole Ineligibility Rules (Rule 50), SOR/2013-249.
+    text_sha256: 130a1404fadea9755df7d074833fa2d4511ee8cb159edbaf653fb3eafb8784df
+    source_lines:
+    - 5
+- number: '1.03'
+  title: Definitions
+  order: 3
+  status: in_force
+  text: |-
+    1.03 In these rules, unless the context otherwise requires,
+    accused means the accused before the Court (l’accusé)
+    affidavit means a written statement in Form 4 confirmed by oath, or a solemn affirmation; (affidavit)
+    appeal means an appeal from a decision of a summary conviction court under Part XXVII of the Criminal Code, R.S.C. 1985, c. C-46; (appel)
+    appellant means a person who brings an appeal; (appelant)
+    applicant means a person who makes an application; (requérant)
+    application means a proceeding commenced by notice of application in Form 1, whether described in the enabling legislation or other authority as an application or motion; (demande)
+    Attorney General means either the Attorney General for the Province of Ontario where the prosecution was initiated or conducted by the Attorney General of Ontario, or, where the prosecution was initiated or conducted at the instance of the Government of Canada, the Attorney General of Canada, or the Director of Public Prosecutions appointed under subsection 3(1) of the Director of Public Prosecutions Act; (procureur général)
+    Charter means the Canadian Charter of Rights and Freedoms; (Charte)
+    clerk of the court means clerk of the Superior Court of Justice and includes the Registrar and local registrars of the Superior Court of Justice; (greffier)
+    counsel means a lawyer, in respect of the matters or things that lawyers, respectively, are authorized by the law of a province to do or perform in relation to legal proceedings, who represents a party (avocat)
+    counsel of record means the individual counsel who represents or represented the accused in the proceedings, and any agent appearing on counsel’s behalf (avocat inscrit au dossier)
+    Court means the Superior Court of Justice in the place in which a proceeding is pending or being heard, as the case may be; (tribunal)
+    court office means the office of the registrar in the place in which the proceeding is commenced; (greffe)
+    deliver means serve and file with proof of service, and delivery has a corresponding meaning; (remettre)
+    document includes a notice of application, notice of appeal, supplementary notice of appeal, affidavit or any other material required or permitted to be served and filed under these rules, electronically or otherwise; (document)
+    file means to file electronically with the court office; (déposer)
+    hearing means the hearing of an application, motion, reference, appeal or assessment of costs, or a trial; (audience)
+    holiday means,
+    (i) any Saturday or Sunday,
+    (ii) New Year’s Day,
+    (iii) Family Day,
+    (iv) Good Friday,
+    (v) Easter Monday,
+    (vi) Victoria Day,
+    (vii) Canada Day,
+    (viii) Civic Holiday,
+    (ix) Labour Day,
+    (x) National Day for Truth and Reconciliation,
+    (xi) Thanksgiving Day,
+    (xii) Remembrance Day,
+    (xiii) Christmas Day,
+    (xiv) Boxing Day,
+    (xv) any special holiday proclaimed by the Governor General or the Lieutenant Governor, and
+    (xvi) where New Year’s Day, Canada Day, Remembrance Day or the National Day for Truth and Reconciliation falls on a Saturday or Sunday, the following Monday is a holiday, and where Christmas Day falls on a Saturday or Sunday, the following Monday and Tuesday are holidays, and where Christmas Day falls on a Friday, the following Monday is a holiday; (jour férié)
+    indictment includes an information or e-indictment; (acte d’accusation)
+    judge means a judge of the Superior Court of Justice; (juge)
+    judgment means a decision that finally disposes of an application, trial, appeal or other proceeding on its merits and includes a judgment entered in consequence of the default of a party; (jugement)
+    order includes a judgment; (ordonnance)
+    originating process includes a notice of application and notice of appeal; (acte introductif d’instance)
+    proceeding includes a trial, application, appeal or other hearing; (instance)
+    prosecutor means the Attorney General or the Public Prosecution Service of Canada, or where the Attorney General or the Public Prosecution Service of Canada does not intervene, means the person who initiates proceedings to which the Criminal Code applies, and includes counsel acting on behalf of any one of them; (poursuivant)
+    region means a region described in Designation of Regions, R.R.O. 1990, Reg. 186.
+    registrar means the Registrar of the Superior Court of Justice, or a local registrar or clerk of the Superior Court of Justice, as the circumstances may require; (greffier)
+    respondent means a person against whom an application is made or an appeal is brought, as the circumstances may require; (intimé)
+    statute includes the Criminal Code, and any other statute passed by the Parliament of Canada to which the Criminal Code provisions apply; (loi)
+    upload means to upload to CaseLines or such other online platform directed to be used by the Court.
+  text_sha256: 5522f29c4b191fd57c085f2585bd6ddaac3dd106875380702bc917addd3eefab
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+  root_source_lines:
+  - 1
+  passages:
+  - key: definition-accused
+    kind: definition
+    label: accused
+    pinpoint: rule 1.03, definition “accused”
+    text: accused means the accused before the Court (l’accusé)
+    text_sha256: 86961b090debc6844912478d79e666923d40b4cca79e1ee42679e048bbc5425a
+    source_lines:
+    - 2
+  - key: definition-affidavit
+    kind: definition
+    label: affidavit
+    pinpoint: rule 1.03, definition “affidavit”
+    text: affidavit means a written statement in Form 4 confirmed by oath, or a solemn affirmation; (affidavit)
+    text_sha256: 6a060c185605af7899e03f0dc55520c27ecc6e244a722e32bd8e6441a545f77a
+    source_lines:
+    - 3
+  - key: definition-appeal
+    kind: definition
+    label: appeal
+    pinpoint: rule 1.03, definition “appeal”
+    text: appeal means an appeal from a decision of a summary conviction court under Part XXVII of the
+      Criminal Code, R.S.C. 1985, c. C-46; (appel)
+    text_sha256: 22c9a361d0f0a6d7326d9eb51ddc26231b2bfd79777f2a4b17995b249c39474d
+    source_lines:
+    - 4
+  - key: definition-appellant
+    kind: definition
+    label: appellant
+    pinpoint: rule 1.03, definition “appellant”
+    text: appellant means a person who brings an appeal; (appelant)
+    text_sha256: c4560f7c31636ff7b77178862c27c4d0591dedce327ffa36172e2059e3d218e5
+    source_lines:
+    - 5
+  - key: definition-applicant
+    kind: definition
+    label: applicant
+    pinpoint: rule 1.03, definition “applicant”
+    text: applicant means a person who makes an application; (requérant)
+    text_sha256: e0f83ba3b56bcbde2f0d189678eb78a37aee175227a1ff3af97e070fe63d2ae5
+    source_lines:
+    - 6
+  - key: definition-application
+    kind: definition
+    label: application
+    pinpoint: rule 1.03, definition “application”
+    text: application means a proceeding commenced by notice of application in Form 1, whether described
+      in the enabling legislation or other authority as an application or motion; (demande)
+    text_sha256: d90f8f3f3cb56c178a211dec0d661249da7499df8108027b49a6fbc416f4aee6
+    source_lines:
+    - 7
+  - key: definition-attorney-general
+    kind: definition
+    label: Attorney General
+    pinpoint: rule 1.03, definition “Attorney General”
+    text: Attorney General means either the Attorney General for the Province of Ontario where the prosecution
+      was initiated or conducted by the Attorney General of Ontario, or, where the prosecution was initiated
+      or conducted at the instance of the Government of Canada, the Attorney General of Canada, or the
+      Director of Public Prosecutions appointed under subsection 3(1) of the Director of Public Prosecutions
+      Act; (procureur général)
+    text_sha256: 9e14d0bac852e258d768dbca983357fb786355442b17276c04909cf54ed7b929
+    source_lines:
+    - 8
+  - key: definition-charter
+    kind: definition
+    label: Charter
+    pinpoint: rule 1.03, definition “Charter”
+    text: Charter means the Canadian Charter of Rights and Freedoms; (Charte)
+    text_sha256: e28d6f43058ae7e95937aec1ee3267e08f1a1c7703cdb36da06adf0e1f434725
+    source_lines:
+    - 9
+  - key: definition-clerk-of-the-court
+    kind: definition
+    label: clerk of the court
+    pinpoint: rule 1.03, definition “clerk of the court”
+    text: clerk of the court means clerk of the Superior Court of Justice and includes the Registrar and
+      local registrars of the Superior Court of Justice; (greffier)
+    text_sha256: 193f03f4108d82cf007227d343ee9cd0a6ecbb020fc0baf82137a491d54e07bf
+    source_lines:
+    - 10
+  - key: definition-counsel
+    kind: definition
+    label: counsel
+    pinpoint: rule 1.03, definition “counsel”
+    text: counsel means a lawyer, in respect of the matters or things that lawyers, respectively, are
+      authorized by the law of a province to do or perform in relation to legal proceedings, who represents
+      a party (avocat)
+    text_sha256: 20b6f45cfc570fe9c71f4694a5ac2e1790da8280d666494c541f4a0278a9158b
+    source_lines:
+    - 11
+  - key: definition-counsel-of-record
+    kind: definition
+    label: counsel of record
+    pinpoint: rule 1.03, definition “counsel of record”
+    text: counsel of record means the individual counsel who represents or represented the accused in
+      the proceedings, and any agent appearing on counsel’s behalf (avocat inscrit au dossier)
+    text_sha256: f805cd397c883bf9241a3f69a12bd3aa0690b85d4f8c673da3edcc0ebe7f9970
+    source_lines:
+    - 12
+  - key: definition-court
+    kind: definition
+    label: Court
+    pinpoint: rule 1.03, definition “Court”
+    text: Court means the Superior Court of Justice in the place in which a proceeding is pending or being
+      heard, as the case may be; (tribunal)
+    text_sha256: c227e40a9d51d30648015c7eb115629d9e6eecbc78286e6542635e6c41188f5e
+    source_lines:
+    - 13
+  - key: definition-court-office
+    kind: definition
+    label: court office
+    pinpoint: rule 1.03, definition “court office”
+    text: court office means the office of the registrar in the place in which the proceeding is commenced;
+      (greffe)
+    text_sha256: b64063036279177579f4a064807dc03a68a83838f68ec851231cf724b94cd7ee
+    source_lines:
+    - 14
+  - key: definition-deliver
+    kind: definition
+    label: deliver
+    pinpoint: rule 1.03, definition “deliver”
+    text: deliver means serve and file with proof of service, and delivery has a corresponding meaning;
+      (remettre)
+    text_sha256: afc9c54a72c1fbd04f34a0f02d3efc2ff36b4ed9f78cb86fb44414c94eec2520
+    source_lines:
+    - 15
+  - key: definition-document
+    kind: definition
+    label: document
+    pinpoint: rule 1.03, definition “document”
+    text: document includes a notice of application, notice of appeal, supplementary notice of appeal,
+      affidavit or any other material required or permitted to be served and filed under these rules,
+      electronically or otherwise; (document)
+    text_sha256: 468f59cb7a5ba43359cf112919c9d196b500e27ace014b6027b1f0fc5f1bd42b
+    source_lines:
+    - 16
+  - key: definition-file
+    kind: definition
+    label: file
+    pinpoint: rule 1.03, definition “file”
+    text: file means to file electronically with the court office; (déposer)
+    text_sha256: 81677666fd82d443e449eb66fe0e244d01562f4cd8df01e5e281c4cc86709fcf
+    source_lines:
+    - 17
+  - key: definition-hearing
+    kind: definition
+    label: hearing
+    pinpoint: rule 1.03, definition “hearing”
+    text: hearing means the hearing of an application, motion, reference, appeal or assessment of costs,
+      or a trial; (audience)
+    text_sha256: daddbc1000210d28550ef545c89ff80448c18a679a0dd03193ab683370cffe27
+    source_lines:
+    - 18
+  - key: definition-holiday
+    kind: definition
+    label: holiday
+    pinpoint: rule 1.03, definition “holiday”
+    text: holiday means,
+    text_sha256: 9dcd9f75bc38b555aabca56fad47d21646334f923b5c08575c1ffe4040b41172
+    source_lines:
+    - 19
+  - key: definition-holiday.clause-i
+    kind: clause
+    label: (i)
+    parent_key: definition-holiday
+    pinpoint: rule 1.03, definition “holiday” (i)
+    text: (i) any Saturday or Sunday,
+    text_sha256: 2caa1ca62f49c8d20db3f047148a6601a5cb98275fe2ef4fe18a8f2e97a49deb
+    source_lines:
+    - 20
+  - key: definition-holiday.clause-ii
+    kind: clause
+    label: (ii)
+    parent_key: definition-holiday
+    pinpoint: rule 1.03, definition “holiday” (ii)
+    text: (ii) New Year’s Day,
+    text_sha256: e57319f089cddd83b4f102afb2c69f297a09be9975ba7e460c3ae5977a3e2f32
+    source_lines:
+    - 21
+  - key: definition-holiday.clause-iii
+    kind: clause
+    label: (iii)
+    parent_key: definition-holiday
+    pinpoint: rule 1.03, definition “holiday” (iii)
+    text: (iii) Family Day,
+    text_sha256: b8481fac6683b5bcff7009886eb7d6eba388ae5bf16eb5f641ecbf8e2fb07fc6
+    source_lines:
+    - 22
+  - key: definition-holiday.clause-iv
+    kind: clause
+    label: (iv)
+    parent_key: definition-holiday
+    pinpoint: rule 1.03, definition “holiday” (iv)
+    text: (iv) Good Friday,
+    text_sha256: 6aefc2cf8bbba431752a29c40209b2b6b2886c3ec45483a565446650029f103c
+    source_lines:
+    - 23
+  - key: definition-holiday.clause-v
+    kind: clause
+    label: (v)
+    parent_key: definition-holiday
+    pinpoint: rule 1.03, definition “holiday” (v)
+    text: (v) Easter Monday,
+    text_sha256: 1b45b3e461587e2c2fb207e61e40d47f2268af624006b9646fff6bd245dc8a6b
+    source_lines:
+    - 24
+  - key: definition-holiday.clause-vi
+    kind: clause
+    label: (vi)
+    parent_key: definition-holiday
+    pinpoint: rule 1.03, definition “holiday” (vi)
+    text: (vi) Victoria Day,
+    text_sha256: df4a82cf795825ba2b8409af60aaa3eda7c072db6382cc714087aa72facb8fab
+    source_lines:
+    - 25
+  - key: definition-holiday.clause-vii
+    kind: clause
+    label: (vii)
+    parent_key: definition-holiday
+    pinpoint: rule 1.03, definition “holiday” (vii)
+    text: (vii) Canada Day,
+    text_sha256: 161d2fc185e9fc25e7fc687a78763d96a8c0c2d9595501e711280ace880d549c
+    source_lines:
+    - 26
+  - key: definition-holiday.clause-viii
+    kind: clause
+    label: (viii)
+    parent_key: definition-holiday
+    pinpoint: rule 1.03, definition “holiday” (viii)
+    text: (viii) Civic Holiday,
+    text_sha256: 9554d39d223b40a8a794214e97a3e7f8b19f3eb35a66ac9e75dbd9eca968eb25
+    source_lines:
+    - 27
+  - key: definition-holiday.clause-ix
+    kind: clause
+    label: (ix)
+    parent_key: definition-holiday
+    pinpoint: rule 1.03, definition “holiday” (ix)
+    text: (ix) Labour Day,
+    text_sha256: 505ef41dad9d4293c936e774f8ae18fe9cc2a0bc3ebb20437383aa826531ea13
+    source_lines:
+    - 28
+  - key: definition-holiday.clause-x
+    kind: clause
+    label: (x)
+    parent_key: definition-holiday
+    pinpoint: rule 1.03, definition “holiday” (x)
+    text: (x) National Day for Truth and Reconciliation,
+    text_sha256: acb907defe1e0f42a10776e8d104588f13f0cf1534f37434442d5170f163e3cb
+    source_lines:
+    - 29
+  - key: definition-holiday.clause-xi
+    kind: clause
+    label: (xi)
+    parent_key: definition-holiday
+    pinpoint: rule 1.03, definition “holiday” (xi)
+    text: (xi) Thanksgiving Day,
+    text_sha256: 91e9227e2ec2d9fe5fadda6edf87a145683a90eb57f08bf6da63fa794562c3ad
+    source_lines:
+    - 30
+  - key: definition-holiday.clause-xii
+    kind: clause
+    label: (xii)
+    parent_key: definition-holiday
+    pinpoint: rule 1.03, definition “holiday” (xii)
+    text: (xii) Remembrance Day,
+    text_sha256: 6684fb035c41e3bc69e389b1ecbc0545945fc68e2cab6b13d948e25fdbb86740
+    source_lines:
+    - 31
+  - key: definition-holiday.clause-xiii
+    kind: clause
+    label: (xiii)
+    parent_key: definition-holiday
+    pinpoint: rule 1.03, definition “holiday” (xiii)
+    text: (xiii) Christmas Day,
+    text_sha256: 23ac3f8e322aa963c8e9c77e31d0e081470875f6f81bf68c23288498bcb47c25
+    source_lines:
+    - 32
+  - key: definition-holiday.clause-xiv
+    kind: clause
+    label: (xiv)
+    parent_key: definition-holiday
+    pinpoint: rule 1.03, definition “holiday” (xiv)
+    text: (xiv) Boxing Day,
+    text_sha256: 0c71c9fb4906be5a4f3ff3ec0439012d2a4ad134b4900686cc8afbe050d58ef1
+    source_lines:
+    - 33
+  - key: definition-holiday.clause-xv
+    kind: clause
+    label: (xv)
+    parent_key: definition-holiday
+    pinpoint: rule 1.03, definition “holiday” (xv)
+    text: (xv) any special holiday proclaimed by the Governor General or the Lieutenant Governor, and
+    text_sha256: 68d2ce22fb357114f5917aa4275dc160d19c05cd0b9876c4b81b4c37e6a58409
+    source_lines:
+    - 34
+  - key: definition-holiday.clause-xvi
+    kind: clause
+    label: (xvi)
+    parent_key: definition-holiday
+    pinpoint: rule 1.03, definition “holiday” (xvi)
+    text: (xvi) where New Year’s Day, Canada Day, Remembrance Day or the National Day for Truth and Reconciliation
+      falls on a Saturday or Sunday, the following Monday is a holiday, and where Christmas Day falls
+      on a Saturday or Sunday, the following Monday and Tuesday are holidays, and where Christmas Day
+      falls on a Friday, the following Monday is a holiday; (jour férié)
+    text_sha256: 21cdbddf3372374e8c0054059d100285eb45906626d1e743cd2324a781840a90
+    source_lines:
+    - 35
+  - key: definition-indictment
+    kind: definition
+    label: indictment
+    pinpoint: rule 1.03, definition “indictment”
+    text: indictment includes an information or e-indictment; (acte d’accusation)
+    text_sha256: 0c6c0660e1f4d90b7f47ae13ab547ce00e2e72a270f8b2aeda81f714c044895d
+    source_lines:
+    - 36
+  - key: definition-judge
+    kind: definition
+    label: judge
+    pinpoint: rule 1.03, definition “judge”
+    text: judge means a judge of the Superior Court of Justice; (juge)
+    text_sha256: 927e2db9ca44f4ed83482473d240f6a166a3ccb19472c9a90464f95cf151a5b1
+    source_lines:
+    - 37
+  - key: definition-judgment
+    kind: definition
+    label: judgment
+    pinpoint: rule 1.03, definition “judgment”
+    text: judgment means a decision that finally disposes of an application, trial, appeal or other proceeding
+      on its merits and includes a judgment entered in consequence of the default of a party; (jugement)
+    text_sha256: b9cb9628c743d7f85e39f2ab9f0b9f85074e4e72f7c643e29da0f064fab631f6
+    source_lines:
+    - 38
+  - key: definition-order
+    kind: definition
+    label: order
+    pinpoint: rule 1.03, definition “order”
+    text: order includes a judgment; (ordonnance)
+    text_sha256: 52c81df168ee3d26fdfad84f5bc92d6393dbbcaf571b7e3aaaa4ca5c75df2bbc
+    source_lines:
+    - 39
+  - key: definition-originating-process
+    kind: definition
+    label: originating process
+    pinpoint: rule 1.03, definition “originating process”
+    text: originating process includes a notice of application and notice of appeal; (acte introductif
+      d’instance)
+    text_sha256: 754cd8e2242ed3258883acc32182042e9af5901aa7c90f9ea911143632f305c0
+    source_lines:
+    - 40
+  - key: definition-proceeding
+    kind: definition
+    label: proceeding
+    pinpoint: rule 1.03, definition “proceeding”
+    text: proceeding includes a trial, application, appeal or other hearing; (instance)
+    text_sha256: f7a09e39b7839fe431757a5b8c54fcb250f53d238e4c1744ba776a40ae167a50
+    source_lines:
+    - 41
+  - key: definition-prosecutor
+    kind: definition
+    label: prosecutor
+    pinpoint: rule 1.03, definition “prosecutor”
+    text: prosecutor means the Attorney General or the Public Prosecution Service of Canada, or where
+      the Attorney General or the Public Prosecution Service of Canada does not intervene, means the person
+      who initiates proceedings to which the Criminal Code applies, and includes counsel acting on behalf
+      of any one of them; (poursuivant)
+    text_sha256: 5bd921e9161e64d7a3bb6e2c055bd161417aca6a6ef18a7b571be2b25d7448a7
+    source_lines:
+    - 42
+  - key: definition-region
+    kind: definition
+    label: region
+    pinpoint: rule 1.03, definition “region”
+    text: region means a region described in Designation of Regions, R.R.O. 1990, Reg. 186.
+    text_sha256: ce6cf2eac1d767a6ed1d7458a23a641755d818b753cf24c6b48567d60d2e6298
+    source_lines:
+    - 43
+  - key: definition-registrar
+    kind: definition
+    label: registrar
+    pinpoint: rule 1.03, definition “registrar”
+    text: registrar means the Registrar of the Superior Court of Justice, or a local registrar or clerk
+      of the Superior Court of Justice, as the circumstances may require; (greffier)
+    text_sha256: 7cdbdc2b730d6db57527789d83c0acc253e2b627992239fd32aa70fd91286f34
+    source_lines:
+    - 44
+  - key: definition-respondent
+    kind: definition
+    label: respondent
+    pinpoint: rule 1.03, definition “respondent”
+    text: respondent means a person against whom an application is made or an appeal is brought, as the
+      circumstances may require; (intimé)
+    text_sha256: de0d0ace003ead9b86f0280210b5b5cd117cd2cfc2ee2e47ef19479be6504c54
+    source_lines:
+    - 45
+  - key: definition-statute
+    kind: definition
+    label: statute
+    pinpoint: rule 1.03, definition “statute”
+    text: statute includes the Criminal Code, and any other statute passed by the Parliament of Canada
+      to which the Criminal Code provisions apply; (loi)
+    text_sha256: 1d912c5b4bf0b2314e2f94ba18d184cc8eb9994af944067a03b83d4336ea6641
+    source_lines:
+    - 46
+  - key: definition-upload
+    kind: definition
+    label: upload
+    pinpoint: rule 1.03, definition “upload”
+    text: upload means to upload to CaseLines or such other online platform directed to be used by the
+      Court.
+    text_sha256: acfaadb3f8035fa4495191e4f6546964c5547fe5503219eb30c6806d58e67b86
+    source_lines:
+    - 47
+- number: '1.04'
+  title: Interpretation
+  order: 4
+  status: in_force
+  text: |-
+    General Principle
+    1.04 (1) These rules are intended to provide for the just determination of every criminal proceeding and shall be liberally construed to secure simplicity in procedure, fairness in administration, and the elimination of unjustifiable expense and delay.
+    Matters Not Provided For
+    (2) Where matters are not provided for in these rules or the Court’s practice directions, the Court or a judge may adopt any procedure that is not inconsistent with these rules.
+    Self-Represented Accused
+    (3) Where an accused is not represented by counsel but is self-represented, anything that these rules require or permit counsel to do shall be done by the accused.
+    Clear Days
+    (4) Any reference to “clear days” in these rules shall be interpreted in accordance with the Interpretation Act, R.S.C. 1985, c. I-21.
+    Jury Area
+    (5) Any reference to “jury area” in these rules shall be interpreted in accordance with the definition set out in Regulation 680, R.R.O. 1990, made under the Juries Act, R.S.O. 1990, c. J.3.
+  text_sha256: e0db10300c21620de6460ace536e6dfd952039eb2bd48c1a14e05ae3ca2b5656
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 1.04 (1)
+    heading: General Principle
+    heading_source_line: 1
+    text: 1.04 (1) These rules are intended to provide for the just determination of every criminal proceeding
+      and shall be liberally construed to secure simplicity in procedure, fairness in administration,
+      and the elimination of unjustifiable expense and delay.
+    text_sha256: 7a175bcc8843ef615e98ce14c4a85f1f008133208da0886834e70ebae9c2ef10
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 1.04 (2)
+    heading: Matters Not Provided For
+    heading_source_line: 3
+    text: (2) Where matters are not provided for in these rules or the Court’s practice directions, the
+      Court or a judge may adopt any procedure that is not inconsistent with these rules.
+    text_sha256: ae99a8047e6f80b910b4dacd1bb9302efbf597fc393e6c83e96878e4445f3ada
+    source_lines:
+    - 4
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 1.04 (3)
+    heading: Self-Represented Accused
+    heading_source_line: 5
+    text: (3) Where an accused is not represented by counsel but is self-represented, anything that these
+      rules require or permit counsel to do shall be done by the accused.
+    text_sha256: 654682dfcf67fd61e92c74568f4a0fa19b5e615e69e9c310fc685c068296abe4
+    source_lines:
+    - 6
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 1.04 (4)
+    heading: Clear Days
+    heading_source_line: 7
+    text: (4) Any reference to “clear days” in these rules shall be interpreted in accordance with the
+      Interpretation Act, R.S.C. 1985, c. I-21.
+    text_sha256: 8beb42869b9c921c972bf12fb40b49b6a3ca7b5379fc223234b2c8f94804f36e
+    source_lines:
+    - 8
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 1.04 (5)
+    heading: Jury Area
+    heading_source_line: 9
+    text: (5) Any reference to “jury area” in these rules shall be interpreted in accordance with the
+      definition set out in Regulation 680, R.R.O. 1990, made under the Juries Act, R.S.O. 1990, c. J.3.
+    text_sha256: 894a03e8efc2600b597ffb91043b9c3b6d4396c6b4fe5843a652c730bfda9754
+    source_lines:
+    - 10
+- number: '1.05'
+  title: Application of the Criminal Code Provisions
+  order: 5
+  status: in_force
+  text: 1.05 The interpretation sections of the Criminal Code apply to these rules.
+  text_sha256: 79839be4a055ba1a9035a39424a3003a7c3d63bd59e9d395356a8fc513cc3f74
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+- number: '1.06'
+  title: Forms
+  order: 6
+  status: in_force
+  text: 1.06 The forms prescribed in the Appendix of Forms shall be used where applicable and with such
+    variations as the circumstances require.
+  text_sha256: ec723ef3d9bf5644319d8983525a91dc269332e9830075b5004c81c4b86b183d
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+as_of_date: &id001 2026-09-01
+verified_on: *id001
+verification_status: verified
+official_source: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf

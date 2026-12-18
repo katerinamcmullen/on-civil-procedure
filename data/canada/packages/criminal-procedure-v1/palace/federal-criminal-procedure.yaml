@@ -1,0 +1,40 @@
+issue_id: issue.canada-criminal-procedure
+name: Federal criminal procedure
+scope: >-
+  Current Criminal Code, Youth Criminal Justice Act, Canada Evidence Act, and
+  Controlled Drugs and Substances Act provisions relevant to criminal
+  proceedings in Ontario.
+aliases:
+- Criminal Code procedure
+- youth criminal justice procedure
+- federal criminal evidence
+- controlled drugs procedure
+stages:
+- identifying the governing federal criminal provision
+postures:
+- a federal criminal procedure or evidence provision must be located
+entry_cues:
+- Criminal Code, YCJA, Canada Evidence Act, or Controlled Drugs and Substances Act
+edges:
+- relation: governed_by
+  target_kind: authority
+  target_id: authority.criminal-code
+- relation: governed_by
+  target_kind: authority
+  target_id: authority.youth-criminal-justice-act
+- relation: governed_by
+  target_kind: authority
+  target_id: authority.canada-evidence-act
+- relation: governed_by
+  target_kind: authority
+  target_id: authority.controlled-drugs-and-substances-act
+completeness_items:
+- The current English consolidations of the four core federal criminal-procedure authorities are included.
+limits:
+- This room retrieves official provisions; it does not decide their application or the outcome of a proceeding.
+- It does not include caselaw, French-language parity review, or obsolete Queen-labelled materials.
+coverage: reviewed
+as_of_date: 2026-06-21
+verified_on: 2026-09-01
+verification_status: verified
+official_source: https://laws-lois.justice.gc.ca/eng/acts/C-46/

@@ -1,0 +1,56 @@
+issue_id: issue.counterclaim-joint-or-separate-trial
+name: Counterclaim joint or separate trial
+scope: >-
+  The ordinary joint-trial rule and the complication, delay, or prejudice
+  grounds for separate trials or a separate counterclaim action under Rule 27.08.
+aliases:
+  - Rule 27 trial of counterclaim with main action
+  - counterclaim separate trial order
+  - counterclaim proceeds as separate action
+  - undue complication delay or prejudice
+stages:
+  - deciding how a counterclaim will be tried
+postures:
+  - a counterclaim and main action are ready to be assigned a trial route
+  - a joint trial may unduly complicate or delay the main action
+  - a party may suffer undue prejudice from a joint trial
+entry_cues:
+  - tried with main action unless ordered otherwise
+  - separate trials
+  - counterclaim as separate action
+  - undue complication or delay
+  - undue prejudice to a party
+governing_tests:
+  - Has the court ordered a departure from the ordinary joint-trial route?
+  - May the counterclaim unduly complicate or delay the main-action trial?
+  - May a joint trial cause undue prejudice to a party?
+  - Should the response be separate trials or a separate counterclaim action?
+factual_forks:
+  - A counterclaim is ordinarily tried with the main action.
+  - >-
+    Potential undue complication, delay, or prejudice permits the court to
+    order separate trials or a separate counterclaim action.
+edges:
+  - relation: affects
+    target_kind: issue
+    target_id: issue.counterclaim-disposition-stays-balance-and-costs
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-27.08
+completeness_items:
+  - Counterclaim, main action, joint-trial baseline, and contrary court order.
+  - >-
+    Potential undue complication, delay, or prejudice and both available
+    separate-trial responses.
+limits:
+  - >-
+    This room does not predict complication, delay, or prejudice, decide the
+    appropriate trial route, or determine what directions a separate action needs.
+  - >-
+    It does not schedule or separate a trial, convert a counterclaim into a
+    separate action, make an order, or update a proceeding.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK253

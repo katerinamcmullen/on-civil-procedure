@@ -1,0 +1,50 @@
+issue_id: issue.simplified-procedure-expert-affidavits
+name: Simplified procedure expert affidavits
+scope: >-
+  Rule 53.03 compliance and expert adoption of the served report by affidavit
+  under Rule 76.09.1.
+aliases:
+  - simplified trial expert affidavit
+  - append expert report and adopt it
+  - Rule 53.03 expert evidence in Rule 76
+stages:
+  - preparing expert evidence for simplified trial
+postures:
+  - a party intends to call expert evidence
+  - an expert report has been served
+entry_cues:
+  - comply with Rule 53.03
+  - report appended to expert affidavit
+  - expert adopts report as evidence
+governing_tests:
+  - Does the party intend to call the expert evidence at trial?
+  - Has the party complied with Rule 53.03?
+  - Is the served report appended to an expert affidavit that adopts it for use as evidence?
+factual_forks:
+  - Rule 53.03 controls the expert-report obligation.
+  - The report is presented at simplified trial through the expert’s adopting affidavit.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.expert-reports-and-testimony
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.simplified-pretrial-materials-and-trial-planning
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-76.09.1
+completeness_items:
+  - Rule 53.03 compliance under subrule 76.09.1 (1).
+  - Appended report and affidavit adoption under subrule 76.09.1 (2).
+limits:
+  - >-
+    This room does not assess expert qualifications, report compliance,
+    admissibility, necessity, or the substance of an affidavit.
+  - >-
+    It does not retain an expert, serve a report, swear an affidavit, or give
+    evidence.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK741

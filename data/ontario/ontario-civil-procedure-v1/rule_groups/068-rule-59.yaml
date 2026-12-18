@@ -1,0 +1,935 @@
+rule_group_id: rule-group.rules-59
+authority_id: authority.rules-of-civil-procedure
+number: '59'
+title: ORDERS
+order: 68
+status: in_force
+official_locator: https://www.ontario.ca/laws/regulation/900194#BK573
+provisions:
+- number: '59.01'
+  title: Effective Date
+  order: 504
+  status: in_force
+  text: 59.01 An order is effective from the date on which it is made, unless it provides otherwise. R.R.O.
+    1990, Reg. 194, r. 59.01.
+  text_sha256: 14fc8520195fa146e5abc0aa5936acd7f9f0f9dd42d56d13598d24b81ab41fef
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK574
+- number: '59.02'
+  title: Endorsement of Orders
+  order: 505
+  status: in_force
+  text: |-
+    59.02 (1) An endorsement of an order shall be made on the appeal book, compendium, record, notice of motion, notice of application or on a separate document by the judge, associate judge or officer making the order. O. Reg. 689/20, s. 38; O. Reg. 383/21, s. 15.
+    Requirements if Separate Document
+    (2) A separate document on which an endorsement is made,
+    (a) may be in paper or electronic format;
+    (b) may include the reasons for the decision; and
+    (c) shall include,
+    (i) the name and signature of the judge, associate judge or officer making the order,
+    (ii) the date on which the endorsement is made,
+    (iii) the date of the hearing or conference,
+    (iv) the nature of the hearing or conference,
+    (v) the relief requested,
+    (vi) the disposition made at the hearing or conference, and
+    (vii) a list of the parties and lawyers who participated in the hearing or conference and a list of any parties or lawyers who did not participate in the hearing or conference. O. Reg. 689/20, s. 38; O. Reg. 383/21, s. 15.
+    Court File
+    (3) The registrar shall file endorsements in the court file. O. Reg. 689/20, s. 38.
+  text_sha256: ea3427f79fbb548215f1e8a21d63edfff37677667bc5b96d607cedabbb74c6ea
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK575
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 59.02 (1)
+    text: 59.02 (1) An endorsement of an order shall be made on the appeal book, compendium, record, notice
+      of motion, notice of application or on a separate document by the judge, associate judge or officer
+      making the order. O. Reg. 689/20, s. 38; O. Reg. 383/21, s. 15.
+    text_sha256: 82751ab9abc7474e3e48e86d7cdfbd40c1d9b4cb7b749f83718303f5cbe14c0c
+    source_lines:
+    - 1
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 59.02 (2)
+    heading: Requirements if Separate Document
+    heading_source_line: 2
+    text: (2) A separate document on which an endorsement is made,
+    text_sha256: 4b92c7843cb344959261c77edfcb7ab8a4363fd5491985caadeaef86760263b4
+    source_lines:
+    - 3
+  - key: subrule-2.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-2
+    pinpoint: rule 59.02 (2) (a)
+    text: (a) may be in paper or electronic format;
+    text_sha256: 7d1ec769b9de985f035639a63427c91a103adfa9eb941a91a28c557019be5215
+    source_lines:
+    - 4
+  - key: subrule-2.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-2
+    pinpoint: rule 59.02 (2) (b)
+    text: (b) may include the reasons for the decision; and
+    text_sha256: 91d7e18da3a9d250b789dab9a4b0906d68806b9404ff3c1ea7e53d89566ec9ad
+    source_lines:
+    - 5
+  - key: subrule-2.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-2
+    pinpoint: rule 59.02 (2) (c)
+    text: (c) shall include,
+    text_sha256: 0944f912b376f90abbf74f642f1d85e34638192398c3399e46918c57b11ca44c
+    source_lines:
+    - 6
+  - key: subrule-2.clause-c.subclause-i
+    kind: subclause
+    label: (i)
+    parent_key: subrule-2.clause-c
+    pinpoint: rule 59.02 (2) (c) (i)
+    text: (i) the name and signature of the judge, associate judge or officer making the order,
+    text_sha256: 5a31180fe2d127cfb1afe7b330ba099e7f2b669eb7efb72775f568fa0f28d013
+    source_lines:
+    - 7
+  - key: subrule-2.clause-c.subclause-ii
+    kind: subclause
+    label: (ii)
+    parent_key: subrule-2.clause-c
+    pinpoint: rule 59.02 (2) (c) (ii)
+    text: (ii) the date on which the endorsement is made,
+    text_sha256: 2e423e4521c618bbd5c38f15e32afe12a829cd195306077a0423c5a7b4abb9b9
+    source_lines:
+    - 8
+  - key: subrule-2.clause-c.subclause-iii
+    kind: subclause
+    label: (iii)
+    parent_key: subrule-2.clause-c
+    pinpoint: rule 59.02 (2) (c) (iii)
+    text: (iii) the date of the hearing or conference,
+    text_sha256: 4313d25f90d1c31d128119a4aca5ef98de67ded5d6c4da2519eefd62a6c818c5
+    source_lines:
+    - 9
+  - key: subrule-2.clause-c.subclause-iv
+    kind: subclause
+    label: (iv)
+    parent_key: subrule-2.clause-c
+    pinpoint: rule 59.02 (2) (c) (iv)
+    text: (iv) the nature of the hearing or conference,
+    text_sha256: dd12e7fca0be9ea886fcaea4ac306af1c968906db58a7644732ecdc9bd1e1a73
+    source_lines:
+    - 10
+  - key: subrule-2.clause-c.subclause-v
+    kind: subclause
+    label: (v)
+    parent_key: subrule-2.clause-c
+    pinpoint: rule 59.02 (2) (c) (v)
+    text: (v) the relief requested,
+    text_sha256: fbe9a61a4a2bdf5e4a623b97b717894c16c2b41d23b6c2d60cf6036102504258
+    source_lines:
+    - 11
+  - key: subrule-2.clause-c.subclause-vi
+    kind: subclause
+    label: (vi)
+    parent_key: subrule-2.clause-c
+    pinpoint: rule 59.02 (2) (c) (vi)
+    text: (vi) the disposition made at the hearing or conference, and
+    text_sha256: 1d4a94d97f84f686dae7ea50a6acbe919e4ec9fd11d2f5b62b0054f416cba503
+    source_lines:
+    - 12
+  - key: subrule-2.clause-c.subclause-vii
+    kind: subclause
+    label: (vii)
+    parent_key: subrule-2.clause-c
+    pinpoint: rule 59.02 (2) (c) (vii)
+    text: (vii) a list of the parties and lawyers who participated in the hearing or conference and a
+      list of any parties or lawyers who did not participate in the hearing or conference. O. Reg. 689/20,
+      s. 38; O. Reg. 383/21, s. 15.
+    text_sha256: ad3b76de14dcac969111bd68b5ec756a38d81b7be91a6b682aadc93cbf3af54a
+    source_lines:
+    - 13
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 59.02 (3)
+    heading: Court File
+    heading_source_line: 14
+    text: (3) The registrar shall file endorsements in the court file. O. Reg. 689/20, s. 38.
+    text_sha256: ea014df88e07b6f5da5cabd7ee28bdf54c1526a1f064e9807367a66b7f263dbb
+    source_lines:
+    - 15
+- number: '59.03'
+  title: Preparation and Form of Order
+  order: 506
+  status: in_force
+  text: |-
+    Preparation of Draft Order
+    59.03 (1) Any party or person affected by an order may prepare a draft order and send it to all parties who participated in the hearing or conference for approval of its form and content. O. Reg. 689/20, s. 39.
+    Approval
+    (2) If all the parties who participated in the hearing or conference approve the draft order, the party or other person who prepared the draft order may request that it be issued by the registrar by filing,
+    (a) the draft order; and
+    (b) evidence that the parties have approved the draft order. O. Reg. 689/20, s. 39.
+    General Form of Order
+    (3) A draft order must be in Form 59A (order), 59B (judgment) or 59C (order or certificate on appeal) and must contain,
+    (a) the name of the judge, associate judge or officer who made the order;
+    (b) the date on which the order was made;
+    (c) a recital of the particulars necessary to understand the order, including the date of the hearing or conference, the parties who participated in the hearing or conference and those who did not, and any undertaking given by a party as a condition of the order; and
+    (d) if the order is for the payment of money on which postjudgment interest is payable, the rate of interest and the date from which interest is payable. O. Reg. 689/20, s. 39; O. Reg. 383/21, s. 15.
+    (4) The operative parts of an order shall be divided into paragraphs, numbered consecutively. R.R.O. 1990, Reg. 194, r. 59.03 (4).
+    Order Directing Payment for Minor
+    (5) An order directing payment into court or to a trustee on behalf of a minor shall show the minor’s birth date and full address and shall direct that a copy of the order be served on the Children’s Lawyer. R.R.O. 1990, Reg. 194, r. 59.03 (5); O. Reg. 69/95, s. 19.
+    Order for Costs
+    (6) An order for the payment of costs shall direct payment to the party entitled to receive the costs and not to the party’s lawyer. R.R.O. 1990, Reg. 194, r. 59.03 (6); O. Reg. 575/07, s. 1.
+    Order on which Interest Payable
+    (7) An order for the payment of money on which postjudgment interest is payable shall set out the rate of interest and the date from which interest is payable. R.R.O. 1990, Reg. 194, r. 59.03 (7).
+    (8) Revoked: O. Reg. 131/04, s. 14.
+  text_sha256: 0410b68137d735b8c2b6fe6234f6c011af12789025f298125e83e3e0497fa192
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK576
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 59.03 (1)
+    heading: Preparation of Draft Order
+    heading_source_line: 1
+    text: 59.03 (1) Any party or person affected by an order may prepare a draft order and send it to
+      all parties who participated in the hearing or conference for approval of its form and content.
+      O. Reg. 689/20, s. 39.
+    text_sha256: 6d9ec99428e6d0725e731abf8c59f2e70da2d945239bd92befdcfba2b896710b
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 59.03 (2)
+    heading: Approval
+    heading_source_line: 3
+    text: (2) If all the parties who participated in the hearing or conference approve the draft order,
+      the party or other person who prepared the draft order may request that it be issued by the registrar
+      by filing,
+    text_sha256: 7b40ba03eee38cec9c8340cec8725b12dff08510b49835be9732461e8e7c3411
+    source_lines:
+    - 4
+  - key: subrule-2.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-2
+    pinpoint: rule 59.03 (2) (a)
+    text: (a) the draft order; and
+    text_sha256: f6f0f54aa9a67d7ad9db047c3d0926bdb44a3acc128cdc31602d93fb13e7585b
+    source_lines:
+    - 5
+  - key: subrule-2.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-2
+    pinpoint: rule 59.03 (2) (b)
+    text: (b) evidence that the parties have approved the draft order. O. Reg. 689/20, s. 39.
+    text_sha256: 7abec78242d097cb93ccbae35bd17afdbe46adfb810661f83872d302578a3b7a
+    source_lines:
+    - 6
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 59.03 (3)
+    heading: General Form of Order
+    heading_source_line: 7
+    text: (3) A draft order must be in Form 59A (order), 59B (judgment) or 59C (order or certificate on
+      appeal) and must contain,
+    text_sha256: 8f5aead7c8b31466b160073098891e40728b357d161e6dcb606cb80a0c9ba230
+    source_lines:
+    - 8
+  - key: subrule-3.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-3
+    pinpoint: rule 59.03 (3) (a)
+    text: (a) the name of the judge, associate judge or officer who made the order;
+    text_sha256: 6d4dae5ca09cfdc8623fbad1075745c9707bbf2fcca1bba7bbfebbf067951b7b
+    source_lines:
+    - 9
+  - key: subrule-3.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-3
+    pinpoint: rule 59.03 (3) (b)
+    text: (b) the date on which the order was made;
+    text_sha256: 8d54e077ba4652ca0da52bb7ebb52fb9a72d3730f1ffd8fa19c587384ab4406d
+    source_lines:
+    - 10
+  - key: subrule-3.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-3
+    pinpoint: rule 59.03 (3) (c)
+    text: (c) a recital of the particulars necessary to understand the order, including the date of the
+      hearing or conference, the parties who participated in the hearing or conference and those who did
+      not, and any undertaking given by a party as a condition of the order; and
+    text_sha256: 105b7e00ae361c3ca4411f18919321d2510738ee65123e89e5983e6bca539f54
+    source_lines:
+    - 11
+  - key: subrule-3.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-3
+    pinpoint: rule 59.03 (3) (d)
+    text: (d) if the order is for the payment of money on which postjudgment interest is payable, the
+      rate of interest and the date from which interest is payable. O. Reg. 689/20, s. 39; O. Reg. 383/21,
+      s. 15.
+    text_sha256: 0652edfbf81c86af0e11e30dd49a6b27c66a374fc64f5347ddf710cd29dd6096
+    source_lines:
+    - 12
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 59.03 (4)
+    text: (4) The operative parts of an order shall be divided into paragraphs, numbered consecutively.
+      R.R.O. 1990, Reg. 194, r. 59.03 (4).
+    text_sha256: 006041cac135d6487adb3a640b20de013f721d0b587f4fd5ea429e6d539606ea
+    source_lines:
+    - 13
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 59.03 (5)
+    heading: Order Directing Payment for Minor
+    heading_source_line: 14
+    text: (5) An order directing payment into court or to a trustee on behalf of a minor shall show the
+      minor’s birth date and full address and shall direct that a copy of the order be served on the Children’s
+      Lawyer. R.R.O. 1990, Reg. 194, r. 59.03 (5); O. Reg. 69/95, s. 19.
+    text_sha256: b545663d2cd9fc99ec03e16b040960ea34d5525ac140918f99950192e1bf673d
+    source_lines:
+    - 15
+  - key: subrule-6
+    kind: subrule
+    label: (6)
+    pinpoint: rule 59.03 (6)
+    heading: Order for Costs
+    heading_source_line: 16
+    text: (6) An order for the payment of costs shall direct payment to the party entitled to receive
+      the costs and not to the party’s lawyer. R.R.O. 1990, Reg. 194, r. 59.03 (6); O. Reg. 575/07, s.
+      1.
+    text_sha256: e1480e16de65ce3c74e5f7970425a15abc7ba60acc831537d8f6d0eaa064ea00
+    source_lines:
+    - 17
+  - key: subrule-7
+    kind: subrule
+    label: (7)
+    pinpoint: rule 59.03 (7)
+    heading: Order on which Interest Payable
+    heading_source_line: 18
+    text: (7) An order for the payment of money on which postjudgment interest is payable shall set out
+      the rate of interest and the date from which interest is payable. R.R.O. 1990, Reg. 194, r. 59.03
+      (7).
+    text_sha256: 79f35ae64a03be8d13f26ee92ac97afe15ac45c237ad283564782fc65b06305f
+    source_lines:
+    - 19
+  - key: subrule-8
+    kind: subrule
+    label: (8)
+    pinpoint: rule 59.03 (8)
+    text: '(8) Revoked: O. Reg. 131/04, s. 14.'
+    text_sha256: 2f5846184085e51f00d15842b31cb47a11e23995d10e9383f37cc759760a3690
+    source_lines:
+    - 20
+- number: '59.04'
+  title: Issuing Orders
+  order: 507
+  status: in_force
+  text: |-
+    Issuance
+    59.04 (1) An order is considered to have been issued on the completion of the following steps:
+    1. The signing of the order,
+    i. by the judge, associate judge or officer making the order, or
+    ii. by the registrar in accordance with subrule (3).
+    2. The registrar’s dating and sealing of the order with the seal of the court. O. Reg. 689/20, s. 40; O. Reg. 383/21, s. 15.
+    Electronic Issuance
+    (2) If an order is issued electronically,
+    (a) subrule (1) applies instead of subrule 4.05 (1.1); and
+    (b) for greater certainty, the order may be sealed by use of an electronic version of the seal. O. Reg. 689/20, s. 40.
+    Registrar’s Signature
+    (3) A registrar where the hearing or conference was held or where the proceeding was commenced may sign a draft order filed under subrule 59.03 (2), if the registrar is satisfied that the draft order,
+    (a) is in proper form; and
+    (b) complies with and reflects the terms of an endorsement or decision made by the person indicated in the draft order. O. Reg. 689/20, s. 40.
+    Provision of Issued Order
+    (4) An issued order shall be provided to the person who filed the draft order by,
+    (a) having the order emailed to,
+    (i) the email address most recently indicated for the person in the applicable court file, or
+    (ii) the email address most recently indicated for the person’s lawyer in the applicable court file or, if no email address is indicated in the court file, the email address for the lawyer as published on the Law Society of Ontario’s website;
+    (b) providing the order through Case Center, if Case Center is being used for the hearing or conference; or
+    (c) making the order available for pickup at the court counter, at the person’s request or if email or Case Center is not available. O. Reg. 689/20, s. 40; O. Reg. 301/24, s. 1.
+    Procedure if Registrar not Satisfied
+    (5) If the registrar is not satisfied that the draft order meets requirements set out in subrule (3), the registrar shall provide notice using a method set out in subrule (4) to the person who filed the draft order that it does not comply with the requirements. O. Reg. 689/20, s. 40.
+    (6) If the person receives a notice from the registrar under subrule (5), the person may,
+    (a) file a revised draft order and, if required by the registrar, file the approval of the parties to the order in that form; or
+    (b) obtain an appointment to have the order settled by the person who made the order, in which case notice of the appointment (Form 59D) shall be served on all parties who participated in the hearing or conference and filed, with proof of service, at least seven days before the appointment date. O. Reg. 689/20, s. 40.
+    Appointment to Settle Where Form of Draft Order not Approved
+    (7) If approval of the draft order by the parties who participated in the hearing or conference is not received, the person may obtain an appointment to have the order settled by the registrar or, if the registrar considers it necessary, by the person who made the order, and notice of the appointment (Form 59D) shall be served on all other parties who participated in the hearing or conference and filed, with proof of service, at least seven days before the appointment date. O. Reg. 689/20, s. 40.
+    Urgent Cases
+    (8) In a case of urgency, the order may be settled and signed by the person who made it without the approval of any of the parties who participated in the hearing or conference. O. Reg. 689/20, s. 40.
+    Appointment to Settle Disputed Order
+    (9) If an objection is taken to the proposed form of the order in the course of its settlement before a registrar, the registrar shall settle the order in the form the registrar considers proper and the objecting party may obtain an appointment with the person who made the order to settle the part of the order to which objection has been taken, in which case the objecting party shall serve notice of the appointment (Form 59D) on all other parties who participated in the hearing or conference and file it, with proof of service, at least seven days before the appointment date. O. Reg. 689/20, s. 40.
+    (10) If the order was made by a court that consisted of more than one judge, the appointment shall be with the judge who presided at the hearing or, where that judge is unavailable, any other judge who participated in the hearing. O. Reg. 689/20, s. 40.
+    (11) The judge with whom an appointment is obtained under subrule (10) may refer the settling of the order to the full court that made the order. O. Reg. 689/20, s. 40.
+    (12) If an appointment is not obtained under subrule (9) or (10) within seven days after the registrar settles the order, the person who filed the draft order or any party may require the registrar to issue the order as settled by the registrar. O. Reg. 689/20, s. 40.
+    (13) After an order has been settled under subrule (9) by the person who made it, or under subrule (10) or (11), the registrar shall issue the order. O. Reg. 689/20, s. 40.
+    Ceasing to Hold Office or Incapacity
+    (14) If a judge ceases to hold office or becomes incapacitated after making an order but before it is signed, another judge may settle and sign it. O. Reg. 689/20, s. 40.
+    (15) If an associate judge ceases to hold office or becomes incapacitated after making an order but before it is signed, another associate judge or a judge may settle and sign it. O. Reg. 689/20, s. 40; O. Reg. 383/21, s. 15.
+    Transition
+    (16) This rule, as it read immediately before the day section 40 of Ontario Regulation 689/20 came into force, continues to apply with respect to any orders that were issued before that day and any draft orders that were filed before that day. O. Reg. 689/20, s. 40.
+  text_sha256: ea21dfb93c837a0286a4b7e277f8322c0e60a855a8368a11c1e24e0967ba86c9
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK577
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 59.04 (1)
+    heading: Issuance
+    heading_source_line: 1
+    text: '59.04 (1) An order is considered to have been issued on the completion of the following steps:'
+    text_sha256: 6914419c4bbfd4677f78f5ca2d71b47a3cd7f4abe952fd2e288d94c755814673
+    source_lines:
+    - 2
+  - key: subrule-1.paragraph-1
+    kind: paragraph
+    label: '1.'
+    parent_key: subrule-1
+    pinpoint: rule 59.04 (1), paragraph 1
+    text: 1. The signing of the order,
+    text_sha256: 72382fc2d5d856c889d970a963ba5a808eeda7695c8fce1cb78a9cd9520aa7d8
+    source_lines:
+    - 3
+  - key: subrule-1.paragraph-1.paragraph-i
+    kind: paragraph
+    label: i.
+    parent_key: subrule-1.paragraph-1
+    pinpoint: rule 59.04 (1), paragraph 1/i
+    text: i. by the judge, associate judge or officer making the order, or
+    text_sha256: 38a72f86b2dc29c46600500ab155f9dff23003fdcf288b8ec3c793d8430b4011
+    source_lines:
+    - 4
+  - key: subrule-1.paragraph-1.paragraph-ii
+    kind: paragraph
+    label: ii.
+    parent_key: subrule-1.paragraph-1
+    pinpoint: rule 59.04 (1), paragraph 1/ii
+    text: ii. by the registrar in accordance with subrule (3).
+    text_sha256: a2e5e157931fec98e238e1ef6280a9f898a5dcc0f35b0becf4e505eb67e6ed80
+    source_lines:
+    - 5
+  - key: subrule-1.paragraph-2
+    kind: paragraph
+    label: '2.'
+    parent_key: subrule-1
+    pinpoint: rule 59.04 (1), paragraph 2
+    text: 2. The registrar’s dating and sealing of the order with the seal of the court. O. Reg. 689/20,
+      s. 40; O. Reg. 383/21, s. 15.
+    text_sha256: badba4ed3d162ee1343c4428fac3b12964432c055e350fa8ef405d2fe1bc727e
+    source_lines:
+    - 6
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 59.04 (2)
+    heading: Electronic Issuance
+    heading_source_line: 7
+    text: (2) If an order is issued electronically,
+    text_sha256: 84b687a5ccc0532f613041cfe8d429f3e9e952be7b036a6d72acf067d2640b09
+    source_lines:
+    - 8
+  - key: subrule-2.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-2
+    pinpoint: rule 59.04 (2) (a)
+    text: (a) subrule (1) applies instead of subrule 4.05 (1.1); and
+    text_sha256: 6f1cd8b5826812ba68e74a6571c4962539b684c86205fde8db0d635ccf3a1051
+    source_lines:
+    - 9
+  - key: subrule-2.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-2
+    pinpoint: rule 59.04 (2) (b)
+    text: (b) for greater certainty, the order may be sealed by use of an electronic version of the seal.
+      O. Reg. 689/20, s. 40.
+    text_sha256: 213e052621cca15c4d6fb609c2a28e10f97448c372f3f7af23a086bcb9de6056
+    source_lines:
+    - 10
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 59.04 (3)
+    heading: Registrar’s Signature
+    heading_source_line: 11
+    text: (3) A registrar where the hearing or conference was held or where the proceeding was commenced
+      may sign a draft order filed under subrule 59.03 (2), if the registrar is satisfied that the draft
+      order,
+    text_sha256: f1a082dbf74ec20927832cd2f6ff6264b94928c6a0d4bb90936c1552cf163721
+    source_lines:
+    - 12
+  - key: subrule-3.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-3
+    pinpoint: rule 59.04 (3) (a)
+    text: (a) is in proper form; and
+    text_sha256: 7867451ea91b88e38da16712637775c05abc8b5e0661e71fe89a893ea7c41152
+    source_lines:
+    - 13
+  - key: subrule-3.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-3
+    pinpoint: rule 59.04 (3) (b)
+    text: (b) complies with and reflects the terms of an endorsement or decision made by the person indicated
+      in the draft order. O. Reg. 689/20, s. 40.
+    text_sha256: 191a05d5ff03c54574ade89798d71287993846fd00d363e0429242e924a43ed3
+    source_lines:
+    - 14
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 59.04 (4)
+    heading: Provision of Issued Order
+    heading_source_line: 15
+    text: (4) An issued order shall be provided to the person who filed the draft order by,
+    text_sha256: 003e7a6edeb3b24d643ab85e602129b6aa6f161896f845a7bcf683d2bca0a9b6
+    source_lines:
+    - 16
+  - key: subrule-4.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-4
+    pinpoint: rule 59.04 (4) (a)
+    text: (a) having the order emailed to,
+    text_sha256: b95a26653f5f86379b5d5ef70e3468948cf5cc0b256c267a1beb070c106078ae
+    source_lines:
+    - 17
+  - key: subrule-4.clause-a.subclause-i
+    kind: subclause
+    label: (i)
+    parent_key: subrule-4.clause-a
+    pinpoint: rule 59.04 (4) (a) (i)
+    text: (i) the email address most recently indicated for the person in the applicable court file, or
+    text_sha256: 7ea90d7cdffd18956e01479d0fc4931a56eff044a18433c4881f9aea1210c0af
+    source_lines:
+    - 18
+  - key: subrule-4.clause-a.subclause-ii
+    kind: subclause
+    label: (ii)
+    parent_key: subrule-4.clause-a
+    pinpoint: rule 59.04 (4) (a) (ii)
+    text: (ii) the email address most recently indicated for the person’s lawyer in the applicable court
+      file or, if no email address is indicated in the court file, the email address for the lawyer as
+      published on the Law Society of Ontario’s website;
+    text_sha256: 57ec3029f3f5703a150bf32c8577eff9f2d822585d1026d08d21777cef8d2712
+    source_lines:
+    - 19
+  - key: subrule-4.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-4
+    pinpoint: rule 59.04 (4) (b)
+    text: (b) providing the order through Case Center, if Case Center is being used for the hearing or
+      conference; or
+    text_sha256: 87ed4f3144db1217db3a2f0b88a3a73ebf00cec3a15f3b64a1ff953b97976044
+    source_lines:
+    - 20
+  - key: subrule-4.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-4
+    pinpoint: rule 59.04 (4) (c)
+    text: (c) making the order available for pickup at the court counter, at the person’s request or if
+      email or Case Center is not available. O. Reg. 689/20, s. 40; O. Reg. 301/24, s. 1.
+    text_sha256: ba2d9f88b0f5affd8ee7f9a8b714acb6145ef47535591fecd792a4b020142ec7
+    source_lines:
+    - 21
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 59.04 (5)
+    heading: Procedure if Registrar not Satisfied
+    heading_source_line: 22
+    text: (5) If the registrar is not satisfied that the draft order meets requirements set out in subrule
+      (3), the registrar shall provide notice using a method set out in subrule (4) to the person who
+      filed the draft order that it does not comply with the requirements. O. Reg. 689/20, s. 40.
+    text_sha256: 5d4c8cf84facab9eb91fa6987fc88eafba0f053e7e4f11497b49e42f98893815
+    source_lines:
+    - 23
+  - key: subrule-6
+    kind: subrule
+    label: (6)
+    pinpoint: rule 59.04 (6)
+    text: (6) If the person receives a notice from the registrar under subrule (5), the person may,
+    text_sha256: ceb38d8e0c3102e234d7cbd828c5e7e754a305994edf554d39935e2c9bfa4060
+    source_lines:
+    - 24
+  - key: subrule-6.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-6
+    pinpoint: rule 59.04 (6) (a)
+    text: (a) file a revised draft order and, if required by the registrar, file the approval of the parties
+      to the order in that form; or
+    text_sha256: da16c6a459e5ecf07e0c9dbdb6a17ffb1d7849598c39969322fd17dca4295958
+    source_lines:
+    - 25
+  - key: subrule-6.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-6
+    pinpoint: rule 59.04 (6) (b)
+    text: (b) obtain an appointment to have the order settled by the person who made the order, in which
+      case notice of the appointment (Form 59D) shall be served on all parties who participated in the
+      hearing or conference and filed, with proof of service, at least seven days before the appointment
+      date. O. Reg. 689/20, s. 40.
+    text_sha256: cc8809b2c8c94fa49d8cb2b104f8ccf360e4f2b39c352599094935d5ee6f0288
+    source_lines:
+    - 26
+  - key: subrule-7
+    kind: subrule
+    label: (7)
+    pinpoint: rule 59.04 (7)
+    heading: Appointment to Settle Where Form of Draft Order not Approved
+    heading_source_line: 27
+    text: (7) If approval of the draft order by the parties who participated in the hearing or conference
+      is not received, the person may obtain an appointment to have the order settled by the registrar
+      or, if the registrar considers it necessary, by the person who made the order, and notice of the
+      appointment (Form 59D) shall be served on all other parties who participated in the hearing or conference
+      and filed, with proof of service, at least seven days before the appointment date. O. Reg. 689/20,
+      s. 40.
+    text_sha256: a5e838a648d6a373f61d8c63a06e5b9ee4bddfd64e706d036448c04730a1293e
+    source_lines:
+    - 28
+  - key: subrule-8
+    kind: subrule
+    label: (8)
+    pinpoint: rule 59.04 (8)
+    heading: Urgent Cases
+    heading_source_line: 29
+    text: (8) In a case of urgency, the order may be settled and signed by the person who made it without
+      the approval of any of the parties who participated in the hearing or conference. O. Reg. 689/20,
+      s. 40.
+    text_sha256: f9fe961a8998d764aa7c05020a3181926e9a4ab9dc17cbd7d471dffc23aeb8f5
+    source_lines:
+    - 30
+  - key: subrule-9
+    kind: subrule
+    label: (9)
+    pinpoint: rule 59.04 (9)
+    heading: Appointment to Settle Disputed Order
+    heading_source_line: 31
+    text: (9) If an objection is taken to the proposed form of the order in the course of its settlement
+      before a registrar, the registrar shall settle the order in the form the registrar considers proper
+      and the objecting party may obtain an appointment with the person who made the order to settle the
+      part of the order to which objection has been taken, in which case the objecting party shall serve
+      notice of the appointment (Form 59D) on all other parties who participated in the hearing or conference
+      and file it, with proof of service, at least seven days before the appointment date. O. Reg. 689/20,
+      s. 40.
+    text_sha256: 7cfc301a2cebb0dff0f2b13d63b3f69d0a0f53f1a9d0fe144c989b8952f57623
+    source_lines:
+    - 32
+  - key: subrule-10
+    kind: subrule
+    label: (10)
+    pinpoint: rule 59.04 (10)
+    text: (10) If the order was made by a court that consisted of more than one judge, the appointment
+      shall be with the judge who presided at the hearing or, where that judge is unavailable, any other
+      judge who participated in the hearing. O. Reg. 689/20, s. 40.
+    text_sha256: cefe7b31037b3cfd55612cd7757a013875d3efc67b34f157e6120a69551cfbf8
+    source_lines:
+    - 33
+  - key: subrule-11
+    kind: subrule
+    label: (11)
+    pinpoint: rule 59.04 (11)
+    text: (11) The judge with whom an appointment is obtained under subrule (10) may refer the settling
+      of the order to the full court that made the order. O. Reg. 689/20, s. 40.
+    text_sha256: 701c726c8f32e90c851652f3328d02c3fb149b5873c46a49fbed9cf9d51b1410
+    source_lines:
+    - 34
+  - key: subrule-12
+    kind: subrule
+    label: (12)
+    pinpoint: rule 59.04 (12)
+    text: (12) If an appointment is not obtained under subrule (9) or (10) within seven days after the
+      registrar settles the order, the person who filed the draft order or any party may require the registrar
+      to issue the order as settled by the registrar. O. Reg. 689/20, s. 40.
+    text_sha256: 85dbc2bfc089b4a78a53fc2af44faf10eed641ab27c6e1ac7a933ad1883c21da
+    source_lines:
+    - 35
+  - key: subrule-13
+    kind: subrule
+    label: (13)
+    pinpoint: rule 59.04 (13)
+    text: (13) After an order has been settled under subrule (9) by the person who made it, or under subrule
+      (10) or (11), the registrar shall issue the order. O. Reg. 689/20, s. 40.
+    text_sha256: 9ecdd4009d80e5c5ed3b4e9b1911b4159f71d91d10a68337721598524b5f0f1a
+    source_lines:
+    - 36
+  - key: subrule-14
+    kind: subrule
+    label: (14)
+    pinpoint: rule 59.04 (14)
+    heading: Ceasing to Hold Office or Incapacity
+    heading_source_line: 37
+    text: (14) If a judge ceases to hold office or becomes incapacitated after making an order but before
+      it is signed, another judge may settle and sign it. O. Reg. 689/20, s. 40.
+    text_sha256: d836aeed22b74db4471bc4c5a90d55159194b7bd26c24141c15625d9b2b3ee4f
+    source_lines:
+    - 38
+  - key: subrule-15
+    kind: subrule
+    label: (15)
+    pinpoint: rule 59.04 (15)
+    text: (15) If an associate judge ceases to hold office or becomes incapacitated after making an order
+      but before it is signed, another associate judge or a judge may settle and sign it. O. Reg. 689/20,
+      s. 40; O. Reg. 383/21, s. 15.
+    text_sha256: fc7fabcd2118b9576e1a061c9985b3a8d8258c22b610bfab74ecc5f2e96192f3
+    source_lines:
+    - 39
+  - key: subrule-16
+    kind: subrule
+    label: (16)
+    pinpoint: rule 59.04 (16)
+    heading: Transition
+    heading_source_line: 40
+    text: (16) This rule, as it read immediately before the day section 40 of Ontario Regulation 689/20
+      came into force, continues to apply with respect to any orders that were issued before that day
+      and any draft orders that were filed before that day. O. Reg. 689/20, s. 40.
+    text_sha256: 1723b89ea52851bc169bac6bcb96715409741cd6421bb57501e8c1143e4a5739
+    source_lines:
+    - 41
+- number: '59.05'
+  title: Entering Orders
+  order: 508
+  status: in_force
+  text: |-
+    Order to be Entered and Filed
+    59.05 (1) On the issuance of an order, the registrar shall,
+    (a) enter the issued order in accordance with subrule (2) at the place where the proceeding was commenced or to which it has been transferred under rule 13.1.02; and
+    (b) file it in the court file. O. Reg. 689/20, s. 41; O. Reg. 248/21, s. 8 (1).
+    (2) The registrar shall enter the issued order by saving a copy of the order in electronic format in the court’s case tracking system and entering details about the order as required by the case tracking system. O. Reg. 689/20, s. 41.
+    (3) An order of the Court of Appeal shall be entered not only by the registrar referred to in subrule (1) but also by the Registrar of the Court of Appeal. O. Reg. 689/20, s. 41.
+    (4) The certificate of the Registrar of the Supreme Court of Canada in respect of an order made on an appeal to that court shall be entered by the registrar in the office where the action or application was commenced, and all subsequent steps may be taken as if the order had been made in the court from which the appeal was taken. O. Reg. 689/20, s. 41; O. Reg. 248/21, s. 8 (2).
+    Transition
+    (5) This rule, as it read immediately before the day section 41 of Ontario Regulation 689/20 came into force, continues to apply with respect to any orders that were issued before that day. O. Reg. 689/20, s. 41.
+  text_sha256: df71529892b25dc2b10aee9d8100a6a3919691c8951c846c06f19108778f015a
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK578
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 59.05 (1)
+    heading: Order to be Entered and Filed
+    heading_source_line: 1
+    text: 59.05 (1) On the issuance of an order, the registrar shall,
+    text_sha256: fadf9c422f0299fa8ae82be507ff8f9ca7b1f351d855e7c734140791b3146b27
+    source_lines:
+    - 2
+  - key: subrule-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1
+    pinpoint: rule 59.05 (1) (a)
+    text: (a) enter the issued order in accordance with subrule (2) at the place where the proceeding
+      was commenced or to which it has been transferred under rule 13.1.02; and
+    text_sha256: ab13597fa3ea591015bb60b213447f4caf4c03258927dfe532ceab3d104e73a8
+    source_lines:
+    - 3
+  - key: subrule-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1
+    pinpoint: rule 59.05 (1) (b)
+    text: (b) file it in the court file. O. Reg. 689/20, s. 41; O. Reg. 248/21, s. 8 (1).
+    text_sha256: 00a9d31d217af794d96ba1f4a89faf4d57c216a52fa2769496a029827b5a666a
+    source_lines:
+    - 4
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 59.05 (2)
+    text: (2) The registrar shall enter the issued order by saving a copy of the order in electronic format
+      in the court’s case tracking system and entering details about the order as required by the case
+      tracking system. O. Reg. 689/20, s. 41.
+    text_sha256: d3b4e4ef91db83ecae8ed12c201f7c8da5e1e95a554fcd51cb6bcc7ea958c3e9
+    source_lines:
+    - 5
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 59.05 (3)
+    text: (3) An order of the Court of Appeal shall be entered not only by the registrar referred to in
+      subrule (1) but also by the Registrar of the Court of Appeal. O. Reg. 689/20, s. 41.
+    text_sha256: c394b7137c659962064b15b3e975d7595641119d20f4f98d25138ae43a268042
+    source_lines:
+    - 6
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 59.05 (4)
+    text: (4) The certificate of the Registrar of the Supreme Court of Canada in respect of an order made
+      on an appeal to that court shall be entered by the registrar in the office where the action or application
+      was commenced, and all subsequent steps may be taken as if the order had been made in the court
+      from which the appeal was taken. O. Reg. 689/20, s. 41; O. Reg. 248/21, s. 8 (2).
+    text_sha256: 7a0b389a44ce230baa1432a5c38b83a1f4e325e55e6a97bab12fb96aae5ac663
+    source_lines:
+    - 7
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 59.05 (5)
+    heading: Transition
+    heading_source_line: 8
+    text: (5) This rule, as it read immediately before the day section 41 of Ontario Regulation 689/20
+      came into force, continues to apply with respect to any orders that were issued before that day.
+      O. Reg. 689/20, s. 41.
+    text_sha256: 4b9f8dcf10ef886ab75536aabbc37862184352899d37278316de5243f82c77a5
+    source_lines:
+    - 9
+- number: '59.06'
+  title: Amending, Setting Aside or Varying Order
+  order: 509
+  status: in_force
+  text: |-
+    Amending
+    59.06 (1) An order that contains an error arising from an accidental slip or omission or requires amendment in any particular on which the court did not adjudicate may be amended on a motion in the proceeding. R.R.O. 1990, Reg. 194, r. 59.06 (1).
+    Setting Aside or Varying
+    (2) A party who seeks to,
+    (a) have an order set aside or varied on the ground of fraud or of facts arising or discovered after it was made;
+    (b) suspend the operation of an order;
+    (c) carry an order into operation; or
+    (d) obtain other relief than that originally awarded,
+    may make a motion in the proceeding for the relief claimed. R.R.O. 1990, Reg. 194, r. 59.06 (2).
+  text_sha256: 8b0b34462e29a2a30ef323b8077987f4a4d1765c6be2a3a19bab14a4469134da
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK579
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 59.06 (1)
+    heading: Amending
+    heading_source_line: 1
+    text: 59.06 (1) An order that contains an error arising from an accidental slip or omission or requires
+      amendment in any particular on which the court did not adjudicate may be amended on a motion in
+      the proceeding. R.R.O. 1990, Reg. 194, r. 59.06 (1).
+    text_sha256: d256c908e2c7c63cd32ce090feba1a0eabcef35560ba42e886f9eb501ae43b2a
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 59.06 (2)
+    heading: Setting Aside or Varying
+    heading_source_line: 3
+    text: |-
+      (2) A party who seeks to,
+      may make a motion in the proceeding for the relief claimed. R.R.O. 1990, Reg. 194, r. 59.06 (2).
+    text_sha256: e0f17fbfa1a5d425ce83bad5549346619782a724ccb4a655984b8661c59cd859
+    source_lines:
+    - 4
+    - 9
+  - key: subrule-2.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-2
+    pinpoint: rule 59.06 (2) (a)
+    text: (a) have an order set aside or varied on the ground of fraud or of facts arising or discovered
+      after it was made;
+    text_sha256: 6ba82e2e106c09e41c2f54fd4f00266cb5a2c04af2375e7707bc207ae9c77e64
+    source_lines:
+    - 5
+  - key: subrule-2.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-2
+    pinpoint: rule 59.06 (2) (b)
+    text: (b) suspend the operation of an order;
+    text_sha256: 50aa8dd8a12128ab26d3a3eca8c8f7fa3a4512c14f7d25a0b0fd8db0b63eb7f4
+    source_lines:
+    - 6
+  - key: subrule-2.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-2
+    pinpoint: rule 59.06 (2) (c)
+    text: (c) carry an order into operation; or
+    text_sha256: 33194606df39d5c023614effd380ee2bb4294cd5a124aaece68e90ce4820cf96
+    source_lines:
+    - 7
+  - key: subrule-2.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-2
+    pinpoint: rule 59.06 (2) (d)
+    text: (d) obtain other relief than that originally awarded,
+    text_sha256: 2e1d1e910ef51a09d2437d50b9a4193ee0a7b0b57701ef9f7c4173a8a9b34434
+    source_lines:
+    - 8
+- number: '59.07'
+  title: Satisfaction of Order
+  order: 510
+  status: in_force
+  text: 59.07 A party may acknowledge satisfaction of an order in a document signed by the party before
+    a witness, and the document may be filed and entered in the court office where the order was entered.
+    R.R.O. 1990, Reg. 194, r. 59.07.
+  text_sha256: 4fa9dd76633663e2b8066003afe962f51496978ac854d6ea3e41b2b697dd316f
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK580
+- number: '59.08'
+  title: Limited Scope Retainer
+  order: 511
+  status: in_force
+  text: |-
+    59.08 (1) Despite subrule 15.01.1 (2), if an order arises from a hearing at which a lawyer who is not a party’s lawyer of record appeared under a limited scope retainer for the party, that lawyer shall act in the place of the party for the purposes of this Rule. O. Reg. 231/13, s. 11.
+    (2) Subrule (1) does not apply if,
+    (a) the agreement governing the limited scope retainer provides otherwise; and
+    (b) the lawyer acting under the limited scope retainer provides written notice of the fact to the other parties and to the registrar. O. Reg. 231/13, s. 11.
+  text_sha256: 37a0cd2a4a028b3406d57af6948f6deb270d042110cdbb30d03581d73f6deb86
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK581
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 59.08 (1)
+    text: 59.08 (1) Despite subrule 15.01.1 (2), if an order arises from a hearing at which a lawyer who
+      is not a party’s lawyer of record appeared under a limited scope retainer for the party, that lawyer
+      shall act in the place of the party for the purposes of this Rule. O. Reg. 231/13, s. 11.
+    text_sha256: e8e023cacfb7e268df4f72102be426e1cfc4e43b771b5e6858315c60fcd92ca0
+    source_lines:
+    - 1
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 59.08 (2)
+    text: (2) Subrule (1) does not apply if,
+    text_sha256: ebf811f38375c5f7c8e2c30ce1ee9e3c247435ba49eac64c149fabd50c9ba253
+    source_lines:
+    - 2
+  - key: subrule-2.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-2
+    pinpoint: rule 59.08 (2) (a)
+    text: (a) the agreement governing the limited scope retainer provides otherwise; and
+    text_sha256: 92d20cb72f49d647ce0e380f2245e43cb48c30475b647af123451e9dcb43c6ff
+    source_lines:
+    - 3
+  - key: subrule-2.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-2
+    pinpoint: rule 59.08 (2) (b)
+    text: (b) the lawyer acting under the limited scope retainer provides written notice of the fact to
+      the other parties and to the registrar. O. Reg. 231/13, s. 11.
+    text_sha256: 5c30025642a96ed064f0ea325f68f4bb6bd4011efc63b7c1b2c28ea5230d0801
+    source_lines:
+    - 4
+as_of_date: 2026-09-01
+verified_on: 2026-09-03
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK573

@@ -1,0 +1,215 @@
+rule_group_id: rule-group.coa-criminal-appeal-rules-15
+authority_id: authority.coa-criminal-appeal-rules
+number: '15'
+title: APPEAL MANAGEMENT
+order: 15
+status: in_force
+official_locator: https://www.ontariocourts.ca/coa/criminal-appeal-rules/#15_APPEAL_MANAGEMENT
+provisions:
+- number: '15'
+  title: APPEAL MANAGEMENT
+  order: 15
+  status: in_force
+  text: |-
+    Assignment of an Appeal Management Judge
+    (1) Except for inmate appeals and appeals from orders made under Part XX.1 of the Code, and unless otherwise directed or ordered by these rules, a practice direction, the court or a judge, an appeal management judge shall be assigned to the following appeals:
+    (a) Where an appellant alleges ineffective assistance of counsel;
+    (b) Where any party seeks to introduce fresh evidence under rule 27;
+    (c) Appeals from a verdict of not criminally responsible on account of mental disorder or unfit to stand trial; and
+    (d) Appeals from proceedings under Part XXIV of the Code – Dangerous Offenders.
+    (2) In other appeals, a judge may order, on the judge’s own motion or on the request of the Registrar or one of the parties, the assignment of an appeal management judge.
+    (3) Requests for the assignment of an appeal management judge shall be made in writing and in accordance with any applicable practice direction.
+    Appeal Management Conferences
+    (4) Appeal management judges may convene appeal management conferences to address issues in order to facilitate the fair and efficient preparation of the appeal for hearing.
+    (5) Appeal management conferences may be conducted in person or by videoconference or audioconference, as directed by the appeal management judge.
+    Directions of the Appeal Management Judge
+    (6) Appeal management judges may issue directions to facilitate the fair and efficient preparation of the appeal for hearing, including but not limited to directions with respect to the following:
+    (a) The development of a record that is sufficient to permit a just determination of the issues in dispute;
+    (b) Schedules for serving and filing transcripts, appeal books, factums and compendiums;
+    (c) Schedules for the completion of any fresh evidence to be tendered for admission on appeal;
+    (d) The manner in which any evidence is to be called in the Court of Appeal;
+    (e) The date and manner of the hearing of the appeal;
+    (f) The time for oral argument; and
+    (g) Any other matters deemed necessary by the appeal management judge.
+    Practice Directions
+    (7) The court may, by practice direction, set out further requirements, procedures or directions regarding the scope and conduct of appeal management.
+  text_sha256: 82f65285fcea7e054d8352face51aa5def9e059e8e9f3da8a725bae2278a084a
+  official_locator: https://www.ontariocourts.ca/coa/criminal-appeal-rules/#15_APPEAL_MANAGEMENT
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 15 (1)
+    heading: Assignment of an Appeal Management Judge
+    heading_source_line: 1
+    text: '(1) Except for inmate appeals and appeals from orders made under Part XX.1 of the Code, and
+      unless otherwise directed or ordered by these rules, a practice direction, the court or a judge,
+      an appeal management judge shall be assigned to the following appeals:'
+    text_sha256: fed9e382fe5833a4ee20eb2647957f4e66c36055e3cb41110a01ed129feea89e
+    source_lines:
+    - 2
+  - key: subrule-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1
+    pinpoint: rule 15 (1) (a)
+    text: (a) Where an appellant alleges ineffective assistance of counsel;
+    text_sha256: 5ee389d9ea63750cc97bf95097f70e661770c543a4646c1beee539734661c01d
+    source_lines:
+    - 3
+  - key: subrule-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1
+    pinpoint: rule 15 (1) (b)
+    text: (b) Where any party seeks to introduce fresh evidence under rule 27;
+    text_sha256: cd20f467390d475569ceb4e4f832483bdacfa194ef98ed2c893b6e6864c73c61
+    source_lines:
+    - 4
+  - key: subrule-1.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-1
+    pinpoint: rule 15 (1) (c)
+    text: (c) Appeals from a verdict of not criminally responsible on account of mental disorder or unfit
+      to stand trial; and
+    text_sha256: e07ee2d360f017698c30aa00f2d8da8484af2f6c21c3d8343c4cf7af6a536e2e
+    source_lines:
+    - 5
+  - key: subrule-1.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-1
+    pinpoint: rule 15 (1) (d)
+    text: (d) Appeals from proceedings under Part XXIV of the Code – Dangerous Offenders.
+    text_sha256: 91202de58bc687ea02916a947d340fde3d9b6d57a59e850eff421472941c99db
+    source_lines:
+    - 6
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 15 (2)
+    text: (2) In other appeals, a judge may order, on the judge’s own motion or on the request of the
+      Registrar or one of the parties, the assignment of an appeal management judge.
+    text_sha256: 2d02d1f09f0abbfc31557c80241ebde41441fbc4dcfd85cbb9b81e375882c2c4
+    source_lines:
+    - 7
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 15 (3)
+    text: (3) Requests for the assignment of an appeal management judge shall be made in writing and in
+      accordance with any applicable practice direction.
+    text_sha256: efc3cc0103b11be944bb3f6ea149c0b532b5a8bdf3c3097f00f4a7d6c1064d54
+    source_lines:
+    - 8
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 15 (4)
+    heading: Appeal Management Conferences
+    heading_source_line: 9
+    text: (4) Appeal management judges may convene appeal management conferences to address issues in
+      order to facilitate the fair and efficient preparation of the appeal for hearing.
+    text_sha256: ea5ba20346a700f6f269d1a9178324f19385165b155620fecc829eaa8e1bd87b
+    source_lines:
+    - 10
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 15 (5)
+    text: (5) Appeal management conferences may be conducted in person or by videoconference or audioconference,
+      as directed by the appeal management judge.
+    text_sha256: d5cfb7e1f8470c06689b4259fe67bb793881cb086ccabbc30e5cdca20244988c
+    source_lines:
+    - 11
+  - key: subrule-6
+    kind: subrule
+    label: (6)
+    pinpoint: rule 15 (6)
+    heading: Directions of the Appeal Management Judge
+    heading_source_line: 12
+    text: '(6) Appeal management judges may issue directions to facilitate the fair and efficient preparation
+      of the appeal for hearing, including but not limited to directions with respect to the following:'
+    text_sha256: 83e851229e78bbe6b1595788cba33794eee284104edf8a7dce0b16c59d9c29b1
+    source_lines:
+    - 13
+  - key: subrule-6.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-6
+    pinpoint: rule 15 (6) (a)
+    text: (a) The development of a record that is sufficient to permit a just determination of the issues
+      in dispute;
+    text_sha256: 70a71139f2da0bd0ce966d1c57483a8bac65e812674600cc11dfa6cd26d8853a
+    source_lines:
+    - 14
+  - key: subrule-6.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-6
+    pinpoint: rule 15 (6) (b)
+    text: (b) Schedules for serving and filing transcripts, appeal books, factums and compendiums;
+    text_sha256: 06185750c5af0e389ac8b8b96d4c867f6efe0427b2c77dd8c5ccb0eddd9d528b
+    source_lines:
+    - 15
+  - key: subrule-6.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-6
+    pinpoint: rule 15 (6) (c)
+    text: (c) Schedules for the completion of any fresh evidence to be tendered for admission on appeal;
+    text_sha256: e8deca3d322f0cfd93434ced25123de02d6e7158dec30c9b0ad788d5d4c34feb
+    source_lines:
+    - 16
+  - key: subrule-6.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-6
+    pinpoint: rule 15 (6) (d)
+    text: (d) The manner in which any evidence is to be called in the Court of Appeal;
+    text_sha256: 1a3a15ece1627398eadae7637d3492ece257d33f6f1b7963bef034f1cc5caaea
+    source_lines:
+    - 17
+  - key: subrule-6.clause-e
+    kind: clause
+    label: (e)
+    parent_key: subrule-6
+    pinpoint: rule 15 (6) (e)
+    text: (e) The date and manner of the hearing of the appeal;
+    text_sha256: 5c902efb2b5cfdd523d73b53e8adcc18502a0f9f6db9e0f62e16a21f68338c79
+    source_lines:
+    - 18
+  - key: subrule-6.clause-f
+    kind: clause
+    label: (f)
+    parent_key: subrule-6
+    pinpoint: rule 15 (6) (f)
+    text: (f) The time for oral argument; and
+    text_sha256: c3418efaa1745523ba14acef9b38fed735a857499fdfed35d8e38b24ae3f1c0e
+    source_lines:
+    - 19
+  - key: subrule-6.clause-g
+    kind: clause
+    label: (g)
+    parent_key: subrule-6
+    pinpoint: rule 15 (6) (g)
+    text: (g) Any other matters deemed necessary by the appeal management judge.
+    text_sha256: 1c5aeda74ccb024159502df22108081df59b30e538957aab1265d16e7d5bb930
+    source_lines:
+    - 20
+  - key: subrule-7
+    kind: subrule
+    label: (7)
+    pinpoint: rule 15 (7)
+    heading: Practice Directions
+    heading_source_line: 21
+    text: (7) The court may, by practice direction, set out further requirements, procedures or directions
+      regarding the scope and conduct of appeal management.
+    text_sha256: e46e76c0300e5090d1989cc5f44f6a523109730d7b21baae2c0d34e8a46c30a3
+    source_lines:
+    - 22
+as_of_date: &id001 2026-09-01
+verified_on: *id001
+verification_status: verified
+official_source: https://www.ontariocourts.ca/coa/criminal-appeal-rules/#15_APPEAL_MANAGEMENT

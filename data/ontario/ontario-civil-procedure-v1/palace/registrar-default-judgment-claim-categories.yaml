@@ -1,0 +1,57 @@
+issue_id: issue.registrar-default-judgment-claim-categories
+name: Registrar default-judgment claim categories
+scope: >-
+  The four claim categories for which a plaintiff may require registrar-signed
+  judgment after a defendant is noted in default under Rule 19.04 (1).
+aliases:
+  - registrar sign default judgment eligible claim
+  - debt liquidated demand claimed interest default
+  - possession land personal property default judgment
+  - mortgage foreclosure sale redemption default judgment
+stages:
+  - selecting a default-judgment route
+postures:
+  - a defendant has been noted in default
+  - the plaintiff seeks registrar-signed judgment
+entry_cues:
+  - debt or liquidated money demand
+  - recovery of land possession
+  - recovery of personal property possession
+  - foreclosure sale or redemption of mortgage
+governing_tests:
+  - Has the defendant been noted in default?
+  - Does the claim fall within one of the four listed categories?
+  - Is registrar-signed judgment the route being considered?
+factual_forks:
+  - A debt or liquidated demand may include interest claimed in the pleading.
+  - Land and personal-property possession are separate categories.
+  - Mortgage foreclosure, sale, and redemption share the listed route.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.pleadings-and-default
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.default-judgment-requisition-and-registrar-decision
+  - relation: affects
+    target_kind: issue
+    target_id: issue.mortgage-action-scope-and-default-reference
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-19.04
+completeness_items:
+  - The default-status and plaintiff-request prerequisites.
+  - Every claim category listed in subrule 19.04 (1).
+limits:
+  - >-
+    This room does not determine default status, characterize a claim,
+    calculate a debt or interest, establish possession, or choose a mortgage
+    remedy.
+  - >-
+    It does not request or sign judgment, file material, recover property,
+    foreclose, sell, redeem, or make an order.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK165

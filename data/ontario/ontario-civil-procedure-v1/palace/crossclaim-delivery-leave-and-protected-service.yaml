@@ -1,0 +1,60 @@
+issue_id: issue.crossclaim-delivery-leave-and-protected-service
+name: Crossclaim delivery, leave, and protected service
+scope: >-
+  Delivery before default, later mandatory-leave subject to plaintiff prejudice,
+  and the nonresponding co-defendant's protected-service route under Rule 28.04.
+aliases:
+  - Rule 28 defence and crossclaim delivery time
+  - later crossclaim leave unless plaintiff prejudiced
+  - nonresponding co-defendant personal service
+  - crossclaim service despite main-action default
+stages:
+  - delivering a defence and crossclaim
+postures:
+  - the defence period remains open or default has not been noted
+  - later delivery requires leave and the plaintiff alleges prejudice
+  - the crossclaimed-against defendant did not respond in the main action
+entry_cues:
+  - defence period or before default
+  - later delivery with leave
+  - leave required unless plaintiff prejudice
+  - personal or alternative service on nonresponding co-defendant
+  - default does not remove protected service
+governing_tests:
+  - Is delivery within the main-action defence period or before noted default?
+  - If delivery is later, would granting leave prejudice the plaintiff?
+  - Did the crossclaimed-against defendant deliver an intent notice or defence?
+  - If not, was personal service or an authorized alternative used despite default?
+factual_forks:
+  - Timely or pre-default delivery needs no later-leave route.
+  - Later leave must be granted unless the plaintiff would be prejudiced.
+  - A responding main-action defendant ordinarily needs no personal service.
+  - >-
+    A nonresponding co-defendant receives protected service whether or not
+    already noted in default.
+edges:
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.crossclaim-defence-period-and-deemed-response-exception
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-28.04
+completeness_items:
+  - >-
+    Defence period, pre-default alternative, later leave, mandatory grant, and
+    plaintiff-prejudice exception.
+  - >-
+    Personal-service baseline, crossclaimed-against defendant, intent notice,
+    main-action defence, authorized alternative, and default irrelevance.
+limits:
+  - >-
+    This room does not calculate a period, establish delivery, response,
+    service, prejudice, or default, or decide whether later leave is required.
+  - >-
+    It does not deliver or serve a pleading, select a service method, note
+    default, grant leave, make an order, or update a proceeding.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK260

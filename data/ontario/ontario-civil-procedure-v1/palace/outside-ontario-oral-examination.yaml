@@ -1,0 +1,72 @@
+issue_id: issue.outside-ontario-oral-examination
+name: Outside-Ontario oral examination
+scope: >-
+  The Rule 34.07 court-controlled route for examining a person residing outside
+  Ontario, including examination arrangements, a commission and letter of
+  request, attendance money, commissioner duties, and transcript return and
+  service.
+aliases:
+  - Rule 34.07 person examined outside Ontario
+  - commission and letter of request for oral examination
+  - outside Ontario examinee attendance money
+  - commissioner transcript return and service
+stages:
+  - arranging an oral examination outside Ontario
+  - conducting an outside-Ontario examination
+  - after an outside-Ontario examination
+postures:
+  - the examinee resides outside Ontario
+  - an order may determine where and how the examination occurs
+  - compulsory local process is requested through a commission
+  - the commissioner has completed the transcript
+entry_cues:
+  - inside or outside Ontario time place notice and examiner
+  - commission before a named commissioner
+  - request to local judicial authorities for compulsory process
+  - nonparty attendance money fixed by order
+  - oral questions and answers and governing evidence law
+  - original transcript and exhibits returned to registrar
+  - transcript served free of charge on every other party
+governing_tests:
+  - Does the examinee reside outside Ontario?
+  - Which examination arrangements must the court determine?
+  - Did the moving party request a commission and letter of request?
+  - Is the examinee entitled to attendance money fixed by the order?
+  - Does the order or local law require a form other than oral questions and answers?
+  - Were the return, retention, notification, and service duties completed?
+factual_forks:
+  - The court may direct an examination inside or outside Ontario.
+  - A requested commission and letter of request are included in the order.
+  - The attendance-money duty is limited by the examinee's role.
+  - The order or local law may require another examination form.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.oral-examination-rule-scope
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.oral-examination-oath-and-interpreter
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-34.07
+completeness_items:
+  - The court's six categories of examination arrangements in subrule 34.07 (1).
+  - The commission, letter-of-request, and registrar duties in subrules 34.07 (2) and (3).
+  - The nonparty attendance-money branch in subrule 34.07 (4).
+  - The commissioner's examination duties in subrule 34.07 (5).
+  - >-
+    The transcript return, retention, notification, and service duties in
+    subrules 34.07 (6) and (7).
+limits:
+  - >-
+    This room does not decide residence, jurisdiction, the terms of an order,
+    what compulsory process is available, or which evidence law applies.
+  - >-
+    It does not draft or issue documents, calculate attendance money, select a
+    commissioner, supervise return or service, apply external law, or cover
+    official forms.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK340

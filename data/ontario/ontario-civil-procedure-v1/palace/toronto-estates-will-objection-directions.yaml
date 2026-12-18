@@ -1,0 +1,55 @@
+issue_id: issue.toronto-estates-will-objection-directions
+name: Toronto Estates will-objection directions
+scope: >-
+  The initial scheduling appointment and agreed or contested directions routes
+  after an objection to an estate-trustee appointment certificate.
+stages:
+  - obtaining procedural directions after an estate-certificate objection
+postures:
+  - a directions application has an initial return date
+  - the parties agree or disagree on the proposed directions and timetable
+factual_forks:
+  - The initial return uses a 9:30 a.m. scheduling appointment.
+  - Agreed directions may issue at that appointment.
+  - Without agreement, competing drafts are filed at least two days before.
+  - A longer dispute may be scheduled as a contested motion or case conference.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.toronto-estates-contested-directions
+  - relation: affects
+    target_kind: issue
+    target_id: issue.estate-certificate-objection-and-appearance
+  - relation: affects
+    target_kind: issue
+    target_id: issue.contentious-estate-directions
+  - relation: affects
+    target_kind: issue
+    target_id: issue.computation-and-extension-of-time
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-estates-24-to-26-will-directions
+completeness_items:
+  - Objection and directions trigger.
+  - Initial-return scheduling appointment.
+  - Agreed directions and timetable route.
+  - Competing drafts, two-day timing, motion, and conference branches.
+limits:
+  - >-
+    This room does not assess an objection, agreement, timetable, draft order,
+    or whether the dispute requires another attendance.
+  - >-
+    It does not book, file, obtain directions, schedule, conference, or decide
+    the proceeding.
+coverage: reviewed
+as_of_date: 2025-10-14
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-toronto-region/#C_Applications_Involving_Wills_Where_an_Order_Giving_Directions_is_Required

@@ -1,0 +1,65 @@
+issue_id: issue.written-discovery-objections-and-follow-up
+name: Written-discovery objections and follow-up
+scope: >-
+  The Rule 35.03 objection requirement and the subrules 35.04 (1) and (2)
+  routes for further written questions and court-ordered answers by affidavit
+  or oral examination.
+aliases:
+  - Rule 35.03 written discovery objection in affidavit
+  - Rule 35.04 further written questions
+  - ten days to serve follow-up questions and fifteen days to answer
+  - court ordered further affidavit or oral answer
+stages:
+  - answering written discovery
+  - follow-up after written-discovery answers
+postures:
+  - the examinee objects to a written question
+  - an answer is unsatisfactory or opens a new line of questioning
+  - a proper question was refused unanswered or answered insufficiently
+entry_cues:
+  - objection and brief reason in answer affidavit
+  - further list within ten days after receiving answer
+  - further answer within fifteen days after service
+  - order answering same or another question
+  - answer by affidavit or oral examination
+governing_tests:
+  - Was the objection made in the examinee's affidavit with a brief reason?
+  - Is the answer unsatisfactory or does it suggest a new line of questioning?
+  - Were the further questions and answers served within their stated periods?
+  - Was a proper question refused or unanswered, or was an answer insufficient?
+  - Which affidavit or oral answer does the court order require?
+factual_forks:
+  - Follow-up may respond to dissatisfaction or a new line of questioning.
+  - The court may order an answer to the same question or another question.
+  - A court-ordered answer may be by affidavit or oral examination.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.discovery-and-documentary-production
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.written-discovery-oral-order-and-sanctions
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-35.03
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-35.04
+completeness_items:
+  - The affidavit objection and brief-reason requirement in Rule 35.03.
+  - The two follow-up triggers and ten- and fifteen-day periods in subrule 35.04 (1).
+  - The defects and available answer orders in subrule 35.04 (2).
+limits:
+  - >-
+    This room does not decide propriety, sufficiency, satisfaction, whether a
+    new line arose, whether a question was answered, or whether an objection
+    succeeds.
+  - >-
+    It does not calculate either period, draft follow-up questions, compel an
+    answer, predict an order, conduct an oral examination, or cover motion
+    procedure, service mechanics, affidavit requirements, or official forms.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK355

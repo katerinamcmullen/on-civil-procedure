@@ -1,0 +1,66 @@
+issue_id: issue.superior-court-daily-lists-and-omissions
+name: Superior Court daily lists and omissions
+scope: >-
+  The information reported for listed Superior Court civil hearings, known
+  omission categories, the Toronto OCPP route, and the limits of relying on a
+  daily list when separate attendance notice exists.
+stages:
+  - checking an upcoming Superior Court civil hearing
+postures:
+  - a civil hearing is displayed on a daily list
+  - an expected civil hearing is absent from a daily list
+  - a civil or Divisional Court matter will be heard in Toronto
+  - separate notice requires attendance despite a list omission
+factual_forks:
+  - Toronto civil and Divisional Court hearing information uses OCPP rather than the Daily Court Lists site.
+  - Written, weekend or holiday, and access-restricted matters may be absent from a daily list.
+  - A posted mode reports the listing but does not replace the governing attendance rules and directions.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: affects
+    target_kind: issue
+    target_id: issue.method-of-attendance-and-objections
+  - relation: affects
+    target_kind: issue
+    target_id: issue.hearing-calendar-and-absent-opposite-party
+  - relation: affects
+    target_kind: issue
+    target_id: issue.provincial-civil-hearing-mode-framework
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-daily-lists-scope-and-fields
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-daily-lists-omissions-and-contact
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-daily-lists-toronto-civil-ocpp
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-daily-lists-attendance-warning
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-daily-lists-status
+completeness_items:
+  - Information reported for a published Superior Court hearing.
+  - Known categories of proceedings omitted from the lists.
+  - Local court staff route for an apparently ongoing proceeding that is absent.
+  - Toronto OCPP route for civil and Divisional Court hearing information.
+  - Nonofficial and changeable status and the separate attendance warning.
+limits:
+  - >-
+    This room does not establish whether a hearing exists, its official date or
+    mode, whether an access restriction applies, or the effect of failing to
+    attend.
+  - >-
+    It does not operate the Daily Court Lists or OCPP, contact court staff,
+    replace a notice or court order, or provide criminal, family, or Small
+    Claims Court procedure.
+coverage: reviewed
+as_of_date: 2026-08-12
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/court-locations/find-my-case/daily-court-lists/

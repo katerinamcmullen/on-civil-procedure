@@ -1,0 +1,60 @@
+issue_id: issue.motion-order-challenge-forum
+name: Motion-order challenge forum
+scope: >-
+  The Rule 37.14 (3) to (6) decision-maker and place for setting aside, varying,
+  or amending orders made by a registrar, judge, associate judge, or appellate
+  or Divisional Court judge or panel.
+aliases:
+  - Rule 37.14 who hears order challenge
+  - registrar order judge or associate judge Rule 37.03 place
+  - same judge or associate judge anywhere
+  - other judge or associate judge at Rule 37.03 place
+  - appellate or Divisional Court judge or panel review
+stages:
+  - selecting the forum for an order challenge
+postures:
+  - the challenged order was made by a registrar
+  - the challenged order was made by a judge or associate judge
+  - the challenged order was made by an appellate or Divisional Court judge or panel
+entry_cues:
+  - original decision-maker and court level
+  - same decision-maker at any place
+  - other eligible decision-maker at Rule 37.03 place
+  - same or other judge or panel of the appellate court
+governing_tests:
+  - Who made the order and in which court?
+  - Is the challenge going to the original decision-maker or another one?
+  - Does Rule 37.03 determine the place?
+  - Was an appellate order made by one judge or by a panel?
+factual_forks:
+  - Registrar orders go to a judge or associate judge at the Rule 37.03 place.
+  - The original judge or associate judge may hear the challenge at any place.
+  - Other eligible Superior Court decision-makers use the Rule 37.03 place.
+  - Appellate and Divisional Court orders remain with a judge or panel of that court.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.motions-and-applications
+  - relation: affects
+    target_kind: issue
+    target_id: issue.motion-county-and-hearing-date
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-37.14
+completeness_items:
+  - Registrar-order decision-makers and place under subrule 37.14 (3).
+  - Same- and other-judge routes and places under subrule 37.14 (4).
+  - Same- and other-associate-judge or judge routes and places under subrule 37.14 (5).
+  - Single-judge and panel routes for both named appellate courts under subrule 37.14 (6).
+limits:
+  - >-
+    This room does not identify the maker, classify the court, determine
+    eligibility or place, apply current scheduling rules, or assess jurisdiction.
+  - >-
+    It does not select a decision-maker, bring or schedule a motion, transfer a
+    proceeding, or set aside, vary, or amend an order.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK380

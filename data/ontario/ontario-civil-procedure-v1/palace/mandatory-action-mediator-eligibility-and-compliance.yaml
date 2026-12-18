@@ -1,0 +1,54 @@
+issue_id: issue.mandatory-action-mediator-eligibility-and-compliance
+name: Mandatory action-mediator eligibility and compliance
+scope: >-
+  County-list maintenance, three mediator routes, and every mediator's Rule
+  24.1 and reporting duties under Rule 24.1.08.
+aliases:
+  - Rule 24.1 choose assign mediator list
+  - non-list mediator parties consent
+  - every mediator complies and reports
+stages:
+  - selecting a mediator for mandatory action mediation
+postures:
+  - the parties agree on a listed or non-list mediator
+  - the coordinator assigns a listed mediator
+entry_cues:
+  - current county mediator list
+  - agreed listed mediator
+  - assigned listed mediator
+  - consented non-list mediator
+governing_tests:
+  - Is the county list maintained from the local committee's current list?
+  - Did the parties agree on a person from the list?
+  - Was a listed person assigned under Rule 24.1.09?
+  - If the person is not listed, did the parties consent?
+  - Will the mediator comply with Rule 24.1, including the reporting duty?
+factual_forks:
+  - Selection may be agreed-list, assigned-list, or consented non-list.
+  - Every mediator under any route must comply with Rule 24.1 and report.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.mandatory-action-mediation-county-administration
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.mandatory-action-mediation-session-timing-and-adjustment
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-24.1.08
+completeness_items:
+  - Coordinator, county list, committee source, and current-list duty.
+  - Every selection route, required agreement or consent, and list status.
+  - Universal Rule 24.1 compliance and specific report duty.
+limits:
+  - >-
+    This room does not verify list status, consent, assignment, mediator
+    suitability, conflicts, compliance, or reporting.
+  - >-
+    It does not choose or assign a mediator, maintain a list, obtain consent,
+    conduct mediation, prepare a report, or enforce compliance.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK216

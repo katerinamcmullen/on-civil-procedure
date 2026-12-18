@@ -1,0 +1,49 @@
+issue_id: issue.proof-of-lost-or-destroyed-will
+name: Proof of lost or destroyed will
+scope: >-
+  Consent-based affidavit proof and court-directed proof of the validity and
+  contents of a lost or destroyed will under Rule 75.02.
+aliases:
+  - Rule 75.02 lost will
+  - prove destroyed will contents
+  - lost will affidavit without appearance
+stages:
+  - establishing a missing testamentary instrument
+postures:
+  - every financially interested person consents to proof
+  - consent is absent and court directions are required
+entry_cues:
+  - will lost or destroyed
+  - affidavit evidence without appearance
+  - order giving directions
+governing_tests:
+  - Is the will lost or destroyed?
+  - Do all persons with a financial interest consent to proof?
+  - If not using the consent route, what manner of proof did the directions order provide?
+factual_forks:
+  - Unanimous financial-interest consent permits affidavit proof without an appearance.
+  - Otherwise validity and contents are proved as provided in a Rule 75.06 directions order.
+edges:
+  - relation: alternative_to
+    target_kind: issue
+    target_id: issue.formal-proof-of-testamentary-instrument
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.contentious-estate-directions
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-75.02
+completeness_items:
+  - Unanimous-consent affidavit route under clause 75.02 (a).
+  - Court-directed proof route under clause 75.02 (b).
+limits:
+  - >-
+    This room does not determine whether a will existed, was revoked, was lost
+    or destroyed, what it contained, or whether consent or evidence is valid.
+  - >-
+    It does not obtain consent, prepare evidence, or prove a will.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK699

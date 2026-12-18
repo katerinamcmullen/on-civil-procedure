@@ -1,0 +1,1092 @@
+rule_group_id: rule-group.rules-16
+authority_id: authority.rules-of-civil-procedure
+number: '16'
+title: SERVICE OF DOCUMENTS
+order: 21
+status: in_force
+official_locator: https://www.ontario.ca/laws/regulation/900194#BK138
+provisions:
+- number: '16.01'
+  title: General Rules for Manner of Service
+  order: 118
+  status: in_force
+  text: |-
+    Originating Process
+    16.01 (1) An originating process shall be served personally as provided in rule 16.02 or by an alternative to personal service as provided in rule 16.03. R.R.O. 1990, Reg. 194, r. 16.01 (1); O. Reg. 131/04, s. 8.
+    (2) A party who has not been served with the originating process but delivers a defence, notice of intent to defend or notice of appearance shall be deemed to have been served with the originating process as of the date of delivery. O. Reg. 113/01, s. 2.
+    All Other Documents
+    (3) No other document need be served personally, or by an alternative to personal service, unless these rules or an order require personal service or an alternative to personal service. R.R.O. 1990, Reg. 194, r. 16.01 (3).
+    (4) Any document that is not required to be served personally or by an alternative to personal service,
+    (a) shall be served on a party who has a lawyer of record by serving the lawyer, and service may be made in a manner provided in rule 16.05;
+    (b) may be served on a party acting in person or on a person who is not a party,
+    (i) by mailing a copy of the document to the last address for service provided by the party or other person or, if no such address has been provided, to the party’s or person’s last known address,
+    (ii) by personal service or by an alternative to personal service,
+    (iii) by use of an electronic document exchange of which the party or person is a member or subscriber, but, where service is made under this subclause between 4 p.m. and midnight, it is deemed to have been made on the following day, or
+    (iv) by emailing a copy to the last email address for service provided by the party or other person or, if no such email address has been provided, to the party’s or person’s last known email address in accordance with subrule 16.06.1 (1), but, where service is made under this subclause between 4 p.m. and midnight, it is deemed to have been made on the following day. R.R.O. 1990, Reg. 194, r. 16.01 (4); O. Reg. 260/05, s. 3; O. Reg. 575/07, s. 15; O. Reg. 170/14, s. 3; O. Reg. 689/20, s. 14; O. Reg. 248/21, s. 3.
+  text_sha256: 449146a6510ef5c7c129e9a5ddada3f77fb7a876527c5d4ddcd8f200efb9c107
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK139
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 16.01 (1)
+    heading: Originating Process
+    heading_source_line: 1
+    text: 16.01 (1) An originating process shall be served personally as provided in rule 16.02 or by
+      an alternative to personal service as provided in rule 16.03. R.R.O. 1990, Reg. 194, r. 16.01 (1);
+      O. Reg. 131/04, s. 8.
+    text_sha256: 60f79e4413c494e2243b089d94a2a6d454df0a00f3a778c805ed46a08b79781b
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 16.01 (2)
+    text: (2) A party who has not been served with the originating process but delivers a defence, notice
+      of intent to defend or notice of appearance shall be deemed to have been served with the originating
+      process as of the date of delivery. O. Reg. 113/01, s. 2.
+    text_sha256: a2c419e6227b7da9fd32bdaf9f1f500b94e59a0c75f79e2dd9475f7a352e16f6
+    source_lines:
+    - 3
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 16.01 (3)
+    heading: All Other Documents
+    heading_source_line: 4
+    text: (3) No other document need be served personally, or by an alternative to personal service, unless
+      these rules or an order require personal service or an alternative to personal service. R.R.O. 1990,
+      Reg. 194, r. 16.01 (3).
+    text_sha256: f11b2c354e54bf7265494d860de73d04aa13ae203064edcefad9a3c43d1274f4
+    source_lines:
+    - 5
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 16.01 (4)
+    text: (4) Any document that is not required to be served personally or by an alternative to personal
+      service,
+    text_sha256: 51ea5c68c065e27e195ce7473bd28016ad290b1c7e3e419171e486ec01ae3f0a
+    source_lines:
+    - 6
+  - key: subrule-4.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-4
+    pinpoint: rule 16.01 (4) (a)
+    text: (a) shall be served on a party who has a lawyer of record by serving the lawyer, and service
+      may be made in a manner provided in rule 16.05;
+    text_sha256: d955cbba3f8a63bbf0fd959964b83f82304b5c3455e4cb8a85028d83ae6767ae
+    source_lines:
+    - 7
+  - key: subrule-4.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-4
+    pinpoint: rule 16.01 (4) (b)
+    text: (b) may be served on a party acting in person or on a person who is not a party,
+    text_sha256: b2e6bd045a8ffae2a1fa0a7f76732567169e86ff8323e5970fbf658c448a4f35
+    source_lines:
+    - 8
+  - key: subrule-4.clause-b.subclause-i
+    kind: subclause
+    label: (i)
+    parent_key: subrule-4.clause-b
+    pinpoint: rule 16.01 (4) (b) (i)
+    text: (i) by mailing a copy of the document to the last address for service provided by the party
+      or other person or, if no such address has been provided, to the party’s or person’s last known
+      address,
+    text_sha256: f2a8cce3517b5e2184f27a6797503b74cf14f83c3c3b92e110bef715ba2cecf6
+    source_lines:
+    - 9
+  - key: subrule-4.clause-b.subclause-ii
+    kind: subclause
+    label: (ii)
+    parent_key: subrule-4.clause-b
+    pinpoint: rule 16.01 (4) (b) (ii)
+    text: (ii) by personal service or by an alternative to personal service,
+    text_sha256: 66264f8fccbba3300264a99e883673a0d82d2c13d4edf4e62e585a625e47b469
+    source_lines:
+    - 10
+  - key: subrule-4.clause-b.subclause-iii
+    kind: subclause
+    label: (iii)
+    parent_key: subrule-4.clause-b
+    pinpoint: rule 16.01 (4) (b) (iii)
+    text: (iii) by use of an electronic document exchange of which the party or person is a member or
+      subscriber, but, where service is made under this subclause between 4 p.m. and midnight, it is deemed
+      to have been made on the following day, or
+    text_sha256: 67063f7b8df97e5ae8b9bb113ddb6cc0c968823af129c38946dfb53686a631cb
+    source_lines:
+    - 11
+  - key: subrule-4.clause-b.subclause-iv
+    kind: subclause
+    label: (iv)
+    parent_key: subrule-4.clause-b
+    pinpoint: rule 16.01 (4) (b) (iv)
+    text: (iv) by emailing a copy to the last email address for service provided by the party or other
+      person or, if no such email address has been provided, to the party’s or person’s last known email
+      address in accordance with subrule 16.06.1 (1), but, where service is made under this subclause
+      between 4 p.m. and midnight, it is deemed to have been made on the following day. R.R.O. 1990, Reg.
+      194, r. 16.01 (4); O. Reg. 260/05, s. 3; O. Reg. 575/07, s. 15; O. Reg. 170/14, s. 3; O. Reg. 689/20,
+      s. 14; O. Reg. 248/21, s. 3.
+    text_sha256: 18d307c2fc2e7c11fb84292a6c6f43d72cb40c2f630c0e2c46acca1d25377e7a
+    source_lines:
+    - 12
+- number: '16.02'
+  title: Personal Service
+  order: 119
+  status: in_force
+  text: |-
+    16.02 (1) Where a document is to be served personally, the service shall be made,
+    Individual
+    (a) on an individual, other than a person under disability, by leaving a copy of the document with the individual;
+    Municipality
+    (b) on a municipal corporation, by leaving a copy of the document with the chair, mayor, warden or reeve of the municipality, with the clerk or deputy clerk of the municipality or with a lawyer for the municipality;
+    Corporation
+    (c) on any other corporation, by leaving a copy of the document with an officer, director or agent of the corporation, or with a person at any place of business of the corporation who appears to be in control or management of the place of business;
+    Board or Commission
+    (d) on a board or commission, by leaving a copy of the document with a member or officer of the board or commission;
+    Person outside Ontario Carrying on Business in Ontario
+    (e) on a person outside Ontario who carries on business in Ontario, by leaving a copy of the document with anyone carrying on business in Ontario for the person;
+    Crown in Right of Canada
+    (f) on the Crown in right of Canada, in accordance with subsection 23 (2) of the Crown Liability and Proceedings Act (Canada);
+    Crown in Right of Ontario
+    (g) on the Crown in right of Ontario, in accordance with section 15 of the Crown Liability and Proceedings Act, 2019;
+    Attorney General
+    (h) on the Attorney General of Ontario, by leaving a copy of the document with an employee of the Crown at the Crown Law Office (Civil Law) of the Ministry of the Attorney General;
+    Absentee
+    (i) on an absentee, by leaving a copy of the document with the absentee’s litigation guardian, if there is one or, if not, with the Public Guardian and Trustee;
+    Minor
+    (j) on a minor, by leaving a copy of the document with the litigation guardian if one has been appointed or, if not, with the minor and, where the minor resides with a parent or other person having the care or lawful custody of the minor, by leaving another copy of the document with the parent or other person, but, where the proceeding is in respect of the minor’s interest in an estate or trust, the minor shall be served by leaving with the Children’s Lawyer a copy of the document bearing the name and address of the minor;
+    Mentally Incapable Person
+    (k) on a mentally incapable person,
+    (i) if there is a guardian or an attorney acting under a power of attorney for personal care with authority to act in the proceeding, by leaving a copy of the document with the guardian or attorney,
+    (ii) if there is no guardian or attorney acting under a power of attorney for personal care with authority to act in the proceeding but there is an attorney under a power of attorney with authority to act in the proceeding, by leaving a copy of the document with the attorney and leaving an additional copy with the person,
+    (iii) if there is neither a guardian nor an attorney with authority to act in the proceeding, by leaving a copy of the document bearing the person’s name and address with the Public Guardian and Trustee and leaving an additional copy with the person;
+    (l) Revoked: O. Reg. 69/95, s. 6 (2).
+    Partnership
+    (m) on a partnership, by leaving a copy of the document with any one or more of the partners or with a person at the principal place of business of the partnership who appears to be in control or management of the place of business; and
+    Sole Proprietorship
+    (n) on a sole proprietorship, by leaving a copy of the document with the sole proprietor or with a person at the principal place of business of the sole proprietorship who appears to be in control or management of the place of business. R.R.O. 1990, Reg. 194, r. 16.02 (1); O. Reg. 465/93, s. 3; O. Reg. 69/95, ss. 6, 19, 20; O. Reg. 536/96, s. 2; O. Reg. 575/07, ss. 1, 16; O. Reg. 316/20, s. 1; O. Reg. 107/21, s. 1; O. Reg. 248/21, s. 15; O. Reg. 173/25, s. 12.
+    (2) A person effecting personal service of a document need not produce the original document or have it in his or her possession. R.R.O. 1990, Reg. 194, r. 16.02 (2).
+  text_sha256: dcad73546c30c428854b5bec0205d9e6ed46d984c7ae8f324ac9713004e9347a
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK140
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 16.02 (1)
+    text: 16.02 (1) Where a document is to be served personally, the service shall be made,
+    text_sha256: 48d4dfb5e7732cf1b05d47db3f6274bf8b6394d97fe68ffd06441270da076a12
+    source_lines:
+    - 1
+  - key: subrule-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1
+    pinpoint: rule 16.02 (1) (a)
+    heading: Individual
+    heading_source_line: 2
+    text: (a) on an individual, other than a person under disability, by leaving a copy of the document
+      with the individual;
+    text_sha256: 909246b96a0395657425c9684c4d4ba5642e51ac436d5ad82af8eed43eb5d56f
+    source_lines:
+    - 3
+  - key: subrule-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1
+    pinpoint: rule 16.02 (1) (b)
+    heading: Municipality
+    heading_source_line: 4
+    text: (b) on a municipal corporation, by leaving a copy of the document with the chair, mayor, warden
+      or reeve of the municipality, with the clerk or deputy clerk of the municipality or with a lawyer
+      for the municipality;
+    text_sha256: 340202a799d414d9e84e757a58e9d611629edab82e9ea401499179145d44c349
+    source_lines:
+    - 5
+  - key: subrule-1.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-1
+    pinpoint: rule 16.02 (1) (c)
+    heading: Corporation
+    heading_source_line: 6
+    text: (c) on any other corporation, by leaving a copy of the document with an officer, director or
+      agent of the corporation, or with a person at any place of business of the corporation who appears
+      to be in control or management of the place of business;
+    text_sha256: ceaf17c713133317666eb9612c19fd52acc35404acaf87af0779baeb864f86c8
+    source_lines:
+    - 7
+  - key: subrule-1.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-1
+    pinpoint: rule 16.02 (1) (d)
+    heading: Board or Commission
+    heading_source_line: 8
+    text: (d) on a board or commission, by leaving a copy of the document with a member or officer of
+      the board or commission;
+    text_sha256: abdaf34d6fc6461d1b079f76fa1593a80ccb35e9189127714d598c3d622a84e0
+    source_lines:
+    - 9
+  - key: subrule-1.clause-e
+    kind: clause
+    label: (e)
+    parent_key: subrule-1
+    pinpoint: rule 16.02 (1) (e)
+    heading: Person outside Ontario Carrying on Business in Ontario
+    heading_source_line: 10
+    text: (e) on a person outside Ontario who carries on business in Ontario, by leaving a copy of the
+      document with anyone carrying on business in Ontario for the person;
+    text_sha256: 43796aa40e9a44a0d064ef7ef92d8dc3747a491d7e1d010798ee756b51321e37
+    source_lines:
+    - 11
+  - key: subrule-1.clause-f
+    kind: clause
+    label: (f)
+    parent_key: subrule-1
+    pinpoint: rule 16.02 (1) (f)
+    heading: Crown in Right of Canada
+    heading_source_line: 12
+    text: (f) on the Crown in right of Canada, in accordance with subsection 23 (2) of the Crown Liability
+      and Proceedings Act (Canada);
+    text_sha256: 541bc43538e806e703ba351b4085150cbe0f3e9a8be907b89085e72784cbe290
+    source_lines:
+    - 13
+  - key: subrule-1.clause-g
+    kind: clause
+    label: (g)
+    parent_key: subrule-1
+    pinpoint: rule 16.02 (1) (g)
+    heading: Crown in Right of Ontario
+    heading_source_line: 14
+    text: (g) on the Crown in right of Ontario, in accordance with section 15 of the Crown Liability and
+      Proceedings Act, 2019;
+    text_sha256: eee935c16011ca112fff4489e68671fdcb0cc322497a243a5d36bb6b5f821553
+    source_lines:
+    - 15
+  - key: subrule-1.clause-h
+    kind: clause
+    label: (h)
+    parent_key: subrule-1
+    pinpoint: rule 16.02 (1) (h)
+    heading: Attorney General
+    heading_source_line: 16
+    text: (h) on the Attorney General of Ontario, by leaving a copy of the document with an employee of
+      the Crown at the Crown Law Office (Civil Law) of the Ministry of the Attorney General;
+    text_sha256: 1ff7202a7d239d5ba9f7922c4b91574a49d3154484a1a34ceb000a58deaf83b3
+    source_lines:
+    - 17
+  - key: subrule-1.clause-i
+    kind: clause
+    label: (i)
+    parent_key: subrule-1
+    pinpoint: rule 16.02 (1) (i)
+    heading: Absentee
+    heading_source_line: 18
+    text: (i) on an absentee, by leaving a copy of the document with the absentee’s litigation guardian,
+      if there is one or, if not, with the Public Guardian and Trustee;
+    text_sha256: 951aeff6d25cc54d1caa63493ce45f76e0904ef9709616b66b15781c39eaa32c
+    source_lines:
+    - 19
+  - key: subrule-1.clause-j
+    kind: clause
+    label: (j)
+    parent_key: subrule-1
+    pinpoint: rule 16.02 (1) (j)
+    heading: Minor
+    heading_source_line: 20
+    text: (j) on a minor, by leaving a copy of the document with the litigation guardian if one has been
+      appointed or, if not, with the minor and, where the minor resides with a parent or other person
+      having the care or lawful custody of the minor, by leaving another copy of the document with the
+      parent or other person, but, where the proceeding is in respect of the minor’s interest in an estate
+      or trust, the minor shall be served by leaving with the Children’s Lawyer a copy of the document
+      bearing the name and address of the minor;
+    text_sha256: 06402e1a9c5af56e3fc31744014b0582c7ce159e7a9a16db3ae39ccfe0fc731b
+    source_lines:
+    - 21
+  - key: subrule-1.clause-k
+    kind: clause
+    label: (k)
+    parent_key: subrule-1
+    pinpoint: rule 16.02 (1) (k)
+    heading: Mentally Incapable Person
+    heading_source_line: 22
+    text: (k) on a mentally incapable person,
+    text_sha256: 44bba9bf310fd8e8efd4223c2a6dc0cdd29e86bbfe42e02b5486df4103914979
+    source_lines:
+    - 23
+  - key: subrule-1.clause-k.subclause-i
+    kind: subclause
+    label: (i)
+    parent_key: subrule-1.clause-k
+    pinpoint: rule 16.02 (1) (k) (i)
+    text: (i) if there is a guardian or an attorney acting under a power of attorney for personal care
+      with authority to act in the proceeding, by leaving a copy of the document with the guardian or
+      attorney,
+    text_sha256: 9188b55674a173336f825c5f1b1a092ec10c224f1f9946bfe71e4cb0519dd6dd
+    source_lines:
+    - 24
+  - key: subrule-1.clause-k.subclause-ii
+    kind: subclause
+    label: (ii)
+    parent_key: subrule-1.clause-k
+    pinpoint: rule 16.02 (1) (k) (ii)
+    text: (ii) if there is no guardian or attorney acting under a power of attorney for personal care
+      with authority to act in the proceeding but there is an attorney under a power of attorney with
+      authority to act in the proceeding, by leaving a copy of the document with the attorney and leaving
+      an additional copy with the person,
+    text_sha256: af903c10bd044d432a7cd8b684b4a966bb488a7f8aa100f081a5934d46b594c4
+    source_lines:
+    - 25
+  - key: subrule-1.clause-k.subclause-iii
+    kind: subclause
+    label: (iii)
+    parent_key: subrule-1.clause-k
+    pinpoint: rule 16.02 (1) (k) (iii)
+    text: (iii) if there is neither a guardian nor an attorney with authority to act in the proceeding,
+      by leaving a copy of the document bearing the person’s name and address with the Public Guardian
+      and Trustee and leaving an additional copy with the person;
+    text_sha256: 496190aa5f102c46fbbdc43b308b09b7705c8145e60bb80302319d339e0beeec
+    source_lines:
+    - 26
+  - key: subrule-1.clause-l
+    kind: clause
+    label: (l)
+    parent_key: subrule-1
+    pinpoint: rule 16.02 (1) (l)
+    text: '(l) Revoked: O. Reg. 69/95, s. 6 (2).'
+    text_sha256: 9fec43ccfa7cb59eccaa904004798783d7611269818f0ed33c1cd1f56d89503c
+    source_lines:
+    - 27
+  - key: subrule-1.clause-m
+    kind: clause
+    label: (m)
+    parent_key: subrule-1
+    pinpoint: rule 16.02 (1) (m)
+    heading: Partnership
+    heading_source_line: 28
+    text: (m) on a partnership, by leaving a copy of the document with any one or more of the partners
+      or with a person at the principal place of business of the partnership who appears to be in control
+      or management of the place of business; and
+    text_sha256: 51d25bfa4d021301269dda67dd14c088174bca92eebf344558f4903394f01460
+    source_lines:
+    - 29
+  - key: subrule-1.clause-n
+    kind: clause
+    label: (n)
+    parent_key: subrule-1
+    pinpoint: rule 16.02 (1) (n)
+    heading: Sole Proprietorship
+    heading_source_line: 30
+    text: (n) on a sole proprietorship, by leaving a copy of the document with the sole proprietor or
+      with a person at the principal place of business of the sole proprietorship who appears to be in
+      control or management of the place of business. R.R.O. 1990, Reg. 194, r. 16.02 (1); O. Reg. 465/93,
+      s. 3; O. Reg. 69/95, ss. 6, 19, 20; O. Reg. 536/96, s. 2; O. Reg. 575/07, ss. 1, 16; O. Reg. 316/20,
+      s. 1; O. Reg. 107/21, s. 1; O. Reg. 248/21, s. 15; O. Reg. 173/25, s. 12.
+    text_sha256: 25a4748cf17f582e9649ea14c584b297e7eca09392218c40bca4d58a2e01a5ad
+    source_lines:
+    - 31
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 16.02 (2)
+    text: (2) A person effecting personal service of a document need not produce the original document
+      or have it in his or her possession. R.R.O. 1990, Reg. 194, r. 16.02 (2).
+    text_sha256: 3665f12bcd64be697859343c964c095acaea49596299d47a5fbe38ce7bfe2be3
+    source_lines:
+    - 32
+- number: '16.03'
+  title: Alternatives to Personal Service
+  order: 120
+  status: in_force
+  text: |-
+    Where Available
+    16.03 (1) Where these rules or an order of the court permit service by an alternative to personal service, service shall be made in accordance with this rule. R.R.O. 1990, Reg. 194, r. 16.03 (1).
+    Acceptance of Service by Lawyer
+    (2) Service on a party who has a lawyer may be made by leaving a copy of the document with the lawyer or an employee in the lawyer’s office, but service under this subrule is effective only if the lawyer endorses on the document or a copy of it an acceptance of service and the date of the acceptance. O. Reg. 575/07, s. 17.
+    (3) By accepting service the lawyer shall be deemed to represent to the court that the lawyer has the authority of his or her client to accept service. R.R.O. 1990, Reg. 194, r. 16.03 (3); O. Reg. 575/07, s. 1.
+    Service by Mail to Last Known Address
+    (4) Service of a document may be made by sending a copy of the document together with an acknowledgment of receipt card (Form 16A) by mail to the last known address of the person to be served, but service by mail under this subrule is only effective as of the date the sender receives the card. O. Reg. 24/00, s. 3.
+    Service at Place of Residence
+    (5) Where an attempt is made to effect personal service at a person’s place of residence and for any reason personal service cannot be effected, the document may be served by,
+    (a) leaving a copy, in a sealed envelope addressed to the person, at the place of residence with anyone who appears to be an adult member of the same household; and
+    (b) on the same day or the following day mailing another copy of the document to the person at the place of residence,
+    and service in this manner is effective on the fifth day after the document is mailed. R.R.O. 1990, Reg. 194, r. 16.03 (5).
+    Service on a Corporation
+    (6) Where the head office, registered office or principal place of business of a corporation or, in the case of an extra-provincial corporation, the attorney for service in Ontario cannot be found at the last address recorded with the Ministry of Public and Business Service Delivery, service may be made on the corporation by mailing a copy of the document to the corporation or to the attorney for service in Ontario, as the case may be, at that address. R.R.O. 1990, Reg. 194, r. 16.03 (6); O. Reg. 170/14, s. 4; O. Reg. 520/22, s. 2.
+    Crown in Right of Ontario, Attorney General
+    (7) Service of a document on the Crown in right of Ontario or on the Attorney General of Ontario may be made by emailing a copy of the document in accordance with subrule 16.06.1 (1) to the email address for service specified for the Crown or the Attorney General, as the case may be, on the website of the Ministry of the Attorney General. O. Reg. 107/21, s. 2.
+    Children’s Lawyer
+    (8) Service of a document on the Children’s Lawyer, and any service of a document that involves leaving a copy with the Children’s Lawyer, may be made with respect to the Children’s Lawyer by emailing a copy of the document in accordance with subrule 16.06.1 (1) to the email address for service specified for the Children’s Lawyer on the website of the Ministry of the Attorney General. O. Reg. 107/21, s. 2.
+    Public Guardian and Trustee
+    (9) Service of a document on the Public Guardian and Trustee, and any service of a document that involves leaving a copy with the Public Guardian and Trustee, may be made with respect to the Public Guardian and Trustee by emailing a copy of the document in accordance with subrule 16.06.1 (1) to the email address for service specified for the Public Guardian and Trustee on the website of the Ministry of the Attorney General. O. Reg. 107/21, s. 2.
+    Deemed Service, Email
+    (10) Where service is made by email under subrule (7), (8) or (9) between 4 p.m. and midnight, it is deemed to have been made on the following day. O. Reg. 107/21, s. 2.
+  text_sha256: 1b3c6f2b7a0836d296de389b09986f2ad76e7a8b314d70eaace2f638f34a0884
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK141
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 16.03 (1)
+    heading: Where Available
+    heading_source_line: 1
+    text: 16.03 (1) Where these rules or an order of the court permit service by an alternative to personal
+      service, service shall be made in accordance with this rule. R.R.O. 1990, Reg. 194, r. 16.03 (1).
+    text_sha256: 7166b95b5fe45c48b298e62f3097dfbb7c236060def03a111bbc0390811ec96f
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 16.03 (2)
+    heading: Acceptance of Service by Lawyer
+    heading_source_line: 3
+    text: (2) Service on a party who has a lawyer may be made by leaving a copy of the document with the
+      lawyer or an employee in the lawyer’s office, but service under this subrule is effective only if
+      the lawyer endorses on the document or a copy of it an acceptance of service and the date of the
+      acceptance. O. Reg. 575/07, s. 17.
+    text_sha256: 754e57d505ac3c87273c080c2e8f1639818fee3fc92812bdc936039db6da2512
+    source_lines:
+    - 4
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 16.03 (3)
+    text: (3) By accepting service the lawyer shall be deemed to represent to the court that the lawyer
+      has the authority of his or her client to accept service. R.R.O. 1990, Reg. 194, r. 16.03 (3); O.
+      Reg. 575/07, s. 1.
+    text_sha256: 5553f423f48573f74f6101fbf9c1e898d20a7e1ba8809d07b90d5968d79f67f6
+    source_lines:
+    - 5
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 16.03 (4)
+    heading: Service by Mail to Last Known Address
+    heading_source_line: 6
+    text: (4) Service of a document may be made by sending a copy of the document together with an acknowledgment
+      of receipt card (Form 16A) by mail to the last known address of the person to be served, but service
+      by mail under this subrule is only effective as of the date the sender receives the card. O. Reg.
+      24/00, s. 3.
+    text_sha256: 0188ead9390df3c23670435153818d6c384a22fb6407101864bc57e23d41e501
+    source_lines:
+    - 7
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 16.03 (5)
+    heading: Service at Place of Residence
+    heading_source_line: 8
+    text: |-
+      (5) Where an attempt is made to effect personal service at a person’s place of residence and for any reason personal service cannot be effected, the document may be served by,
+      and service in this manner is effective on the fifth day after the document is mailed. R.R.O. 1990, Reg. 194, r. 16.03 (5).
+    text_sha256: 1a296916fe3c6cce6581e322eccb167c39f4c0a6f62dd606f2a606e34051522b
+    source_lines:
+    - 9
+    - 12
+  - key: subrule-5.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-5
+    pinpoint: rule 16.03 (5) (a)
+    text: (a) leaving a copy, in a sealed envelope addressed to the person, at the place of residence
+      with anyone who appears to be an adult member of the same household; and
+    text_sha256: b8463a222a7281f2f540cecd8f50e67a8945e06ed19dd89c0519d39922cd685a
+    source_lines:
+    - 10
+  - key: subrule-5.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-5
+    pinpoint: rule 16.03 (5) (b)
+    text: (b) on the same day or the following day mailing another copy of the document to the person
+      at the place of residence,
+    text_sha256: 7429a6c95ac55e79922142d5ef15d018875be74aafcc4c5afa4d31949738c5b0
+    source_lines:
+    - 11
+  - key: subrule-6
+    kind: subrule
+    label: (6)
+    pinpoint: rule 16.03 (6)
+    heading: Service on a Corporation
+    heading_source_line: 13
+    text: (6) Where the head office, registered office or principal place of business of a corporation
+      or, in the case of an extra-provincial corporation, the attorney for service in Ontario cannot be
+      found at the last address recorded with the Ministry of Public and Business Service Delivery, service
+      may be made on the corporation by mailing a copy of the document to the corporation or to the attorney
+      for service in Ontario, as the case may be, at that address. R.R.O. 1990, Reg. 194, r. 16.03 (6);
+      O. Reg. 170/14, s. 4; O. Reg. 520/22, s. 2.
+    text_sha256: e7640c2a8c6acadb0bedbb1f8b1b7308430fb68e6ce938aacd1c4c7e9317e61b
+    source_lines:
+    - 14
+  - key: subrule-7
+    kind: subrule
+    label: (7)
+    pinpoint: rule 16.03 (7)
+    heading: Crown in Right of Ontario, Attorney General
+    heading_source_line: 15
+    text: (7) Service of a document on the Crown in right of Ontario or on the Attorney General of Ontario
+      may be made by emailing a copy of the document in accordance with subrule 16.06.1 (1) to the email
+      address for service specified for the Crown or the Attorney General, as the case may be, on the
+      website of the Ministry of the Attorney General. O. Reg. 107/21, s. 2.
+    text_sha256: 123421c600b71cbe2e5687e62aa70fdb17d4bee35b68ee0f69107fced27445e8
+    source_lines:
+    - 16
+  - key: subrule-8
+    kind: subrule
+    label: (8)
+    pinpoint: rule 16.03 (8)
+    heading: Children’s Lawyer
+    heading_source_line: 17
+    text: (8) Service of a document on the Children’s Lawyer, and any service of a document that involves
+      leaving a copy with the Children’s Lawyer, may be made with respect to the Children’s Lawyer by
+      emailing a copy of the document in accordance with subrule 16.06.1 (1) to the email address for
+      service specified for the Children’s Lawyer on the website of the Ministry of the Attorney General.
+      O. Reg. 107/21, s. 2.
+    text_sha256: 6d2976f3d7e5bc146070debf6b2afa38a940a96d45c0dce87c7a8949b479daab
+    source_lines:
+    - 18
+  - key: subrule-9
+    kind: subrule
+    label: (9)
+    pinpoint: rule 16.03 (9)
+    heading: Public Guardian and Trustee
+    heading_source_line: 19
+    text: (9) Service of a document on the Public Guardian and Trustee, and any service of a document
+      that involves leaving a copy with the Public Guardian and Trustee, may be made with respect to the
+      Public Guardian and Trustee by emailing a copy of the document in accordance with subrule 16.06.1
+      (1) to the email address for service specified for the Public Guardian and Trustee on the website
+      of the Ministry of the Attorney General. O. Reg. 107/21, s. 2.
+    text_sha256: d2907d54f56789997e6f9dd2c69f03c5941a44deff5c77c0ebcdc2863ae633bb
+    source_lines:
+    - 20
+  - key: subrule-10
+    kind: subrule
+    label: (10)
+    pinpoint: rule 16.03 (10)
+    heading: Deemed Service, Email
+    heading_source_line: 21
+    text: (10) Where service is made by email under subrule (7), (8) or (9) between 4 p.m. and midnight,
+      it is deemed to have been made on the following day. O. Reg. 107/21, s. 2.
+    text_sha256: c5bd355184a84bb2b53a89a6eebf1a6a91d53dfcdc605f61ee499714124b2541
+    source_lines:
+    - 22
+- number: '16.04'
+  title: Substituted Service or Dispensing with Service
+  order: 121
+  status: in_force
+  text: |-
+    Where Order May be Made
+    16.04 (1) Where it appears to the court that it is impractical for any reason to effect prompt service of an originating process or any other document required to be served personally or by an alternative to personal service under these rules, the court may make an order for substituted service or, where necessary in the interest of justice, may dispense with service. R.R.O. 1990, Reg. 194, r. 16.04 (1).
+    Effective Date of Service
+    (2) In an order for substituted service, the court shall specify when service in accordance with the order is effective. R.R.O. 1990, Reg. 194, r. 16.04 (2).
+    (3) Where an order is made dispensing with service of a document, the document shall be deemed to have been served on the date of the order for the purpose of the computation of time under these rules. R.R.O. 1990, Reg. 194, r. 16.04 (3).
+  text_sha256: 2502356417e6843124ea43b56ca9f993c2710a3abd057d9884deb630da9a2fa8
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK142
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 16.04 (1)
+    heading: Where Order May be Made
+    heading_source_line: 1
+    text: 16.04 (1) Where it appears to the court that it is impractical for any reason to effect prompt
+      service of an originating process or any other document required to be served personally or by an
+      alternative to personal service under these rules, the court may make an order for substituted service
+      or, where necessary in the interest of justice, may dispense with service. R.R.O. 1990, Reg. 194,
+      r. 16.04 (1).
+    text_sha256: 1881023ed3fc45cf769981e2623aefb276ace80dba37c69287d39d5a85c32447
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 16.04 (2)
+    heading: Effective Date of Service
+    heading_source_line: 3
+    text: (2) In an order for substituted service, the court shall specify when service in accordance
+      with the order is effective. R.R.O. 1990, Reg. 194, r. 16.04 (2).
+    text_sha256: 962f36cd3fe7a48ad1cf14d61e5f0f7fabc5e2b5950a154e69a825cd0cfbbb70
+    source_lines:
+    - 4
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 16.04 (3)
+    text: (3) Where an order is made dispensing with service of a document, the document shall be deemed
+      to have been served on the date of the order for the purpose of the computation of time under these
+      rules. R.R.O. 1990, Reg. 194, r. 16.04 (3).
+    text_sha256: cd6ed4b12958c5b0c2803de731fb64402ba84313aefa209c3fab0199c466b7ab
+    source_lines:
+    - 5
+- number: '16.05'
+  title: Service on Lawyer of Record
+  order: 122
+  status: in_force
+  text: |-
+    16.05 (1) Service of a document on the lawyer of record of a party may be made,
+    (a) by mailing a copy to the lawyer’s office;
+    (b) by leaving a copy with a lawyer or employee in the lawyer’s office;
+    (c) by depositing a copy at a document exchange of which the lawyer is a member or subscriber, but service under this clause is effective only if the document or a copy of it and the copy deposited are date stamped by the document exchange in the presence of the person depositing the copy;
+    (c.1) by use of an electronic document exchange of which the lawyer is a member or subscriber, but, where service is made under this clause between 4 p.m. and midnight, it is deemed to have been made on the following day;
+    (d) Revoked: O. Reg. 689/20, s. 15 (1).
+    (e) by sending a copy to the lawyer’s office by courier; or
+    (f) by emailing a copy to the last email address for service provided by the lawyer or, if no such email address has been provided, to the lawyer’s last known email address in accordance with subrule 16.06.1 (1), but, where service is made under this clause between 4 p.m. and midnight, it is deemed to have been made on the following day. O. Reg. 575/07, s. 18; O. Reg. 170/14, s. 5 (1-3); O. Reg. 689/20, s. 15 (1, 2).
+    (2) Service of a document by depositing a copy at a document exchange under clause (1) (c) is effective on the day following the day on which it was deposited and date stamped, unless that following day is a holiday, in which case service is effective on the next day that is not a holiday. R.R.O. 1990, Reg. 194, r. 16.05 (2).
+    (2.1), (3) Revoked: O. Reg. 689/20, s. 15 (3).
+    (3.1) Revoked: O. Reg. 170/14, s. 5 (4).
+    (3.2) Revoked: O. Reg. 689/20, s. 15 (3).
+    (4) Revoked: O. Reg. 170/14, s. 5 (5).
+  text_sha256: 3ac020e2b97d6de2dd2693242fd2e4d4d97f52d93e9e1d46a23aa6464b0d1d7b
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK143
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 16.05 (1)
+    text: 16.05 (1) Service of a document on the lawyer of record of a party may be made,
+    text_sha256: 85f0384a530ee6e502c3860545d349753d6b310664c74e2277c8cdeec10da2cf
+    source_lines:
+    - 1
+  - key: subrule-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1
+    pinpoint: rule 16.05 (1) (a)
+    text: (a) by mailing a copy to the lawyer’s office;
+    text_sha256: f1c8c5fb1695a502ea5e5286f35ca4c02d177e9adfd567623293ba533b6d243f
+    source_lines:
+    - 2
+  - key: subrule-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1
+    pinpoint: rule 16.05 (1) (b)
+    text: (b) by leaving a copy with a lawyer or employee in the lawyer’s office;
+    text_sha256: 7fc3b4962ea56662ef55ccb63b33019f56b26f3002c6a6e488786aa0d5613c27
+    source_lines:
+    - 3
+  - key: subrule-1.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-1
+    pinpoint: rule 16.05 (1) (c)
+    text: (c) by depositing a copy at a document exchange of which the lawyer is a member or subscriber,
+      but service under this clause is effective only if the document or a copy of it and the copy deposited
+      are date stamped by the document exchange in the presence of the person depositing the copy;
+    text_sha256: c1912629fa1cd2bd25d440a0df1179306cb2adcbf6aafb3dc6516c0c7c7ceac8
+    source_lines:
+    - 4
+  - key: subrule-1.clause-c-1
+    kind: clause
+    label: (c.1)
+    parent_key: subrule-1
+    pinpoint: rule 16.05 (1) (c.1)
+    text: (c.1) by use of an electronic document exchange of which the lawyer is a member or subscriber,
+      but, where service is made under this clause between 4 p.m. and midnight, it is deemed to have been
+      made on the following day;
+    text_sha256: 033a79cb219163171dbd56fbd5120773722ce614382f6d49854a8b6fe31310bb
+    source_lines:
+    - 5
+  - key: subrule-1.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-1
+    pinpoint: rule 16.05 (1) (d)
+    text: '(d) Revoked: O. Reg. 689/20, s. 15 (1).'
+    text_sha256: 912938e567134396952c309bf6a7427ed8eae23f15db22f56010fef2687d0b8d
+    source_lines:
+    - 6
+  - key: subrule-1.clause-e
+    kind: clause
+    label: (e)
+    parent_key: subrule-1
+    pinpoint: rule 16.05 (1) (e)
+    text: (e) by sending a copy to the lawyer’s office by courier; or
+    text_sha256: 6a9bd743d720db97b696be01a1ff8fd2e18f6624173a30a58577257f7d7bf6f9
+    source_lines:
+    - 7
+  - key: subrule-1.clause-f
+    kind: clause
+    label: (f)
+    parent_key: subrule-1
+    pinpoint: rule 16.05 (1) (f)
+    text: (f) by emailing a copy to the last email address for service provided by the lawyer or, if no
+      such email address has been provided, to the lawyer’s last known email address in accordance with
+      subrule 16.06.1 (1), but, where service is made under this clause between 4 p.m. and midnight, it
+      is deemed to have been made on the following day. O. Reg. 575/07, s. 18; O. Reg. 170/14, s. 5 (1-3);
+      O. Reg. 689/20, s. 15 (1, 2).
+    text_sha256: 52026ad322b202e4812163da61d5ad872cab739a1ff7d2c210e1873e91f7c219
+    source_lines:
+    - 8
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 16.05 (2)
+    text: (2) Service of a document by depositing a copy at a document exchange under clause (1) (c) is
+      effective on the day following the day on which it was deposited and date stamped, unless that following
+      day is a holiday, in which case service is effective on the next day that is not a holiday. R.R.O.
+      1990, Reg. 194, r. 16.05 (2).
+    text_sha256: 7d887aaba3f9fe1b2a7476e02ca3f0e8aa97840a644cae095d0e54ae6865ffe3
+    source_lines:
+    - 9
+  - key: subrule-2-1-and-3
+    kind: subrule
+    label: (2.1), (3)
+    pinpoint: rule 16.05 (2.1), (3)
+    text: '(2.1), (3) Revoked: O. Reg. 689/20, s. 15 (3).'
+    text_sha256: d09cc3f92fb097898026474ff825177738644f944fd27c0c1f6191b83ce3b858
+    source_lines:
+    - 10
+  - key: subrule-3-1
+    kind: subrule
+    label: (3.1)
+    pinpoint: rule 16.05 (3.1)
+    text: '(3.1) Revoked: O. Reg. 170/14, s. 5 (4).'
+    text_sha256: 47f59d0aecf5de43ff856011e00aa880305995cc400522b0a4d4ebf6b4334217
+    source_lines:
+    - 11
+  - key: subrule-3-2
+    kind: subrule
+    label: (3.2)
+    pinpoint: rule 16.05 (3.2)
+    text: '(3.2) Revoked: O. Reg. 689/20, s. 15 (3).'
+    text_sha256: 0b8e6ea2290e68165b29537213a0b43ab7693aebc821b99ed5f7bc39837a2a6d
+    source_lines:
+    - 12
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 16.05 (4)
+    text: '(4) Revoked: O. Reg. 170/14, s. 5 (5).'
+    text_sha256: 952243ac345133a08160a580362645ea731bbfb986770e5a77dd11b6465fb14a
+    source_lines:
+    - 13
+- number: '16.06'
+  title: Service by Mail
+  order: 123
+  status: in_force
+  text: |-
+    Manner of Service
+    16.06 (1) Where a document is to be served by mail under these rules, a copy of the document shall be served by regular lettermail or by registered mail. O. Reg. 535/92, s. 6 (1).
+    Effective Date
+    (2) Service of a document by mail, except under subrule 16.03 (4), is effective on the fifth day after the document is mailed but the document may be filed with proof of service before service becomes effective. R.R.O. 1990, Reg. 194, r. 16.06 (2); O. Reg. 535/92, s. 6 (2).
+  text_sha256: 067b9fbdd3dd0fc1bf760d4e701c2902662cb59e7ea3f32586b76a9e23660ab0
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK144
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 16.06 (1)
+    heading: Manner of Service
+    heading_source_line: 1
+    text: 16.06 (1) Where a document is to be served by mail under these rules, a copy of the document
+      shall be served by regular lettermail or by registered mail. O. Reg. 535/92, s. 6 (1).
+    text_sha256: 32609e2fdd27093ef8ab9ef5d0d59cc36b735615561a2327dede5de1a5fbd72f
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 16.06 (2)
+    heading: Effective Date
+    heading_source_line: 3
+    text: (2) Service of a document by mail, except under subrule 16.03 (4), is effective on the fifth
+      day after the document is mailed but the document may be filed with proof of service before service
+      becomes effective. R.R.O. 1990, Reg. 194, r. 16.06 (2); O. Reg. 535/92, s. 6 (2).
+    text_sha256: 565e955e1a51ee497114a2efe97d0a18ee2c89b4207a2c965da5e28fe3b42624
+    source_lines:
+    - 4
+- number: 16.06.1
+  title: Service by Email
+  order: 124
+  status: in_force
+  text: |-
+    Required Information
+    16.06.1 (1) The email message to which a document served by email in accordance with these rules is attached shall include,
+    (a) the sender’s name, address, telephone number and email address;
+    (b) the date and time of transmission; and
+    (c) the name and telephone number of a person to contact in the event of a transmission problem. O. Reg. 170/14, s. 6; O. Reg. 689/20, s. 16 (1, 2).
+    (2) Revoked: O. Reg. 689/20, s. 16 (3).
+  text_sha256: ff2376d4e0fb836a8944b0cf06f2a3b4a4915b1aef4712cf0c7b2c56f5253aa6
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK145
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 16.06.1 (1)
+    heading: Required Information
+    heading_source_line: 1
+    text: 16.06.1 (1) The email message to which a document served by email in accordance with these rules
+      is attached shall include,
+    text_sha256: 50498c4f8c61dd9e6f313f83ead9361992778833570049344a2e16ecb3956117
+    source_lines:
+    - 2
+  - key: subrule-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1
+    pinpoint: rule 16.06.1 (1) (a)
+    text: (a) the sender’s name, address, telephone number and email address;
+    text_sha256: 024894fbe277d7e6f34dcbe3b26310f351e7bba6153b9eab0b6845b4d22e751d
+    source_lines:
+    - 3
+  - key: subrule-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1
+    pinpoint: rule 16.06.1 (1) (b)
+    text: (b) the date and time of transmission; and
+    text_sha256: f6055b70a0881028e64936435a4c46d0dbc64f7c6c0ddaf042765e4829fe77ab
+    source_lines:
+    - 4
+  - key: subrule-1.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-1
+    pinpoint: rule 16.06.1 (1) (c)
+    text: (c) the name and telephone number of a person to contact in the event of a transmission problem.
+      O. Reg. 170/14, s. 6; O. Reg. 689/20, s. 16 (1, 2).
+    text_sha256: de70ef971a7276db09781140c7675ab403146a65df6e7ea3477fe9a5bec813bd
+    source_lines:
+    - 5
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 16.06.1 (2)
+    text: '(2) Revoked: O. Reg. 689/20, s. 16 (3).'
+    text_sha256: abb8b56af40b5815f4c1759e10e9864ec494e6cb82ec165a19fd7bf394cabb3d
+    source_lines:
+    - 6
+- number: 16.06.2
+  title: Service by Courier
+  order: 125
+  status: in_force
+  text: 16.06.2 Service of a document by courier in accordance with these rules is effective on the second
+    day following the day the courier was given the document, or, if the second day is a holiday, on the
+    next day that is not a holiday. O. Reg. 689/20, s. 17.
+  text_sha256: 0937f7950b684f8b0f3118f5a47786e202bb8d0ed04cb248008d945a16eb69a5
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK146
+- number: '16.07'
+  title: Where Document Does Not Reach Person Served
+  order: 126
+  status: in_force
+  text: |-
+    16.07 Even though a person has been served with a document in accordance with these rules, the person may show on a motion to set aside the consequences of default, for an extension of time or in support of a request for an adjournment, that the document,
+    (a) did not come to the person’s notice; or
+    (b) came to the person’s notice only at some time later than when it was served or is deemed to have been served. R.R.O. 1990, Reg. 194, r. 16.07.
+  text_sha256: f6123add6ff70630ee613bcc13c35693e091a4910d8e72f3b6b89322ccad4c37
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK147
+  root_source_lines:
+  - 1
+  passages:
+  - key: clause-a
+    kind: clause
+    label: (a)
+    pinpoint: rule 16.07 (a)
+    text: (a) did not come to the person’s notice; or
+    text_sha256: 69f641b14e4afa37ec0a4c7de3677396c944adafc216568372a053f2ac683b72
+    source_lines:
+    - 2
+  - key: clause-b
+    kind: clause
+    label: (b)
+    pinpoint: rule 16.07 (b)
+    text: (b) came to the person’s notice only at some time later than when it was served or is deemed
+      to have been served. R.R.O. 1990, Reg. 194, r. 16.07.
+    text_sha256: c8838e4742ff0847d0bb73fdeb943823fc925deb1980c30918d8367f72bdade5
+    source_lines:
+    - 3
+- number: '16.08'
+  title: Validating Service
+  order: 127
+  status: in_force
+  text: |-
+    16.08 Where a document has been served in a manner other than one authorized by these rules or an order, the court may make an order validating the service where the court is satisfied that,
+    (a) the document came to the notice of the person to be served; or
+    (b) the document was served in such a manner that it would have come to the notice of the person to be served, except for the person’s own attempts to evade service. R.R.O. 1990, Reg. 194, r. 16.08.
+  text_sha256: 82a8e2eb9a581f9050496de1f84a31e9cf80995195950cfa4050f4d330ff79a5
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK148
+  root_source_lines:
+  - 1
+  passages:
+  - key: clause-a
+    kind: clause
+    label: (a)
+    pinpoint: rule 16.08 (a)
+    text: (a) the document came to the notice of the person to be served; or
+    text_sha256: aa36799205b175c751a252b866be2163bae63fdc418bbb80a5cde3bad3097fc9
+    source_lines:
+    - 2
+  - key: clause-b
+    kind: clause
+    label: (b)
+    pinpoint: rule 16.08 (b)
+    text: (b) the document was served in such a manner that it would have come to the notice of the person
+      to be served, except for the person’s own attempts to evade service. R.R.O. 1990, Reg. 194, r. 16.08.
+    text_sha256: 57e7f742c4ec7df97da8406f17ee51dd8ed4440ec027eb269f332873cc4c007f
+    source_lines:
+    - 3
+- number: '16.09'
+  title: Proof of Service
+  order: 128
+  status: in_force
+  text: |-
+    Affidavit of Service
+    16.09 (1) Service of a document may be proved by an affidavit of the person who served it (Form 16B). R.R.O. 1990, Reg. 194, r. 16.09 (1).
+    Lawyer’s Certificate
+    (1.1) A lawyer may prove service of a document by a lawyer’s certificate of service (Form 16B.1) if the lawyer served the document or caused it to be served and is satisfied that service was effected. O. Reg. 520/22, s. 3 (1).
+    Sheriff’s Certificate
+    (2) Personal service or service under subrule 16.03 (5) (service at place of residence) of a document by a sheriff may be proved by a sheriff’s certificate of service (Form 16C). R.R.O. 1990, Reg. 194, r. 16.09 (2); O. Reg. 520/22, s. 3 (2).
+    Lawyer’s Admission or Acceptance Sufficient Proof
+    (3) Where a lawyer admits or accepts service of a document on behalf of a party, the lawyer’s written admission or acceptance of service is sufficient proof of service and need not be verified by any other proof of service. O. Reg. 520/22, s. 3 (3).
+    Document Exchange
+    (4) Service of a document under clause 16.05 (1) (c) (document exchange) may be proved by the date stamp on the document or a copy of it. R.R.O. 1990, Reg. 194, r. 16.09 (4).
+    Electronic Document Exchange
+    (4.1) Service of a document under subclause 16.01 (4) (b) (iii) or clause 16.05 (1) (c.1) (electronic document exchange) may be proved by a record of service generated by the electronic document exchange that identifies the document that was served and indicates,
+    (a) the total number of pages served;
+    (b) the name of the person who served the document and, if the person served the document on behalf of a party, the name of the party and the nature of the relationship between the person and the party;
+    (c) the name of the person on whom the document was served; and
+    (d) the date on and time at which the document was served through the electronic document exchange. O. Reg. 170/14, s. 7 (1).
+    Proof of Service on Document
+    (5) The affidavit or certificate of service may be printed on the backsheet or on a stamp or sticker affixed to the backsheet of the document served. R.R.O. 1990, Reg. 194, r. 16.09 (5).
+    (6) Revoked: O. Reg. 689/20, s. 18.
+  text_sha256: da48f23c6d8bd0d0ef0eab44152d10524abc4c8975d5a2afaf1977f8a21f022b
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK149
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 16.09 (1)
+    heading: Affidavit of Service
+    heading_source_line: 1
+    text: 16.09 (1) Service of a document may be proved by an affidavit of the person who served it (Form
+      16B). R.R.O. 1990, Reg. 194, r. 16.09 (1).
+    text_sha256: 37a366001ffc58bcc35b528b38e3f93b0a0a339d7d35065eb63bceb5ed38760b
+    source_lines:
+    - 2
+  - key: subrule-1-1
+    kind: subrule
+    label: (1.1)
+    pinpoint: rule 16.09 (1.1)
+    heading: Lawyer’s Certificate
+    heading_source_line: 3
+    text: (1.1) A lawyer may prove service of a document by a lawyer’s certificate of service (Form 16B.1)
+      if the lawyer served the document or caused it to be served and is satisfied that service was effected.
+      O. Reg. 520/22, s. 3 (1).
+    text_sha256: 8531caca4e79d49e62fe1bc627f3adfa0c892b66a93c1a48961879c2347a097e
+    source_lines:
+    - 4
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 16.09 (2)
+    heading: Sheriff’s Certificate
+    heading_source_line: 5
+    text: (2) Personal service or service under subrule 16.03 (5) (service at place of residence) of a
+      document by a sheriff may be proved by a sheriff’s certificate of service (Form 16C). R.R.O. 1990,
+      Reg. 194, r. 16.09 (2); O. Reg. 520/22, s. 3 (2).
+    text_sha256: 332169feeffa09ac7006909e02b51702d271249fa6b43178c4782c35fa5da4dd
+    source_lines:
+    - 6
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 16.09 (3)
+    heading: Lawyer’s Admission or Acceptance Sufficient Proof
+    heading_source_line: 7
+    text: (3) Where a lawyer admits or accepts service of a document on behalf of a party, the lawyer’s
+      written admission or acceptance of service is sufficient proof of service and need not be verified
+      by any other proof of service. O. Reg. 520/22, s. 3 (3).
+    text_sha256: fe990d9401589a644510b025b7ab59a3c1776a96af64b3f1cd5a06180592db36
+    source_lines:
+    - 8
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 16.09 (4)
+    heading: Document Exchange
+    heading_source_line: 9
+    text: (4) Service of a document under clause 16.05 (1) (c) (document exchange) may be proved by the
+      date stamp on the document or a copy of it. R.R.O. 1990, Reg. 194, r. 16.09 (4).
+    text_sha256: f170d221e245b89cf3f9e8518fb50c04650b54d3ae95e0b3996172ec3398d991
+    source_lines:
+    - 10
+  - key: subrule-4-1
+    kind: subrule
+    label: (4.1)
+    pinpoint: rule 16.09 (4.1)
+    heading: Electronic Document Exchange
+    heading_source_line: 11
+    text: (4.1) Service of a document under subclause 16.01 (4) (b) (iii) or clause 16.05 (1) (c.1) (electronic
+      document exchange) may be proved by a record of service generated by the electronic document exchange
+      that identifies the document that was served and indicates,
+    text_sha256: 30e470a2cfa8072e3e4d06ff71a0ca48fb542e085a2c746cb8fe5dda94c25f39
+    source_lines:
+    - 12
+  - key: subrule-4-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-4-1
+    pinpoint: rule 16.09 (4.1) (a)
+    text: (a) the total number of pages served;
+    text_sha256: 0c58143212a42dab5793a95cfe5ffc3db2ae757a4bc7f295d254ebeda942eb79
+    source_lines:
+    - 13
+  - key: subrule-4-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-4-1
+    pinpoint: rule 16.09 (4.1) (b)
+    text: (b) the name of the person who served the document and, if the person served the document on
+      behalf of a party, the name of the party and the nature of the relationship between the person and
+      the party;
+    text_sha256: f5f4cabf4580d0c86c12bde7193bfec4cb13cdcbc8874f105e05421993d07eaf
+    source_lines:
+    - 14
+  - key: subrule-4-1.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-4-1
+    pinpoint: rule 16.09 (4.1) (c)
+    text: (c) the name of the person on whom the document was served; and
+    text_sha256: d6a81cc9951da70fa2073e42bd6e1c2c4b5e1487a4ed58f887bce28a1a622756
+    source_lines:
+    - 15
+  - key: subrule-4-1.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-4-1
+    pinpoint: rule 16.09 (4.1) (d)
+    text: (d) the date on and time at which the document was served through the electronic document exchange.
+      O. Reg. 170/14, s. 7 (1).
+    text_sha256: 5abc180da3583fa8624cbc8a9e86d2627690beff921e58cdc7e2d4c8aa6a35d9
+    source_lines:
+    - 16
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 16.09 (5)
+    heading: Proof of Service on Document
+    heading_source_line: 17
+    text: (5) The affidavit or certificate of service may be printed on the backsheet or on a stamp or
+      sticker affixed to the backsheet of the document served. R.R.O. 1990, Reg. 194, r. 16.09 (5).
+    text_sha256: 639857def6760130fa7322fbf8ae4c322f7646043a456b9b4445a836b8ca4bfd
+    source_lines:
+    - 18
+  - key: subrule-6
+    kind: subrule
+    label: (6)
+    pinpoint: rule 16.09 (6)
+    text: '(6) Revoked: O. Reg. 689/20, s. 18.'
+    text_sha256: 3af619b8b7ada0613794a0a215ea7d3b38e378a6f6805958afcc280b97be4d28
+    source_lines:
+    - 19
+as_of_date: 2026-09-01
+verified_on: 2026-09-03
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK138

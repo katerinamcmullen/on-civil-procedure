@@ -1,0 +1,42 @@
+issue_id: issue.service
+name: Service
+scope: >-
+  Questions about delivering and proving delivery of documents in an Ontario
+  Superior Court civil proceeding, including originating process, later
+  documents, alternative methods, and delivery outside Ontario.
+aliases:
+  - serving court documents
+  - documents served on another party
+  - delivering documents to another party
+  - personal or alternative service
+  - proof of service
+stages:
+  - commencement
+  - throughout the proceeding
+postures:
+  - document not yet served
+  - method, timing, or proof of service disputed
+  - recipient outside Ontario
+entry_cues:
+  - how to deliver a court document
+  - who must receive the document
+  - whether another method of service is being considered
+  - how service will be proved
+  - proposed service outside Ontario
+rule_groups:
+  - "16"
+  - "17"
+limits:
+  - >-
+    This room does not decide which service method is authorized, when service
+    is effective, whether proof is adequate, or whether defective service can
+    be cured or validated.
+  - >-
+    It does not calculate a response deadline, confirm an international
+    service requirement, or decide jurisdiction over a recipient outside
+    Ontario.
+coverage: skeleton
+as_of_date: 2026-07-30
+verified_on: 2026-08-04
+verification_status: needs_review
+official_source: https://www.ontario.ca/laws/regulation/900194

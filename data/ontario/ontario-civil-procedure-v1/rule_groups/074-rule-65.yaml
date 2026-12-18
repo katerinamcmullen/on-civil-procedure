@@ -1,0 +1,129 @@
+rule_group_id: rule-group.rules-65
+authority_id: authority.rules-of-civil-procedure
+number: '65'
+title: PROCEEDINGS FOR ADMINISTRATION
+order: 74
+status: in_force
+official_locator: https://www.ontario.ca/laws/regulation/900194#BK640
+provisions:
+- number: '65.01'
+  title: Where Available
+  order: 565
+  status: in_force
+  text: |-
+    65.01 (1) A proceeding for the administration of the estate of a deceased person or for the execution of a trust may be commenced by notice of application,
+    (a) by a person claiming to be a creditor of the estate of the deceased person;
+    (b) by a person claiming to be a beneficiary under the will or on the intestacy of the deceased person or under the instrument of trust; or
+    (c) by an executor or administrator of the estate of the deceased person or a trustee. R.R.O. 1990, Reg. 194, r. 65.01 (1).
+    (2) A judgment for administration of an estate (Form 65A) or for execution of a trust shall be granted only if the judge is satisfied that the questions between the parties cannot otherwise be properly determined. R.R.O. 1990, Reg. 194, r. 65.01 (2).
+    (3) Where no accounts or insufficient accounts have been rendered, the judge may, instead of granting judgment for administration of the estate or for execution of the trust, order that the executors, administrators or trustees render to the applicant a proper statement of their accounts and may stay the application in the meantime. R.R.O. 1990, Reg. 194, r. 65.01 (3).
+  text_sha256: dc2673c68d32a43d4c9d0e900f1c5594568167258b606ef89c83ae43c62ea632
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK641
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 65.01 (1)
+    text: 65.01 (1) A proceeding for the administration of the estate of a deceased person or for the
+      execution of a trust may be commenced by notice of application,
+    text_sha256: d7a4201e20e6816f520a50a9e555f2db1204319a62236d8659645710c0d8de9d
+    source_lines:
+    - 1
+  - key: subrule-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1
+    pinpoint: rule 65.01 (1) (a)
+    text: (a) by a person claiming to be a creditor of the estate of the deceased person;
+    text_sha256: 169b0f472e9643d34b78505fd751a89d558963c702c5de8cea7cceaeff2e5712
+    source_lines:
+    - 2
+  - key: subrule-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1
+    pinpoint: rule 65.01 (1) (b)
+    text: (b) by a person claiming to be a beneficiary under the will or on the intestacy of the deceased
+      person or under the instrument of trust; or
+    text_sha256: 8c2806174114092aaf6f5f3aeaf299465661d0b90bc6e0a1543b5d3846926ef9
+    source_lines:
+    - 3
+  - key: subrule-1.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-1
+    pinpoint: rule 65.01 (1) (c)
+    text: (c) by an executor or administrator of the estate of the deceased person or a trustee. R.R.O.
+      1990, Reg. 194, r. 65.01 (1).
+    text_sha256: f3ef98e590ab323766100257c9f4a3b3af67b0fae6d4c6613578ef01e4f39e00
+    source_lines:
+    - 4
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 65.01 (2)
+    text: (2) A judgment for administration of an estate (Form 65A) or for execution of a trust shall
+      be granted only if the judge is satisfied that the questions between the parties cannot otherwise
+      be properly determined. R.R.O. 1990, Reg. 194, r. 65.01 (2).
+    text_sha256: 1198e190eaff9a9904df9f79f78d5f33e4edbbe4dfe4d9d89ec9b7b658baefe6
+    source_lines:
+    - 5
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 65.01 (3)
+    text: (3) Where no accounts or insufficient accounts have been rendered, the judge may, instead of
+      granting judgment for administration of the estate or for execution of the trust, order that the
+      executors, administrators or trustees render to the applicant a proper statement of their accounts
+      and may stay the application in the meantime. R.R.O. 1990, Reg. 194, r. 65.01 (3).
+    text_sha256: f3369496fe8e55d291fb066b728f9fb748ddb2ee671c23fd3aadd55fdb3eed0e
+    source_lines:
+    - 6
+- number: '65.02'
+  title: Where a Reference is Directed
+  order: 566
+  status: in_force
+  text: |-
+    65.02 (1) A judgment for administration of an estate or for execution of a trust shall direct a reference, and the referee has power to deal with the property of the estate or trust, including power to give all necessary directions for its realization, and shall finally wind up all matters connected with the estate or trust without any further directions, except where the special circumstances of the case require interim reports or interlocutory orders. R.R.O. 1990, Reg. 194, r. 65.02 (1).
+    (2) Interest on accounts taken in administration proceedings shall be computed on the debts of the deceased from the date of the judgment and on legacies from the end of one year after the death of the deceased, unless the will directs another time for payment. R.R.O. 1990, Reg. 194, r. 65.02 (2).
+    (3) All money realized from the estate or trust shall forthwith be paid into court, and no money shall be distributed or paid out except by order of a judge or, on a reference, by order of the referee. R.R.O. 1990, Reg. 194, r. 65.02 (3); O. Reg. 465/93, s. 9.
+  text_sha256: e5d588f728972cef7887a00fc60cac49e06994eb6ef53efadc64f41bddff32a1
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK642
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 65.02 (1)
+    text: 65.02 (1) A judgment for administration of an estate or for execution of a trust shall direct
+      a reference, and the referee has power to deal with the property of the estate or trust, including
+      power to give all necessary directions for its realization, and shall finally wind up all matters
+      connected with the estate or trust without any further directions, except where the special circumstances
+      of the case require interim reports or interlocutory orders. R.R.O. 1990, Reg. 194, r. 65.02 (1).
+    text_sha256: 697919147204039fa93784b866a81cf26e615b1465a1bd0077d29c9f43591ed9
+    source_lines:
+    - 1
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 65.02 (2)
+    text: (2) Interest on accounts taken in administration proceedings shall be computed on the debts
+      of the deceased from the date of the judgment and on legacies from the end of one year after the
+      death of the deceased, unless the will directs another time for payment. R.R.O. 1990, Reg. 194,
+      r. 65.02 (2).
+    text_sha256: 93ac438044e05c268a8179436e91f4252b59d89c1fbd4159b0fe137aa67f3889
+    source_lines:
+    - 2
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 65.02 (3)
+    text: (3) All money realized from the estate or trust shall forthwith be paid into court, and no money
+      shall be distributed or paid out except by order of a judge or, on a reference, by order of the
+      referee. R.R.O. 1990, Reg. 194, r. 65.02 (3); O. Reg. 465/93, s. 9.
+    text_sha256: 024fb98b169a76ca503dbf569f95d3b123cfb0a0395cc679f291d67d36da9e7c
+    source_lines:
+    - 3
+as_of_date: 2026-09-01
+verified_on: 2026-09-03
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK640

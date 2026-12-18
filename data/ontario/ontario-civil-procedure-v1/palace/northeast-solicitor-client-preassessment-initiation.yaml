@@ -1,0 +1,48 @@
+issue_id: issue.northeast-solicitor-client-preassessment-initiation
+name: Northeast solicitor-client pre-assessment initiation
+scope: >-
+  Mandatory teleconference pre-assessment, filing trigger, court-issued notice,
+  seven-day service of notice and bill, and immediate proof of service.
+stages:
+  - initiating a Northeast solicitor-client costs assessment
+postures:
+  - the required initiating documents have been filed
+  - the court has fixed a pre-assessment date and issued notice
+  - interested parties must be served
+factual_forks:
+  - Every solicitor-client assessment receives a pre-assessment hearing.
+  - The hearing promotes mediation and assessment readiness.
+  - Filing triggers a teleconference date and court-issued notice.
+  - The filing party serves the notice and bill at least seven days ahead.
+  - Proof of service is filed immediately after service.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.northeast-solicitor-client-preassessment-outcomes
+  - relation: affects
+    target_kind: issue
+    target_id: issue.costs-assessment-initiation
+  - relation: affects
+    target_kind: issue
+    target_id: issue.costs-materials-and-assessment-directions
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-northeast-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-northeast-pd-23-to-26-costs-preassessment-initiation
+completeness_items:
+  - Mandatory hearing purpose, filing trigger, date, and court notice.
+  - Seven-day service of notice and bill and immediate proof filing.
+limits:
+  - This room does not determine filing sufficiency, interested-party status, service, or a deadline.
+  - It does not file, issue, serve, schedule, mediate, assess, or conduct a hearing.
+coverage: reviewed
+as_of_date: 2026-05-01
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-for-the-northeast-region/#F_Solicitor-Client_Costs_Assessments

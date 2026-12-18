@@ -1,0 +1,519 @@
+authority_id: authority.fca-e-filing-guide
+provision_id_prefix: provision.fca-e-filing-guide
+authority_kind: court_guidance
+title: E-Filing Guide
+citation: Federal Court of Appeal, E-Filing Guide
+official_url: https://efiling.fca-caf.ca/en/online-access/guide
+provisions:
+- provision_id: provision.fca-e-filing-guide.federal-court-of-appeal-electronic-filing-system-e-filing-guide-the-purpose-of-this-guide
+  authority_id: authority.fca-e-filing-guide
+  pinpoint: Federal Court of Appeal Electronic Filing System — E-Filing Guide — The purpose of this guide
+  text: This guide is a reference tool to assist parties in preparing electronic documents for use at
+    the Federal Court of Appeal. It does not contain additional rules about e-filing. It does not contain
+    legal advice, but it is provided as a courtesy.
+  text_sha256: 96f6e6974302f12debcec69b7ec068a7eb2e21e4cb3b92f525efb6befef20cb2
+  official_locator: https://efiling.fca-caf.ca/en/online-access/guide
+  as_of_date: 2026-09-02
+  verified_on: 2026-09-02
+  verification_status: verified
+  official_source: https://efiling.fca-caf.ca/en/online-access/guide
+- provision_id: provision.fca-e-filing-guide.1-federal-court-of-appeal-electronic-filing-system-e-filing-guide-the-purpose-of-this-gui-eea25f9597
+  authority_id: authority.fca-e-filing-guide
+  pinpoint: Federal Court of Appeal Electronic Filing System — E-Filing Guide — The purpose of this guide
+    — Which formatting rules apply?
+  text: The Federal Courts Rules [https://laws-lois.justice.gc.ca/eng/regulations/sor-98-106/] [the Rules]
+    prescribe the general format of Court documents. The Rules apply whether you choose to file paper
+    or electronic documents. The Court’s Consolidated Practice Direction [https://www.fca-caf.ca/en/pages/how-to-proceed-in-the-court/consolidated-practice-direction]
+    provides requirements and guidance specific to the Federal Court of Appeal and should be consulted,
+    too.
+  text_sha256: 68f0d395a63349c3b299fb9752676477926b05beee2f4115c3b2d04ee9edf71a
+  official_locator: https://efiling.fca-caf.ca/en/online-access/guide#1
+  as_of_date: 2026-09-02
+  verified_on: 2026-09-02
+  verification_status: verified
+  official_source: https://efiling.fca-caf.ca/en/online-access/guide
+- provision_id: provision.fca-e-filing-guide.2-federal-court-of-appeal-electronic-filing-system-e-filing-guide-the-purpose-of-this-gui-ebb19a28d9
+  authority_id: authority.fca-e-filing-guide
+  pinpoint: Federal Court of Appeal Electronic Filing System — E-Filing Guide — The purpose of this guide
+    — What technology do I need to use the e-filing system?
+  text: You will need access to a computer, a web browser, and an internet connection in order to use
+    the e-filing system. The e-filing system is not compatible with certain older web browsers. In order
+    to prepare documents, you likely use word processing software. A PDF editor may be helpful, as well.
+  text_sha256: 4d8d279afe8a175033a305175646085ee2ca661f6e8e874c99c473b8112f0573
+  official_locator: https://efiling.fca-caf.ca/en/online-access/guide#2
+  as_of_date: 2026-09-02
+  verified_on: 2026-09-02
+  verification_status: verified
+  official_source: https://efiling.fca-caf.ca/en/online-access/guide
+- provision_id: provision.fca-e-filing-guide.3-federal-court-of-appeal-electronic-filing-system-e-filing-guide-formatting-your-documen-b349003fb2
+  authority_id: authority.fca-e-filing-guide
+  pinpoint: Federal Court of Appeal Electronic Filing System — E-Filing Guide — Formatting your documents
+    for e-filing — Converting a document into a PDF
+  text: |-
+    Option 1: Convert a word-processed document to PDF
+    You may convert a word-processed document (a document produced in a program such as Microsoft Word, LibreOffice Writer, Google Docs, etc.) directly into PDF format using the word-processing program itself, rather than printing and scanning.
+    This method often makes the document more searchable and yields the highest quality and accuracy in text recognition.
+    Many word processing software programs include a built-in “Save as PDF” functionality. This means that you do not need any special software or plug-ins to create PDF versions of your typed documents.
+    As an example, the basic steps in Microsoft Word would be:
+    Open “Save-as” from the drop-down menu.
+    Where the new window says “Save-as type” select PDF as your file type.
+    Give your document a name.
+    Select where you want to save your document.
+    Click “Save.”
+    You should now have a PDF copy of your document.
+    Please avoid using security features in your PDF documents that restrict the viewing, printing, or searching of your documents.
+    Option 2: Convert a word processing document to PDF using the “Print to PDF” function
+    Similar to printing to a printer, “Print to PDF” allows you to “print” a copy of your document in PDF. This process uses a virtual printer to generate a digital PDF file, as opposed to a printed page from a physical printer.
+    Some PDF software will install a virtual PDF printer add-in to your word processor. This means that when you use the standard “Print” tool in any program, you will be able to select an option to “Print to PDF.” Please consult the online help materials for your specific software for details.
+    Some versions of both Windows and Mac operating systems also include pre-installed “Print to PDF” options.
+    Most users will be able to generate a PDF from a digital image file by:
+    Opening the file to print.
+    Launching the “Print” function from the program menu.
+    Selecting the relevant “Print to PDF” from the drop-down list of printers.
+    Checking the printer settings to ensure that the output is Letter size.
+    Selecting a location to save the file.
+    Option 3: Printing a physical copy of your document and then scanning it to PDF
+    If the previous options are not possible, it is possible to use a scanner to digitize physical documents. Please consult your scanner’s manual for instructions on how to scan your documents to PDF.
+    When scanning a physical document, consider the following:
+    resolution of the scanned digital file;
+    size of the scanned digital file; and
+    OCR (for documents with text).
+    A document’s resolution — an indication of its quality — is usually expressed in “pixels per inch” (ppi) or “dots per inch (dpi).” Most scanners generate documents with resolutions ranging between 75 and 1200 ppi (and even higher for high-end scanners used for digital photography). Generally, the higher the resolution, the greater the file size of the digital document and the higher the quality of the document.
+    Documents should use the lowest resolution that produces clear, legible writing. 300 dpi or ppi is a good option.
+  text_sha256: 172a84902e387368d02610119f83cdb1336ae1bb2190868054e964c01e27fb3e
+  official_locator: https://efiling.fca-caf.ca/en/online-access/guide#3
+  as_of_date: 2026-09-02
+  verified_on: 2026-09-02
+  verification_status: verified
+  official_source: https://efiling.fca-caf.ca/en/online-access/guide
+- provision_id: provision.fca-e-filing-guide.4-federal-court-of-appeal-electronic-filing-system-e-filing-guide-formatting-your-documen-d77b5728d4
+  authority_id: authority.fca-e-filing-guide
+  pinpoint: Federal Court of Appeal Electronic Filing System — E-Filing Guide — Formatting your documents
+    for e-filing — Using OCR to make a document searchable
+  text: |-
+    Digital files submitted to the Federal Court of Appeal should be searchable. This means that text can be selected with a cursor; and that users can search for keywords within the document using the “Search” or “Find” tools in their PDF software. To make a document searchable, you might use technology called Optical Character Recognition [OCR].
+    There are two ways to use OCR to create searchable PDF documents:
+    using OCR capabilities on a physical scanner; or
+    using OCR capabilities in PDF software.
+    Many scanners feature an internal OCR function to create a searchable PDF. However, the quality and reliability of the OCR scan will vary depending on the scanner’s hardware and software limitations.
+    For this reason, you might wish to use a software program to make your PDF files searchable. The OCR features in commercial PDF software generally produce more consistent results than those created by physical scanners. You might need to experiment with the options available to you to see what produces the best results.
+    Generally, OCR works best with original documents. For instance, this means:
+    Reducing the number of times a document is photocopied. Text degrades with each photocopy, which interferes with the technology’s ability to recognize text.
+    If possible, converting a typed document to PDF using the software with which you created that document.
+    Please read the help materials provided with your particular model of scanner, hardware, and/or software for detailed instructions as needed.
+    As an example, the basic steps to apply OCR in the PDF-XChange Editor program are:
+    Open your PDF document in the PDF-XChange Editor program.
+    Navigate to the “Convert” menu.
+    Select “OCR Page(s).”
+    Under page range, select “All.”
+    Click “OK.”
+    You may test the quality of the OCR conversion by doing the following:
+    Try using the search function to find a set of keywords in your document.
+    To use the search function, press both the “Ctrl” and “F” key on your keyboard.
+    When a search dialog box pops up, enter the keyword(s) you wish to search for.
+    Press “Enter” on your keyboard.
+    If the document has had OCR applied, the program should highlight the first instance of the keyword that you searched for.
+    If your document does not contain the keyword, a dialog box should appear to indicate this.
+    If your document contains the keyword but your search function does not highlight the word, OCR has likely not been applied. You may wish to attempt the process again.
+    Try selecting a portion of text, copying it, and pasting it into a blank document. If the pasted text is legible and accurate, your OCR scan succeeded.
+    There are various methods to perform an OCR scan in a PDF document. You may wish to consult the online help materials for your particular software for details.
+  text_sha256: 26a1bb1a4e3dea966573e2d72ce333d77dc7ce38a0a0a75571c889b493110c6e
+  official_locator: https://efiling.fca-caf.ca/en/online-access/guide#4
+  as_of_date: 2026-09-02
+  verified_on: 2026-09-02
+  verification_status: verified
+  official_source: https://efiling.fca-caf.ca/en/online-access/guide
+- provision_id: provision.fca-e-filing-guide.5-federal-court-of-appeal-electronic-filing-system-e-filing-guide-formatting-your-documen-ab1b67da1e
+  authority_id: authority.fca-e-filing-guide
+  pinpoint: Federal Court of Appeal Electronic Filing System — E-Filing Guide — Formatting your documents
+    for e-filing — Adding bookmarks
+  text: |-
+    Creating bookmarks
+    You might want to use a digital bookmark in your PDF document wherever you would place a physical tab in a paper document.
+    When creating bookmarks, try navigating through your document and ask yourself whether it would be helpful to have bookmarks to certain sections for quick reference. In most PDF software, bookmarks are displayed as a clickable outline in a sidebar next to the page being displayed. This allows users to navigate quickly to the bookmarked page.
+    Each software has its own method for adding and modifying bookmarks. You may wish to consult the online help materials for your particular software for details.
+    Naming your bookmarks
+    When you use bookmarks, you might want to use a naming convention, such as:
+    Tab [number or letter] – [a brief descriptive title]
+    For additional bookmarks, consider adding brief, descriptive titles that will allow the reader to navigate your PDF document easily.
+    Automate bookmarks using software
+    If you use the “Styles” function in Microsoft Word to manage your document’s headings (located under the “Home” tab of the ribbon), you can automatically convert these headings into bookmarks in the PDF document.
+    There are two ways to automate bookmarks:
+    Some software plug-ins (e.g. Adobe Acrobat Pro) are able to convert document headings into bookmarks in the resulting PDF. Please refer to the help materials for your software for more details.
+    You can use the built-in “Save As Type (PDF)” option in Microsoft Word (Windows only) to generate bookmarks in the PDF file based on the document headings.
+    To access this feature in Microsoft Word, try the following:
+    Select “File”, followed by “Save As…”
+    Choose where you would like to save your document.
+    Once the panel appears prompting you to choose a file name, open the drop-down menu labelled “Save As Type”. Select “PDF”.
+    Once you select “PDF”, a button labelled “Options…” will appear below the drop-down menu. Select “Options…” to open the Options dialog box.
+    Check the box next to “Create bookmarks using,” and ensure that “Headings” is selected.
+    Click “OK” to close the Options dialog box, and click “Save”.
+    For more details, you may wish to consult the online help materials for your word processor and your PDF software.
+  text_sha256: 9f9c1fd7bfebbb535f57b64b09e36c5e127820e19a0d262d7ce0464294791c12
+  official_locator: https://efiling.fca-caf.ca/en/online-access/guide#5
+  as_of_date: 2026-09-02
+  verified_on: 2026-09-02
+  verification_status: verified
+  official_source: https://efiling.fca-caf.ca/en/online-access/guide
+- provision_id: provision.fca-e-filing-guide.6-federal-court-of-appeal-electronic-filing-system-e-filing-guide-formatting-your-documen-04b58b9f2e
+  authority_id: authority.fca-e-filing-guide
+  pinpoint: Federal Court of Appeal Electronic Filing System — E-Filing Guide — Formatting your documents
+    for e-filing — Adding hyperlinks
+  text: |-
+    A hyperlink (also simply called a “link”) is text that, when clicked, will take your reader to:
+    another section within your document; or
+    an online resource (such as a website).
+    Including hyperlinks will help readers, including parties and the Court, to navigate the document more effectively before, during, and after a hearing.
+    Each software has its own unique method for adding and modifying hyperlinks. Consult the online help materials for your particular software for details.
+    Creating internal hyperlinks within your PDF document
+    When selected, an internal hyperlink brings a reader to another location within your document. Internal hyperlinks might allow your reader to:
+    easily navigate from your table of contents to sections of your written submissions; and
+    navigate from internal citations to footnotes or in-text references in your document with one click.
+    You may wish to consult your specific PDF editor program’s documentation for more specific instructions on how to create internal hyperlinks.
+    Hyperlink to authorities cited in written submissions
+    You may also use hyperlinks to case law and legislative authorities whenever online copies of these authorities are available. Please link to both French and English versions of legislation and regulations whenever they are available. Links can point to one of the publicly available databases listed below:
+    The Supreme Court of Canada database of published Supreme Court decisions. [https://scc-csc.lexum.com/scc-csc/en/nav.do]
+    The Federal Court of Appeal database of published Federal Court of Appeal decisions. [https://decisions.fca-caf.gc.ca/fca-caf/en/d/s/index.do]
+    The Federal Court database of published Federal Court decisions. [https://decisions.fct-cf.gc.ca/fc-cf/en/d/s/index.do]
+    The Canadian Legal Information Institute (CanLII) database of Canadian court decisions. [https://www.canlii.org/?origLang=en]
+    The Justice Laws Website for Federal statutes and regulations. [https://laws.justice.gc.ca/eng/]
+    The official provincial online publications for provincial statutes and regulations.
+    Hyperlinks to paid caselaw databases may not always work once they are uploaded to the Court’s e-filing system.
+    When possible, you might want your hyperlinks to link directly to the relevant provisions of legislation and regulations.
+    You might also use hyperlinks where it will assist the reader in navigating the document. Hyperlinking between separate documents is not advisable, however, because such links will not function once the document is uploaded to the Court’s e-filing system.
+    How to create a hyperlink which directs your reader a specific provision
+    It is possible to create a hyperlink that leads directly to a specific section of an Act or Regulation using anchor tags. Anchor tags allow you to link to specific locations inside documents.
+    To create a hyperlink using an anchor tag to specific section:
+    Navigate to the specific Act or Regulation that you will be referring to on the appropriate Federal or Provincial website.
+    Copy the web address (also known as the URL) for the Act or Regulation.
+    Paste the URL, then type in the corresponding anchor tag and section number, based on the chart below:
+    Jurisdiction | Anchor Tag Format | Example:
+    Federal | #s- | Example [https://laws-lois.justice.gc.ca/eng/acts/i-21/FullText.html#s-35]
+    British Columbia | #section | Example [https://www.bclaws.ca/civix/document/id/complete/statreg/14015#section43]
+    Manitoba | # | Example
+    Ontario | #s | Example [https://www.ontario.ca/laws/statute/90h08#BK223]
+    Québec | #se: | Example
+    New Brunswick | /#codese: | Example
+    Newfoundland and Labrador | #[section number]_ | Example [https://www.assembly.nl.ca/Legislation/sr/statutes/s13.htm#24]
+    Alberta, Saskatchewan, Nova Scotia, Prince Edward Island, Yukon, Northwest Territories and Nunavut | These provinces and territories do not use anchor tags. You may link to the applicable law on the provincial/territorial website or on CanLII. | These provinces and territories do not use anchor tags. You may link to the applicable law on the provincial/territorial website or on CanLII.
+    Copy the URL, anchor tag and section number. This is your hyperlink address.
+    In your document, highlight the text where you want your link to appear.
+    Right-click on the highlighted text and select “Hyperlink” from the menu.
+    In the “Address” field, paste your hyperlink address.
+    Click “OK.”
+    Be sure to test your hyperlink to make sure that it points to the correct section.
+  text_sha256: 9e7ed223ffa256611a5f094ef8aa85fe1256fbf5eb42979a444ca4cc326d087a
+  official_locator: https://efiling.fca-caf.ca/en/online-access/guide#6
+  as_of_date: 2026-09-02
+  verified_on: 2026-09-02
+  verification_status: verified
+  official_source: https://efiling.fca-caf.ca/en/online-access/guide
+- provision_id: provision.fca-e-filing-guide.7-federal-court-of-appeal-electronic-filing-system-e-filing-guide-formatting-your-documen-9c95379eb0
+  authority_id: authority.fca-e-filing-guide
+  pinpoint: Federal Court of Appeal Electronic Filing System — E-Filing Guide — Formatting your documents
+    for e-filing — Help with other formatting tasks
+  text: Instructions for some common formatting tasks are set out below.
+  text_sha256: 796db4a9d9c4f16617aa42987acfd05646da40bbc42dc72d16bb08ed3c97cae8
+  official_locator: https://efiling.fca-caf.ca/en/online-access/guide#7
+  as_of_date: 2026-09-02
+  verified_on: 2026-09-02
+  verification_status: verified
+  official_source: https://efiling.fca-caf.ca/en/online-access/guide
+- provision_id: provision.fca-e-filing-guide.federal-court-of-appeal-electronic-filing-system-e-filing-guide-formatting-your-documents-2706d53174
+  authority_id: authority.fca-e-filing-guide
+  pinpoint: Federal Court of Appeal Electronic Filing System — E-Filing Guide — Formatting your documents
+    for e-filing — Adding page numbers
+  text: |-
+    Page numbers and tables of contents help your reader to navigate your documents. Some documents include tabs to organize document groups and allow cross-referencing between documents. Where the Rules prescribe a specific page-or paragraph-numbering practice, it is a good idea to follow that practice when possible.
+    Where a particular numbering scheme is not required by the Rules, you might do one or several of the following to help make your document easy to navigate:
+    Number all documents in the submission package (e.g. an application record) using a single, continuous numbering scheme (the numbers do not restart in each tab).
+    Include a table of contents.
+    Number all “lead” documents in the group (e.g. the affidavit) and any related documents (e.g. exhibits) using a multi-level numbering scheme (e.g., A-1 to A-7, B-1 to B-44, C-1 to C-5, etc.), along with a table of contents for the entire group.
+    The numbering on an e-filed electronic version and a paper version of a document should be the same.
+    You may add page numbers in your word processing software before converting your document to a PDF or after you have converted the document to a PDF.
+    Adding page numbers in Microsoft Word
+    To add page numbers in a word processor such as Microsoft Word:
+    At the top of the screen, navigate to the “Insert” menu.
+    Select the “Page Number” pull-down menu, and from there, select the location of your page number.
+    Adding page numbers in PDF-XChange editor
+    To add page numbers in a PDF editor, such as PDF-XChange Editor:
+    At the top of your screen, navigate to the “Organize” menu.
+    Select the “Number Pages” pull-down menu.
+    Select your page numbering options.
+    Click “OK.”
+  text_sha256: 8bbc53d2c9b9a2b8e826fef8dbd627d2fb876b5cc712348883fdf6e752108dc1
+  official_locator: https://efiling.fca-caf.ca/en/online-access/guide
+  as_of_date: 2026-09-02
+  verified_on: 2026-09-02
+  verification_status: verified
+  official_source: https://efiling.fca-caf.ca/en/online-access/guide
+- provision_id: provision.fca-e-filing-guide.federal-court-of-appeal-electronic-filing-system-e-filing-guide-formatting-your-documents-ece59270ac
+  authority_id: authority.fca-e-filing-guide
+  pinpoint: Federal Court of Appeal Electronic Filing System — E-Filing Guide — Formatting your documents
+    for e-filing — Assigning a colour to your cover pages
+  text: |-
+    Certain PDF editors will allow you to add colour cover pages to your PDF document.
+    The following table summarizes the cover page colours for certain paper documents regularly filed in the Federal Court of Appeal.
+    Document | Colour | Rule
+    Appeal Book | Grey | 344(1.1)
+    Appellant’s Memorandum | Beige | 346(4)(a)
+    Respondent’s Memorandum | Green | 346(4)(b)
+    Intervener’s Memorandum | Blue | 346(4)(c)
+    Joint Book of Authorities | Burgundy | 348(4)(a)
+    Appellant’s Book of Authorities | Beige | 348(4)(b)
+    Respondent’s Book of Authorities | Green | 348(4)(b)
+    Intervener’s Book of Authorities | Blue | 348(4)(b)
+    The basic steps to add colour cover pages in a PDF editor such as PDF-XChange Editor are:
+    Navigate to the page that you wish to use as a cover page.
+    At the top of your screen, navigate to the “Organize” menu.
+    Click the “Background” pull-down menu.
+    Select “Manage.”
+    Select “Add…”
+    Under “Source” click “From Color” and then select the desired colour.
+    Under page range, select “Current Page.”
+    Click “OK.”
+    Repeat for the other cover page of your document.
+    Please consult your PDF editor’s documentation for specific instructions.
+  text_sha256: 67054330f7ea200a6f46a29a621cdd3b84782dca894f594591469dbc684aad70
+  official_locator: https://efiling.fca-caf.ca/en/online-access/guide
+  as_of_date: 2026-09-02
+  verified_on: 2026-09-02
+  verification_status: verified
+  official_source: https://efiling.fca-caf.ca/en/online-access/guide
+- provision_id: provision.fca-e-filing-guide.federal-court-of-appeal-electronic-filing-system-e-filing-guide-formatting-your-documents-3b963fd8f4
+  authority_id: authority.fca-e-filing-guide
+  pinpoint: Federal Court of Appeal Electronic Filing System — E-Filing Guide — Formatting your documents
+    for e-filing — Adjusting the resolution of scanned documents
+  text: |-
+    When using a physical scanner, it will often have an “Options” menu that allows you to set the resolution of your scanned documents. A resolution of 300dpi is a good option. Overall, a good rule of thumb is to use a resolution that allows the best document quality at the smallest document size.
+    If you have both a PDF editor and scanner configured to work together, you can often configure your optimal scanning settings through the PDF editor.
+    To configure your optimal scanning settings in a PDF editor such as PDF-XChange Editor:
+    From the top of your screen, select the “Convert” menu.
+    Select the “Scan” pull-down menu.
+    Select “Configure presets”.
+    From the menu on the left side of the new window, select “Scanner presets.”
+    Choose your scanner’s name under “Parameters.”
+    Next to the word “Resolution,” select your desired document resolution (300dpi or 300ppi).
+    Click “OK.”
+    You may wish to refer to your PDF editor’s documentation for specific instructions.
+  text_sha256: 89bf93339b3fc9691c041a324f7a13b0a95d2c522872fb511f528b2b5a9292e0
+  official_locator: https://efiling.fca-caf.ca/en/online-access/guide
+  as_of_date: 2026-09-02
+  verified_on: 2026-09-02
+  verification_status: verified
+  official_source: https://efiling.fca-caf.ca/en/online-access/guide
+- provision_id: provision.fca-e-filing-guide.federal-court-of-appeal-electronic-filing-system-e-filing-guide-formatting-your-documents-9b955fc395
+  authority_id: authority.fca-e-filing-guide
+  pinpoint: Federal Court of Appeal Electronic Filing System — E-Filing Guide — Formatting your documents
+    for e-filing — Deactivating security features
+  text: |-
+    It is a good practice to disable security features that restrict the viewing, printing or searching of PDF documents.
+    As an example, to disable security features in a document in PDF-XChange Editor:
+    At the top of your screen, select the “Protect” menu.
+    Select “Security Properties.”
+    Next to the words “Security Method” select “No Security.”
+    Click “OK.”
+    You may wish to refer to your PDF editor’s documentation for specific instructions.
+  text_sha256: c8fc49e47bee598bdd9f4ab98f1526577e6399c089ac99787a3541f844f32834
+  official_locator: https://efiling.fca-caf.ca/en/online-access/guide
+  as_of_date: 2026-09-02
+  verified_on: 2026-09-02
+  verification_status: verified
+  official_source: https://efiling.fca-caf.ca/en/online-access/guide
+- provision_id: provision.fca-e-filing-guide.federal-court-of-appeal-electronic-filing-system-e-filing-guide-formatting-your-documents-b8a5326b31
+  authority_id: authority.fca-e-filing-guide
+  pinpoint: Federal Court of Appeal Electronic Filing System — E-Filing Guide — Formatting your documents
+    for e-filing — Removing hidden text, marks, and annotations
+  text: You may want to remove any mark-ups, hidden text, and comments from your document before finalizing
+    it for e-filing. Before converting your document to a PDF, try to turn off any track-changes or editing
+    mark-ups and remove any comments. This applies equally to any annotations you have made in either
+    the word processor copy of the document or the PDF of the document.
+  text_sha256: 562ed9c3b0a6be4c6d6d741ef96c1c85b3aa372f2786e957cbeba9138bf8a118
+  official_locator: https://efiling.fca-caf.ca/en/online-access/guide
+  as_of_date: 2026-09-02
+  verified_on: 2026-09-02
+  verification_status: verified
+  official_source: https://efiling.fca-caf.ca/en/online-access/guide
+- provision_id: provision.fca-e-filing-guide.federal-court-of-appeal-electronic-filing-system-e-filing-guide-formatting-your-documents-197d054ae6
+  authority_id: authority.fca-e-filing-guide
+  pinpoint: Federal Court of Appeal Electronic Filing System — E-Filing Guide — Formatting your documents
+    for e-filing — Using a security scan
+  text: Most commercially available anti-virus programs will allow you to scan your document for computer
+    viruses and malware. It is a good practice to run your document through an anti-virus and anti-malware
+    scan before submitting the document for e-filing.
+  text_sha256: 76d2600aa1b69e47c9034a822216499bab0e7088ea9438de0a91fe9a3dac424b
+  official_locator: https://efiling.fca-caf.ca/en/online-access/guide
+  as_of_date: 2026-09-02
+  verified_on: 2026-09-02
+  verification_status: verified
+  official_source: https://efiling.fca-caf.ca/en/online-access/guide
+- provision_id: provision.fca-e-filing-guide.federal-court-of-appeal-electronic-filing-system-e-filing-guide-formatting-your-documents-5735716712
+  authority_id: authority.fca-e-filing-guide
+  pinpoint: Federal Court of Appeal Electronic Filing System — E-Filing Guide — Formatting your documents
+    for e-filing — Allowing comments and mark-ups in a document
+  text: |-
+    It is a good practice to check your document security features in your PDF editor to ensure that you have enabled comments and mark-ups in the document. In PDF-XChange Editor, for example:
+    At the top of your screen, select the “Protect” menu.
+    Select “Security Properties.”
+    Next to the words “Security Method” ensure the words “No Security” are selected.
+    Next to the word “Commenting” ensure that the word “Allowed” is present.
+    Click “OK.”
+  text_sha256: 43ac2922a1e3428514fd84495d8c27a2b1c29269f7ca896daea1b1f47783b711
+  official_locator: https://efiling.fca-caf.ca/en/online-access/guide
+  as_of_date: 2026-09-02
+  verified_on: 2026-09-02
+  verification_status: verified
+  official_source: https://efiling.fca-caf.ca/en/online-access/guide
+- provision_id: provision.fca-e-filing-guide.federal-court-of-appeal-electronic-filing-system-e-filing-guide-formatting-your-documents-8e8bcf5467
+  authority_id: authority.fca-e-filing-guide
+  pinpoint: Federal Court of Appeal Electronic Filing System — E-Filing Guide — Formatting your documents
+    for e-filing — Reducing your file size
+  text: |-
+    The e-filing system will accept documents up to 100 MB in size , however smaller documents are usually easier to handle and consume less storage space. To reduce the size of your PDF, consider using a lower resolution.
+    Here are some basic principles to help you manage the resolution and size of PDF documents:
+    Colour documents and photos are much larger than black-and-white documents and photos. Consider if using colour is necessary.
+    Text documents can usually be scanned at much lower resolutions than photographs.
+    Not all pages in a document are the same size. Pages with images, graphics, and charts are often much larger than pages containing only text.
+    If your digital files are too large for submission via the e-filing system, try either of the following:
+    Lower the resolution of the documents.
+    Use your PDF software to compress the digital file. In most software, you can do this by clicking on “File” -> “Save As” and selecting the option to “compress” or “reduce file size”. Depending on your software, you can search the online help materials for one of the following terms:
+    "compress file size”; or
+    “save as reduced size”.
+    If you still cannot reduce your file size below 100 MB, you may need to split your submissions into multiple volumes. If you are doing this, please ensure that you:
+    include a covering letter that informs the Court that you are splitting your submissions into multiple volumes, including the number of volumes;
+    if you are splitting a record into multiple volumes, clearly mark the volume number (e.g. “Volume X of Y”) on both the front and back covers; and
+    include a complete table of contents in each volume.
+    Please consult the documentation specific to your PDF editor for further details.
+  text_sha256: eb6f702a23deda8c466bc16434b2a914b9998f7ded6eef918b58cc75a4dce304
+  official_locator: https://efiling.fca-caf.ca/en/online-access/guide
+  as_of_date: 2026-09-02
+  verified_on: 2026-09-02
+  verification_status: verified
+  official_source: https://efiling.fca-caf.ca/en/online-access/guide
+- provision_id: provision.fca-e-filing-guide.federal-court-of-appeal-electronic-filing-system-e-filing-guide-formatting-your-documents-a19b0ed539
+  authority_id: authority.fca-e-filing-guide
+  pinpoint: Federal Court of Appeal Electronic Filing System — E-Filing Guide — Formatting your documents
+    for e-filing — Combining multiple PDFs into a single PDF
+  text: |-
+    There are various methods to compile multiple PDF files into a single PDF. You might want to consult the online help materials for your particular software for details.
+    If you are preparing a document with multiple tabs, consider the following method:
+    For each tab, compile the contents into one PDF document.
+    Give each PDF document a descriptive name starting with “Tab 1…”, “Tab 2…”, etc.
+    Compile these PDF documents into one single PDF document.
+    The advantage of this method is that most software will automatically insert a bookmark at the beginning of each tab. If you have named each tab, the software will often automatically name the bookmark according to the tab name. This may save you the time required to insert and name bookmarks manually.
+  text_sha256: db777cc31908fed039e0fdb5f9f3a74e8f98222213c05df05713bdcb5c325d31
+  official_locator: https://efiling.fca-caf.ca/en/online-access/guide
+  as_of_date: 2026-09-02
+  verified_on: 2026-09-02
+  verification_status: verified
+  official_source: https://efiling.fca-caf.ca/en/online-access/guide
+- provision_id: provision.fca-e-filing-guide.8-federal-court-of-appeal-electronic-filing-system-e-filing-guide-the-e-filing-process-ge-b9f3cfaec7
+  authority_id: authority.fca-e-filing-guide
+  pinpoint: Federal Court of Appeal Electronic Filing System — E-Filing Guide — The e-filing process —
+    Getting started with the e-filing system
+  text: |-
+    Uploading your documents to the e-filing system is simple and only requires a few easy steps.
+    Each page contains easy-to-follow instructions. Where needed, certain pages may contain additional tips and guidance.
+  text_sha256: 9d8921e24e7e9dfbe98f5a18c1e2b218328f7abf73eb59129e25da2679723801
+  official_locator: https://efiling.fca-caf.ca/en/online-access/guide#8
+  as_of_date: 2026-09-02
+  verified_on: 2026-09-02
+  verification_status: verified
+  official_source: https://efiling.fca-caf.ca/en/online-access/guide
+- provision_id: provision.fca-e-filing-guide.9-federal-court-of-appeal-electronic-filing-system-e-filing-guide-the-e-filing-process-ur-c97cc2120b
+  authority_id: authority.fca-e-filing-guide
+  pinpoint: Federal Court of Appeal Electronic Filing System — E-Filing Guide — The e-filing process —
+    Urgent matters
+  text: |-
+    You may use the e-filing system for almost all proceedings in the Federal Court of Appeal; however it is strongly recommended that you contact the Registry if you need to file a document in an urgent matter.
+    Although the e-filing system allows you to mark documents as “Urgent,” submitting a document for e-filing does not guarantee that it will be processed immediately.
+    Parties with urgent matters are responsible for contacting the Registry to make special arrangements.
+  text_sha256: aea9108ba1beadfd12ae8a2267b91849fc576a7ee2aaa66ffb2c8a71e7a744fb
+  official_locator: https://efiling.fca-caf.ca/en/online-access/guide#9
+  as_of_date: 2026-09-02
+  verified_on: 2026-09-02
+  verification_status: verified
+  official_source: https://efiling.fca-caf.ca/en/online-access/guide
+- provision_id: provision.fca-e-filing-guide.10-federal-court-of-appeal-electronic-filing-system-e-filing-guide-the-e-filing-process-p-1501d060cd
+  authority_id: authority.fca-e-filing-guide
+  pinpoint: Federal Court of Appeal Electronic Filing System — E-Filing Guide — The e-filing process —
+    Payment of filing fees when using the E-filing system
+  text: |-
+    The e-filing system is free to use, however parties remain responsible for the payment of any prescribed court fees (also called “tariffs” or “filing fees”) when filing certain documents. Where Tariff A [https://laws-lois.justice.gc.ca/eng/regulations/SOR-98-106/page-116.html#docCont] specifies a fee for the issuance or filing of a document, payment of that fee is mandatory (see Rule 71.1(1)(b) [https://laws.justice.gc.ca/eng/regulations/SOR-98-106/page-7.html#h-1013255] ). You might want to check the Tariff A [https://laws-lois.justice.gc.ca/eng/regulations/SOR-98-106/page-116.html#docCont] to see if your document has an associated filing fee.
+    The e-filing system enables payment of court fees at the time of document submission. If a filing fee is applicable to the document being filed, the system will prompt you to complete the payment prior to completion of the filing process. Fees can be paid by using most major credit cards and co-badged debit cards.
+    Where a filing fee is required but was not paid at the time of submission, the Registry will issue an online payment request via email following its review of your document. Alternatively, payment may be effected by contacting a Registry Office [https://www.cas-satj.gc.ca/en/operations/numbers.shtml] or in-person at a local Registry counter. You should have your court file number (if one has been assigned) and filing confirmation number available, as these will be required to process payment.
+    The acceptance of your filing is conditional on you paying any applicable filing fee. Failure to pay a mandatory filing fee could result in your document being removed from the court file.
+    In certain extenuating circumstances it is possible to ask for the Court’s permission (leave) to waive a filing fee. This waiver is not automatic and there is no guarantee it will be granted. To request a fee waiver, it is a good practice to make a clear request in writing to the Court.
+  text_sha256: 2705023e88e58b850ae1dd2b6c451f45397a1a28e1b7f630d861be942d44b824
+  official_locator: https://efiling.fca-caf.ca/en/online-access/guide#10
+  as_of_date: 2026-09-02
+  verified_on: 2026-09-02
+  verification_status: verified
+  official_source: https://efiling.fca-caf.ca/en/online-access/guide
+- provision_id: provision.fca-e-filing-guide.11-federal-court-of-appeal-electronic-filing-system-e-filing-guide-the-e-filing-process-f-d7d8178370
+  authority_id: authority.fca-e-filing-guide
+  pinpoint: Federal Court of Appeal Electronic Filing System — E-Filing Guide — The e-filing process —
+    Filing deadlines (and what happens after a document is submitted)
+  text: |-
+    All filing deadlines apply to e-filing.
+    If you miss a filing deadline, you may need to request an extension of time and explain why you missed the deadline. Unfortunately, there is no guarantee that an extension will be granted.
+    After you submit a document using the e-filing system, a Registry Officer will review it.
+    If your electronic document appears to meet the requirements of the Rules, it will normally be accepted for filing. This acceptance is conditional on any required filing fees being paid.
+    If you e-file a document on a holiday, it will be deemed filed the next day that is not a holiday. The meaning of holiday is defined in the Federal Courts [https://laws-lois.justice.gc.ca/eng/regulations/SOR-98-106/] Rules and includes Saturdays and Sundays.
+    If a Registry Officer has concerns about whether your electronic filing complies with the applicable Rules, a few things can happen. The Officer can ask you to modify the document. You can modify the document and then re-submit the new document using the E-filing system as long as the deadline has not expired. The Registry Officer can also refer the document to a judge who can decide whether the Court should accept your document, reject your document, or conditionally accept your document if you fulfill certain conditions.
+    If the Court rejects your document, you will need to resubmit the document with modifications made or, if the deadline has passed, request an extension of time. There is no additional fee for resubmitting a document.
+    If you resubmit a document and it is accepted, it will be deemed to be filed on the date that you resubmitted it. Because of this, it is wise to avoid filing a document at the last minute. The same principles apply to a paper filing. If you file a paper document that does not comply with the Rules, the Court may reject that document and have it removed from the Court file.
+    It is your responsibility as the party filing a document to make sure that your document is filed on time.
+  text_sha256: db4be72663db569c6e72af9a079f879a9bcdd5c11f684727cf8177b61829e475
+  official_locator: https://efiling.fca-caf.ca/en/online-access/guide#11
+  as_of_date: 2026-09-02
+  verified_on: 2026-09-02
+  verification_status: verified
+  official_source: https://efiling.fca-caf.ca/en/online-access/guide
+- provision_id: provision.fca-e-filing-guide.federal-court-of-appeal-electronic-filing-system-e-filing-guide-the-e-filing-process-how-213b139d4f
+  authority_id: authority.fca-e-filing-guide
+  pinpoint: Federal Court of Appeal Electronic Filing System — E-Filing Guide — The e-filing process —
+    How will I know if my document was accepted and filed?
+  text: |-
+    After you submit your documents, you will receive an initial e-mail confirmation of your submission and a payment receipt e-mail (if applicable). This initial e-mail does not mean your document has been accepted for filing. It just means the Court received your document.
+    Once a Registry Officer has reviewed your filing, you will receive another e-mail either:
+    confirming that your document has been filed;
+    notifying you that your submission appears to need a minor modification and asking you to make the modification;
+    notifying you that your submission appears to need modification and has been referred to a judge for direction.
+  text_sha256: 44d2b882aa5d56eb297d98a427c09dc81eecdee2a7d4559d1e83d4e4ee9341c9
+  official_locator: https://efiling.fca-caf.ca/en/online-access/guide
+  as_of_date: 2026-09-02
+  verified_on: 2026-09-02
+  verification_status: verified
+  official_source: https://efiling.fca-caf.ca/en/online-access/guide
+- provision_id: provision.fca-e-filing-guide.12-federal-court-of-appeal-electronic-filing-system-e-filing-guide-the-e-filing-process-c-14207c2398
+  authority_id: authority.fca-e-filing-guide
+  pinpoint: Federal Court of Appeal Electronic Filing System — E-Filing Guide — The e-filing process —
+    Confidential documents
+  text: |-
+    Please do not use the e-filing system to file confidential documents
+    If there is a confidentiality order or direction in your proceeding, you should not file your documents using the e-filing system. Instead, contact the Registry [https://www.cas-satj.gc.ca/en/operations/numbers.shtml] to make filing arrangements. You might also want to consult Rules 151 [https://laws-lois.justice.gc.ca/eng/regulations/SOR-98-106/FullText.html#s-151] , 152 [https://laws-lois.justice.gc.ca/eng/regulations/SOR-98-106/FullText.html#s-152] and the Court's consolidated practice direction [https://www.fca-caf.ca/en/pages/how-to-proceed-in-the-court/consolidated-practice-direction] to learn more about confidential documents.
+  text_sha256: 09a112e0f4a41a82d88306bdf11d9a935eea35caffde97d2a05bb46dd77767b6
+  official_locator: https://efiling.fca-caf.ca/en/online-access/guide#12
+  as_of_date: 2026-09-02
+  verified_on: 2026-09-02
+  verification_status: verified
+  official_source: https://efiling.fca-caf.ca/en/online-access/guide
+- provision_id: provision.fca-e-filing-guide.13-federal-court-of-appeal-electronic-filing-system-e-filing-guide-the-e-filing-process-f-346b4bdaf1
+  authority_id: authority.fca-e-filing-guide
+  pinpoint: Federal Court of Appeal Electronic Filing System — E-Filing Guide — The e-filing process —
+    Further questions?
+  text: |-
+    For technical questions, you may wish to consult the user guides that correspond to the computer programs that you are using.
+    If, after consulting, the Federal Courts Rules, [https://laws-lois.justice.gc.ca/eng/regulations/sor-98-106/] the Court’s website, [https://www.fca-caf.ca/en/home] and this Guide, you still have questions, you may contact your local Registry office. [https://www.cas-satj.gc.ca/en/pages/registry/offices]
+    Registry Officers can answer certain general procedural questions, but they cannot give legal advice. They may be able to answer basic questions, but they cannot provide detailed walk-throughs or tech support.
+  text_sha256: 3fe6fc7c2a2686d18045f693d9800d6a19b8fa8eb33e0c7eeb1a77f15580a3f4
+  official_locator: https://efiling.fca-caf.ca/en/online-access/guide#13
+  as_of_date: 2026-09-02
+  verified_on: 2026-09-02
+  verification_status: verified
+  official_source: https://efiling.fca-caf.ca/en/online-access/guide
+as_of_date: 2026-09-02
+verified_on: 2026-09-02
+verification_status: verified
+official_source: https://efiling.fca-caf.ca/en/online-access/guide

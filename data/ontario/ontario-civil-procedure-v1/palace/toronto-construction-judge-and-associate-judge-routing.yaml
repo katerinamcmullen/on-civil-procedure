@@ -1,0 +1,64 @@
+issue_id: issue.toronto-construction-judge-and-associate-judge-routing
+name: Toronto Construction Act judge and associate-judge routing
+scope: >-
+  Toronto allocation of Construction Act trials, references, transfers,
+  motions, ex parte matters, and referred hearings between judges and
+  construction-lien associate judges.
+stages:
+  - selecting the Toronto judicial route for a Construction Act matter
+postures:
+  - a trial has or has not been referred to an associate judge
+  - a judgment or order of reference is sought
+  - a transfer from another region is sought
+  - a motion may be within judge-only or associate-judge jurisdiction
+factual_forks:
+  - Four categories route to a judge.
+  - A transfer motion addresses other liens and affected lien claimants.
+  - A judge-motion request explains why associate-judge jurisdiction is unavailable.
+  - Three categories route to a construction-lien associate judge.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.toronto-construction-appearance-and-seized-associate-judge
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.toronto-construction-written-motion-and-filing-route
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.toronto-construction-order-for-trial
+  - relation: affects
+    target_kind: issue
+    target_id: issue.motion-adjudicator-jurisdiction
+  - relation: affects
+    target_kind: issue
+    target_id: issue.directing-a-reference
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-construction-1-to-2-judge-routing
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-construction-3-associate-judge-routing
+completeness_items:
+  - Part J scope.
+  - Judge-route categories and transfer evidence.
+  - Judge-jurisdiction explanation.
+  - Associate-judge-route categories and reference status.
+limits:
+  - >-
+    This room does not interpret the Construction Act, classify jurisdiction,
+    determine reference or transfer status, or assess lien evidence.
+  - >-
+    It does not transfer, refer, assign, request, schedule, try, hear, or decide
+    a Construction Act matter.
+coverage: reviewed
+as_of_date: 2025-10-14
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-toronto-region/#J_Procedures_for_Actions_Governed_by_the_Construction_Act

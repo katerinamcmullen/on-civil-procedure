@@ -1,0 +1,54 @@
+issue_id: issue.costs-motion-after-discontinuance-or-deemed-dismissal
+name: Costs motion after discontinuance or deemed dismissal
+scope: >-
+  The two thirty-day costs-motion routes after discontinuance or deemed
+  dismissal of a related claim under Rule 23.05.
+aliases:
+  - discontinuance costs motion thirty days
+  - deemed dismissed crossclaim third party claim costs
+  - party to action or related claim costs motion
+stages:
+  - seeking costs after discontinuance or deemed dismissal
+postures:
+  - all or part of an action was discontinued
+  - a crossclaim or third party claim was deemed dismissed
+entry_cues:
+  - action-party costs motion after discontinuance
+  - related-claim-party costs motion after deemed dismissal
+  - thirty-day motion period
+governing_tests:
+  - Was all or part of an action discontinued, and when?
+  - Was a crossclaim or third party claim deemed dismissed, and when?
+  - Is the moving person a party to the affected action or related claim?
+  - Was the costs motion made within the applicable thirty-day period?
+factual_forks:
+  - An action party may move after all or partial discontinuance.
+  - A related-claim party may move after its claim is deemed dismissed.
+  - Each route has its own event-triggered thirty-day period.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.plaintiff-discontinuance-routes-and-disability-leave
+  - relation: affects
+    target_kind: issue
+    target_id: issue.costs-discretion-and-factors
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-23.05
+completeness_items:
+  - All or partial action discontinuance, party status, motion, costs, and period.
+  - >-
+    Crossclaim, third party claim, deemed dismissal, party status, motion,
+    costs, and period.
+limits:
+  - >-
+    This room does not determine discontinuance or deemed-dismissal timing,
+    party status, period computation, costs entitlement, amount, or strategy.
+  - >-
+    It does not calculate a date, prepare or bring a motion, award or assess
+    costs, collect payment, update a proceeding, or make an order.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK196

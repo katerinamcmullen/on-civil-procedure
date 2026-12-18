@@ -1,0 +1,164 @@
+rule_group_id: rule-group.coa-criminal-appeal-rules-46
+authority_id: authority.coa-criminal-appeal-rules
+number: '46'
+title: LISTING APPEALS
+order: 46
+status: in_force
+official_locator: https://www.ontariocourts.ca/coa/criminal-appeal-rules/#46_LISTING_APPEALS
+provisions:
+- number: '46'
+  title: LISTING APPEALS
+  order: 46
+  status: in_force
+  text: |-
+    Hearing Date Not to Be Fixed Until Appeal Perfected
+    (1) Unless otherwise directed or ordered by a practice direction, the court or a judge, an appeal shall be scheduled for hearing only after it is perfected and the manner of hearing is confirmed in accordance with these rules.
+    Scheduling the Appeal Hearing Date
+    (2) Where the appeal is confirmed to proceed in writing, unless otherwise directed or ordered by these rules, a practice direction, the court or a judge, the Criminal Appeal Coordinator shall fix the date of the hearing and notify the parties.
+    (3) Where the appeal is confirmed to proceed in person, by videoconference or by audioconference, unless otherwise directed or ordered by these rules, a practice direction, the court or a judge:
+    (a) The Criminal Appeal Coordinator shall inform the parties of the time assigned by the court for oral argument and provide the parties with a number of possible dates when the appeal may be scheduled;
+    (b) As soon as possible after receiving the information set out in paragraph 46(3)(a), the parties shall consult with each other, without copying the Criminal Appeal Coordinator, in order to select a mutually agreeable date and shall forthwith notify the Criminal Appeal Coordinator of this date;
+    (c) Where the parties cannot agree on a hearing date and/or where a party is requesting time for oral argument in excess of the time assigned by the court:
+    (i) The party or parties shall make a request by email to the Criminal Appeal Coordinator to arrange a conference call with all parties and a judge who has been designated by the Chief Justice to serve as the Criminal List Judge; and
+    (ii) The Criminal List Judge, after hearing from the parties, shall determine the hearing date and/or the time assigned for oral argument;
+    (d) Once the parties notify the Criminal Appeal Coordinator of the mutually agreeable hearing date pursuant to paragraph 46(3)(b) or the Criminal List Judge determines the hearing date pursuant to subparagraph 46(3)(c)(ii), the Criminal Appeal Coordinator shall fix the date of the hearing and notify the parties.
+    (4) The parties shall adhere to the time assigned for oral argument;
+    (5) The time for the appellant’s reply, if any, is in the discretion of the panel hearing the appeal.
+    Date for Filing Respondent’s and Other Parties’ Factums
+    (6) Unless otherwise directed or ordered by these rules, a practice direction, the court or a judge, the respondent, any other party to the appeal and any person entitled by statute or an order of the court to be heard on the appeal shall serve their factum on each other party to the appeal and any person entitled by statute or an order of the court to be heard on the appeal and file it no later than five weeks before the appeal hearing date.
+  text_sha256: f7e5bfe49c35319fea13cba8400a0a7fbb29ed569d6172172984b1534b928ca3
+  official_locator: https://www.ontariocourts.ca/coa/criminal-appeal-rules/#46_LISTING_APPEALS
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 46 (1)
+    heading: Hearing Date Not to Be Fixed Until Appeal Perfected
+    heading_source_line: 1
+    text: (1) Unless otherwise directed or ordered by a practice direction, the court or a judge, an appeal
+      shall be scheduled for hearing only after it is perfected and the manner of hearing is confirmed
+      in accordance with these rules.
+    text_sha256: aa02fe8c15490fa4d4acae8efe9ede8cd13224f2254e1d3c14c62b95951f6a92
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 46 (2)
+    heading: Scheduling the Appeal Hearing Date
+    heading_source_line: 3
+    text: (2) Where the appeal is confirmed to proceed in writing, unless otherwise directed or ordered
+      by these rules, a practice direction, the court or a judge, the Criminal Appeal Coordinator shall
+      fix the date of the hearing and notify the parties.
+    text_sha256: 65ce120e54dd9cf597c3eaf2df4410eb6e3431a3663861369f46620e91a300bb
+    source_lines:
+    - 4
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 46 (3)
+    text: '(3) Where the appeal is confirmed to proceed in person, by videoconference or by audioconference,
+      unless otherwise directed or ordered by these rules, a practice direction, the court or a judge:'
+    text_sha256: 23d417e8a0b657d703ee3541ad9987f970bc282fd9e010b13fdc89692e1845ee
+    source_lines:
+    - 5
+  - key: subrule-3.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-3
+    pinpoint: rule 46 (3) (a)
+    text: (a) The Criminal Appeal Coordinator shall inform the parties of the time assigned by the court
+      for oral argument and provide the parties with a number of possible dates when the appeal may be
+      scheduled;
+    text_sha256: 46c7589f5352876b5dcf972742ca10c5aebfad39920013f64359d2e6eba9990e
+    source_lines:
+    - 6
+  - key: subrule-3.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-3
+    pinpoint: rule 46 (3) (b)
+    text: (b) As soon as possible after receiving the information set out in paragraph 46(3)(a), the parties
+      shall consult with each other, without copying the Criminal Appeal Coordinator, in order to select
+      a mutually agreeable date and shall forthwith notify the Criminal Appeal Coordinator of this date;
+    text_sha256: 3b32996ee06fbb0a080e2c6e88b660e7d8e4e36f5db55cfaf6a2acb89e46b849
+    source_lines:
+    - 7
+  - key: subrule-3.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-3
+    pinpoint: rule 46 (3) (c)
+    text: '(c) Where the parties cannot agree on a hearing date and/or where a party is requesting time
+      for oral argument in excess of the time assigned by the court:'
+    text_sha256: 2bf071cce11fe12a463749cd6f03f1b711b124fa103d0e34c072f2fbdcfe3574
+    source_lines:
+    - 8
+  - key: subrule-3.clause-c.subclause-i
+    kind: subclause
+    label: (i)
+    parent_key: subrule-3.clause-c
+    pinpoint: rule 46 (3) (c) (i)
+    text: (i) The party or parties shall make a request by email to the Criminal Appeal Coordinator to
+      arrange a conference call with all parties and a judge who has been designated by the Chief Justice
+      to serve as the Criminal List Judge; and
+    text_sha256: 10a4bf05b72f9d2deb793605f528bb0dcd71f0ad5e6a924c6cab4830762a9d28
+    source_lines:
+    - 9
+  - key: subrule-3.clause-c.subclause-ii
+    kind: subclause
+    label: (ii)
+    parent_key: subrule-3.clause-c
+    pinpoint: rule 46 (3) (c) (ii)
+    text: (ii) The Criminal List Judge, after hearing from the parties, shall determine the hearing date
+      and/or the time assigned for oral argument;
+    text_sha256: 49fbd090cf9ce5cf5022962c6448ff036de4fd2474ae0b580c50813db1691b67
+    source_lines:
+    - 10
+  - key: subrule-3.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-3
+    pinpoint: rule 46 (3) (d)
+    text: (d) Once the parties notify the Criminal Appeal Coordinator of the mutually agreeable hearing
+      date pursuant to paragraph 46(3)(b) or the Criminal List Judge determines the hearing date pursuant
+      to subparagraph 46(3)(c)(ii), the Criminal Appeal Coordinator shall fix the date of the hearing
+      and notify the parties.
+    text_sha256: 73b25c93b2667408eb87858d62cd97ad017dbd7d15f632ad22d81f685209b0be
+    source_lines:
+    - 11
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 46 (4)
+    text: (4) The parties shall adhere to the time assigned for oral argument;
+    text_sha256: 142f49603cd900b3a41605010976cc28c72ce081da27cb996cf778744c282064
+    source_lines:
+    - 12
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 46 (5)
+    text: (5) The time for the appellant’s reply, if any, is in the discretion of the panel hearing the
+      appeal.
+    text_sha256: 683ec27cb737f54ca340df10a845f110b97a05c5891bc8c0f98a30848322f64a
+    source_lines:
+    - 13
+  - key: subrule-6
+    kind: subrule
+    label: (6)
+    pinpoint: rule 46 (6)
+    heading: Date for Filing Respondent’s and Other Parties’ Factums
+    heading_source_line: 14
+    text: (6) Unless otherwise directed or ordered by these rules, a practice direction, the court or
+      a judge, the respondent, any other party to the appeal and any person entitled by statute or an
+      order of the court to be heard on the appeal shall serve their factum on each other party to the
+      appeal and any person entitled by statute or an order of the court to be heard on the appeal and
+      file it no later than five weeks before the appeal hearing date.
+    text_sha256: f7dac165312c70927772f08376b4effc28ac411b57f03853e5206cf8900132b8
+    source_lines:
+    - 15
+as_of_date: &id001 2026-09-01
+verified_on: *id001
+verification_status: verified
+official_source: https://www.ontariocourts.ca/coa/criminal-appeal-rules/#46_LISTING_APPEALS

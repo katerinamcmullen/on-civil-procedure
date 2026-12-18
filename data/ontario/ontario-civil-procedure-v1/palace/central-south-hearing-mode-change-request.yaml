@@ -1,0 +1,56 @@
+issue_id: issue.central-south-hearing-mode-change-request
+name: Central South hearing-mode change request
+scope: >-
+  The regional timing, written-email, copied-party, judicial conference, and
+  late-request rules for changing a Central South civil hearing mode.
+stages:
+  - requesting a different mode for a Central South civil event
+postures:
+  - a party seeks a mode different from the regional presumption
+  - the first scheduling opportunity is approaching
+  - the scheduled hearing date has arrived without an earlier request
+factual_forks:
+  - A request must satisfy both the earliest-opportunity rule and 14-day limit.
+  - The written request goes to the Trial Coordinator with all parties copied.
+  - The final mode remains for a judge to determine.
+  - A request first raised on the hearing date will not be considered.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.central-south-civil-hearing-mode-overlay
+  - relation: affects
+    target_kind: issue
+    target_id: issue.method-of-attendance-and-objections
+  - relation: affects
+    target_kind: issue
+    target_id: issue.provincial-civil-hearing-mode-framework
+  - relation: affects
+    target_kind: issue
+    target_id: issue.computation-and-extension-of-time
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-south-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-south-pd-2-to-3
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-south-pd-8-to-10
+completeness_items:
+  - Earliest-opportunity, first-scheduling, and 14-day timing rules.
+  - Written email, copied-party, subject-line, and regional-address requirements.
+  - Telephone conference before a judge and the stated discretionary factors.
+  - Consequence of waiting until the scheduled hearing date.
+limits:
+  - >-
+    This room does not calculate a deadline, determine when an opportunity
+    arose, or decide whether a mode should change.
+  - >-
+    It does not prepare or email a request, copy parties, arrange a conference,
+    direct a mode, schedule an event, or conduct a hearing.
+coverage: reviewed
+as_of_date: 2025-12-02
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-for-the-central-south-region/#Part_2_Changes_to_the_Presumptive_Mode_of_Hearings

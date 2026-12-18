@@ -1,0 +1,69 @@
+issue_id: issue.toronto-commercial-list-dates-urgency-and-time-estimates
+name: Toronto Commercial List dates, urgency, and time estimates
+scope: >-
+  Date-setting authority, scheduling preparation, return-date, civil urgency,
+  realistic-time-estimate, allocation, revision, and overrun consequences for a
+  Commercial List hearing.
+stages:
+  - setting a Commercial List hearing or trial date
+  - seeking urgent civil commercial relief
+  - estimating and allocating hearing time
+postures:
+  - an initial, trial, trial-of-an-issue, or summary-judgment date is sought
+  - immediate and significant civil consequences are asserted
+  - an estimate is unavailable, unsigned, obsolete, or exceeded
+factual_forks:
+  - Office, supervising-judge, and Team Lead date-setting powers differ.
+  - Scheduling counsel confer and supply three mutually convenient dates.
+  - Urgency is discretionary and turns on immediate significant consequences.
+  - Missing signatures restrict the initial return to a 15-minute scheduling appointment.
+  - An overrun may adjourn all or part of the matter.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.toronto-commercial-list-chambers-case-conference-and-judicial-mediation
+  - relation: affects
+    target_kind: issue
+    target_id: issue.toronto-time-sensitive-filing-and-urgent-judge-request
+  - relation: affects
+    target_kind: issue
+    target_id: issue.toronto-trial-scheduling-and-timetable
+  - relation: affects
+    target_kind: issue
+    target_id: issue.motion-county-and-hearing-date
+  - relation: affects
+    target_kind: issue
+    target_id: issue.urgent-motion-before-proceeding-commencement
+  - relation: affects
+    target_kind: issue
+    target_id: issue.interlocutory-injunction-or-mandatory-order-motion-route
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-commercial-23-to-29-dates-and-civil-urgency
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-commercial-30-hearing-time-estimates
+completeness_items:
+  - Office, supervising-judge, and Team Lead date-setting routes.
+  - Trial scheduling particulars, draft schedule, three dates, and return-date treatment.
+  - Civil urgency standard and examples.
+  - Estimate availability, signatures, allocation, revision, adherence, and adjournment.
+limits:
+  - >-
+    This room excludes bankruptcy, insolvency, and receivership urgency examples
+    and does not link scheduling or hearing-requirements forms.
+  - >-
+    It does not decide urgency, set a date, calculate time, allocate argument,
+    approve a schedule, revise a submission, or adjourn a matter.
+coverage: reviewed
+as_of_date: 2025-10-14
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-toronto-region/#G8_Dates_for_Applications_Motions_and_Trials

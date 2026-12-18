@@ -1,0 +1,50 @@
+issue_id: issue.northwest-early-resolution-conference-route
+name: Northwest early resolution conference route
+scope: >-
+  Trial-record prerequisite, consent or court-order routes, benefit screening,
+  Rule 50.02(3), and supplemented pre-trial filing for early resolution.
+stages:
+  - requesting and preparing a Northwest early resolution conference
+postures:
+  - a trial record has been served and filed
+  - parties consent or a judge considers a conference beneficial
+  - counsel are seeking a date
+factual_forks:
+  - A served and filed trial record is required.
+  - Consent or court order can initiate the route.
+  - The proposed conference must potentially narrow issues or resolve the action.
+  - A summary of issues and expected benefit goes to the Regional Senior Justice or designate.
+  - Rule 50.02(3) and ordinary pre-trial filing apply.
+  - The filing identifies the matter as a "pre-resolution conference."
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.northwest-pretrial-and-early-resolution-materials
+  - relation: affects
+    target_kind: issue
+    target_id: issue.rule-50-purpose-and-application-pretrial-direction
+  - relation: affects
+    target_kind: issue
+    target_id: issue.pretrial-documents-and-costs
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-northwest-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-northwest-pd-25-to-26-early-resolution
+completeness_items:
+  - Trial record, consent and court-order initiation routes.
+  - Narrowing and resolution purpose and judicial benefit summary.
+  - Rule 50.02(3), ordinary filing, and added posture identification.
+limits:
+  - This room does not determine consent, benefit, issues, resolution likelihood, or filing sufficiency.
+  - It does not serve, file, request, order, schedule, narrow, resolve, or conduct a conference.
+coverage: reviewed
+as_of_date: 2025-09-29
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-for-the-northwest-region/#B_Pre-trials_and_Early_Resolution_Conferences_in_Civil_Proceedings

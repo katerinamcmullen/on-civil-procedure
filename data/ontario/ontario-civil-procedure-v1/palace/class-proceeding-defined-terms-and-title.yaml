@@ -1,0 +1,60 @@
+issue_id: issue.class-proceeding-defined-terms-and-title
+name: Class-proceeding defined terms and title
+scope: >-
+  Rule 12 meanings for the Act, Foundation, and Fund, and the title notation
+  required at commencement, certification, and afterward under Rules 12.01
+  and 12.02.
+aliases:
+  - Class Proceedings Act Law Foundation Class Proceedings Fund definitions
+  - class action proceeding title notation
+  - certification motion order subsequent documents title
+  - proceeding under Class Proceedings Act wording
+stages:
+  - commencing or certifying a class proceeding
+postures:
+  - a Rule 12 reference uses Act Foundation or Fund
+  - the proceeding is commenced through the stated external statutory route
+  - certification is sought in another proceeding
+  - post-certification documents require the title notation
+entry_cues:
+  - identify Rule 12 defined terms
+  - add class-proceeding notation after party names
+  - certification motion and order title
+  - subsequent document title after certification
+governing_tests:
+  - Which Rule 12 defined term is being used?
+  - Was the proceeding commenced under the route identified in subrule 12.02 (1)?
+  - Is a certification motion brought under a route identified in subrule 12.02 (2)?
+  - Does the required notation appear after the parties' names on each required document?
+factual_forks:
+  - Rule 12 assigns specific meanings to the Act, Foundation, and Fund.
+  - The title notation applies from commencement on one route.
+  - >-
+    On the other routes it applies to the certification notice, certification
+    order, and later documents.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.parties-and-joinder
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-12.01
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-12.02
+completeness_items:
+  - Every defined term in Rule 12.01.
+  - Commencement-route title requirement under subrule 12.02 (1).
+  - Certification and subsequent-document title requirements under subrule 12.02 (2).
+limits:
+  - >-
+    This room does not interpret the external Act, determine whether a proceeding
+    is a class proceeding, select a certification route, or validate a title.
+  - >-
+    It does not commence or certify a proceeding, prepare a document, amend a
+    title, or add the required notation.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK100

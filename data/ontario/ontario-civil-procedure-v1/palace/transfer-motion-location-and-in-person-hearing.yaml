@@ -1,0 +1,56 @@
+issue_id: issue.transfer-motion-location-and-in-person-hearing
+name: Transfer-motion location and in-person hearing
+scope: >-
+  Bringing a Rule 13.1.02 transfer motion in the proposed destination county and
+  hearing an in-person motion there despite the referenced ordinary location
+  rules, under subrule 13.1.02 (3.1).
+aliases:
+  - transfer motion brought destination county
+  - motion heard in proposed county in person
+  - exception ordinary motion location
+  - county to which transfer sought
+stages:
+  - selecting where to bring and hear a transfer motion
+postures:
+  - a motion is brought under subrule 13.1.02 (1), (2), or (3)
+  - the moving party chooses the proposed destination county
+  - the transfer motion will be heard in person
+entry_cues:
+  - despite ordinary motion or simplified in-person location rules
+  - bring motion in destination county
+  - in-person hearing held there
+governing_tests:
+  - Is the motion under subrule 13.1.02 (1), (2), or (3)?
+  - Is it brought in the county to which transfer is sought?
+  - If heard in person, is the hearing taking place in that county?
+factual_forks:
+  - The transfer motion may be brought in the proposed destination county.
+  - If that motion is heard in person, it must be heard there.
+  - This rule operates despite the two referenced ordinary location provisions.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.party-motion-to-transfer-county
+  - relation: affects
+    target_kind: issue
+    target_id: issue.motions-and-applications
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-13.1.02
+completeness_items:
+  - >-
+    Every qualifying transfer-motion route and overriding-rule reference under
+    subrule 13.1.02 (3.1).
+  - Destination-county filing choice and in-person hearing consequence.
+limits:
+  - >-
+    This room does not determine transfer entitlement, valid motion location,
+    hearing mode, scheduling, venue availability, or compliance.
+  - >-
+    It does not bring, file, schedule, hear, or decide a motion, transfer a
+    proceeding, or reserve a court facility.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK115

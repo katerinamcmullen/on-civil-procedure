@@ -1,0 +1,64 @@
+issue_id: issue.counterclaim-added-by-amending-defence
+name: Counterclaim added by amending an existing defence
+scope: >-
+  Amendment routes when a delivered defence omitted a counterclaim, including
+  the different treatment of existing parties and a new nonparty under Rule
+  27.07 and the incorporated Rule 26 amendment and response requirements.
+aliases:
+  - Rule 27 add counterclaim after defence delivered
+  - amend defence to add existing-party counterclaim
+  - new nonparty counterclaim amendment leave and issuance
+  - response to amended defence and counterclaim
+stages:
+  - adding a counterclaim after delivering a defence
+postures:
+  - a delivered statement of defence contains no counterclaim
+  - the proposed counterclaim names only existing main-action parties
+  - the proposed counterclaim also names a person who is not already a party
+entry_cues:
+  - defence already delivered without counterclaim
+  - existing parties only
+  - new nonparty needs leave and registrar issuance
+  - amended defence and counterclaim
+  - Rule 26 amendment marking and response
+governing_tests:
+  - Has the defendant already delivered a defence without a counterclaim?
+  - Does the proposed counterclaim name only existing main-action parties?
+  - If a new nonparty is named, has the court granted leave for issuance?
+  - Have the incorporated Rule 26 amendment requirements been satisfied?
+  - Which response period applies to the amended defence and counterclaim?
+factual_forks:
+  - >-
+    An existing-party-only counterclaim uses the Rule 26.02 and 26.03 amendment
+    route.
+  - >-
+    A counterclaim against the plaintiff and a new nonparty requires leave and
+    registrar issuance of the amended defence and counterclaim.
+  - Rule 26.05 governs responses under either route.
+edges:
+  - relation: affects
+    target_kind: issue
+    target_id: issue.counterclaim-document-and-new-party-issuance
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.amended-pleading-service-and-originating-process-branches
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-27.07
+completeness_items:
+  - Delivered defence, omitted counterclaim, and existing-party-only branch.
+  - New nonparty, leave, registrar issuance, and amended combined pleading.
+  - Incorporated amendment method, marking, and response requirements.
+limits:
+  - >-
+    This room does not decide whether an amendment is permitted, whether a
+    person is already a party, whether leave should be granted, or whether a
+    document is properly marked, issued, served, or answered.
+  - >-
+    It does not amend or issue a pleading, add a party, calculate a response
+    period, grant leave, make an order, or update a proceeding.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK252

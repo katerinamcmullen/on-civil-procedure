@@ -1,0 +1,50 @@
+issue_id: issue.discovery-plan-noncompliance-and-court-response
+name: Discovery-plan noncompliance and court response
+scope: >-
+  The court's relief-or-costs response on discovery motions and its power to
+  impose an examination plan after failure to agree or update under Rule 29.1.05.
+aliases:
+  - Rule 29.1 failure to agree or update discovery plan
+  - refuse discovery relief or costs
+  - court-established examination schedule and discovery limits
+stages:
+  - addressing discovery-plan noncompliance
+postures:
+  - a Rules 30 to 35 discovery motion is before the court
+  - the parties failed to agree to or update a plan
+  - the court considers imposing an examination plan
+entry_cues:
+  - discovery motion Rules 30 through 35
+  - refuse relief or costs
+  - failure to agree or update plan
+  - court plan schedule and just discovery limits
+governing_tests:
+  - Is the motion under one of Rules 30 through 35 and related to discovery?
+  - Did the parties fail to agree to or update a plan as Rule 29.1 requires?
+  - Should relief or costs be refused?
+  - Should the court establish an examination schedule and just discovery limits?
+factual_forks:
+  - The motion response may be refusal of relief or costs.
+  - Failure to agree also permits a court-established examination plan.
+  - That plan may set a schedule and impose just limits on discovery rights.
+edges:
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-29.1.05
+completeness_items:
+  - Discovery-related motion, Rules 30 through 35, plan failure, relief, and costs.
+  - >-
+    Failure to agree, court-established plan, examinations, schedule, just
+    limits, and discovery rights.
+limits:
+  - >-
+    This room does not determine plan compliance, motion scope, entitlement to
+    relief or costs, or what schedule or discovery limits are just.
+  - >-
+    It does not bring or decide a motion, refuse relief, award costs, create a
+    plan, schedule examinations, impose limits, or update a proceeding.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK289

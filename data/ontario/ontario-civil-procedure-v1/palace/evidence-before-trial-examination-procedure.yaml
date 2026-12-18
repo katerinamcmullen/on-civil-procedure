@@ -1,0 +1,70 @@
+issue_id: issue.evidence-before-trial-examination-procedure
+name: Evidence-before-trial examination procedure
+scope: >-
+  The Rules 36.02 and 36.03 procedure for examining a witness before trial,
+  including ordinary Rule 34 procedure, trial-style questioning, and the
+  outside-Ontario commission and letter-of-request route.
+aliases:
+  - Rule 36.02 procedure for evidence before trial
+  - Rule 34 applies to pre-trial witness examination
+  - trial-style examination cross-examination and re-examination
+  - Rule 36.03 outside Ontario commission and letter of request
+stages:
+  - arranging evidence before trial
+  - examining a witness before trial
+postures:
+  - a Rule 36.01 witness examination has been authorized
+  - the witness will be examined inside or outside Ontario
+  - another witness in the same outside jurisdiction may be included by consent
+entry_cues:
+  - Rule 34 applies unless court orders otherwise
+  - pending or intended proceeding treated as party under Rule 34
+  - trial-style examination cross-examination and re-examination
+  - moving party requests commission and letter of request
+  - consent to include another witness in same jurisdiction
+  - prescribed outside-Ontario examination order
+governing_tests:
+  - Has the court ordered a departure from ordinary Rule 34 procedure?
+  - Was the witness questioned in the same manner as a witness at trial?
+  - Is the examination outside Ontario and did the moving party request the documents?
+  - Did all parties consent to include another witness in the same jurisdiction?
+factual_forks:
+  - Trial-style questioning qualifies the ordinary Rule 34 procedure.
+  - The outside-Ontario documents issue on the moving party's request.
+  - Another same-jurisdiction witness may be included only with party consent.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.trial-and-evidence
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.evidence-before-trial-use-at-trial
+  - relation: affects
+    target_kind: issue
+    target_id: issue.oral-examination-rule-scope
+  - relation: affects
+    target_kind: issue
+    target_id: issue.outside-ontario-oral-examination
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-36.02
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-36.03
+completeness_items:
+  - The ordinary Rule 34 procedure and court-order branch in subrule 36.02 (1).
+  - The trial-style examination, cross-examination, and re-examination in subrule 36.02 (2).
+  - The requested commission and letter, consent branch, and prescribed order in Rule 36.03.
+limits:
+  - >-
+    This room does not decide which procedure applies, whether questioning was
+    trial-style, whether consent exists, or what process is available outside Ontario.
+  - >-
+    It does not conduct an examination, draft or issue documents, select a
+    commissioner, apply Rule 34 or external law, or cover service, transcript
+    preparation, or official forms.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK361

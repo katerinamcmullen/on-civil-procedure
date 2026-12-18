@@ -1,0 +1,114 @@
+rule_group_id: rule-group.coa-criminal-appeal-rules-53
+authority_id: authority.coa-criminal-appeal-rules
+number: '53'
+title: NOTICE OF APPEAL
+order: 53
+status: in_force
+official_locator: https://www.ontariocourts.ca/coa/criminal-appeal-rules/#53_NOTICE_OF_APPEAL
+provisions:
+- number: '53'
+  title: NOTICE OF APPEAL
+  order: 53
+  status: in_force
+  text: |-
+    Form for Notice of Appeal for Inmate Appeals
+    (1) An inmate appeal, including an application for leave to appeal from the decision of the summary conviction appeal court pursuant to s. 839(1) of the Code, shall be commenced by a notice of appeal in Form 20.
+    Manner of Serving and Filing Notice of Appeal
+    (2) Serving and filing a notice of appeal in an inmate appeal shall be effected by delivering the notice of appeal to the senior official of the institution in which the appellant is in custody.
+    Duty of Senior Official of an Institution to Supply Form and File and Deliver Materials
+    (3) The senior official of an institution shall supply to any inmate in their custody a blank notice of appeal in Form 20 upon request.
+    (4) Upon receiving a notice of appeal from an inmate, the senior official of an institution shall:
+    (a) Endorse on the notice of appeal the date the notice of appeal was received from the inmate;
+    (b) Retain a copy of the notice of appeal; and
+    (c) Forthwith deliver a copy of the notice of appeal to the Registrar.
+    (5) The senior official of an institution shall forthwith deliver to the inmate concerned any documents sent to the inmate by the Registrar, the Attorney General, Legal Aid Ontario, duty counsel or a representative of a duty counsel program providing assistance to inmate appellants, including the Pro Bono Inmate Appeal Program, and shall inform the Registrar, the Attorney General, Legal Aid Ontario, duty counsel or a representative of a duty counsel program providing assistance to inmate appellants, including the Pro Bono Inmate Appeal Program, as applicable, of having done so.
+  text_sha256: 3b57e3a76b0b27f545d86f41af20cae86d578bce0270f5574b571d4a696412e9
+  official_locator: https://www.ontariocourts.ca/coa/criminal-appeal-rules/#53_NOTICE_OF_APPEAL
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 53 (1)
+    heading: Form for Notice of Appeal for Inmate Appeals
+    heading_source_line: 1
+    text: (1) An inmate appeal, including an application for leave to appeal from the decision of the
+      summary conviction appeal court pursuant to s. 839(1) of the Code, shall be commenced by a notice
+      of appeal in Form 20.
+    text_sha256: fa677a9ce7526ed270b18421f5f28d67385af6e8d3bdf2dcd8e70f6c8bdfd116
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 53 (2)
+    heading: Manner of Serving and Filing Notice of Appeal
+    heading_source_line: 3
+    text: (2) Serving and filing a notice of appeal in an inmate appeal shall be effected by delivering
+      the notice of appeal to the senior official of the institution in which the appellant is in custody.
+    text_sha256: 17dd2a5c38acd51eb62ae8a48dca04327a441ee5e695b41970685ee79554ef36
+    source_lines:
+    - 4
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 53 (3)
+    heading: Duty of Senior Official of an Institution to Supply Form and File and Deliver Materials
+    heading_source_line: 5
+    text: (3) The senior official of an institution shall supply to any inmate in their custody a blank
+      notice of appeal in Form 20 upon request.
+    text_sha256: f221fc92316a91215bd1c68d49d62d4e805dee6680e0812d1b8c27f529c040ab
+    source_lines:
+    - 6
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 53 (4)
+    text: '(4) Upon receiving a notice of appeal from an inmate, the senior official of an institution
+      shall:'
+    text_sha256: d53d959c38119eb6c6f4e0cebe6725d73c93c1749f63ff4470ea3849f9ead0f3
+    source_lines:
+    - 7
+  - key: subrule-4.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-4
+    pinpoint: rule 53 (4) (a)
+    text: (a) Endorse on the notice of appeal the date the notice of appeal was received from the inmate;
+    text_sha256: 0db5b650ddba494c0ebb9017730e56061eaeb37a83eec046e4277d25338f2494
+    source_lines:
+    - 8
+  - key: subrule-4.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-4
+    pinpoint: rule 53 (4) (b)
+    text: (b) Retain a copy of the notice of appeal; and
+    text_sha256: bbed45efd128a2403a22bc10fe4931a0ca878fbbddfd475d2d430b83fc44d8f6
+    source_lines:
+    - 9
+  - key: subrule-4.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-4
+    pinpoint: rule 53 (4) (c)
+    text: (c) Forthwith deliver a copy of the notice of appeal to the Registrar.
+    text_sha256: df0fd29bf33c4f3c9f41fdd3467997d688c2295046e55acfe8bf47c05c9f3936
+    source_lines:
+    - 10
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 53 (5)
+    text: (5) The senior official of an institution shall forthwith deliver to the inmate concerned any
+      documents sent to the inmate by the Registrar, the Attorney General, Legal Aid Ontario, duty counsel
+      or a representative of a duty counsel program providing assistance to inmate appellants, including
+      the Pro Bono Inmate Appeal Program, and shall inform the Registrar, the Attorney General, Legal
+      Aid Ontario, duty counsel or a representative of a duty counsel program providing assistance to
+      inmate appellants, including the Pro Bono Inmate Appeal Program, as applicable, of having done so.
+    text_sha256: db427fd2cd96561edb5a9731d1c90d95d0a6d64de9ff6091d2a55edbf07d9656
+    source_lines:
+    - 11
+as_of_date: &id001 2026-09-01
+verified_on: *id001
+verification_status: verified
+official_source: https://www.ontariocourts.ca/coa/criminal-appeal-rules/#53_NOTICE_OF_APPEAL

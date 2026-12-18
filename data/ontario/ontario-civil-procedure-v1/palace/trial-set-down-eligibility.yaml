@@ -1,0 +1,56 @@
+issue_id: issue.trial-set-down-eligibility
+name: Trial set-down eligibility
+scope: >-
+  Rule 48.01's pleading-close, party-status, default-status, and readiness
+  conditions for setting an action and its counterclaims or crossclaims down.
+aliases:
+  - Rule 48.01 who may set action down for trial
+  - set down after close of pleadings
+  - ready nondefaulting party trial listing
+  - include counterclaim and crossclaim at trial
+stages:
+  - deciding whether an action may be set down for trial
+postures:
+  - an action's pleadings have closed
+  - an action, counterclaim, or crossclaim party is ready for trial
+  - a party may be in default under the Rules or a court order
+entry_cues:
+  - close of pleadings
+  - party not in default
+  - party ready for trial
+  - action together with counterclaim or crossclaim
+governing_tests:
+  - Have pleadings closed?
+  - Is the person a party to the action, counterclaim, or crossclaim?
+  - Is that party free from default under the Rules and any court order?
+  - Is that party ready for trial?
+factual_forks:
+  - Any qualifying action, counterclaim, or crossclaim party may set down.
+  - The action is set down together with its counterclaims and crossclaims.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.trial-and-evidence
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.trial-record-content-certificate-and-updates
+  - relation: affects
+    target_kind: issue
+    target_id: issue.pleading-delivery-periods-and-close
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-48.01
+completeness_items:
+  - Every party, pleading-close, default, readiness, and claim-inclusion condition.
+limits:
+  - >-
+    This room does not determine whether pleadings closed, whether a party is
+    in default or ready, or whether a related claim belongs in the action.
+  - >-
+    It does not prepare a trial record, set down an action, cure default,
+    schedule a trial, or decide trial readiness in fact.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK445

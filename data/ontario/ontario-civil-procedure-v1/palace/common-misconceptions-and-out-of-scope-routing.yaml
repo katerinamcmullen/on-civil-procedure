@@ -1,0 +1,57 @@
+issue_id: issue.common-misconceptions-and-out-of-scope-routing
+name: Common misconceptions and out-of-scope routing
+scope: >-
+  Questions whose wording assumes a procedural effect or whose subject may sit
+  outside this Ontario Superior Court civil-procedure candidate, for routing to
+  a relevant room or an express refusal without supplying a correcting legal
+  answer.
+aliases:
+  - procedural misconception screening
+  - wrong court or process
+  - civil procedure scope check
+  - unsupported legal assumption
+stages:
+  - intake
+  - throughout the proceeding
+postures:
+  - the court, proceeding type, or procedural lane is unclear
+  - a legal or procedural effect is assumed rather than established
+  - participation by a person not already a party is assumed
+  - settlement is assumed to have ended every claim or court step
+entry_cues:
+  - whether the request concerns this Superior Court civil-procedure candidate
+  - whether the matter instead concerns family, criminal, Small Claims, tribunal, or another process
+  - whether a person is assumed to be a party without a participation analysis
+  - whether an offer or agreement is assumed to have ended the proceeding
+  - whether the user seeks a legal answer that a skeleton room cannot provide
+misconception_cues:
+  - the affected person is automatically a party
+  - using the wrong name means the proceeding cannot continue
+  - we agreed to settle so every claim and court step ended automatically
+rule_groups:
+  - "69"
+  - "70"
+  - "71"
+  - "78"
+edges:
+  - relation: affects
+    target_kind: issue
+    target_id: issue.parties-and-joinder
+  - relation: affects
+    target_kind: issue
+    target_id: issue.settlement-and-offers
+limits:
+  - >-
+    This room only compares a request with the published scope of this
+    candidate. It does not decide legal jurisdiction, select the correct court
+    or process, validate or correct an assumed legal effect, or answer the
+    underlying procedural question.
+  - >-
+    It does not provide family, criminal, Small Claims, tribunal, administrative,
+    or other specialized-process guidance, and it does not infer a route from a
+    user's label alone.
+coverage: skeleton
+as_of_date: 2026-07-30
+verified_on: 2026-08-04
+verification_status: needs_review
+official_source: https://www.ontario.ca/laws/regulation/900194

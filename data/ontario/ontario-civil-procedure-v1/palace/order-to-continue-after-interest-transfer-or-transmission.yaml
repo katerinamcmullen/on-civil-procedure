@@ -1,0 +1,57 @@
+issue_id: issue.order-to-continue-after-interest-transfer-or-transmission
+name: Order to continue after interest transfer or transmission
+scope: >-
+  Affidavit, requisition, without-notice, and prompt-service procedure for an
+  order to continue after a pending-party interest or liability change under
+  Rule 11.02.
+aliases:
+  - affidavit verifies transfer transmission order continue
+  - interested person requisition registrar without notice
+  - continuation order serve every other party forthwith
+  - successor party continue pending proceeding
+stages:
+  - obtaining and serving an order to continue
+postures:
+  - a transfer or transmission occurred while the proceeding was pending
+  - an interested person can verify the change by affidavit
+  - a registrar continuation order is sought without notice
+  - the order has been obtained and requires service
+entry_cues:
+  - file affidavit verifying interest or liability change
+  - obtain registrar order on requisition
+  - no notice to another party before order
+  - serve order forthwith on every other party
+governing_tests:
+  - Did the transfer or transmission occur while the proceeding was pending?
+  - Is the requester an interested person?
+  - Does the filed affidavit verify the interest or liability change?
+  - Was the continuation order obtained from the registrar on requisition without notice?
+  - Was the order served forthwith on every other party?
+factual_forks:
+  - The registrar route is available to any interested person on the verifying affidavit.
+  - No notice is required before obtaining the order.
+  - Every other party must receive the resulting order forthwith.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.party-interest-transfer-or-transmission-stay
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-11.02
+completeness_items:
+  - >-
+    Trigger, requester, affidavit, requisition, registrar, and no-notice route
+    under subrule 11.02 (1).
+  - Every-other-party and forthwith service requirements under subrule 11.02 (2).
+limits:
+  - >-
+    This room does not determine interest, verification, requester standing,
+    affidavit sufficiency, registrar authority, service, or continuation effect.
+  - >-
+    It does not prepare or file an affidavit, requisition, obtain or issue an
+    order, give notice, serve, or continue a proceeding.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK97

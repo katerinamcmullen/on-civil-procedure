@@ -1,0 +1,144 @@
+rule_group_id: rule-group.family-rules-22
+authority_id: authority.family-law-rules
+number: '22'
+title: ADMISSION OF FACTS
+order: 30
+status: in_force
+official_locator: https://www.ontario.ca/laws/regulation/990114#BK58
+provisions:
+- number: '22'
+  title: Admission of facts
+  order: 30
+  status: in_force
+  text: |-
+    Meaning of admission that document genuine
+    22. (1) An admission that a document is genuine is an admission,
+    (a) if the document is said to be an original, that it was written, signed or sealed as it appears to have been;
+    (b) if it is said to be a copy, that it is a complete and accurate copy; and
+    (c) if it is said to be a copy of a document that is ordinarily sent from one person to another (for example, a letter, fax or electronic message), that it was sent as it appears to have been sent and was received by the person to whom it is addressed. O. Reg. 114/99, r. 22 (1).
+    Request to admit
+    (2) At any time, by serving a request to admit (Form 22) on another party, a party may ask the other party to admit, for purposes of the case only, that a fact is true or that a document is genuine. O. Reg. 114/99, r. 22 (2).
+    Copy of document to be attached
+    (3) A copy of any document mentioned in the request to admit shall be attached to it, unless the other party already has a copy or it is impractical to attach a copy. O. Reg. 114/99, r. 22 (3).
+    Response required within 20 days
+    (4) The party on whom the request to admit is served is considered to have admitted, for purposes of the case only, that the fact is true or that the document is genuine, unless the party serves a response (Form 22A) within 20 days,
+    (a) denying that a particular fact mentioned in the request is true or that a particular document mentioned in the request is genuine; or
+    (b) refusing to admit that a particular fact mentioned in the request is true or that a particular document mentioned in the request is genuine, and giving the reasons for each refusal. O. Reg. 114/99, r. 22 (4).
+    Withdrawing admission
+    (5) An admission that a fact is true or that a document is genuine (whether contained in a document served in the case or resulting from subrule (4)), may be withdrawn only with the other party’s consent or with the court’s permission. O. Reg. 114/99, r. 22 (5).
+  text_sha256: c9afa53ab579eace5b00c4bebd471f08e37a33df20ec663627ff7844bb35dedd
+  official_locator: https://www.ontario.ca/laws/regulation/990114#BK59
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 22 (1)
+    heading: Meaning of admission that document genuine
+    heading_source_line: 1
+    text: 22. (1) An admission that a document is genuine is an admission,
+    text_sha256: 9ce842f470e839ef7373f6120fdb63996802f098c61f93ace227b94f601d5467
+    source_lines:
+    - 2
+  - key: subrule-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1
+    pinpoint: rule 22 (1) (a)
+    text: (a) if the document is said to be an original, that it was written, signed or sealed as it appears
+      to have been;
+    text_sha256: f689aa55682d7448ffd37717881f2f69dde4b301096c0723219ef87da5c87489
+    source_lines:
+    - 3
+  - key: subrule-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1
+    pinpoint: rule 22 (1) (b)
+    text: (b) if it is said to be a copy, that it is a complete and accurate copy; and
+    text_sha256: ab00f234cb352b9903bca95e001001cad3262cf5fa44e30f3eab2f3560365e99
+    source_lines:
+    - 4
+  - key: subrule-1.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-1
+    pinpoint: rule 22 (1) (c)
+    text: (c) if it is said to be a copy of a document that is ordinarily sent from one person to another
+      (for example, a letter, fax or electronic message), that it was sent as it appears to have been
+      sent and was received by the person to whom it is addressed. O. Reg. 114/99, r. 22 (1).
+    text_sha256: eb0c34ac2016484dbe0fc7bebabce5022613d1844bf2a1483a2ca218cec6f3d4
+    source_lines:
+    - 5
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 22 (2)
+    heading: Request to admit
+    heading_source_line: 6
+    text: (2) At any time, by serving a request to admit (Form 22) on another party, a party may ask the
+      other party to admit, for purposes of the case only, that a fact is true or that a document is genuine.
+      O. Reg. 114/99, r. 22 (2).
+    text_sha256: 318e0392af711ed16ad206fbb09e1d1d027e1058f68268b4538558b87363b3ad
+    source_lines:
+    - 7
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 22 (3)
+    heading: Copy of document to be attached
+    heading_source_line: 8
+    text: (3) A copy of any document mentioned in the request to admit shall be attached to it, unless
+      the other party already has a copy or it is impractical to attach a copy. O. Reg. 114/99, r. 22
+      (3).
+    text_sha256: 8b88ec38c2090665d38a269e832c54da219008746c804369c907028fa9be544a
+    source_lines:
+    - 9
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 22 (4)
+    heading: Response required within 20 days
+    heading_source_line: 10
+    text: (4) The party on whom the request to admit is served is considered to have admitted, for purposes
+      of the case only, that the fact is true or that the document is genuine, unless the party serves
+      a response (Form 22A) within 20 days,
+    text_sha256: 71dc2b87819bc9b6dd8bde4980d055ff52d95bca16b3738730a6bec4e9a42e5d
+    source_lines:
+    - 11
+  - key: subrule-4.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-4
+    pinpoint: rule 22 (4) (a)
+    text: (a) denying that a particular fact mentioned in the request is true or that a particular document
+      mentioned in the request is genuine; or
+    text_sha256: 833f2d466ee3a29df9b7e38c1da942ca015fc40326dc18a7976864cef9596c85
+    source_lines:
+    - 12
+  - key: subrule-4.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-4
+    pinpoint: rule 22 (4) (b)
+    text: (b) refusing to admit that a particular fact mentioned in the request is true or that a particular
+      document mentioned in the request is genuine, and giving the reasons for each refusal. O. Reg. 114/99,
+      r. 22 (4).
+    text_sha256: e5365dd117eb7508e6591dc2974f8aa2442f7d98cff69c4f177c5ed7715082ff
+    source_lines:
+    - 13
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 22 (5)
+    heading: Withdrawing admission
+    heading_source_line: 14
+    text: (5) An admission that a fact is true or that a document is genuine (whether contained in a document
+      served in the case or resulting from subrule (4)), may be withdrawn only with the other party’s
+      consent or with the court’s permission. O. Reg. 114/99, r. 22 (5).
+    text_sha256: d49a2f5124d376f04d5ecc03d4e9d775074c7098c7f3f3a6598f4e4899f5d054
+    source_lines:
+    - 15
+as_of_date: 2026-08-26
+verified_on: 2026-08-30
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/990114#BK58

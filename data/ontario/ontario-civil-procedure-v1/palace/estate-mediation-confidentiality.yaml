@@ -1,0 +1,48 @@
+issue_id: issue.estate-mediation-confidentiality
+name: Estate mediation confidentiality
+scope: >-
+  Without-prejudice treatment of session communications and mediator notes and
+  records under Rules 75.1.11 and 75.2.08.
+aliases:
+  - estate mediation confidentiality
+  - without prejudice mediation communications
+  - mediator notes and records
+  - court-ordered estate mediation confidentiality
+stages:
+  - conducting and concluding mediation
+postures:
+  - a participant considers the status of a communication or mediator record
+entry_cues:
+  - communications at mediation session
+  - mediator notes and records
+  - deemed settlement discussions
+governing_tests:
+  - Was the communication made at the mediation session?
+  - Is the material a mediator note or record?
+  - What follows from deemed without-prejudice settlement-discussion status?
+factual_forks:
+  - The rule covers both session communications and the mediator’s notes and records.
+edges:
+  - relation: affects
+    target_kind: issue
+    target_id: issue.estate-mediation-attendance-and-settlement-authority
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-75.1.11
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-75.2.08
+completeness_items:
+  - Covered communications, records, and deemed status under Rules 75.1.11 and 75.2.08.
+limits:
+  - >-
+    This room does not determine the wider law of settlement privilege,
+    admissibility, waiver, exceptions, or the treatment of material outside
+    the stated categories.
+  - >-
+    It does not disclose, withhold, or rule on evidence.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK718

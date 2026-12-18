@@ -1,0 +1,56 @@
+issue_id: issue.directed-trial-of-issue-rule-48-route
+name: Directed trial of issue Rule 48 route
+scope: >-
+  Rule 48.13's application of Rules 48.01 to 48.12 when the court directs trial
+  of an issue in any proceeding, subject to a contrary court order.
+aliases:
+  - Rule 48.13 directed trial of issue
+  - Rule 48 applies to court-directed issue trial
+  - any proceeding trial of issue listing procedure
+  - court orders otherwise Rule 48
+stages:
+  - after the court directs trial of an issue
+postures:
+  - an issue rather than an entire action has been directed to trial
+  - the originating proceeding may not otherwise be an action
+  - the court may order a different listing route
+entry_cues:
+  - court-directed trial of issue
+  - Rules 48.01 to 48.12 apply
+  - contrary court order
+governing_tests:
+  - Has the court directed trial of an issue in the proceeding?
+  - Which Rules 48.01 to 48.12 requirements are engaged by that route?
+  - Has the court ordered otherwise?
+factual_forks:
+  - The rule extends the ordinary trial-listing sequence to any directed issue trial.
+  - A court order may displace that sequence.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.trial-and-evidence
+  - relation: affects
+    target_kind: issue
+    target_id: issue.motion-conversion-and-trial-of-issue
+  - relation: affects
+    target_kind: issue
+    target_id: issue.application-disposition-and-trial-direction
+  - relation: affects
+    target_kind: issue
+    target_id: issue.separate-issue-hearing
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-48.13
+completeness_items:
+  - Proceeding scope, directed-issue trigger, incorporated range, and order exception.
+limits:
+  - >-
+    This room does not determine whether an issue should be tried, which
+    incorporated requirement applies, or what a contrary order means.
+  - >-
+    It does not direct, list, schedule, or conduct an issue trial or make an order.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK456

@@ -1,0 +1,59 @@
+issue_id: issue.pretrial-report-certification-and-lawyer-undertaking
+name: Pre-trial report, certification, and lawyer undertaking
+scope: >-
+  Rule 50.08's required report contents and record copy, party or lawyer
+  certification, and counsel's undertaking to advise the client.
+aliases:
+  - Rule 50.08 pre-trial conference report
+  - remaining steps time anticipated trial length
+  - report placed with trial or application record
+  - certify understands report ready on fixed date
+  - lawyer undertakes advise party
+stages:
+  - immediately after the pre-trial conference
+  - preparing for the fixed trial or hearing date
+postures:
+  - the presider completes the conference report
+  - a party or lawyer certifies the record copy
+  - counsel must advise the represented party
+entry_cues:
+  - readiness steps and time needed
+  - anticipated hearing length and relevant matters
+  - understanding and readiness acknowledgement
+  - lawyer undertaking on contents and fixed-date obligation
+governing_tests:
+  - >-
+    Does the report identify remaining steps, their time, expected hearing
+    length, and other relevant matters?
+  - Was a copy placed with the trial or application record?
+  - Did each party or lawyer certify understanding and the obligation to be ready?
+  - Did each representing lawyer undertake to advise the party of both subjects?
+factual_forks:
+  - Report contents address preparation and the eventual hearing.
+  - Either the party or lawyer may provide the certificate.
+  - A representing lawyer separately owes the court an undertaking to advise the client.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.trial-and-evidence
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.pretrial-confidentiality-and-presiding-judge-separation
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-50.08
+completeness_items:
+  - Every report subject, presider, completion, copy, and destination element.
+  - Every certifier, understanding, acknowledgement, undertaking, and advice element.
+limits:
+  - >-
+    This room does not identify remaining steps, estimate time, assess relevance,
+    establish understanding, determine readiness, or evaluate an undertaking.
+  - >-
+    It does not prepare, certify, sign, place, or amend a report, advise a party,
+    undertake to the court, schedule, or conduct a hearing.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK483

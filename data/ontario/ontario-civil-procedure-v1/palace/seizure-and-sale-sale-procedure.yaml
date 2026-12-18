@@ -1,0 +1,60 @@
+issue_id: issue.seizure-and-sale-sale-procedure
+name: Seizure-and-sale sale procedure
+scope: >-
+  Notice and advertising for personal-property and land sales, land-sale
+  waiting periods and notice contents, adjournment and post-expiry completion,
+  and an abortive sale under subrules 60.07 (16) to (25).
+aliases:
+  - Rule 60.07 personal property sale
+  - seizure-and-sale land waiting periods and notice
+  - abortive sheriff sale
+stages:
+  - after property seizure
+  - before a sheriff sale
+  - after adjournment, writ expiry, or an unsuccessful sale
+postures:
+  - seized personal property is to be sold
+  - the creditor seeks sale of land
+  - the sheriff adjourns to pursue the best obtainable price
+  - land-sale notice was published before writ expiry
+  - property remains unsold for want of buyers
+entry_cues:
+  - ten-day personal-property sale notice
+  - four-month step and six-month land-sale waits
+  - thirty-day land notice, Gazette publication, advertising, and posting
+  - sale-notice contents, adjournment, expiry, and abortive sale
+governing_tests:
+  - Is personal property or land being sold and which notice regime applies?
+  - When was the writ filed or re-filed and have the land waiting periods elapsed?
+  - Were all required recipients, publication, advertising, posting, and notice contents covered?
+  - Was the sale adjourned, completed after expiry, or unsuccessful for want of buyers?
+factual_forks:
+  - Personal-property sale uses a ten-day recipient notice plus public advertising.
+  - Land-sale steps, the sale itself, and three forms of sale notice use distinct periods and requirements.
+  - Pre-expiry Gazette publication preserves completion after writ expiry.
+  - An abortive sale permits a written creditor instruction for a best-price method.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.enforcement
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-60.07
+completeness_items:
+  - Personal-property sale notice and advertising under subrule 60.07 (16).
+  - Land-sale waiting periods, notice measures, and contents under subrules 60.07 (17) to (20).
+  - Adjournment and post-expiry completion under subrules 60.07 (21) and (22).
+  - Abortive-sale notice and instruction under subrules 60.07 (23) and (24); subrule (25) is revoked.
+limits:
+  - >-
+    This room does not calculate a waiting or notice period, decide whether
+    advertising is likely to realize the best price, value property, or
+    determine whether an adjournment or alternate sale method is appropriate.
+  - >-
+    It does not prepare, send, publish, advertise, or post notice; conduct,
+    adjourn, or complete a sale; or instruct the sheriff.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK589

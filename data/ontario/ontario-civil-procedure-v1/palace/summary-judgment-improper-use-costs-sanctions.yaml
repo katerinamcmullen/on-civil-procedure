@@ -1,0 +1,48 @@
+issue_id: issue.summary-judgment-improper-use-costs-sanctions
+name: Summary-judgment improper-use costs sanctions
+scope: >-
+  Substantial-indemnity motion costs for unreasonable or delay-motivated bad
+  faith use of summary judgment under Rule 20.06.
+aliases:
+  - summary judgment substantial indemnity costs
+  - unreasonable making or responding motion
+  - bad faith purpose delay costs sanction
+stages:
+  - determining costs after a summary-judgment motion
+postures:
+  - a party made or responded to the motion unreasonably
+  - a party acted in bad faith to delay the proceeding
+entry_cues:
+  - improper use of summary judgment
+  - fixed motion costs
+  - substantial indemnity basis
+governing_tests:
+  - Did the party act unreasonably in making or responding to the motion?
+  - Did the party act in bad faith for the purpose of delay?
+  - Should the court fix and order substantial-indemnity motion costs?
+factual_forks:
+  - Unreasonable conduct and delay-motivated bad faith are alternative grounds.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.summary-judgment-movants-timing-and-scope
+  - relation: affects
+    target_kind: issue
+    target_id: issue.costs-discretion-and-factors
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-20.06
+completeness_items:
+  - Both misconduct grounds, cost fixing, payment order, and indemnity basis.
+limits:
+  - >-
+    This room does not determine reasonableness, bad faith, purpose, costs
+    entitlement, indemnity basis, amount, or litigation strategy.
+  - >-
+    It does not investigate conduct, make submissions, fix or order costs,
+    require payment, or make an order.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK177

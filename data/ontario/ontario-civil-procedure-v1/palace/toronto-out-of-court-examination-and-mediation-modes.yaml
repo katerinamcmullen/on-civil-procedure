@@ -1,0 +1,75 @@
+issue_id: issue.toronto-out-of-court-examination-and-mediation-modes
+name: Toronto out-of-court examination and mediation modes
+scope: >-
+  Agreement and directions routes for the attendance method of Toronto Rule 34
+  examinations and Rule 24.1, 75.1, or 75.2 mediations.
+stages:
+  - setting the mode of a Toronto out-of-court examination or mediation
+postures:
+  - required participants agree or disagree on a mode
+  - the step is a Rule 34 examination or Rule 24.1 mediation
+  - the step is a Rule 75.1 or 75.2 estate mediation
+factual_forks:
+  - Participant agreement may set the mode.
+  - Rule 34 and Rule 24.1 disagreements use a Rule 50.13 case conference.
+  - Rule 75.1 and 75.2 disagreements use the corresponding directions motion.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: affects
+    target_kind: issue
+    target_id: issue.method-of-attendance-and-objections
+  - relation: affects
+    target_kind: issue
+    target_id: issue.oral-examination-reexamination-and-objections
+  - relation: affects
+    target_kind: issue
+    target_id: issue.mandatory-action-mediation-geographic-and-transfer-scope
+  - relation: affects
+    target_kind: issue
+    target_id: issue.mandatory-estate-mediation-directions
+  - relation: affects
+    target_kind: issue
+    target_id: issue.court-ordered-estate-mediation-directions
+  - relation: affects
+    target_kind: issue
+    target_id: issue.rule-50-case-conference-route-agenda-and-powers
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-civil-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-civil-65-out-of-court-modes
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-1.08
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-50.13
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-75.1.05
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-75.2.03
+completeness_items:
+  - Agreement route for each listed examination and mediation.
+  - Rule 50.13 route for Rule 34 examinations and Rule 24.1 mediation.
+  - Rule 75.1.05 and 75.2.03 directions routes for estate mediation.
+limits:
+  - >-
+    This room does not classify a step, determine participant agreement, select
+    a mode, or decide which direction should issue.
+  - >-
+    It does not request, move for, schedule, conduct, or decide a conference,
+    examination, or mediation, and it does not link an official form.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-toronto-region/#D5_Presumptive_Mode_of_Proceedings

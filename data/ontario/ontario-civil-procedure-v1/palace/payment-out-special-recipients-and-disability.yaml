@@ -1,0 +1,70 @@
+issue_id: issue.payment-out-special-recipients-and-disability
+name: Payment out special recipients and disability
+scope: >-
+  Payment at majority, direct lawyer payment, a deceased payee's personal
+  representative, disability motions, institutional procedure, costs, minor
+  support delivery, and transition under Rule 72.03 (7) to (15).
+aliases:
+  - Rule 72.03 special payment out
+  - court money for person under disability
+  - payment to lawyer or personal representative
+stages:
+  - establishing the proper recipient
+  - moving for disability-related payment
+  - paying costs or minor support
+  - applying the transitional regime
+postures:
+  - a formerly minor party has reached majority
+  - costs money may be paid directly to the party's lawyer
+  - the named recipient has died
+  - court money is credited to a person under disability
+  - the Children’s Lawyer or Public Guardian and Trustee brings the motion
+  - money remains held by the registrar under the transition
+entry_cues:
+  - proof of identity and age of majority
+  - party affidavit consenting to direct lawyer payment
+  - proof of death and personal-representative authority
+  - motion by or on notice to protective official
+  - minor support cheque and pre-transition registrar money
+governing_tests:
+  - Which special recipient or disability route applies?
+  - Has identity, majority, party consent, death, or representative authority been proved as required?
+  - Which protective official is the litigation guardian or must receive notice?
+  - Does the institutional without-notice and affidavit exception apply?
+  - Did the judge direct fixed costs to the lawyer or did the minor-support cheque route apply?
+  - Is the money governed by the former Rule 72 transitional regime?
+factual_forks:
+  - Majority, lawyer, and deceased-payee routes require different proof.
+  - The proper protective official depends on whether the Public Guardian and Trustee is litigation guardian.
+  - Institutional motions may proceed without notice unless ordered otherwise, while other motions require the prescribed supporting affidavit.
+  - Money still held by the registrar may remain governed by the former rule.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.payment-out-under-order-report-or-consent
+  - relation: affects
+    target_kind: issue
+    target_id: issue.forum-and-litigation-guardian-costs
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-72.03
+completeness_items:
+  - Majority request and proof under subrule 72.03 (7).
+  - Direct lawyer payment and party-consent affidavit under subrule 72.03 (8).
+  - Deceased payee's personal representative route under subrule 72.03 (9).
+  - Disability motion, protective official, supporting affidavit, and notice exception under subrules 72.03 (10) to (12).
+  - Costs direction and minor-support cheque route under subrules 72.03 (13) and (14).
+  - Registrar-held money transition under subrule 72.03 (15).
+limits:
+  - >-
+    This room does not determine identity, majority, disability, litigation-
+    guardian status, personal-representative authority, consent, entitlement,
+    support needs, or transition facts.
+  - >-
+    It does not prepare proof or affidavits, calculate costs, bring a motion,
+    order payment, obtain or send a cheque, or model forms.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK662

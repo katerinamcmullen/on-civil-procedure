@@ -1,0 +1,78 @@
+authority_id: authority.fca-administrative-form-content
+provision_id_prefix: provision.fca-administrative-form-content
+authority_kind: court_form_instructions
+title: Federal Court of Appeal administrative form text
+citation: Federal Court of Appeal, Forms
+official_url: https://www.fca-caf.ca/en/pages/how-to-proceed-in-the-court/forms
+provisions:
+- provision_id: provision.fca-administrative-form-content.audio-recording-request
+  authority_id: authority.fca-administrative-form-content
+  pinpoint: Audio recording request form
+  heading: Request Form for Access to Digital Audio Recordings of Federal Court of Appeal Hearings
+  text: 'Request Form for Access to Digital Audio Recordings of Federal Court of Appeal Hearings. Official
+    PDF: https://www.fca-caf.ca/Content/assets/pdf/base/Request-Form-for-Access-to-Digital-Audio-Recordings-of-Federal-Court-of-Appeal-Hearings.pdf.
+    Source document SHA-256: fa2d07e0ceb4d8b7d990b77c35b84fbf1ed7541729b3fbdb9ab0d5f02a7b00e1; extracted
+    text SHA-256: 65d11269051c3e80a9e458677f327dbbc790f3d2d4d1a01641879a5384510813.'
+  text_sha256: 29e164fbcbf60860f3eb6e8d6d44e4497ac91a4d1b78d4c43e8775062fd66d79
+  official_locator: https://www.fca-caf.ca/Content/assets/pdf/base/Request-Form-for-Access-to-Digital-Audio-Recordings-of-Federal-Court-of-Appeal-Hearings.pdf
+  as_of_date: 2026-09-02
+  verified_on: 2026-09-02
+  verification_status: verified
+  official_source: https://www.fca-caf.ca/Content/assets/pdf/base/Request-Form-for-Access-to-Digital-Audio-Recordings-of-Federal-Court-of-Appeal-Hearings.pdf
+- provision_id: provision.fca-administrative-form-content.audio-recording-request.part-001
+  authority_id: authority.fca-administrative-form-content
+  parent_provision_id: provision.fca-administrative-form-content.audio-recording-request
+  pinpoint: Audio recording request form — part 1
+  text: |-
+    REQUESTER INFORMATION
+    Please check the appropriate box:
+    ☐ Party/Solicitor of Record
+    ☐ Member of the public
+    ☐ Member of media
+    ☐ Representative of the tribunal whose decision is under appeal/review
+    Surname: Given name: Title:
+    Organization (if applicable):
+    Street Address:
+    City: Province: Postal Code:
+    Telephone Number: E-mail Address:
+    NATURE OF THE REQUEST
+    (please check the appropriate box)
+    ☐ Request to listen to an audio recording ☐ Request for a copy of an audio recording
+    (Court order required for members of the
+    public and members of media)
+    CASE INFORMATION
+    Court File Number:
+    Case Name:
+    Date(s) of Hearing:
+    INFORMATION ON REQUEST FOR COPY OF DIGITAL RECORDING
+    (please check the appropriate box)
+    ☐ Preparation of transcripts
+    ☐ Client information
+    ☐ Media (non-broadcast) – note verification / research tool / similar use
+    ☐ Media (broadcast) – Please specify if you wish to broadcast the recording in whole or in part and
+    provide a description of the intended broadcast use
+    ___________________________________________
+    ☐ Other use (please specify the use you wish to make of the recording)
+    ___________________________
+    FEES PAYABLE FOR DIGITAL RECORDING
+    A person requesting a digital recording of all or part of any day of a proceeding from the Registry shall
+    pay $15 per recording. No fee is required to listen to an audio recording.
+    UNDERTAKING TO THE FEDERAL COURT OF APPEAL FOR ACCESS TO AN AUDIO
+    RECORDING
+    Restrictions on Use of Audio Recordings of Federal Court of Appeal Proceedings – Copyright in
+    audio recordings shall vest in and remain the property of His Majesty the King in right of Canada.
+    Reproduction, broadcast or distribution of any audio recording of Federal Court of Appeal proceedings
+    is prohibited.
+    The requester undertakes not to reproduce, broadcast or distribute the copy of the audio recording
+    provided in accordance with this request.
+    Signature __________________________________ Date ____________________________________
+  text_sha256: 65d11269051c3e80a9e458677f327dbbc790f3d2d4d1a01641879a5384510813
+  official_locator: https://www.fca-caf.ca/Content/assets/pdf/base/Request-Form-for-Access-to-Digital-Audio-Recordings-of-Federal-Court-of-Appeal-Hearings.pdf
+  as_of_date: 2026-09-02
+  verified_on: 2026-09-02
+  verification_status: verified
+  official_source: https://www.fca-caf.ca/Content/assets/pdf/base/Request-Form-for-Access-to-Digital-Audio-Recordings-of-Federal-Court-of-Appeal-Hearings.pdf
+as_of_date: 2026-09-02
+verified_on: 2026-09-02
+verification_status: verified
+official_source: https://www.fca-caf.ca/en/pages/how-to-proceed-in-the-court/forms

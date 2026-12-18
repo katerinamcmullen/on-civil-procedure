@@ -1,0 +1,63 @@
+issue_id: issue.east-region-long-matter-triage-and-special-appointment
+name: East Region long-matter triage and special appointment
+scope: >-
+  The local-centre triage route for long motions and applications, Ottawa
+  Associate Judge responsibility, special-appointment confirmation, and consent
+  adjournment or rescheduling approval.
+stages:
+  - obtaining and maintaining a long-motion or application date in the East Region
+postures:
+  - a matter exceeds the short-matter threshold or local direction
+  - an Ottawa long matter requires triage or case management
+  - a special appointment is booked or a consent change is requested
+factual_forks:
+  - Each judicial centre uses its own local triage and date procedure.
+  - Ottawa long-matter triage and case management belongs to Associate Judges.
+  - A special appointment must be confirmed.
+  - A consent change still requires approval from the designated judge.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.east-region-motion-and-application-confirmation
+  - relation: affects
+    target_kind: issue
+    target_id: issue.motion-county-and-hearing-date
+  - relation: affects
+    target_kind: issue
+    target_id: issue.application-place-date-and-counterapplication
+  - relation: affects
+    target_kind: issue
+    target_id: issue.case-management-conferences
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-east-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-east-pd-19-to-20-civil-part-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-east-pd-26-long-matter-triage
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-east-pd-28-to-29-special-appointment
+completeness_items:
+  - Local-centre triage, case-management, and date procedures.
+  - Ottawa Associate Judge responsibility.
+  - Special-appointment confirmation.
+  - Approval for consent adjournment or rescheduling.
+limits:
+  - >-
+    This room does not classify a matter, interpret a local direction, conduct
+    triage, select a date, or decide whether a consent change is approved.
+  - >-
+    It does not request, book, confirm, adjourn, reschedule, case manage, or
+    hear a matter.
+coverage: reviewed
+as_of_date: 2025-06-30
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/practice-direction-for-the-east-region/#C_Long_Motions_and_Applications_over_1_hour_or_the_length_specified_in_a_local_direction

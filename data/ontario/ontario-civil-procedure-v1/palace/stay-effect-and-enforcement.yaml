@@ -1,0 +1,73 @@
+issue_id: issue.stay-effect-and-enforcement
+name: Stay effect and enforcement
+scope: >-
+  Prohibited steps, order and costs exceptions, writ issuance and filing,
+  sheriff directions, ordinary stay certificates, and security under the civil
+  portions of Rule 63.03.
+aliases:
+  - Rule 63.03 effect of stay
+  - writ may issue but sheriff cannot enforce
+  - certificate of stay stops enforcement
+stages:
+  - while an order is stayed
+  - issuing or filing a writ during the stay
+  - filing a stay certificate with the sheriff
+postures:
+  - a party proposes a step under or to enforce the stayed order
+  - the order is being settled, issued, entered, or its costs assessed
+  - a writ is issued or filed but enforcement has not begun
+  - a party seeks to set aside the writ issue or filing upon security
+entry_cues:
+  - no steps under stayed order
+  - order entry and costs assessment still permitted
+  - no instruction or direction to sheriff
+  - certificate filed and sheriff stops enforcement
+governing_tests:
+  - Is the proposed step barred by subrule 63.03 (1) or permitted by judicial order or subrule (2) or (3)?
+  - Is the distinction between writ issuance or filing and sheriff enforcement preserved?
+  - Was the applicable stay certificate requisitioned and filed with the sheriff?
+  - Has satisfactory security been offered on a motion to set aside writ issuance or filing?
+factual_forks:
+  - Order settlement, issuance, entry, and costs assessment remain available during the stay.
+  - Writ issuance and filing remain available, but sheriff enforcement directions do not.
+  - Filing the ordinary stay certificate prevents the sheriff from commencing or continuing enforcement until the stay ends.
+  - Satisfactory security permits a judicial route to set aside writ issue or filing.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.appeals-and-review
+  - relation: affects
+    target_kind: issue
+    target_id: issue.enforcement
+  - relation: affects
+    target_kind: issue
+    target_id: issue.order-settlement-and-signing
+  - relation: affects
+    target_kind: issue
+    target_id: issue.costs-assessment-initiation
+  - relation: affects
+    target_kind: issue
+    target_id: issue.seizure-and-sale-issuance
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-63.03
+completeness_items:
+  - General bar and judicial or Rule exceptions under subrule 63.03 (1).
+  - Order mechanics and costs assessment under subrule 63.03 (2).
+  - Writ issuance, filing, and sheriff-direction boundary under subrule 63.03 (3).
+  - Ordinary stay certificate and requisition under subrules 63.03 (4) and (5).
+  - Writ issue or filing set-aside for satisfactory security under subrule 63.03 (6).
+limits:
+  - >-
+    This room does not decide whether a stay exists or remains effective,
+    whether a proposed step is enforcement, whether a sheriff is satisfied, or
+    whether security is satisfactory.
+  - >-
+    It does not issue or file a writ or certificate, direct a sheriff, enforce
+    an order, or cover the tribunal-specific certificate route in subrules
+    63.03 (5.1) and (5.2).
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK631

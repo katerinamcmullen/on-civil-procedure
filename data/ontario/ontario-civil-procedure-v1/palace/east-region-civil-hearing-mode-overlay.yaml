@@ -1,0 +1,60 @@
+issue_id: issue.east-region-civil-hearing-mode-overlay
+name: East Region civil hearing-mode overlay
+scope: >-
+  The East Region civil event table and regional meaning of virtual, in-person,
+  and hybrid appearances, routed into the shared provincial hearing-mode rooms.
+stages:
+  - identifying the presumptive mode for an East Region civil event
+postures:
+  - a civil conference, motion, application, scheduling appearance, trial, or appeal is scheduled
+factual_forks:
+  - Trials, long motions and applications, and appeals to an SCJ judge are in person.
+  - Conferences, case management, assignment court, and short motions are virtual.
+  - Consent and unopposed motions are in writing.
+  - An approved local directive or notice may add or alter regional detail.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.east-region-hearing-mode-change-request
+  - relation: affects
+    target_kind: issue
+    target_id: issue.provincial-civil-hearing-mode-framework
+  - relation: affects
+    target_kind: issue
+    target_id: issue.provincial-conference-and-scheduling-hearing-modes
+  - relation: affects
+    target_kind: issue
+    target_id: issue.provincial-motion-and-application-hearing-modes
+  - relation: affects
+    target_kind: issue
+    target_id: issue.provincial-trial-and-assessment-hearing-modes
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-east-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-east-pd-civil-mode-table
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-east-pd-1-and-4-to-5-mode-context
+completeness_items:
+  - Every civil event and presumptive mode in the East Region table.
+  - Regional virtual, in-person, and approved-hybrid meanings.
+  - Shared provincial qualifications and event-specific standards.
+  - Route to the regional procedure for requesting another mode.
+limits:
+  - >-
+    This room does not classify an event, select a mode, resolve a local
+    direction, or decide whether a different mode should apply.
+  - >-
+    It does not schedule, change, adjourn, or conduct a proceeding or provide
+    appearance details.
+coverage: reviewed
+as_of_date: 2026-03-17
+verified_on: 2026-08-13
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/practice-direction-for-the-east-region/#A_Presumptive_Modes_of_Appearance

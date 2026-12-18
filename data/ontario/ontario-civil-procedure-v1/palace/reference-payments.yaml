@@ -1,0 +1,54 @@
+issue_id: issue.reference-payments
+name: Payments directed on a reference
+scope: >-
+  Payment into a financial institution, payment out, joint-credit controls,
+  money belonging to a minor, and payment to creditors under Rule 55.05.
+aliases:
+  - Rule 55.05 direction for payment of money
+  - payment into or out of court on a reference
+  - reference payment to creditors or a minor
+stages:
+  - payment direction
+  - payment into court
+  - payment out
+postures:
+  - the referee directs payment at a specified time and place
+  - money is held to the joint credit of a party and the Accountant
+  - money in court appears to belong to a minor
+  - allowed creditor claims are to be paid out of court
+entry_cues:
+  - Rule 55.05 payment direction and payment out
+  - joint credit with the Accountant
+  - minor's money or payments to creditors
+governing_tests:
+  - To whose credit must the directed payment be made?
+  - Has the required verified consent or referee order been produced for joint-credit payment out?
+  - Does money in court belong to a minor?
+  - Has the person with carriage deposited the order or report and notified each creditor?
+factual_forks:
+  - A payment directed into an institution may be credited solely to the entitled party or jointly with the Accountant.
+  - Joint-credit payment out follows either the verified-consent route or a referee-order route.
+  - Minor and creditor payments require additional recorded or notice information.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.judgment-orders-and-costs
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-55.05
+completeness_items:
+  - Financial-institution credit and payment-out selection under subrules 55.05 (1) and (2).
+  - Joint-credit payment-out controls under subrule 55.05 (3).
+  - Minor information and creditor-payment procedure under subrules 55.05 (4) and (5).
+limits:
+  - >-
+    This room does not direct or authorize a payment, determine entitlement,
+    establish consent, or decide whether a referee order should be made.
+  - >-
+    It does not supply creditor notices, establish a minor's age or address,
+    select a financial institution, or execute payment through the Accountant.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK536

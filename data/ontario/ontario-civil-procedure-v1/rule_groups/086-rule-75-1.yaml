@@ -1,0 +1,910 @@
+rule_group_id: rule-group.rules-75.1
+authority_id: authority.rules-of-civil-procedure
+number: '75.1'
+title: MANDATORY MEDIATION — ESTATES, TRUSTS AND SUBSTITUTE DECISIONS
+order: 86
+status: in_force
+official_locator: https://www.ontario.ca/laws/regulation/900194#BK708
+provisions:
+- number: 75.1.01
+  title: Revoked
+  order: 629
+  status: revoked
+  text: '75.1.01 Revoked: O. Reg. 132/04, s. 13.'
+  text_sha256: de5506358681375a214b325015809b0b0d4433dd38961264cc0a63724a74b774
+  official_locator: https://www.ontario.ca/laws/regulation/900194
+- number: 75.1.02
+  title: Scope
+  order: 630
+  status: in_force
+  text: |-
+    75.1.02 (1) This Rule applies to proceedings,
+    (a) that are commenced in,
+    (i) the City of Toronto on or after September 1, 1999,
+    (ii) Revoked: O. Reg. 193/15, s. 14 (1).
+    (iii) the City of Ottawa on or after January 1, 2001, or
+    (iv) the County of Essex on or after January 1, 2005; and
+    (b) to which any of the following applies,
+    (i) rule 74.18 (application to pass accounts), if the application is contested,
+    (ii) rule 75.01 (formal proof of testamentary instrument), 75.03 (objection to issuing certificate of appointment), 75.05 (return of certificate) or 75.08 (claims against an estate),
+    (iii) Part V of the Succession Law Reform Act,
+    (iv) the Substitute Decisions Act, 1992,
+    (v) the Absentees Act, the Charities Accounting Act, the Estates Act, the Trustee Act or the Variation of Trusts Act,
+    (vi) subrule 14.05 (3), if the matters at issue relate to an estate or trust, or
+    (vii) subsection 5 (2) of the Family Law Act. O. Reg. 290/99, s. 2; O. Reg. 132/04, s. 14; O. Reg. 193/15, s. 14 (1); O. Reg. 111/21, s. 10; O. Reg. 383/21, s. 12.
+    (2) The fact that an estate or trust is a party to a proceeding, by virtue of an order to continue under Rule 11 or otherwise, is not sufficient to bring the proceeding under this Rule. O. Reg. 290/99, s. 2; O. Reg. 193/15, s. 14 (2).
+  text_sha256: 81bdde9a981808a1e5860b651a34554132a384a748985548d72bac37d8a3774a
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK709
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 75.1.02 (1)
+    text: 75.1.02 (1) This Rule applies to proceedings,
+    text_sha256: fd7a156b09fba2f383440f40838a9592ab52d69902dc98851b9382008e5c273b
+    source_lines:
+    - 1
+  - key: subrule-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1
+    pinpoint: rule 75.1.02 (1) (a)
+    text: (a) that are commenced in,
+    text_sha256: 9aa07271b12b6bd3a79c73bbb3e3d0fcd3191ffee2068380d3c662498cd4d2dd
+    source_lines:
+    - 2
+  - key: subrule-1.clause-a.subclause-i
+    kind: subclause
+    label: (i)
+    parent_key: subrule-1.clause-a
+    pinpoint: rule 75.1.02 (1) (a) (i)
+    text: (i) the City of Toronto on or after September 1, 1999,
+    text_sha256: f85936436177cd61d508a55710d2abc508dcb64a288b6b0dcb28b369a2e48c5f
+    source_lines:
+    - 3
+  - key: subrule-1.clause-a.subclause-ii
+    kind: subclause
+    label: (ii)
+    parent_key: subrule-1.clause-a
+    pinpoint: rule 75.1.02 (1) (a) (ii)
+    text: '(ii) Revoked: O. Reg. 193/15, s. 14 (1).'
+    text_sha256: b3c0a5289bbf6201cf4292e040fef68403e70643114826ce4657344602765d66
+    source_lines:
+    - 4
+  - key: subrule-1.clause-a.subclause-iii
+    kind: subclause
+    label: (iii)
+    parent_key: subrule-1.clause-a
+    pinpoint: rule 75.1.02 (1) (a) (iii)
+    text: (iii) the City of Ottawa on or after January 1, 2001, or
+    text_sha256: ce110d3bbb0b5608649e4b1a1ff8643e765c37c0e9076e8d10f2f1526fccbeaa
+    source_lines:
+    - 5
+  - key: subrule-1.clause-a.subclause-iv
+    kind: subclause
+    label: (iv)
+    parent_key: subrule-1.clause-a
+    pinpoint: rule 75.1.02 (1) (a) (iv)
+    text: (iv) the County of Essex on or after January 1, 2005; and
+    text_sha256: bef2129da0f04f410b7e7466f4ce32460756fa77cbcb935e9bc57549da923abc
+    source_lines:
+    - 6
+  - key: subrule-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1
+    pinpoint: rule 75.1.02 (1) (b)
+    text: (b) to which any of the following applies,
+    text_sha256: 462077198fccec46dae2f567eade6ac1aabcaa81cbad6a630dae41711282f493
+    source_lines:
+    - 7
+  - key: subrule-1.clause-b.subclause-i
+    kind: subclause
+    label: (i)
+    parent_key: subrule-1.clause-b
+    pinpoint: rule 75.1.02 (1) (b) (i)
+    text: (i) rule 74.18 (application to pass accounts), if the application is contested,
+    text_sha256: f6701358b1d3a43eabc2c36304b5d477398222397c87a262bd4b6694f607b413
+    source_lines:
+    - 8
+  - key: subrule-1.clause-b.subclause-ii
+    kind: subclause
+    label: (ii)
+    parent_key: subrule-1.clause-b
+    pinpoint: rule 75.1.02 (1) (b) (ii)
+    text: (ii) rule 75.01 (formal proof of testamentary instrument), 75.03 (objection to issuing certificate
+      of appointment), 75.05 (return of certificate) or 75.08 (claims against an estate),
+    text_sha256: de58472a072ecae9bc15370c7910a5d0fbb2553655535487fe1baa0933a25e64
+    source_lines:
+    - 9
+  - key: subrule-1.clause-b.subclause-iii
+    kind: subclause
+    label: (iii)
+    parent_key: subrule-1.clause-b
+    pinpoint: rule 75.1.02 (1) (b) (iii)
+    text: (iii) Part V of the Succession Law Reform Act,
+    text_sha256: b6fe9978b7805be75f5f30469565098a0f047d002e15201ef43364370875819b
+    source_lines:
+    - 10
+  - key: subrule-1.clause-b.subclause-iv
+    kind: subclause
+    label: (iv)
+    parent_key: subrule-1.clause-b
+    pinpoint: rule 75.1.02 (1) (b) (iv)
+    text: (iv) the Substitute Decisions Act, 1992,
+    text_sha256: 60c88146ac76e333df2f3dfe93d732efbef6ed82ed42628c4bebef4b5cc38d2b
+    source_lines:
+    - 11
+  - key: subrule-1.clause-b.subclause-v
+    kind: subclause
+    label: (v)
+    parent_key: subrule-1.clause-b
+    pinpoint: rule 75.1.02 (1) (b) (v)
+    text: (v) the Absentees Act, the Charities Accounting Act, the Estates Act, the Trustee Act or the
+      Variation of Trusts Act,
+    text_sha256: 702eaf5a9c99c590cf2057889c466c1a684c86d5c5d0bede5f524e0dbcc9850a
+    source_lines:
+    - 12
+  - key: subrule-1.clause-b.subclause-vi
+    kind: subclause
+    label: (vi)
+    parent_key: subrule-1.clause-b
+    pinpoint: rule 75.1.02 (1) (b) (vi)
+    text: (vi) subrule 14.05 (3), if the matters at issue relate to an estate or trust, or
+    text_sha256: 431868c261b8330281f811a9de9375393e900236eef16c46d525f8b4cfd3c81d
+    source_lines:
+    - 13
+  - key: subrule-1.clause-b.subclause-vii
+    kind: subclause
+    label: (vii)
+    parent_key: subrule-1.clause-b
+    pinpoint: rule 75.1.02 (1) (b) (vii)
+    text: (vii) subsection 5 (2) of the Family Law Act. O. Reg. 290/99, s. 2; O. Reg. 132/04, s. 14; O.
+      Reg. 193/15, s. 14 (1); O. Reg. 111/21, s. 10; O. Reg. 383/21, s. 12.
+    text_sha256: 75522aa209a10ff7ec666a592e1f7419c5622b8b7f1a17868e893a46a55b4e03
+    source_lines:
+    - 14
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 75.1.02 (2)
+    text: (2) The fact that an estate or trust is a party to a proceeding, by virtue of an order to continue
+      under Rule 11 or otherwise, is not sufficient to bring the proceeding under this Rule. O. Reg. 290/99,
+      s. 2; O. Reg. 193/15, s. 14 (2).
+    text_sha256: 8845449fc31a4654a4f2f8d0f75821f45fa685707e6b5f66891ee6c3570ec899
+    source_lines:
+    - 15
+- number: 75.1.03
+  title: Definitions
+  order: 631
+  status: in_force
+  text: |-
+    75.1.03 In this Rule,
+    “designated party” means a party whom an order under clause 74.18 (13.2) (a) or 75.06 (3.1) (a) or subrule 75.1.05 (4) requires to attend a mediation session; (“partie désignée”)
+    “list”, when used in reference to a county, means the list maintained for the county under subrule 24.1.08 (1); (“liste”)
+    “mediation co-ordinator”, when used in reference to a county, means the person designated as mediation co-ordinator for the county under rule 24.1.06. (“coordonnateur de la médiation”) O. Reg. 290/99, s. 2; O. Reg. 193/15, s. 15; O. Reg. 526/21, s. 3.
+  text_sha256: 381c1617b2b4feb31fb9fef22abab7006a84ac32a16fab592229226fab2b2864
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK710
+  root_source_lines:
+  - 1
+  passages:
+  - key: definition-designated-party
+    kind: definition
+    label: designated party
+    pinpoint: rule 75.1.03, definition “designated party”
+    text: “designated party” means a party whom an order under clause 74.18 (13.2) (a) or 75.06 (3.1)
+      (a) or subrule 75.1.05 (4) requires to attend a mediation session; (“partie désignée”)
+    text_sha256: ca3f5056e0562da289c8ad951edfd405dea07fe48cfdad400e679e248260bb98
+    source_lines:
+    - 2
+  - key: definition-list
+    kind: definition
+    label: list
+    pinpoint: rule 75.1.03, definition “list”
+    text: “list”, when used in reference to a county, means the list maintained for the county under subrule
+      24.1.08 (1); (“liste”)
+    text_sha256: 7ab59f3ac050f6dbf782a2cad64ec30c667d91b1f89250c96cbad9a2398735f8
+    source_lines:
+    - 3
+  - key: definition-mediation-co-to-ordinator
+    kind: definition
+    label: mediation co-ordinator
+    pinpoint: rule 75.1.03, definition “mediation co-ordinator”
+    text: “mediation co-ordinator”, when used in reference to a county, means the person designated as
+      mediation co-ordinator for the county under rule 24.1.06. (“coordonnateur de la médiation”) O. Reg.
+      290/99, s. 2; O. Reg. 193/15, s. 15; O. Reg. 526/21, s. 3.
+    text_sha256: e76f8589ebc992f4979d898ba3fd84981dcf58af5f83131a7287da547c790a8a
+    source_lines:
+    - 4
+- number: 75.1.04
+  title: Exemption from Mediation
+  order: 632
+  status: in_force
+  text: 75.1.04 The court may make an order, on a party’s motion or of its own motion, exempting the proceeding
+    from this Rule. O. Reg. 290/99, s. 2; O. Reg. 193/15, s. 16.
+  text_sha256: 1dab22acb352450a58b21fc46c61ab19b5d77c05ed764870da6145635af347e5
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK711
+- number: 75.1.05
+  title: Directions for Conduct of Mediation
+  order: 633
+  status: in_force
+  text: |-
+    Motion for Directions
+    75.1.05 (1) The applicant shall make a motion, in the same way as under rule 75.06, seeking directions respecting the conduct of a mediation to which this Rule applies. O. Reg. 193/15, s. 17 (1).
+    (2) The notice of motion shall be served within 30 days after the last day for serving a notice of appearance. O. Reg. 290/99, s. 2.
+    (3) The motion may be combined with a motion under rule 75.06. O. Reg. 290/99, s. 2.
+    Exception
+    (3.1) Subrule (1) does not apply if the court has already given directions for the conduct of the mediation under clause 74.18 (13.2) (a) or 75.06 (3.1) (a), unless the court orders otherwise. O. Reg. 193/15, s. 17 (2).
+    Directions
+    (4) On the hearing of the motion under this rule, the court may direct,
+    (a) the issues to be mediated;
+    (b) who has carriage of the mediation and who shall respond;
+    (c) within what times the mediation session shall take place;
+    (d) which parties are required to attend the mediation session, the method of attendance and the manner of service;
+    (e) whether notice is to be given to parties submitting their rights to the court under rule 75.07.1;
+    (f) how the cost of the mediation is to be apportioned among the designated parties; and
+    (g) any other matter that may be desirable to facilitate the mediation. O. Reg. 290/99, s. 2; O. Reg. 526/21, s. 4.
+    (5), (6) Revoked: O. Reg. 193/15, s. 17 (3).
+  text_sha256: b9dc8dc966b787b44ce578806102e36a8e5b9428326eb1b6391a85ff294da21f
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK712
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 75.1.05 (1)
+    heading: Motion for Directions
+    heading_source_line: 1
+    text: 75.1.05 (1) The applicant shall make a motion, in the same way as under rule 75.06, seeking
+      directions respecting the conduct of a mediation to which this Rule applies. O. Reg. 193/15, s.
+      17 (1).
+    text_sha256: 464e381f28c9c198415ca20afbbdcf048f4834ca24977d65a5197551262e4eef
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 75.1.05 (2)
+    text: (2) The notice of motion shall be served within 30 days after the last day for serving a notice
+      of appearance. O. Reg. 290/99, s. 2.
+    text_sha256: 6623e18a179384aea48f51ff9e6ba99db339433d3ec1077884b5ac6dfa90f369
+    source_lines:
+    - 3
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 75.1.05 (3)
+    text: (3) The motion may be combined with a motion under rule 75.06. O. Reg. 290/99, s. 2.
+    text_sha256: 4e58ba4bf14b47ba52f13c129d5f1d5b73511d760de9a3ea6c6d6f02f37b9bc1
+    source_lines:
+    - 4
+  - key: subrule-3-1
+    kind: subrule
+    label: (3.1)
+    pinpoint: rule 75.1.05 (3.1)
+    heading: Exception
+    heading_source_line: 5
+    text: (3.1) Subrule (1) does not apply if the court has already given directions for the conduct of
+      the mediation under clause 74.18 (13.2) (a) or 75.06 (3.1) (a), unless the court orders otherwise.
+      O. Reg. 193/15, s. 17 (2).
+    text_sha256: 47431ab3ac21460e54241222bc9dec89917203a8b6f60d70923d07eb3e9bb82c
+    source_lines:
+    - 6
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 75.1.05 (4)
+    heading: Directions
+    heading_source_line: 7
+    text: (4) On the hearing of the motion under this rule, the court may direct,
+    text_sha256: 35c818886f7f8269f8513ef2a7126bc3f3d4279e713d6102aa9c8d32f3eeb834
+    source_lines:
+    - 8
+  - key: subrule-4.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-4
+    pinpoint: rule 75.1.05 (4) (a)
+    text: (a) the issues to be mediated;
+    text_sha256: 78e08dad753e37938157f379465637fd2a8201ae8fdb34a47aed127ad7d69f1d
+    source_lines:
+    - 9
+  - key: subrule-4.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-4
+    pinpoint: rule 75.1.05 (4) (b)
+    text: (b) who has carriage of the mediation and who shall respond;
+    text_sha256: 86e7dbce4605e3e839ec903827836001087cee5da216912e53973bc523cdbe4f
+    source_lines:
+    - 10
+  - key: subrule-4.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-4
+    pinpoint: rule 75.1.05 (4) (c)
+    text: (c) within what times the mediation session shall take place;
+    text_sha256: 0b1d1c20b3ac7d7cafafe488a235f7db3c44142e2cb3da1f7cadaa8d16378519
+    source_lines:
+    - 11
+  - key: subrule-4.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-4
+    pinpoint: rule 75.1.05 (4) (d)
+    text: (d) which parties are required to attend the mediation session, the method of attendance and
+      the manner of service;
+    text_sha256: 463c4646d957d534d78203dc22adea6d366e0f3518fef5af48a927c919dfde1b
+    source_lines:
+    - 12
+  - key: subrule-4.clause-e
+    kind: clause
+    label: (e)
+    parent_key: subrule-4
+    pinpoint: rule 75.1.05 (4) (e)
+    text: (e) whether notice is to be given to parties submitting their rights to the court under rule
+      75.07.1;
+    text_sha256: 6d67ed8a63b1637761b03b1e6ddc2039ccba7eb16a17a7bf050e982b6e3c1c4d
+    source_lines:
+    - 13
+  - key: subrule-4.clause-f
+    kind: clause
+    label: (f)
+    parent_key: subrule-4
+    pinpoint: rule 75.1.05 (4) (f)
+    text: (f) how the cost of the mediation is to be apportioned among the designated parties; and
+    text_sha256: 12577925854d11bbe2cff9e9e2fde9b24e04dec8ea347de83f3ee5a534e8bbc9
+    source_lines:
+    - 14
+  - key: subrule-4.clause-g
+    kind: clause
+    label: (g)
+    parent_key: subrule-4
+    pinpoint: rule 75.1.05 (4) (g)
+    text: (g) any other matter that may be desirable to facilitate the mediation. O. Reg. 290/99, s. 2;
+      O. Reg. 526/21, s. 4.
+    text_sha256: 8f97dee37c310173a919221c1bc63d783d87ef59c347375554feefbc306094af
+    source_lines:
+    - 15
+  - key: subrule-5-and-6
+    kind: subrule
+    label: (5), (6)
+    pinpoint: rule 75.1.05 (5), (6)
+    text: '(5), (6) Revoked: O. Reg. 193/15, s. 17 (3).'
+    text_sha256: edde8f59ad3a53b8ba34ebb60fe54a680dc131819695687da20ae0a2a5dbef37
+    source_lines:
+    - 16
+- number: 75.1.06
+  title: Mediators
+  order: 634
+  status: in_force
+  text: |-
+    75.1.06 (1) A mediation under this rule shall be conducted by,
+    (a) a person chosen from the list for the county by the agreement of the designated parties;
+    (b) a person assigned from the list by the mediation co-ordinator for the county, at the request of a designated party; or
+    (c) a person who is not named on the list, if the designated parties consent. O. Reg. 290/99, s. 2.
+    (2) Every person who conducts a mediation under subrule (1), whether named on the list or not, is required to comply with this Rule. O. Reg. 290/99, s. 2; O. Reg. 193/15, s. 18.
+  text_sha256: 2d7fd25c712df78d0b1cf35b3409cb3c1e46ac7043f1f30622565aac40670a72
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK713
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 75.1.06 (1)
+    text: 75.1.06 (1) A mediation under this rule shall be conducted by,
+    text_sha256: 7f3b342408dcb8885ac3c65702b523c0b4ee396eaeef06f1bdc7d36167091555
+    source_lines:
+    - 1
+  - key: subrule-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1
+    pinpoint: rule 75.1.06 (1) (a)
+    text: (a) a person chosen from the list for the county by the agreement of the designated parties;
+    text_sha256: 45deb4c176b6cf2bce3622197d7f176af1b1c42995c54f0e15f6789fe5421330
+    source_lines:
+    - 2
+  - key: subrule-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1
+    pinpoint: rule 75.1.06 (1) (b)
+    text: (b) a person assigned from the list by the mediation co-ordinator for the county, at the request
+      of a designated party; or
+    text_sha256: b33ea038d5b4ae87c61453e49a8eddb79380a070af19b078b814d2f167e47437
+    source_lines:
+    - 3
+  - key: subrule-1.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-1
+    pinpoint: rule 75.1.06 (1) (c)
+    text: (c) a person who is not named on the list, if the designated parties consent. O. Reg. 290/99,
+      s. 2.
+    text_sha256: 52de9038034aed132f776b01872bd486e95a245be483b9d371135e0a39cdb38a
+    source_lines:
+    - 4
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 75.1.06 (2)
+    text: (2) Every person who conducts a mediation under subrule (1), whether named on the list or not,
+      is required to comply with this Rule. O. Reg. 290/99, s. 2; O. Reg. 193/15, s. 18.
+    text_sha256: 488c37d712ffc9b9050d70668383c4acae672dae526fb92f01e4fed14e19a45d
+    source_lines:
+    - 5
+- number: 75.1.07
+  title: Choice of Mediator
+  order: 635
+  status: in_force
+  text: |-
+    75.1.07 (1) Within 30 days after an order giving directions is made under clause 74.18 (13.2) (a) or 75.06 (3.1) (a) or subrule 75.1.05 (4), the designated parties shall choose a mediator under subrule 75.1.06 (1). O. Reg. 290/99, s. 2; O. Reg. 193/15, s. 19 (1).
+    (2) When a mediator has been chosen, the party with carriage of the mediation shall give the mediator a copy of the order giving directions. O. Reg. 290/99, s. 2.
+    (3) If the designated parties have not chosen a mediator by the end of the 30-day period, the party with carriage of the mediation shall immediately file with the mediation co-ordinator for the county a request for the assignment of a mediator (Form 75.1A). O. Reg. 290/99, s. 2; O. Reg. 193/15, s. 19 (2).
+    (4) A copy of the order giving directions shall be attached to the request. O. Reg. 290/99, s. 2.
+    (5) On receiving the request, the mediation co-ordinator shall immediately assign a mediator from the list and give the mediator a copy of the order giving directions. O. Reg. 290/99, s. 2.
+    (6) If the party with carriage of the mediation fails to file a request, any designated party may file the request. O. Reg. 290/99, s. 2.
+    (7) The mediator shall, immediately on being chosen or assigned, fix a date for the mediation session and shall, at least 20 days before that date, serve on every designated party a notice (Form 75.1B) stating the place, date and time of the session and the method of attendance and advising that attendance is obligatory. O. Reg. 290/99, s. 2; O. Reg. 526/21, s. 5.
+  text_sha256: 53ddc2731e609d1d20e021d220c0a18d1b6e581c34055aea74c8271b19db2be9
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK714
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 75.1.07 (1)
+    text: 75.1.07 (1) Within 30 days after an order giving directions is made under clause 74.18 (13.2)
+      (a) or 75.06 (3.1) (a) or subrule 75.1.05 (4), the designated parties shall choose a mediator under
+      subrule 75.1.06 (1). O. Reg. 290/99, s. 2; O. Reg. 193/15, s. 19 (1).
+    text_sha256: 79ab72a30cfa0e8e460609d04f40f8a1c1313c156c4faa90bf2ebd13104fbb0c
+    source_lines:
+    - 1
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 75.1.07 (2)
+    text: (2) When a mediator has been chosen, the party with carriage of the mediation shall give the
+      mediator a copy of the order giving directions. O. Reg. 290/99, s. 2.
+    text_sha256: 0d2a0294a93535fbfa663639bc6fff10b76e7fd1f63b4793d6b2a5346825533b
+    source_lines:
+    - 2
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 75.1.07 (3)
+    text: (3) If the designated parties have not chosen a mediator by the end of the 30-day period, the
+      party with carriage of the mediation shall immediately file with the mediation co-ordinator for
+      the county a request for the assignment of a mediator (Form 75.1A). O. Reg. 290/99, s. 2; O. Reg.
+      193/15, s. 19 (2).
+    text_sha256: 67fc7dd3724acf12c8a36dc1bdc443372a21ad90115ca1db593b9a3f9cc07b49
+    source_lines:
+    - 3
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 75.1.07 (4)
+    text: (4) A copy of the order giving directions shall be attached to the request. O. Reg. 290/99,
+      s. 2.
+    text_sha256: 2108d0585990c4c3203a1252b3d188a2c2ccbac6c05c027969620957e828b552
+    source_lines:
+    - 4
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 75.1.07 (5)
+    text: (5) On receiving the request, the mediation co-ordinator shall immediately assign a mediator
+      from the list and give the mediator a copy of the order giving directions. O. Reg. 290/99, s. 2.
+    text_sha256: 4141e269a32087fc08a9295ce39fdd75863f6ccd7768d1608fab985532d51c16
+    source_lines:
+    - 5
+  - key: subrule-6
+    kind: subrule
+    label: (6)
+    pinpoint: rule 75.1.07 (6)
+    text: (6) If the party with carriage of the mediation fails to file a request, any designated party
+      may file the request. O. Reg. 290/99, s. 2.
+    text_sha256: b3eccd5b35ff1f7b9470dfd5e861e04fbf88edcaea2b4f1c6b06d28c18704259
+    source_lines:
+    - 6
+  - key: subrule-7
+    kind: subrule
+    label: (7)
+    pinpoint: rule 75.1.07 (7)
+    text: (7) The mediator shall, immediately on being chosen or assigned, fix a date for the mediation
+      session and shall, at least 20 days before that date, serve on every designated party a notice (Form
+      75.1B) stating the place, date and time of the session and the method of attendance and advising
+      that attendance is obligatory. O. Reg. 290/99, s. 2; O. Reg. 526/21, s. 5.
+    text_sha256: ecf954a89bf1067b03400542749bd68c5b0f62544fee0cd888634397782c195e
+    source_lines:
+    - 7
+- number: 75.1.08
+  title: Procedure before Mediation Session
+  order: 636
+  status: in_force
+  text: |-
+    Statement of Issues
+    75.1.08 (1) At least seven days before the mediation session, every designated party shall prepare a statement in Form 75.1C and provide a copy to every other designated party and to the mediator. O. Reg. 290/99, s. 2.
+    (2) The statement shall identify the factual and legal issues in dispute and briefly set out the position and interests of the party making the statement. O. Reg. 290/99, s. 2.
+    (3) The party making the statement shall attach to it any documents that the party considers of central importance in the proceeding. O. Reg. 290/99, s. 2.
+    Non-Compliance
+    (4) If it is not practical to conduct a mediation session because a designated party fails to comply with subrule (1), the mediator shall cancel the session and immediately file with the court a certificate of non-compliance (Form 75.1D). O. Reg. 290/99, s. 2.
+  text_sha256: 0f342e7e5eb89b47296e903efda54e1eda56651c5d0c1ea0526d3c736f4bfeb3
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK715
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 75.1.08 (1)
+    heading: Statement of Issues
+    heading_source_line: 1
+    text: 75.1.08 (1) At least seven days before the mediation session, every designated party shall prepare
+      a statement in Form 75.1C and provide a copy to every other designated party and to the mediator.
+      O. Reg. 290/99, s. 2.
+    text_sha256: 989aef4094b452e40b204ac3d99070d5051f229d1e09e22f088d3066821922b3
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 75.1.08 (2)
+    text: (2) The statement shall identify the factual and legal issues in dispute and briefly set out
+      the position and interests of the party making the statement. O. Reg. 290/99, s. 2.
+    text_sha256: 8f43f017032d53712c0ba5d214340ef87b59854e1b0b54ee9afa35da1914b06b
+    source_lines:
+    - 3
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 75.1.08 (3)
+    text: (3) The party making the statement shall attach to it any documents that the party considers
+      of central importance in the proceeding. O. Reg. 290/99, s. 2.
+    text_sha256: 41b4670ced6275cb3f5c7d2f03d48b2b7690c733019f1c1121dbb040904e0caf
+    source_lines:
+    - 4
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 75.1.08 (4)
+    heading: Non-Compliance
+    heading_source_line: 5
+    text: (4) If it is not practical to conduct a mediation session because a designated party fails to
+      comply with subrule (1), the mediator shall cancel the session and immediately file with the court
+      a certificate of non-compliance (Form 75.1D). O. Reg. 290/99, s. 2.
+    text_sha256: e127391c72e8622300fcd3345eb17c5cacce9f31705958f65633072b840dd2d6
+    source_lines:
+    - 6
+- number: 75.1.09
+  title: Attendance at Mediation Session
+  order: 637
+  status: in_force
+  text: |-
+    Who is Required to Attend
+    75.1.09 (1) The designated parties, and their lawyers if the designated parties are represented, are required to attend the mediation session. O. Reg. 290/99, s. 2.
+    Authority to Settle
+    (2) A designated party who requires another person’s approval before agreeing to a settlement shall, before the mediation session, arrange to have ready telephone access to the other person throughout the session, whether it takes place during or after regular business hours. O. Reg. 290/99, s. 2.
+    Failure to Attend
+    (3) If it is not practical to conduct a scheduled mediation session because a designated party fails to attend within the first 30 minutes of the time appointed for the commencement of the session, the mediator shall cancel the session and immediately file with the court a certificate of non-compliance (Form 75.1D). O. Reg. 290/99, s. 2.
+  text_sha256: 8a139a5c4f55e4a566986b1c6e741229901ff8e8ce181d23f57faf12aa37c524
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK716
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 75.1.09 (1)
+    heading: Who is Required to Attend
+    heading_source_line: 1
+    text: 75.1.09 (1) The designated parties, and their lawyers if the designated parties are represented,
+      are required to attend the mediation session. O. Reg. 290/99, s. 2.
+    text_sha256: 3a324cbe19e01e2200d4a6ae9aa2359749b8335ecb9cb86fa3975b805dd21e11
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 75.1.09 (2)
+    heading: Authority to Settle
+    heading_source_line: 3
+    text: (2) A designated party who requires another person’s approval before agreeing to a settlement
+      shall, before the mediation session, arrange to have ready telephone access to the other person
+      throughout the session, whether it takes place during or after regular business hours. O. Reg. 290/99,
+      s. 2.
+    text_sha256: edfa5178754499973d390395fb9a4bfe80c1aa4518d06c398ba94db2ae4dcfef
+    source_lines:
+    - 4
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 75.1.09 (3)
+    heading: Failure to Attend
+    heading_source_line: 5
+    text: (3) If it is not practical to conduct a scheduled mediation session because a designated party
+      fails to attend within the first 30 minutes of the time appointed for the commencement of the session,
+      the mediator shall cancel the session and immediately file with the court a certificate of non-compliance
+      (Form 75.1D). O. Reg. 290/99, s. 2.
+    text_sha256: 717e1c207d4cabae3448fb74cbc6afa799ab9e831e601138609c9bad47f86612
+    source_lines:
+    - 6
+- number: 75.1.10
+  title: Remedy for Non-Compliance
+  order: 638
+  status: in_force
+  text: |-
+    75.1.10 (1) If a certificate of non-compliance is filed, the party with carriage of the mediation shall, within 15 days after the date fixed for the mediation session that was cancelled, bring a motion for further directions before a judge, except in the City of Ottawa where the motion shall be brought before an associate judge. O. Reg. 193/15, s. 20; O. Reg. 383/21, s. 15.
+    (1.1) If the party fails to bring the motion within that time, any other designated party may, within 30 days after the date fixed for the mediation session that was cancelled, bring the motion. O. Reg. 193/15, s. 20.
+    (2) The judge or associate judge may require the designated parties to appear before him or her and may,
+    (a) establish a timetable for the proceeding;
+    (b) strike out any document filed by a designated party;
+    (c) order a designated party to pay costs; or
+    (d) make any other order that is just. O. Reg. 290/99, s. 2; O. Reg. 438/08, s. 66; O. Reg. 383/21, s. 15.
+  text_sha256: 5dbb8144f4368d3eaafa814ac7d47fa9d6b47245c7560e43cf221b9d275dbcd0
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK717
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 75.1.10 (1)
+    text: 75.1.10 (1) If a certificate of non-compliance is filed, the party with carriage of the mediation
+      shall, within 15 days after the date fixed for the mediation session that was cancelled, bring a
+      motion for further directions before a judge, except in the City of Ottawa where the motion shall
+      be brought before an associate judge. O. Reg. 193/15, s. 20; O. Reg. 383/21, s. 15.
+    text_sha256: af0f4127136e2f769d29d54d5545a3e985ad450c8bc0e42acafb166e59459472
+    source_lines:
+    - 1
+  - key: subrule-1-1
+    kind: subrule
+    label: (1.1)
+    pinpoint: rule 75.1.10 (1.1)
+    text: (1.1) If the party fails to bring the motion within that time, any other designated party may,
+      within 30 days after the date fixed for the mediation session that was cancelled, bring the motion.
+      O. Reg. 193/15, s. 20.
+    text_sha256: 89b793e10e0bed3a1bc18324d87763dbda2957890ea4234bab71a8173f3d0499
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 75.1.10 (2)
+    text: (2) The judge or associate judge may require the designated parties to appear before him or
+      her and may,
+    text_sha256: 0e750c840e3520d601a4a6e682fb9c80c195a01aae9e58142a3f6601315012ad
+    source_lines:
+    - 3
+  - key: subrule-2.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-2
+    pinpoint: rule 75.1.10 (2) (a)
+    text: (a) establish a timetable for the proceeding;
+    text_sha256: 753b75837489e8bc8edb7f723376125514be82adfd4718097d7df9192b34ee09
+    source_lines:
+    - 4
+  - key: subrule-2.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-2
+    pinpoint: rule 75.1.10 (2) (b)
+    text: (b) strike out any document filed by a designated party;
+    text_sha256: bc9cb80119e1cc23a1eadae1bca5ab1c57ec6e335398c689c7d0f4bc24ff629a
+    source_lines:
+    - 5
+  - key: subrule-2.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-2
+    pinpoint: rule 75.1.10 (2) (c)
+    text: (c) order a designated party to pay costs; or
+    text_sha256: 00e1192aa9f6a8bf6114a052fd366fb2f47ddd642fe93c95331bb3e24403d608
+    source_lines:
+    - 6
+  - key: subrule-2.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-2
+    pinpoint: rule 75.1.10 (2) (d)
+    text: (d) make any other order that is just. O. Reg. 290/99, s. 2; O. Reg. 438/08, s. 66; O. Reg.
+      383/21, s. 15.
+    text_sha256: 903586a45789c68c4110695b6274c9dcbe7c9f90db16e8ac78540746d8a2218b
+    source_lines:
+    - 7
+- number: 75.1.11
+  title: Confidentiality
+  order: 639
+  status: in_force
+  text: 75.1.11 All communications at a mediation session and the mediator’s notes and records shall be
+    deemed to be without prejudice settlement discussions. O. Reg. 290/99, s. 2.
+  text_sha256: 0ef3a9ba9057e974c4f71b3cb7bbd5c7c4a0cfdecdba684230855354c86e4ebc
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK718
+- number: 75.1.12
+  title: Outcome of Mediation
+  order: 640
+  status: in_force
+  text: |-
+    Mediator’s Report
+    75.1.12 (1) Within 10 days after the mediation is concluded, the mediator shall give the mediation co-ordinator for the county and the designated parties a report on the mediation. O. Reg. 290/99, s. 2.
+    (2) The mediation co-ordinator may remove from the list the name of a mediator who does not comply with subrule (1). O. Reg. 290/99, s. 2.
+    Agreement
+    (3) If there is an agreement resolving some or all of the issues in dispute, it shall be signed by the designated parties or their lawyers. O. Reg. 290/99, s. 2.
+    (4) If the agreement resolves all the issues in dispute, the party with carriage of the mediation shall file a notice to that effect with the court,
+    (a) in the case of an unconditional agreement, within 10 days after the agreement is signed;
+    (b) in the case of a conditional agreement, within 10 days after the condition is satisfied. O. Reg. 290/99, s. 2.
+    (5) Despite subrule (4), if rule 7.08 (person under disability, approval of settlement) also applies to the agreement, the notice shall be filed within 10 days after the event mentioned in clause (4) (a) or (b), or within 10 days after the agreement is approved, whichever is later. O. Reg. 290/99, s. 2.
+    Failure to Comply with Signed Agreement
+    (6) If a party to a signed agreement fails to comply with its terms, any other party to the agreement may,
+    (a) make a motion to a judge for judgment in the terms of the agreement, and the judge may grant judgment accordingly; or
+    (b) continue the proceeding as if there had been no agreement. O. Reg. 290/99, s. 2.
+    No Agreement
+    (7) If no agreement is reached that resolves all the issues in dispute, the matter shall proceed in accordance with any directions given under subrule 74.18 (13.1) or rule 75.06. O. Reg. 193/15, s. 21.
+    (8) Except in a contested passing of accounts under rule 74.18, if no directions have been given, a motion for directions under rule 75.06 shall be made as soon as possible by any of the designated parties. O. Reg. 193/15, s. 21.
+  text_sha256: db348055acd40e93b199e1164fcf1b92339d0a0362f240b13325c276b6dc1ab2
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK719
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 75.1.12 (1)
+    heading: Mediator’s Report
+    heading_source_line: 1
+    text: 75.1.12 (1) Within 10 days after the mediation is concluded, the mediator shall give the mediation
+      co-ordinator for the county and the designated parties a report on the mediation. O. Reg. 290/99,
+      s. 2.
+    text_sha256: 4760c22e36b58d032c1a5871ae31f6a050f1c926b4a6aa9d69866ad411782e85
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 75.1.12 (2)
+    text: (2) The mediation co-ordinator may remove from the list the name of a mediator who does not
+      comply with subrule (1). O. Reg. 290/99, s. 2.
+    text_sha256: 06e4fdf200c150613d2211814d4fc48bc0b450d4520a459066739b6cbd13c549
+    source_lines:
+    - 3
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 75.1.12 (3)
+    heading: Agreement
+    heading_source_line: 4
+    text: (3) If there is an agreement resolving some or all of the issues in dispute, it shall be signed
+      by the designated parties or their lawyers. O. Reg. 290/99, s. 2.
+    text_sha256: 85d9d69e2a321f8c876a4f5733ae331d0345224a70ae787491139b68f816809d
+    source_lines:
+    - 5
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 75.1.12 (4)
+    text: (4) If the agreement resolves all the issues in dispute, the party with carriage of the mediation
+      shall file a notice to that effect with the court,
+    text_sha256: 2aef704f36e4daee51ac1f3bab0e3c23d387181757b9c80f358160bbcaaaf2fe
+    source_lines:
+    - 6
+  - key: subrule-4.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-4
+    pinpoint: rule 75.1.12 (4) (a)
+    text: (a) in the case of an unconditional agreement, within 10 days after the agreement is signed;
+    text_sha256: 0776c14e24eb85a1736ed77df3ef4b568b916ffccf020996e4e3d76c77f1d7af
+    source_lines:
+    - 7
+  - key: subrule-4.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-4
+    pinpoint: rule 75.1.12 (4) (b)
+    text: (b) in the case of a conditional agreement, within 10 days after the condition is satisfied.
+      O. Reg. 290/99, s. 2.
+    text_sha256: 4e5fe204795b8d681fc98248468aeff6e014e2d6370a3716bea58f4f2e99073c
+    source_lines:
+    - 8
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 75.1.12 (5)
+    text: (5) Despite subrule (4), if rule 7.08 (person under disability, approval of settlement) also
+      applies to the agreement, the notice shall be filed within 10 days after the event mentioned in
+      clause (4) (a) or (b), or within 10 days after the agreement is approved, whichever is later. O.
+      Reg. 290/99, s. 2.
+    text_sha256: 85a12203eb0049109a29b42c360fd4883f92296022aa064e26bda3d745316a5d
+    source_lines:
+    - 9
+  - key: subrule-6
+    kind: subrule
+    label: (6)
+    pinpoint: rule 75.1.12 (6)
+    heading: Failure to Comply with Signed Agreement
+    heading_source_line: 10
+    text: (6) If a party to a signed agreement fails to comply with its terms, any other party to the
+      agreement may,
+    text_sha256: 8ecc019f667eeded6fcb4d3ac218813d03b05182ab1f9065bc2be0656f89ade3
+    source_lines:
+    - 11
+  - key: subrule-6.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-6
+    pinpoint: rule 75.1.12 (6) (a)
+    text: (a) make a motion to a judge for judgment in the terms of the agreement, and the judge may grant
+      judgment accordingly; or
+    text_sha256: a5f198348859700f5c73ac17a2dea5bac55ae09aea21eaf41b4ba20cbcccbdc5
+    source_lines:
+    - 12
+  - key: subrule-6.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-6
+    pinpoint: rule 75.1.12 (6) (b)
+    text: (b) continue the proceeding as if there had been no agreement. O. Reg. 290/99, s. 2.
+    text_sha256: 79fd8cb2c39d88b7849e953639269a4a3481e39e8c3d0703a05282acd4e5ffc6
+    source_lines:
+    - 13
+  - key: subrule-7
+    kind: subrule
+    label: (7)
+    pinpoint: rule 75.1.12 (7)
+    heading: No Agreement
+    heading_source_line: 14
+    text: (7) If no agreement is reached that resolves all the issues in dispute, the matter shall proceed
+      in accordance with any directions given under subrule 74.18 (13.1) or rule 75.06. O. Reg. 193/15,
+      s. 21.
+    text_sha256: d8409f3682ba5e6ca80567190cb486cbda1a140f86e06f5d7971cc21db9e1caa
+    source_lines:
+    - 15
+  - key: subrule-8
+    kind: subrule
+    label: (8)
+    pinpoint: rule 75.1.12 (8)
+    text: (8) Except in a contested passing of accounts under rule 74.18, if no directions have been given,
+      a motion for directions under rule 75.06 shall be made as soon as possible by any of the designated
+      parties. O. Reg. 193/15, s. 21.
+    text_sha256: 286b8931ab1cafa4060ec55294a01f4dad9dc9d3aba70b60f1d0390de6957060
+    source_lines:
+    - 16
+- number: 75.1.13
+  title: Consent Order for Additional Mediation Session
+  order: 641
+  status: in_force
+  text: |-
+    75.1.13 (1) With the consent of the designated parties, the court may, at any stage in the proceeding, make an order requiring them to participate in an additional mediation session. O. Reg. 290/99, s. 2.
+    (2) The court may include any necessary directions in the order. O. Reg. 290/99, s. 2.
+    (3) Rules 75.1.07 to 75.1.12 apply in respect of the additional session, with necessary modifications. O. Reg. 290/99, s. 2.
+  text_sha256: 259955c49d19c768c20fde5c0ef94bea97685f8cbd0578d957c2d5e89dc6c264
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK720
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 75.1.13 (1)
+    text: 75.1.13 (1) With the consent of the designated parties, the court may, at any stage in the proceeding,
+      make an order requiring them to participate in an additional mediation session. O. Reg. 290/99,
+      s. 2.
+    text_sha256: 7e276b6128e09d2821c528f4074e17633cdec40cd09a3708a72a03724c61a248
+    source_lines:
+    - 1
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 75.1.13 (2)
+    text: (2) The court may include any necessary directions in the order. O. Reg. 290/99, s. 2.
+    text_sha256: 79121c8a0ae86bc69b8797867494aa7c34c87e103772ea5f5862073542a2b8ae
+    source_lines:
+    - 2
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 75.1.13 (3)
+    text: (3) Rules 75.1.07 to 75.1.12 apply in respect of the additional session, with necessary modifications.
+      O. Reg. 290/99, s. 2.
+    text_sha256: 41abb06a00db40ddf9f0f2986111fdb61c79e91b5996365b7b5028dc43f792ef
+    source_lines:
+    - 3
+- number: 75.1.14
+  title: Revoked
+  order: 642
+  status: revoked
+  text: '75.1.14 Revoked: O. Reg. 132/04, s. 17.'
+  text_sha256: 7b22f784868aa3014d5fe09dcf3caed16463ef3c5a5bda2277b937f5f405900a
+  official_locator: https://www.ontario.ca/laws/regulation/900194
+as_of_date: 2026-09-01
+verified_on: 2026-09-03
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK708

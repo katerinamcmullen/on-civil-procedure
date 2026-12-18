@@ -1,0 +1,57 @@
+issue_id: issue.southwest-case-center-and-authority-links
+name: Southwest Case Center and authority links
+scope: >-
+  Invitation forwarding, filed-document upload gate, unfiled reliance disclosure,
+  public external caselaw links, and the narrow separate-authority exception.
+stages:
+  - preparing Southwest civil material for Case Center
+postures:
+  - representation or contact information has changed
+  - a document is accepted, unfiled, or relied upon
+  - cited caselaw is or is not publicly available
+factual_forks:
+  - Parties and former counsel forward invitations to new counsel and opposing parties after representation or contact changes.
+  - Only accepted filed documents are uploaded.
+  - Reliance on an unfiled document is disclosed to the judge.
+  - Factum links use public external non-password-protected databases.
+  - A separate authority brief is reserved for unavailable decisions.
+  - Noncompliance may stop the hearing or attract sanctions or terms.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: affects
+    target_kind: issue
+    target_id: issue.case-center-scope-uploads-and-deadlines
+  - relation: affects
+    target_kind: issue
+    target_id: issue.case-center-format-compendium-and-file-distinction
+  - relation: affects
+    target_kind: issue
+    target_id: issue.factum-argument-citations-and-electronic-format
+  - relation: affects
+    target_kind: issue
+    target_id: issue.provincial-authority-book-source-and-content
+  - relation: affects
+    target_kind: issue
+    target_id: issue.book-of-authorities-requirement-and-content
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-southwest-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-southwest-pd-20-to-26-civil-case-center
+completeness_items:
+  - Invitation, representation, and contact-information changes.
+  - Accepted-file gate and unfiled-reliance disclosure.
+  - External public link standard and separate-authority exception.
+  - Hearing, sanction, and term consequences.
+limits:
+  - This room does not determine acceptance, reliance, availability, link compliance, or sanctions.
+  - It does not forward, file, upload, disclose, link, sanction, or hear material.
+coverage: reviewed
+as_of_date: 2026-05-01
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-for-the-southwest-region-2/#C_Uploading_Materials_to_Case_Center

@@ -1,0 +1,61 @@
+issue_id: issue.default-judgment-requisition-and-registrar-decision
+name: Default-judgment requisition and registrar decision
+scope: >-
+  Required requisition contents, the registrar's uncertainty-based refusal
+  power, and the two ensuing motion routes under Rule 19.04 (2), (3), and
+  (3.1).
+aliases:
+  - requisition default judgment required statements
+  - partial payment interest calculation costs choice
+  - registrar uncertain declines sign judgment
+  - declined default judgment judge or court motion
+stages:
+  - requesting registrar-signed default judgment
+  - responding when the registrar declines
+postures:
+  - the plaintiff is preparing the prescribed requisition
+  - eligibility or the recoverable interest is uncertain
+  - the registrar has declined to sign judgment
+entry_cues:
+  - eligible class statement
+  - partial payment date and amount
+  - prejudgment calculation or different postjudgment rate
+  - registrar-fixed or assessed costs
+  - motion after registrar refusal
+governing_tests:
+  - Does the requisition state every required matter?
+  - Is the registrar uncertain about claim eligibility or recoverable interest?
+  - If signing is declined, which of the two motion routes remains available?
+factual_forks:
+  - The requisition changes with payments and the interest actually claimed.
+  - The plaintiff chooses registrar-fixed or assessed costs.
+  - Registrar uncertainty leads to a judge motion or the listed court-motion route.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.registrar-default-judgment-claim-categories
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.default-judgment-remainder-interest-and-costs
+  - relation: affects
+    target_kind: issue
+    target_id: issue.default-judgment-motion-evidence-and-outcomes
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-19.04
+completeness_items:
+  - Every requisition statement required by subrule 19.04 (2).
+  - Both uncertainty grounds under subrule (3).
+  - Both routes after refusal under subrule (3.1).
+limits:
+  - >-
+    This room does not classify a claim, determine a payment, calculate
+    interest, select costs treatment, or decide whether uncertainty exists.
+  - >-
+    It does not prepare or file a requisition, sign or decline judgment, bring
+    a motion, choose a forum, or make an order.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK165

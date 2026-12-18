@@ -1,0 +1,59 @@
+issue_id: issue.judicial-review-commencement-and-regional-filing
+name: Judicial review commencement and regional filing
+scope: >-
+  Commencement by notice of application and transfer to the Divisional Court
+  regional-centre office when begun elsewhere under Rule 68.01 (1) and (2).
+aliases:
+  - Rule 68.01 judicial review commencement
+  - Divisional Court judicial review application
+  - regional centre transfer judicial review
+stages:
+  - commencing judicial review
+  - transferring filed material
+  - continuing regional-centre filing
+postures:
+  - judicial review is sought in Divisional Court or Superior Court
+  - a Divisional Court application begins outside a regional centre
+  - supporting material has already been filed locally
+  - later documents must be filed in the hearing region
+entry_cues:
+  - notice of application for judicial review
+  - Divisional Court or Superior Court of Justice
+  - local registrar transfers filed copies
+  - all further documents at regional centre
+governing_tests:
+  - Is the judicial-review application directed to the Divisional Court or Superior Court?
+  - Was it commenced by notice of application under the referenced statute?
+  - If in Divisional Court, was it commenced outside a regional centre?
+  - Which regional-centre office serves the region where the application will be heard?
+  - Were the notice, supporting material, and subsequent filings routed as required?
+factual_forks:
+  - The Rules prescribe a notice-of-application route for both courts.
+  - Only a Divisional Court application begun outside a regional centre triggers the local-transfer rule.
+  - After transfer, all further documents are filed at the regional-centre office.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.appeals-and-review
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.judicial-review-applicable-procedure-and-hearing-date
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-68.01
+completeness_items:
+  - Commencement route for Divisional Court and Superior Court applications under subrule 68.01 (1).
+  - Immediate local-registry transfer and later regional-centre filing under subrule 68.01 (2).
+limits:
+  - >-
+    This room does not decide whether judicial review is available, identify
+    the proper court or hearing region, interpret the Judicial Review Procedure
+    Act, or assess jurisdiction.
+  - >-
+    It does not commence or transfer an application, file material, calculate
+    a deadline, or model the prescribed application form.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK652

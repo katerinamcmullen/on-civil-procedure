@@ -1,0 +1,67 @@
+issue_id: issue.counterclaim-disposition-stays-balance-and-costs
+name: Counterclaim disposition, stays, balance, and costs
+scope: >-
+  Stay or judgment options when either side's claim is undisputed and the
+  balance, dismissal, and costs route when both claims succeed under Rule 27.09.
+aliases:
+  - Rule 27 disposition of counterclaim
+  - undisputed main claim counterclaim remains
+  - undisputed counterclaim main action remains
+  - judgment with or without stay of execution
+  - both claims succeed judgment for balance and costs
+stages:
+  - disposing of a main claim and counterclaim
+postures:
+  - the defendant does not dispute the main-action claim but counterclaims
+  - the plaintiff does not dispute the counterclaim
+  - the main claim and counterclaim both succeed in whole or in part
+entry_cues:
+  - undisputed main claim
+  - undisputed counterclaim
+  - stay claim or grant judgment pending other disposition
+  - stay of execution
+  - resulting balance and smaller claim
+  - costs of claim and counterclaim
+governing_tests:
+  - Does the defendant dispute the plaintiff's main-action claim?
+  - Does the plaintiff dispute the defendant's counterclaim?
+  - Should the court stay a claim or grant judgment pending the other disposition?
+  - If judgment is granted, should execution be stayed?
+  - Did both claims succeed and leave a balance in one party's favour?
+  - Is it proper to enter the balance, dismiss the smaller claim, and order costs?
+factual_forks:
+  - >-
+    An undisputed main claim may be stayed or reduced to judgment, with or
+    without an execution stay, while the counterclaim remains.
+  - >-
+    An undisputed counterclaim has the reciprocal stay-or-judgment route while
+    the main action remains.
+  - >-
+    If both claims succeed and leave a balance, the court may enter judgment
+    for that balance, dismiss the smaller claim, and make a just costs order.
+edges:
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-27.09
+completeness_items:
+  - >-
+    Defendant, undisputed main claim, asserted counterclaim, main-action stay,
+    judgment, optional execution stay, and pending counterclaim disposition.
+  - >-
+    Plaintiff, undisputed counterclaim, reciprocal stay or judgment, optional
+    execution stay, and pending main-action disposition.
+  - >-
+    Success of both claims in whole or part, resulting balance, proper case,
+    balance judgment, smaller-claim dismissal, and just costs.
+limits:
+  - >-
+    This room does not decide whether a claim is disputed or succeeds, quantify
+    a balance, apply stay law, or determine whether judgment or costs are just.
+  - >-
+    It does not stay or dismiss a claim, enter or enforce judgment, calculate
+    an award, make a costs order, or update a proceeding.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK254

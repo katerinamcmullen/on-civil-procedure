@@ -1,0 +1,389 @@
+rule_group_id: rule-group.rules-12
+authority_id: authority.rules-of-civil-procedure
+number: '12'
+title: CLASS PROCEEDINGS AND OTHER REPRESENTATIVE PROCEEDINGS
+order: 16
+status: in_force
+official_locator: https://www.ontario.ca/laws/regulation/900194#BK99
+provisions:
+- number: '12.01'
+  title: Definitions
+  order: 85
+  status: in_force
+  text: |-
+    12.01 In rules 12.02 to 12.08,
+    “Act” means the Class Proceedings Act, 1992; (“Loi”)
+    “Foundation” means The Law Foundation of Ontario; (“Fondation”)
+    “Fund” means the Class Proceedings Fund of the Foundation. (“Fonds”) O. Reg. 770/92, s. 5; O. Reg. 465/93, s. 2 (2); O. Reg. 496/20, s. 1.
+  text_sha256: 6cfabcb0bb0b08abf080478d67f426ef27afd7716e9953f0dbef306c56c7adb1
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK100
+  root_source_lines:
+  - 1
+  passages:
+  - key: definition-act
+    kind: definition
+    label: Act
+    pinpoint: rule 12.01, definition “Act”
+    text: “Act” means the Class Proceedings Act, 1992; (“Loi”)
+    text_sha256: 70d818e017a62b8b89a4598b7e952ad96812e8527c608ce1b85f486ecf1d900a
+    source_lines:
+    - 2
+  - key: definition-foundation
+    kind: definition
+    label: Foundation
+    pinpoint: rule 12.01, definition “Foundation”
+    text: “Foundation” means The Law Foundation of Ontario; (“Fondation”)
+    text_sha256: 7e428561e046b8afbee34a46a0d0e18823452464fba5e9ba51127ec43a41f3dc
+    source_lines:
+    - 3
+  - key: definition-fund
+    kind: definition
+    label: Fund
+    pinpoint: rule 12.01, definition “Fund”
+    text: “Fund” means the Class Proceedings Fund of the Foundation. (“Fonds”) O. Reg. 770/92, s. 5; O.
+      Reg. 465/93, s. 2 (2); O. Reg. 496/20, s. 1.
+    text_sha256: 38f6eebc3afb07f5a92a5e3e8fe196f0052a12a809ddf9b36c0cb2590bba6e75
+    source_lines:
+    - 4
+- number: '12.02'
+  title: Title of Proceeding
+  order: 86
+  status: in_force
+  text: |-
+    12.02 (1) In a proceeding commenced under subsection 2 (1) of the Act, the title of the proceeding shall include, after the names of the parties, “Proceeding under the Class Proceedings Act, 1992”. O. Reg. 770/92, s. 5.
+    (2) In a proceeding referred to in section 3 or 4 of the Act, the notice of motion for an order certifying the proceeding, the order certifying it and all subsequent documents shall include, after the names of the parties, “Proceeding under the Class Proceedings Act, 1992”. O. Reg. 770/92, s. 5.
+  text_sha256: 61e59d6506e989e9c481bed8b65ccab98e17a6c16c31abe6d81289466d676d8b
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK101
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 12.02 (1)
+    text: 12.02 (1) In a proceeding commenced under subsection 2 (1) of the Act, the title of the proceeding
+      shall include, after the names of the parties, “Proceeding under the Class Proceedings Act, 1992”.
+      O. Reg. 770/92, s. 5.
+    text_sha256: 5e9c5bbcd4b9b6911dad1c3e761f0974ff6db6f50cdccf418ecd45f4b91c22b8
+    source_lines:
+    - 1
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 12.02 (2)
+    text: (2) In a proceeding referred to in section 3 or 4 of the Act, the notice of motion for an order
+      certifying the proceeding, the order certifying it and all subsequent documents shall include, after
+      the names of the parties, “Proceeding under the Class Proceedings Act, 1992”. O. Reg. 770/92, s.
+      5.
+    text_sha256: 000dbfa3194ef982c90f742a3f14004a88ede6d105a4e6f5d50f960bcabdb8a4
+    source_lines:
+    - 2
+- number: '12.03'
+  title: Discovery of Class Members
+  order: 87
+  status: in_force
+  text: |-
+    12.03 (1) For the purpose of subrule 31.11 (1) (reading in examination), a class member who is examined for discovery under subsection 15 (2) of the Act is examined in addition to the party. O. Reg. 770/92, s. 5.
+    (2) Rule 31.10 (discovery of non-parties) and clause 34.15 (1) (b) (sanctions for default or misconduct) do not apply when a class member is examined for discovery under subsection 15 (2) of the Act. O. Reg. 770/92, s. 5.
+  text_sha256: 89c0920253c1c558ae69b0ba4323ff2af5bb494e04b01a198c76ec593a14b544
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK102
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 12.03 (1)
+    text: 12.03 (1) For the purpose of subrule 31.11 (1) (reading in examination), a class member who
+      is examined for discovery under subsection 15 (2) of the Act is examined in addition to the party.
+      O. Reg. 770/92, s. 5.
+    text_sha256: 7bf2efdd0223f51472b89d3ef673578ed095de73742531b7b9ca6155297d2936
+    source_lines:
+    - 1
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 12.03 (2)
+    text: (2) Rule 31.10 (discovery of non-parties) and clause 34.15 (1) (b) (sanctions for default or
+      misconduct) do not apply when a class member is examined for discovery under subsection 15 (2) of
+      the Act. O. Reg. 770/92, s. 5.
+    text_sha256: 89221e2baa5a2cdd789ded37e75434faf7f78b44f6e04915e1af273bfe777ce3
+    source_lines:
+    - 2
+- number: '12.04'
+  title: Costs
+  order: 88
+  status: in_force
+  text: |-
+    Application of Rule
+    12.04 (1) This rule applies to proceedings under the Act in which the plaintiff or applicant has received financial support from the Fund. O. Reg. 770/92, s. 5; O. Reg. 496/20, s. 2.
+    Notice to Foundation, Opportunity to Participate
+    (2) If the court is of the opinion that the defendant or respondent may be entitled to an award of costs, the court shall direct the plaintiff or applicant to give notice to the Foundation. O. Reg. 113/01, s. 1.
+    (3) When the court has made a direction under subrule (2),
+    (a) no order for costs or assessment of costs shall be made unless the Foundation has had an opportunity to present evidence and make submissions in respect of costs; and
+    (b) the Foundation is a party for the purpose of an appeal in relation to costs. O. Reg. 113/01, s. 1.
+    Failure to Accept Defendant’s Offer
+    (4) Subrule 49.10 (2) (costs consequences of offer) does not apply. O. Reg. 113/01, s. 1.
+  text_sha256: 98279957eb04da083473c2ad6ae549aeae2145f39555cce550ba53e82400a6c2
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK103
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 12.04 (1)
+    heading: Application of Rule
+    heading_source_line: 1
+    text: 12.04 (1) This rule applies to proceedings under the Act in which the plaintiff or applicant
+      has received financial support from the Fund. O. Reg. 770/92, s. 5; O. Reg. 496/20, s. 2.
+    text_sha256: 6281ae516047042446fe34cbe07846b8d97eb35ef81273533208eabf7afc59b3
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 12.04 (2)
+    heading: Notice to Foundation, Opportunity to Participate
+    heading_source_line: 3
+    text: (2) If the court is of the opinion that the defendant or respondent may be entitled to an award
+      of costs, the court shall direct the plaintiff or applicant to give notice to the Foundation. O.
+      Reg. 113/01, s. 1.
+    text_sha256: 3a9410ea079b852b3fd4d62c2c54ced2ca6bbd2eaba352bdbae3c9a5e6e8ba72
+    source_lines:
+    - 4
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 12.04 (3)
+    text: (3) When the court has made a direction under subrule (2),
+    text_sha256: e583ee49c42f4166cd45192ecca4ba675fe9622b11dd56ec462be4e380676c2e
+    source_lines:
+    - 5
+  - key: subrule-3.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-3
+    pinpoint: rule 12.04 (3) (a)
+    text: (a) no order for costs or assessment of costs shall be made unless the Foundation has had an
+      opportunity to present evidence and make submissions in respect of costs; and
+    text_sha256: cdc1b366433dc45f22ab77e00f5d2053e74b4e0a235dc720a72033b6f5cef4f9
+    source_lines:
+    - 6
+  - key: subrule-3.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-3
+    pinpoint: rule 12.04 (3) (b)
+    text: (b) the Foundation is a party for the purpose of an appeal in relation to costs. O. Reg. 113/01,
+      s. 1.
+    text_sha256: def754dd3d5bd223110cb839fccf3a5e761b78bf816b2dc1ab2115d42766f51c
+    source_lines:
+    - 7
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 12.04 (4)
+    heading: Failure to Accept Defendant’s Offer
+    heading_source_line: 8
+    text: (4) Subrule 49.10 (2) (costs consequences of offer) does not apply. O. Reg. 113/01, s. 1.
+    text_sha256: a3103a11142a9973f3ce04dfe232107fe60f267a9380f20070665772b30c41f9
+    source_lines:
+    - 9
+- number: '12.05'
+  title: Contents of Judgments and Orders
+  order: 89
+  status: in_force
+  text: |-
+    12.05 (1) A judgment in a proceeding under the Act, or an order approving a settlement under section 27.1 of the Act or approving a discontinuance or abandonment of a proceeding under section 29 of the Act, shall contain directions with respect to,
+    (a) the distribution of amounts awarded under section 24 or 25 of the Act, and the costs of distribution;
+    (b) the payment of amounts owing under an enforceable agreement made under section 32 of the Act between a lawyer and a representative party;
+    (c) the payment of the costs of the proceeding; and
+    (d) the payment of any levy in favour of the Fund under clause 59.5 (1) (g) of the Law Society Act. O. Reg. 770/92, s. 5; O. Reg. 575/07, s. 1; O. Reg. 496/20, s. 3.
+    (2) An order certifying two or more proceedings as a class proceeding under section 3 of the Act or decertifying a class proceeding under section 10 of the Act shall contain directions with respect to pleadings and other procedural matters. O. Reg. 770/92, s. 5.
+  text_sha256: f14122556c7d7bdae532970e80cadd5adfa416bfb828408834cbce50e12d6b22
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK104
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 12.05 (1)
+    text: 12.05 (1) A judgment in a proceeding under the Act, or an order approving a settlement under
+      section 27.1 of the Act or approving a discontinuance or abandonment of a proceeding under section
+      29 of the Act, shall contain directions with respect to,
+    text_sha256: c400f043dace30b2be0b7ce0d1e8768bf7a7c84e13bb2c21746205afb78ca358
+    source_lines:
+    - 1
+  - key: subrule-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1
+    pinpoint: rule 12.05 (1) (a)
+    text: (a) the distribution of amounts awarded under section 24 or 25 of the Act, and the costs of
+      distribution;
+    text_sha256: 6822428eb93282766dac8801805e0a97a64dcdc21da89f44bb1858f862cf8852
+    source_lines:
+    - 2
+  - key: subrule-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1
+    pinpoint: rule 12.05 (1) (b)
+    text: (b) the payment of amounts owing under an enforceable agreement made under section 32 of the
+      Act between a lawyer and a representative party;
+    text_sha256: 314bc4da6b4e8a32ff2598dc12cadc4a37bfbea00157ce0728bb0800afa61243
+    source_lines:
+    - 3
+  - key: subrule-1.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-1
+    pinpoint: rule 12.05 (1) (c)
+    text: (c) the payment of the costs of the proceeding; and
+    text_sha256: 29040de546a3ead9e9ebbc310a906175f26198a55c5a6289b0feeef4e3020e60
+    source_lines:
+    - 4
+  - key: subrule-1.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-1
+    pinpoint: rule 12.05 (1) (d)
+    text: (d) the payment of any levy in favour of the Fund under clause 59.5 (1) (g) of the Law Society
+      Act. O. Reg. 770/92, s. 5; O. Reg. 575/07, s. 1; O. Reg. 496/20, s. 3.
+    text_sha256: d8c50fc2c88ab0343cbad6a63642ae14d2b21c4d9b0daae8cbbff8d822155aa4
+    source_lines:
+    - 5
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 12.05 (2)
+    text: (2) An order certifying two or more proceedings as a class proceeding under section 3 of the
+      Act or decertifying a class proceeding under section 10 of the Act shall contain directions with
+      respect to pleadings and other procedural matters. O. Reg. 770/92, s. 5.
+    text_sha256: 235a60e29a5b02c5d3f5c13e307c2c55b12a134fd763bf7b54d28ada72ef4196
+    source_lines:
+    - 6
+- number: '12.06'
+  title: Leave to Appeal
+  order: 90
+  status: in_force
+  text: |-
+    Motion to be Heard by Different Judge
+    12.06 (1) A motion in the Superior Court of Justice for leave to appeal to the Divisional Court under subsection 30 (9), (10) or (11) of the Act shall be heard by a judge other than the judge who made the order. O. Reg. 275/26, s. 2.
+    Motion in Writing
+    (1.1) The motion for leave to appeal shall be heard in writing, without the attendance of parties or lawyers. O. Reg. 82/17, s. 2 (1).
+    (2) Revoked: O. Reg. 496/20, s. 4 (2).
+    Leave to Appeal — Grounds
+    (3) Leave to appeal from an order under subsection 30 (9), (10) or (11) of the Act shall not be granted unless,
+    (a) there has been a miscarriage of justice; or
+    (b) the order may be used as a precedent in determining the rights of other class members or the defendant in the proceeding under section 24 or 25 of the Act and there is good reason to doubt the correctness of the order. O. Reg. 465/93, s. 2 (3).
+    Procedure
+    (4) Subrules 61.03.1 (2) to (19) apply, with necessary modifications, to the motion for leave to appeal, except that the notice of motion shall be in Form 37A. O. Reg. 275/26, s. 2.
+    Subsequent Procedure if Leave Granted
+    (5) If leave is granted, the notice of appeal required by rule 61.04, together with the appellant’s certificate respecting evidence required by subrule 61.05 (1), shall be delivered within seven days after the granting of leave, and from then on Rule 61 applies to the appeal. O. Reg. 82/17, s. 2 (3).
+  text_sha256: 4dc1a68daf5aec151d256e771a99d6a5b18ccd17c7ac462cead9bba34c215095
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK105
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 12.06 (1)
+    heading: Motion to be Heard by Different Judge
+    heading_source_line: 1
+    text: 12.06 (1) A motion in the Superior Court of Justice for leave to appeal to the Divisional Court
+      under subsection 30 (9), (10) or (11) of the Act shall be heard by a judge other than the judge
+      who made the order. O. Reg. 275/26, s. 2.
+    text_sha256: b29d0bc89ea2b9dbdb2d9053570bfe2a179bbe1694f1a1c11db4c188e5fd2f75
+    source_lines:
+    - 2
+  - key: subrule-1-1
+    kind: subrule
+    label: (1.1)
+    pinpoint: rule 12.06 (1.1)
+    heading: Motion in Writing
+    heading_source_line: 3
+    text: (1.1) The motion for leave to appeal shall be heard in writing, without the attendance of parties
+      or lawyers. O. Reg. 82/17, s. 2 (1).
+    text_sha256: 1ee487fa42344f2df97b417b8f65c8d1c08958da0557a7fa44d5515e42192378
+    source_lines:
+    - 4
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 12.06 (2)
+    text: '(2) Revoked: O. Reg. 496/20, s. 4 (2).'
+    text_sha256: 45c70bd4ce623555a2d15e7585ddfde3354e022b3938715dd17c4787c39dd72a
+    source_lines:
+    - 5
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 12.06 (3)
+    heading: Leave to Appeal — Grounds
+    heading_source_line: 6
+    text: (3) Leave to appeal from an order under subsection 30 (9), (10) or (11) of the Act shall not
+      be granted unless,
+    text_sha256: af8de3368c78a5902aca29c85217c68857eeab29fc99f8b5e12888e5f0eed074
+    source_lines:
+    - 7
+  - key: subrule-3.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-3
+    pinpoint: rule 12.06 (3) (a)
+    text: (a) there has been a miscarriage of justice; or
+    text_sha256: a02217ee0d8145caf37bd6fccbfacbeb6fa975d8a3f20f1a33113edf292ccedd
+    source_lines:
+    - 8
+  - key: subrule-3.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-3
+    pinpoint: rule 12.06 (3) (b)
+    text: (b) the order may be used as a precedent in determining the rights of other class members or
+      the defendant in the proceeding under section 24 or 25 of the Act and there is good reason to doubt
+      the correctness of the order. O. Reg. 465/93, s. 2 (3).
+    text_sha256: 322235ed9995845d17ed33585114d7ca7ceb3f3e50f63e32ca82cb00fe3c5595
+    source_lines:
+    - 9
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 12.06 (4)
+    heading: Procedure
+    heading_source_line: 10
+    text: (4) Subrules 61.03.1 (2) to (19) apply, with necessary modifications, to the motion for leave
+      to appeal, except that the notice of motion shall be in Form 37A. O. Reg. 275/26, s. 2.
+    text_sha256: b443c580106db8da8e1f093bc17b0ac42077821c4832a6af2aea8bc353076c02
+    source_lines:
+    - 11
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 12.06 (5)
+    heading: Subsequent Procedure if Leave Granted
+    heading_source_line: 12
+    text: (5) If leave is granted, the notice of appeal required by rule 61.04, together with the appellant’s
+      certificate respecting evidence required by subrule 61.05 (1), shall be delivered within seven days
+      after the granting of leave, and from then on Rule 61 applies to the appeal. O. Reg. 82/17, s. 2
+      (3).
+    text_sha256: 0b43537ef01e5fc62f268dadba75c24c2e81941fa1894988e862d5c54e3bcfeb
+    source_lines:
+    - 13
+- number: '12.07'
+  title: Proceeding against Representative Defendant
+  order: 91
+  status: in_force
+  text: 12.07 Where numerous persons have the same interest, one or more of them may defend a proceeding
+    on behalf or for the benefit of all, or may be authorized by the court to do so. O. Reg. 465/93, s.
+    2 (3).
+  text_sha256: b193531c28e9f1c6166e144e76405bfcdeda7db566e49c69150c99f92b76c3cd
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK106
+- number: '12.08'
+  title: Proceeding by Unincorporated Association or Trade Union
+  order: 92
+  status: in_force
+  text: 12.08 Where numerous persons are members of an unincorporated association or trade union and a
+    proceeding under the Act would be an unduly expensive or inconvenient means for determining their
+    claims, one or more of them may be authorized by the court to bring a proceeding on behalf of or for
+    the benefit of all. O. Reg. 288/99, s. 9; O. Reg. 496/20, s. 5.
+  text_sha256: d63a199731b08e4e54f4c8590e91387be8e546e8b36bbefaef335c6e441f2c0e
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK107
+as_of_date: 2026-09-01
+verified_on: 2026-09-03
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK99

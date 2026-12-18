@@ -1,0 +1,55 @@
+issue_id: issue.toronto-construction-vacating-order-posting-and-service
+name: Toronto construction vacating-order posting and service
+scope: >-
+  Judicial approval and endorsement, order issuance and entry, Accountant
+  delivery and posting, receipt, possible notarial certificate, service, and
+  title registration after a lien-vacating security motion.
+stages:
+  - completing the order and security steps after approval of lien security
+postures:
+  - the associate judge approved the proposed security
+  - the order has or has not been issued and entered
+  - the security has or has not been posted with the Accountant
+factual_forks:
+  - The associate judge signs the fiat and endorses the applicable bond or letter of credit, but not a cheque or draft.
+  - The completed judicial material is emailed to the moving party.
+  - Unless the Accountant advises otherwise, order issuance and entry precede Accountant delivery.
+  - Toronto and non-Toronto orders use distinct issuance routes.
+  - The Accountant posts security and issues a receipt.
+  - A notarial true-copy certificate may be needed for a non-digital order.
+  - The order is served with the receipt and may be registered on title.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: affects
+    target_kind: issue
+    target_id: issue.order-issuance-and-delivery
+  - relation: affects
+    target_kind: issue
+    target_id: issue.payment-into-court-documents-direction-and-receipt
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-construction-16-5-to-16-8-vacating-posting-and-service
+completeness_items:
+  - Judicial signature and instrument-specific endorsement.
+  - Completed-material email and order-before-security sequence.
+  - Toronto and non-Toronto issuance routes.
+  - Accountant delivery, posting, receipt, and possible notarial certificate.
+  - Service with receipt and possible title registration.
+limits:
+  - >-
+    This room does not assess approval, instrument type, issuance, entry,
+    Accountant direction, certificate need, service, or registration eligibility.
+  - >-
+    It does not sign, endorse, email, issue, enter, deliver, post, receipt,
+    certify, serve, register, vacate, or decide a lien or order.
+coverage: reviewed
+as_of_date: 2025-10-14
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-toronto-region/#J_Procedures_for_Actions_Governed_by_the_Construction_Act

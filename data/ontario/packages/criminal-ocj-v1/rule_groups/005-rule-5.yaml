@@ -1,0 +1,125 @@
+rule_group_id: rule-group.ocj-criminal-rules-5
+authority_id: authority.ocj-criminal-rules
+number: '5'
+title: PRACTICE DIRECTIONS, FORMS AND NON-COMPLIANCE
+order: 5
+status: in_force
+official_locator: https://www.ontariocourts.ca/ocj/criminal-court/criminal-rules/
+provisions:
+- number: '5.1'
+  title: Power to issue practice directions
+  order: 21
+  status: in_force
+  text: |-
+    5.1 (1) The Chief Justice or his or her delegate may issue practice directions that are consistent with these rules.
+    (2) A practice direction may apply to the whole of Ontario, to one or more of the seven regions of Ontario designated by the Ontario Court of Justice or to one or more local offices within those regions.
+    (3) A practice direction does not come into effect before it is posted on the Ontario Courts website (www.ontariocourts.ca).
+  text_sha256: 703e530e8f8e8d0aca7169a9ac01f233dacdf130e040a65fd0dcdaaa55aad33c
+  official_locator: https://www.ontariocourts.ca/ocj/criminal-court/criminal-rules/
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 5.1 (1)
+    text: 5.1 (1) The Chief Justice or his or her delegate may issue practice directions that are consistent
+      with these rules.
+    text_sha256: ab6f36716ace6f7111a779303bd3ce0bb99ee9a21f066e6c2421db4cfa89bf48
+    source_lines:
+    - 1
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 5.1 (2)
+    text: (2) A practice direction may apply to the whole of Ontario, to one or more of the seven regions
+      of Ontario designated by the Ontario Court of Justice or to one or more local offices within those
+      regions.
+    text_sha256: d3630da4e7685e066e6325719a50c2eb107c731dad44fd6e79a58c053fab884b
+    source_lines:
+    - 2
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 5.1 (3)
+    text: (3) A practice direction does not come into effect before it is posted on the Ontario Courts
+      website (www.ontariocourts.ca).
+    text_sha256: 152930d197f1be4f3c1e1b09ec4af8606b429fba79d11047a58c02fa2c0a1b11
+    source_lines:
+    - 3
+- number: '5.2'
+  title: Forms
+  order: 22
+  status: in_force
+  text: |-
+    5.2 (1) The following forms, which are available on the Internet through www.ontariocourtforms.on.ca, shall be used where applicable and with such variations as the circumstances require:
+    Form 1 (Application)
+    Form 2 (Response)
+    Form 3 (Consent)
+    (2) The Chief Justice or his or her delegate may issue additional forms and require their use.
+    (3) A requirement to use an additional form does not come into effect before
+    (a) the form and the requirement are posted on the Ontario Courts website (www.ontariocourts.ca); and
+    (b) the form is available on the Internet through https://ontariocourtforms.on.ca/.
+  text_sha256: 5ec64e36bd0f6421c6cda5750f6237026081fd6eca595df90631ed0ef537ecac
+  official_locator: https://www.ontariocourts.ca/ocj/criminal-court/criminal-rules/
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 5.2 (1)
+    text: |-
+      5.2 (1) The following forms, which are available on the Internet through www.ontariocourtforms.on.ca, shall be used where applicable and with such variations as the circumstances require:
+      Form 1 (Application)
+      Form 2 (Response)
+      Form 3 (Consent)
+    text_sha256: d74c2b629c5b7a5da1865d6af1bde5bbf91767dad127a21f77752f1e8dc8e965
+    source_lines:
+    - 1
+    - 2
+    - 3
+    - 4
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 5.2 (2)
+    text: (2) The Chief Justice or his or her delegate may issue additional forms and require their use.
+    text_sha256: 4e0f1f652be1f0440dbb1780dbcfd31a86af689dce2c003d27515a7c6813fab5
+    source_lines:
+    - 5
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 5.2 (3)
+    text: (3) A requirement to use an additional form does not come into effect before
+    text_sha256: 0f0d8dd0986ac7ef0863bdd2894fc6443007b66a9ec6aa8cf4bb9c67e189219a
+    source_lines:
+    - 6
+  - key: subrule-3.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-3
+    pinpoint: rule 5.2 (3) (a)
+    text: (a) the form and the requirement are posted on the Ontario Courts website (www.ontariocourts.ca);
+      and
+    text_sha256: 67b3fa3fbc7d3d57adb4c1a8937cc08fd906f91b66cfd2787d438f1a0f9c9035
+    source_lines:
+    - 7
+  - key: subrule-3.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-3
+    pinpoint: rule 5.2 (3) (b)
+    text: (b) the form is available on the Internet through https://ontariocourtforms.on.ca/.
+    text_sha256: c90795485947d154d9923416587fdda22893cb470132588427ef8980203a5e4d
+    source_lines:
+    - 8
+- number: '5.3'
+  title: Power of Court to excuse non-compliance
+  order: 23
+  status: in_force
+  text: 5.3 The Court may excuse non-compliance with any rule at any time to the extent necessary to ensure
+    that the fundamental objective set out in rule 1.1 is met.
+  text_sha256: 935d06c0e343b43a02ec1e98cefc0e7efe08ace2f6e9fa4b31aae5c3be9f6541
+  official_locator: https://www.ontariocourts.ca/ocj/criminal-court/criminal-rules/
+as_of_date: &id001 2026-09-01
+verified_on: *id001
+verification_status: verified
+official_source: https://www.ontariocourts.ca/ocj/criminal-court/criminal-rules/

@@ -1,0 +1,59 @@
+issue_id: issue.deposited-will-postdeath-delivery-and-records
+name: Deposited will post-death delivery and records
+scope: >-
+  Delivery after death to a named estate trustee, court-directed person, or
+  trustee's lawyer; authorization alternatives, missing signatures,
+  identification, and registrar-retained records under Rule 74.02 (7) to (7.5).
+aliases:
+  - deliver deposited will after death
+  - deposited will to estate trustee lawyer
+  - registrar retains certified will copy and receipt
+stages:
+  - requesting post-death delivery
+  - establishing authorization and identity
+  - delivering and retaining records
+postures:
+  - a named estate trustee or court-directed person requests the will
+  - a named estate trustee's lawyer requests delivery
+  - not every named trustee is available to sign
+  - the registrar requires identification before delivery
+entry_cues:
+  - request with birth date and proof of death
+  - all-trustee authorization or court order
+  - two-step trustee and lawyer authorization
+  - missing-signature explanation and retained certified copy
+governing_tests:
+  - Is delivery sought to a named trustee, court-directed person, or the named trustee's lawyer?
+  - Were the request, birth date, proof of death, and applicable order or authorizations filed?
+  - If using the lawyer route, is direct all-trustee authorization or the permitted two-step authorization present?
+  - For missing trustee signatures, did every available trustee sign and was a satisfactory written explanation filed?
+  - Was any required identification produced and did the registrar retain each required record?
+factual_forks:
+  - Delivery to a trustee or court-directed person and delivery to the trustee's lawyer use different authorization paths.
+  - The lawyer route permits either direct authorization or linked trustee and lawyer authorizations.
+  - Missing signatures may be excused only through available signatures plus an explanation satisfactory to the registrar.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.deposited-will-safekeeping-and-access
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-74.02
+completeness_items:
+  - Four filing categories for delivery to a named trustee or court-directed person under subrule 74.02 (7).
+  - Direct and alternative authorization routes for delivery to a trustee's lawyer under subrules 74.02 (7.1) and (7.2).
+  - Missing-signature accommodation under subrule 74.02 (7.3).
+  - Identification power and retained records under subrules 74.02 (7.4) and (7.5).
+limits:
+  - >-
+    This room does not determine identity, death, trustee or lawyer authority,
+    whether a signature is unavailable, explanation sufficiency, or who should
+    receive the instrument.
+  - >-
+    It does not deliver a will, obtain signatures or identification, issue a
+    court order, certify copies, or create registrar records.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK671

@@ -1,0 +1,64 @@
+issue_id: issue.improperly-constituted-estate-proceeding-reconstitution
+name: Improperly constituted estate proceeding reconstitution
+scope: >-
+  Non-nullity and reconstitution routes for later grants, estate designations,
+  wrong representatives, predeceased named parties, and existing personal
+  representatives under Rule 9.03 (1) to (5).
+aliases:
+  - estate proceeding not nullity wrong personal representative
+  - executor later receives probate deemed proper from commencement
+  - lawsuit named deceased person before commencement
+  - reconstitute estate proceeding amend title litigation administrator
+stages:
+  - correcting an improperly constituted estate proceeding
+postures:
+  - a representative receives a grant after commencement
+  - an estate designation or wrong personal representative was used
+  - a named person died before commencement
+  - a litigation administrator was appointed despite an existing representative
+  - another constitution defect requires an analogous correction
+entry_cues:
+  - deemed properly constituted from commencement
+  - proceeding not treated as nullity
+  - continue by or against proper representative
+  - amend title after reconstitution
+governing_tests:
+  - Did an executor or administrator receive the grant after commencement?
+  - Was the estate generically designated or the wrong personal representative named?
+  - Had the named person died before the proceeding began?
+  - Did an executor or administrator exist when the litigation administrator was appointed?
+  - Can the defect be corrected by analogy to Rule 9.03?
+  - Which proper representative or litigation administrator should replace the named party?
+factual_forks:
+  - A later grant retrospectively cures commencement by the representative.
+  - Estate designation, wrong-representative, and predeceased-party defects are not nullities.
+  - An existing representative may replace a litigation administrator appointed in error.
+  - The court has an analogous reconstitution power for other constitution defects.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.estate-trust-representative-proceedings-and-party-joinder
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.estate-reconstitution-stay-dismissal-and-terms
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-9.03
+completeness_items:
+  - Later-grant cure under subrule 9.03 (1).
+  - Estate designation and wrong-representative route under subrule 9.03 (2).
+  - Predeceased named-party route under subrule 9.03 (3).
+  - Existing-representative correction under subrule 9.03 (4).
+  - General analogous reconstitution power under subrule 9.03 (5).
+limits:
+  - >-
+    This room does not determine death, grant validity, representative identity,
+    defect type, correction availability, title wording, or limitation effects.
+  - >-
+    It does not issue a grant, appoint or substitute a representative, reconstitute
+    a proceeding, amend a title, or make an order.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK90

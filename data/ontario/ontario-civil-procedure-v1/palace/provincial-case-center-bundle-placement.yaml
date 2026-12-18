@@ -1,0 +1,81 @@
+issue_id: issue.provincial-case-center-bundle-placement
+name: Provincial Case Center bundle placement
+scope: >-
+  Non-Toronto placement of pleadings, prior orders and endorsements, filed
+  hearing documents, compendium material, and proposed exhibits under
+  paragraphs 22 and 28 of the Consolidated Civil Provincial Practice Direction.
+aliases:
+  - Case Center pleadings orders hearing bundle placement
+  - previous relevant orders endorsements upload
+  - compendium case headnote record Case Center page
+  - proposed exhibits separately electronic stamp
+stages:
+  - assigning filed and hearing material to Case Center bundles
+  - preparing compendium excerpts and proposed exhibits
+postures:
+  - pleadings, orders, or hearing documents need a bundle destination
+  - previous relevant dispositions must travel into Case Center
+  - a compendium includes case or record excerpts
+  - documents are proposed as exhibits
+entry_cues:
+  - pleadings bundle
+  - orders and endorsements bundle
+  - bundle created for the hearing
+  - proceeding title headnote first page and Case Center page
+  - separate exhibit upload and electronic exhibit stamp
+governing_tests:
+  - Which bundle receives the document?
+  - Were all previous, relevant orders and endorsements uploaded?
+  - Does a case or record excerpt carry the required source identifiers?
+  - Was each proposed exhibit uploaded separately?
+  - Does the provincial Case Center direction apply outside Toronto?
+factual_forks:
+  - Pleadings, orders and endorsements, and filed hearing documents use different bundles.
+  - Filing-office assistance is available when neither party has counsel.
+  - Case portions and record documents carry different source identifiers.
+  - Each proposed exhibit is separate because one electronic stamp applies per document.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.case-center-scope-uploads-and-deadlines
+  - relation: affects
+    target_kind: issue
+    target_id: issue.case-center-format-compendium-and-file-distinction
+  - relation: affects
+    target_kind: issue
+    target_id: issue.order-effect-and-endorsement
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-4.05.3
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-civil-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-civil-pd-22
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-civil-pd-28-bundle-placement
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-civil-pd-28-compendium-and-exhibits
+completeness_items:
+  - Non-form bundle destinations in paragraph 28.
+  - Previous relevant order and endorsement upload requirement.
+  - Compendium content, links, and source locators.
+  - Separate proposed-exhibit upload requirement.
+  - Rule 4.05.3, provincial civil scope, and Toronto boundary.
+limits:
+  - >-
+    This room does not decide relevance, identify the correct case excerpt,
+    validate a locator, or determine whether a document will become an exhibit.
+  - >-
+    It does not assemble, stamp, move, file, or upload material. The
+    participant-information item and complete display sequence remain deferred
+    until forms are in scope.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/filing-procedures/provincial/consolidated-civil-provincial-practice-direction/#A_Uploading_Documents_to_Case_Center

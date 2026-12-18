@@ -1,0 +1,169 @@
+rule_group_id: rule-group.rules-29.2
+authority_id: authority.rules-of-civil-procedure
+number: '29.2'
+title: PROPORTIONALITY IN DISCOVERY
+order: 37
+status: in_force
+official_locator: https://www.ontario.ca/laws/regulation/900194#BK290
+provisions:
+- number: 29.2.01
+  title: Definition
+  order: 254
+  status: in_force
+  text: |-
+    29.2.01 In this Rule,
+    “document” has the same meaning as in clause 30.01 (1) (a). O. Reg. 438/08, s. 25.
+  text_sha256: 9af4743bf22ea07d02084c7a6d6d3fc8a8bc6ff5517fb922dc2539bf172e9752
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK291
+  root_source_lines:
+  - 1
+  passages:
+  - key: definition-document
+    kind: definition
+    label: document
+    pinpoint: rule 29.2.01, definition “document”
+    text: “document” has the same meaning as in clause 30.01 (1) (a). O. Reg. 438/08, s. 25.
+    text_sha256: 8bb561980b66a27656d7072427bed825ac269b16b4fae47cdbe712a51822834e
+    source_lines:
+    - 2
+- number: 29.2.02
+  title: Application
+  order: 255
+  status: in_force
+  text: |-
+    29.2.02 This Rule applies to any determination by the court under any of the following Rules as to whether a party or other person must answer a question or produce a document:
+    1. Rule 30 (Discovery of Documents).
+    2. Rule 31 (Examination for Discovery).
+    3. Rule 34 (Procedure on Oral Examinations).
+    4. Rule 35 (Examination for Discovery by Written Questions). O. Reg. 438/08, s. 25.
+  text_sha256: d687555cd64d0e2289645bf81c3f5ea6d2a0506bd535dac8b7ed066121a01c89
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK292
+  root_source_lines:
+  - 1
+  passages:
+  - key: paragraph-1
+    kind: paragraph
+    label: '1.'
+    pinpoint: rule 29.2.02, paragraph 1
+    text: 1. Rule 30 (Discovery of Documents).
+    text_sha256: ea6c5ee8ca2c347ae32e40286969f3aed2f76957aab2f5f6c2655d7c0e7eb455
+    source_lines:
+    - 2
+  - key: paragraph-2
+    kind: paragraph
+    label: '2.'
+    pinpoint: rule 29.2.02, paragraph 2
+    text: 2. Rule 31 (Examination for Discovery).
+    text_sha256: e0f719af06dac9b6cb500c7c655d7e689495571d4abd4bc3e2cec151bce0f6ac
+    source_lines:
+    - 3
+  - key: paragraph-3
+    kind: paragraph
+    label: '3.'
+    pinpoint: rule 29.2.02, paragraph 3
+    text: 3. Rule 34 (Procedure on Oral Examinations).
+    text_sha256: 550261de7eb40af59a26866432f2b961e6cd5d29d94f514ba05e23f8a4ddf0d1
+    source_lines:
+    - 4
+  - key: paragraph-4
+    kind: paragraph
+    label: '4.'
+    pinpoint: rule 29.2.02, paragraph 4
+    text: 4. Rule 35 (Examination for Discovery by Written Questions). O. Reg. 438/08, s. 25.
+    text_sha256: 42712795297c4a765daa8a3e49d13c78aa53c03ec654f71c17bf94fe5b780908
+    source_lines:
+    - 5
+- number: 29.2.03
+  title: Considerations
+  order: 256
+  status: in_force
+  text: |-
+    General
+    29.2.03 (1) In making a determination as to whether a party or other person must answer a question or produce a document, the court shall consider whether,
+    (a) the time required for the party or other person to answer the question or produce the document would be unreasonable;
+    (b) the expense associated with answering the question or producing the document would be unjustified;
+    (c) requiring the party or other person to answer the question or produce the document would cause him or her undue prejudice;
+    (d) requiring the party or other person to answer the question or produce the document would unduly interfere with the orderly progress of the action; and
+    (e) the information or the document is readily available to the party requesting it from another source. O. Reg. 438/08, s. 25.
+    Overall Volume of Documents
+    (2) In addition to the considerations listed in subrule (1), in determining whether to order a party or other person to produce one or more documents, the court shall consider whether such an order would result in an excessive volume of documents required to be produced by the party or other person. O. Reg. 438/08, s. 25.
+  text_sha256: d163d7e6424829b08038b7b1bceba52c36e3beba338a532118d1d04160c67bd3
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK293
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 29.2.03 (1)
+    heading: General
+    heading_source_line: 1
+    text: 29.2.03 (1) In making a determination as to whether a party or other person must answer a question
+      or produce a document, the court shall consider whether,
+    text_sha256: a172844696c0aa609c39654ddc7526c17fed163324ce83e24f803add72c5756d
+    source_lines:
+    - 2
+  - key: subrule-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1
+    pinpoint: rule 29.2.03 (1) (a)
+    text: (a) the time required for the party or other person to answer the question or produce the document
+      would be unreasonable;
+    text_sha256: 6ca4f4bd501d2f678c84dfcbcbf1d5eeec699e3fce86224d4c34685f67c1e0b6
+    source_lines:
+    - 3
+  - key: subrule-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1
+    pinpoint: rule 29.2.03 (1) (b)
+    text: (b) the expense associated with answering the question or producing the document would be unjustified;
+    text_sha256: f5f88be7cf24b2e03d87b89bd5412c70828715461d6a5047ca498da27774cbc2
+    source_lines:
+    - 4
+  - key: subrule-1.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-1
+    pinpoint: rule 29.2.03 (1) (c)
+    text: (c) requiring the party or other person to answer the question or produce the document would
+      cause him or her undue prejudice;
+    text_sha256: b8d05031e0fd0b3d51222ca9f5b4492a08256ad0c02d7cd25e4e02dff0335114
+    source_lines:
+    - 5
+  - key: subrule-1.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-1
+    pinpoint: rule 29.2.03 (1) (d)
+    text: (d) requiring the party or other person to answer the question or produce the document would
+      unduly interfere with the orderly progress of the action; and
+    text_sha256: f7e6c680eed0897ec637e2118649d85fc87c8edbcece985e7e84bb2365e159be
+    source_lines:
+    - 6
+  - key: subrule-1.clause-e
+    kind: clause
+    label: (e)
+    parent_key: subrule-1
+    pinpoint: rule 29.2.03 (1) (e)
+    text: (e) the information or the document is readily available to the party requesting it from another
+      source. O. Reg. 438/08, s. 25.
+    text_sha256: 28763b9609ec4570993b7ad3bfa022fc6bca3d888a996c98b9f3d42baf002954
+    source_lines:
+    - 7
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 29.2.03 (2)
+    heading: Overall Volume of Documents
+    heading_source_line: 8
+    text: (2) In addition to the considerations listed in subrule (1), in determining whether to order
+      a party or other person to produce one or more documents, the court shall consider whether such
+      an order would result in an excessive volume of documents required to be produced by the party or
+      other person. O. Reg. 438/08, s. 25.
+    text_sha256: 18cb8141d11c7378aeb56ca5283d6070d5378758bb3dd59bebd631567944b08c
+    source_lines:
+    - 9
+as_of_date: 2026-09-01
+verified_on: 2026-09-03
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK290

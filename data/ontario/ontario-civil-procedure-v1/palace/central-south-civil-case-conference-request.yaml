@@ -1,0 +1,54 @@
+issue_id: issue.central-south-civil-case-conference-request
+name: Central South civil case-conference request
+scope: >-
+  The regional Trial Coordinator request and Case Center material and timetable
+  routes for a civil case conference.
+stages:
+  - requesting and preparing for a Central South civil case conference
+postures:
+  - a case conference is requested
+  - a date has been provided
+  - the parties agree or disagree on a proposed timetable
+factual_forks:
+  - The request is filed with the applicable Trial Coordinator.
+  - Necessary pleadings and documents are uploaded after a date is provided.
+  - Agreement produces one consent timetable; disagreement produces party proposals.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: affects
+    target_kind: issue
+    target_id: issue.rule-50-case-conference-route-agenda-and-powers
+  - relation: affects
+    target_kind: issue
+    target_id: issue.provincial-conference-and-scheduling-hearing-modes
+  - relation: affects
+    target_kind: issue
+    target_id: issue.case-center-scope-uploads-and-deadlines
+  - relation: affects
+    target_kind: issue
+    target_id: issue.central-south-motion-document-navigation
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-south-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-south-pd-145-to-147
+completeness_items:
+  - Trial Coordinator request and sequencing after a date is provided.
+  - Necessary pleadings and documents in Case Center.
+  - Consent and competing proposed timetable branches.
+limits:
+  - >-
+    This room does not determine whether a conference is warranted, select a
+    Trial Coordinator, identify necessary materials, or assess agreement.
+  - >-
+    It does not provide or complete the request document, request or schedule a
+    conference, prepare or upload materials, or conduct the conference.
+coverage: reviewed
+as_of_date: 2025-12-02
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-for-the-central-south-region/#F_Civil_Case_Conferences

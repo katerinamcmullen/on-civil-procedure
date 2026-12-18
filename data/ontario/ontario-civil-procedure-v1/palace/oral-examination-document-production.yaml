@@ -1,0 +1,68 @@
+issue_id: issue.oral-examination-document-production
+name: Oral-examination document and thing production
+scope: >-
+  The Rule 34.10 requirements to produce documents and things for inspection
+  at an oral examination, including discovery production, notice- or
+  summons-required material, and another document admitted during examination.
+aliases:
+  - Rule 34.10 production at oral examination
+  - documents and things required by examination notice or summons
+  - relevant nonprivileged material at examination
+  - admitted document produced forthwith or within two days
+stages:
+  - preparing for an oral examination
+  - oral examination
+  - immediately after an oral examination
+postures:
+  - an examinee must bring documents or things to an examination
+  - a notice or summons specifies material for inspection
+  - the examinee admits possession control or power over another document
+entry_cues:
+  - Rule 30 document and power meanings
+  - discovery documents required by Rule 30.04
+  - documents and things listed in a notice or summons
+  - relevant nonprivileged material in possession control or power
+  - admitted document present at examination or produced within two days
+governing_tests:
+  - Which Rule 34.10 production branch applies?
+  - Is the material privileged or within possession, control, or power?
+  - Did the notice or summons require the material?
+  - Is the material relevant to a matter in issue?
+  - Was another document admitted during the examination and was it present?
+factual_forks:
+  - Discovery has both a Rule 30.04 production route and the notice or summons route.
+  - Any oral examination may use the notice or summons production route.
+  - The court may order otherwise under subrules 34.10 (3) and (4).
+  - An admitted document's timing depends on whether it is present at examination.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.oral-examination-rule-scope
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.oral-examination-reexamination-and-objections
+  - relation: affects
+    target_kind: issue
+    target_id: issue.document-production-and-court-control
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-34.10
+completeness_items:
+  - The incorporated meanings in subrule 34.10 (1).
+  - The discovery and any-examination production duties in subrule 34.10 (2).
+  - The notice or summons production scope in subrule 34.10 (3).
+  - The admitted-document timing branches in subrule 34.10 (4).
+limits:
+  - >-
+    This room does not decide relevance, privilege, possession, control,
+    power, compliance with Rule 30.04, or whether material was required or
+    admitted.
+  - >-
+    It does not calculate the two-day period, compel production, predict an
+    order, apply discovery sanctions, prepare a notice or summons, or cover
+    official forms.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK343

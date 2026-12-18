@@ -1,0 +1,56 @@
+issue_id: issue.summary-judgment-factums-and-service-times
+name: Summary-judgment factums and service times
+scope: >-
+  Factum content, service, filing, proof, court-office, and moving- and
+  responding-party timing requirements under Rule 20.03.
+aliases:
+  - summary judgment factum Rule 4.06.1
+  - moving factum seven days before hearing
+  - responding factum four days before hearing
+  - file proof service motion court office
+stages:
+  - serving and filing summary-judgment factums
+postures:
+  - a party participates in a summary-judgment motion
+  - the moving or responding factum is due
+entry_cues:
+  - factum compliant with Rule 4.06.1
+  - service on every motion party
+  - seven-day moving-party time
+  - four-day responding-party time
+governing_tests:
+  - Does each party's factum comply with Rule 4.06.1?
+  - Was it served on every other party to the motion?
+  - Which party's seven- or four-day time applies?
+  - Was it filed with proof in the office where the motion will be heard?
+factual_forks:
+  - Every motion party has a factum obligation.
+  - Moving and responding parties have different minimum lead times.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.summary-judgment-movants-timing-and-scope
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.summary-judgment-genuine-issue-and-agreed-determination
+  - relation: affects
+    target_kind: issue
+    target_id: issue.factum-argument-citations-and-electronic-format
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-20.03
+completeness_items:
+  - Every-party service and Rule 4.06.1 content requirements.
+  - Moving-party and responding-party service, filing, proof, office, and timing.
+limits:
+  - >-
+    This room does not calculate a deadline, determine service validity,
+    assess factum compliance, identify holidays, or resolve filing acceptance.
+  - >-
+    It does not draft, serve, or file a factum or proof, extend time, schedule
+    a hearing, or decide a motion.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK174

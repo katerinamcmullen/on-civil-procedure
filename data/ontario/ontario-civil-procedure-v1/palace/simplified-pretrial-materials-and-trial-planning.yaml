@@ -1,0 +1,54 @@
+issue_id: issue.simplified-pretrial-materials-and-trial-planning
+name: Simplified pre-trial materials and trial planning
+scope: >-
+  Five-day filing and delivery package and judge or associate judge trial
+  planning under Rule 76.10 (4) and (5).
+aliases:
+  - simplified pretrial materials five days
+  - affidavit documents expert affidavits three-page statement checklist
+  - pretrial judge fixes witnesses dates and approves trial plan
+stages:
+  - filing for the pre-trial conference
+  - judicial trial planning
+postures:
+  - each party prepares the Rule 76 conference package
+  - the judge or associate judge sets the trial framework
+entry_cues:
+  - proposed plan and relied-on documents
+  - expert affidavits and necessary material
+  - issues position statement and trial checklist
+  - separate-hearing position
+governing_tests:
+  - Did each party file the specified plan, disclosure, relied-on documents, expert affidavits, and necessary material at least five days before the conference?
+  - Did each party deliver the three-page issues statement, checklist, and any separate-hearing position?
+  - Did the judge or associate judge fix lay-witness numbers and affidavit dates?
+  - Was the proposed plan approved with any changes while preserving the five-day trial maximum?
+  - Were other necessary or advisable conduct orders made?
+factual_forks:
+  - Filing and delivery obligations cover different parts of the conference package.
+  - The pre-trial decision-maker controls witness numbers, affidavit dates, plan changes, and other conduct orders.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.simplified-procedure-trial-management-plan
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.simplified-procedure-trial-record
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-76.10
+completeness_items:
+  - Filed and delivered conference material under subrule 76.10 (4).
+  - Witness, affidavit, plan, five-day maximum, and other conduct orders under subrule 76.10 (5).
+limits:
+  - >-
+    This room does not select or assess material, count statement pages,
+    determine separate hearings, calculate a date, or predict planning orders.
+  - >-
+    It does not file, deliver, approve, or alter conference material or make an
+    order.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK742

@@ -1,0 +1,99 @@
+issue_id: issue.order-entry-and-appellate-records
+name: Order entry and appellate records
+scope: >-
+  Entry and filing of an issued order, electronic case-tracking entry, and the
+  additional appellate record routes under Rule 59.05, including the provincial
+  issued-and-entered-order gate for an appeal record.
+aliases:
+  - Rule 59.05 entering orders
+  - electronic case tracking order entry
+  - appellate order and Supreme Court certificate entry
+  - issued and entered order needed for appeal record
+stages:
+  - after order issuance
+  - entry in the court record
+  - after an appellate order
+  - assembling an appeal record after entry
+postures:
+  - an issued order must be entered and filed
+  - the proceeding was commenced or transferred to a particular place
+  - the order is from the Court of Appeal
+  - a Supreme Court of Canada appeal certificate is received
+  - the appealed order is needed as issued and entered
+entry_cues:
+  - Rule 59.05 order entry
+  - court case tracking system
+  - Registrar of the Court of Appeal
+  - Supreme Court of Canada certificate
+  - issued and entered order appeal gate
+governing_tests:
+  - Where was the proceeding commenced or transferred?
+  - Has the registrar saved the order and entered its required case-tracking details?
+  - Does an appellate order require an additional registrar entry?
+  - Does the transition preserve the former Rule for this issued order?
+  - Is the issued and entered order available for the appeal book and compendium?
+factual_forks:
+  - A transferred proceeding is entered at the transfer destination rather than the original place.
+  - Court of Appeal orders have an additional entry by that Court's Registrar.
+  - >-
+    A Supreme Court certificate is entered where the action or application
+    began and supports later steps as if made by the lower court.
+  - >-
+    The appeal-record gate does not move the ordinary appeal-commencement
+    trigger from the date the order was made.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.judgment-orders-and-costs
+  - relation: affects
+    target_kind: issue
+    target_id: issue.appeal-records-and-appellant-factum
+  - relation: affects
+    target_kind: issue
+    target_id: issue.forms-and-filing
+  - relation: affects
+    target_kind: issue
+    target_id: issue.appeal-commencement-and-jurisdiction-notice
+  - relation: affects
+    target_kind: issue
+    target_id: issue.enforcement
+  - relation: affects
+    target_kind: issue
+    target_id: issue.money-order-enforcement-routes
+  - relation: affects
+    target_kind: issue
+    target_id: issue.possession-order-enforcement-routes
+  - relation: affects
+    target_kind: issue
+    target_id: issue.non-monetary-order-enforcement
+  - relation: affects
+    target_kind: issue
+    target_id: issue.nonparty-order-enforcement
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-59.05
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-civil-pd-120
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-divisional-pd-151
+completeness_items:
+  - Place of entry and filing under subrule 59.05 (1).
+  - Electronic entry mechanics under subrule 59.05 (2).
+  - Court of Appeal and Supreme Court of Canada routes under subrules 59.05 (3) and (4).
+  - Transition for previously issued orders under subrule 59.05 (5).
+  - Civil and Divisional Court issued-and-entered appeal-record gate and distinct commencement trigger.
+limits:
+  - >-
+    This room does not enter or file an order, operate a case-tracking system,
+    determine whether an order was validly issued, or obtain an appellate
+    certificate.
+  - >-
+    It does not advise on an appeal, tell a party to wait for entry, select an
+    enforcement step, or determine whether the former Rule applies.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK578

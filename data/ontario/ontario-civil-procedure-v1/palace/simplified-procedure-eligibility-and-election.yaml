@@ -1,0 +1,64 @@
+issue_id: issue.simplified-procedure-eligibility-and-election
+name: Simplified procedure eligibility and election
+scope: >-
+  Mandatory claim type and $200,000 ceiling, separate-party treatment,
+  plaintiff’s optional election, and originating-process indication under Rule
+  76.02 (1) to (4).
+aliases:
+  - simplified procedure two hundred thousand dollars
+  - money real property personal property Rule 76
+  - elect simplified procedure in statement of claim
+stages:
+  - selecting the action procedure
+postures:
+  - a claim may be required to use Rule 76
+  - multiple plaintiffs or defendants require separate claim analysis
+  - a plaintiff elects Rule 76 for another eligible action
+entry_cues:
+  - claim exclusively money or property
+  - total claim and fair market value at commencement
+  - each plaintiff or each defendant separately
+  - originating process says Rule 76
+governing_tests:
+  - Is the plaintiff’s claim exclusively for money, real property, personal property, or a combination?
+  - Does money plus the commencement-date fair market value of claimed property total $200,000 or less, excluding interest and costs?
+  - With multiple plaintiffs or defendants, does each separately considered claim satisfy those conditions?
+  - If simplified procedure is optional, has the plaintiff elected it subject to the later route-change rules?
+  - Does the originating process indicate that the action is brought under Rule 76?
+factual_forks:
+  - A qualifying claim must use simplified procedure.
+  - Each plaintiff’s claim and each defendant-facing claim is tested separately.
+  - Another action may use Rule 76 at the plaintiff’s option, subject to subrules 76.02 (4) to (9).
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.simplified-procedure-scope-and-other-rules
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.simplified-procedure-exit-to-ordinary-procedure
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.simplified-procedure-document-and-witness-disclosure
+  - relation: affects
+    target_kind: issue
+    target_id: issue.simplified-procedure-jury-restriction-and-exception
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-76.02
+completeness_items:
+  - Mandatory claim classes, valuation date, ceiling, and exclusions from total under subrule 76.02 (1).
+  - Multiple-plaintiff and multiple-defendant treatment under subrules 76.02 (2) and (2.1).
+  - Optional use and originating-process indication under subrules 76.02 (3) and (4).
+limits:
+  - >-
+    This room does not value property, aggregate or characterize relief,
+    determine party alignment, or decide whether a different action class is
+    eligible.
+  - >-
+    It does not draft an originating process, elect a procedure, or calculate
+    interest or costs.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK734

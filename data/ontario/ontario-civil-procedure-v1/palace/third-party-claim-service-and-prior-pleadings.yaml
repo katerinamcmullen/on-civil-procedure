@@ -1,0 +1,56 @@
+issue_id: issue.third-party-claim-service-and-prior-pleadings
+name: Third party claim service and prior pleadings
+scope: >-
+  Protected service on the third party with previously delivered main and
+  related-claim pleadings, plus nonpersonal service on every other main-action
+  party within thirty days after issuance under Rule 29.02.
+aliases:
+  - Rule 29 third party claim personal service
+  - serve all earlier main and related pleadings
+  - thirty days after third party claim issuance
+  - serve every other main-action party without personal service
+stages:
+  - serving an issued third party claim
+postures:
+  - an issued third party claim must be served on the third party
+  - earlier pleadings exist in the main action or a related claim
+  - every other main-action party must receive the claim
+entry_cues:
+  - personal or alternative service on third party
+  - all previously delivered pleadings
+  - counterclaim crossclaim third or subsequent party claim
+  - thirty days after issuance
+  - other main parties no personal service
+governing_tests:
+  - Was the claim served personally or by an authorized alternative on the third party?
+  - Which pleadings were previously delivered in every listed proceeding route?
+  - Were the claim and prior pleadings served within thirty days after issuance?
+  - Was every other main-action party served within the same period?
+factual_forks:
+  - The third party receives protected service of the claim and prior pleadings.
+  - Every listed main or related-claim pleading route contributes prior material.
+  - Every other main-action party receives the claim without personal service.
+edges:
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.third-party-defence-and-reply-periods
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-29.02
+completeness_items:
+  - >-
+    Third party, personal service or authorized alternative, issued claim,
+    every prior pleading route, and thirty-day period.
+  - Every other main-action party, same service period, and no-personal-service rule.
+limits:
+  - >-
+    This room does not establish issuance, service, party status, or prior
+    pleading delivery, calculate a period, or validate a service method.
+  - >-
+    It does not serve or file a claim or pleading, select a service method,
+    calculate a deadline, add a party, or update a proceeding.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK270

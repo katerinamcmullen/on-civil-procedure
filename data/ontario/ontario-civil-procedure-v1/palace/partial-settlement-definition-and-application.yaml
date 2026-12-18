@@ -1,0 +1,61 @@
+issue_id: issue.partial-settlement-definition-and-application
+name: Partial-settlement definition and application
+scope: >-
+  Rule 49.14's four-part partial-settlement definition, statute or court-order
+  displacement, and judicial-review exclusion.
+aliases:
+  - Rule 49.14 partial settlement agreement definition
+  - plaintiff and defendant settle while another defendant remains
+  - proceeding continues after binding partial agreement
+  - partial settlement rule judicial review exclusion
+stages:
+  - determining whether partial-settlement disclosure rules apply
+postures:
+  - some plaintiffs and defendants have reached a settlement
+  - at least one defendant remains outside the agreement
+  - the proceeding is intended to continue in some respect
+  - another rule, enactment, or order may change the requirements
+entry_cues:
+  - written or unwritten binding settlement
+  - at least one plaintiff and defendant are parties
+  - at least one nonsettling defendant
+  - proceeding not settled entirely and intended to continue
+  - judicial review excluded
+governing_tests:
+  - Is the agreement written or unwritten and binding on its parties?
+  - Does it include at least one plaintiff and one defendant?
+  - Does at least one defendant remain outside the agreement?
+  - Does the proceeding continue to some extent despite any inter-party finality?
+  - Does a statute or court order provide otherwise, or is this judicial review?
+factual_forks:
+  - A partial settlement may fully resolve matters between settling parties.
+  - It still requires a nonsettling defendant and some continuation of the proceeding.
+  - Required judge approval may qualify when the agreement becomes binding.
+  - Statutory, court-order, and judicial-review branches limit application.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.settlement-and-offers
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.partial-settlement-disclosure-record-and-remedies
+  - relation: affects
+    target_kind: issue
+    target_id: issue.judicial-review-applicable-procedure-and-hearing-date
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-49.14
+completeness_items:
+  - Every party, agreement, scope, continuation, binding, and approval definition element.
+  - Statute, court-order, and judicial-review application boundaries.
+limits:
+  - >-
+    This room does not determine whether an agreement exists or is binding,
+    identify settling parties, classify continuation, or interpret external law or an order.
+  - >-
+    It does not negotiate, approve, disclose, record, enforce, or set aside an agreement.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK473

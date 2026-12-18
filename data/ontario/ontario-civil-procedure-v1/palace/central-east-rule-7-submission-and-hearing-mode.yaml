@@ -1,0 +1,58 @@
+issue_id: issue.central-east-rule-7-submission-and-hearing-mode
+name: Central East Rule 7 submission and hearing mode
+scope: >-
+  The Central East filing-office, identification, written-disposition,
+  in-person request, and no-Case-Center route for Rule 7 settlement approvals.
+stages:
+  - submitting a Central East Rule 7 settlement-approval request
+postures:
+  - a Rule 7 motion or application is ready for submission
+  - a party seeks an in-person rather than written hearing
+factual_forks:
+  - Written filing through the court office is the regional default route.
+  - Counsel must clearly identify the filing as a Rule 7 matter.
+  - The local Trial Coordinator forwards an in-person request to a judge.
+  - A written Rule 7 matter does not require Case Center upload.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: affects
+    target_kind: issue
+    target_id: issue.settlement-approval-for-party-under-disability
+  - relation: affects
+    target_kind: issue
+    target_id: issue.disability-settlement-approval-materials-and-confidentiality
+  - relation: affects
+    target_kind: issue
+    target_id: issue.disability-settlement-written-hearing-and-public-office-report
+  - relation: affects
+    target_kind: issue
+    target_id: issue.provincial-civil-practice-direction-filing-boundary
+  - relation: affects
+    target_kind: issue
+    target_id: issue.case-center-scope-uploads-and-deadlines
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-east-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-east-pd-32-to-33
+completeness_items:
+  - Rule 7 settlement-approval subject and written filing-office route.
+  - Clear Rule 7 identification duty.
+  - In-person request route through the local Trial Coordinator to a judge.
+  - No-Case-Center rule for written matters and shared Rule 7 approval branches.
+limits:
+  - >-
+    This room does not determine disability, classify a settlement-approval
+    request, assess materials, or decide whether an in-person hearing is warranted.
+  - >-
+    It does not prepare, identify, file, upload, email, forward, schedule,
+    approve, or conduct a hearing, and it does not provide forms.
+coverage: reviewed
+as_of_date: 2026-07-07
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-for-the-central-east-region/#3_Rule_7_Motions

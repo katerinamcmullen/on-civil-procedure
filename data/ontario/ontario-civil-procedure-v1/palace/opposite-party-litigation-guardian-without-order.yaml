@@ -1,0 +1,61 @@
+issue_id: issue.opposite-party-litigation-guardian-without-order
+name: Opposite-party litigation guardian without court order
+scope: >-
+  Priority representatives, affidavit and lawyer-authority requirements, title
+  revision, and affidavit exceptions for a defendant or respondent under
+  Rule 7.03 (1) to (4).
+aliases:
+  - defendant respondent litigation guardian without order
+  - counterclaim guardian attorney minor estate Children's Lawyer
+  - absentee committee Public Guardian and Trustee priority
+  - defendant guardian affidavit lawyer title requisition exception
+stages:
+  - assuming opposite-party litigation guardian responsibility without an order
+postures:
+  - a claimant under disability must defend a counterclaim
+  - an authorized private representative must act unless ordered otherwise
+  - a minor's estate or trust interest engages the public representative
+  - the guardian must file evidence and revise the title
+entry_cues:
+  - claimant's existing guardian in counterclaim
+  - guardian attorney Children's Lawyer committee or legacy public guardian
+  - imported court-appointment evidence items
+  - written authority already given to named lawyer
+  - public-office and counterclaim affidavit exceptions
+governing_tests:
+  - Which of the six listed representative categories applies?
+  - Has the court ordered otherwise?
+  - Does the affidavit address the imported evidence items and written lawyer authority?
+  - Does the proceeding title require a served and filed revision requisition?
+  - Does a public-office or counterclaim affidavit exception apply?
+factual_forks:
+  - A claimant's existing guardian continues for the counterclaim defence.
+  - The minor estate-or-trust category assigns the Children's Lawyer.
+  - Public offices and a claimant guardian defending a counterclaim need no affidavit.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.litigation-guardian-selection-framework
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.opposite-party-guardian-affidavit-noncompliance
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-7.03
+completeness_items:
+  - Exclusive authorization and all six priority categories under subrules 7.03 (1) and (2).
+  - >-
+    Imported affidavit evidence, written lawyer authority, and title revision
+    under subrule 7.03 (3).
+  - Every affidavit exception under subrule 7.03 (4).
+limits:
+  - >-
+    This room does not determine disability, representative authority, estate or
+    trust interest, affidavit sufficiency, lawyer authority, or need for title revision.
+  - >-
+    It does not appoint, authorize, prepare evidence, retain counsel, serve, file, or requisition.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK71

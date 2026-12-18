@@ -1,0 +1,58 @@
+issue_id: issue.northeast-motion-factum-authorities-and-page-limits
+name: Northeast motion factum, authorities, and page limits
+scope: >-
+  Long- and short-motion factum requirements, provincial authority-book
+  compliance, non-hearing consequence, and regional civil page limits.
+stages:
+  - preparing Northeast civil argument and authority material
+postures:
+  - the matter is a long or short motion
+  - a civil factum or judicial pre-trial brief is being prepared
+  - argument or authority material may not comply with provincial requirements
+factual_forks:
+  - Long motions require a factum.
+  - Short-motion factums are optional absent court direction.
+  - Provincial factum and authority-book requirements remain controlling.
+  - Noncompliance may prevent the hearing.
+  - Civil factums and judicial pre-trial briefs each have a 15-page limit.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: affects
+    target_kind: issue
+    target_id: issue.provincial-motion-factum-requirement-and-page-cap
+  - relation: affects
+    target_kind: issue
+    target_id: issue.factum-argument-citations-and-electronic-format
+  - relation: affects
+    target_kind: issue
+    target_id: issue.provincial-authority-book-source-and-content
+  - relation: affects
+    target_kind: issue
+    target_id: issue.book-of-authorities-requirement-and-content
+  - relation: affects
+    target_kind: issue
+    target_id: issue.action-pretrial-conference-scheduling
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-northeast-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-northeast-pd-11-to-12-motion-factums-and-authorities
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-northeast-pd-14-civil-page-limits
+completeness_items:
+  - Long required and short optional factum branches.
+  - Provincial factum and book requirements and possible non-hearing.
+  - Civil factum and judicial pre-trial brief page limits.
+limits:
+  - This room does not determine compliance, need, page count, or court direction.
+  - It does not draft, file, waive, accept, reject, or hear material.
+coverage: reviewed
+as_of_date: 2026-05-01
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-for-the-northeast-region/#C_Page_Limits

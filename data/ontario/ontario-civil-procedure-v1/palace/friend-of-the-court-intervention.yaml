@@ -1,0 +1,53 @@
+issue_id: issue.friend-of-the-court-intervention
+name: Friend-of-the-court intervention
+scope: >-
+  Intervention by argument as a friend of the court, on leave or invitation,
+  without becoming a party under Rule 13.02.
+aliases:
+  - amicus curiae friend court intervention
+  - leave judge intervene argument assistance
+  - presiding judge associate judge invitation
+  - intervenor does not become party
+stages:
+  - seeking or receiving permission to assist the court by argument
+postures:
+  - a person seeks a nonparty intervention role
+  - a judge may grant leave
+  - the presiding judge or associate judge may invite intervention
+entry_cues:
+  - assist court through argument
+  - leave of judge
+  - invitation from presiding judicial officer
+  - no party status
+governing_tests:
+  - Is the proposed participation solely to assist the court by argument?
+  - Has a judge granted leave or has the presiding judge or associate judge invited it?
+  - Does the person remain a nonparty?
+factual_forks:
+  - Participation may arise by leave or by invitation.
+  - The intervention provides argument to assist the court.
+  - It does not make the person a party.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.parties-and-joinder
+  - relation: affects
+    target_kind: issue
+    target_id: issue.appellate-intervention-decision-maker
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-13.02
+completeness_items:
+  - Every permission route, authorized purpose, and nonparty consequence under Rule 13.02.
+limits:
+  - >-
+    This room does not assess useful assistance, grant leave, determine invitation,
+    control argument, confer standing, or decide intervention scope.
+  - >-
+    It does not invite or authorize a person, prepare or present argument, add a
+    party, participate in a hearing, or make an order.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK110

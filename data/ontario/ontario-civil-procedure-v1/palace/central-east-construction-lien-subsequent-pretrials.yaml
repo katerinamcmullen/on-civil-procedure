@@ -1,0 +1,61 @@
+issue_id: issue.central-east-construction-lien-subsequent-pretrials
+name: Central East construction-lien subsequent pre-trials
+scope: >-
+  Attendance, progress review, costs for conference-order non-compliance,
+  seven-day memorandum, formal-order, continuing purpose, and readiness
+  outcomes at a second or later construction-lien pre-trial.
+stages:
+  - preparing for a second or later construction-lien pre-trial
+postures:
+  - the action requires a second or subsequent pre-trial
+  - a party has not complied with a conference order
+  - the judge may find the action ready for trial
+factual_forks:
+  - Trial counsel and their clients attend every later pre-trial.
+  - Progress and conference-order compliance may affect costs.
+  - Each later conference produces memorandum and formal-order duties.
+  - Readiness leads to a trial sitting or possible Triage Court attendance.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.central-east-construction-lien-first-substantive-pretrial
+  - relation: affects
+    target_kind: issue
+    target_id: issue.central-east-construction-lien-under-two-hundred-thousand
+  - relation: affects
+    target_kind: issue
+    target_id: issue.costs-discretion-and-factors
+  - relation: affects
+    target_kind: issue
+    target_id: issue.central-east-pretrial-memoranda-and-confirmation
+  - relation: affects
+    target_kind: issue
+    target_id: issue.trial-list-placement-readiness-and-progression
+  - relation: affects
+    target_kind: issue
+    target_id: issue.central-east-triage-court-scope-and-location
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-east-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-east-pd-173-to-178
+completeness_items:
+  - Trial counsel and client attendance at every later pre-trial.
+  - Progress review and possible costs for conference-order non-compliance.
+  - Supported memorandum, service proof, and seven-day deadline.
+  - Formal-order duty for second and later pre-trial orders.
+  - Reused settlement, issue-narrowing, readiness, trial, and Triage Court outcomes.
+limits:
+  - >-
+    This room does not assess progress, compliance, costs, memorandum or
+    service sufficiency, order content, settlement, or trial readiness.
+  - >-
+    It does not attend, prepare, serve or file material, award costs, take out
+    an order, set a trial, direct Triage Court, or conduct a pre-trial.
+coverage: reviewed
+as_of_date: 2026-07-07
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-for-the-central-east-region/#d_Second_or_Subsequent_Pre-trial_Conferences

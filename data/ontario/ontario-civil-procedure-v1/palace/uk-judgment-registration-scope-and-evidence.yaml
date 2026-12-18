@@ -1,0 +1,67 @@
+issue_id: issue.uk-judgment-registration-scope-and-evidence
+name: United Kingdom judgment registration scope and evidence
+scope: >-
+  Rule 73 definitions and the notice, affidavit, exhibits, and information-and-
+  belief evidence for an application to register a covered United Kingdom
+  judgment under Rules 73.01 and 73.02.
+aliases:
+  - Rule 73 United Kingdom judgment registration
+  - register UK judgment in Ontario
+  - UK judgment affidavit and proof of service
+stages:
+  - identifying a covered judgment
+  - commencing registration
+  - assembling supporting evidence
+postures:
+  - a United Kingdom court judgment may fall under the Convention
+  - the applicant claims entitlement to register and enforce it
+  - the judgment and originating-process service proof must be exhibited
+  - the affidavit relies on information and belief
+entry_cues:
+  - Reciprocal Enforcement of Judgments UK Act and Convention
+  - prescribed registration notice
+  - affidavit confirms notice and additional entitlement facts
+  - judgment and original proof of service exhibits
+governing_tests:
+  - Is the foreign disposition a judgment to which the Convention applies?
+  - Is the application under the defined Act for a United Kingdom court judgment?
+  - Does the affidavit confirm the notice and add facts establishing registration and enforcement entitlement?
+  - Are the judgment and original originating-process service proof, or certified copies, exhibited?
+  - For information-and-belief statements, are the source and fact of belief specified?
+factual_forks:
+  - Rule 73 applies only to a judgment within its Convention-based definition.
+  - Original or certified copies of both the judgment and service proof may be used.
+  - Information-and-belief evidence is permitted only with source and belief identified.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.enforcement
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.registered-uk-judgment-enforcement
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-73.01
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-73.02
+completeness_items:
+  - Defined Act, Convention, and judgment under Rule 73.01.
+  - Prescribed application-notice requirement under subrule 73.02 (1).
+  - Confirming and additional entitlement facts under subrule 73.02 (2).
+  - Judgment and originating-service exhibits under subrule 73.02 (3).
+  - Source and belief conditions under subrule 73.02 (4).
+limits:
+  - >-
+    This room does not interpret the Act or Convention, determine whether a
+    judgment is covered or registrable, establish service validity, or assess
+    evidentiary sufficiency.
+  - >-
+    It does not prepare a notice or affidavit, certify records, register a
+    judgment, model the prescribed form, or add the referenced Act as an
+    authority.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK665

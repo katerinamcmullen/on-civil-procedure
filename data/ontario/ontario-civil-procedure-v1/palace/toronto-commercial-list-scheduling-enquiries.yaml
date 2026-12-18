@@ -1,0 +1,47 @@
+issue_id: issue.toronto-commercial-list-scheduling-enquiries
+name: Toronto Commercial List scheduling enquiries
+scope: >-
+  Matter details, urgency, duration, mutually convenient dates, and optional
+  scheduling-record and timetable support for a Team Lead enquiry about a
+  trial, long matter, or urgent matter.
+stages:
+  - making a Commercial List Team Lead scheduling enquiry
+postures:
+  - a trial, long matter, or urgent matter requires scheduling attention
+factual_forks:
+  - The enquiry identifies the matter and any urgency.
+  - Expected duration and mutually convenient dates are supplied.
+  - The prescribed scheduling record and case timetable may support the enquiry.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: affects
+    target_kind: issue
+    target_id: issue.toronto-commercial-list-dates-urgency-and-time-estimates
+  - relation: affects
+    target_kind: issue
+    target_id: issue.toronto-commercial-list-scheduling-record-and-timetable
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-commercial-84-scheduling-enquiries
+completeness_items:
+  - Trial, long-matter, and urgent-matter enquiry scope.
+  - Matter details, urgency, expected duration, and mutually convenient dates.
+  - Optional scheduling-record and case-timetable support.
+limits:
+  - >-
+    This room does not determine urgency, duration, convenience, support needed,
+    Team Lead response, or date availability.
+  - >-
+    It does not provide a form, prepare or send an enquiry, submit a timetable,
+    contact the Team Lead, or schedule a matter.
+coverage: reviewed
+as_of_date: 2025-10-14
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-toronto-region/#G23_Enquiries

@@ -1,0 +1,68 @@
+issue_id: issue.special-costs-assessments
+name: Abandoned, account, fund, and estate costs assessments
+scope: >-
+  Assessment of costs for abandoned proceedings, passing accounts, and costs
+  paid from a fund or estate under Rules 58.07 and 58.08.
+aliases:
+  - Rule 58.07 costs of abandoned proceeding
+  - Rule 58.08 costs of particular proceedings
+  - fund estate and passing-accounts assessment
+stages:
+  - after abandonment
+  - passing accounts
+  - assessment from a fund or estate
+postures:
+  - a motion, application, action, or appeal was abandoned or deemed abandoned
+  - costs arise from passing accounts for a person managing assets
+  - costs are payable from a fund or estate
+  - attendance at assessment may be unnecessary because an interest is protected
+entry_cues:
+  - Rule 58.07 three filing routes for abandoned-proceeding costs
+  - subrule 58.08 (1) passing-accounts costs route
+  - subrule 58.08 (2) attendance and disallowance for fund or estate costs
+governing_tests:
+  - Was the proceeding abandoned or deemed abandoned and which filing record proves the route?
+  - Does the assessment concern passing accounts by a listed asset manager?
+  - Are costs payable from a fund or estate?
+  - Which parties need to attend and whose interests are small, remote, or sufficiently protected?
+factual_forks:
+  - Abandoned-proceeding assessment may rest on non-filing or non-confirmation evidence, a notice of abandonment, or a dismissal order.
+  - Passing-accounts costs follow the specific Rule 74.18 provisions incorporated by Rule 58.08.
+  - Unnecessary attendance can lead to disallowance of that party's assessment costs.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.judgment-orders-and-costs
+  - relation: affects
+    target_kind: issue
+    target_id: issue.motions-and-applications
+  - relation: affects
+    target_kind: issue
+    target_id: issue.appeals-and-review
+  - relation: affects
+    target_kind: issue
+    target_id: issue.costs-assessment-initiation
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-58.07
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-58.08
+completeness_items:
+  - Four abandoned or deemed-abandoned proceeding types and three supporting filing routes under Rule 58.07.
+  - Incorporated Rule 74.18 provisions for listed asset-manager accounts.
+  - Attendance directions and disallowance where a fund or estate interest does not require attendance.
+limits:
+  - >-
+    This room does not determine whether a proceeding was abandoned, whether a
+    filing or confirmation deadline was missed, whether a party failed to
+    appear, or whether the filed record proves the assessment route.
+  - >-
+    It does not conduct a passing of accounts, interpret Rule 74.18, identify
+    all fund or estate interests, compel attendance, or decide whether an
+    interest is small, remote, or sufficiently protected.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK565

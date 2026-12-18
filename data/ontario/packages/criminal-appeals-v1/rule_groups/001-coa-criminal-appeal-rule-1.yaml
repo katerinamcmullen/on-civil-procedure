@@ -1,0 +1,184 @@
+rule_group_id: rule-group.coa-criminal-appeal-rules-1
+authority_id: authority.coa-criminal-appeal-rules
+number: '1'
+title: APPLICATION AND INTERPRETATION
+order: 1
+status: in_force
+official_locator: https://www.ontariocourts.ca/coa/criminal-appeal-rules/#1_APPLICATION_AND_INTERPRETATION
+provisions:
+- number: '1'
+  title: APPLICATION AND INTERPRETATION
+  order: 1
+  status: in_force
+  text: |-
+    Application
+    (1) These rules are enacted pursuant to ss. 482(1), 482(3) and 482.1(1) of the Criminal Code, R.S.C. 1985, c. C-46, and, subject to subrule 1(2), apply to all proceedings within the jurisdiction of the Court of Appeal for Ontario instituted in relation to any matter of a criminal nature or arising from or incidental to any such proceeding, including appeals and reviews under:
+    (a) The Criminal Code;
+    (b) The Youth Criminal Justice Act, S.C. 2002, c. 1; and
+    (c) The Extradition Act, S.C. 1999, c. 18.
+    (2) These rules do not apply to appeals under the Provincial Offences Act, R.S.O. 1990, c. P.33.
+    Interpretation
+    (3) These rules shall be liberally construed to secure the fair and expeditious determination of criminal appeals.
+    Matters Not Provided For
+    (4) Where matters are not provided for in these rules or the court’s practice directions, the court, a judge or the Registrar may adopt any procedure that is not inconsistent with these rules.
+    (5) A party may, on notice, bring a motion for directions as to the procedure referred to in subrule 1(4).
+    Short Title
+    (6) These rules may be cited as the Criminal Appeal Rules.
+    Commencement and Revocation
+    (7) These rules come into force on November 1, 2021, and on that day the Criminal Appeal Rules, SI/93-169, 1993 Canada Gazette, Part II, are revoked.
+    Transitional Provisions
+    (8) Subject to subrule 1(9), these rules apply to all proceedings described in subrule 1(1), whether commenced before or after these rules come into force, except in respect of steps already taken under the preceding rules.
+    (9) Unless otherwise directed or ordered by a judge, subrule 46(6) (Date for Filing Respondent’s and Other Parties’ Factums) only applies to appeals commenced after these rules come into force.
+    (10) Notwithstanding subrule 1(8), a judge may make an order that a proceeding described in subrule 1(1) or a step in such a proceeding be conducted under these rules or the preceding rules or make any other order that is considered just in order to secure the fair and expeditious conduct of the appeal.
+    Dispensing with Compliance
+    (11) The court or a judge may dispense with compliance with any rule where and to the extent it is necessary in the interests of justice to do so.
+  text_sha256: 7572b0929c30253b760aea04716f3af6eb805e84ce9e5d7ca6f1f82732824702
+  official_locator: https://www.ontariocourts.ca/coa/criminal-appeal-rules/#1_APPLICATION_AND_INTERPRETATION
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 1 (1)
+    heading: Application
+    heading_source_line: 1
+    text: '(1) These rules are enacted pursuant to ss. 482(1), 482(3) and 482.1(1) of the Criminal Code,
+      R.S.C. 1985, c. C-46, and, subject to subrule 1(2), apply to all proceedings within the jurisdiction
+      of the Court of Appeal for Ontario instituted in relation to any matter of a criminal nature or
+      arising from or incidental to any such proceeding, including appeals and reviews under:'
+    text_sha256: b15ce545b082d6c97cd6cd71b2fd51c3d904f57556e1636b29d6fe90ca8de94c
+    source_lines:
+    - 2
+  - key: subrule-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1
+    pinpoint: rule 1 (1) (a)
+    text: (a) The Criminal Code;
+    text_sha256: 146a9519aa750297363fe27cc2783e2702286ff40a295e79d00c8663566e37d3
+    source_lines:
+    - 3
+  - key: subrule-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1
+    pinpoint: rule 1 (1) (b)
+    text: (b) The Youth Criminal Justice Act, S.C. 2002, c. 1; and
+    text_sha256: e13cff76162420a989abad18239a8d59506010c473b2483a8abf653e23068ee3
+    source_lines:
+    - 4
+  - key: subrule-1.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-1
+    pinpoint: rule 1 (1) (c)
+    text: (c) The Extradition Act, S.C. 1999, c. 18.
+    text_sha256: 7092156c1d9669408f5c540c321242b75f9d4faf3d7a6b0de5d3ca4d155a0096
+    source_lines:
+    - 5
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 1 (2)
+    text: (2) These rules do not apply to appeals under the Provincial Offences Act, R.S.O. 1990, c. P.33.
+    text_sha256: 04d789d055ae68c7debbfe230dd8764ed8047205296c552c9f17975050a64428
+    source_lines:
+    - 6
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 1 (3)
+    heading: Interpretation
+    heading_source_line: 7
+    text: (3) These rules shall be liberally construed to secure the fair and expeditious determination
+      of criminal appeals.
+    text_sha256: 4e83f3406973da58d38d09332f7be4b554f18037b759586ed0ec83df1521b9bd
+    source_lines:
+    - 8
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 1 (4)
+    heading: Matters Not Provided For
+    heading_source_line: 9
+    text: (4) Where matters are not provided for in these rules or the court’s practice directions, the
+      court, a judge or the Registrar may adopt any procedure that is not inconsistent with these rules.
+    text_sha256: fb7cefaad8ed283d7fdad03195def8a4e58d59ef0da9679f875a9ed9525ed0a9
+    source_lines:
+    - 10
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 1 (5)
+    text: (5) A party may, on notice, bring a motion for directions as to the procedure referred to in
+      subrule 1(4).
+    text_sha256: 3de92842af8227645db91bb97c628c7507e51fec2a4409f350d2e133dcf802db
+    source_lines:
+    - 11
+  - key: subrule-6
+    kind: subrule
+    label: (6)
+    pinpoint: rule 1 (6)
+    heading: Short Title
+    heading_source_line: 12
+    text: (6) These rules may be cited as the Criminal Appeal Rules.
+    text_sha256: ad5bb7201f5ba5d289148b4a669e053bb3c53a96e48a02be603a6199c65a8ec9
+    source_lines:
+    - 13
+  - key: subrule-7
+    kind: subrule
+    label: (7)
+    pinpoint: rule 1 (7)
+    heading: Commencement and Revocation
+    heading_source_line: 14
+    text: (7) These rules come into force on November 1, 2021, and on that day the Criminal Appeal Rules,
+      SI/93-169, 1993 Canada Gazette, Part II, are revoked.
+    text_sha256: 9eceaec457a32374980e1bf05ef87daf26ec82f8b63981a297a079ad8ad4f19b
+    source_lines:
+    - 15
+  - key: subrule-8
+    kind: subrule
+    label: (8)
+    pinpoint: rule 1 (8)
+    heading: Transitional Provisions
+    heading_source_line: 16
+    text: (8) Subject to subrule 1(9), these rules apply to all proceedings described in subrule 1(1),
+      whether commenced before or after these rules come into force, except in respect of steps already
+      taken under the preceding rules.
+    text_sha256: 6df065266bea1d3d7e02b7cedf1b4b03e0e3390c03e93e9518dc5a8d20ea8527
+    source_lines:
+    - 17
+  - key: subrule-9
+    kind: subrule
+    label: (9)
+    pinpoint: rule 1 (9)
+    text: (9) Unless otherwise directed or ordered by a judge, subrule 46(6) (Date for Filing Respondent’s
+      and Other Parties’ Factums) only applies to appeals commenced after these rules come into force.
+    text_sha256: b849a146e6da32b8894b8729fa01a908460d9499f159f9e3e852667800975b1a
+    source_lines:
+    - 18
+  - key: subrule-10
+    kind: subrule
+    label: (10)
+    pinpoint: rule 1 (10)
+    text: (10) Notwithstanding subrule 1(8), a judge may make an order that a proceeding described in
+      subrule 1(1) or a step in such a proceeding be conducted under these rules or the preceding rules
+      or make any other order that is considered just in order to secure the fair and expeditious conduct
+      of the appeal.
+    text_sha256: 89c4ca2d642bf551e442873c4cbda68f3d94f19165da408ed5392ef4052ffb8f
+    source_lines:
+    - 19
+  - key: subrule-11
+    kind: subrule
+    label: (11)
+    pinpoint: rule 1 (11)
+    heading: Dispensing with Compliance
+    heading_source_line: 20
+    text: (11) The court or a judge may dispense with compliance with any rule where and to the extent
+      it is necessary in the interests of justice to do so.
+    text_sha256: 6e270171a634a73809c30c53fdc2bf957058efc0d239e653ba1d2688272352d4
+    source_lines:
+    - 21
+as_of_date: &id001 2026-09-01
+verified_on: *id001
+verification_status: verified
+official_source: https://www.ontariocourts.ca/coa/criminal-appeal-rules/#1_APPLICATION_AND_INTERPRETATION

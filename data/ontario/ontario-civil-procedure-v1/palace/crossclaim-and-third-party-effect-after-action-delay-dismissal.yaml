@@ -1,0 +1,58 @@
+issue_id: issue.crossclaim-and-third-party-effect-after-action-delay-dismissal
+name: Crossclaim and third party effect after action delay dismissal
+scope: >-
+  The two deemed-dismissal routes for crossclaims and third party claims after
+  action delay dismissal, their court-order exceptions, and later-action
+  effect under Rule 24.04.
+aliases:
+  - action delay dismissal crossclaim third party claim deemed dismissed
+  - crossclaiming defendant served dismissal order thirty days
+  - deemed dismissal not defence subsequent action
+stages:
+  - determining related-claim status after action delay dismissal
+  - considering a later action after deemed dismissal
+postures:
+  - the dismissed-against defendant asserted a crossclaim or third party claim
+  - a crossclaim was asserted against the dismissed-against defendant
+entry_cues:
+  - immediate deemed dismissal unless court orders otherwise
+  - order service followed by thirty-day deemed dismissal
+  - dismissal order controls later-action defence exception
+governing_tests:
+  - Which of the two action-dismissal and crossclaim configurations applies?
+  - Is dismissal immediate or thirty days after service of the dismissal order?
+  - Did the court order otherwise at the time required for that branch?
+  - Does the dismissal order make deemed dismissal a defence to a later action?
+factual_forks:
+  - A claim made by the dismissed-against defendant is ordinarily dismissed immediately.
+  - A crossclaim against that defendant follows order service and a thirty-day period.
+  - The applicable court-order exception differs between the two branches.
+  - Deemed dismissal ordinarily supplies no defence to a later action.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.action-delay-dismissal-availability-and-mandatory-threshold
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.costs-motion-after-delay-dismissal-or-related-claim-dismissal
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-24.04
+completeness_items:
+  - Claim-by-defendant branch, immediate effect, court order, and exception.
+  - >-
+    Crossclaim-against-defendant branch, order service, thirty-day period,
+    court order, and timing.
+  - Later action, defence effect, dismissal order, and exception.
+limits:
+  - >-
+    This room does not determine claim posture, order service, period
+    computation, court-order effect, later-action availability, or entitlement.
+  - >-
+    It does not dismiss or continue a claim, serve an order, calculate a date,
+    seek or make an order, commence a later action, or decide a defence.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK204

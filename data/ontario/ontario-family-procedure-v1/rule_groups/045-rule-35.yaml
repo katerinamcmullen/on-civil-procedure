@@ -1,0 +1,61 @@
+rule_group_id: rule-group.family-rules-35
+authority_id: authority.family-law-rules
+number: '35'
+title: CHANGE OF NAME
+order: 45
+status: in_force
+official_locator: https://www.ontario.ca/laws/regulation/990114#BK88
+provisions:
+- number: '35'
+  title: Change of name
+  order: 45
+  status: in_force
+  text: |-
+    Time for application
+    35. (1) An application under subsection 7 (3) (application to court for change of name) of the Change of Name Act shall be made within 30 days after the applicant is notified that the Registrar General has refused to make the requested change of name. O. Reg. 114/99, r. 35 (1).
+    Service on the Registrar General
+    (2) The applicant shall serve the application and any supporting material on the Registrar General by delivering or mailing a copy of the documents to the Deputy Registrar General. O. Reg. 114/99, r. 35 (2).
+    Registrar general’s reasons for refusal
+    (3) Within 15 days after being served under subrule (2), the Registrar General may file reasons for refusing to make the requested change of name. O. Reg. 114/99, r. 35 (3).
+  text_sha256: 90e01953b693a7e845e5c18b6aea0d6e07d2f8706c53b0a8b056058097fcfb7e
+  official_locator: https://www.ontario.ca/laws/regulation/990114#BK89
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 35 (1)
+    heading: Time for application
+    heading_source_line: 1
+    text: 35. (1) An application under subsection 7 (3) (application to court for change of name) of the
+      Change of Name Act shall be made within 30 days after the applicant is notified that the Registrar
+      General has refused to make the requested change of name. O. Reg. 114/99, r. 35 (1).
+    text_sha256: 27fa5bc20b777c825afa1387d48b3c5b02183b73b92e28508c5b66752a3971f5
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 35 (2)
+    heading: Service on the Registrar General
+    heading_source_line: 3
+    text: (2) The applicant shall serve the application and any supporting material on the Registrar General
+      by delivering or mailing a copy of the documents to the Deputy Registrar General. O. Reg. 114/99,
+      r. 35 (2).
+    text_sha256: 850cb352dd908088187a5f43b6306b1c668ae02eb9ff35d92165ed2cf552b6d8
+    source_lines:
+    - 4
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 35 (3)
+    heading: Registrar general’s reasons for refusal
+    heading_source_line: 5
+    text: (3) Within 15 days after being served under subrule (2), the Registrar General may file reasons
+      for refusing to make the requested change of name. O. Reg. 114/99, r. 35 (3).
+    text_sha256: 217fd6afdab99ec057fa7f9729256071c24f2cd9c69da18deb464ea1cf89a300
+    source_lines:
+    - 6
+as_of_date: 2026-08-26
+verified_on: 2026-08-30
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/990114#BK88

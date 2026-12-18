@@ -1,0 +1,52 @@
+issue_id: issue.no-reasonable-cause-pleading-strike-motion
+name: No-reasonable-cause pleading strike motion
+scope: >-
+  Motion to strike a pleading that discloses no reasonable cause of action or
+  defence, with no evidence admissible, under Rule 21.01 (1) (b) and (2) (b).
+aliases:
+  - strike pleading no reasonable cause action defence
+  - Rule 21 pleading motion no evidence admissible
+  - judge order or judgment on pleading sufficiency
+stages:
+  - challenging the legal sufficiency of a pleading before trial
+postures:
+  - a cause of action or defence is said not to be reasonably disclosed
+entry_cues:
+  - no reasonable cause of action
+  - no reasonable defence
+  - evidence barred on motion
+governing_tests:
+  - Which pleading is challenged and what cause of action or defence does it disclose?
+  - Is evidence being offered despite the absolute evidence prohibition?
+  - What order or judgment is sought from the judge?
+factual_forks:
+  - The route reaches either a cause of action or a defence.
+  - Unlike the law-question route, no evidence exception is available.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.pleadings-and-default
+  - relation: alternative_to
+    target_kind: issue
+    target_id: issue.pretrial-pleading-question-of-law-determination
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.rule-21-promptness-and-costs
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-21.01
+completeness_items:
+  - Party, judge, pleading, both legal-sufficiency grounds, and strike relief.
+  - Absolute evidence prohibition, order power, and judgment power.
+limits:
+  - >-
+    This room does not interpret a pleading, determine reasonable disclosure,
+    assess a cause or defence, advise amendments, or predict discretionary relief.
+  - >-
+    It does not amend or strike a pleading, bring or decide a motion, admit
+    evidence, grant judgment, dispose of an action, or make an order.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK182

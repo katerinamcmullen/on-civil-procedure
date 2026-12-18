@@ -1,0 +1,57 @@
+issue_id: issue.admission-withdrawal-by-consent-or-court-leave
+name: Admission withdrawal by consent or court leave
+scope: >-
+  Rule 51.05's consent-or-leave requirement for withdrawing an express or
+  deemed admission, including the Rule 23.06 defence-withdrawal setting.
+aliases:
+  - Rule 51.05 withdraw admission
+  - response to request admission deemed admission or pleading
+  - withdraw admission in statement defence
+  - admission pleading consent court leave
+  - defence withdrawal Rule 51.05
+stages:
+  - after an admission is made or deemed
+  - withdrawing a defence containing an admission
+postures:
+  - a party seeks to withdraw an admission made in a request response
+  - a party seeks to withdraw a deemed admission
+  - a party seeks to withdraw an admission in a pleading
+entry_cues:
+  - admission made in response to a request to admit
+  - deemed admission under Rule 51.03
+  - admission in a pleading, including withdrawn defence material
+  - consent to withdraw admission
+  - court leave to withdraw admission
+governing_tests:
+  - Was the admission made in a response, deemed under Rule 51.03, or made in a pleading?
+  - Has consent to withdraw the admission been obtained?
+  - If there is no consent, has the court granted leave?
+factual_forks:
+  - Rule 51.05 reaches response admissions, deemed admissions, and pleading admissions.
+  - Consent permits withdrawal of the admission.
+  - Without consent, withdrawal requires court leave.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.trial-and-evidence
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-23.06
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-51.05
+completeness_items:
+  - Every response, deemed, and pleading source of admission under Rule 51.05.
+  - Consent, court leave, and the defence-withdrawal application under Rule 23.06.
+limits:
+  - >-
+    This room does not determine whether a statement or event creates an
+    admission, whether consent exists, or whether leave should be granted.
+  - >-
+    It does not obtain consent, withdraw an admission or defence, seek or grant
+    leave, make an order, or decide withdrawal strategy.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK494

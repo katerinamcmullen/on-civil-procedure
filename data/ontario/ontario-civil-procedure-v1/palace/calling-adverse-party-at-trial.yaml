@@ -1,0 +1,58 @@
+issue_id: issue.calling-adverse-party-at-trial
+name: Calling an adverse party at trial
+scope: >-
+  Covered adverse persons, attendance routes, calling and examination rules,
+  and stated consequences of a failure to testify under Rule 53.07.
+aliases:
+  - Rule 53.07 Calling Adverse Party as Witness
+  - Rule 53.07 adverse-party witness
+stages:
+  - trial preparation
+  - trial
+postures:
+  - a party intends to call an adverse person as a witness
+  - a summons or notice route may be used to secure attendance
+  - the adverse person is already attending the trial
+  - the adverse person has testified or will be called by the adverse party
+  - a required adverse person fails or refuses to testify
+entry_cues:
+  - Rule 53.07 adverse party as witness
+  - Rule 53.07 ten-day notice of intention
+  - Rule 53.07 cross-examination and re-examination
+governing_tests:
+  - Is the person within one of the three categories in subrule 53.07 (1)?
+  - Was attendance secured by summons or by the notice-and-money route?
+  - Is the person already in attendance at trial?
+  - Has the person already testified or has the adverse party undertaken to call them?
+  - Has the person refused or neglected a duty listed in subrule 53.07 (7)?
+factual_forks:
+  - Rule 53.07 covers an adverse party and specified people connected to one.
+  - Notice to the adverse party or lawyer has a ten-day minimum and requires attendance money at the same time.
+  - A covered person already in attendance can be called without a summons or attendance money.
+  - Prior testimony and an undertaking to call the person limit the calling route.
+  - A qualifying failure to testify engages the court's stated order powers.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.trial-and-evidence
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-53.07
+completeness_items:
+  - Covered persons under subrule 53.07 (1).
+  - Summons, notice, money, and in-attendance routes under subrules 53.07 (2) and (3).
+  - Calling, cross-examination, and re-examination under subrules 53.07 (4) to (6).
+  - Stated consequences of failure to testify under subrule 53.07 (7).
+limits:
+  - >-
+    This room does not decide whether a person is within a covered category,
+    is adverse in interest, has undertaken to testify, or has refused a proper
+    question or production requirement.
+  - >-
+    It does not calculate the ten-day period or attendance money, supply a
+    summons, predict an order, or restate the Rule 53.04 summons mechanics.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK515

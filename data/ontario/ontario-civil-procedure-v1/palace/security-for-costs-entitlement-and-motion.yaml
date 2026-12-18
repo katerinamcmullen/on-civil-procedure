@@ -1,0 +1,73 @@
+issue_id: issue.security-for-costs-entitlement-and-motion
+name: Security for costs entitlement and motion
+scope: >-
+  The grounds for security for costs, extension to active claimants, residence
+  declaration, motion timing and notice, and determination of the security
+  under Rules 56.01 to 56.04.
+aliases:
+  - Rule 56 security for costs
+  - Rule 56.01 grounds for security
+  - Rule 56.03 motion for security
+stages:
+  - after defence or appearance
+  - motion for security for costs
+postures:
+  - a defendant or respondent seeks security for costs
+  - an active claimant in another issue may be required to provide security
+  - ordinary residence in Ontario has been demanded in writing
+  - the amount, form, or timing of security must be determined
+entry_cues:
+  - Rule 56.01 six grounds and active claimant
+  - Rule 56.02 written residence declaration
+  - Rule 56.03 action and application motion routes
+  - Rule 56.04 amount, form, and time
+governing_tests:
+  - Is the moving party a defendant, respondent, or qualifying active claimant?
+  - Does one of the six grounds in subrule 56.01 (1) appear to exist?
+  - Has a served person made a written residence demand that requires a response?
+  - Has the required defence or notice of appearance been delivered before the motion?
+  - Which parties must receive notice of the motion?
+factual_forks:
+  - Actions and applications have different preconditions and notice recipients.
+  - An active claimant in a garnishment, interpleader, or other issue is treated with necessary modifications.
+  - Establishing a listed ground permits a just order; it does not make security automatic.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.judgment-orders-and-costs
+  - relation: affects
+    target_kind: issue
+    target_id: issue.motions-and-applications
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.security-for-costs-order-and-compliance
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-56.01
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-56.02
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-56.03
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-56.04
+completeness_items:
+  - The six grounds and active-claimant extension under Rule 56.01.
+  - Written residence demand, response duty, and possible stay or dismissal under Rule 56.02.
+  - Action and application motion timing and notice under Rule 56.03.
+  - Court determination of amount, form, and time under Rule 56.04.
+limits:
+  - >-
+    This room does not decide ordinary residence, whether proceedings seek the
+    same relief, whether costs remain unpaid, asset sufficiency, frivolousness
+    or vexatiousness, statutory entitlement, or what order is just.
+  - >-
+    It does not bring or decide the motion, identify every required recipient,
+    value costs exposure, or determine the amount, form, or timing of security.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK541

@@ -1,0 +1,65 @@
+issue_id: issue.receiver-directions-and-discharge
+name: Receiver directions and discharge
+scope: >-
+  Rules 41.05 and 41.06 governing the receiver's route to directions, the
+  judge-or-referee fork after a conduct reference, and discharge only by judge's order.
+aliases:
+  - Rule 41.05 receiver directions
+  - receiver motion to judge or referee
+  - receivership conduct reference directions
+  - Rule 41.06 discharge receiver
+stages:
+  - conducting a receivership
+  - ending a receiver appointment
+postures:
+  - a receiver seeks directions
+  - conduct of the receivership has or has not been referred
+  - discharge of the receiver is proposed
+entry_cues:
+  - directions at any time
+  - motion to judge
+  - conduct reference means motion to referee
+  - discharge only by judge order
+governing_tests:
+  - Does the receiver seek directions?
+  - Has conduct of the receivership been referred?
+  - If so, is the directions motion made to the referee rather than a judge?
+  - Is a judge's order sought to discharge the receiver?
+factual_forks:
+  - Without a conduct reference, directions may be sought from a judge at any time.
+  - A conduct reference redirects the directions motion to the referee.
+  - Only a judge's order can discharge a receiver.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.receiver-definition-and-appointment-route
+  - relation: affects
+    target_kind: issue
+    target_id: issue.motions-and-reports-on-a-reference
+  - relation: affects
+    target_kind: issue
+    target_id: issue.order-issuance-and-delivery
+  - relation: affects
+    target_kind: issue
+    target_id: issue.seizure-and-sale-sheriff-validation
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-41.05
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-41.06
+completeness_items:
+  - The at-any-time, motion, judge, conduct-reference, and referee branches in Rule 41.05.
+  - The receiver, discharge, only, order, and judge requirements in Rule 41.06.
+limits:
+  - >-
+    This room does not determine whether directions are needed, a conduct
+    reference exists, the proper content of directions, or whether discharge is justified.
+  - >-
+    It does not prepare or decide a motion, give directions, discharge a
+    receiver, issue an order, manage the receivership, or apply external law.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK415

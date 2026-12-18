@@ -1,0 +1,59 @@
+issue_id: issue.central-south-long-motion-materials-and-timetable
+name: Central South long-motion materials and timetable
+scope: >-
+  Timetable compliance, factum requirements, essential-excerpt compendium, and
+  Case Center upload timing for a Central South long motion or application.
+stages:
+  - preparing a long motion or application for its assigned week
+postures:
+  - the parties need a pre-hearing timetable
+  - a timetable was breached after a date was assigned
+  - factum, compendium, and upload requirements must be completed
+factual_forks:
+  - A post-assignment timetable breach is addressed on an earlier motion date.
+  - Applications require factums even when placed on the short list.
+  - Leave may displace the 20-page factum limit.
+  - A joint compendium may be filed with the respondent's factum.
+edges:
+  - relation: affects
+    target_kind: issue
+    target_id: issue.central-south-motion-document-navigation
+  - relation: affects
+    target_kind: issue
+    target_id: issue.provincial-motion-factum-requirement-and-page-cap
+  - relation: affects
+    target_kind: issue
+    target_id: issue.case-center-format-compendium-and-file-distinction
+  - relation: affects
+    target_kind: issue
+    target_id: issue.case-center-scope-uploads-and-deadlines
+  - relation: affects
+    target_kind: issue
+    target_id: issue.costs-discretion-and-factors
+  - relation: affects
+    target_kind: issue
+    target_id: issue.computation-and-extension-of-time
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-south-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-south-pd-140-to-143
+completeness_items:
+  - Agreed timetable and post-assignment breach route.
+  - Factum scope, formatting, page limit, leave, and stated consequences.
+  - Party and joint compendium routes and essential-excerpt content.
+  - Five-day Case Center upload requirement.
+limits:
+  - >-
+    This room does not construct or interpret a timetable, calculate a deadline,
+    grant leave, assess a factum, or identify essential excerpts.
+  - >-
+    It does not schedule or bring a motion, prepare, file or upload materials,
+    adjourn a hearing, or award costs.
+coverage: reviewed
+as_of_date: 2025-12-02
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-for-the-central-south-region/#Timetable_for_Long_Motions_and_Applications

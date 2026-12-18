@@ -1,0 +1,63 @@
+issue_id: issue.responding-insurance-disclosure-and-discovery
+name: Responding insurance disclosure and discovery
+scope: >-
+  The shared Rules 30.02 and 31.06 treatment of an insurance policy that may
+  respond to a judgment, including documentary disclosure and production,
+  examination about policy contents, available money and conditions, and the
+  limit on admissibility.
+aliases:
+  - Rule 30.02 responding insurance policy disclosure
+  - Rule 31.06 insurance coverage and limits on discovery
+  - insurance policy contents available money and conditions
+  - insurance discovery does not establish admissibility
+stages:
+  - documentary discovery
+  - examination for discovery
+postures:
+  - an insurance policy may respond to a judgment
+  - disclosure or production of the policy is sought
+  - policy contents available money or conditions are questioned on discovery
+  - admissibility of policy information is raised
+entry_cues:
+  - insurer may satisfy indemnify or reimburse a judgment payment
+  - request to produce the responding policy for inspection
+  - existence and contents of the policy
+  - amount available and conditions affecting availability
+  - relevance limit on admissibility
+governing_tests:
+  - Is the policy one under which an insurer may respond to a judgment?
+  - Has inspection been requested after disclosure?
+  - Is examination disclosure of contents, available money, or conditions sought?
+  - Is the policy information relevant to an issue for admissibility purposes?
+factual_forks:
+  - Rule 30.02 governs documentary disclosure and requested production.
+  - Rule 31.06 governs examination about contents, available money, and conditions.
+  - Disclosure or discovery alone does not establish admissibility.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.discovery-and-documentary-production
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-30.02
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-31.06-4-and-5
+completeness_items:
+  - The policy disclosure and requested-production rule in subrule 30.02 (3).
+  - The examination topics in subrule 31.06 (4).
+  - The admissibility limit in subrules 30.02 (3) and 31.06 (5).
+limits:
+  - >-
+    This room does not decide whether an insurer may be liable, whether a
+    policy responds, what money or conditions are available, or whether policy
+    information is relevant or admissible.
+  - >-
+    It does not determine coverage, authorize use of policy information,
+    decide privilege, or cover other disclosure, production, examination,
+    trial, deadline, or official-form requirements.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK315

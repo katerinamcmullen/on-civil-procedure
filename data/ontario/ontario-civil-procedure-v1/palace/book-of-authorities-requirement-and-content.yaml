@@ -1,0 +1,80 @@
+issue_id: issue.book-of-authorities-requirement-and-content
+name: Book of authorities requirement and content
+scope: >-
+  When a book of authorities accompanies a factum, and its electronic or paper
+  contents, links, copies, source selection, cited-portion limit, and cumulative
+  requirements under Rule 4.06.1 (4) to (6) and the provincial civil direction.
+aliases:
+  - factum requires book of authorities paper or missing hyperlink
+  - electronic book authorities table contents hyperlinks copies
+  - paper book authorities copy each citation
+  - Court of Appeal exception other factum requirements
+  - no authority book when all public authorities hyperlinked
+  - public authority table links nonpublic cited portions
+  - electronic decision obtained date amendment check
+stages:
+  - deciding whether to serve and file a book of authorities
+  - assembling the authority book
+postures:
+  - a factum is in paper format
+  - an electronic factum cites an authority that cannot use the required hyperlink
+  - an electronic or paper authority book is prepared
+  - another Rules requirement may also apply
+  - all authorities are available through public website links
+  - an authority is available only through a nonpublic source
+  - an electronic database decision may have been edited after posting
+entry_cues:
+  - non-appellate proceeding and authority book trigger
+  - table of contents listing every cited authority
+  - links to published authority or included copy
+  - paper copy of each cited authority
+  - online PDF book with internally linked table of contents
+  - public links only and nonpublic cited portions
+  - decision retrieval date and amendment verification
+governing_tests:
+  - Is the proceeding outside the Court of Appeal?
+  - Is the factum paper, or does an electronic citation lack the required hyperlink?
+  - Does the authority book list every cited authority?
+  - Does its format require a source link, included copy and internal link, or paper copy?
+  - Do other Rules requirements apply in addition?
+  - Are all authorities hyperlinked to publicly accessible websites?
+  - Which authorities belong as links and which texts belong in the book?
+  - Did the court order full text instead of cited portions only?
+  - Was an electronic decision's retrieval date recorded and amendment status checked?
+factual_forks:
+  - The accompanying-book trigger does not apply in a Court of Appeal proceeding.
+  - Electronic books distinguish authorities available on listed free sources from others.
+  - Paper books contain a copy of each cited authority.
+  - All-public hyperlinks remove the need for a book under the provincial direction.
+  - Publicly available authorities are table links rather than included texts.
+  - Nonpublic authorities use cited portions unless the court orders otherwise.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.factum-argument-citations-and-electronic-format
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.provincial-authority-book-source-and-content
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-4.06.1
+completeness_items:
+  - Authority-book trigger and Court of Appeal exception under subrule 4.06.1 (4).
+  - Every electronic and paper content requirement under subrule 4.06.1 (5).
+  - Cumulative effect of other Rules requirements under subrule 4.06.1 (6).
+  - All-public hyperlink no-book route under paragraph 94.
+  - PDF, internal-table-link, and public-link requirements in paragraphs 95 and 96.
+  - Nonpublic text and cited-portion requirements in paragraph 97.
+  - Electronic-decision retrieval-date and amendment check in paragraph 98.
+limits:
+  - >-
+    This room does not determine publication status, linkability, authenticity,
+    completeness, cited portions, another applicable requirement, whether a
+    decision was amended, or whether the court varied content.
+  - >-
+    It does not assemble, copy, link, verify, serve, or file a book of authorities.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK46

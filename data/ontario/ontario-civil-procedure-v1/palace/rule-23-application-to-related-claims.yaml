@@ -1,0 +1,43 @@
+issue_id: issue.rule-23-application-to-related-claims
+name: Rule 23 application to related claims
+scope: >-
+  Application of Rules 23.01 to 23.06, with necessary modifications, to
+  counterclaims, crossclaims, and third party claims under Rule 23.07.
+aliases:
+  - Rule 23 applies necessary modifications related claims
+  - counterclaim crossclaim third party claim discontinuance withdrawal
+stages:
+  - applying discontinuance or withdrawal rules to a related claim
+postures:
+  - the affected pleading is a counterclaim, crossclaim, or third party claim
+entry_cues:
+  - necessary modifications to Rules 23.01 through 23.06
+  - related-claim discontinuance or withdrawal
+governing_tests:
+  - Is the affected claim a counterclaim, crossclaim, or third party claim?
+  - Which provision from Rules 23.01 to 23.06 applies with modification?
+  - What modification is necessary for the related-claim posture?
+factual_forks:
+  - The extension covers each of the three listed related claims.
+  - The applicable Rule 23 mechanism is adapted only as necessary.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.plaintiff-discontinuance-routes-and-disability-leave
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-23.07
+completeness_items:
+  - Rules 23.01 to 23.06, necessary modifications, and every listed related claim.
+limits:
+  - >-
+    This room does not select the applicable Rule 23 provision, determine the
+    necessary modification, classify a claim, or resolve substantive rights.
+  - >-
+    It does not discontinue or withdraw a claim, prepare or deliver material,
+    obtain consent or leave, calculate a period, or make an order.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK198

@@ -1,0 +1,58 @@
+issue_id: issue.personal-service-crown-attorney-general-and-absentee
+name: Personal service on Crown, Attorney General, and absentee
+scope: >-
+  Personal-service routes for the federal and Ontario Crowns, the Attorney
+  General of Ontario, and an absentee under Rule 16.02 (1) (f) to (i), while
+  leaving external statutory service content outside this release.
+aliases:
+  - personal service federal Crown Ontario Crown external route
+  - Attorney General Ontario Crown Law Office Civil Law employee
+  - absentee litigation guardian personal service
+  - absentee no guardian Public Guardian Trustee
+stages:
+  - selecting a public-office or absentee personal-service route
+postures:
+  - a federal or Ontario Crown recipient invokes an external route
+  - the Attorney General of Ontario is the recipient
+  - the recipient is an absentee with or without a litigation guardian
+entry_cues:
+  - Crown in right of Canada or Ontario
+  - Crown Law Office Civil Law
+  - absentee's litigation guardian
+  - Public Guardian and Trustee fallback
+governing_tests:
+  - Is the recipient the federal Crown, Ontario Crown, or Attorney General?
+  - Does an external statutory Crown-service route control?
+  - Was the Attorney General copy left with the specified office employee?
+  - Is the recipient an absentee?
+  - Does the absentee have a litigation guardian?
+factual_forks:
+  - Crown service points to external statutory routes not reproduced here.
+  - Attorney General service uses the specified Ministry civil-law office.
+  - Absentee service falls back from a litigation guardian to the public office.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.originating-process-personal-alternative-and-deemed-service
+  - relation: alternative_to
+    target_kind: issue
+    target_id: issue.personal-service-minor-and-mentally-incapable-person
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-16.02
+completeness_items:
+  - Both external Crown routes under clauses 16.02 (1) (f) and (g).
+  - Every office and recipient element under clause 16.02 (1) (h).
+  - Guardian and public-office branches under clause 16.02 (1) (i).
+limits:
+  - >-
+    This room does not supply external Crown-service law, classify an absentee,
+    establish guardian authority, identify an employee, or validate service.
+  - >-
+    It does not import external authority, locate or contact an office, serve a
+    document, appoint a guardian, make a factual finding, or provide an address.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK140

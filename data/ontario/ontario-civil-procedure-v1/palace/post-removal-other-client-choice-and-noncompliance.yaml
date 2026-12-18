@@ -1,0 +1,62 @@
+issue_id: issue.post-removal-other-client-choice-and-noncompliance
+name: Post-removal other-client choice and noncompliance
+scope: >-
+  A non-corporate client outside representative and disability categories may
+  choose a new lawyer or self-representation within 30 days after removal, with
+  proceeding, defence, and appeal consequences under Rule 15.04 (16) and (17).
+aliases:
+  - lawyer removed client thirty days new lawyer or act in person
+  - prescribed appointment or intention self representation notice
+  - failure dismiss client proceeding strike defence
+  - appeal dismiss motion deny client right heard
+stages:
+  - choosing representation after lawyer removal
+postures:
+  - the removed lawyer acted for another type of client
+  - the client chooses replacement counsel or self-representation
+  - the client fails to comply within 30 days
+  - the matter is a proceeding, defence, or appeal
+entry_cues:
+  - outside corporate representative and disability categories
+  - thirty days after removal-order service
+  - appoint lawyer or notice to act in person
+  - dismissal, defence striking, or appeal hearing consequence
+governing_tests:
+  - Is the client outside the corporate and mandatory-representation categories?
+  - Has 30 days elapsed after service of the removal order?
+  - Did the client appoint a new lawyer by the prescribed notice?
+  - Did the client instead serve the prescribed self-representation notice?
+  - Is the consequence sought in the client's proceeding, defence, or appeal?
+factual_forks:
+  - Timely compliance permits either a new lawyer or self-representation notice.
+  - >-
+    Noncompliance exposes a proceeding or defence to one set of consequences
+    and an appeal to two specified alternatives.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.lawyer-removal-motion-notice-and-disability-prerequisite
+  - relation: affects
+    target_kind: issue
+    target_id: issue.pleadings-and-default
+  - relation: affects
+    target_kind: issue
+    target_id: issue.appeals-and-review
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-15.04
+completeness_items:
+  - Client category, trigger, deadline, and both routes under subrule 15.04 (16).
+  - Every proceeding, defence, and appeal consequence under subrule 15.04 (17).
+limits:
+  - >-
+    This room does not classify a client, calculate a deadline, determine
+    notice validity, or select a discretionary noncompliance consequence.
+  - >-
+    It does not appoint a lawyer, create or serve a notice, dismiss a matter,
+    strike a defence, deny a hearing, or make an order.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK133

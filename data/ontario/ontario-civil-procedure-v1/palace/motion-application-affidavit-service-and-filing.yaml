@@ -1,0 +1,63 @@
+issue_id: issue.motion-application-affidavit-service-and-filing
+name: Motion and application affidavit service and filing
+scope: >-
+  The Rule 39.01 (2) and (3) service, filing, proof, hearing-office, and
+  seven- or four-day sequence for affidavits on a noticed motion or application.
+aliases:
+  - Rule 39.01 affidavit service and filing
+  - founding affidavit served with notice seven days
+  - opposition and reply affidavits four days
+  - affidavit proof of service hearing court office
+stages:
+  - serving and filing motion or application evidence
+postures:
+  - a noticed motion or application is founded on affidavits
+  - opposition or reply affidavits will be used at the hearing
+entry_cues:
+  - affidavit served with notice of motion or application
+  - founding affidavit filed with proof seven days before hearing
+  - opposition or reply affidavit filed with proof four days before hearing
+  - court office where the motion or application will be heard
+governing_tests:
+  - Is the motion or application made on notice?
+  - Which affidavits found the motion or application?
+  - Which affidavits will be used in opposition or reply?
+  - Were service, filing, proof, office, and lead-period requirements met?
+factual_forks:
+  - Founding affidavits travel with the notice and use a seven-day filing lead.
+  - Opposition and reply affidavits use a four-day service and filing lead.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.proof-burdens-and-evidentiary-support
+  - relation: affects
+    target_kind: issue
+    target_id: issue.motion-material-service-filing-and-deadlines
+  - relation: affects
+    target_kind: issue
+    target_id: issue.application-material-service-filing-and-dispensation
+  - relation: affects
+    target_kind: issue
+    target_id: issue.computation-and-extension-of-time
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-39.01
+completeness_items:
+  - >-
+    Founding-affidavit notice service, filing, proof, office, and seven-day
+    requirements in subrule 39.01 (2).
+  - >-
+    Opposition- and reply-affidavit service, filing, proof, office, and
+    four-day requirements in subrule 39.01 (3).
+limits:
+  - >-
+    This room does not determine whether notice is required, an affidavit is
+    foundational, service or filing is valid, proof suffices, or material is late.
+  - >-
+    It does not calculate time, serve or file evidence, prepare proof, extend
+    time, decide a motion or application, or apply current local filing rules.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK400

@@ -1,0 +1,42 @@
+issue_id: issue.central-west-trial-adjournment
+name: Central West trial adjournment
+scope: >-
+  The rare-adjournment standard, motion-record route, and designated judicial
+  decision maker for a scheduled Central West civil trial.
+stages:
+  - seeking adjournment of a scheduled Central West civil trial
+postures:
+  - the request is contested or on consent
+  - a motion record is being prepared
+factual_forks:
+  - Trial adjournment is rare even on consent.
+  - The request proceeds by motion record.
+  - The Regional Senior Justice, Local Administrative Justice, or designate hears it.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: affects
+    target_kind: issue
+    target_id: issue.trial-list-placement-readiness-and-progression
+  - relation: affects
+    target_kind: issue
+    target_id: issue.motion-record-contents-and-supplemental-materials
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-west-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-west-pd-121-trial-adjournment
+completeness_items:
+  - Rare standard including consent requests.
+  - Motion-record procedure and designated judicial officers.
+limits:
+  - This room does not determine rarity, consent, record sufficiency, or adjournment.
+  - It does not prepare, file, schedule, hear, or decide a motion.
+coverage: reviewed
+as_of_date: 2026-06-01
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-for-the-central-west-region/#C_Adjournment_of_Trial_Dates

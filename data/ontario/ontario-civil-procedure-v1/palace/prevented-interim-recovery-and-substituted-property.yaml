@@ -1,0 +1,55 @@
+issue_id: issue.prevented-interim-recovery-and-substituted-property
+name: Prevented interim recovery and substituted property
+scope: >-
+  Rule 44.08 relief after the sheriff reports that the defendant prevented
+  recovery, allowing equal-value substituted personal property to be taken and
+  held until the original property is surrendered.
+aliases:
+  - Rule 44.08 defendant prevents property recovery
+  - sheriff takes substituted personal property
+  - replacement property equal value
+  - plaintiff holds substitute until original surrendered
+stages:
+  - responding to prevented interim recovery
+postures:
+  - the sheriff reports prevention of all or part of the recovery
+  - other personal property of the defendant may be available
+  - substituted property has been delivered to the plaintiff
+entry_cues:
+  - defendant prevented sheriff recovery
+  - other personal property to unrecovered value
+  - sheriff gives substitute to plaintiff
+  - plaintiff holds substitute until original property surrendered
+governing_tests:
+  - Did the sheriff report that the defendant prevented all or part of recovery?
+  - What is the value of the property that could not be recovered?
+  - Which other defendant personal property falls within that value?
+  - Has the original property been surrendered to the plaintiff?
+factual_forks:
+  - The substituted-property route begins only after the sheriff's prevention report.
+  - Substitute property is capped by the value of the unrecovered property.
+  - The plaintiff holds the substitute only until the original property is surrendered.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.interim-personal-property-motion-evidence-and-order
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-44.08
+completeness_items:
+  - >-
+    Sheriff report, defendant prevention, all-or-part recovery, other personal
+    property, value cap, taking, and plaintiff-delivery branches in clause 44.08 (a).
+  - Plaintiff holding and original-property surrender conditions in clause 44.08 (b).
+limits:
+  - >-
+    This room does not determine prevention, report sufficiency, property
+    ownership, value, substitute eligibility, holding compliance, or surrender.
+  - >-
+    It does not identify, take, deliver, or hold property, make or enforce an
+    order, assess value, apply external law, or predict an outcome.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK433

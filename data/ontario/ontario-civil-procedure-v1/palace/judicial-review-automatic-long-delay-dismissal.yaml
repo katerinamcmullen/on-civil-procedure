@@ -1,0 +1,67 @@
+issue_id: issue.judicial-review-automatic-long-delay-dismissal
+name: Judicial review automatic long-delay dismissal
+scope: >-
+  Registrar dismissal after the Rule 68.07 long-delay threshold, the disability
+  and court-order qualifications, service and client delivery, and setting
+  aside the dismissal.
+aliases:
+  - Rule 68.07 automatic judicial review dismissal
+  - five-year Divisional Court judicial review delay
+  - set aside automatic judicial review dismissal
+stages:
+  - long-pending Divisional Court application
+  - registrar dismissal
+  - service and client delivery
+  - setting aside dismissal
+postures:
+  - the application remains neither set down nor terminated
+  - the fifth-anniversary threshold has passed
+  - the applicant is under a disability
+  - the court has ordered otherwise
+  - a lawyer receives the dismissal for a client
+entry_cues:
+  - later of fifth anniversary and January 1 2021
+  - applicant under disability exception
+  - registrar serves parties and lawyer gives copy to client
+  - set aside under Rule 37.14
+governing_tests:
+  - Is this a Divisional Court judicial-review application still neither set down nor terminated?
+  - Has the later of the fifth filing anniversary and January 1, 2021 passed?
+  - Did the court order otherwise or was the applicant under a disability at the dismissal time?
+  - Were the parties served and did any served lawyer promptly give the client a copy?
+  - Is set-aside relief pursued under Rule 37.14?
+factual_forks:
+  - The threshold is the later of two specified dates, not always simply five years after filing.
+  - A court order can displace dismissal and applicant disability is a stated exception.
+  - Service on a lawyer creates a separate prompt client-copy duty.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.appeals-and-review
+  - relation: alternative_to
+    target_kind: issue
+    target_id: issue.judicial-review-delay-dismissal-for-perfection-default
+  - relation: affects
+    target_kind: issue
+    target_id: issue.motions-and-applications
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-68.07
+completeness_items:
+  - Long-delay threshold and court-order qualification under subrule 68.07 (1).
+  - Applicant-disability exception under subrule 68.07 (2).
+  - Prescribed order, party service, and client-copy duty under subrules 68.07 (3) to (5).
+  - Rule 37.14 set-aside route under subrule 68.07 (6).
+limits:
+  - >-
+    This room does not determine whether the threshold has elapsed, whether an
+    application was set down or terminated, disability status, or grounds to
+    order otherwise or set aside dismissal.
+  - >-
+    It does not calculate anniversaries, dismiss or reinstate an application,
+    serve an order, advise a client, or model the prescribed dismissal form.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK658

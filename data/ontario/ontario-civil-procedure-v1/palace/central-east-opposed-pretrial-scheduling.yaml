@@ -1,0 +1,56 @@
+issue_id: issue.central-east-opposed-pretrial-scheduling
+name: Central East opposed pre-trial scheduling
+scope: >-
+  The Central East copied request, bounded response, triage decision, mandatory
+  attendance, and trial-relative target when the parties cannot agree on a
+  civil pre-trial date.
+stages:
+  - requesting a pre-trial date without all-party consent
+  - receiving the triage judge's scheduling decision
+postures:
+  - the parties made every effort but could not agree on a date
+  - an opposed scheduling request has been copied to the other side
+  - opposing counsel may respond
+  - the court has scheduled a date
+factual_forks:
+  - The opposed route follows unsuccessful efforts to agree on a date.
+  - The response runs for forty-eight hours and cannot exceed two typed pages.
+  - A triage judge decides whether the pre-trial will be scheduled.
+  - A court-scheduled date requires counsel and party attendance.
+  - The regional target remains subject to the shared Rule 50 scheduling route.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: affects
+    target_kind: issue
+    target_id: issue.action-pretrial-conference-scheduling
+  - relation: affects
+    target_kind: issue
+    target_id: issue.computation-and-extension-of-time
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.central-east-pretrial-attendance-report-and-expert-readiness
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-east-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-east-pd-117-to-121
+completeness_items:
+  - Prior agreement effort, destination, subject line, and copied request.
+  - Response period, page maximum, stated reason, and copied counsel.
+  - Triage-judge decision, notice, required attendance, and trial-relative target.
+limits:
+  - >-
+    This room does not determine whether agreement efforts were sufficient,
+    whether a response is timely or compliant, or whether a date should issue.
+  - >-
+    It does not calculate forty-eight hours or the trial-relative window, send
+    email, prepare submissions, decide the request, schedule, or attend.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-for-the-central-east-region/#b_Pre-trial_with_Parties_Unable_to_Agree_to_Consent_Date

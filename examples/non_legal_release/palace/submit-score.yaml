@@ -1,0 +1,39 @@
+issue_id: issue.submit-score
+name: Submitting a round score
+scope: How a participant records a completed fictional league round.
+aliases:
+  - file a score card
+  - report a result
+stages:
+  - after a round
+postures:
+  - result not yet recorded
+entry_cues:
+  - I need to report the score
+misconception_cues:
+  - an email is enough
+governing_tests:
+  - Was the official score card submitted?
+factual_forks:
+  - Whether league staff expressly waived the score-card requirement.
+procedural_consequences:
+  - A missing score card may route the result to administrative review.
+edges:
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.handbook-2-1
+  - relation: triggers_deadline
+    target_kind: deadline
+    target_id: deadline.score-card-window
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.review-score
+completeness_items:
+  - Confirm the score card and submission date.
+limits:
+  - This fictional room does not determine whether a waiver occurred.
+coverage: reviewed
+as_of_date: 2026-01-01
+verified_on: 2026-01-01
+verification_status: verified
+official_source: https://example.invalid/filing-league/handbook#section-2-1

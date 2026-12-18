@@ -1,0 +1,49 @@
+issue_id: issue.third-party-claims-by-related-claim-defendants
+name: Third party claims by related-claim defendants
+scope: >-
+  Application of Rules 29.01 through 29.12, with necessary modifications, to a
+  third party claim by a defendant to a counterclaim or crossclaim under Rule
+  29.13.
+aliases:
+  - Rule 29 third party claim by counterclaim defendant
+  - third party claim by crossclaim defendant
+  - Rules 29.01 to 29.12 necessary modifications
+stages:
+  - identifying whether the Rule 29 route extends to a related-claim defendant
+postures:
+  - a defendant to a counterclaim seeks to make a third party claim
+  - a defendant to a crossclaim seeks to make a third party claim
+entry_cues:
+  - counterclaim defendant adds third party
+  - crossclaim defendant adds third party
+  - necessary modifications to ordinary third-party-claim rules
+governing_tests:
+  - Is the prospective third-party claimant a defendant to a counterclaim?
+  - Is the prospective third-party claimant a defendant to a crossclaim?
+  - What modifications are necessary when applying Rules 29.01 through 29.12?
+factual_forks:
+  - Either listed related-claim defendant may use the Rule 29 route.
+  - The ordinary third-party-claim rules apply with role-specific modifications.
+edges:
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.third-party-claim-availability-and-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-29.13
+completeness_items:
+  - >-
+    Defendant to counterclaim, defendant to crossclaim, third party claim,
+    Rules 29.01 through 29.12, and necessary modifications.
+limits:
+  - >-
+    This room does not determine a party's role, classify a claim, or specify
+    every modification required by a later Rule 29 route.
+  - >-
+    It does not draft, issue, deliver, or serve a claim, add a party, determine
+    liability, make an order, or update a proceeding.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK281

@@ -1,0 +1,54 @@
+issue_id: issue.crossclaim-and-third-party-effect-after-action-discontinuance
+name: Crossclaim and third party effect after action discontinuance
+scope: >-
+  Deemed dismissal of crossclaims and third party claims after action
+  discontinuance, the court-order exception, and later-action effect under
+  Rule 23.03.
+aliases:
+  - action discontinued crossclaim third party claim deemed dismissed
+  - discontinued defendant against whom crossclaim made
+  - thirty days court orders otherwise
+  - deemed dismissal not defence later action
+stages:
+  - determining related-claim status after action discontinuance
+  - considering a later action after deemed dismissal
+postures:
+  - the discontinued defendant asserted a crossclaim or third party claim
+  - a crossclaim was asserted against the discontinued defendant
+entry_cues:
+  - deemed dismissal after thirty days
+  - court order during the period
+  - later action and no automatic defence
+governing_tests:
+  - Which of the two discontinuance and crossclaim configurations applies?
+  - Did the court order otherwise during the thirty-day period?
+  - Is the deemed dismissal asserted as a defence to a later action?
+factual_forks:
+  - The Rule covers claims made by and crossclaims made against a defendant.
+  - A timely court order can prevent the deemed-dismissal consequence.
+  - Deemed dismissal ordinarily supplies no defence to a later action.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.plaintiff-discontinuance-routes-and-disability-leave
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.costs-motion-after-discontinuance-or-deemed-dismissal
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-23.03
+completeness_items:
+  - Both claim configurations, discontinuance, deemed dismissal, period, and exception.
+  - Later action, defence effect, court order, and same-period requirement.
+limits:
+  - >-
+    This room does not determine claim posture, discontinuance, period
+    computation, later-action availability, defence validity, or entitlement.
+  - >-
+    It does not dismiss or continue a claim, calculate a date, seek or make an
+    order, commence a later action, or decide a defence.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK194

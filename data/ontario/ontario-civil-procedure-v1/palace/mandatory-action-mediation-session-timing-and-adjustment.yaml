@@ -1,0 +1,66 @@
+issue_id: issue.mandatory-action-mediation-session-timing-and-adjustment
+name: Mandatory action-mediation session timing and adjustment
+scope: >-
+  The ordinary 180-day session period, court-adjustment factors, transferred-
+  action date order, and written-consent postponement under Rule 24.1.09 (1)
+  to (3).
+aliases:
+  - mediation within 180 days first defence
+  - extend abridge parties pleadings complexity motions discovery
+  - transferred action court specifies mediation date
+  - written consent postponement filed coordinator
+stages:
+  - fixing or changing the mandatory mediation period
+postures:
+  - the ordinary first-defence period applies
+  - a court extension or abridgment is sought
+  - the action entered the county by transfer
+  - all parties agree to postpone
+entry_cues:
+  - 180 days after first defence filed
+  - summary disposition or evidence-gathering plan
+  - transfer route date order
+  - later date by written filed consent
+governing_tests:
+  - When was the first defence under Rule 24.1 filed?
+  - Has the court ordered a different period after considering all circumstances?
+  - Which party, pleading, complexity, motion, evidence, or success factor applies?
+  - Is this a transferred action for which the ordinary period does not apply?
+  - Did every party consent in writing to a later date and file the consent?
+factual_forks:
+  - The ordinary session period is 180 days after filing of the first defence.
+  - The court may extend or abridge after considering the listed and other circumstances.
+  - A transferred action instead permits a court-specified date.
+  - A written consent filed with the coordinator can postpone either route.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.mandatory-action-mediator-eligibility-and-compliance
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.mandatory-action-mediator-selection-filing-and-assignment
+  - relation: affects
+    target_kind: issue
+    target_id: issue.summary-judgment-movants-timing-and-scope
+  - relation: affects
+    target_kind: issue
+    target_id: issue.discovery-and-documentary-production
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-24.1.09
+completeness_items:
+  - Ordinary trigger, period, and contrary court order.
+  - Every listed extension-or-abridgment factor and all-circumstances direction.
+  - Transferred-action exclusions, date order routes, and postponement conditions.
+limits:
+  - >-
+    This room does not identify the first defence without the record, calculate
+    a date, predict an adjustment, assess likely success, or establish consent.
+  - >-
+    It does not file a defence or consent, gather evidence, bring or decide a
+    motion, fix or postpone a session, calculate a period, or make an order.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK217

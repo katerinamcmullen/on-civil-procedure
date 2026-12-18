@@ -1,0 +1,991 @@
+rule_group_id: rule-group.rules-49
+authority_id: authority.rules-of-civil-procedure
+number: '49'
+title: SETTLEMENT
+order: 58
+status: in_force
+official_locator: https://www.ontario.ca/laws/regulation/900194#BK458
+provisions:
+- number: '49.01'
+  title: Definitions
+  order: 403
+  status: in_force
+  text: |-
+    49.01 In this Rule,
+    “defendant” includes a respondent; (“défendeur”)
+    “plaintiff” includes an applicant. (“demandeur”) R.R.O. 1990, Reg. 194, r. 49.01; O. Reg. 50/25, s. 3.
+  text_sha256: ec55dde33acc311200160c212ef9da523d9acabc65e4f8d75cb649afa34c3cab
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK459
+  root_source_lines:
+  - 1
+  passages:
+  - key: definition-defendant
+    kind: definition
+    label: defendant
+    pinpoint: rule 49.01, definition “defendant”
+    text: “defendant” includes a respondent; (“défendeur”)
+    text_sha256: 928d4800b1ba02aec1784f20153b4d14780727bab1baf96d9f2f40f56687a7fd
+    source_lines:
+    - 2
+  - key: definition-plaintiff
+    kind: definition
+    label: plaintiff
+    pinpoint: rule 49.01, definition “plaintiff”
+    text: “plaintiff” includes an applicant. (“demandeur”) R.R.O. 1990, Reg. 194, r. 49.01; O. Reg. 50/25,
+      s. 3.
+    text_sha256: d587c0a6e0e13429aa10337c794d0344b91e757637fe09268d37e095f059ddab
+    source_lines:
+    - 3
+- number: 49.01.1
+  title: Application to Other Claims, Motions
+  order: 404
+  status: in_force
+  text: 49.01.1 This Rule applies to actions, applications and, with necessary modifications, motions,
+    counterclaims, crossclaims and third or subsequent party claims. O. Reg. 50/25, s. 4.
+  text_sha256: c37369f9f94d7b4ea297c77dd6619653fc8699ad00256405b13cde4c235fba52
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK460
+- number: '49.02'
+  title: Where Offer to Settle Available
+  order: 405
+  status: in_force
+  text: |-
+    49.02 (1) A party to a proceeding may serve on any other party an offer to settle any one or more of the claims in the proceeding on the terms specified in the offer to settle (Form 49A). R.R.O. 1990, Reg. 194, r. 49.02 (1).
+    (2) Revoked: O. Reg. 50/25, s. 5.
+  text_sha256: 41361a53f747819ed198954a394a2ed3deb7489545e1ca6a5ecf74cd801cee69
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK461
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 49.02 (1)
+    text: 49.02 (1) A party to a proceeding may serve on any other party an offer to settle any one or
+      more of the claims in the proceeding on the terms specified in the offer to settle (Form 49A). R.R.O.
+      1990, Reg. 194, r. 49.02 (1).
+    text_sha256: f3b79fa41c155a22788b1aa81817a705b756edfa69a338daf6639d014b12a4ab
+    source_lines:
+    - 1
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 49.02 (2)
+    text: '(2) Revoked: O. Reg. 50/25, s. 5.'
+    text_sha256: 08b9adf3d007a178b3a95df0be85b76ff9b7586c7292bd9d6aedd7bfb174088d
+    source_lines:
+    - 2
+- number: '49.03'
+  title: Time for Making Offer
+  order: 406
+  status: in_force
+  text: 49.03 An offer to settle may be made at any time, but where the offer to settle is made less than
+    seven days before the hearing of the proceeding commences, the costs consequences referred to in rule
+    49.10 do not apply. R.R.O. 1990, Reg. 194, r. 49.03; O. Reg. 50/25, s. 6.
+  text_sha256: cded8473377ed1daf74734291fe55ea69c044c42d77f2e46829f8b532515921a
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK462
+- number: '49.04'
+  title: Withdrawal or Expiry of Offer
+  order: 407
+  status: in_force
+  text: |-
+    Withdrawal
+    49.04 (1) An offer to settle may be withdrawn at any time before it is accepted by serving written notice of withdrawal of the offer on the party to whom the offer was made. R.R.O. 1990, Reg. 194, r. 49.04 (1).
+    (2) The notice of withdrawal of the offer may be in Form 49B. R.R.O. 1990, Reg. 194, r. 49.04 (2).
+    Offer Expiring after Limited Time
+    (3) Where an offer to settle specifies a time within which it may be accepted and it is not accepted or withdrawn within that time, it shall be deemed to have been withdrawn when the time expires. R.R.O. 1990, Reg. 194, r. 49.04 (3).
+    Offer Expires when Court Disposes of Claim
+    (4) An offer may not be accepted after the court disposes of the claim in respect of which the offer is made. R.R.O. 1990, Reg. 194, r. 49.04 (4).
+  text_sha256: 0d13e7bf2efe0f35e9751001dc1173c6c9d975e184e54fdaf049f074d2868cbe
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK463
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 49.04 (1)
+    heading: Withdrawal
+    heading_source_line: 1
+    text: 49.04 (1) An offer to settle may be withdrawn at any time before it is accepted by serving written
+      notice of withdrawal of the offer on the party to whom the offer was made. R.R.O. 1990, Reg. 194,
+      r. 49.04 (1).
+    text_sha256: 3d19f664871521787f8836a9f1869b0ee8ef62ef9e7d2caf607ca544429e581e
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 49.04 (2)
+    text: (2) The notice of withdrawal of the offer may be in Form 49B. R.R.O. 1990, Reg. 194, r. 49.04
+      (2).
+    text_sha256: 2cafa08b1a83101b039ae58063d1944180973a5e7a2b2757e79a17e84377dd0b
+    source_lines:
+    - 3
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 49.04 (3)
+    heading: Offer Expiring after Limited Time
+    heading_source_line: 4
+    text: (3) Where an offer to settle specifies a time within which it may be accepted and it is not
+      accepted or withdrawn within that time, it shall be deemed to have been withdrawn when the time
+      expires. R.R.O. 1990, Reg. 194, r. 49.04 (3).
+    text_sha256: fc4df117972e54228ef25f395aa5965ea0220b112114cb4d6deadebfda1e6c41
+    source_lines:
+    - 5
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 49.04 (4)
+    heading: Offer Expires when Court Disposes of Claim
+    heading_source_line: 6
+    text: (4) An offer may not be accepted after the court disposes of the claim in respect of which the
+      offer is made. R.R.O. 1990, Reg. 194, r. 49.04 (4).
+    text_sha256: e6668b2809da96cdea82a40517452f5b6786c1ff490bf93d5bc293f178f90a5b
+    source_lines:
+    - 7
+- number: '49.05'
+  title: Effect of Offer
+  order: 408
+  status: in_force
+  text: 49.05 An offer to settle shall be deemed to be an offer of compromise made without prejudice.
+    R.R.O. 1990, Reg. 194, r. 49.05; O. Reg. 132/04, s. 11.
+  text_sha256: 3be229dbdf7dc59fbb8268b80065c8130cea6433a3b8e5603745f30e3cfc0ecf
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK464
+- number: '49.06'
+  title: Disclosure of Offer to Court
+  order: 409
+  status: in_force
+  text: |-
+    49.06 (1) No statement of the fact that an offer to settle has been made shall be contained in any pleading. R.R.O. 1990, Reg. 194, r. 49.06 (1).
+    (2) Where an offer to settle is not accepted, no communication respecting the offer shall be made to the court at the hearing of the proceeding until all questions of liability and the relief to be granted, other than costs, have been determined. R.R.O. 1990, Reg. 194, r. 49.06 (2).
+    (3) An offer to settle shall not be filed until all questions of liability and the relief to be granted in the proceeding, other than costs, have been determined. R.R.O. 1990, Reg. 194, r. 49.06 (3).
+  text_sha256: 09e55e01a219053199afcdce00cd6b5de06a6fe7701321dbf221be521cb58f6d
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK465
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 49.06 (1)
+    text: 49.06 (1) No statement of the fact that an offer to settle has been made shall be contained
+      in any pleading. R.R.O. 1990, Reg. 194, r. 49.06 (1).
+    text_sha256: 107a26af001b9139b7a781f1f22eeec7fde1fc32d009804c797e95b2caffdbd2
+    source_lines:
+    - 1
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 49.06 (2)
+    text: (2) Where an offer to settle is not accepted, no communication respecting the offer shall be
+      made to the court at the hearing of the proceeding until all questions of liability and the relief
+      to be granted, other than costs, have been determined. R.R.O. 1990, Reg. 194, r. 49.06 (2).
+    text_sha256: e6319334f1749b1cc2fc83ee9debe275556ec6964824c97a511cf48564de50c4
+    source_lines:
+    - 2
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 49.06 (3)
+    text: (3) An offer to settle shall not be filed until all questions of liability and the relief to
+      be granted in the proceeding, other than costs, have been determined. R.R.O. 1990, Reg. 194, r.
+      49.06 (3).
+    text_sha256: ce4e93693b0e5ee98f124d75d68869740eddfc96cee750d11d936006e9d2f583
+    source_lines:
+    - 3
+- number: '49.07'
+  title: Acceptance of Offer
+  order: 410
+  status: in_force
+  text: |-
+    Generally
+    49.07 (1) An offer to settle may be accepted by serving an acceptance of offer (Form 49C) on the party who made the offer, at any time before it is withdrawn or the court disposes of the claim in respect of which it is made. R.R.O. 1990, Reg. 194, r. 49.07 (1).
+    (2) Where a party to whom an offer to settle is made rejects the offer or responds with a counter-offer that is not accepted, the party may thereafter accept the original offer to settle, unless it has been withdrawn or the court has disposed of the claim in respect of which it was made. R.R.O. 1990, Reg. 194, r. 49.07 (2).
+    Payment into Court or to Trustee as Term of Offer
+    (3) An offer by a plaintiff to settle a claim in return for the payment of money by a defendant may include a term that the defendant pay the money into court or to a trustee and the defendant may accept the offer only by paying the money in accordance with the offer and notifying the plaintiff of the payment. R.R.O. 1990, Reg. 194, r. 49.07 (3).
+    Payment into Court or to Trustee as a Condition of Acceptance
+    (4) Where a defendant offers to pay money to the plaintiff in settlement of a claim, the plaintiff may accept the offer with the condition that the defendant pay the money into court or to a trustee and, where the offer is so accepted and the defendant fails to pay the money in accordance with the acceptance, the plaintiff may proceed as provided in rule 49.09 for failure to comply with the terms of an accepted offer. R.R.O. 1990, Reg. 194, r. 49.07 (4).
+    Costs
+    (5) Where an accepted offer to settle does not provide for the disposition of costs, the plaintiff is entitled,
+    (a) where the offer was made by the defendant, to the plaintiff’s costs assessed to the date the plaintiff was served with the offer; or
+    (b) where the offer was made by the plaintiff, to the plaintiff’s costs assessed to the date that the notice of acceptance was served. R.R.O. 1990, Reg. 194, r. 49.07 (5).
+    Incorporating into Judgment
+    (6) Where an offer is accepted, the court may incorporate any of its terms into a judgment. R.R.O. 1990, Reg. 194, r. 49.07 (6).
+    Payment out of Court
+    (7) Where money is paid into court under subrule (3) or (4), it may be paid out on consent or by order. R.R.O. 1990, Reg. 194, r. 49.07 (7).
+  text_sha256: afb3f46b80feab36b632ba175e1af6d94acda1fd6ce9276c80d3373ed3e1e338
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK466
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 49.07 (1)
+    heading: Generally
+    heading_source_line: 1
+    text: 49.07 (1) An offer to settle may be accepted by serving an acceptance of offer (Form 49C) on
+      the party who made the offer, at any time before it is withdrawn or the court disposes of the claim
+      in respect of which it is made. R.R.O. 1990, Reg. 194, r. 49.07 (1).
+    text_sha256: 1416a7d8044d1a8a60d372387a9ba70f0055960b28acb4708991139a3f3efc44
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 49.07 (2)
+    text: (2) Where a party to whom an offer to settle is made rejects the offer or responds with a counter-offer
+      that is not accepted, the party may thereafter accept the original offer to settle, unless it has
+      been withdrawn or the court has disposed of the claim in respect of which it was made. R.R.O. 1990,
+      Reg. 194, r. 49.07 (2).
+    text_sha256: 5089c8dae5542fb08baaf3c0fefd81e245ce9570c6b349db5cd5d8c936dd18e6
+    source_lines:
+    - 3
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 49.07 (3)
+    heading: Payment into Court or to Trustee as Term of Offer
+    heading_source_line: 4
+    text: (3) An offer by a plaintiff to settle a claim in return for the payment of money by a defendant
+      may include a term that the defendant pay the money into court or to a trustee and the defendant
+      may accept the offer only by paying the money in accordance with the offer and notifying the plaintiff
+      of the payment. R.R.O. 1990, Reg. 194, r. 49.07 (3).
+    text_sha256: dffa2e1761a33e7f3082c7b1ccc0cbbaaeb614231ade749f59f977af587718a5
+    source_lines:
+    - 5
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 49.07 (4)
+    heading: Payment into Court or to Trustee as a Condition of Acceptance
+    heading_source_line: 6
+    text: (4) Where a defendant offers to pay money to the plaintiff in settlement of a claim, the plaintiff
+      may accept the offer with the condition that the defendant pay the money into court or to a trustee
+      and, where the offer is so accepted and the defendant fails to pay the money in accordance with
+      the acceptance, the plaintiff may proceed as provided in rule 49.09 for failure to comply with the
+      terms of an accepted offer. R.R.O. 1990, Reg. 194, r. 49.07 (4).
+    text_sha256: 673586bd6a06d23cad213aebf03543fa3f794676711dee74dbd427b8bc1cb72f
+    source_lines:
+    - 7
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 49.07 (5)
+    heading: Costs
+    heading_source_line: 8
+    text: (5) Where an accepted offer to settle does not provide for the disposition of costs, the plaintiff
+      is entitled,
+    text_sha256: 6113bb4fc732177ce58859201ca04464c94cfd317b4f17da66afb52988f1f61b
+    source_lines:
+    - 9
+  - key: subrule-5.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-5
+    pinpoint: rule 49.07 (5) (a)
+    text: (a) where the offer was made by the defendant, to the plaintiff’s costs assessed to the date
+      the plaintiff was served with the offer; or
+    text_sha256: de17ec97e8f5d9ca064e087c694b618b37f80d74ac041b431fcc018c41fde21f
+    source_lines:
+    - 10
+  - key: subrule-5.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-5
+    pinpoint: rule 49.07 (5) (b)
+    text: (b) where the offer was made by the plaintiff, to the plaintiff’s costs assessed to the date
+      that the notice of acceptance was served. R.R.O. 1990, Reg. 194, r. 49.07 (5).
+    text_sha256: ac312d0603302e1d66091fc41b3c5f250a296054396c1580b5adfcbc78013805
+    source_lines:
+    - 11
+  - key: subrule-6
+    kind: subrule
+    label: (6)
+    pinpoint: rule 49.07 (6)
+    heading: Incorporating into Judgment
+    heading_source_line: 12
+    text: (6) Where an offer is accepted, the court may incorporate any of its terms into a judgment.
+      R.R.O. 1990, Reg. 194, r. 49.07 (6).
+    text_sha256: a521bdb855d8c0e43215d9c3a830dfe9b7d320bf90dc2411e2ee154fcd0cea85
+    source_lines:
+    - 13
+  - key: subrule-7
+    kind: subrule
+    label: (7)
+    pinpoint: rule 49.07 (7)
+    heading: Payment out of Court
+    heading_source_line: 14
+    text: (7) Where money is paid into court under subrule (3) or (4), it may be paid out on consent or
+      by order. R.R.O. 1990, Reg. 194, r. 49.07 (7).
+    text_sha256: 89be898d93b8f3e13b4b13d51adab4dfcf4f6b242b1917dd53bc95f92c859cc2
+    source_lines:
+    - 15
+- number: '49.08'
+  title: Party under Disability
+  order: 411
+  status: in_force
+  text: 49.08 A party under disability may make, withdraw and accept an offer to settle, but the acceptance
+    of an offer made by a party under disability, or the acceptance by a party under disability of an
+    offer made by another party, is not binding on the party under disability without the approval of
+    a judge under rule 7.08, except as otherwise provided by that rule. O. Reg. 50/25, s. 7.
+  text_sha256: 72e326eab584bdfa4c14c4c4aa2bbe3b975c3e810a3f581c0e76edd0acf1e231
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK467
+- number: '49.09'
+  title: Failure to Comply with Accepted Offer
+  order: 412
+  status: in_force
+  text: |-
+    49.09 Where a party to an accepted offer to settle fails to comply with the terms of the offer, the other party may,
+    (a) make a motion to a judge for judgment in the terms of the accepted offer, and the judge may grant judgment accordingly; or
+    (b) continue the proceeding as if there had been no accepted offer to settle. R.R.O. 1990, Reg. 194, r. 49.09.
+  text_sha256: 03206e58fa90b7f2b80e1c220940b77dbdc2bd3dc4c560b81abe7b5bff254480
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK468
+  root_source_lines:
+  - 1
+  passages:
+  - key: clause-a
+    kind: clause
+    label: (a)
+    pinpoint: rule 49.09 (a)
+    text: (a) make a motion to a judge for judgment in the terms of the accepted offer, and the judge
+      may grant judgment accordingly; or
+    text_sha256: 8cc375d81356d1af70106f91b110d4d45bc3e43818458cf51f7bdc943e73766f
+    source_lines:
+    - 2
+  - key: clause-b
+    kind: clause
+    label: (b)
+    pinpoint: rule 49.09 (b)
+    text: (b) continue the proceeding as if there had been no accepted offer to settle. R.R.O. 1990, Reg.
+      194, r. 49.09.
+    text_sha256: ddaf033371c6d685e1c55cee9ba120f29b5ea79a3024d66a54533cc6aa89c20a
+    source_lines:
+    - 3
+- number: '49.10'
+  title: Costs Consequences of Failure to Accept
+  order: 413
+  status: in_force
+  text: |-
+    Plaintiff’s Offer
+    49.10 (1) Where an offer to settle,
+    (a) is made by a plaintiff at least seven days before the commencement of the hearing of the proceeding;
+    (b) is not withdrawn and does not expire before the commencement of the hearing of the proceeding; and
+    (c) is not accepted by the defendant,
+    and the plaintiff obtains a judgment as favourable as or more favourable than the terms of the offer to settle, the plaintiff is entitled to partial indemnity costs to the date the offer to settle was served and substantial indemnity costs from that date, unless the court orders otherwise. R.R.O. 1990, Reg. 194, r. 49.10 (1); O. Reg. 284/01, s. 11 (1); O. Reg. 50/25, s. 8.
+    Defendant’s Offer
+    (2) Where an offer to settle,
+    (a) is made by a defendant at least seven days before the commencement of the hearing of the proceeding;
+    (b) is not withdrawn and does not expire before the commencement of the hearing of the proceeding; and
+    (c) is not accepted by the plaintiff,
+    and the plaintiff obtains a judgment as favourable as or less favourable than the terms of the offer to settle, the plaintiff is entitled to partial indemnity costs to the date the offer was served and the defendant is entitled to partial indemnity costs from that date, unless the court orders otherwise. R.R.O. 1990, Reg. 194, r. 49.10 (2); O. Reg. 284/01, s. 11 (2); O. Reg. 50/25, s. 8.
+    Burden of Proof
+    (3) The burden of proving that the judgment is as favourable as the terms of the offer to settle, or more or less favourable, as the case may be, is on the party who claims the benefit of subrule (1) or (2). O. Reg. 219/91, s. 6.
+  text_sha256: 0ae07fbdbc5a1f9de96d7d482848d9f60d2d739a67c3abe6e26336f9d2de8222
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK469
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 49.10 (1)
+    heading: Plaintiff’s Offer
+    heading_source_line: 1
+    text: |-
+      49.10 (1) Where an offer to settle,
+      and the plaintiff obtains a judgment as favourable as or more favourable than the terms of the offer to settle, the plaintiff is entitled to partial indemnity costs to the date the offer to settle was served and substantial indemnity costs from that date, unless the court orders otherwise. R.R.O. 1990, Reg. 194, r. 49.10 (1); O. Reg. 284/01, s. 11 (1); O. Reg. 50/25, s. 8.
+    text_sha256: 32773e52bf3bd6d8cf7116332aecd612512cad609d19158a40e8282342f96c7f
+    source_lines:
+    - 2
+    - 6
+  - key: subrule-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1
+    pinpoint: rule 49.10 (1) (a)
+    text: (a) is made by a plaintiff at least seven days before the commencement of the hearing of the
+      proceeding;
+    text_sha256: 901b67bc738d3cd861d52919fbe01f7586acf015c8989f756fd60b163cf6bcdd
+    source_lines:
+    - 3
+  - key: subrule-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1
+    pinpoint: rule 49.10 (1) (b)
+    text: (b) is not withdrawn and does not expire before the commencement of the hearing of the proceeding;
+      and
+    text_sha256: 0d9937297d14e311f1ed2eeabb70ebc7d0810d02c6630c7ff33d79a8aae93872
+    source_lines:
+    - 4
+  - key: subrule-1.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-1
+    pinpoint: rule 49.10 (1) (c)
+    text: (c) is not accepted by the defendant,
+    text_sha256: ade25414efcbe6601dd48a474233490319271558c559a87e18aa810c3d169812
+    source_lines:
+    - 5
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 49.10 (2)
+    heading: Defendant’s Offer
+    heading_source_line: 7
+    text: |-
+      (2) Where an offer to settle,
+      and the plaintiff obtains a judgment as favourable as or less favourable than the terms of the offer to settle, the plaintiff is entitled to partial indemnity costs to the date the offer was served and the defendant is entitled to partial indemnity costs from that date, unless the court orders otherwise. R.R.O. 1990, Reg. 194, r. 49.10 (2); O. Reg. 284/01, s. 11 (2); O. Reg. 50/25, s. 8.
+    text_sha256: 49e1c8c623a1fdc9e667dcb750d61f8c7bba280e272bf16473a8665d8a5d8fcc
+    source_lines:
+    - 8
+    - 12
+  - key: subrule-2.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-2
+    pinpoint: rule 49.10 (2) (a)
+    text: (a) is made by a defendant at least seven days before the commencement of the hearing of the
+      proceeding;
+    text_sha256: c56fd0fefd32ae7a809364b8dc8708ae52dfc83ff34457b79d41b52e44bd2220
+    source_lines:
+    - 9
+  - key: subrule-2.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-2
+    pinpoint: rule 49.10 (2) (b)
+    text: (b) is not withdrawn and does not expire before the commencement of the hearing of the proceeding;
+      and
+    text_sha256: 0d9937297d14e311f1ed2eeabb70ebc7d0810d02c6630c7ff33d79a8aae93872
+    source_lines:
+    - 10
+  - key: subrule-2.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-2
+    pinpoint: rule 49.10 (2) (c)
+    text: (c) is not accepted by the plaintiff,
+    text_sha256: de77511cc5548b712b3bcb4caeca6c0feabf79e43b7a2c5744da99d0303eff7d
+    source_lines:
+    - 11
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 49.10 (3)
+    heading: Burden of Proof
+    heading_source_line: 13
+    text: (3) The burden of proving that the judgment is as favourable as the terms of the offer to settle,
+      or more or less favourable, as the case may be, is on the party who claims the benefit of subrule
+      (1) or (2). O. Reg. 219/91, s. 6.
+    text_sha256: 03a5cc38f9fa0ef04af80a795820d761ff4eaa229f013961e28e1e8d38023e96
+    source_lines:
+    - 14
+- number: '49.11'
+  title: Costs Consequences if Multiple Defendants
+  order: 414
+  status: in_force
+  text: |-
+    49.11 Where there are two or more defendants, the plaintiff may offer to settle with any defendant and any defendant may offer to settle with the plaintiff, but where the defendants are alleged to be jointly or jointly and severally liable to the plaintiff in respect of a claim and rights of contribution or indemnity may exist between the defendants, the costs consequences prescribed by rule 49.10 do not apply to an offer to settle unless,
+    (a) in the case of an offer made by the plaintiff, the offer is made to all the defendants, and is an offer to settle the claim against all the defendants; or
+    (b) in the case of an offer made to the plaintiff,
+    (i) the offer is an offer to settle the plaintiff’s claim against all the defendants and to pay the costs of any defendant who does not join in making the offer, or
+    (ii) the offer is made by all the defendants and is an offer to settle the claim against all the defendants, and, by the terms of the offer, they are made jointly and severally liable to the plaintiff for the whole amount of the offer. R.R.O. 1990, Reg. 194, r. 49.11.
+  text_sha256: 42c35c63b57189879bda25f98f6f8356ae305a2cec04cf46ca420293ef2a8c41
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK470
+  root_source_lines:
+  - 1
+  passages:
+  - key: clause-a
+    kind: clause
+    label: (a)
+    pinpoint: rule 49.11 (a)
+    text: (a) in the case of an offer made by the plaintiff, the offer is made to all the defendants,
+      and is an offer to settle the claim against all the defendants; or
+    text_sha256: cad61ae431e256ae60911d0ee86b75f4dcb1af5f980ed431aa4b7fb4d0397913
+    source_lines:
+    - 2
+  - key: clause-b
+    kind: clause
+    label: (b)
+    pinpoint: rule 49.11 (b)
+    text: (b) in the case of an offer made to the plaintiff,
+    text_sha256: 8d81e30aa1abd16249499c85a82a3d5f5f34285e1667afca208064776b767f7b
+    source_lines:
+    - 3
+  - key: clause-b.subclause-i
+    kind: subclause
+    label: (i)
+    parent_key: clause-b
+    pinpoint: rule 49.11 (b) (i)
+    text: (i) the offer is an offer to settle the plaintiff’s claim against all the defendants and to
+      pay the costs of any defendant who does not join in making the offer, or
+    text_sha256: d5a5d18adc6f51ec94e968a578bad27a2f77adef28e1eb75e7eaf55000f9bee2
+    source_lines:
+    - 4
+  - key: clause-b.subclause-ii
+    kind: subclause
+    label: (ii)
+    parent_key: clause-b
+    pinpoint: rule 49.11 (b) (ii)
+    text: (ii) the offer is made by all the defendants and is an offer to settle the claim against all
+      the defendants, and, by the terms of the offer, they are made jointly and severally liable to the
+      plaintiff for the whole amount of the offer. R.R.O. 1990, Reg. 194, r. 49.11.
+    text_sha256: 503eed7c7f8a74eec4394fba35b63b00539ab58ea5f0e9b5ff6c7a08136e2d2e
+    source_lines:
+    - 5
+- number: '49.12'
+  title: Offer to Contribute
+  order: 415
+  status: in_force
+  text: |-
+    49.12 (1) Where two or more defendants are alleged to be jointly or jointly and severally liable to the plaintiff in respect of a claim, any defendant may serve on any other defendant an offer to contribute (Form 49D) toward a settlement of the claim. R.R.O. 1990, Reg. 194, r. 49.12 (1); O. Reg. 627/98, s. 5.
+    (2) The court may take an offer to contribute into account in determining whether another defendant should be ordered,
+    (a) to pay the costs of the defendant who made the offer; or
+    (b) to indemnify the defendant who made the offer for any costs that defendant is liable to pay to the plaintiff,
+    or to do both. R.R.O. 1990, Reg. 194, r. 49.12 (2).
+    (3) Rules 49.04, 49.05, 49.06 and 49.13 apply to an offer to contribute as if it were an offer to settle. R.R.O. 1990, Reg. 194, r. 49.12 (3).
+  text_sha256: 80e16a55b644fac43b97cddbb731c9140ee50c921eca05dbe5e8f3799080de88
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK471
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 49.12 (1)
+    text: 49.12 (1) Where two or more defendants are alleged to be jointly or jointly and severally liable
+      to the plaintiff in respect of a claim, any defendant may serve on any other defendant an offer
+      to contribute (Form 49D) toward a settlement of the claim. R.R.O. 1990, Reg. 194, r. 49.12 (1);
+      O. Reg. 627/98, s. 5.
+    text_sha256: 7e163457073c17e4ec095ca143983eb8db153d01a574f7d9debbb9de57b5a133
+    source_lines:
+    - 1
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 49.12 (2)
+    text: |-
+      (2) The court may take an offer to contribute into account in determining whether another defendant should be ordered,
+      or to do both. R.R.O. 1990, Reg. 194, r. 49.12 (2).
+    text_sha256: c58741a3e443878ef6b278aa974bd2ebabef3b99e4e7270693e0e088e0595dbe
+    source_lines:
+    - 2
+    - 5
+  - key: subrule-2.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-2
+    pinpoint: rule 49.12 (2) (a)
+    text: (a) to pay the costs of the defendant who made the offer; or
+    text_sha256: df77ce60ace1570fb23238dc5ce64d2f04aab809f9504e2514a9d7d65f853751
+    source_lines:
+    - 3
+  - key: subrule-2.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-2
+    pinpoint: rule 49.12 (2) (b)
+    text: (b) to indemnify the defendant who made the offer for any costs that defendant is liable to
+      pay to the plaintiff,
+    text_sha256: 5dec20a794b4ec2d51d8bca651bf79c5a72a87d48ab345dc354edd3a56591520
+    source_lines:
+    - 4
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 49.12 (3)
+    text: (3) Rules 49.04, 49.05, 49.06 and 49.13 apply to an offer to contribute as if it were an offer
+      to settle. R.R.O. 1990, Reg. 194, r. 49.12 (3).
+    text_sha256: efe94a87f6a444c22a91a9619e10ebd2e2bc10df8ab2fffa82df831d42a49f98
+    source_lines:
+    - 6
+- number: '49.13'
+  title: Discretion of Court
+  order: 416
+  status: in_force
+  text: 49.13 Despite rules 49.03, 49.10 and 49.11, the court, in exercising its discretion with respect
+    to costs, may take into account any offer to settle made in writing, the date the offer was made and
+    the terms of the offer. R.R.O. 1990, Reg. 194, r. 49.13.
+  text_sha256: c2895ef6a8096c3f3b11867a254854edb4d317448787096aec028c47863b8ae0
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK472
+- number: '49.14'
+  title: Partial Settlement Agreements
+  order: 417
+  status: in_force
+  text: |-
+    49.14 (1) In this rule,
+    “partial settlement agreement” means a settlement agreement in a proceeding, whether written or unwritten, where,
+    (a) at least one plaintiff and at least one defendant are parties to the agreement,
+    (b) at least one defendant is not a party to the agreement,
+    (c) the agreement does not settle the proceeding in its entirety, although it may be settled in its entirety as between some parties, and the parties to the agreement intend that the proceeding will continue to some extent, and
+    (d) the agreement is binding on the parties to the agreement, subject to the requirement for judicial approval under rule 7.08 if applicable. O. Reg. 50/25, s. 9.
+    Application
+    (2) The requirements of this rule apply except to the extent that a statute or a court order provides otherwise. O. Reg. 50/25, s. 9.
+    (3) Despite rule 49.01.1, this rule does not apply to applications for judicial review under Rule 68. O. Reg. 50/25, s. 9.
+    Obligation to Promptly Disclose
+    (4) Subject to subrule (8), a plaintiff who is a party to a partial settlement agreement shall disclose the terms of the agreement, other than the monetary value of the settlement, if any, to every other plaintiff and defendant who is not a party to the agreement,
+    (a) immediately after the agreement is reached, if the hearing of the proceeding has commenced; or
+    (b) if the hearing of the proceeding has not commenced, no later than the earlier of,
+    (i) seven days after the agreement is reached, and
+    (ii) the taking of any further step in the proceeding by any party to the agreement. O. Reg. 50/25, s. 9.
+    (5) Subject to subrule (8), as soon as possible after the disclosure, and in any event no later than seven days before the next date on which the parties are scheduled to appear in court, the plaintiff shall,
+    (a) record the terms of the partial settlement agreement, other than the monetary value of the settlement, if any, in Form 49E; and
+    (b) serve a copy of Form 49E on every other party to the proceeding and file it, with proof of service. O. Reg. 50/25, s. 9.
+    (6) The disclosure obligations in subrules (4) and (5) prevail over any agreement respecting confidentiality or non-disclosure between the parties to the partial settlement agreement. O. Reg. 50/25, s. 9.
+    (7) If a plaintiff fails to comply with subrule (4) or (5), the court may, on any other party’s motion,
+    (a) make an order for costs, regardless of the outcome of the proceeding;
+    (b) order or permit further examinations for discovery, to be conducted at the plaintiff’s expense;
+    (c) order additional disclosure or production of documents;
+    (d) strike out all or part of a party’s evidence, including any affidavit made by the party;
+    (e) adjourn a hearing or other step that permits or requires the attendance of the parties;
+    (f) stay the proceeding; or
+    (g) make such other order as is just. O. Reg. 50/25, s. 9.
+    If Agreement Subject to Approval under r. 7.08
+    (8) In the case of a partial settlement agreement that is subject to a judge’s approval under rule 7.08,
+    (a) within seven days after filing the notice of motion and motion record for court approval of the partial settlement agreement, the litigation guardian shall inform all other parties to the proceeding that it has filed the notice and record;
+    (b) if the judge approves the agreement,
+    (i) the judge may give directions modifying the application of subrules (4) and (5) with respect to the agreement, and
+    (ii) subject to any directions given under subclause (i), the litigation guardian shall, no later than seven days after the judge approves the agreement, inform all other parties to the proceeding that court approval of the partial settlement agreement has been granted;
+    (c) until the judge makes a determination under rule 7.08 with respect to the agreement, no step shall be taken by a party to the proceeding that may reasonably be considered to prejudice another party; and
+    (d) the terms of the agreement shall not be disclosed to a person who is not a party to the agreement or their lawyer, except as provided for under rule 7.08 or this rule. O. Reg. 50/25, s. 9.
+    No Effect on Requirement to Disclose Settlement Amount
+    (9) For greater certainty, where no party to a partial settlement agreement is under disability, nothing in this rule limits any requirement of a party to disclose the monetary value of the settlement for any purpose, including to avoid double recovery. O. Reg. 50/25, s. 9.
+    Disclosure of Settlement Amount where Party under Disability
+    (10) Where a party to the partial settlement agreement is under disability, the party’s litigation guardian shall seek direction from the court respecting any legal requirement to disclose the monetary value of a settlement for any purpose, including to avoid double recovery, and such direction may be sought at a case conference or on a motion heard in writing without notice. O. Reg. 50/25, s. 9.
+  text_sha256: 129cb598c1923e660d0006c0b465afabf135d2694c4a28500b6d99b589962e09
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK473
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 49.14 (1)
+    text: 49.14 (1) In this rule,
+    text_sha256: 40cf6b8148a7d6c3c347971d22f33869555416d14081ff22ad04d3362136fc24
+    source_lines:
+    - 1
+  - key: subrule-1.definition-partial-settlement-agreement
+    kind: definition
+    label: partial settlement agreement
+    parent_key: subrule-1
+    pinpoint: rule 49.14 (1), definition “partial settlement agreement”
+    text: “partial settlement agreement” means a settlement agreement in a proceeding, whether written
+      or unwritten, where,
+    text_sha256: 247fb115b79d3a1431f3d727e8143ccd9795ceae612c1b94d20dc0c1a34cf6d3
+    source_lines:
+    - 2
+  - key: subrule-1.definition-partial-settlement-agreement.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1.definition-partial-settlement-agreement
+    pinpoint: rule 49.14 (1), definition “partial settlement agreement” (a)
+    text: (a) at least one plaintiff and at least one defendant are parties to the agreement,
+    text_sha256: 3bf222568fd2c13538c7057054b02e3207073f33676c57cdf75144f4d270d3da
+    source_lines:
+    - 3
+  - key: subrule-1.definition-partial-settlement-agreement.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1.definition-partial-settlement-agreement
+    pinpoint: rule 49.14 (1), definition “partial settlement agreement” (b)
+    text: (b) at least one defendant is not a party to the agreement,
+    text_sha256: 59da4e0260a3dc7093645f65829ec468646775091811d3d3b821c07e575baf05
+    source_lines:
+    - 4
+  - key: subrule-1.definition-partial-settlement-agreement.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-1.definition-partial-settlement-agreement
+    pinpoint: rule 49.14 (1), definition “partial settlement agreement” (c)
+    text: (c) the agreement does not settle the proceeding in its entirety, although it may be settled
+      in its entirety as between some parties, and the parties to the agreement intend that the proceeding
+      will continue to some extent, and
+    text_sha256: c51568e35d5664ef61b8e3749a22c057ba3cba1c4e40a65518f9ee3bc79c33ab
+    source_lines:
+    - 5
+  - key: subrule-1.definition-partial-settlement-agreement.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-1.definition-partial-settlement-agreement
+    pinpoint: rule 49.14 (1), definition “partial settlement agreement” (d)
+    text: (d) the agreement is binding on the parties to the agreement, subject to the requirement for
+      judicial approval under rule 7.08 if applicable. O. Reg. 50/25, s. 9.
+    text_sha256: db0e2c15bd810fc135509cf40f9f9090ce2a2ed78ac464d5a9e9aa27ecb375dd
+    source_lines:
+    - 6
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 49.14 (2)
+    heading: Application
+    heading_source_line: 7
+    text: (2) The requirements of this rule apply except to the extent that a statute or a court order
+      provides otherwise. O. Reg. 50/25, s. 9.
+    text_sha256: 5470447bfd737c0570420928933db58071e6bbc2ab82d1d6cc4566633551aa95
+    source_lines:
+    - 8
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 49.14 (3)
+    text: (3) Despite rule 49.01.1, this rule does not apply to applications for judicial review under
+      Rule 68. O. Reg. 50/25, s. 9.
+    text_sha256: f2bdfb226fe57616dfbed4b1241f4e28e002e0b1ca5e094fbdcf3bd2269a4004
+    source_lines:
+    - 9
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 49.14 (4)
+    heading: Obligation to Promptly Disclose
+    heading_source_line: 10
+    text: (4) Subject to subrule (8), a plaintiff who is a party to a partial settlement agreement shall
+      disclose the terms of the agreement, other than the monetary value of the settlement, if any, to
+      every other plaintiff and defendant who is not a party to the agreement,
+    text_sha256: 6f295e5d4194583cdb320fe7e7709dd6b9aa8e8a4df77e63be50a41d35b5e123
+    source_lines:
+    - 11
+  - key: subrule-4.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-4
+    pinpoint: rule 49.14 (4) (a)
+    text: (a) immediately after the agreement is reached, if the hearing of the proceeding has commenced;
+      or
+    text_sha256: 0f4c3f7f3f4a4ca5b70bc434d21838390204bd0a545164572db1549d79a6bab0
+    source_lines:
+    - 12
+  - key: subrule-4.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-4
+    pinpoint: rule 49.14 (4) (b)
+    text: (b) if the hearing of the proceeding has not commenced, no later than the earlier of,
+    text_sha256: 51c6000d2643076c30012aca068738acb423c2454a8fb6a179d5704687d324e1
+    source_lines:
+    - 13
+  - key: subrule-4.clause-b.subclause-i
+    kind: subclause
+    label: (i)
+    parent_key: subrule-4.clause-b
+    pinpoint: rule 49.14 (4) (b) (i)
+    text: (i) seven days after the agreement is reached, and
+    text_sha256: 6e411e4b13c5e369e16448208130e55691f8bc4fdfc7c6bc585578c0e1a7108d
+    source_lines:
+    - 14
+  - key: subrule-4.clause-b.subclause-ii
+    kind: subclause
+    label: (ii)
+    parent_key: subrule-4.clause-b
+    pinpoint: rule 49.14 (4) (b) (ii)
+    text: (ii) the taking of any further step in the proceeding by any party to the agreement. O. Reg.
+      50/25, s. 9.
+    text_sha256: 2f10f93ad2712a4983bf88aefbb16d826b034caf17423c933fb1bbbbd29fc03a
+    source_lines:
+    - 15
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 49.14 (5)
+    text: (5) Subject to subrule (8), as soon as possible after the disclosure, and in any event no later
+      than seven days before the next date on which the parties are scheduled to appear in court, the
+      plaintiff shall,
+    text_sha256: 9c5611d5f602fd4284a1b1c9f2904fb927a668571690f139ffec7d6bc5fbcf8a
+    source_lines:
+    - 16
+  - key: subrule-5.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-5
+    pinpoint: rule 49.14 (5) (a)
+    text: (a) record the terms of the partial settlement agreement, other than the monetary value of the
+      settlement, if any, in Form 49E; and
+    text_sha256: 8cf042a1824f1084d46dbfeaafc286f3297b4a226f8fbfab53b93f26f587d965
+    source_lines:
+    - 17
+  - key: subrule-5.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-5
+    pinpoint: rule 49.14 (5) (b)
+    text: (b) serve a copy of Form 49E on every other party to the proceeding and file it, with proof
+      of service. O. Reg. 50/25, s. 9.
+    text_sha256: b63213e6c26ceeece074d34ede8cd89ad5e0c47447050b33e374a190528cd54f
+    source_lines:
+    - 18
+  - key: subrule-6
+    kind: subrule
+    label: (6)
+    pinpoint: rule 49.14 (6)
+    text: (6) The disclosure obligations in subrules (4) and (5) prevail over any agreement respecting
+      confidentiality or non-disclosure between the parties to the partial settlement agreement. O. Reg.
+      50/25, s. 9.
+    text_sha256: 28dd85a80388725521bfa3b82516f12b12572362e39a45efaf49f71d5fc37bfb
+    source_lines:
+    - 19
+  - key: subrule-7
+    kind: subrule
+    label: (7)
+    pinpoint: rule 49.14 (7)
+    text: (7) If a plaintiff fails to comply with subrule (4) or (5), the court may, on any other party’s
+      motion,
+    text_sha256: b2f2cb0ce12831d2566a8ebe19d694660e1530cd504e0c640a10127ff771301c
+    source_lines:
+    - 20
+  - key: subrule-7.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-7
+    pinpoint: rule 49.14 (7) (a)
+    text: (a) make an order for costs, regardless of the outcome of the proceeding;
+    text_sha256: dc8eb274168909227a0be31d8ecfb5d1b29213d80bc86f51b45944edb55ddeae
+    source_lines:
+    - 21
+  - key: subrule-7.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-7
+    pinpoint: rule 49.14 (7) (b)
+    text: (b) order or permit further examinations for discovery, to be conducted at the plaintiff’s expense;
+    text_sha256: aa987c141bbd6cae7e7c8890f580d946b98d508704e78e5717515ef55da586ba
+    source_lines:
+    - 22
+  - key: subrule-7.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-7
+    pinpoint: rule 49.14 (7) (c)
+    text: (c) order additional disclosure or production of documents;
+    text_sha256: 85a9cc074d781fe57340f987f6470bff612b4204b41292495efd950d427ee53e
+    source_lines:
+    - 23
+  - key: subrule-7.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-7
+    pinpoint: rule 49.14 (7) (d)
+    text: (d) strike out all or part of a party’s evidence, including any affidavit made by the party;
+    text_sha256: e43228b924bd3fcff4df181ffc9d778773523dcded2df4870bc3eef5133b92a3
+    source_lines:
+    - 24
+  - key: subrule-7.clause-e
+    kind: clause
+    label: (e)
+    parent_key: subrule-7
+    pinpoint: rule 49.14 (7) (e)
+    text: (e) adjourn a hearing or other step that permits or requires the attendance of the parties;
+    text_sha256: dfc3e609bb8e6a8f4db6fe6f0e733e03eff4a45fe468f8f1d6b9d3d8ce30c75d
+    source_lines:
+    - 25
+  - key: subrule-7.clause-f
+    kind: clause
+    label: (f)
+    parent_key: subrule-7
+    pinpoint: rule 49.14 (7) (f)
+    text: (f) stay the proceeding; or
+    text_sha256: d5ae4d14aeba34b12701de16a6d43ac3704baca9526fc6e82f07b544d104acfb
+    source_lines:
+    - 26
+  - key: subrule-7.clause-g
+    kind: clause
+    label: (g)
+    parent_key: subrule-7
+    pinpoint: rule 49.14 (7) (g)
+    text: (g) make such other order as is just. O. Reg. 50/25, s. 9.
+    text_sha256: 115111fac2dc49c9990c9af555d252ede01f6a6b7969692b5129bd7b456753eb
+    source_lines:
+    - 27
+  - key: subrule-8
+    kind: subrule
+    label: (8)
+    pinpoint: rule 49.14 (8)
+    heading: If Agreement Subject to Approval under r. 7.08
+    heading_source_line: 28
+    text: (8) In the case of a partial settlement agreement that is subject to a judge’s approval under
+      rule 7.08,
+    text_sha256: 16e98dbca07fb8a4fcebe3de40c59d7d8a46e61bc3a6ffae19ca4bfb5ce38b62
+    source_lines:
+    - 29
+  - key: subrule-8.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-8
+    pinpoint: rule 49.14 (8) (a)
+    text: (a) within seven days after filing the notice of motion and motion record for court approval
+      of the partial settlement agreement, the litigation guardian shall inform all other parties to the
+      proceeding that it has filed the notice and record;
+    text_sha256: a91b431a64b16835c27a0ed1fce09ba24cf6dcb8f8054b3c909911bd18641028
+    source_lines:
+    - 30
+  - key: subrule-8.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-8
+    pinpoint: rule 49.14 (8) (b)
+    text: (b) if the judge approves the agreement,
+    text_sha256: 2284c035285d3f933b3ce65aa10b87ce2a52336a9dfaa49c44f2755afe2f1752
+    source_lines:
+    - 31
+  - key: subrule-8.clause-b.subclause-i
+    kind: subclause
+    label: (i)
+    parent_key: subrule-8.clause-b
+    pinpoint: rule 49.14 (8) (b) (i)
+    text: (i) the judge may give directions modifying the application of subrules (4) and (5) with respect
+      to the agreement, and
+    text_sha256: 71be34f64e5c4b81195d627ae29fc6495f7c5e53a9881fed30f17fcd941ca633
+    source_lines:
+    - 32
+  - key: subrule-8.clause-b.subclause-ii
+    kind: subclause
+    label: (ii)
+    parent_key: subrule-8.clause-b
+    pinpoint: rule 49.14 (8) (b) (ii)
+    text: (ii) subject to any directions given under subclause (i), the litigation guardian shall, no
+      later than seven days after the judge approves the agreement, inform all other parties to the proceeding
+      that court approval of the partial settlement agreement has been granted;
+    text_sha256: ffd4ba065e4fa3c45379b2106715b54f156c49c3ab27496cf64682432e33a0d0
+    source_lines:
+    - 33
+  - key: subrule-8.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-8
+    pinpoint: rule 49.14 (8) (c)
+    text: (c) until the judge makes a determination under rule 7.08 with respect to the agreement, no
+      step shall be taken by a party to the proceeding that may reasonably be considered to prejudice
+      another party; and
+    text_sha256: 0f2da9f93833be000c902125380871b08dd1d6b90e1aa77af3ba882e68ccbbab
+    source_lines:
+    - 34
+  - key: subrule-8.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-8
+    pinpoint: rule 49.14 (8) (d)
+    text: (d) the terms of the agreement shall not be disclosed to a person who is not a party to the
+      agreement or their lawyer, except as provided for under rule 7.08 or this rule. O. Reg. 50/25, s.
+      9.
+    text_sha256: 0e21fd0d1eb3854f2f35aed4e0c016df5150d362d49839dc2d81ad8a5262d5fe
+    source_lines:
+    - 35
+  - key: subrule-9
+    kind: subrule
+    label: (9)
+    pinpoint: rule 49.14 (9)
+    heading: No Effect on Requirement to Disclose Settlement Amount
+    heading_source_line: 36
+    text: (9) For greater certainty, where no party to a partial settlement agreement is under disability,
+      nothing in this rule limits any requirement of a party to disclose the monetary value of the settlement
+      for any purpose, including to avoid double recovery. O. Reg. 50/25, s. 9.
+    text_sha256: cd23a89340f93cb26fa7927ed3256a38a7790af9c29378e44157be17d42b9e4c
+    source_lines:
+    - 37
+  - key: subrule-10
+    kind: subrule
+    label: (10)
+    pinpoint: rule 49.14 (10)
+    heading: Disclosure of Settlement Amount where Party under Disability
+    heading_source_line: 38
+    text: (10) Where a party to the partial settlement agreement is under disability, the party’s litigation
+      guardian shall seek direction from the court respecting any legal requirement to disclose the monetary
+      value of a settlement for any purpose, including to avoid double recovery, and such direction may
+      be sought at a case conference or on a motion heard in writing without notice. O. Reg. 50/25, s.
+      9.
+    text_sha256: c2e50177a1012cbd357ccc7e99ece499f7565907500bb2443afbfe9467d4b592
+    source_lines:
+    - 39
+as_of_date: 2026-09-01
+verified_on: 2026-09-03
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK458

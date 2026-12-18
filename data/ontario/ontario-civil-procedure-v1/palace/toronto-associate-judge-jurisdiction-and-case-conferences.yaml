@@ -1,0 +1,61 @@
+issue_id: issue.toronto-associate-judge-jurisdiction-and-case-conferences
+name: Toronto associate-judge jurisdiction and case conferences
+scope: >-
+  Toronto allocation of ordinary civil motions to associate judges and the
+  email route for an associate-judge Rule 50.13 case conference.
+stages:
+  - identifying the adjudicator for a civil motion
+  - requesting an associate-judge case conference
+postures:
+  - Rule 37.02 (2) may reserve the motion to a judge
+  - the relief may be within exclusive judge jurisdiction
+  - a Rule 50.13 case conference is sought
+  - the action is governed by the Construction Act
+factual_forks:
+  - Associate-judge jurisdiction is subject to Rule 37.02 (2).
+  - Non-exclusive attendance and written motions are made to the Court.
+  - An associate-judge case-conference request may be emailed.
+  - Rule 50 does not apply to a Construction Act action.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: affects
+    target_kind: issue
+    target_id: issue.motion-adjudicator-jurisdiction
+  - relation: affects
+    target_kind: issue
+    target_id: issue.rule-50-case-conference-route-agenda-and-powers
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-civil-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-civil-45-to-46-associate-judge-jurisdiction-and-conferences
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-37.02
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-50.13
+completeness_items:
+  - Rule 37.02 (2) and exclusive-judge-relief boundaries.
+  - Motion designation to the Court and associate-judge hearing route.
+  - Emailed Rule 50.13 case-conference request.
+  - Construction Act exclusion from Rule 50.
+limits:
+  - >-
+    This room does not classify relief or jurisdiction, apply the Construction
+    Act, assess a request, or decide whether a conference should occur.
+  - >-
+    It does not prepare, make, email, schedule, hear, conference, or decide a
+    motion or request.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-toronto-region/#D3_Civil_Matters_before_an_Associate_Judge

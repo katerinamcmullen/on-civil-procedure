@@ -1,0 +1,55 @@
+issue_id: issue.appeal-discretionary-stay
+name: Appeal discretionary stay
+scope: >-
+  Trial- and appellate-court stay orders, expiry, and appellate variation under
+  the civil portions of Rule 63.02.
+aliases:
+  - Rule 63.02 stay by order
+  - trial court or appellate stay
+  - stay expires without appeal notice
+stages:
+  - before or during an appeal or leave motion
+  - after a stay order
+postures:
+  - a party seeks a stay from the original or appellate court
+  - a trial-court stay may expire for lack of an appellate notice
+  - a party seeks to set aside or vary the stay
+entry_cues:
+  - stay on just terms
+  - notice of motion for leave or notice of appeal not delivered
+  - appellate judge varies stay
+governing_tests:
+  - Which court may make the requested stay order under subrule 63.02 (1)?
+  - Was the relevant appellate notice delivered before its period expired?
+  - Is an appellate judge asked to set aside or vary the stay on just terms?
+factual_forks:
+  - The original court and the appellate court have separate stay-order routes.
+  - A trial-court stay expires through the specified notice-delivery default.
+  - The appellate court may later set aside or vary the stay.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.appeals-and-review
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.stay-effect-and-enforcement
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-63.02
+completeness_items:
+  - Civil trial- and appellate-court stay routes under subrule 63.02 (1).
+  - Trial-court stay expiry under subrule 63.02 (2).
+  - Appellate setting aside or variation under subrule 63.02 (3).
+limits:
+  - >-
+    This room does not decide whether a stay should be ordered or varied, what
+    terms are just, whether a notice was timely, or whether a trial-court stay
+    has expired.
+  - >-
+    It does not calculate notice periods, bring a stay motion, make an order,
+    or cover the support-order filing mechanism in subrule 63.02 (4).
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK630

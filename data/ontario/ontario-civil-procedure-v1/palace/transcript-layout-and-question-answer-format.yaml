@@ -1,0 +1,61 @@
+issue_id: issue.transcript-layout-and-question-answer-format
+name: Transcript layout and question-answer format
+scope: >-
+  Transcript paper, margin, first-page heading, line count and numbering,
+  headings, and in-court or out-of-court question-answer geometry under
+  Rule 4.09 (1) to (10).
+aliases:
+  - transcript paper size margin vertical line first page heading
+  - transcript thirty two lines every fifth line
+  - transcript Q A indentation line length
+  - in court out of court question numbering
+stages:
+  - preparing a transcript of evidence
+postures:
+  - transcript page dimensions and heading are set
+  - questions and answers are formatted
+  - in-court and out-of-court continuation lines differ
+entry_cues:
+  - 216 by 279 millimetres and 25-millimetre left margin
+  - court or examiner heading near top
+  - thirty-two lines and numbered every fifth line
+  - Q and A labels, indentation, line length, and question numbers
+governing_tests:
+  - Do the paper, margin, and first-page heading meet the stated measurements?
+  - Are text lines and separated capitalized headings formatted correctly?
+  - Do questions and answers begin on new lines with the required labels and first-line geometry?
+  - Was the evidence taken in court or out of court for continuation-line treatment?
+  - Are other text lines indented and sized as specified?
+factual_forks:
+  - In-court and out-of-court continuation lines have different indentation and length.
+  - Out-of-court questions also receive consecutive numbers in the stated margin area.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.forms-and-filing
+  - relation: affects
+    target_kind: issue
+    target_id: issue.proof-burdens-and-evidentiary-support
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.transcript-cover-contents-and-electronic-provision
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-4.09
+completeness_items:
+  - Paper, margin, and first-page heading under subrules 4.09 (1) and (2).
+  - Line count, numbering, and examination headings under subrules 4.09 (3) and (4).
+  - >-
+    Every question, answer, continuation, numbering, and other-text measurement
+    under subrules 4.09 (5) to (10).
+limits:
+  - >-
+    This room does not transcribe evidence, classify where evidence was taken,
+    measure a page, inspect typography, or verify numbering or indentation.
+  - >-
+    It does not create, edit, serve, file, send, or provide a transcript.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK49

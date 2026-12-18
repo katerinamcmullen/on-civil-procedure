@@ -1,0 +1,62 @@
+issue_id: issue.civil-claims-online-portal
+name: Civil Claims Online Portal
+scope: >-
+  Non-Toronto filing and issuance through the Civil Claims Online Portal,
+  including permitted document categories, terms of use, inconsistencies, and
+  clarification under Rule 4.05.1.
+aliases:
+  - Civil Claims Online Portal non Toronto filing
+  - online statement of claim defence jury notice proof of service
+  - portal terms email court documents
+  - portal document inconsistency county clarification
+stages:
+  - choosing an electronic filing or issuance channel
+postures:
+  - a non-Toronto proceeding uses the Civil Claims Online Portal
+  - a listed document is submitted for filing
+  - a listed originating or construction document is submitted for issuance
+  - portal data conflicts with the submitted document
+entry_cues:
+  - listed claim defence related-claim or proof-of-service document
+  - agreement to portal terms and electronic court delivery
+  - document information and portal information differ
+  - statement of claim notice of action related-party claim or construction certificate
+governing_tests:
+  - Is the proceeding outside Toronto?
+  - Is the document in a filing or issuance category listed by Rule 4.05.1?
+  - Did the filer agree to the portal terms and electronic court delivery?
+  - Does document information conflict with portal information, including the county field?
+  - Did the registrar request written clarification?
+factual_forks:
+  - The portal's filing list is broader than its issuance list.
+  - The submitted document ordinarily prevails over conflicting portal information.
+  - Portal county information for Rule 13.1 is the stated exception.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.forms-and-filing
+  - relation: alternative_to
+    target_kind: issue
+    target_id: issue.civil-submissions-online-portal
+  - relation: alternative_to
+    target_kind: issue
+    target_id: issue.ontario-courts-public-portal
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-4.05.1
+completeness_items:
+  - Definition, Toronto exclusion, and filing categories under subrules 4.05.1 (1) to (2).
+  - Terms-of-use and electronic-delivery agreement under subrule 4.05.1 (3).
+  - Inconsistency and clarification rules under subrule 4.05.1 (5).
+  - Issuable document categories under subrule 4.05.1 (7).
+limits:
+  - >-
+    This room does not determine portal availability, document eligibility,
+    filing or issuance acceptance, fees, county, or compliance with another rule.
+  - >-
+    It does not submit, issue, file, accept, clarify, or deliver a document.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK41

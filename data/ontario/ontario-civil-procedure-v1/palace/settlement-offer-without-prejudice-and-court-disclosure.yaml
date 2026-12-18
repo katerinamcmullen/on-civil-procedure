@@ -1,0 +1,60 @@
+issue_id: issue.settlement-offer-without-prejudice-and-court-disclosure
+name: Settlement-offer without-prejudice effect and court disclosure
+scope: >-
+  Rules 49.05 and 49.06 on compromise without prejudice, omission from
+  pleadings, and delayed communication to and filing with the court.
+aliases:
+  - Rules 49.05 and 49.06 without prejudice settlement offer
+  - no offer statement in pleading
+  - unaccepted offer not disclosed to court before merits decided
+  - offer not filed until liability and noncost relief determined
+stages:
+  - while an offer remains unresolved
+  - hearing before costs determination
+postures:
+  - a party considers mentioning an offer in a pleading
+  - an unaccepted offer exists while liability or relief remains undecided
+  - a party considers filing the offer
+entry_cues:
+  - deemed compromise without prejudice
+  - no statement of offer in pleading
+  - no court communication before liability and noncost relief determined
+  - no filing before those determinations
+governing_tests:
+  - Is the communication an offer to settle governed by Rule 49?
+  - Does a pleading state that an offer was made?
+  - Was the offer unaccepted when court disclosure was proposed?
+  - Have all liability and non-cost relief questions been determined?
+factual_forks:
+  - Every governed offer is deemed a compromise without prejudice.
+  - Pleadings cannot state that an offer was made.
+  - An unaccepted offer remains undisclosed at the merits hearing until the stated determinations.
+  - Filing is deferred until the same liability and non-cost relief threshold.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.settlement-and-offers
+  - relation: affects
+    target_kind: issue
+    target_id: issue.pleading-material-facts-law-alternatives-and-notice
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-49.05
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-49.06
+completeness_items:
+  - The deemed effect in Rule 49.05.
+  - Pleading prohibition, unaccepted-offer communication embargo, and filing embargo.
+limits:
+  - >-
+    This room does not determine privilege, compromise scope, acceptance,
+    pleading compliance, merits completion, admissibility, waiver, or costs.
+  - >-
+    It does not draft or amend a pleading, communicate with the court, file an
+    offer, decide liability or relief, or give privilege advice.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK464

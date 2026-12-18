@@ -1,0 +1,56 @@
+issue_id: issue.court-ordered-estate-mediator-selection
+name: Court-ordered estate mediator selection
+scope: >-
+  Party agreement, court assignment after 30 days, assignment terms, mediator
+  consent, and Rule 75.2 compliance under Rule 75.2.04.
+aliases:
+  - choose court-ordered estate mediator
+  - court assigns estate mediator after thirty days
+  - mediator prior consent assignment terms
+stages:
+  - selecting or assigning the court-ordered mediator
+postures:
+  - designated parties seek an agreed mediator
+  - 30 days have passed without a choice
+  - a designated party moves for court assignment
+entry_cues:
+  - mediator agreed by designated parties
+  - assignment on designated-party motion
+  - agreed or court-ordered terms
+  - mediator consents before assignment
+governing_tests:
+  - Have the designated parties agreed on a mediator?
+  - If not, did 30 days pass after the applicable directions order?
+  - Has a designated party moved for court assignment on agreed or court-ordered terms?
+  - Did the proposed mediator consent before assignment?
+  - Will the chosen or assigned mediator comply with Rule 75.2?
+factual_forks:
+  - Party agreement is the primary selection route.
+  - After 30 days without a choice, the court assigns on motion and cannot assign without the mediator’s prior consent.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.court-ordered-estate-mediation-directions
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.estate-mediation-statements-and-preparation
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-75.2.04
+completeness_items:
+  - Agreed mediator under subrule 75.2.04 (1).
+  - Thirty-day court assignment, terms, and prior consent under subrules 75.2.04 (2) and (3).
+  - Universal Rule 75.2 compliance under subrule 75.2.04 (4).
+limits:
+  - >-
+    This room does not obtain agreement or consent, calculate a date from
+    incomplete facts, assess suitability or conflicts, or settle assignment
+    terms.
+  - >-
+    It does not bring a motion, choose or assign a mediator, or conduct
+    mediation.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK725

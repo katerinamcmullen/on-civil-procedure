@@ -1,0 +1,80 @@
+issue_id: issue.reference-directions-and-participation
+name: Conduct, directions, and participation on a reference
+scope: >-
+  The referee's general procedural mandate, carriage, initial directions,
+  participation, representation, pleadings, procedure book, and transfer of
+  carriage under Rules 55.01 and 55.02 (1) to (12).
+aliases:
+  - Rule 55.01 conduct of reference
+  - Rule 55.02 directions and participation
+  - carriage of a reference
+stages:
+  - beginning the reference
+  - directions
+  - during the reference
+postures:
+  - the manner of conducting a reference is being determined
+  - the party with carriage must begin or advance the reference
+  - a person may need to be added or challenges being added
+  - parties with similar interests require representation directions
+  - carriage, pleadings, or procedural directions may need to change
+entry_cues:
+  - Rule 55.01 procedural mandate and general inquiry
+  - Rule 55.02 carriage and hearing for directions
+  - adding or representing parties on a reference
+  - procedure book, pleading amendment, or transfer of carriage
+governing_tests:
+  - What directions are contained in the order directing the reference?
+  - Has the party with carriage entered the order and requested directions in time?
+  - Which persons must receive notice or be added as parties?
+  - Are substantially similar interests adequately represented together?
+  - Is the reference being advanced with reasonable diligence?
+factual_forks:
+  - The directing order constrains the referee's procedural flexibility.
+  - Another interested party may assume carriage after the initial default.
+  - A newly added person's challenge route differs for service inside and outside Ontario.
+  - Failure to appear after notice changes entitlement to later notice unless the referee orders otherwise.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.judgment-orders-and-costs
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.reference-evidence-and-reporting
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.reference-claims-and-accounts
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.reference-payments
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.reference-sales
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.reference-guardian-or-receiver
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-55.01
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-55.02
+completeness_items:
+  - The procedural mandate, special-circumstances report, and general procedure under Rule 55.01.
+  - Carriage, initial notice, and directions under subrules 55.02 (1) to (4).
+  - Adding parties, challenges, non-appearance, and common representation under subrules 55.02 (5) to (9).
+  - Pleading amendments, the procedure book, and transfer of carriage under subrules 55.02 (10) to (12).
+limits:
+  - >-
+    This room does not decide what procedure is simplest or just, who ought to
+    be added, whether interests are substantially similar, or whether a party
+    has proceeded with reasonable diligence.
+  - >-
+    It does not calculate the five-, ten-, or three-day periods, settle a
+    directing order, appoint counsel, or cover evidence, reporting, accounts,
+    payments, sales, or appointments addressed in the adjacent Rule 55 rooms.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK532

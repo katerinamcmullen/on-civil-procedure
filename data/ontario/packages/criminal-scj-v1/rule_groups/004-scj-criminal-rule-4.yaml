@@ -1,0 +1,778 @@
+rule_group_id: rule-group.scj-criminal-rules-4
+authority_id: authority.scj-criminal-rules
+number: '4'
+title: Court Documents
+order: 4
+status: in_force
+official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+provisions:
+- number: '4.01'
+  title: Format
+  order: 10
+  status: in_force
+  text: |-
+    4.01 (1) Every document in a proceeding shall be:
+    (a) in 12-point or larger font;
+    (b) double spaced, except for quotations longer than four lines and footnotes; and,
+    (c) be divided into a single series of consecutively numbered paragraphs.
+    (2) All documents shall be electronic, except where a self-represented person does not have access to electronic means, in which case paper copy materials will be accepted.
+    (3) All electronic documents shall use bookmarks and hyperlinks as set out in the Consolidated Provincial Practice Direction for Criminal Proceedings.
+  text_sha256: cc27e0b0c6b755f7a0d3caa7dd3f6744cc2f6f8a49bd929e0e56d91389d4e164
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 4.01 (1)
+    text: '4.01 (1) Every document in a proceeding shall be:'
+    text_sha256: 2a838b8442f4a06cce2772de101ae822685fef16b336f466985ffe15a9f61679
+    source_lines:
+    - 1
+  - key: subrule-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1
+    pinpoint: rule 4.01 (1) (a)
+    text: (a) in 12-point or larger font;
+    text_sha256: 989ebcdfce5fa5fcc08282245d25747ab67be3f9ed0099e38a46bb4ff25c8440
+    source_lines:
+    - 2
+  - key: subrule-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1
+    pinpoint: rule 4.01 (1) (b)
+    text: (b) double spaced, except for quotations longer than four lines and footnotes; and,
+    text_sha256: 8db255bbc603d31a81f3e20dbf820ac0842ff100e863bb9398e2e24718c2904e
+    source_lines:
+    - 3
+  - key: subrule-1.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-1
+    pinpoint: rule 4.01 (1) (c)
+    text: (c) be divided into a single series of consecutively numbered paragraphs.
+    text_sha256: 68590b7b39f44239aecd2ccbab4553e842654c6e79d4eff041dfb89dae95205f
+    source_lines:
+    - 4
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 4.01 (2)
+    text: (2) All documents shall be electronic, except where a self-represented person does not have
+      access to electronic means, in which case paper copy materials will be accepted.
+    text_sha256: b4893d2bb01c72821c8009a1f341447e1a91d1132e0c24056691600a40d34d51
+    source_lines:
+    - 5
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 4.01 (3)
+    text: (3) All electronic documents shall use bookmarks and hyperlinks as set out in the Consolidated
+      Provincial Practice Direction for Criminal Proceedings.
+    text_sha256: ebc7e92e440bc84361ce0c26227f830d259b440fe8dbfe4d43c220d98009e647
+    source_lines:
+    - 6
+- number: '4.02'
+  title: Contents
+  order: 11
+  status: in_force
+  text: |-
+    General Heading
+    4.02 (1) Every document in a proceeding shall have a heading in accordance with Form 1 (applications) or 2 (appeals) that sets out:
+    (a) the name of the Court and the Court file number; and,
+    (b) the title of the proceeding in accordance with rule 6 (application) or rule 40 (appeal), except that in an originating process, record, order or report, where there are more than two parties to the proceeding, a short title showing the names of the first party on each side followed by the words “and others” may be used.
+    Body of Document
+    (2) Every document in a proceeding shall contain:
+    (a) the title of the document;
+    (b) its date;
+    (c) where the document is filed by a party and not issued by a clerk of the court or is an originating process, the name, address, email, and telephone number of counsel filing the document or, where a party acts in person, that person’s name, address for service, email, and telephone number; and
+    (d) where the document is issued by a clerk of the court, the address of the court office in which the proceeding was commenced.
+  text_sha256: 9a3dd362971a6a8c2f230cb07f61de5036e61c451751e696bcc1bddce1e7c4dc
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 4.02 (1)
+    heading: General Heading
+    heading_source_line: 1
+    text: '4.02 (1) Every document in a proceeding shall have a heading in accordance with Form 1 (applications)
+      or 2 (appeals) that sets out:'
+    text_sha256: 4be1e99803dbb230e186147e7c5a5bc61b750a68ffa839b2cdbce3e5c8385366
+    source_lines:
+    - 2
+  - key: subrule-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1
+    pinpoint: rule 4.02 (1) (a)
+    text: (a) the name of the Court and the Court file number; and,
+    text_sha256: 4c8aa0c34837a2d5727f0cc1dbc519db44d80f6a1851f356cda383c6f9f1faa7
+    source_lines:
+    - 3
+  - key: subrule-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1
+    pinpoint: rule 4.02 (1) (b)
+    text: (b) the title of the proceeding in accordance with rule 6 (application) or rule 40 (appeal),
+      except that in an originating process, record, order or report, where there are more than two parties
+      to the proceeding, a short title showing the names of the first party on each side followed by the
+      words “and others” may be used.
+    text_sha256: 812e7424b8dd5636272c35bdf2348ddd80c329d8c436511bae8cd3ce774aaba6
+    source_lines:
+    - 4
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 4.02 (2)
+    heading: Body of Document
+    heading_source_line: 5
+    text: '(2) Every document in a proceeding shall contain:'
+    text_sha256: a3b1a077bc6d112bb317f973903302b0a9b0a7502c1921a27fad777f2e37b21a
+    source_lines:
+    - 6
+  - key: subrule-2.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-2
+    pinpoint: rule 4.02 (2) (a)
+    text: (a) the title of the document;
+    text_sha256: c2c88e30e436efa68193cf33304cd0b8da513be3a159372e403a66ae28431462
+    source_lines:
+    - 7
+  - key: subrule-2.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-2
+    pinpoint: rule 4.02 (2) (b)
+    text: (b) its date;
+    text_sha256: e4b01a4aae93192a7b1760a69eb979b080b4f809c70dacecd757916ed73c0d8f
+    source_lines:
+    - 8
+  - key: subrule-2.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-2
+    pinpoint: rule 4.02 (2) (c)
+    text: (c) where the document is filed by a party and not issued by a clerk of the court or is an originating
+      process, the name, address, email, and telephone number of counsel filing the document or, where
+      a party acts in person, that person’s name, address for service, email, and telephone number; and
+    text_sha256: c60a56506518b4b4b9149bc9ef04184d19bf92c40af18bbc36f3a7d6ff717f2d
+    source_lines:
+    - 9
+  - key: subrule-2.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-2
+    pinpoint: rule 4.02 (2) (d)
+    text: (d) where the document is issued by a clerk of the court, the address of the court office in
+      which the proceeding was commenced.
+    text_sha256: 202d2a7ffe1c654c8a175cd9c9806e5a3487ac5687dc1b60c3ab8cecc9cfe2c4
+    source_lines:
+    - 10
+- number: '4.03'
+  title: Certified Copies of Court Documents
+  order: 12
+  status: in_force
+  text: 4.03 At the request of a person entitled to see a document in a court file and on payment of the
+    prescribed fee, the clerk of the court shall issue a certified copy of the document.
+  text_sha256: f3e5b917711b41d60aeab54258bd2304491afcfbb211103d0630ddd234c1867a
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+- number: '4.04'
+  title: Notice to be in Writing
+  order: 13
+  status: in_force
+  text: 4.04 Where these rules require notice to be given, it shall be given in writing.
+  text_sha256: 3ad655cf96fe9c9edb1f1cd2f52f42a08ac901013434678f64e92b0c976df56d
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+- number: '4.05'
+  title: Filing of Documents
+  order: 14
+  status: in_force
+  text: |-
+    Place of Filing
+    4.05 (1) All documents required to be filed in a proceeding shall be filed electronically by email or by other electronic means provided by the Court in compliance with rule 5, with the court office in which the proceeding was commenced, except where they are filed in the course of a hearing or where these rules provide otherwise.
+    (2) Where a self-represented person does not have access to electronic means for filing, the Court will continue to accept paper copy filings, unless the Court orders otherwise.
+    (3) An affidavit, transcript, record or factum to be used on the hearing of an application shall be filed with the court office in the place where the hearing is to be held.
+    (4) Where a document has been filed electronically, it is not necessary to file a paper copy and the Court may not accept a paper copy.
+    Date of Filing Where Filed Electronically
+    (5) Where a document is filed electronically, the date of filing is the date it is sent to Court, except that documents sent after 4 p.m. or at any time on a holiday shall be deemed to have been made on the next day that is not a holiday, unless the Court orders otherwise in accordance with rule 2.01.
+    Where Document Filed not Received
+    (6) Where a court office has no record of the receipt of a document alleged to have been filed, the document shall be deemed not to have been filed, unless the Court orders otherwise in accordance with rule 2.01.
+  text_sha256: 9c73fd88f5fa234070957433f0a201d3584a2ffecd4e887468d0bb19cd2c28e5
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 4.05 (1)
+    heading: Place of Filing
+    heading_source_line: 1
+    text: 4.05 (1) All documents required to be filed in a proceeding shall be filed electronically by
+      email or by other electronic means provided by the Court in compliance with rule 5, with the court
+      office in which the proceeding was commenced, except where they are filed in the course of a hearing
+      or where these rules provide otherwise.
+    text_sha256: 8a54b6fe9eaaa6ab89add3be431ba7218e845d08c85797f65b391cc1d4af2010
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 4.05 (2)
+    text: (2) Where a self-represented person does not have access to electronic means for filing, the
+      Court will continue to accept paper copy filings, unless the Court orders otherwise.
+    text_sha256: 11bd764ab97925d7b584a4661e6b78f74d2a8c78870a7cf631b59e099a7eeea0
+    source_lines:
+    - 3
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 4.05 (3)
+    text: (3) An affidavit, transcript, record or factum to be used on the hearing of an application shall
+      be filed with the court office in the place where the hearing is to be held.
+    text_sha256: 0209acba09f0c29ac1848cb9708a8c98cb7dbb9607622b766d3719bc9d4b9e27
+    source_lines:
+    - 4
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 4.05 (4)
+    text: (4) Where a document has been filed electronically, it is not necessary to file a paper copy
+      and the Court may not accept a paper copy.
+    text_sha256: 23829c594c8cbd898ab5da774f0e2d95a309c4338d6c7f3cde09e561c2f88c17
+    source_lines:
+    - 5
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 4.05 (5)
+    heading: Date of Filing Where Filed Electronically
+    heading_source_line: 6
+    text: (5) Where a document is filed electronically, the date of filing is the date it is sent to Court,
+      except that documents sent after 4 p.m. or at any time on a holiday shall be deemed to have been
+      made on the next day that is not a holiday, unless the Court orders otherwise in accordance with
+      rule 2.01.
+    text_sha256: de8978e7e554ea64a290a6a260fc65c9d71bb9315c00f8ae7809a3504434a90c
+    source_lines:
+    - 7
+  - key: subrule-6
+    kind: subrule
+    label: (6)
+    pinpoint: rule 4.05 (6)
+    heading: Where Document Filed not Received
+    heading_source_line: 8
+    text: (6) Where a court office has no record of the receipt of a document alleged to have been filed,
+      the document shall be deemed not to have been filed, unless the Court orders otherwise in accordance
+      with rule 2.01.
+    text_sha256: 6e39124dbe9aa990c09f43cdd96902e0e555cbf813bd2b03b58322fecc04f5f9
+    source_lines:
+    - 9
+- number: '4.06'
+  title: Affidavits
+  order: 15
+  status: in_force
+  text: |-
+    Format
+    4.06 (1) An affidavit used in a proceeding shall:
+    (a) be in Form 4;
+    (b) be expressed in the first person;
+    (c) state the full name of the deponent and, if the deponent is a party or a counsel, officer, director, member or employee of a party, shall state that fact;
+    (d) be divided into paragraphs, consecutively numbered, with each paragraph being confined as far as possible to a particular statement of fact; and,
+    (e) be signed by the deponent and sworn or affirmed in accordance with the Commissioners for Taking Affidavits Act, R.S.O. 1990, c. C.17, including Administering Oath or Declaration Remotely, O. Reg. 431/20.
+    Contents
+    (2) An affidavit shall be confined to a statement of facts within the personal knowledge of the deponent or to other evidence that the deponent could give if testifying as a witness in court, except that an affidavit may contain statements of the deponent’s information and belief with respect to facts that are not contentious, provided that the source(s) of the information and the fact of belief are specified in the affidavit, or except where these rules provide otherwise.
+    Exhibits
+    (3) An exhibit that is referred to in an affidavit shall be marked as such by the person taking the affidavit and where the exhibit:
+    (a) is referred to as being attached to the affidavit, it shall be attached to, filed, and uploaded with the affidavit;
+    (b) is referred to as being produced and shown to the deponent, it shall not be attached to the affidavit or filed with it, but shall be left with the clerk of the court for the use of the Court, and on the disposition of the matter in respect of which the affidavit was filed, the exhibit shall be returned to the counsel or party who filed the affidavit, unless the Court orders otherwise in accordance with rule 2.01; and,
+    (c) is a document, a copy shall be served with the affidavit, unless it is impractical to do so.
+    By Two or More Deponents
+    (4) Where an affidavit is made by two or more deponents, there shall be a separate jurat for each deponent, unless all the deponents make the affidavit before the same person at the same time, in which case one jurat containing the words “Sworn (or affirmed) by the above-named deponents” may be used.
+    For a Corporation
+    (5) Where these rules require an affidavit to be made by a party and the party is a corporation, the affidavit may be made for the corporation by an officer, director or employee of the corporation.
+    Alterations
+    (6) Any interlineation, erasure or other alteration in an affidavit shall be initialled by the person taking the affidavit and, unless so initialled, the affidavit shall not be used without leave of the presiding judge or officer.
+  text_sha256: 47388fea56767c031e329d5e2ef863cbb00f334fac7c1886d7a069b6a123edb7
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 4.06 (1)
+    heading: Format
+    heading_source_line: 1
+    text: '4.06 (1) An affidavit used in a proceeding shall:'
+    text_sha256: f67dd23eaef82c012087a550420476556d211f3ddd2dab9b3048fcadb2ef3f8a
+    source_lines:
+    - 2
+  - key: subrule-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1
+    pinpoint: rule 4.06 (1) (a)
+    text: (a) be in Form 4;
+    text_sha256: 524bc92616b7ddbf2744d33d2c75e1da49c477e207f983115dfbb6dc83cc3cdf
+    source_lines:
+    - 3
+  - key: subrule-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1
+    pinpoint: rule 4.06 (1) (b)
+    text: (b) be expressed in the first person;
+    text_sha256: ae7105ced0be99e1770378d8bcd9bf72c8b7b00ff86dc4224e8b71bbc53cc05b
+    source_lines:
+    - 4
+  - key: subrule-1.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-1
+    pinpoint: rule 4.06 (1) (c)
+    text: (c) state the full name of the deponent and, if the deponent is a party or a counsel, officer,
+      director, member or employee of a party, shall state that fact;
+    text_sha256: 8d553b70d935b832425473cc6afd7e339d09de042c1fa01eef11ef6752995a60
+    source_lines:
+    - 5
+  - key: subrule-1.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-1
+    pinpoint: rule 4.06 (1) (d)
+    text: (d) be divided into paragraphs, consecutively numbered, with each paragraph being confined as
+      far as possible to a particular statement of fact; and,
+    text_sha256: 22ba8e8a02f19aea0a8ed367ef2cb0cf4978cb9b73c130bb93bad6d9404ffebc
+    source_lines:
+    - 6
+  - key: subrule-1.clause-e
+    kind: clause
+    label: (e)
+    parent_key: subrule-1
+    pinpoint: rule 4.06 (1) (e)
+    text: (e) be signed by the deponent and sworn or affirmed in accordance with the Commissioners for
+      Taking Affidavits Act, R.S.O. 1990, c. C.17, including Administering Oath or Declaration Remotely,
+      O. Reg. 431/20.
+    text_sha256: 004f3449fada93f11a1fa61b63696e29cccc7fb9d7795bdb2f5455c4a7aad805
+    source_lines:
+    - 7
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 4.06 (2)
+    heading: Contents
+    heading_source_line: 8
+    text: (2) An affidavit shall be confined to a statement of facts within the personal knowledge of
+      the deponent or to other evidence that the deponent could give if testifying as a witness in court,
+      except that an affidavit may contain statements of the deponent’s information and belief with respect
+      to facts that are not contentious, provided that the source(s) of the information and the fact of
+      belief are specified in the affidavit, or except where these rules provide otherwise.
+    text_sha256: acbc9320710e89343d5035ad4aebeb0a7be0369bc8e423b5889c718b350adbf8
+    source_lines:
+    - 9
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 4.06 (3)
+    heading: Exhibits
+    heading_source_line: 10
+    text: '(3) An exhibit that is referred to in an affidavit shall be marked as such by the person taking
+      the affidavit and where the exhibit:'
+    text_sha256: 4bf40178e83f292c7b47deef6860a777f44dfb0b8fb3c4941ab987b6e8f5bc4e
+    source_lines:
+    - 11
+  - key: subrule-3.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-3
+    pinpoint: rule 4.06 (3) (a)
+    text: (a) is referred to as being attached to the affidavit, it shall be attached to, filed, and uploaded
+      with the affidavit;
+    text_sha256: 9b9bc5bf2907c11d8aee125aaa48165cda82d7db551827ebb7ea04aa16a96018
+    source_lines:
+    - 12
+  - key: subrule-3.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-3
+    pinpoint: rule 4.06 (3) (b)
+    text: (b) is referred to as being produced and shown to the deponent, it shall not be attached to
+      the affidavit or filed with it, but shall be left with the clerk of the court for the use of the
+      Court, and on the disposition of the matter in respect of which the affidavit was filed, the exhibit
+      shall be returned to the counsel or party who filed the affidavit, unless the Court orders otherwise
+      in accordance with rule 2.01; and,
+    text_sha256: c0de9c37eb6fa3498dc1cfa36798f2fcbd448316aaa081e187f349f3c4cbd88a
+    source_lines:
+    - 13
+  - key: subrule-3.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-3
+    pinpoint: rule 4.06 (3) (c)
+    text: (c) is a document, a copy shall be served with the affidavit, unless it is impractical to do
+      so.
+    text_sha256: 04e7b6237cee52a480e04e762a42b82d03fe60c65af0b93782777e8b2ad72628
+    source_lines:
+    - 14
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 4.06 (4)
+    heading: By Two or More Deponents
+    heading_source_line: 15
+    text: (4) Where an affidavit is made by two or more deponents, there shall be a separate jurat for
+      each deponent, unless all the deponents make the affidavit before the same person at the same time,
+      in which case one jurat containing the words “Sworn (or affirmed) by the above-named deponents”
+      may be used.
+    text_sha256: c1465fe1cf1cabbb69e5df27f9f7f56785ae68445da0a5cdb9d99c9e1355bd9f
+    source_lines:
+    - 16
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 4.06 (5)
+    heading: For a Corporation
+    heading_source_line: 17
+    text: (5) Where these rules require an affidavit to be made by a party and the party is a corporation,
+      the affidavit may be made for the corporation by an officer, director or employee of the corporation.
+    text_sha256: 16b9199bde9d2af93d2501a5f008d9bac0675b3a24951837e1b4888b70e5b2d7
+    source_lines:
+    - 18
+  - key: subrule-6
+    kind: subrule
+    label: (6)
+    pinpoint: rule 4.06 (6)
+    heading: Alterations
+    heading_source_line: 19
+    text: (6) Any interlineation, erasure or other alteration in an affidavit shall be initialled by the
+      person taking the affidavit and, unless so initialled, the affidavit shall not be used without leave
+      of the presiding judge or officer.
+    text_sha256: b74f9e52f5001b5c7d3be39995820ee53dedf4f13238943407abcd7096fb502b
+    source_lines:
+    - 20
+- number: '4.07'
+  title: Transcripts
+  order: 16
+  status: in_force
+  text: |-
+    Paper Size
+    4.07 (1) Evidence shall be transcribed in a letter-sized document.
+    (2) The name of the Court or, in the case of an examiner, the examiner’s name, title and location shall be stated on a single line at the top of the first page.
+    Standards
+    (3) The text shall be typewritten on thirty-two lines numbered in the margin at every fifth line.
+    (4) Every transcript of evidence taken in or out of court shall have,
+    (a) a cover page setting out,
+    (i) the court,
+    (ii) the title of the proceeding,
+    (iii) the nature of the hearing or examination,
+    (iv) the place and date of the hearing or examination,
+    (v) the name of the presiding judge or officer,
+    (vi) the names of the counsel, and,
+    (vii) any publication ban in force at the time the transcript is prepared,
+    (b) a table of contents setting out,
+    (i) the name of each witness with the page number at which the examination, cross-examination and re-examination of the witness commence,
+    (ii) the page number at which the charge to the jury, the objections to the charge and the re-charge commence,
+    (iii) the page number at which the reasons for judgment commence,
+    (iv) a list of the exhibits with the page number at which they were made exhibits, and,
+    (v) at the foot of the page, the date the transcript was ordered, the date it was completed and the date the parties were notified of its completion.
+    (5) Any portion of a proceeding that has not been transcribed shall be clearly noted in the transcript.
+  text_sha256: 432278d02dda9064dd78c435d200fc512014aed37e95a9fe39b1b61dd161064e
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 4.07 (1)
+    heading: Paper Size
+    heading_source_line: 1
+    text: 4.07 (1) Evidence shall be transcribed in a letter-sized document.
+    text_sha256: 7b3bdf1ff3f81e68ba993f17c50c2693ff84e4c47bc3b473ea9d9b4ca06d37b2
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 4.07 (2)
+    text: (2) The name of the Court or, in the case of an examiner, the examiner’s name, title and location
+      shall be stated on a single line at the top of the first page.
+    text_sha256: a2fadf38044c5b389e580bd19529e9c3fdc65c1236d46c49899a4cc8d54b68b7
+    source_lines:
+    - 3
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 4.07 (3)
+    heading: Standards
+    heading_source_line: 4
+    text: (3) The text shall be typewritten on thirty-two lines numbered in the margin at every fifth
+      line.
+    text_sha256: 0a4139e1d6611ffd9bdf5b62c1463cde0cdf1b422b7709bfd99f99c88f3b32d3
+    source_lines:
+    - 5
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 4.07 (4)
+    text: (4) Every transcript of evidence taken in or out of court shall have,
+    text_sha256: 33a6568806ca3677a5cb6b0c0e8f51b1476f7e08d2e0af3aa84e34035c4a3158
+    source_lines:
+    - 6
+  - key: subrule-4.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-4
+    pinpoint: rule 4.07 (4) (a)
+    text: (a) a cover page setting out,
+    text_sha256: 8fc4d294105c5df832ebc7f3b1cd8cffc095d67a2a64ab849b76c3e48c94963e
+    source_lines:
+    - 7
+  - key: subrule-4.clause-a.subclause-i
+    kind: subclause
+    label: (i)
+    parent_key: subrule-4.clause-a
+    pinpoint: rule 4.07 (4) (a) (i)
+    text: (i) the court,
+    text_sha256: d8b5f26176bd4ddf0beb291b2513ae090e2e8ed8ba84e0f383524f6eb31c136c
+    source_lines:
+    - 8
+  - key: subrule-4.clause-a.subclause-ii
+    kind: subclause
+    label: (ii)
+    parent_key: subrule-4.clause-a
+    pinpoint: rule 4.07 (4) (a) (ii)
+    text: (ii) the title of the proceeding,
+    text_sha256: dbad715322472e8171aec30594ec39032ce02b522af646d112814f5c14738c81
+    source_lines:
+    - 9
+  - key: subrule-4.clause-a.subclause-iii
+    kind: subclause
+    label: (iii)
+    parent_key: subrule-4.clause-a
+    pinpoint: rule 4.07 (4) (a) (iii)
+    text: (iii) the nature of the hearing or examination,
+    text_sha256: 10d0f00e327a07f59baa9b080329f720151dd3d021fe0a8de5dc54116110b789
+    source_lines:
+    - 10
+  - key: subrule-4.clause-a.subclause-iv
+    kind: subclause
+    label: (iv)
+    parent_key: subrule-4.clause-a
+    pinpoint: rule 4.07 (4) (a) (iv)
+    text: (iv) the place and date of the hearing or examination,
+    text_sha256: 7d597bbcfa497aa38b348eb47943ca769f750cec3794a81b4ad09321c1106375
+    source_lines:
+    - 11
+  - key: subrule-4.clause-a.subclause-v
+    kind: subclause
+    label: (v)
+    parent_key: subrule-4.clause-a
+    pinpoint: rule 4.07 (4) (a) (v)
+    text: (v) the name of the presiding judge or officer,
+    text_sha256: fccc5007761c8967ffd6fc406ae19a312ccaa499169c8069da144e0557e76d04
+    source_lines:
+    - 12
+  - key: subrule-4.clause-a.subclause-vi
+    kind: subclause
+    label: (vi)
+    parent_key: subrule-4.clause-a
+    pinpoint: rule 4.07 (4) (a) (vi)
+    text: (vi) the names of the counsel, and,
+    text_sha256: 8f4c180afcde4740e0e77892e52d85e24bc21c5cbfa424030ce859c88f25aaa4
+    source_lines:
+    - 13
+  - key: subrule-4.clause-a.subclause-vii
+    kind: subclause
+    label: (vii)
+    parent_key: subrule-4.clause-a
+    pinpoint: rule 4.07 (4) (a) (vii)
+    text: (vii) any publication ban in force at the time the transcript is prepared,
+    text_sha256: 0f7c7100a31900f79a29c00bc33dfcb72f8c1b0e0210f728226ceb6e16bf1260
+    source_lines:
+    - 14
+  - key: subrule-4.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-4
+    pinpoint: rule 4.07 (4) (b)
+    text: (b) a table of contents setting out,
+    text_sha256: 2d401a6a56dafd4feefeb03819e220d8f7ab28da2a3493254a0961c38aed2916
+    source_lines:
+    - 15
+  - key: subrule-4.clause-b.subclause-i
+    kind: subclause
+    label: (i)
+    parent_key: subrule-4.clause-b
+    pinpoint: rule 4.07 (4) (b) (i)
+    text: (i) the name of each witness with the page number at which the examination, cross-examination
+      and re-examination of the witness commence,
+    text_sha256: 054177af907295205c7dcfe0234d74537fc82fa6408d221a5b0d0fc61c931f15
+    source_lines:
+    - 16
+  - key: subrule-4.clause-b.subclause-ii
+    kind: subclause
+    label: (ii)
+    parent_key: subrule-4.clause-b
+    pinpoint: rule 4.07 (4) (b) (ii)
+    text: (ii) the page number at which the charge to the jury, the objections to the charge and the re-charge
+      commence,
+    text_sha256: 2d0446ea8b597338f3a0a370663ff0146cc6c5b798662fa2062569a0ba473fb7
+    source_lines:
+    - 17
+  - key: subrule-4.clause-b.subclause-iii
+    kind: subclause
+    label: (iii)
+    parent_key: subrule-4.clause-b
+    pinpoint: rule 4.07 (4) (b) (iii)
+    text: (iii) the page number at which the reasons for judgment commence,
+    text_sha256: 99e7784593c44b5ebbe0c9b607d002bb9e17335d110def5fd3e5e031d72c7f28
+    source_lines:
+    - 18
+  - key: subrule-4.clause-b.subclause-iv
+    kind: subclause
+    label: (iv)
+    parent_key: subrule-4.clause-b
+    pinpoint: rule 4.07 (4) (b) (iv)
+    text: (iv) a list of the exhibits with the page number at which they were made exhibits, and,
+    text_sha256: d5f6eeadafc1894ee376b21f1daebd66ed39f4890d0b52f06328150923995b67
+    source_lines:
+    - 19
+  - key: subrule-4.clause-b.subclause-v
+    kind: subclause
+    label: (v)
+    parent_key: subrule-4.clause-b
+    pinpoint: rule 4.07 (4) (b) (v)
+    text: (v) at the foot of the page, the date the transcript was ordered, the date it was completed
+      and the date the parties were notified of its completion.
+    text_sha256: 0cd2bd7da024efd5a65f1c8b6b427bd2973730393d9044854cc8200552fb2ac9
+    source_lines:
+    - 20
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 4.07 (5)
+    text: (5) Any portion of a proceeding that has not been transcribed shall be clearly noted in the
+      transcript.
+    text_sha256: 723de2492c111c92a48c025b98c4279ef9e323591702701cc6b5acea5a4ff366
+    source_lines:
+    - 21
+- number: '4.08'
+  title: Transmission of Documents
+  order: 17
+  status: in_force
+  text: |-
+    4.08 (1) Where documents filed with the Court or exhibits in the custody of an officer are required for use at another location, the clerk of the court shall send them to the clerk of the court at the other location on a party’s requisition in Form 22, on payment of the prescribed fee.
+    (2) Documents or exhibits that have been filed at or sent to a location other than where the proceeding was commenced for a hearing at that location shall be sent by the clerk of the court, after the completion of the hearing, to the clerk of the court at the court office in the place where the proceeding was commenced.
+  text_sha256: 1eb1c6532b4f69d83b620bf914db441605c985d201afa11d147128f1b46dea93
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 4.08 (1)
+    text: 4.08 (1) Where documents filed with the Court or exhibits in the custody of an officer are required
+      for use at another location, the clerk of the court shall send them to the clerk of the court at
+      the other location on a party’s requisition in Form 22, on payment of the prescribed fee.
+    text_sha256: 6e76c73b8355175dc2b1cde62e1e88927b6c29c9f38a51771e4a559111046e5d
+    source_lines:
+    - 1
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 4.08 (2)
+    text: (2) Documents or exhibits that have been filed at or sent to a location other than where the
+      proceeding was commenced for a hearing at that location shall be sent by the clerk of the court,
+      after the completion of the hearing, to the clerk of the court at the court office in the place
+      where the proceeding was commenced.
+    text_sha256: 64cea9679b1f8c5ae0f69f9c4428fe6e1a8f797e161184631577dee6a5f827c3
+    source_lines:
+    - 2
+- number: '4.09'
+  title: Notice of Constitutional Issue
+  order: 18
+  status: in_force
+  text: |-
+    4.09 Where an issue is raised with respect to:
+    (a) the constitutional validity or constitutional applicability of an Act of the Parliament of Canada or the Legislature, or a regulation or by-law made under such an Act;
+    (b) the constitutional validity or constitutional applicability of a common law rule; or,
+    (c) a remedy claimed under subsection 24(1) of the Charter in relation to an act or omission of the Government of Canada or the Government of Ontario,
+    the party raising the issue shall serve a notice of constitutional issue in Form 5 on the Attorney General of Canada and the Attorney General of Ontario.
+  text_sha256: d336e1bece6c9cfdd8f152d7246e8e1ee5b5de3e03ba245993023ed8cc361130
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+  root_source_lines:
+  - 1
+  - 5
+  passages:
+  - key: clause-a
+    kind: clause
+    label: (a)
+    pinpoint: rule 4.09 (a)
+    text: (a) the constitutional validity or constitutional applicability of an Act of the Parliament
+      of Canada or the Legislature, or a regulation or by-law made under such an Act;
+    text_sha256: a26e2e1f8c83cd10fdd88f1ae5c6ca2e3092a9cf11d3cf82b30dd84ff60be783
+    source_lines:
+    - 2
+  - key: clause-b
+    kind: clause
+    label: (b)
+    pinpoint: rule 4.09 (b)
+    text: (b) the constitutional validity or constitutional applicability of a common law rule; or,
+    text_sha256: 7c7846f1d0e2eb709f5de1736c9cbd34881daf915ebbf4b3465119445ccafdf1
+    source_lines:
+    - 3
+  - key: clause-c
+    kind: clause
+    label: (c)
+    pinpoint: rule 4.09 (c)
+    text: (c) a remedy claimed under subsection 24(1) of the Charter in relation to an act or omission
+      of the Government of Canada or the Government of Ontario,
+    text_sha256: 3e95c62c069f5ac55eb574ed559a33db368d3c2a5fc6124d07f29578242e345f
+    source_lines:
+    - 4
+- number: '4.10'
+  title: Indictments
+  order: 19
+  status: in_force
+  text: 4.10 Indictments, including e-indictments, shall be submitted to the Court electronically by email
+    or such other electronic filing platform as may be adopted by the Court.
+  text_sha256: 1e39643753973fc65d1d907d543645659abf26bf17217ca1cecb7ce7ff33f0a6
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+- number: '4.11'
+  title: Designation of Counsel
+  order: 20
+  status: in_force
+  text: |-
+    General
+    4.11 (1) Counsel are required to file and upload a designation of counsel following the committal for trial using Form 18.
+    Limited Scope Designations
+    (2) In addition to a full designation for retained counsel, the Court will accept the filing of a “limited scope” designation for counsel who is retained only through to the conclusion of the judicial pre-trial conference and the setting of a trial date, with or without counsel, using Form 18.
+  text_sha256: 08234163010ad612477612624401f44a411cebb0dab46f7ff66fed64582da7d4
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 4.11 (1)
+    heading: General
+    heading_source_line: 1
+    text: 4.11 (1) Counsel are required to file and upload a designation of counsel following the committal
+      for trial using Form 18.
+    text_sha256: 2dbdcab8d32f4c1ca39da94d5a309dd1883a1e8dd89d38db9665ad76b06b2767
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 4.11 (2)
+    heading: Limited Scope Designations
+    heading_source_line: 3
+    text: (2) In addition to a full designation for retained counsel, the Court will accept the filing
+      of a “limited scope” designation for counsel who is retained only through to the conclusion of the
+      judicial pre-trial conference and the setting of a trial date, with or without counsel, using Form
+      18.
+    text_sha256: d6d791f5e19170fc3211727f3775f126cd726742e7fe07a3ffeacb6d4e2a36c1
+    source_lines:
+    - 4
+as_of_date: &id001 2026-09-01
+verified_on: *id001
+verification_status: verified
+official_source: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf

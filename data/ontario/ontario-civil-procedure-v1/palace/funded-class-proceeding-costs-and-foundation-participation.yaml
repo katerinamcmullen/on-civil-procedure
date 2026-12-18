@@ -1,0 +1,62 @@
+issue_id: issue.funded-class-proceeding-costs-and-foundation-participation
+name: Funded class-proceeding costs and Foundation participation
+scope: >-
+  Costs procedure when a class-proceeding plaintiff or applicant has Fund
+  support, including notice, participation, costs-appeal status, and the excluded
+  offer-cost rule under Rule 12.04.
+aliases:
+  - class proceeding fund financial support costs
+  - notice Law Foundation possible defendant costs award
+  - Foundation evidence submissions costs appeal party
+  - offer costs consequence does not apply funded class action
+stages:
+  - determining costs in a Fund-supported class proceeding
+postures:
+  - the plaintiff or applicant received financial support from the Fund
+  - the responding party may be entitled to costs
+  - the Foundation has or has not had an opportunity to participate
+  - an appeal relating to costs is contemplated
+entry_cues:
+  - court directs notice to Foundation
+  - no costs order or assessment before participation opportunity
+  - Foundation treated as costs-appeal party
+  - subrule 49.10 (2) excluded
+governing_tests:
+  - Did the class-proceeding plaintiff or applicant receive Fund support?
+  - May the defendant or respondent be entitled to costs?
+  - Did the court direct notice to the Foundation?
+  - Has the Foundation had an opportunity to present evidence and submissions on costs?
+  - Is the Foundation participating in a costs appeal?
+  - Is the excluded offer-cost provision being invoked?
+factual_forks:
+  - Rule 12.04 applies only to a proceeding with the stated Fund support.
+  - Possible responding-party costs require court-directed notice to the Foundation.
+  - A direction bars a costs order or assessment until the Foundation can participate.
+  - The Foundation is a party only for a costs appeal, and the stated offer-cost rule is excluded.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.class-proceeding-defined-terms-and-title
+  - relation: affects
+    target_kind: issue
+    target_id: issue.judgment-orders-and-costs
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-12.04
+completeness_items:
+  - Fund-support scope under subrule 12.04 (1).
+  - Court-directed Foundation notice under subrule 12.04 (2).
+  - Costs-order bar, participation opportunity, and appeal status under subrule 12.04 (3).
+  - Offer-cost exclusion under subrule 12.04 (4).
+limits:
+  - >-
+    This room does not determine Fund support, costs entitlement, notice adequacy,
+    evidence, submissions, appeal standing beyond the Rule, or costs amount.
+  - >-
+    It does not notify a person, award or assess costs, present evidence, make
+    submissions, commence an appeal, or apply the external funding regime.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK103

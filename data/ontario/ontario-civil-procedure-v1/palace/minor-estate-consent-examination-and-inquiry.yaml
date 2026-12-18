@@ -1,0 +1,58 @@
+issue_id: issue.minor-estate-consent-examination-and-inquiry
+name: Minor estate consent, examination, and inquiry
+scope: >-
+  The consent and lawyer-affidavit requirement for a minor over sixteen, and
+  judicial dispensing, examination, and outside-Ontario inquiry powers under
+  Rule 67.03.
+aliases:
+  - Rule 67.03 minor consent
+  - lawyer affidavit explaining minor consent
+  - minor outside Ontario consent inquiry
+stages:
+  - filing consent evidence
+  - hearing the approval application
+  - examining or inquiring into consent
+postures:
+  - the minor whose property is affected is over sixteen
+  - consent and the lawyer's understanding affidavit are available
+  - the judge considers dispensing with those filings
+  - the minor may be examined or is outside Ontario
+entry_cues:
+  - minor over sixteen consent
+  - lawyer read and explained consent
+  - judge dispenses with consent and affidavit
+  - examination or just inquiry outside Ontario
+governing_tests:
+  - Was the minor over sixteen when disposition approval was sought?
+  - Were the minor's consent and the lawyer's belief affidavit filed?
+  - Has the judge dispensed with either required filing?
+  - Should the minor be examined about consent?
+  - If outside Ontario, what just method of inquiry was directed?
+factual_forks:
+  - The filing requirement applies only to a minor over sixteen.
+  - A judge may dispense with the consent and lawyer-affidavit filing requirement.
+  - Consent may be tested by examination or, outside Ontario, an inquiry directed in a just manner.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.minor-estate-disposition-application-and-affidavit
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-67.03
+completeness_items:
+  - Consent and lawyer-affidavit filing requirement under subrule 67.03 (1).
+  - Judicial dispensing power under subrule 67.03 (2).
+  - Examination of the minor under subrule 67.03 (3).
+  - Just inquiry into consent for a minor outside Ontario under subrule 67.03 (4).
+limits:
+  - >-
+    This room does not assess capacity, voluntariness, understanding, the
+    lawyer's belief, whether dispensing is warranted, or what inquiry is just.
+  - >-
+    It does not obtain or explain consent, swear an affidavit, examine the
+    minor, direct an inquiry, or approve a property disposition.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK650

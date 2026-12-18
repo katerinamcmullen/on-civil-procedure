@@ -1,0 +1,58 @@
+issue_id: issue.judicial-review-perfection-and-listing
+name: Judicial review perfection and listing
+scope: >-
+  Certificate-of-perfection contents and registrar listing and notice after
+  perfection under Rule 68.05.
+aliases:
+  - Rule 68.05 certificate of perfection
+  - perfect judicial review application
+  - registrar lists judicial review hearing
+stages:
+  - filing applicant materials
+  - certifying perfection
+  - listing the hearing
+postures:
+  - the applicant files the application record
+  - all applicant hearing material has been filed
+  - party and entitled-person contact information is compiled
+  - the registrar lists the perfected application
+entry_cues:
+  - certificate filed with application record
+  - all applicant hearing material filed
+  - email and other contact details for parties and persons entitled to be heard
+  - registrar notice of listing
+governing_tests:
+  - Is the certificate filed with the applicant's application record?
+  - Does it certify that all applicant hearing material has been filed?
+  - Does it contain the required lawyer or self-represented contact information for every covered person?
+  - Has filing triggered registrar listing and notice sent to those named?
+factual_forks:
+  - Contact details differ depending on whether the person has a lawyer or acts in person.
+  - The certificate covers parties and anyone entitled by statute or intervention order to be heard.
+  - Listing follows filing of the certificate, not merely delivery of a record or factum.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.appeals-and-review
+  - relation: affects
+    target_kind: issue
+    target_id: issue.judicial-review-delay-dismissal-for-perfection-default
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-68.05
+completeness_items:
+  - Filing location, completeness statement, covered people, and contact details under subrule 68.05 (1).
+  - Registrar listing and sent notice after perfection under subrule 68.05 (2).
+limits:
+  - >-
+    This room does not decide whether all required material is present, who is
+    entitled to be heard, whether contact details are current, or whether the
+    application is otherwise ready.
+  - >-
+    It does not prepare or file a certificate, list a hearing, send notice, or
+    model the prescribed listing form.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK656

@@ -1,0 +1,63 @@
+issue_id: issue.application-judgment-challenge
+name: Application-judgment challenge
+scope: >-
+  The Rule 38.11 eligibility, notice timing, hearing date, forum, and just-terms
+  relief for setting aside or varying a judgment made on an application
+  without notice or after a specified failure to appear.
+aliases:
+  - Rule 38.11 set aside or vary application judgment
+  - judgment on application without notice
+  - missed application through accident mistake insufficient notice
+  - serve forthwith first available date at least three days
+  - same judge other judge or Divisional Court forum
+stages:
+  - challenging an application judgment
+postures:
+  - a person is affected by judgment on an application made without notice
+  - a person missed the application hearing for a specified reason
+  - the judgment was granted by a judge or by the Divisional Court
+entry_cues:
+  - accident mistake or insufficient notice
+  - notice served forthwith after learning of judgment
+  - first available hearing date at least three days after service
+  - original judge anywhere or another judge at Rule 37.03 place
+  - set aside or vary on just terms
+governing_tests:
+  - Was judgment made on an application without notice or was appearance missed for a listed reason?
+  - When did the judgment come to the affected person's attention?
+  - Was notice served forthwith and did it name the required hearing date?
+  - Who granted the judgment and which challenge forum applies?
+  - On what just terms, if any, should the judgment be set aside or varied?
+factual_forks:
+  - Eligibility turns on without-notice judgment or a specified failure to appear.
+  - The hearing date must be first available and at least three days after service.
+  - The original judge, another judge, and Divisional Court use distinct forum routes.
+  - Relief is discretionary and may carry just terms.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.motions-and-applications
+  - relation: affects
+    target_kind: issue
+    target_id: issue.motion-county-and-hearing-date
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-38.11
+completeness_items:
+  - >-
+    Both eligibility routes, awareness trigger, service, and hearing-date rules
+    in subrule 38.11 (1).
+  - Original-judge, other-judge, place, and Divisional Court routes in subrule 38.11 (2).
+  - Set-aside, variation, and just-terms power in subrule 38.11 (3).
+limits:
+  - >-
+    This room does not determine notice, appearance, awareness, accident,
+    mistake, eligibility, promptness, forum, date availability, or just terms.
+  - >-
+    It does not calculate time, serve notice, select a judge, schedule or decide
+    a challenge, set aside or vary judgment, or predict relief.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK396

@@ -1,0 +1,20 @@
+rule_group_id: rule-group.scj-criminal-rules-2
+authority_id: authority.scj-criminal-rules
+number: '2'
+title: Non-Compliance with Rules
+order: 2
+status: in_force
+official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+provisions:
+- number: '2.01'
+  title: Court May Dispense with Compliance
+  order: 7
+  status: in_force
+  text: 2.01 A judge of the Court may dispense with compliance with any rule only where and to the extent
+    it is necessary in the interests of justice to do so.
+  text_sha256: 1c92902278499e6cddd173907a9a79fd7ca09e98dd8623dcf84e005ddfea164b
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+as_of_date: &id001 2026-09-01
+verified_on: *id001
+verification_status: verified
+official_source: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf

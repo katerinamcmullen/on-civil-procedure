@@ -1,0 +1,77 @@
+issue_id: issue.toronto-construction-motion-and-hearing-materials
+name: Toronto construction motion and hearing materials
+scope: >-
+  Motion and non-motion filing channels, portal-failure fallback, searchable
+  and navigable format, editable documents, email identifiers, participant
+  sheet, Case Center use, filing confirmation, and leave for unfiled material
+  before a construction-lien associate judge.
+stages:
+  - filing and organizing construction-lien motion or hearing material
+postures:
+  - motion or non-motion hearing material is being delivered
+  - the portal cannot be used
+  - a document is uploaded but not confirmed as filed
+factual_forks:
+  - Motion material uses the portal, with explained email fallback after Civil Intake contact.
+  - Non-motion material follows judicial directions or the assigned coordinator route.
+  - Searchable PDF and bookmark or hyperlink requirements carry rejection consequences.
+  - Affidavits, factums, and draft orders also use Word.
+  - >-
+    Permitted email filings identify the court file number, short title,
+    filing party, hearing type, and assigned or seized associate judge if known.
+  - Every hearing has a participant sheet.
+  - Leave is required to rely on Case Center material not confirmed as filed.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: affects
+    target_kind: issue
+    target_id: issue.ontario-courts-public-portal
+  - relation: affects
+    target_kind: issue
+    target_id: issue.case-center-scope-uploads-and-deadlines
+  - relation: affects
+    target_kind: issue
+    target_id: issue.case-center-format-compendium-and-file-distinction
+  - relation: affects
+    target_kind: issue
+    target_id: issue.motion-record-contents-and-supplemental-materials
+  - relation: affects
+    target_kind: issue
+    target_id: issue.factum-argument-citations-and-electronic-format
+  - relation: affects
+    target_kind: issue
+    target_id: issue.draft-order-preparation-and-content
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-construction-21-to-22-filing-channels
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-construction-23-to-26-format-email-participants-and-case-center
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-4.05.3
+completeness_items:
+  - Portal motion filing and Civil Intake plus explained-email fallback.
+  - Non-motion directions and coordinator route.
+  - Searchable PDF, bookmarks or hyperlinks, and rejection or dismissal consequence.
+  - Editable affidavit, factum, and draft-order copies.
+  - Five email identifiers and participant-sheet contents.
+  - Rule 4.05.3, provincial direction, filing confirmation, and leave boundary.
+limits:
+  - >-
+    This room does not determine portal failure, direction, format compliance,
+    rejection, dismissal, filing status, participant completeness, or leave.
+  - >-
+    It does not contact, prepare, convert, bookmark, hyperlink, file, email,
+    upload, accept, grant leave, hear, or decide material or a motion.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-toronto-region/#J_Procedures_for_Actions_Governed_by_the_Construction_Act

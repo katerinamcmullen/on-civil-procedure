@@ -1,0 +1,1233 @@
+rule_group_id: rule-group.rules-24.1
+authority_id: authority.rules-of-civil-procedure
+number: '24.1'
+title: MANDATORY MEDIATION
+order: 30
+status: in_force
+official_locator: https://www.ontario.ca/laws/regulation/900194#BK208
+provisions:
+- number: 24.1.01
+  title: Purpose
+  order: 179
+  status: in_force
+  text: 24.1.01 This Rule provides for mandatory mediation in specified actions, in order to reduce cost
+    and delay in litigation and facilitate the early and fair resolution of disputes. O. Reg. 453/98,
+    s. 1; O. Reg. 198/05, s. 2; O. Reg. 438/08, s. 15.
+  text_sha256: 69caec81d9a39d4862aced68c7e4e8d8e3ad342bb3599be5f28e823fbce6249e
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK209
+- number: 24.1.02
+  title: Nature of Mediation
+  order: 180
+  status: in_force
+  text: 24.1.02 In mediation, a neutral third party facilitates communication among the parties to a dispute,
+    to assist them in reaching a mutually acceptable resolution. O. Reg. 453/98, s. 1.
+  text_sha256: 259acf5e87b8dfcf52337e49539a40015551d8995fbc08d33533c4c9926afacb
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK210
+- number: 24.1.03
+  title: Definitions
+  order: 181
+  status: in_force
+  text: |-
+    24.1.03 In rules 24.1.04 to 24.1.16,
+    “defence” means,
+    (a) Revoked: O. Reg. 457/01, s. 5.
+    (b) a notice of intent to defend,
+    (c) a statement of defence, and
+    (d) a notice of motion in response to an action, other than a motion challenging the court’s jurisdiction; (“défense”)
+    “mediation co-ordinator” means the person designated under rule 24.1.06. (“coordonnateur de la médiation”) O. Reg. 453/98, s. 1; O. Reg. 627/98, s. 2; O. Reg. 457/01, s. 5.
+  text_sha256: 03d7f09c3c4303b50bd41fa798f1a83b6630fe5cac2e6fcbe566e8087d7299c2
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK211
+  root_source_lines:
+  - 1
+  passages:
+  - key: definition-defence
+    kind: definition
+    label: defence
+    pinpoint: rule 24.1.03, definition “defence”
+    text: “defence” means,
+    text_sha256: 0e951f3df5701df50b3a9da9e0a8d483a81adc107863ef2d322648036d6fbcd7
+    source_lines:
+    - 2
+  - key: definition-defence.clause-a
+    kind: clause
+    label: (a)
+    parent_key: definition-defence
+    pinpoint: rule 24.1.03, definition “defence” (a)
+    text: '(a) Revoked: O. Reg. 457/01, s. 5.'
+    text_sha256: 0b8bf236c51563a5c8a7cb4549b4745719735f1831bb060f674c739c7fe8956d
+    source_lines:
+    - 3
+  - key: definition-defence.clause-b
+    kind: clause
+    label: (b)
+    parent_key: definition-defence
+    pinpoint: rule 24.1.03, definition “defence” (b)
+    text: (b) a notice of intent to defend,
+    text_sha256: 7993930e647612c2032cc28c72b4e3c2a7d4181ed157d6144705a0e23f13fbc1
+    source_lines:
+    - 4
+  - key: definition-defence.clause-c
+    kind: clause
+    label: (c)
+    parent_key: definition-defence
+    pinpoint: rule 24.1.03, definition “defence” (c)
+    text: (c) a statement of defence, and
+    text_sha256: ab0d02c5eae233141b8a2d1bec0c6c7c46c93c744578cc15a4fbd854dff2fbb0
+    source_lines:
+    - 5
+  - key: definition-defence.clause-d
+    kind: clause
+    label: (d)
+    parent_key: definition-defence
+    pinpoint: rule 24.1.03, definition “defence” (d)
+    text: (d) a notice of motion in response to an action, other than a motion challenging the court’s
+      jurisdiction; (“défense”)
+    text_sha256: c5350f779b87ad269f025891523a65257a40cab18b56b3b154560bb6224bef7a
+    source_lines:
+    - 6
+  - key: definition-mediation-co-to-ordinator
+    kind: definition
+    label: mediation co-ordinator
+    pinpoint: rule 24.1.03, definition “mediation co-ordinator”
+    text: “mediation co-ordinator” means the person designated under rule 24.1.06. (“coordonnateur de
+      la médiation”) O. Reg. 453/98, s. 1; O. Reg. 627/98, s. 2; O. Reg. 457/01, s. 5.
+    text_sha256: 4c5f09a2da45b3f1f97c96b42bd87690fa90438069941a220bf1e0216ab93606
+    source_lines:
+    - 7
+- number: 24.1.04
+  title: Application
+  order: 182
+  status: in_force
+  text: |-
+    Scope
+    24.1.04 (1) This Rule applies to the following actions:
+    1. Actions that were governed by this Rule immediately before January 1, 2010.
+    2. Actions that are commenced in one of the following counties on or after January 1, 2010:
+    i. The City of Ottawa.
+    ii. The City of Toronto.
+    iii. The County of Essex.
+    3. Actions that are transferred to a county listed in paragraph 2 on or after January 1, 2014, unless the court orders otherwise. O. Reg. 438/08, s. 16 (1); O. Reg. 231/13, s. 7.
+    Exceptions
+    (2) Despite subrule (1), this Rule does not apply to,
+    (a) actions to which Rule 75.1 (Mandatory Mediation ― Estates, Trusts and Substitute Decisions) applies;
+    (b) actions in relation to a matter that was the subject of a mediation under section 258.6 of the Insurance Act, if the mediation was conducted less than a year before the delivery of the first defence in the action;
+    (c) actions placed on the Commercial List established by practice direction in the Toronto Region;
+    (d) actions under Rule 64 (Mortgage Actions);
+    (e) actions under the Construction Act, except trust claims; and
+    (f) actions under the Bankruptcy and Insolvency Act (Canada). O. Reg. 438/08, s. 16 (1); O. Reg. 537/18, s. 4.
+    Exceptions, Class Proceedings Act, 1992
+    (2.1) Despite subrule (1), this Rule,
+    (a) applies to an action commenced under the Class Proceedings Act, 1992 only if certification as a class proceeding has been denied; and
+    (b) does not apply to actions certified as class proceedings under the Class Proceedings Act, 1992. O. Reg. 438/08, s. 16 (1).
+    Crown Liability and Proceedings Act, 2019
+    (3) In an action to which the Crown Liability and Proceedings Act, 2019 applies, if the notice required by section 18 of that Act has not been served, the Crown in right of Ontario is entitled to participate in mediation under this Rule but is not required to do so. O. Reg. 316/20, s. 2.
+    (4) Spent: R.R.O. 1990, Reg. 194, s. 24.1.04 (4) (as amended by O. Reg. 438/08, s. 16).
+  text_sha256: 9b4c6df913f9cb7a2a141d746c4345d00c3ef3c256bf399138c1029538efcd9f
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK212
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 24.1.04 (1)
+    heading: Scope
+    heading_source_line: 1
+    text: '24.1.04 (1) This Rule applies to the following actions:'
+    text_sha256: 4420aa5efd0ab4cdde777c55785c62a58ec73facd67e91b3422145f45b4320d7
+    source_lines:
+    - 2
+  - key: subrule-1.paragraph-1
+    kind: paragraph
+    label: '1.'
+    parent_key: subrule-1
+    pinpoint: rule 24.1.04 (1), paragraph 1
+    text: 1. Actions that were governed by this Rule immediately before January 1, 2010.
+    text_sha256: 8343cc0150948318219bf06eec9d6f5dab01a6225d8590db0e26d3e4c84d9a35
+    source_lines:
+    - 3
+  - key: subrule-1.paragraph-2
+    kind: paragraph
+    label: '2.'
+    parent_key: subrule-1
+    pinpoint: rule 24.1.04 (1), paragraph 2
+    text: '2. Actions that are commenced in one of the following counties on or after January 1, 2010:'
+    text_sha256: 36f63ceb9a13b6bcc025e672b4a894dbe60ff02a228df961d84860d5854c3365
+    source_lines:
+    - 4
+  - key: subrule-1.paragraph-2.paragraph-i
+    kind: paragraph
+    label: i.
+    parent_key: subrule-1.paragraph-2
+    pinpoint: rule 24.1.04 (1), paragraph 2/i
+    text: i. The City of Ottawa.
+    text_sha256: e56f7155d30858fff394f85718334d795cfb22aa4fbabffb448f96527feae759
+    source_lines:
+    - 5
+  - key: subrule-1.paragraph-2.paragraph-ii
+    kind: paragraph
+    label: ii.
+    parent_key: subrule-1.paragraph-2
+    pinpoint: rule 24.1.04 (1), paragraph 2/ii
+    text: ii. The City of Toronto.
+    text_sha256: 6de4d12f637c479bd1e2c6bb8c2a76f021fce7fdf5f7c24cd1a4c4b627678c66
+    source_lines:
+    - 6
+  - key: subrule-1.paragraph-2.paragraph-iii
+    kind: paragraph
+    label: iii.
+    parent_key: subrule-1.paragraph-2
+    pinpoint: rule 24.1.04 (1), paragraph 2/iii
+    text: iii. The County of Essex.
+    text_sha256: ce40b681e66c6735fe40cb4bf46b80ed6f3ca6c1b0fac45d1cb0bf22da77f5d4
+    source_lines:
+    - 7
+  - key: subrule-1.paragraph-3
+    kind: paragraph
+    label: '3.'
+    parent_key: subrule-1
+    pinpoint: rule 24.1.04 (1), paragraph 3
+    text: 3. Actions that are transferred to a county listed in paragraph 2 on or after January 1, 2014,
+      unless the court orders otherwise. O. Reg. 438/08, s. 16 (1); O. Reg. 231/13, s. 7.
+    text_sha256: e0bff2c9960a40461a594d7fc90990825559536fa7de9b7f57a97f5117a5fd4e
+    source_lines:
+    - 8
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 24.1.04 (2)
+    heading: Exceptions
+    heading_source_line: 9
+    text: (2) Despite subrule (1), this Rule does not apply to,
+    text_sha256: 076b552953cb8014b34293db9a17acb9dfdda09dbf68446061302f698c3582b9
+    source_lines:
+    - 10
+  - key: subrule-2.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-2
+    pinpoint: rule 24.1.04 (2) (a)
+    text: (a) actions to which Rule 75.1 (Mandatory Mediation ― Estates, Trusts and Substitute Decisions)
+      applies;
+    text_sha256: e1fb27b5f2910ed3d04b27ec7fcc7d0b5f1f84698e75b1b61e2852343d464be8
+    source_lines:
+    - 11
+  - key: subrule-2.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-2
+    pinpoint: rule 24.1.04 (2) (b)
+    text: (b) actions in relation to a matter that was the subject of a mediation under section 258.6
+      of the Insurance Act, if the mediation was conducted less than a year before the delivery of the
+      first defence in the action;
+    text_sha256: b651122442aed5ecfbdb8ba0ecfb4ca42a85ec3a884e01246f256abe34447a5b
+    source_lines:
+    - 12
+  - key: subrule-2.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-2
+    pinpoint: rule 24.1.04 (2) (c)
+    text: (c) actions placed on the Commercial List established by practice direction in the Toronto Region;
+    text_sha256: 73591b04aacf8475d872e624664f3adade9aa62b67a7e2a8ae293d743e91e122
+    source_lines:
+    - 13
+  - key: subrule-2.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-2
+    pinpoint: rule 24.1.04 (2) (d)
+    text: (d) actions under Rule 64 (Mortgage Actions);
+    text_sha256: 6b472f22b7b54883f2c35d49404b3b66021f330f06e193c25980d8fe6fef5bbb
+    source_lines:
+    - 14
+  - key: subrule-2.clause-e
+    kind: clause
+    label: (e)
+    parent_key: subrule-2
+    pinpoint: rule 24.1.04 (2) (e)
+    text: (e) actions under the Construction Act, except trust claims; and
+    text_sha256: 1e67d98326990f89749569f481f9e92a968f945b36513fb1435a6ee3f55665ca
+    source_lines:
+    - 15
+  - key: subrule-2.clause-f
+    kind: clause
+    label: (f)
+    parent_key: subrule-2
+    pinpoint: rule 24.1.04 (2) (f)
+    text: (f) actions under the Bankruptcy and Insolvency Act (Canada). O. Reg. 438/08, s. 16 (1); O.
+      Reg. 537/18, s. 4.
+    text_sha256: 4975657e70240da62317b0ca754cc482c3c33bfb8c15fe82ff4c065d65446c71
+    source_lines:
+    - 16
+  - key: subrule-2-1
+    kind: subrule
+    label: (2.1)
+    pinpoint: rule 24.1.04 (2.1)
+    heading: Exceptions, Class Proceedings Act, 1992
+    heading_source_line: 17
+    text: (2.1) Despite subrule (1), this Rule,
+    text_sha256: f59044094d76038114c97f818e5984c9b083f7b567e3d818dc03d854c7f2e246
+    source_lines:
+    - 18
+  - key: subrule-2-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-2-1
+    pinpoint: rule 24.1.04 (2.1) (a)
+    text: (a) applies to an action commenced under the Class Proceedings Act, 1992 only if certification
+      as a class proceeding has been denied; and
+    text_sha256: 724b0f4d87a907d8e9b010cd290e1035ea4b400c2f4bb212568db0f8ab62e434
+    source_lines:
+    - 19
+  - key: subrule-2-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-2-1
+    pinpoint: rule 24.1.04 (2.1) (b)
+    text: (b) does not apply to actions certified as class proceedings under the Class Proceedings Act,
+      1992. O. Reg. 438/08, s. 16 (1).
+    text_sha256: 40fd0c3fb09969b971ab10a8d22840b9a3a6462ab46cb0ddea4b69b786e9645c
+    source_lines:
+    - 20
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 24.1.04 (3)
+    heading: Crown Liability and Proceedings Act, 2019
+    heading_source_line: 21
+    text: (3) In an action to which the Crown Liability and Proceedings Act, 2019 applies, if the notice
+      required by section 18 of that Act has not been served, the Crown in right of Ontario is entitled
+      to participate in mediation under this Rule but is not required to do so. O. Reg. 316/20, s. 2.
+    text_sha256: 9ff07f2732a8887f3e5ab5b2dfbc653b9bad4ad65fa190ccaa968056cd64feea
+    source_lines:
+    - 22
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 24.1.04 (4)
+    text: '(4) Spent: R.R.O. 1990, Reg. 194, s. 24.1.04 (4) (as amended by O. Reg. 438/08, s. 16).'
+    text_sha256: 7b9c1164608ab6be65de15ba2a9b41aa1b5da10c2dfe96859ed1864c85c14e35
+    source_lines:
+    - 23
+- number: 24.1.05
+  title: Exemption from Mediation
+  order: 183
+  status: in_force
+  text: 24.1.05 The court may make an order on a party’s motion exempting the action from this Rule. O.
+    Reg. 453/98, s. 1.
+  text_sha256: 504342e537ecd13c563ac9317db7027d8fa28f25fbbf57461fd5a353ba003cba
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK213
+- number: 24.1.06
+  title: Mediation Co-ordinator
+  order: 184
+  status: in_force
+  text: 24.1.06 The Attorney General or his or her delegate may designate a person as mediation co-ordinator
+    for a county named in subrule 24.1.04 (1), to be responsible for the administration of mediation in
+    the county under this Rule. O. Reg. 453/98, s. 1; O. Reg. 438/08, s. 17.
+  text_sha256: 3caf23500f3dc156d11148427e56d97f93adf1be6d97cf96775a335d66a9d84e
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK214
+- number: 24.1.07
+  title: Local Mediation Committees
+  order: 185
+  status: in_force
+  text: |-
+    Establishment
+    24.1.07 (1) There shall be a local mediation committee in each county named in subrule 24.1.04 (1). O. Reg. 453/98, s. 1; O. Reg. 438/08, s. 18 (1).
+    Membership
+    (2) The members of each committee shall be appointed by the Attorney General so as to represent lawyers, mediators, the general public and persons employed in the administration of the courts. O. Reg. 453/98, s. 1.
+    (3) The Chief Justice of the Superior Court of Justice shall appoint a judge or an associate judge to be a member of each committee. O. Reg. 453/98, s. 1; O. Reg. 292/99, s. 3; O. Reg. 438/08, s. 18 (2); O. Reg. 383/21, s. 15.
+    Functions
+    (4) Each committee shall,
+    (a) compile and keep current a list of mediators for the purposes of subrule 24.1.08 (1), in accordance with guidelines approved by the Attorney General;
+    (b) monitor the performance of the mediators named in the list;
+    (c) receive and respond to complaints about mediators named in the list. O. Reg. 453/98, s. 1.
+    (5) In carrying out their functions under subrule (4), committees may add mediators to the list and remove mediators from the list. O. Reg. 457/01, s. 6.
+  text_sha256: c57eb239dbb12046aa2e2bca90aa378318d0aa9a229f1e1cb9ad6169d34d5028
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK215
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 24.1.07 (1)
+    heading: Establishment
+    heading_source_line: 1
+    text: 24.1.07 (1) There shall be a local mediation committee in each county named in subrule 24.1.04
+      (1). O. Reg. 453/98, s. 1; O. Reg. 438/08, s. 18 (1).
+    text_sha256: 29330829449a18e3507446f1af95f8ab08e7d65c268d7727eb4ea07b73796375
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 24.1.07 (2)
+    heading: Membership
+    heading_source_line: 3
+    text: (2) The members of each committee shall be appointed by the Attorney General so as to represent
+      lawyers, mediators, the general public and persons employed in the administration of the courts.
+      O. Reg. 453/98, s. 1.
+    text_sha256: 9a10d82d70e655b75cf3bebf9e76aabfe4ada827cb66117a87ecb54c893fb447
+    source_lines:
+    - 4
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 24.1.07 (3)
+    text: (3) The Chief Justice of the Superior Court of Justice shall appoint a judge or an associate
+      judge to be a member of each committee. O. Reg. 453/98, s. 1; O. Reg. 292/99, s. 3; O. Reg. 438/08,
+      s. 18 (2); O. Reg. 383/21, s. 15.
+    text_sha256: a9d2ae30228b99b2fe44903cbdd6de16b11de4275b4ab07089bbf43a77c09289
+    source_lines:
+    - 5
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 24.1.07 (4)
+    heading: Functions
+    heading_source_line: 6
+    text: (4) Each committee shall,
+    text_sha256: 17074f443860de1524ea0f7fdc6a97303bc65fc19cd8c72b4cbabeb069698e6a
+    source_lines:
+    - 7
+  - key: subrule-4.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-4
+    pinpoint: rule 24.1.07 (4) (a)
+    text: (a) compile and keep current a list of mediators for the purposes of subrule 24.1.08 (1), in
+      accordance with guidelines approved by the Attorney General;
+    text_sha256: baefe8310e93930582f876522b138bcc5935a958fd9d80c0460d073319b5648f
+    source_lines:
+    - 8
+  - key: subrule-4.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-4
+    pinpoint: rule 24.1.07 (4) (b)
+    text: (b) monitor the performance of the mediators named in the list;
+    text_sha256: 50bf6da9ddb32af2c0747cd11e2390d4f892c79c1b0f01aeb72cc51efc06d4af
+    source_lines:
+    - 9
+  - key: subrule-4.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-4
+    pinpoint: rule 24.1.07 (4) (c)
+    text: (c) receive and respond to complaints about mediators named in the list. O. Reg. 453/98, s.
+      1.
+    text_sha256: fab79e5da624f13d225ef85b210460b7746090544ce70cb5159f2f797d82d915
+    source_lines:
+    - 10
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 24.1.07 (5)
+    text: (5) In carrying out their functions under subrule (4), committees may add mediators to the list
+      and remove mediators from the list. O. Reg. 457/01, s. 6.
+    text_sha256: 77d68895994c9cf9497bf028f171ca6c87de7ffc71d9e15209b15b8a1c15f839
+    source_lines:
+    - 11
+- number: 24.1.08
+  title: Mediators
+  order: 186
+  status: in_force
+  text: |-
+    List of Mediators
+    24.1.08 (1) The mediation co-ordinator for a county shall maintain a list of mediators for the county, as compiled and kept current by the local mediation committee. O. Reg. 453/98, s. 1.
+    (2) A mediation under this Rule shall be conducted by,
+    (a) a person chosen by the agreement of the parties from the list for a county;
+    (b) a person assigned by the mediation co-ordinator under subrule 24.1.09 (6) or (6.1) from the list for the county; or
+    (c) a person who is not named on a list, if the parties consent. O. Reg. 453/98, s. 1; O. Reg. 438/08, s. 19.
+    (3) Every person who conducts a mediation under subrule (2), whether named on the list or not, is required to comply with this Rule. O. Reg. 453/98, s. 1.
+    (4) Without limiting the generality of subrule (3), every person who conducts a mediation under subrule (2) shall comply with subrule 24.1.15 (1) (mediator’s report). O. Reg. 453/98, s. 1.
+  text_sha256: 1064373b425ab0a1c34f0ce3a3bbcc6d04f52ba9956ac6355884b09e60a81e47
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK216
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 24.1.08 (1)
+    heading: List of Mediators
+    heading_source_line: 1
+    text: 24.1.08 (1) The mediation co-ordinator for a county shall maintain a list of mediators for the
+      county, as compiled and kept current by the local mediation committee. O. Reg. 453/98, s. 1.
+    text_sha256: de8f1b2276faf6eb0e8a7c0fbb4aacbe27d1ec057099b400cc0e3efbf3a8a0b2
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 24.1.08 (2)
+    text: (2) A mediation under this Rule shall be conducted by,
+    text_sha256: 3f226fa854a9f0d685baad00946848bc1e2def61e15a9872a3fbe13b7979d1ff
+    source_lines:
+    - 3
+  - key: subrule-2.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-2
+    pinpoint: rule 24.1.08 (2) (a)
+    text: (a) a person chosen by the agreement of the parties from the list for a county;
+    text_sha256: 1021b0462d06f3a8fa8ee31fe2226c120bf19c8f84e4355d2f8af33edf0ba3b5
+    source_lines:
+    - 4
+  - key: subrule-2.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-2
+    pinpoint: rule 24.1.08 (2) (b)
+    text: (b) a person assigned by the mediation co-ordinator under subrule 24.1.09 (6) or (6.1) from
+      the list for the county; or
+    text_sha256: 18e8c3144691cb8c609ec109884f6fd3865fad0dde7244fd4dbf19655df2a75c
+    source_lines:
+    - 5
+  - key: subrule-2.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-2
+    pinpoint: rule 24.1.08 (2) (c)
+    text: (c) a person who is not named on a list, if the parties consent. O. Reg. 453/98, s. 1; O. Reg.
+      438/08, s. 19.
+    text_sha256: 7731a21e2740d399ea804735e0d161286a48717d451434c124753780c316bbc0
+    source_lines:
+    - 6
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 24.1.08 (3)
+    text: (3) Every person who conducts a mediation under subrule (2), whether named on the list or not,
+      is required to comply with this Rule. O. Reg. 453/98, s. 1.
+    text_sha256: ff184ca661dc75bef614718f982ec683678dc86a162d0c520128c1bb3ba83a7f
+    source_lines:
+    - 7
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 24.1.08 (4)
+    text: (4) Without limiting the generality of subrule (3), every person who conducts a mediation under
+      subrule (2) shall comply with subrule 24.1.15 (1) (mediator’s report). O. Reg. 453/98, s. 1.
+    text_sha256: c31f6e8f25884480569dfed40af2f89c6098fb40de15a8ecffa5d8048e630d11
+    source_lines:
+    - 8
+- number: 24.1.09
+  title: Mediation Session
+  order: 187
+  status: in_force
+  text: |-
+    Time Limit
+    24.1.09 (1) A mediation session shall take place within 180 days after the first defence has been filed, unless the court orders otherwise. O. Reg. 453/98, s. 1; O. Reg. 438/08, s. 20 (1).
+    Extension or Abridgment of Time
+    (2) In considering whether to exercise the power conferred by subrule (1), the court shall take into account all the circumstances, including,
+    (a) the number of parties, the state of the pleadings and the complexity of the issues in the action;
+    (b) whether a party intends to bring a motion under Rule 20 (Summary Judgment), Rule 21 (Determination of an Issue Before Trial) or Rule 22 (Special Case);
+    (c) whether the mediation will be more likely to succeed if the 180-day period is extended to allow the parties to obtain evidence under,
+    (i) Rule 30 (Discovery of Documents),
+    (ii) Rule 31 (Examination for Discovery),
+    (iii) Rule 32 (Inspection of Property),
+    (iv) Rule 33 (Medical Examination), or
+    (v) Rule 35 (Examination for Discovery by Written Questions); and
+    (d) whether, given the nature of the case or the circumstances of the parties, the mediation will be more likely to succeed if the 180-day period is extended or abridged. O. Reg. 244/01, s. 2; O. Reg. 438/08, s. 20 (2).
+    Transfer
+    (2.1) In the case of an action described in paragraph 3 of subrule 24.1.04 (1),
+    (a) subrules (1) and (6) do not apply; and
+    (b) the court may make an order, on motion or otherwise, specifying the date by which a mediation session must take place. O. Reg. 231/13, s. 8 (1).
+    Postponement
+    (3) Despite subrule (1) and clause (2.1) (b), the mediation session may be postponed to a later date if,
+    (a) the parties consent to the date in writing; and
+    (b) the consent is filed with the mediation co-ordinator. O. Reg. 438/08, s. 20 (4); O. Reg. 231/13, s. 8 (2).
+    Selection of Mediator
+    (4) The parties shall choose a mediator under subrule 24.1.08 (2). O. Reg. 453/98, s. 1.
+    (5) Before setting the action down for trial, one of the parties shall file with the mediation co-ordinator,
+    (a) a notice (Form 24.1A) stating the mediator’s name and the date of the mediation session; or
+    (b) a mediator’s report under subrule 24.1.15 (1) indicating that the mediation has been concluded. O. Reg. 438/08, s. 20 (5).
+    Assignment of Mediator
+    (6) If the mediation co-ordinator does not, within 180 days after the first defence has been filed, receive an order under subrule (1), a consent under subrule (3), a notice under clause (5) (a), a mediator's report or a notice that the action has been settled, he or she shall immediately assign a mediator from the list, unless the court orders otherwise. O. Reg. 438/08, s. 20 (5).
+    (6.1) If the mediation co-ordinator does not, within the time provided by an order under subrule (1) or clause (2.1) (b) or a consent under subrule (3), receive a notice under clause (5) (a), a mediator’s report or a notice that the action has been settled, and the action is set down for trial, he or she shall immediately assign a mediator from the list, unless the court orders otherwise. O. Reg. 438/08, s. 20 (5); O. Reg. 231/13, s. 8 (3).
+    (6.2) In the case of an action described in paragraph 3 of subrule 24.1.04 (1), if the court does not make an order under clause (2.1) (b) and the action is set down for trial without the mediation co-ordinator having received a notice under clause (5) (a), a mediator’s report or a notice that the action has been settled, he or she shall immediately assign a mediator from the list, unless the court orders otherwise. O. Reg. 231/13, s. 8 (4).
+    (7) The assigned mediator shall immediately fix a date for the mediation session and shall, at least 20 days before that date, serve on every party a notice (Form 24.1B) stating the place, date and time of the session and the method of attendance and advising that attendance is obligatory. O. Reg. 453/98, s. 1; O. Reg. 526/21, s. 2.
+    (7.1) The date fixed for the mediation session shall be within 90 days after the appointment of the mediator, unless the court orders otherwise. O. Reg. 438/08, s. 20 (6).
+    (8) The assigned mediator shall provide a copy of the notice to the mediation co-ordinator. O. Reg. 453/98, s. 1.
+  text_sha256: 1d2bf4bd24903a5be1c8929c5b8bb435b6c73d08d06adbd1a7bf0ea3b9b528f8
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK217
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 24.1.09 (1)
+    heading: Time Limit
+    heading_source_line: 1
+    text: 24.1.09 (1) A mediation session shall take place within 180 days after the first defence has
+      been filed, unless the court orders otherwise. O. Reg. 453/98, s. 1; O. Reg. 438/08, s. 20 (1).
+    text_sha256: 64f7c1f986339648b90addfc07772a7f20ed9f86a75a0a2656f5e38736701bb1
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 24.1.09 (2)
+    heading: Extension or Abridgment of Time
+    heading_source_line: 3
+    text: (2) In considering whether to exercise the power conferred by subrule (1), the court shall take
+      into account all the circumstances, including,
+    text_sha256: 853d3d69420a0aae451c6f4a930b4d69d1c0cbb2b49622e85467676b488cd6a9
+    source_lines:
+    - 4
+  - key: subrule-2.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-2
+    pinpoint: rule 24.1.09 (2) (a)
+    text: (a) the number of parties, the state of the pleadings and the complexity of the issues in the
+      action;
+    text_sha256: eee0ba9c6130e6c7a50f65242d3c010a59df716d8846d843a8d910a42a978eda
+    source_lines:
+    - 5
+  - key: subrule-2.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-2
+    pinpoint: rule 24.1.09 (2) (b)
+    text: (b) whether a party intends to bring a motion under Rule 20 (Summary Judgment), Rule 21 (Determination
+      of an Issue Before Trial) or Rule 22 (Special Case);
+    text_sha256: 835556344c3c6978db28ddceaa3b45aa9fbd6bf160fe2041032389d19aaaa453
+    source_lines:
+    - 6
+  - key: subrule-2.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-2
+    pinpoint: rule 24.1.09 (2) (c)
+    text: (c) whether the mediation will be more likely to succeed if the 180-day period is extended to
+      allow the parties to obtain evidence under,
+    text_sha256: 6f38ad748a14bd119b14cb5127641bf0e7eccd1ac24aac6fa34525383028d4e7
+    source_lines:
+    - 7
+  - key: subrule-2.clause-c.subclause-i
+    kind: subclause
+    label: (i)
+    parent_key: subrule-2.clause-c
+    pinpoint: rule 24.1.09 (2) (c) (i)
+    text: (i) Rule 30 (Discovery of Documents),
+    text_sha256: 094c839f7aa8e579b2a2a0b0ef8e5829e787d8710478cea815c0bf5d577e8162
+    source_lines:
+    - 8
+  - key: subrule-2.clause-c.subclause-ii
+    kind: subclause
+    label: (ii)
+    parent_key: subrule-2.clause-c
+    pinpoint: rule 24.1.09 (2) (c) (ii)
+    text: (ii) Rule 31 (Examination for Discovery),
+    text_sha256: 75558699a516822d05cc03aa56655b665c7ff3b7e33c07b2212f4beaea74c6c8
+    source_lines:
+    - 9
+  - key: subrule-2.clause-c.subclause-iii
+    kind: subclause
+    label: (iii)
+    parent_key: subrule-2.clause-c
+    pinpoint: rule 24.1.09 (2) (c) (iii)
+    text: (iii) Rule 32 (Inspection of Property),
+    text_sha256: 1e1959abf6ccfe185b34c287850ee5508596709ce80edc7ec119cc500b5eac98
+    source_lines:
+    - 10
+  - key: subrule-2.clause-c.subclause-iv
+    kind: subclause
+    label: (iv)
+    parent_key: subrule-2.clause-c
+    pinpoint: rule 24.1.09 (2) (c) (iv)
+    text: (iv) Rule 33 (Medical Examination), or
+    text_sha256: 74fa3744f6b98bda205678f98cd45e5bc8811b722ea6bc5b012eddbcdf5e04d6
+    source_lines:
+    - 11
+  - key: subrule-2.clause-c.subclause-v
+    kind: subclause
+    label: (v)
+    parent_key: subrule-2.clause-c
+    pinpoint: rule 24.1.09 (2) (c) (v)
+    text: (v) Rule 35 (Examination for Discovery by Written Questions); and
+    text_sha256: a275ab7d04e1a12c38fae6a2d3410a29e96ac11d88d91eb1e7537da0a33805df
+    source_lines:
+    - 12
+  - key: subrule-2.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-2
+    pinpoint: rule 24.1.09 (2) (d)
+    text: (d) whether, given the nature of the case or the circumstances of the parties, the mediation
+      will be more likely to succeed if the 180-day period is extended or abridged. O. Reg. 244/01, s.
+      2; O. Reg. 438/08, s. 20 (2).
+    text_sha256: 4d8e591298b1594fe17691573b44eb37f552520015fd0233c6b98e4b01b01a9c
+    source_lines:
+    - 13
+  - key: subrule-2-1
+    kind: subrule
+    label: (2.1)
+    pinpoint: rule 24.1.09 (2.1)
+    heading: Transfer
+    heading_source_line: 14
+    text: (2.1) In the case of an action described in paragraph 3 of subrule 24.1.04 (1),
+    text_sha256: 7d47cb803e3e534e18122fad4efed9b3d1ae5a92809ff7e1b8447984b4cdccbe
+    source_lines:
+    - 15
+  - key: subrule-2-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-2-1
+    pinpoint: rule 24.1.09 (2.1) (a)
+    text: (a) subrules (1) and (6) do not apply; and
+    text_sha256: ee1e9e45c84773a7514df0c2f1af4ba4a42c01d8145f471353f802810be5dd09
+    source_lines:
+    - 16
+  - key: subrule-2-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-2-1
+    pinpoint: rule 24.1.09 (2.1) (b)
+    text: (b) the court may make an order, on motion or otherwise, specifying the date by which a mediation
+      session must take place. O. Reg. 231/13, s. 8 (1).
+    text_sha256: 6b0c5ec299616713f8b2656d1618a454443b6a6be462a5f74eddd3db1a69adb7
+    source_lines:
+    - 17
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 24.1.09 (3)
+    heading: Postponement
+    heading_source_line: 18
+    text: (3) Despite subrule (1) and clause (2.1) (b), the mediation session may be postponed to a later
+      date if,
+    text_sha256: ffd80168e0e8709b3067cb8cb4ebbe4b7ffd9ea59b7650ee2824ecc03ef13a25
+    source_lines:
+    - 19
+  - key: subrule-3.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-3
+    pinpoint: rule 24.1.09 (3) (a)
+    text: (a) the parties consent to the date in writing; and
+    text_sha256: 89349ab00a727a19e183d3788ec00d0f4ea9b18329d2d8855d0025269f1cb5b7
+    source_lines:
+    - 20
+  - key: subrule-3.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-3
+    pinpoint: rule 24.1.09 (3) (b)
+    text: (b) the consent is filed with the mediation co-ordinator. O. Reg. 438/08, s. 20 (4); O. Reg.
+      231/13, s. 8 (2).
+    text_sha256: 72a2966c102fb1f04186416207c1e794484973371a23dab32a0a4e95703a606b
+    source_lines:
+    - 21
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 24.1.09 (4)
+    heading: Selection of Mediator
+    heading_source_line: 22
+    text: (4) The parties shall choose a mediator under subrule 24.1.08 (2). O. Reg. 453/98, s. 1.
+    text_sha256: 23300715695826d8190a85e39850d7d3eb672874b3583cfac799f0449d2cde8e
+    source_lines:
+    - 23
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 24.1.09 (5)
+    text: (5) Before setting the action down for trial, one of the parties shall file with the mediation
+      co-ordinator,
+    text_sha256: 123ff599f86eb4a7214b6f2eb86931a1c249eb759a58ecf9ebbde7e0305d7ea1
+    source_lines:
+    - 24
+  - key: subrule-5.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-5
+    pinpoint: rule 24.1.09 (5) (a)
+    text: (a) a notice (Form 24.1A) stating the mediator’s name and the date of the mediation session;
+      or
+    text_sha256: 8d6900bc434094ccfb322ba26104c96921648c702e2094fb923a5e3b9182e2b7
+    source_lines:
+    - 25
+  - key: subrule-5.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-5
+    pinpoint: rule 24.1.09 (5) (b)
+    text: (b) a mediator’s report under subrule 24.1.15 (1) indicating that the mediation has been concluded.
+      O. Reg. 438/08, s. 20 (5).
+    text_sha256: f5eb080f85ca3f3b38e44c0873af7e6200f7ec8d90e9b3899afa4c92e54034b1
+    source_lines:
+    - 26
+  - key: subrule-6
+    kind: subrule
+    label: (6)
+    pinpoint: rule 24.1.09 (6)
+    heading: Assignment of Mediator
+    heading_source_line: 27
+    text: (6) If the mediation co-ordinator does not, within 180 days after the first defence has been
+      filed, receive an order under subrule (1), a consent under subrule (3), a notice under clause (5)
+      (a), a mediator's report or a notice that the action has been settled, he or she shall immediately
+      assign a mediator from the list, unless the court orders otherwise. O. Reg. 438/08, s. 20 (5).
+    text_sha256: 712397713b5a8fff1fb5707196eedbf5c84c562bc05be0bc47ab2c8e933a7f14
+    source_lines:
+    - 28
+  - key: subrule-6-1
+    kind: subrule
+    label: (6.1)
+    pinpoint: rule 24.1.09 (6.1)
+    text: (6.1) If the mediation co-ordinator does not, within the time provided by an order under subrule
+      (1) or clause (2.1) (b) or a consent under subrule (3), receive a notice under clause (5) (a), a
+      mediator’s report or a notice that the action has been settled, and the action is set down for trial,
+      he or she shall immediately assign a mediator from the list, unless the court orders otherwise.
+      O. Reg. 438/08, s. 20 (5); O. Reg. 231/13, s. 8 (3).
+    text_sha256: 995ffe67edb6eae1f2474b2154818692eb5887035c2a15d9d8df0cc671dc6c26
+    source_lines:
+    - 29
+  - key: subrule-6-2
+    kind: subrule
+    label: (6.2)
+    pinpoint: rule 24.1.09 (6.2)
+    text: (6.2) In the case of an action described in paragraph 3 of subrule 24.1.04 (1), if the court
+      does not make an order under clause (2.1) (b) and the action is set down for trial without the mediation
+      co-ordinator having received a notice under clause (5) (a), a mediator’s report or a notice that
+      the action has been settled, he or she shall immediately assign a mediator from the list, unless
+      the court orders otherwise. O. Reg. 231/13, s. 8 (4).
+    text_sha256: ac6c1106a0962fff8565f4e46d4abc5d0a8ed532a14eeec664dbd05774e192df
+    source_lines:
+    - 30
+  - key: subrule-7
+    kind: subrule
+    label: (7)
+    pinpoint: rule 24.1.09 (7)
+    text: (7) The assigned mediator shall immediately fix a date for the mediation session and shall,
+      at least 20 days before that date, serve on every party a notice (Form 24.1B) stating the place,
+      date and time of the session and the method of attendance and advising that attendance is obligatory.
+      O. Reg. 453/98, s. 1; O. Reg. 526/21, s. 2.
+    text_sha256: 0245da2d5ae01dc88c49d9478c69848a3be71741afa0beb18225cc56bfb984dc
+    source_lines:
+    - 31
+  - key: subrule-7-1
+    kind: subrule
+    label: (7.1)
+    pinpoint: rule 24.1.09 (7.1)
+    text: (7.1) The date fixed for the mediation session shall be within 90 days after the appointment
+      of the mediator, unless the court orders otherwise. O. Reg. 438/08, s. 20 (6).
+    text_sha256: 775aae53418fb5d489268e1bd40279cd2d6b309c4fff1b7ff7927fcf02a55094
+    source_lines:
+    - 32
+  - key: subrule-8
+    kind: subrule
+    label: (8)
+    pinpoint: rule 24.1.09 (8)
+    text: (8) The assigned mediator shall provide a copy of the notice to the mediation co-ordinator.
+      O. Reg. 453/98, s. 1.
+    text_sha256: f28c60f41f4ec1dea8f37dc2307051190e2e84a958acda10f1b463ddbfbca591
+    source_lines:
+    - 33
+- number: 24.1.09.1
+  title: Revoked
+  order: 188
+  status: revoked
+  text: '24.1.09.1 Revoked: R.R.O. 1990, Reg. 194, s. 24.1.09.1 (3) (as amended by O. Reg. 198/05, s.
+    4 and O. Reg. 438/08, s. 21).'
+  text_sha256: c7af8e367dd43a82edbcaaa2831666216038cfae956b876cdb486fc7bf130fc2
+  official_locator: https://www.ontario.ca/laws/regulation/900194
+- number: 24.1.10
+  title: Procedure before Mediation Session
+  order: 189
+  status: in_force
+  text: |-
+    Statement of Issues
+    24.1.10 (1) At least seven days before the mediation session, every party shall prepare a statement in Form 24.1C and provide a copy to every other party and to the mediator. O. Reg. 453/98, s. 1.
+    (2) The statement shall identify the factual and legal issues in dispute and briefly set out the position and interests of the party making the statement. O. Reg. 453/98, s. 1.
+    (3) The party making the statement shall attach to it any documents that the party considers of central importance in the action. O. Reg. 453/98, s. 1.
+    Copy of Pleadings
+    (4) The plaintiff shall include a copy of the pleadings with the copy of the statement that is provided to the mediator. O. Reg. 453/98, s. 1.
+    Non-Compliance
+    (5) If it is not practical to conduct a mediation session because a party fails to comply with subrule (1), the mediator shall cancel the session and immediately file with the mediation co-ordinator a certificate of non-compliance (Form 24.1D). O. Reg. 453/98, s. 1.
+  text_sha256: eb4bf165e27a17091f03b061f91a8baa32b3cd5f8602353cdae6ff62e3b5eeb6
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK218
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 24.1.10 (1)
+    heading: Statement of Issues
+    heading_source_line: 1
+    text: 24.1.10 (1) At least seven days before the mediation session, every party shall prepare a statement
+      in Form 24.1C and provide a copy to every other party and to the mediator. O. Reg. 453/98, s. 1.
+    text_sha256: 36ec899e1d0c70f86a8d5b606f07e3224c3e197d563183569c780e9a9da4c182
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 24.1.10 (2)
+    text: (2) The statement shall identify the factual and legal issues in dispute and briefly set out
+      the position and interests of the party making the statement. O. Reg. 453/98, s. 1.
+    text_sha256: 5f59a666d2af6c2bdab07a455506235fecfeb62faceeb9a08a3ff43bcf1a9214
+    source_lines:
+    - 3
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 24.1.10 (3)
+    text: (3) The party making the statement shall attach to it any documents that the party considers
+      of central importance in the action. O. Reg. 453/98, s. 1.
+    text_sha256: 39c071f520c1eb73160211f070c85e353e74b070febb5405912c43b869f4b308
+    source_lines:
+    - 4
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 24.1.10 (4)
+    heading: Copy of Pleadings
+    heading_source_line: 5
+    text: (4) The plaintiff shall include a copy of the pleadings with the copy of the statement that
+      is provided to the mediator. O. Reg. 453/98, s. 1.
+    text_sha256: ef27b6b18ccb02d63463a9a813a849b41a951b206f4260306a1be26209864566
+    source_lines:
+    - 6
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 24.1.10 (5)
+    heading: Non-Compliance
+    heading_source_line: 7
+    text: (5) If it is not practical to conduct a mediation session because a party fails to comply with
+      subrule (1), the mediator shall cancel the session and immediately file with the mediation co-ordinator
+      a certificate of non-compliance (Form 24.1D). O. Reg. 453/98, s. 1.
+    text_sha256: 97aa32f64ddb2d3419d1acc26d6d8f7a51b507522c78aedf1889d4de9ef351f5
+    source_lines:
+    - 8
+- number: 24.1.11
+  title: Attendance at Mediation Session
+  order: 190
+  status: in_force
+  text: |-
+    Who is Required to Attend
+    24.1.11 (1) The parties, and their lawyers if the parties are represented, are required to attend the mediation session unless the court orders otherwise. O. Reg. 453/98, s. 1.
+    Representative of Insurer
+    (1.1) Unless the court orders otherwise, if an insurer may be liable to satisfy all or part of a judgment in the action or to indemnify or reimburse an insured party for money paid in satisfaction of all or part of a judgment in the action,
+    (a) a representative of the insurer shall attend the mediation session; and
+    (b) despite subrule (1), the insured party is not required to attend the mediation session. O. Reg. 438/08, s. 22.
+    Authority to Settle
+    (2) A party who requires another person’s approval before agreeing to a settlement shall, before the mediation session, arrange to have ready telephone access to the other person throughout the session, whether it takes place during or after regular business hours. O. Reg. 453/98, s. 1.
+  text_sha256: 5747a82ddf483ff0aa84b19a07b056afb23306ac6453e0111d7c07fe929b5bb3
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK219
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 24.1.11 (1)
+    heading: Who is Required to Attend
+    heading_source_line: 1
+    text: 24.1.11 (1) The parties, and their lawyers if the parties are represented, are required to attend
+      the mediation session unless the court orders otherwise. O. Reg. 453/98, s. 1.
+    text_sha256: 7c016d1516c949bc81c737ca2117d068e971666144c346595a1c0d563c2ad777
+    source_lines:
+    - 2
+  - key: subrule-1-1
+    kind: subrule
+    label: (1.1)
+    pinpoint: rule 24.1.11 (1.1)
+    heading: Representative of Insurer
+    heading_source_line: 3
+    text: (1.1) Unless the court orders otherwise, if an insurer may be liable to satisfy all or part
+      of a judgment in the action or to indemnify or reimburse an insured party for money paid in satisfaction
+      of all or part of a judgment in the action,
+    text_sha256: 08615cc18418ab423c90da823d87acae8530dc870f33d7808b10f715d08383f1
+    source_lines:
+    - 4
+  - key: subrule-1-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1-1
+    pinpoint: rule 24.1.11 (1.1) (a)
+    text: (a) a representative of the insurer shall attend the mediation session; and
+    text_sha256: 9d5c9bc5c7506852b068bb6e46a635ad8238a76d165a8b149c300fbf0b906b6d
+    source_lines:
+    - 5
+  - key: subrule-1-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1-1
+    pinpoint: rule 24.1.11 (1.1) (b)
+    text: (b) despite subrule (1), the insured party is not required to attend the mediation session.
+      O. Reg. 438/08, s. 22.
+    text_sha256: 9a5ac7e7d0d89445de456e09a096738fe87fe432084b47a5cbef298171cc5731
+    source_lines:
+    - 6
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 24.1.11 (2)
+    heading: Authority to Settle
+    heading_source_line: 7
+    text: (2) A party who requires another person’s approval before agreeing to a settlement shall, before
+      the mediation session, arrange to have ready telephone access to the other person throughout the
+      session, whether it takes place during or after regular business hours. O. Reg. 453/98, s. 1.
+    text_sha256: 25e23b7a36a0e4a2dff0598dfac69638e2e47067fcc600d39a1df08a7e7566ca
+    source_lines:
+    - 8
+- number: 24.1.12
+  title: Failure to Attend
+  order: 191
+  status: in_force
+  text: 24.1.12 If it is not practical to conduct a scheduled mediation session because a party fails
+    to attend within the first 30 minutes of the time appointed for the commencement of the session, the
+    mediator shall cancel the session and immediately file with the mediation co-ordinator a certificate
+    of non-compliance (Form 24.1D). O. Reg. 453/98, s. 1.
+  text_sha256: 3f65cd51116a8d7f5ac6253895f27067c156394213c4521ed80a5e13664b8cb4
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK220
+- number: 24.1.13
+  title: Non-Compliance
+  order: 192
+  status: in_force
+  text: |-
+    24.1.13 (1) When a certificate of non-compliance is filed, the mediation co-ordinator shall refer the matter to a judge or associate judge. O. Reg. 453/98, s. 1; O. Reg. 438/08, s. 23 (1); O. Reg. 383/21, s. 15.
+    (2) The judge or associate judge may convene a case conference under rule 50.13, and may,
+    (a) establish a timetable for the action;
+    (b) strike out any document filed by a party;
+    (c) dismiss the action, if the non-complying party is a plaintiff, or strike out the statement of defence, if that party is a defendant;
+    (d) order a party to pay costs;
+    (e) make any other order that is just. O. Reg. 453/98, s. 1; O. Reg. 438/08, s. 23 (2); O. Reg. 170/14, s. 8; O. Reg. 383/21, s. 15.
+    (3) Revoked: O. Reg. 394/09, s. 13.
+  text_sha256: 3dd74ab5fbe82ed2f62d8698521b60801b03989a441b6e1652fee65e86cc76cd
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK221
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 24.1.13 (1)
+    text: 24.1.13 (1) When a certificate of non-compliance is filed, the mediation co-ordinator shall
+      refer the matter to a judge or associate judge. O. Reg. 453/98, s. 1; O. Reg. 438/08, s. 23 (1);
+      O. Reg. 383/21, s. 15.
+    text_sha256: 08561adb957ab433cef6f194761e8801163cff8891406f70e227356b97de40ea
+    source_lines:
+    - 1
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 24.1.13 (2)
+    text: (2) The judge or associate judge may convene a case conference under rule 50.13, and may,
+    text_sha256: c6b3e8b437d7e8573a84b75ce693c2479d4bc532a0050655f56ee615194f480b
+    source_lines:
+    - 2
+  - key: subrule-2.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-2
+    pinpoint: rule 24.1.13 (2) (a)
+    text: (a) establish a timetable for the action;
+    text_sha256: c8b4a757f9671159af950387739badeced456be28a2341f1d21a17094964477a
+    source_lines:
+    - 3
+  - key: subrule-2.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-2
+    pinpoint: rule 24.1.13 (2) (b)
+    text: (b) strike out any document filed by a party;
+    text_sha256: 588534198ca86d487722558ebed39621e6d3d70e1788a284242b9318dad0e357
+    source_lines:
+    - 4
+  - key: subrule-2.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-2
+    pinpoint: rule 24.1.13 (2) (c)
+    text: (c) dismiss the action, if the non-complying party is a plaintiff, or strike out the statement
+      of defence, if that party is a defendant;
+    text_sha256: 5d8bacb5b0cbb8208534969495bf5b3c4f9b62dcc6780cf495e966732dbf9f56
+    source_lines:
+    - 5
+  - key: subrule-2.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-2
+    pinpoint: rule 24.1.13 (2) (d)
+    text: (d) order a party to pay costs;
+    text_sha256: a53e1a169db26a29cb2b5f095e475f6510d098e6ebb3c3b41414e1fd1ebbac0e
+    source_lines:
+    - 6
+  - key: subrule-2.clause-e
+    kind: clause
+    label: (e)
+    parent_key: subrule-2
+    pinpoint: rule 24.1.13 (2) (e)
+    text: (e) make any other order that is just. O. Reg. 453/98, s. 1; O. Reg. 438/08, s. 23 (2); O. Reg.
+      170/14, s. 8; O. Reg. 383/21, s. 15.
+    text_sha256: e3f361bf60bc34bf079252a75ae245baf25e6ce857cb5d50443e3955d474ada7
+    source_lines:
+    - 7
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 24.1.13 (3)
+    text: '(3) Revoked: O. Reg. 394/09, s. 13.'
+    text_sha256: 226374ce2501a2bc9c0e79460d74edf59c5f8b56bf529a8f118b926d26e205d1
+    source_lines:
+    - 8
+- number: 24.1.14
+  title: Confidentiality
+  order: 193
+  status: in_force
+  text: 24.1.14 All communications at a mediation session and the mediator’s notes and records shall be
+    deemed to be without prejudice settlement discussions. O. Reg. 453/98, s. 1.
+  text_sha256: b839b8273e78d6cafc571b120856a5ea6419a7cbe8da2d52b60168b1fff045eb
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK222
+- number: 24.1.15
+  title: Outcome of Mediation
+  order: 194
+  status: in_force
+  text: |-
+    Mediator’s Report
+    24.1.15 (1) Within 10 days after the mediation is concluded, the mediator shall give the mediation co-ordinator and the parties a report on the mediation. O. Reg. 453/98, s. 1.
+    (2) The mediation co-ordinator for the county may remove from the list maintained under subrule 24.1.08 (1) the name of a mediator who does not comply with subrule (1). O. Reg. 453/98, s. 1.
+    Agreement
+    (3) If there is an agreement resolving some or all of the issues in dispute, it shall be signed by the parties or their lawyers. O. Reg. 453/98, s. 1.
+    (4) If the agreement settles the action, the defendant shall file a notice to that effect,
+    (a) in the case of an unconditional agreement, within 10 days after the agreement is signed;
+    (b) in the case of a conditional agreement, within 10 days after the condition is satisfied. O. Reg. 453/98, s. 1.
+    Failure to Comply with Signed Agreement
+    (5) Where a party to a signed agreement fails to comply with its terms, any other party to the agreement may,
+    (a) make a motion to a judge for judgment in the terms of the agreement, and the judge may grant judgment accordingly; or
+    (b) continue the action as if there had been no agreement. O. Reg. 453/98, s. 1; O. Reg. 288/99, s. 14.
+  text_sha256: ef2c575bb58e8d48831a7dbed5b6cf28071ad3af85086cd0edb3ad5daf654030
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK223
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 24.1.15 (1)
+    heading: Mediator’s Report
+    heading_source_line: 1
+    text: 24.1.15 (1) Within 10 days after the mediation is concluded, the mediator shall give the mediation
+      co-ordinator and the parties a report on the mediation. O. Reg. 453/98, s. 1.
+    text_sha256: 7e9d91da7bd25c8cd7c96e2cc8a1d7da7363abdcea34484c5b6a6eaa6210d41c
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 24.1.15 (2)
+    text: (2) The mediation co-ordinator for the county may remove from the list maintained under subrule
+      24.1.08 (1) the name of a mediator who does not comply with subrule (1). O. Reg. 453/98, s. 1.
+    text_sha256: ee53f53d047ef06059de8279657facef6389391f581c0631bcf797c2fd2990f3
+    source_lines:
+    - 3
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 24.1.15 (3)
+    heading: Agreement
+    heading_source_line: 4
+    text: (3) If there is an agreement resolving some or all of the issues in dispute, it shall be signed
+      by the parties or their lawyers. O. Reg. 453/98, s. 1.
+    text_sha256: 02999457779c953fb0bee9111d9adef4295547fb3c0a752bfba47ab8cb1b57aa
+    source_lines:
+    - 5
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 24.1.15 (4)
+    text: (4) If the agreement settles the action, the defendant shall file a notice to that effect,
+    text_sha256: be20ea61504fe345741e6e8012f08a6a2655e6b06e81cfa790a5bfde6ea7f6e1
+    source_lines:
+    - 6
+  - key: subrule-4.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-4
+    pinpoint: rule 24.1.15 (4) (a)
+    text: (a) in the case of an unconditional agreement, within 10 days after the agreement is signed;
+    text_sha256: 0776c14e24eb85a1736ed77df3ef4b568b916ffccf020996e4e3d76c77f1d7af
+    source_lines:
+    - 7
+  - key: subrule-4.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-4
+    pinpoint: rule 24.1.15 (4) (b)
+    text: (b) in the case of a conditional agreement, within 10 days after the condition is satisfied.
+      O. Reg. 453/98, s. 1.
+    text_sha256: 39c20dc1b7687c80bf64e5cf3eee49da65dbbe586e0c2455b9a164a685c5ff1e
+    source_lines:
+    - 8
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 24.1.15 (5)
+    heading: Failure to Comply with Signed Agreement
+    heading_source_line: 9
+    text: (5) Where a party to a signed agreement fails to comply with its terms, any other party to the
+      agreement may,
+    text_sha256: 727c4f87e3e1f80481601f0d817119da272024baaad36e515371ba8c80cb2d19
+    source_lines:
+    - 10
+  - key: subrule-5.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-5
+    pinpoint: rule 24.1.15 (5) (a)
+    text: (a) make a motion to a judge for judgment in the terms of the agreement, and the judge may grant
+      judgment accordingly; or
+    text_sha256: a5f198348859700f5c73ac17a2dea5bac55ae09aea21eaf41b4ba20cbcccbdc5
+    source_lines:
+    - 11
+  - key: subrule-5.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-5
+    pinpoint: rule 24.1.15 (5) (b)
+    text: (b) continue the action as if there had been no agreement. O. Reg. 453/98, s. 1; O. Reg. 288/99,
+      s. 14.
+    text_sha256: 1fa56e22261c5f3d8e78ebea8bb013e2af063714320676c9c33b5bedfa8b2c5b
+    source_lines:
+    - 12
+- number: 24.1.16
+  title: Consent Order for Additional Mediation Session
+  order: 195
+  status: in_force
+  text: |-
+    24.1.16 (1) With the consent of the parties the court may, at any stage in the action, make an order requiring the parties to participate in an additional mediation session. O. Reg. 453/98, s. 1.
+    (2) The court may include any necessary directions in the order. O. Reg. 453/98, s. 1.
+    (3) Rules 24.1.09 to 24.1.15 apply in respect of the additional session, with necessary modifications. O. Reg. 453/98, s. 1.
+  text_sha256: 5bdd04ed5f3a4047c34a56e6ad20c81f598957cbb87d1b341e6ec75c8a4bf588
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK224
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 24.1.16 (1)
+    text: 24.1.16 (1) With the consent of the parties the court may, at any stage in the action, make
+      an order requiring the parties to participate in an additional mediation session. O. Reg. 453/98,
+      s. 1.
+    text_sha256: cfbf79fcf41c9fea8860cde11544c427b42b60e29dd635e92a7979b8493c96fb
+    source_lines:
+    - 1
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 24.1.16 (2)
+    text: (2) The court may include any necessary directions in the order. O. Reg. 453/98, s. 1.
+    text_sha256: d51788bb2e2fe5032bd21a513d0019c997dbdf11bd254f8745061613ff8588c9
+    source_lines:
+    - 2
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 24.1.16 (3)
+    text: (3) Rules 24.1.09 to 24.1.15 apply in respect of the additional session, with necessary modifications.
+      O. Reg. 453/98, s. 1.
+    text_sha256: 5b79ba57941b65487be89ba3deb57dd609eee1ef873992e13ed8b14ca9e5e751
+    source_lines:
+    - 3
+- number: 24.1.17
+  title: Revoked
+  order: 196
+  status: revoked
+  text: '24.1.17 Revoked: O. Reg. 244/01, s. 4.'
+  text_sha256: 97912e447afcaa9dab8f5a811969ba44c922dd209870f6dae19274ab9dd91da1
+  official_locator: https://www.ontario.ca/laws/regulation/900194
+as_of_date: 2026-09-01
+verified_on: 2026-09-03
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK208

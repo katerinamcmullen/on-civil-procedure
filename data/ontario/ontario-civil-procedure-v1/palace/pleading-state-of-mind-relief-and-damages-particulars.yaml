@@ -1,0 +1,64 @@
+issue_id: issue.pleading-state-of-mind-relief-and-damages-particulars
+name: Pleading state of mind, relief, and damages particulars
+scope: >-
+  Full particulars for specified misconduct and states of mind, the knowledge
+  exception, and pleading relief, damages, and special damages under Rule 25.06
+  (8) and (9).
+aliases:
+  - Rule 25 fraud misrepresentation full particulars
+  - breach of trust malice intent pleading
+  - knowledge alleged as fact
+  - nature of relief and damages amounts
+  - later special damages particulars before trial
+stages:
+  - pleading specified misconduct or state of mind
+  - claiming relief or damages
+postures:
+  - fraud, misrepresentation, breach of trust, malice, or intent is alleged
+  - knowledge is alleged
+  - a pleading claims relief or damages
+  - further special damages become known
+entry_cues:
+  - full particulars of fraud or intent
+  - knowledge without inference circumstances
+  - specify nature of relief
+  - damages by claimant and claim
+  - further special damages notice
+governing_tests:
+  - Does the allegation concern one of the five specified matters?
+  - Are full particulars included for that allegation?
+  - Is knowledge being alleged as a fact without its inferential circumstances?
+  - What relief is claimed, by whom, and on which claim?
+  - Which special damages are known now and which became known later?
+  - Was later notice delivered forthwith and at least ten days before trial?
+factual_forks:
+  - The five specified allegations require full particulars.
+  - Knowledge may be alleged as a fact without pleading its inferential basis.
+  - Damages amounts are stated separately for each claimant and each claim.
+  - >-
+    Special damages are pleaded to present knowledge, with prompt later notice
+    and a ten-day-before-trial floor.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.pleading-material-facts-law-alternatives-and-notice
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-25.06
+completeness_items:
+  - Every specified allegation, full particulars, knowledge, fact, and inference.
+  - >-
+    Relief, damages, claimant, claim, known special damages, later notice,
+    prompt delivery, and trial-relative period.
+limits:
+  - >-
+    This room does not determine whether misconduct, knowledge, relief, or
+    damages exist, whether particulars suffice, or when later loss became known.
+  - >-
+    It does not draft a pleading or notice, value damages, calculate a date,
+    prove an allegation, grant relief, or decide a claim.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK232

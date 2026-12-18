@@ -1,0 +1,957 @@
+rule_group_id: rule-group.rules-2.2
+authority_id: authority.rules-of-civil-procedure
+number: '2.2'
+title: VEXATIOUS LITIGANT ORDERS
+order: 4
+status: in_force
+official_locator: https://www.ontario.ca/laws/regulation/900194#BK18
+provisions:
+- number: 2.2.01
+  title: Interpretation
+  order: 16
+  status: in_force
+  text: |-
+    2.2.01 In this Rule,
+    “notified person” means a person, other than the potential subject of a vexatious litigant order, who receives a notice under rule 2.2.03 or 2.2.04; (“personne avisée”)
+    “participant” means, as the case may be,
+    (a) the person who is the potential subject of a vexatious litigant order,
+    (b) a notified person who serves and files a reply in accordance with subrule 2.2.05 (2), or
+    (c) the moving party or applicant under rule 2.2.03, if any; (“participant”)
+    “vexatious litigant order” means an order under subsection 140 (1) of the Courts of Justice Act. (“ordonnance de déclaration de plaideur quérulent”) O. Reg. 322/24, s. 1.
+  text_sha256: d186b3f12dd4af2233bec8f6205915a3c180c3dc01ea934813b8f50ed0756b7f
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK19
+  root_source_lines:
+  - 1
+  passages:
+  - key: definition-notified-person
+    kind: definition
+    label: notified person
+    pinpoint: rule 2.2.01, definition “notified person”
+    text: “notified person” means a person, other than the potential subject of a vexatious litigant order,
+      who receives a notice under rule 2.2.03 or 2.2.04; (“personne avisée”)
+    text_sha256: dccf7cb52161aed50eae9a3f3dda1b97866ca77b510563860119d2f8cbeed680
+    source_lines:
+    - 2
+  - key: definition-participant
+    kind: definition
+    label: participant
+    pinpoint: rule 2.2.01, definition “participant”
+    text: “participant” means, as the case may be,
+    text_sha256: 1b4dd468826c7c544f11e3f78f7af813c49d0e63e410f7f942b0a69c9bbe70e9
+    source_lines:
+    - 3
+  - key: definition-participant.clause-a
+    kind: clause
+    label: (a)
+    parent_key: definition-participant
+    pinpoint: rule 2.2.01, definition “participant” (a)
+    text: (a) the person who is the potential subject of a vexatious litigant order,
+    text_sha256: 2add45f2da03712bfd1e169fc83fe16b0547bb9e0571ba02a1e5a59891699299
+    source_lines:
+    - 4
+  - key: definition-participant.clause-b
+    kind: clause
+    label: (b)
+    parent_key: definition-participant
+    pinpoint: rule 2.2.01, definition “participant” (b)
+    text: (b) a notified person who serves and files a reply in accordance with subrule 2.2.05 (2), or
+    text_sha256: 5218622bffe8abb8834ce146bd45418b5fb210a19b5fbb511e7e279d0cae51a2
+    source_lines:
+    - 5
+  - key: definition-participant.clause-c
+    kind: clause
+    label: (c)
+    parent_key: definition-participant
+    pinpoint: rule 2.2.01, definition “participant” (c)
+    text: (c) the moving party or applicant under rule 2.2.03, if any; (“participant”)
+    text_sha256: 8e1c4a30cbef83dd6a5f51ef7768d65e8f84423adfe359d45ac837bb46f5f648
+    source_lines:
+    - 6
+  - key: definition-vexatious-litigant-order
+    kind: definition
+    label: vexatious litigant order
+    pinpoint: rule 2.2.01, definition “vexatious litigant order”
+    text: “vexatious litigant order” means an order under subsection 140 (1) of the Courts of Justice
+      Act. (“ordonnance de déclaration de plaideur quérulent”) O. Reg. 322/24, s. 1.
+    text_sha256: 9ea676134acd7eddf56910a60ff1c4b8fdd9284b43cceeb30a1c909cce6893ef
+    source_lines:
+    - 7
+- number: 2.2.02
+  title: Vexatious Litigant Order
+  order: 17
+  status: in_force
+  text: |-
+    2.2.02 A vexatious litigant order may be made,
+    (a) on a person’s motion or application, commenced in accordance with rule 2.2.03; or
+    (b) on a judge’s initiative, initiated in accordance with rule 2.2.04. O. Reg. 322/24, s. 1.
+  text_sha256: ebe14726cb1f1f014e9c610a613103b181a8b4c806cb7846d18a24248600d1c9
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK20
+  root_source_lines:
+  - 1
+  passages:
+  - key: clause-a
+    kind: clause
+    label: (a)
+    pinpoint: rule 2.2.02 (a)
+    text: (a) on a person’s motion or application, commenced in accordance with rule 2.2.03; or
+    text_sha256: 623a91f5598cb10ed27648b8cad78449ee17c25fa44812a001b4736eee8f11d9
+    source_lines:
+    - 2
+  - key: clause-b
+    kind: clause
+    label: (b)
+    pinpoint: rule 2.2.02 (b)
+    text: (b) on a judge’s initiative, initiated in accordance with rule 2.2.04. O. Reg. 322/24, s. 1.
+    text_sha256: 66115a3c815bae9f50a43b2edad7914ef6b395a7cfe56da27b5c833b8186be51
+    source_lines:
+    - 3
+- number: 2.2.03
+  title: Order Sought by Person
+  order: 18
+  status: in_force
+  text: |-
+    By Motion or Application
+    2.2.03 (1) A vexatious litigant order against a person may be sought,
+    (a) by motion in accordance with subrule (2), if the person is a party to an ongoing proceeding and the order is sought by another party in the proceeding; or
+    (b) in any other case, by application made in the Superior Court of Justice in accordance with subrule (3). O. Reg. 322/24, s. 1.
+    If by Motion
+    (2) For the purposes of clause (1) (a), the moving party shall serve on the persons listed in subrule (5) and file with proof of service a notice of motion for a vexatious litigant order (Form 2.2A). O. Reg. 322/24, s. 1.
+    If by Application
+    (3) For the purposes of clause (1) (b), following issuance of a notice of application for a vexatious litigant order (Form 2.2B) as provided by rule 14.07, the applicant shall serve the notice on the persons listed in subrule (5) and file it with proof of service. O. Reg. 322/24, s. 1.
+    Notice Requirements
+    (4) A notice in Form 2.2A or 2.2B shall set out,
+    (a) the grounds on which the vexatious litigant order is sought; and
+    (b) the following information, to the extent that it can be determined by the moving party or applicant using their best efforts:
+    (i) The file number, location and title of any ongoing proceeding in any court in Ontario to which the person against whom the vexatious litigant order is sought is a party, and the address for service of every other party to any such proceeding.
+    (ii) The file number, location and title of any proceeding that was finally disposed of in any court in Ontario to which the person against whom the vexatious litigant order is sought was a party.
+    (iii) The citation of every reported decision made in the course of a proceeding referred to in subclause (i) or (ii). O. Reg. 322/24, s. 1.
+    Service
+    (5) A notice in Form 2.2A or 2.2B shall be served on,
+    (a) the person against whom the order is sought; and
+    (b) every party to a proceeding set out in the notice under subclause (4) (b) (i). O. Reg. 322/24, s. 1.
+    (6) Rule 16.04 applies with respect to service under this rule, except that a judge may not make an order dispensing with service on the person against whom the vexatious litigant order is sought. O. Reg. 322/24, s. 1.
+    Non-Application of Certain Rules
+    (7) Unless this Rule or a court order provides otherwise, Rules 37, 38 and 39 do not apply with respect to a motion or application under this rule. O. Reg. 322/24, s. 1.
+  text_sha256: a5f785cdea2ca0f2ab9b2b18662c6ba2ad9b68c7bbe022d7dc6108e64e7c8245
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK21
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 2.2.03 (1)
+    heading: By Motion or Application
+    heading_source_line: 1
+    text: 2.2.03 (1) A vexatious litigant order against a person may be sought,
+    text_sha256: 120d5b6c8022064267f034a97b0f0e11c91b3ecb4e0d49de74e8ae7161b2aa93
+    source_lines:
+    - 2
+  - key: subrule-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1
+    pinpoint: rule 2.2.03 (1) (a)
+    text: (a) by motion in accordance with subrule (2), if the person is a party to an ongoing proceeding
+      and the order is sought by another party in the proceeding; or
+    text_sha256: fe86c92d204890e48562947368f395b85c21dc71f6fefbce7b165db601a836d5
+    source_lines:
+    - 3
+  - key: subrule-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1
+    pinpoint: rule 2.2.03 (1) (b)
+    text: (b) in any other case, by application made in the Superior Court of Justice in accordance with
+      subrule (3). O. Reg. 322/24, s. 1.
+    text_sha256: 6e88d0729f1309dcf656338deaefe4fa83f2798a4edf3b1f80bfb0922860d543
+    source_lines:
+    - 4
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 2.2.03 (2)
+    heading: If by Motion
+    heading_source_line: 5
+    text: (2) For the purposes of clause (1) (a), the moving party shall serve on the persons listed in
+      subrule (5) and file with proof of service a notice of motion for a vexatious litigant order (Form
+      2.2A). O. Reg. 322/24, s. 1.
+    text_sha256: 09005a7dc6d9d9f73de888b3f304f8aca56f22eaec11b65e60d5bf06820dd7bf
+    source_lines:
+    - 6
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 2.2.03 (3)
+    heading: If by Application
+    heading_source_line: 7
+    text: (3) For the purposes of clause (1) (b), following issuance of a notice of application for a
+      vexatious litigant order (Form 2.2B) as provided by rule 14.07, the applicant shall serve the notice
+      on the persons listed in subrule (5) and file it with proof of service. O. Reg. 322/24, s. 1.
+    text_sha256: 961d90a31e10648c6e77da037f1dee9a67ef81ce8d6cb849321762c38c088f85
+    source_lines:
+    - 8
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 2.2.03 (4)
+    heading: Notice Requirements
+    heading_source_line: 9
+    text: (4) A notice in Form 2.2A or 2.2B shall set out,
+    text_sha256: f28bd5d48a3df83b9cb7fbca4e40c6c9a25f40c75b49215c90c11ba1085b39a6
+    source_lines:
+    - 10
+  - key: subrule-4.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-4
+    pinpoint: rule 2.2.03 (4) (a)
+    text: (a) the grounds on which the vexatious litigant order is sought; and
+    text_sha256: c1743cf3722875470a917321a3600ea03af86f314c8db22dc5849e6803333813
+    source_lines:
+    - 11
+  - key: subrule-4.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-4
+    pinpoint: rule 2.2.03 (4) (b)
+    text: '(b) the following information, to the extent that it can be determined by the moving party
+      or applicant using their best efforts:'
+    text_sha256: b579ce602b0ce878d428a1b1b47a9ba2876aa10963488f530564f91f6a5a42f0
+    source_lines:
+    - 12
+  - key: subrule-4.clause-b.subclause-i
+    kind: subclause
+    label: (i)
+    parent_key: subrule-4.clause-b
+    pinpoint: rule 2.2.03 (4) (b) (i)
+    text: (i) The file number, location and title of any ongoing proceeding in any court in Ontario to
+      which the person against whom the vexatious litigant order is sought is a party, and the address
+      for service of every other party to any such proceeding.
+    text_sha256: 187fc23f6c72c29ad310a81237c982a6e9faf0239a436b9b3b238b2ff1df6a8d
+    source_lines:
+    - 13
+  - key: subrule-4.clause-b.subclause-ii
+    kind: subclause
+    label: (ii)
+    parent_key: subrule-4.clause-b
+    pinpoint: rule 2.2.03 (4) (b) (ii)
+    text: (ii) The file number, location and title of any proceeding that was finally disposed of in any
+      court in Ontario to which the person against whom the vexatious litigant order is sought was a party.
+    text_sha256: 8d118085f9eec1f9377bd88352825740cfcc105d594e120ed4e157065e49870a
+    source_lines:
+    - 14
+  - key: subrule-4.clause-b.subclause-iii
+    kind: subclause
+    label: (iii)
+    parent_key: subrule-4.clause-b
+    pinpoint: rule 2.2.03 (4) (b) (iii)
+    text: (iii) The citation of every reported decision made in the course of a proceeding referred to
+      in subclause (i) or (ii). O. Reg. 322/24, s. 1.
+    text_sha256: 8c5dd821f04b4406914fce68c4c89dd91f509cf7103d2f5bd9217e78c20d415a
+    source_lines:
+    - 15
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 2.2.03 (5)
+    heading: Service
+    heading_source_line: 16
+    text: (5) A notice in Form 2.2A or 2.2B shall be served on,
+    text_sha256: ece56d686d1e22751657f4165ff5a4114686aa3c8f6e1267b190ffc3de91325b
+    source_lines:
+    - 17
+  - key: subrule-5.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-5
+    pinpoint: rule 2.2.03 (5) (a)
+    text: (a) the person against whom the order is sought; and
+    text_sha256: be59de36981328720950a7fba365937c736301e01efe5d1984f081289cb2b3d5
+    source_lines:
+    - 18
+  - key: subrule-5.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-5
+    pinpoint: rule 2.2.03 (5) (b)
+    text: (b) every party to a proceeding set out in the notice under subclause (4) (b) (i). O. Reg. 322/24,
+      s. 1.
+    text_sha256: a33a6b09fc70c7d8199f4b939a3bd249ebb429435cb24e34a53015cc364f1310
+    source_lines:
+    - 19
+  - key: subrule-6
+    kind: subrule
+    label: (6)
+    pinpoint: rule 2.2.03 (6)
+    text: (6) Rule 16.04 applies with respect to service under this rule, except that a judge may not
+      make an order dispensing with service on the person against whom the vexatious litigant order is
+      sought. O. Reg. 322/24, s. 1.
+    text_sha256: 4540528e6bc46b7e4a693af6075b344379ec3fbd4d656a71d4066b842a182807
+    source_lines:
+    - 20
+  - key: subrule-7
+    kind: subrule
+    label: (7)
+    pinpoint: rule 2.2.03 (7)
+    heading: Non-Application of Certain Rules
+    heading_source_line: 21
+    text: (7) Unless this Rule or a court order provides otherwise, Rules 37, 38 and 39 do not apply with
+      respect to a motion or application under this rule. O. Reg. 322/24, s. 1.
+    text_sha256: bac6542d8f8f9ff3ae93b3c4402b197fd1422de7fad1b41f82b0370087b19b03
+    source_lines:
+    - 22
+- number: 2.2.04
+  title: On Judge’s Own Initiative
+  order: 19
+  status: in_force
+  text: |-
+    Registrar’s Notice
+    2.2.04 (1) If it appears to a judge of a court that a vexatious litigant order against a party to an ongoing proceeding in that court may be warranted, the judge may give written direction to the registrar to prepare a registrar’s notice proposing consideration of a vexatious litigant order (Form 2.2C). O. Reg. 322/24, s. 1.
+    (2) The written direction shall,
+    (a) specify the information the registrar is required to include in the notice, which shall either be the information listed in subrule 2.2.03 (4), with necessary modifications, or such other information as the judge may specify in the direction; and
+    (b) be attached to the notice. O. Reg. 322/24, s. 1.
+    No Review
+    (3) The written direction may not be set aside or varied. O. Reg. 322/24, s. 1.
+    Registrar to Send, File Notice
+    (4) The registrar shall,
+    (a) subject to subrule (5), send the notice by mail or email to the persons referred to in subrule 2.2.03 (5), with necessary modifications; and
+    (b) file a copy of the notice, and a list of the persons to whom it was sent, in the court file. O. Reg. 322/24, s. 1.
+    (5) The judge may give directions to the registrar respecting how to send the notice and to whom, but shall not direct the registrar to dispense with sending the notice to the person who is the potential subject of a vexatious litigant order. O. Reg. 322/24, s. 1.
+    (6) Rule 16 applies with necessary modifications to the determination of whether and when the notice is considered to have been received, unless any directions given under subrule (5) require otherwise. O. Reg. 322/24, s. 1.
+  text_sha256: f0ac43524d6b4e141134a71d888f55d67da3f7f84858e9ff08680500e9862efb
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK22
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 2.2.04 (1)
+    heading: Registrar’s Notice
+    heading_source_line: 1
+    text: 2.2.04 (1) If it appears to a judge of a court that a vexatious litigant order against a party
+      to an ongoing proceeding in that court may be warranted, the judge may give written direction to
+      the registrar to prepare a registrar’s notice proposing consideration of a vexatious litigant order
+      (Form 2.2C). O. Reg. 322/24, s. 1.
+    text_sha256: 1732121b360e3b6f132c94cafed3d812948294140bdcf58f1be091f9701b9158
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 2.2.04 (2)
+    text: (2) The written direction shall,
+    text_sha256: 23eaa85d9848e1115d9c1addce58c8a8655ffacf6fdc07d0deecc717ab00c97d
+    source_lines:
+    - 3
+  - key: subrule-2.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-2
+    pinpoint: rule 2.2.04 (2) (a)
+    text: (a) specify the information the registrar is required to include in the notice, which shall
+      either be the information listed in subrule 2.2.03 (4), with necessary modifications, or such other
+      information as the judge may specify in the direction; and
+    text_sha256: 8735765d1ecb71dd30d4ea2abd5293809a4c002c4b8361532eea12d3295fc9b0
+    source_lines:
+    - 4
+  - key: subrule-2.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-2
+    pinpoint: rule 2.2.04 (2) (b)
+    text: (b) be attached to the notice. O. Reg. 322/24, s. 1.
+    text_sha256: 32813fa768ac8aa8413f9a1ee85b99274aeaca27ef4c2707a773aa3d8729cccd
+    source_lines:
+    - 5
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 2.2.04 (3)
+    heading: No Review
+    heading_source_line: 6
+    text: (3) The written direction may not be set aside or varied. O. Reg. 322/24, s. 1.
+    text_sha256: 5b40b55d2e58e5329c770438ec76ce53dea7841b088726fa32fb8297d65ed197
+    source_lines:
+    - 7
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 2.2.04 (4)
+    heading: Registrar to Send, File Notice
+    heading_source_line: 8
+    text: (4) The registrar shall,
+    text_sha256: 379d06ad906edc43375f97724b3f8db215d0622c68b9a9cf3a4cbc7343f5260b
+    source_lines:
+    - 9
+  - key: subrule-4.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-4
+    pinpoint: rule 2.2.04 (4) (a)
+    text: (a) subject to subrule (5), send the notice by mail or email to the persons referred to in subrule
+      2.2.03 (5), with necessary modifications; and
+    text_sha256: 41c2fb2f50f5b9f9b7c107330abcfc729f207a4fabf58aeef8fd321ced391d4f
+    source_lines:
+    - 10
+  - key: subrule-4.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-4
+    pinpoint: rule 2.2.04 (4) (b)
+    text: (b) file a copy of the notice, and a list of the persons to whom it was sent, in the court file.
+      O. Reg. 322/24, s. 1.
+    text_sha256: b6ef9657e166f21efb1a912149858892419047926423009cbebeaf91a18ec7d5
+    source_lines:
+    - 11
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 2.2.04 (5)
+    text: (5) The judge may give directions to the registrar respecting how to send the notice and to
+      whom, but shall not direct the registrar to dispense with sending the notice to the person who is
+      the potential subject of a vexatious litigant order. O. Reg. 322/24, s. 1.
+    text_sha256: fa7c924bb4355675db32ee22d9e36c0500efc44239d373a42f55c6e16319721b
+    source_lines:
+    - 12
+  - key: subrule-6
+    kind: subrule
+    label: (6)
+    pinpoint: rule 2.2.04 (6)
+    text: (6) Rule 16 applies with necessary modifications to the determination of whether and when the
+      notice is considered to have been received, unless any directions given under subrule (5) require
+      otherwise. O. Reg. 322/24, s. 1.
+    text_sha256: 39ee0ddb4f42d7f54326a0f6fa8d5a956e10e6aa9eed1774d475b1ca1b23f08e
+    source_lines:
+    - 13
+- number: 2.2.05
+  title: Response and Reply
+  order: 20
+  status: in_force
+  text: |-
+    Response
+    2.2.05 (1) The person who is the potential subject of a vexatious litigant order may, within 20 days after receiving a notice in Form 2.2A, 2.2B or 2.2C,
+    (a) serve a response in Form 2.2D on every notified person and, if applicable, the moving party or applicant; and
+    (b) file the response with proof of service. O. Reg. 322/24, s. 1.
+    Reply
+    (2) A moving party, applicant or notified person may serve and file with proof of service a reply in Form 2.2E, within,
+    (a) 20 days after receiving a response; or
+    (b) if no response is served, 30 days after serving or receiving the notice, as the case may be. O. Reg. 322/24, s. 1.
+    (3) A reply shall be served on the person who is the potential subject of a vexatious litigant order, on every notified person and, if applicable, on the moving party or applicant. O. Reg. 322/24, s. 1.
+    Effect of Not Replying
+    (4) A notified person who does not file a reply is not entitled to be heard at any hearing of the matter under rule 2.2.07 without leave of a judge. O. Reg. 322/24, s. 1.
+    (5) Subrule (4) does not affect any entitlement under rule 2.2.06 or 2.2.07 of a person to receive or obtain a copy of an order, decision or reasons. O. Reg. 322/24, s. 1.
+  text_sha256: bff20460931919366204db8144c993f0cff9103fe3633d942cdd6afdfb0d178b
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK23
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 2.2.05 (1)
+    heading: Response
+    heading_source_line: 1
+    text: 2.2.05 (1) The person who is the potential subject of a vexatious litigant order may, within
+      20 days after receiving a notice in Form 2.2A, 2.2B or 2.2C,
+    text_sha256: e11e1763651d2309e42a4e91bab1ff0c612ca6c7a67e0df4b2c12ceb962129e4
+    source_lines:
+    - 2
+  - key: subrule-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1
+    pinpoint: rule 2.2.05 (1) (a)
+    text: (a) serve a response in Form 2.2D on every notified person and, if applicable, the moving party
+      or applicant; and
+    text_sha256: 6406da7d03aa093523551ec3cd16ee80199f41d31d12c0b5ca2c3fcd48e20c24
+    source_lines:
+    - 3
+  - key: subrule-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1
+    pinpoint: rule 2.2.05 (1) (b)
+    text: (b) file the response with proof of service. O. Reg. 322/24, s. 1.
+    text_sha256: debbaa52d22c5fcdfe578a083da33243f23e6d343cbb2a712d2cedf21c27bc79
+    source_lines:
+    - 4
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 2.2.05 (2)
+    heading: Reply
+    heading_source_line: 5
+    text: (2) A moving party, applicant or notified person may serve and file with proof of service a
+      reply in Form 2.2E, within,
+    text_sha256: e4de2af8b6651347cac3ea6faf779066d0e23fc3b62d00eba503d28ce8071a8b
+    source_lines:
+    - 6
+  - key: subrule-2.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-2
+    pinpoint: rule 2.2.05 (2) (a)
+    text: (a) 20 days after receiving a response; or
+    text_sha256: fc350de651f196b9e6c582139306e3a0ec8a5dfe7f9101f79f954128c05f161f
+    source_lines:
+    - 7
+  - key: subrule-2.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-2
+    pinpoint: rule 2.2.05 (2) (b)
+    text: (b) if no response is served, 30 days after serving or receiving the notice, as the case may
+      be. O. Reg. 322/24, s. 1.
+    text_sha256: 9dce5b4afc9f44a02bc099017f4ca099563fa16070e9e07c6e29f249affa1f16
+    source_lines:
+    - 8
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 2.2.05 (3)
+    text: (3) A reply shall be served on the person who is the potential subject of a vexatious litigant
+      order, on every notified person and, if applicable, on the moving party or applicant. O. Reg. 322/24,
+      s. 1.
+    text_sha256: 74805e2f9dfe89410c2faf02ca0fb493398377486da284fc6de462c48a7bb3c7
+    source_lines:
+    - 9
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 2.2.05 (4)
+    heading: Effect of Not Replying
+    heading_source_line: 10
+    text: (4) A notified person who does not file a reply is not entitled to be heard at any hearing of
+      the matter under rule 2.2.07 without leave of a judge. O. Reg. 322/24, s. 1.
+    text_sha256: 340fe9b93c589743c42686fdb4c56583c6edc98da04905756d90d1c003500fae
+    source_lines:
+    - 11
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 2.2.05 (5)
+    text: (5) Subrule (4) does not affect any entitlement under rule 2.2.06 or 2.2.07 of a person to receive
+      or obtain a copy of an order, decision or reasons. O. Reg. 322/24, s. 1.
+    text_sha256: d4ef2715813dded9679f8dc848fd1258fc4aa4d672148b620354f68590b8cbd9
+    source_lines:
+    - 12
+- number: 2.2.06
+  title: Initial Review and Order
+  order: 21
+  status: in_force
+  text: |-
+    2.2.06 (1) After the time for filing a response and any replies has passed, a judge shall conduct an initial review of the notice and submissions, following which the judge shall make an order in Form 2.2F,
+    (a) directing that a hearing of the matter be held under rule 2.2.07; or
+    (b) dismissing the matter, with reasons. O. Reg. 322/24, s. 1.
+    (2) Without limiting the generality of rule 1.05, the judge may, in making an order under subrule (1),
+    (a) direct that a participant serve and file a motion record in accordance with Rule 37 or application record in accordance with Rule 38, with such modifications as the judge may specify;
+    (b) direct a participant to file supplementary arguments or further evidence;
+    (c) direct the person who is the potential subject of a vexatious litigant order to confirm every ongoing proceeding to which they are a party, and the name and address for service of every other party to any such proceeding;
+    (d) direct a participant to conduct a search to confirm every ongoing proceeding to which the person who is the potential subject of a vexatious litigant order is a party, and the name and address for service of every other party to any such proceeding;
+    (e) direct a participant to prepare a draft order in Form 2.2G;
+    (f) if notice was given in respect of an ongoing proceeding (Form 2.2A or 2.2C) and the judge is directing a hearing under rule 2.2.07, order a stay of the ongoing proceeding pending the determination of the matter; or
+    (g) establish a timetable. O. Reg. 322/24, s. 1.
+    Issuance of Order
+    (3) The registrar shall issue the order, as signed by the judge, and subrules 59.04 (1) and (2) apply with necessary modifications with respect to the issuance. O. Reg. 322/24, s. 1.
+    Copy of Order
+    (4) A copy of the order shall promptly be provided, by a method listed in subrule 59.04 (4), to each of the participants and any other person a judge may order. O. Reg. 322/24, s. 1.
+    No Review
+    (5) An order under subrule (1) directing a hearing of the matter or dismissing it may not be set aside or varied. O. Reg. 322/24, s. 1.
+  text_sha256: 5738fa5669693af1786cdb0e60930ac9de40034046e0ef7ba0fec591710177c6
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK24
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 2.2.06 (1)
+    text: 2.2.06 (1) After the time for filing a response and any replies has passed, a judge shall conduct
+      an initial review of the notice and submissions, following which the judge shall make an order in
+      Form 2.2F,
+    text_sha256: 6611d96043df0d64108ecae70f94e1e5365c0957d79e993aa9a9e19849d41c51
+    source_lines:
+    - 1
+  - key: subrule-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1
+    pinpoint: rule 2.2.06 (1) (a)
+    text: (a) directing that a hearing of the matter be held under rule 2.2.07; or
+    text_sha256: 9e1a7c2b0a144c4ae79c0f9363033301e5ec6685112c7f0ddab880b6c4398673
+    source_lines:
+    - 2
+  - key: subrule-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1
+    pinpoint: rule 2.2.06 (1) (b)
+    text: (b) dismissing the matter, with reasons. O. Reg. 322/24, s. 1.
+    text_sha256: a0939aa66a42df22f444c342b9ae993a51754fedd65b99c34b34313933eebc41
+    source_lines:
+    - 3
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 2.2.06 (2)
+    text: (2) Without limiting the generality of rule 1.05, the judge may, in making an order under subrule
+      (1),
+    text_sha256: 9f1be8c61a82f796fe35021483e64751cb2b2949ce0fe1ab6b642f6137758649
+    source_lines:
+    - 4
+  - key: subrule-2.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-2
+    pinpoint: rule 2.2.06 (2) (a)
+    text: (a) direct that a participant serve and file a motion record in accordance with Rule 37 or application
+      record in accordance with Rule 38, with such modifications as the judge may specify;
+    text_sha256: 5f0f20d4354e7d73974be924d3c7d08709661767169c7b1a9f3b3d11131cf2c7
+    source_lines:
+    - 5
+  - key: subrule-2.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-2
+    pinpoint: rule 2.2.06 (2) (b)
+    text: (b) direct a participant to file supplementary arguments or further evidence;
+    text_sha256: 13cbb42a1505d781ca8e14542ad5fedbfaf3550dd028dcb31bde45fae3522534
+    source_lines:
+    - 6
+  - key: subrule-2.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-2
+    pinpoint: rule 2.2.06 (2) (c)
+    text: (c) direct the person who is the potential subject of a vexatious litigant order to confirm
+      every ongoing proceeding to which they are a party, and the name and address for service of every
+      other party to any such proceeding;
+    text_sha256: 9bd999e835ffa15dedf226cff45df63bd9ad39a132755d9559d242324ecf92ed
+    source_lines:
+    - 7
+  - key: subrule-2.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-2
+    pinpoint: rule 2.2.06 (2) (d)
+    text: (d) direct a participant to conduct a search to confirm every ongoing proceeding to which the
+      person who is the potential subject of a vexatious litigant order is a party, and the name and address
+      for service of every other party to any such proceeding;
+    text_sha256: 94700d6ab18fb86552913b0b4f57a920488e4b84eee12e97ae69ab0fbbba8312
+    source_lines:
+    - 8
+  - key: subrule-2.clause-e
+    kind: clause
+    label: (e)
+    parent_key: subrule-2
+    pinpoint: rule 2.2.06 (2) (e)
+    text: (e) direct a participant to prepare a draft order in Form 2.2G;
+    text_sha256: fbf3edaff40f6737de520ea57404ed1f780632cd15ba23541597c42d69c2ea84
+    source_lines:
+    - 9
+  - key: subrule-2.clause-f
+    kind: clause
+    label: (f)
+    parent_key: subrule-2
+    pinpoint: rule 2.2.06 (2) (f)
+    text: (f) if notice was given in respect of an ongoing proceeding (Form 2.2A or 2.2C) and the judge
+      is directing a hearing under rule 2.2.07, order a stay of the ongoing proceeding pending the determination
+      of the matter; or
+    text_sha256: 7a047f279dd4ac6c74dabcab7f563d88481ed60e0213033bd648340e6960df4d
+    source_lines:
+    - 10
+  - key: subrule-2.clause-g
+    kind: clause
+    label: (g)
+    parent_key: subrule-2
+    pinpoint: rule 2.2.06 (2) (g)
+    text: (g) establish a timetable. O. Reg. 322/24, s. 1.
+    text_sha256: 667a3aba4473f59f7217f4687c3059a9d19815fec015c08c87d824310f6c13c0
+    source_lines:
+    - 11
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 2.2.06 (3)
+    heading: Issuance of Order
+    heading_source_line: 12
+    text: (3) The registrar shall issue the order, as signed by the judge, and subrules 59.04 (1) and
+      (2) apply with necessary modifications with respect to the issuance. O. Reg. 322/24, s. 1.
+    text_sha256: d33414066cc601a9f96418e626d39633304898d6ef9b6bb4111c3ddb3c0f95be
+    source_lines:
+    - 13
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 2.2.06 (4)
+    heading: Copy of Order
+    heading_source_line: 14
+    text: (4) A copy of the order shall promptly be provided, by a method listed in subrule 59.04 (4),
+      to each of the participants and any other person a judge may order. O. Reg. 322/24, s. 1.
+    text_sha256: c9a0fe9a2aa9848d4b22aec80cb9101b1abd5939dc90ce2d22ea3f17eebf254e
+    source_lines:
+    - 15
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 2.2.06 (5)
+    heading: No Review
+    heading_source_line: 16
+    text: (5) An order under subrule (1) directing a hearing of the matter or dismissing it may not be
+      set aside or varied. O. Reg. 322/24, s. 1.
+    text_sha256: a8609ea538183a47b66deff16851f4e9badf5935d9fd86974dccf7cb2c977a42
+    source_lines:
+    - 17
+- number: 2.2.07
+  title: Hearing and Disposition
+  order: 22
+  status: in_force
+  text: |-
+    Powers of Judge
+    2.2.07 (1) The judge presiding at the hearing to determine whether to make a vexatious litigant order may make such orders and give such directions as the judge considers appropriate in the interest of justice. O. Reg. 322/24, s. 1.
+    Determination Following Hearing
+    (2) Following the hearing, the judge shall,
+    (a) make a vexatious litigant order in Form 2.2G, with reasons; or
+    (b) decline to make a vexatious litigant order, with reasons. O. Reg. 322/24, s. 1.
+    (3) For greater certainty, rule 1.05 applies with respect to an order made under subrule (2). O. Reg. 322/24, s. 1.
+    If Vexatious Litigant Order is Made
+    (4) If making a vexatious litigant order, the judge shall specify the details of any limitations in the order’s application. O. Reg. 322/24, s. 1.
+    (5) A vexatious litigant order shall include reference to the right of appeal or review under subsection 140 (2.3) of the Courts of Justice Act. O. Reg. 322/24, s. 1.
+    Issuance of Order
+    (6) The registrar shall issue the vexatious litigant order, as signed by the judge, and subrules 59.04 (1) and (2) apply with necessary modifications with respect to the issuance. O. Reg. 322/24, s. 1.
+    Copy of Order
+    (7) The issued vexatious litigant order and reasons shall promptly be provided, by a method listed in subrule 59.04 (4), to each of the participants, any other notified person and any other person a judge may order. O. Reg. 322/24, s. 1.
+    (8) The registrar shall provide a copy of every issued vexatious litigant order and reasons to the Court Services Division of the Ministry of the Attorney General for the purposes of inclusion in the index of vexatious litigant orders administered by the Division. O. Reg. 322/24, s. 1.
+    If Vexatious Litigant Order is Not Made
+    (9) If the judge makes an order under clause (2) (b) declining to make a vexatious litigant order, any participant may require the registrar to issue and enter an order reflecting the judge’s decision by filing a requisition (Form 4E) and draft order (Form 59A or 59B). O. Reg. 322/24, s. 1.
+  text_sha256: 67e263672b3b395b21a8abd6dcf662360ed19cdabe04a03be23848367281afb1
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK25
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 2.2.07 (1)
+    heading: Powers of Judge
+    heading_source_line: 1
+    text: 2.2.07 (1) The judge presiding at the hearing to determine whether to make a vexatious litigant
+      order may make such orders and give such directions as the judge considers appropriate in the interest
+      of justice. O. Reg. 322/24, s. 1.
+    text_sha256: 3d38fe6ce87aed34561a84486df6250203cdf8d5564b626373711a3702003ec5
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 2.2.07 (2)
+    heading: Determination Following Hearing
+    heading_source_line: 3
+    text: (2) Following the hearing, the judge shall,
+    text_sha256: a62bd948f2fbba729286561301774d44925eb2e2ea29b90a565039fa793a4b91
+    source_lines:
+    - 4
+  - key: subrule-2.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-2
+    pinpoint: rule 2.2.07 (2) (a)
+    text: (a) make a vexatious litigant order in Form 2.2G, with reasons; or
+    text_sha256: 6aec6f4195327601f673ac86dcec277cba85dc67963e3475fbd7bd0e270b19e2
+    source_lines:
+    - 5
+  - key: subrule-2.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-2
+    pinpoint: rule 2.2.07 (2) (b)
+    text: (b) decline to make a vexatious litigant order, with reasons. O. Reg. 322/24, s. 1.
+    text_sha256: b443027b74216b86e54c769a71642231345407dd929d991cc3bfadba6977942e
+    source_lines:
+    - 6
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 2.2.07 (3)
+    text: (3) For greater certainty, rule 1.05 applies with respect to an order made under subrule (2).
+      O. Reg. 322/24, s. 1.
+    text_sha256: 60293584360b5528e6a860e31ab8aca465b9099094ee924aa2ad7c53df3114ea
+    source_lines:
+    - 7
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 2.2.07 (4)
+    heading: If Vexatious Litigant Order is Made
+    heading_source_line: 8
+    text: (4) If making a vexatious litigant order, the judge shall specify the details of any limitations
+      in the order’s application. O. Reg. 322/24, s. 1.
+    text_sha256: 0d6b49a98459578e14dd0ce24d947b4a742cee837027042a9f1b6e819e4d8a53
+    source_lines:
+    - 9
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 2.2.07 (5)
+    text: (5) A vexatious litigant order shall include reference to the right of appeal or review under
+      subsection 140 (2.3) of the Courts of Justice Act. O. Reg. 322/24, s. 1.
+    text_sha256: e4fe3d6e725359b26e8280b8ff8594236e38edcb543b8ee6bd8621a845787d44
+    source_lines:
+    - 10
+  - key: subrule-6
+    kind: subrule
+    label: (6)
+    pinpoint: rule 2.2.07 (6)
+    heading: Issuance of Order
+    heading_source_line: 11
+    text: (6) The registrar shall issue the vexatious litigant order, as signed by the judge, and subrules
+      59.04 (1) and (2) apply with necessary modifications with respect to the issuance. O. Reg. 322/24,
+      s. 1.
+    text_sha256: 7446ff90fdc913c3490989fcf4b55d715409395fe3466c3d8e17057cdbb342a0
+    source_lines:
+    - 12
+  - key: subrule-7
+    kind: subrule
+    label: (7)
+    pinpoint: rule 2.2.07 (7)
+    heading: Copy of Order
+    heading_source_line: 13
+    text: (7) The issued vexatious litigant order and reasons shall promptly be provided, by a method
+      listed in subrule 59.04 (4), to each of the participants, any other notified person and any other
+      person a judge may order. O. Reg. 322/24, s. 1.
+    text_sha256: dbac2b053dd52910dac0cf3de0ff0aff8ff39db28ba4fe869851be680da52656
+    source_lines:
+    - 14
+  - key: subrule-8
+    kind: subrule
+    label: (8)
+    pinpoint: rule 2.2.07 (8)
+    text: (8) The registrar shall provide a copy of every issued vexatious litigant order and reasons
+      to the Court Services Division of the Ministry of the Attorney General for the purposes of inclusion
+      in the index of vexatious litigant orders administered by the Division. O. Reg. 322/24, s. 1.
+    text_sha256: 412d9472a2ae602aaecaeb2ff0fc6eabeee5560ede1366e3526fde6227c5c75c
+    source_lines:
+    - 15
+  - key: subrule-9
+    kind: subrule
+    label: (9)
+    pinpoint: rule 2.2.07 (9)
+    heading: If Vexatious Litigant Order is Not Made
+    heading_source_line: 16
+    text: (9) If the judge makes an order under clause (2) (b) declining to make a vexatious litigant
+      order, any participant may require the registrar to issue and enter an order reflecting the judge’s
+      decision by filing a requisition (Form 4E) and draft order (Form 59A or 59B). O. Reg. 322/24, s.
+      1.
+    text_sha256: 4074c7c43d6766436b8171b41a021465dfa0ff94c06aed9a3f60ca72779b4998
+    source_lines:
+    - 17
+- number: 2.2.08
+  title: Leave Despite Order
+  order: 23
+  status: in_force
+  text: 2.2.08 A person who is the subject of a vexatious litigant order may, in the manner provided for
+    under subrule 38.01 (3), seek leave under subsection 140 (3) of the Courts of Justice Act to institute
+    or continue a proceeding. O. Reg. 322/24, s. 1.
+  text_sha256: 0e206a83a043ce5f6ab7708214d6384c5cd9cf6036bb217f8c28ea41d5265753
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK26
+- number: 2.2.09
+  title: Proceeding Instituted, Continued without Leave
+  order: 24
+  status: in_force
+  text: |-
+    Court Shall Order Stay, Dismissal
+    2.2.09 (1) If a proceeding is instituted or continued without leave by a plaintiff, applicant or appellant who is the subject of a vexatious litigant order, and the court determines that the proceeding is subject to the vexatious litigant order, the court shall make an order staying or dismissing the proceeding. O. Reg. 322/24, s. 1.
+    Request for Order
+    (2) A party to the proceeding may file a request with the court for an order under subrule (1). O. Reg. 322/24, s. 1.
+    Notice Not Required
+    (3) The order may be made without notice. O. Reg. 322/24, s. 1.
+    Copy of Order
+    (4) Once the order has been made, a copy of it shall promptly be provided to every party to the proceeding by a method listed in subrule 59.04 (4). O. Reg. 322/24, s. 1.
+    Refusal by Registrar
+    (5) Nothing in this rule prevents a registrar from refusing to issue an originating process or accept a document for filing in a proceeding if the registrar has determined that,
+    (a) the plaintiff, applicant or appellant is the subject of a vexatious litigant order;
+    (b) the proceeding is subject to the vexatious litigant order; and
+    (c) the plaintiff, applicant or appellant has not obtained leave to institute or continue the proceeding. O. Reg. 322/24, s. 1.
+  text_sha256: c22d6ebc7db560499193be8e26a490707e0a4e23f5b15a2ba3404d10b163bb1f
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK27
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 2.2.09 (1)
+    heading: Court Shall Order Stay, Dismissal
+    heading_source_line: 1
+    text: 2.2.09 (1) If a proceeding is instituted or continued without leave by a plaintiff, applicant
+      or appellant who is the subject of a vexatious litigant order, and the court determines that the
+      proceeding is subject to the vexatious litigant order, the court shall make an order staying or
+      dismissing the proceeding. O. Reg. 322/24, s. 1.
+    text_sha256: 0bf13fedb917f1d38f7413a9518d22d18186cd9f9e9369aade08018272012eda
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 2.2.09 (2)
+    heading: Request for Order
+    heading_source_line: 3
+    text: (2) A party to the proceeding may file a request with the court for an order under subrule (1).
+      O. Reg. 322/24, s. 1.
+    text_sha256: dac7acd00595004ef9bdd36da2ac5ba0dc3b4cd7c9cdadeecd7a8d669e0d69d4
+    source_lines:
+    - 4
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 2.2.09 (3)
+    heading: Notice Not Required
+    heading_source_line: 5
+    text: (3) The order may be made without notice. O. Reg. 322/24, s. 1.
+    text_sha256: 5eadd077ee8416d8e77d1fa60015d0852902f8151eb79560f7aa64d887a6c627
+    source_lines:
+    - 6
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 2.2.09 (4)
+    heading: Copy of Order
+    heading_source_line: 7
+    text: (4) Once the order has been made, a copy of it shall promptly be provided to every party to
+      the proceeding by a method listed in subrule 59.04 (4). O. Reg. 322/24, s. 1.
+    text_sha256: e3bee0d1f06cbbb9a52746d633906a883567c7a3af6512da2f290edf1727c940
+    source_lines:
+    - 8
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 2.2.09 (5)
+    heading: Refusal by Registrar
+    heading_source_line: 9
+    text: (5) Nothing in this rule prevents a registrar from refusing to issue an originating process
+      or accept a document for filing in a proceeding if the registrar has determined that,
+    text_sha256: 54c74798dc08480d2e56830bc3fd074e72e6ec78c4e065e3862cc44b9fac3c66
+    source_lines:
+    - 10
+  - key: subrule-5.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-5
+    pinpoint: rule 2.2.09 (5) (a)
+    text: (a) the plaintiff, applicant or appellant is the subject of a vexatious litigant order;
+    text_sha256: 8804891649d2e28bb7af05e237e8ae00e71ae2d5a052f36ac8d447a20b1aa380
+    source_lines:
+    - 11
+  - key: subrule-5.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-5
+    pinpoint: rule 2.2.09 (5) (b)
+    text: (b) the proceeding is subject to the vexatious litigant order; and
+    text_sha256: 041d641580d3570baf9c7e037e0835e7bcff01552659c352c19e64fb0757f71e
+    source_lines:
+    - 12
+  - key: subrule-5.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-5
+    pinpoint: rule 2.2.09 (5) (c)
+    text: (c) the plaintiff, applicant or appellant has not obtained leave to institute or continue the
+      proceeding. O. Reg. 322/24, s. 1.
+    text_sha256: 153a66933824cdae8d75eb88478e4a6534ffcff612646b9b2cfcd695057b1224
+    source_lines:
+    - 13
+as_of_date: 2026-09-01
+verified_on: 2026-09-03
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK18

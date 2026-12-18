@@ -1,0 +1,51 @@
+issue_id: issue.vexatious-litigant-hearing-and-disposition
+name: Vexatious litigant hearing and disposition
+scope: >-
+  Hearing directions, reasoned outcome, order limitations and rights notice,
+  issuance, distribution, indexing, and declined-order route under Rule 2.2.07.
+aliases:
+  - vexatious litigant hearing make or decline order with reasons
+  - order limitations appeal review notice issue distribute index
+  - requisition order when vexatious litigant order declined
+stages:
+  - hearing and disposing of a Rule 2.2 matter
+postures:
+  - the initial-review judge directed a hearing
+  - the presiding judge makes or declines the order
+entry_cues:
+  - interest of justice hearing directions
+  - specify limitations in order application
+  - reference statutory appeal or review right
+  - registrar distribution and index copy
+  - participant requisitions declined-result order
+governing_tests:
+  - What hearing orders or directions are appropriate in the interest of justice?
+  - Did the judge make or decline the order with reasons?
+  - If made, are every application limitation and the required rights reference included?
+  - Was the signed order issued and distributed to all required recipients and the index administrator?
+  - If declined, has a participant requested issuance and entry of an order?
+factual_forks:
+  - A made order must state its limitations and refer to the statutory appeal or review right.
+  - A declined outcome is reduced to an issued and entered order only through the participant requisition route.
+edges:
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.leave-despite-vexatious-litigant-order
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-2.2.07
+completeness_items:
+  - Hearing power, outcome, just terms, limitations, and rights reference under subrules 2.2.07 (1) to (5).
+  - Issuance, distribution, and index copy under subrules 2.2.07 (6) to (8).
+  - Declined-result requisition route under subrule 2.2.07 (9).
+limits:
+  - >-
+    This room does not conduct the hearing, decide the external statutory test,
+    define appeal or review rights, draft limitations, or choose recipients.
+  - >-
+    It does not issue, enter, distribute, index, appeal, or review an order.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK25

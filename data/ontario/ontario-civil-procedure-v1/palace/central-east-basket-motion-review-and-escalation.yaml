@@ -1,0 +1,52 @@
+issue_id: issue.central-east-basket-motion-review-and-escalation
+name: Central East basket-motion review and escalation
+scope: >-
+  Redirection and possible costs for a mislisted basket matter, and the
+  reviewing judge's or associate judge's further-submission, notice, oral, and
+  open-court options.
+stages:
+  - reviewing or redirecting a Central East basket motion
+postures:
+  - a basket-eligible matter was put on a regular or short motions list
+  - the chambers reviewer requires a different process or more material
+factual_forks:
+  - A mislisted basket matter is redirected and may produce a costs award.
+  - The reviewer may request further submissions or an oral hearing.
+  - The reviewer may require service on the other side or an open-court hearing.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.central-east-basket-motion-eligibility-and-filing
+  - relation: affects
+    target_kind: issue
+    target_id: issue.motion-disposition-and-expedited-proceeding
+  - relation: affects
+    target_kind: issue
+    target_id: issue.costs-discretion-and-factors
+  - relation: affects
+    target_kind: issue
+    target_id: issue.motion-public-access-and-private-hearing-routes
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-east-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-east-pd-34-to-39
+completeness_items:
+  - Mandatory redirection from a regular or short list and possible costs.
+  - Further-submission and viva voce hearing options.
+  - Service on the other side and open-court hearing options.
+  - Shared motion disposition, access, and costs context.
+limits:
+  - >-
+    This room does not decide costs, what further submissions are required,
+    whether oral evidence is needed, or who must receive notice.
+  - >-
+    It does not redirect or decide a motion, request submissions, order
+    service, schedule a hearing, give notice, or conduct a hearing.
+coverage: reviewed
+as_of_date: 2026-07-07
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-for-the-central-east-region/#4_Consent_Without_Notice_and_Unopposed_Motions_Basket_Motions

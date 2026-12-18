@@ -1,0 +1,51 @@
+issue_id: issue.mandatory-estate-mediator-eligibility
+name: Mandatory estate mediator eligibility
+scope: >-
+  Agreed list mediator, coordinator-assigned list mediator, agreed non-list
+  mediator, and universal Rule 75.1 compliance under Rule 75.1.06.
+aliases:
+  - choose estate mediator from county list
+  - assigned estate mediator
+  - consent to mediator not on list
+stages:
+  - selecting a mediator
+postures:
+  - designated parties agree on a listed mediator
+  - a designated party requests assignment from the county list
+  - all designated parties consent to a non-list mediator
+entry_cues:
+  - county mediator list
+  - mediation coordinator assignment
+  - non-list mediator by consent
+governing_tests:
+  - Did the designated parties agree on a mediator from the county list?
+  - Has a designated party requested coordinator assignment from that list?
+  - If the mediator is not on the list, did all designated parties consent?
+  - Will the selected or assigned mediator comply with Rule 75.1?
+factual_forks:
+  - Selection may be by agreement from the list, coordinator assignment from the list, or unanimous consent outside the list.
+  - Every mediator conducting the mediation must comply with Rule 75.1.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.mandatory-estate-mediation-directions
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.mandatory-estate-mediator-choice-assignment-and-notice
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-75.1.06
+completeness_items:
+  - Three mediator routes under subrule 75.1.06 (1).
+  - Universal compliance duty under subrule 75.1.06 (2).
+limits:
+  - >-
+    This room does not verify list status, obtain party consent, assess
+    suitability or conflicts, or appoint a mediator.
+  - >-
+    It does not maintain a mediator list or conduct mediation.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK713

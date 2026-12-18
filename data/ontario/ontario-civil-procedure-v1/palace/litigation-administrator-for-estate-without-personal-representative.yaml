@@ -1,0 +1,55 @@
+issue_id: issue.litigation-administrator-for-estate-without-personal-representative
+name: Litigation administrator for estate without personal representative
+scope: >-
+  Appointment of a litigation administrator for an estate without an executor
+  or administrator and the effect of an order under Rule 9.02.
+aliases:
+  - sue estate no executor administrator
+  - appoint litigation administrator on motion
+  - continue proceeding against deceased estate representative
+  - estate bound but administrator not personally affected
+stages:
+  - commencing or continuing against an unrepresented estate
+postures:
+  - the deceased person's estate has no executor or administrator
+  - a proceeding is to be commenced or continued against the estate
+  - an order is made while a litigation administrator is a party
+entry_cues:
+  - motion to appoint litigation administrator
+  - representation limited to the proceeding
+  - order binds or benefits estate
+  - no personal effect unless judge orders otherwise
+governing_tests:
+  - Does the estate lack an executor or administrator?
+  - Is a proceeding being commenced or continued against the estate?
+  - Has the court appointed a litigation administrator for that proceeding?
+  - Does an order bind or benefit the estate?
+  - Did a judge order that the litigation administrator is affected personally?
+factual_forks:
+  - Appointment is available on motion when the estate has no personal representative.
+  - The order ordinarily operates on the estate, not the administrator personally.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.estate-trust-representative-proceedings-and-party-joinder
+  - relation: affects
+    target_kind: issue
+    target_id: issue.improperly-constituted-estate-proceeding-reconstitution
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-9.02
+completeness_items:
+  - Appointment trigger, motion route, and representative scope under subrule 9.02 (1).
+  - Estate and personal-capacity effects of an order under subrule 9.02 (2).
+limits:
+  - >-
+    This room does not determine death, estate identity, absence of a personal
+    representative, appointment suitability, authority, liability, or order effect.
+  - >-
+    It does not commence or continue a proceeding, move, appoint a litigation
+    administrator, bind an estate, or make an order.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK89

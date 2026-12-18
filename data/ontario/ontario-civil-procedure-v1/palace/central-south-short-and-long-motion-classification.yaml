@@ -1,0 +1,77 @@
+issue_id: issue.central-south-short-and-long-motion-classification
+name: Central South short- and long-motion classification
+scope: >-
+  The Central South boundary between a short civil motion and a long motion or
+  application, the argument time included in that boundary, and the usual
+  specified-week scheduling of long matters under paragraphs 129, 135 and 136.
+stages:
+  - classifying a Central South civil motion or application
+  - arranging a long motion or application
+postures:
+  - a civil motion is expected to take no more than one hour
+  - a motion or application is expected to need more than one hour of argument
+  - a long matter needs regional scheduling
+factual_forks:
+  - One hour or less falls within the short-civil-motion boundary.
+  - More than one hour of argument makes a motion or application long.
+  - Reply argument counts; judicial consideration and decision time do not.
+  - Long matters are generally assigned a specified week, not a specific date.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.provincial-motion-factum-requirement-and-page-cap
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.central-south-short-motion-preparation
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.central-south-long-motion-ready-list
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.central-south-long-motion-materials-and-timetable
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.provincial-motion-and-application-hearing-modes
+  - relation: affects
+    target_kind: issue
+    target_id: issue.motion-county-and-hearing-date
+  - relation: affects
+    target_kind: issue
+    target_id: issue.application-place-date-and-counterapplication
+  - relation: affects
+    target_kind: issue
+    target_id: issue.provincial-hearing-time-estimate-consequences
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-south-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-south-pd-129
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-south-pd-135
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-south-pd-136
+completeness_items:
+  - Central South scope and the link to the consolidated provincial direction.
+  - Short civil motion boundary of one hour or less.
+  - Long motion or application boundary of more than one hour of argument.
+  - Inclusion of reply and exclusion of judicial consideration and decision time.
+  - Usual specified-week scheduling for long motions and applications.
+limits:
+  - >-
+    This room does not estimate argument time, select a motion day or week,
+    determine availability, or classify a matter outside Central South.
+  - >-
+    It does not provide courthouse calendars, contact details, confirmations,
+    filing or upload timing, forms, or current booking instructions.
+coverage: reviewed
+as_of_date: 2025-12-02
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-for-the-central-south-region/

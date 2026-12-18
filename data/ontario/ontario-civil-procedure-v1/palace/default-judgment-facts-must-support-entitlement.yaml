@@ -1,0 +1,48 @@
+issue_id: issue.default-judgment-facts-must-support-entitlement
+name: Default-judgment facts must support entitlement
+scope: >-
+  The Rule 19.06 safeguard that deemed factual admissions alone do not entitle
+  a plaintiff to judgment on a motion or at trial.
+aliases:
+  - default admissions insufficient for judgment
+  - pleaded facts must entitle plaintiff
+  - motion judgment trial deemed admitted facts
+stages:
+  - deciding entitlement on a default-judgment motion or at trial
+postures:
+  - claim allegations are deemed admitted because of default
+  - the plaintiff seeks judgment on motion or at trial
+entry_cues:
+  - deemed facts do not automatically establish entitlement
+  - admitted allegations must support judgment
+governing_tests:
+  - Which factual allegations are deemed admitted?
+  - Do those facts, rather than default alone, entitle the plaintiff to judgment?
+  - Is entitlement being assessed on motion or at trial?
+factual_forks:
+  - Deemed factual admission and legal entitlement are distinct inquiries.
+  - The safeguard applies both on the motion and at trial.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.default-judgment-motion-evidence-and-outcomes
+  - relation: exception_to
+    target_kind: issue
+    target_id: issue.default-admissions-step-bar-and-consent
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-19.06
+completeness_items:
+  - The deemed-admission premise, entitlement limit, and both decision stages.
+limits:
+  - >-
+    This room does not identify admitted facts, interpret the pleaded cause of
+    action, decide legal entitlement, weigh evidence, or predict judgment.
+  - >-
+    It does not amend a pleading, make submissions, decide a motion, conduct a
+    trial, or grant or refuse judgment.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK167

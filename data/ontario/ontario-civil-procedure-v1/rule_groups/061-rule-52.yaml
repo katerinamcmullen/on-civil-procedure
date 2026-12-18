@@ -1,0 +1,640 @@
+rule_group_id: rule-group.rules-52
+authority_id: authority.rules-of-civil-procedure
+number: '52'
+title: TRIAL PROCEDURE
+order: 61
+status: in_force
+official_locator: https://www.ontario.ca/laws/regulation/900194#BK497
+provisions:
+- number: '52.01'
+  title: Failure to Attend at Trial
+  order: 438
+  status: in_force
+  text: |-
+    52.01 (1) Where an action is called for trial and all the parties fail to attend, the trial judge may strike the action off the trial list. R.R.O. 1990, Reg. 194, r. 52.01 (1).
+    (2) Where an action is called for trial and a party fails to attend, the trial judge may,
+    (a) proceed with the trial in the absence of the party;
+    (b) where the plaintiff attends and the defendant fails to attend, dismiss the counterclaim, if any, and allow the plaintiff to prove the claim;
+    (c) where the defendant attends and the plaintiff fails to attend, dismiss the action and allow the defendant to prove the counterclaim, if any; or
+    (d) make such other order as is just. R.R.O. 1990, Reg. 194, r. 52.01 (2).
+    (3) A judge may set aside or vary, on such terms as are just, a judgment obtained against a party who failed to attend at the trial. R.R.O. 1990, Reg. 194, r. 52.01 (3).
+  text_sha256: 96e39a1fe5b9a6668a72224add1102779ee417098cd40a762b0eb3d8aea8f1b0
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK498
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 52.01 (1)
+    text: 52.01 (1) Where an action is called for trial and all the parties fail to attend, the trial
+      judge may strike the action off the trial list. R.R.O. 1990, Reg. 194, r. 52.01 (1).
+    text_sha256: c190f6ddd110c9c7a603bea7d2c74dfbd3a3888279591af32ab4829e8158057e
+    source_lines:
+    - 1
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 52.01 (2)
+    text: (2) Where an action is called for trial and a party fails to attend, the trial judge may,
+    text_sha256: 87d05bccab76a6a08380d0caddf3c638d6898ebe7d75bb1caa7e79e995ef5a79
+    source_lines:
+    - 2
+  - key: subrule-2.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-2
+    pinpoint: rule 52.01 (2) (a)
+    text: (a) proceed with the trial in the absence of the party;
+    text_sha256: b7eb0f66f5fda745230bebec85ab306226713532f043b354b85fdbd87a02a558
+    source_lines:
+    - 3
+  - key: subrule-2.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-2
+    pinpoint: rule 52.01 (2) (b)
+    text: (b) where the plaintiff attends and the defendant fails to attend, dismiss the counterclaim,
+      if any, and allow the plaintiff to prove the claim;
+    text_sha256: ab900b84ddeacbba1aa525ce7c54eb2ee89aa669316397cb5d18de063e406f26
+    source_lines:
+    - 4
+  - key: subrule-2.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-2
+    pinpoint: rule 52.01 (2) (c)
+    text: (c) where the defendant attends and the plaintiff fails to attend, dismiss the action and allow
+      the defendant to prove the counterclaim, if any; or
+    text_sha256: 33b34a8cec2fb12f1ea64ec63c7e8f6db83df4f186fd7fefa68ee1d505f1ecfa
+    source_lines:
+    - 5
+  - key: subrule-2.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-2
+    pinpoint: rule 52.01 (2) (d)
+    text: (d) make such other order as is just. R.R.O. 1990, Reg. 194, r. 52.01 (2).
+    text_sha256: 575c3fcee62673df00b542aea772713b766f2186a44c15e8170b400b4e82c8e8
+    source_lines:
+    - 6
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 52.01 (3)
+    text: (3) A judge may set aside or vary, on such terms as are just, a judgment obtained against a
+      party who failed to attend at the trial. R.R.O. 1990, Reg. 194, r. 52.01 (3).
+    text_sha256: 1405af3bf5bbcbad0e7c6998d8c58cbebaf9676d25d80670e7874a3bd15ee62d
+    source_lines:
+    - 7
+- number: '52.02'
+  title: Adjournment of Trial
+  order: 439
+  status: in_force
+  text: 52.02 A judge may postpone or adjourn a trial to such time and place, and on such terms, as are
+    just. R.R.O. 1990, Reg. 194, r. 52.02.
+  text_sha256: afef0d71627bf8d502197dbf085d0fa3be7299ca61d174b45f602076dae375a2
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK499
+- number: '52.03'
+  title: Court Appointed Experts
+  order: 440
+  status: in_force
+  text: |-
+    Appointment by Judge
+    52.03 (1) On motion by a party or on his or her own initiative, a judge may, at any time, appoint one or more independent experts to inquire into and report on any question of fact or opinion relevant to an issue in the action. R.R.O. 1990, Reg. 194, r. 52.03 (1); O. Reg. 536/18, s. 1.
+    (2) The expert shall be named by the judge and, where possible, shall be an expert agreed on by the parties. R.R.O. 1990, Reg. 194, r. 52.03 (2).
+    Contents of Order Appointing Expert
+    (3) The order shall contain the instructions to be given to the expert and the judge may make such further orders as he or she considers necessary to enable the expert to carry out the instructions, including, on motion by a party, an order for,
+    (a) inspection of property under Rule 32; or
+    (b) the physical or mental examination of a party under section 105 of the Courts of Justice Act. R.R.O. 1990, Reg. 194, r. 52.03 (3).
+    Remuneration of Expert
+    (4) The remuneration of an expert shall be fixed by the judge who appoints the expert, and shall include a fee for the expert’s report and an appropriate sum for each day that attendance at the trial is required. R.R.O. 1990, Reg. 194, r. 52.03 (4).
+    (5) The responsibility of the parties for payment of the remuneration of an expert shall be determined in the first instance by the judge. R.R.O. 1990, Reg. 194, r. 52.03 (5).
+    (6) Where a motion by a party for the appointment of an expert is opposed, the judge may, as a condition of making the appointment, require the party seeking the appointment to give such security for the remuneration of the expert as is just. R.R.O. 1990, Reg. 194, r. 52.03 (6).
+    Report
+    (7) The expert shall prepare and send to the registrar a report containing the information listed in subrule 53.03 (2.1), other than an acknowledgment of expert’s duty (Form 53). O. Reg. 384/24, s. 3 (1).
+    (7.1) The registrar shall send a copy of the report to every party. O. Reg. 384/24, s. 3 (1).
+    (8) The report shall be filed as evidence at the trial of the action unless the trial judge orders otherwise. R.R.O. 1990, Reg. 194, r. 52.03 (8).
+    (9) The judge may direct the expert to make a further or supplementary report, and subrules (7), (7.1) and (8) apply to that report. R.R.O. 1990, Reg. 194, r. 52.03 (9); O. Reg. 384/24, s. 3 (2).
+    Cross-examination of Expert
+    (10) Any party may cross-examine the expert at the trial. R.R.O. 1990, Reg. 194, r. 52.03 (10).
+    Liability of Parties for Remuneration of Expert
+    (11) The liability of the parties for payment of the remuneration of the expert shall be determined by the trial judge at the end of the trial, and a party who has paid the expert in accordance with a determination under subrule (5), if not the party determined to be liable for payment under this subrule, shall be indemnified by the party determined to be liable. R.R.O. 1990, Reg. 194, r. 52.03 (11).
+  text_sha256: bb15ea3e33bd094754fd5c396108e8edc41efbb9c1765f9254b1402a261ccbbe
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK500
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 52.03 (1)
+    heading: Appointment by Judge
+    heading_source_line: 1
+    text: 52.03 (1) On motion by a party or on his or her own initiative, a judge may, at any time, appoint
+      one or more independent experts to inquire into and report on any question of fact or opinion relevant
+      to an issue in the action. R.R.O. 1990, Reg. 194, r. 52.03 (1); O. Reg. 536/18, s. 1.
+    text_sha256: c48ebacc14fe2f98414562a7126678adc50a4dd81a4ebd6c8805954fb143bb42
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 52.03 (2)
+    text: (2) The expert shall be named by the judge and, where possible, shall be an expert agreed on
+      by the parties. R.R.O. 1990, Reg. 194, r. 52.03 (2).
+    text_sha256: 23edfacad8e46a88c11ec56b034fca97035ca23f952cd0b7e0f5c7a69f7f1ac9
+    source_lines:
+    - 3
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 52.03 (3)
+    heading: Contents of Order Appointing Expert
+    heading_source_line: 4
+    text: (3) The order shall contain the instructions to be given to the expert and the judge may make
+      such further orders as he or she considers necessary to enable the expert to carry out the instructions,
+      including, on motion by a party, an order for,
+    text_sha256: 47bfaf9b10cd23aae5562e23420a29359c525aefb0b4e5acb89d8979fa1c5afb
+    source_lines:
+    - 5
+  - key: subrule-3.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-3
+    pinpoint: rule 52.03 (3) (a)
+    text: (a) inspection of property under Rule 32; or
+    text_sha256: 458b68c8f7eed8c019c64fa9d4d7aceeabe431b9731bf58214bb7601ec9ff726
+    source_lines:
+    - 6
+  - key: subrule-3.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-3
+    pinpoint: rule 52.03 (3) (b)
+    text: (b) the physical or mental examination of a party under section 105 of the Courts of Justice
+      Act. R.R.O. 1990, Reg. 194, r. 52.03 (3).
+    text_sha256: 596602d66281593288ea202b065f2336fff713d1c2c14a8fbf2b00dd894a9ddd
+    source_lines:
+    - 7
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 52.03 (4)
+    heading: Remuneration of Expert
+    heading_source_line: 8
+    text: (4) The remuneration of an expert shall be fixed by the judge who appoints the expert, and shall
+      include a fee for the expert’s report and an appropriate sum for each day that attendance at the
+      trial is required. R.R.O. 1990, Reg. 194, r. 52.03 (4).
+    text_sha256: 1c48efa72779d34caced19470c677ee41252de531709c92ec091389cb08bfd34
+    source_lines:
+    - 9
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 52.03 (5)
+    text: (5) The responsibility of the parties for payment of the remuneration of an expert shall be
+      determined in the first instance by the judge. R.R.O. 1990, Reg. 194, r. 52.03 (5).
+    text_sha256: 90843138b81e7fb5af4c920d638b0039504e985ce660a49a752a00552de06a17
+    source_lines:
+    - 10
+  - key: subrule-6
+    kind: subrule
+    label: (6)
+    pinpoint: rule 52.03 (6)
+    text: (6) Where a motion by a party for the appointment of an expert is opposed, the judge may, as
+      a condition of making the appointment, require the party seeking the appointment to give such security
+      for the remuneration of the expert as is just. R.R.O. 1990, Reg. 194, r. 52.03 (6).
+    text_sha256: 96f477e8148220645c7c6e5cd0e46524b4a513b983c04a2db21733d3022010d9
+    source_lines:
+    - 11
+  - key: subrule-7
+    kind: subrule
+    label: (7)
+    pinpoint: rule 52.03 (7)
+    heading: Report
+    heading_source_line: 12
+    text: (7) The expert shall prepare and send to the registrar a report containing the information listed
+      in subrule 53.03 (2.1), other than an acknowledgment of expert’s duty (Form 53). O. Reg. 384/24,
+      s. 3 (1).
+    text_sha256: 96ceded6723343231f9562b96a4c37ddb6e251398706ce6cd426fbfb6b142e66
+    source_lines:
+    - 13
+  - key: subrule-7-1
+    kind: subrule
+    label: (7.1)
+    pinpoint: rule 52.03 (7.1)
+    text: (7.1) The registrar shall send a copy of the report to every party. O. Reg. 384/24, s. 3 (1).
+    text_sha256: 13d7e2a5acbe0f2c43eb6e2a7af95794b4f5af0e287a86187068e5ae699849d9
+    source_lines:
+    - 14
+  - key: subrule-8
+    kind: subrule
+    label: (8)
+    pinpoint: rule 52.03 (8)
+    text: (8) The report shall be filed as evidence at the trial of the action unless the trial judge
+      orders otherwise. R.R.O. 1990, Reg. 194, r. 52.03 (8).
+    text_sha256: c3a4fbc1609ea50632536de0792893f93dccf4b8622b6e502a84c12800d9331f
+    source_lines:
+    - 15
+  - key: subrule-9
+    kind: subrule
+    label: (9)
+    pinpoint: rule 52.03 (9)
+    text: (9) The judge may direct the expert to make a further or supplementary report, and subrules
+      (7), (7.1) and (8) apply to that report. R.R.O. 1990, Reg. 194, r. 52.03 (9); O. Reg. 384/24, s.
+      3 (2).
+    text_sha256: 90be40f740eb7c8573eb92d26eb90f88697eaefc382c0386c36dfc168d5b6613
+    source_lines:
+    - 16
+  - key: subrule-10
+    kind: subrule
+    label: (10)
+    pinpoint: rule 52.03 (10)
+    heading: Cross-examination of Expert
+    heading_source_line: 17
+    text: (10) Any party may cross-examine the expert at the trial. R.R.O. 1990, Reg. 194, r. 52.03 (10).
+    text_sha256: 4eadcb557e45fa3f897c4565c0bf2ce79327ad0c23b2ec9e85762ea2d2968a6a
+    source_lines:
+    - 18
+  - key: subrule-11
+    kind: subrule
+    label: (11)
+    pinpoint: rule 52.03 (11)
+    heading: Liability of Parties for Remuneration of Expert
+    heading_source_line: 19
+    text: (11) The liability of the parties for payment of the remuneration of the expert shall be determined
+      by the trial judge at the end of the trial, and a party who has paid the expert in accordance with
+      a determination under subrule (5), if not the party determined to be liable for payment under this
+      subrule, shall be indemnified by the party determined to be liable. R.R.O. 1990, Reg. 194, r. 52.03
+      (11).
+    text_sha256: 8bfa2f3baad5c7567aa1d4c609b05b5784e154b0fbfdeb61478e708536e326c8
+    source_lines:
+    - 20
+- number: '52.04'
+  title: Exhibits
+  order: 441
+  status: in_force
+  text: |-
+    Marking and Numbering
+    52.04 (1) Exhibits shall be marked and numbered consecutively, and the registrar attending the trial shall make a list of the exhibits, giving a description of each exhibit, and stating by whom it was put in evidence and, where the person who produced it is not a party or a party’s lawyer, the name of that person. R.R.O. 1990, Reg. 194, r. 52.04 (1); O. Reg. 575/07, s. 1.
+    Return of Exhibits
+    (2) At any time following the trial judgment, on requisition by the lawyer or party who put an exhibit in evidence or the person who produced it and on the filing of the consent of all parties represented at the trial, the registrar may return the exhibit to the person making the requisition. R.R.O. 1990, Reg. 194, r. 52.04 (2); O. Reg. 575/07, s. 1.
+    (3) Subject to subrule (2), the exhibits shall remain in the possession of the registrar or the registrar of the court to which an appeal is taken,
+    (a) until the time for an appeal has expired; or
+    (b) where an appeal has been taken, until it has been disposed of. R.R.O. 1990, Reg. 194, r. 52.04 (3).
+    (4) On the expiration of the time for appeal or on the disposition of the appeal, the registrar on his or her own initiative shall return the exhibits to the respective lawyers or parties who put the exhibits in evidence at the trial. R.R.O. 1990, Reg. 194, r. 52.04 (4); O. Reg. 575/07, s. 2.
+  text_sha256: 1f9dc5c2855601737df76e2d899802c32e2c1e3d48ad2c8a2d8670a8ed3e3bfb
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK501
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 52.04 (1)
+    heading: Marking and Numbering
+    heading_source_line: 1
+    text: 52.04 (1) Exhibits shall be marked and numbered consecutively, and the registrar attending the
+      trial shall make a list of the exhibits, giving a description of each exhibit, and stating by whom
+      it was put in evidence and, where the person who produced it is not a party or a party’s lawyer,
+      the name of that person. R.R.O. 1990, Reg. 194, r. 52.04 (1); O. Reg. 575/07, s. 1.
+    text_sha256: 742f05a0da84580beada3784e9fe0cd14633aa669dade4529b3aa74273e37ffb
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 52.04 (2)
+    heading: Return of Exhibits
+    heading_source_line: 3
+    text: (2) At any time following the trial judgment, on requisition by the lawyer or party who put
+      an exhibit in evidence or the person who produced it and on the filing of the consent of all parties
+      represented at the trial, the registrar may return the exhibit to the person making the requisition.
+      R.R.O. 1990, Reg. 194, r. 52.04 (2); O. Reg. 575/07, s. 1.
+    text_sha256: 4245050e2643ccb7a9a672e9b442c3c1d11f8d0c8c5ca32bda65091462ce9468
+    source_lines:
+    - 4
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 52.04 (3)
+    text: (3) Subject to subrule (2), the exhibits shall remain in the possession of the registrar or
+      the registrar of the court to which an appeal is taken,
+    text_sha256: 90bb4e5f3f0bf47af5921e54808b4cb575cc6709c8092f6da7996708059fb13a
+    source_lines:
+    - 5
+  - key: subrule-3.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-3
+    pinpoint: rule 52.04 (3) (a)
+    text: (a) until the time for an appeal has expired; or
+    text_sha256: 3b9368c64bb6fc1909308187ff52fb9dc46ddf187f5a725cb7e03243e3534550
+    source_lines:
+    - 6
+  - key: subrule-3.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-3
+    pinpoint: rule 52.04 (3) (b)
+    text: (b) where an appeal has been taken, until it has been disposed of. R.R.O. 1990, Reg. 194, r.
+      52.04 (3).
+    text_sha256: 3ace391c771548d5bfa0c9a2626b062e8a0b40a61a82d424ebc59a292b9719a8
+    source_lines:
+    - 7
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 52.04 (4)
+    text: (4) On the expiration of the time for appeal or on the disposition of the appeal, the registrar
+      on his or her own initiative shall return the exhibits to the respective lawyers or parties who
+      put the exhibits in evidence at the trial. R.R.O. 1990, Reg. 194, r. 52.04 (4); O. Reg. 575/07,
+      s. 2.
+    text_sha256: 60b64daa9497a17c03cef52796349fb344f0f89bde86768ac79ec5d3cdc82487
+    source_lines:
+    - 8
+- number: '52.05'
+  title: View by Judge or Jury
+  order: 442
+  status: in_force
+  text: 52.05 The judge or judge and jury by whom an action is being tried or the court before whom an
+    appeal is being heard may, in the presence of the parties or their lawyers, inspect any property concerning
+    which any question arises in the action, or the place where the cause of action arose. R.R.O. 1990,
+    Reg. 194, r. 52.05; O. Reg. 575/07, s. 4.
+  text_sha256: c138c08f8f1d250826e8f216563b032be65ace605fd65837a1bc1d5e75c9c78f
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK502
+- number: '52.06'
+  title: Exclusion of Witnesses
+  order: 443
+  status: in_force
+  text: |-
+    Order for Exclusion
+    52.06 (1) The trial judge may, at the request of any party, order that a witness be excluded from the courtroom until called to give evidence, subject to subrule (2). R.R.O. 1990, Reg. 194, r. 52.06 (1).
+    Order not to Apply to Party or Witness Instructing Lawyer
+    (2) An order under subrule (1) may not be made in respect of a party to the action or a witness whose presence is essential to instruct the lawyer for the party calling the witness, but the trial judge may require any such party or witness to give evidence before any other witnesses are called to give evidence on behalf of that party. R.R.O. 1990, Reg. 194, r. 52.06 (2); O. Reg. 575/07, s. 3; O. Reg. 248/21, s. 7.
+    No Communication with Excluded Witnesses
+    (3) Where an order is made excluding a witness from the courtroom, there shall be no communication to the witness of any evidence given during his or her absence from the courtroom, except with leave of the trial judge, until after the witness has been called and has given evidence. R.R.O. 1990, Reg. 194, r. 52.06 (3).
+    Exclusion of Persons Interfering with Trial
+    (4) Nothing in this rule prevents the trial judge from excluding from the courtroom any person who is interfering with the proper conduct of the trial. R.R.O. 1990, Reg. 194, r. 52.06 (4).
+  text_sha256: 2c1d2504c17313743fa6f424cfbef8e8a52f101fd6d55fb717200b74868a590d
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK503
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 52.06 (1)
+    heading: Order for Exclusion
+    heading_source_line: 1
+    text: 52.06 (1) The trial judge may, at the request of any party, order that a witness be excluded
+      from the courtroom until called to give evidence, subject to subrule (2). R.R.O. 1990, Reg. 194,
+      r. 52.06 (1).
+    text_sha256: 1149ab70cfa0612370337aad888b303c314f049d9861d104d0f920a1c74b9a4b
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 52.06 (2)
+    heading: Order not to Apply to Party or Witness Instructing Lawyer
+    heading_source_line: 3
+    text: (2) An order under subrule (1) may not be made in respect of a party to the action or a witness
+      whose presence is essential to instruct the lawyer for the party calling the witness, but the trial
+      judge may require any such party or witness to give evidence before any other witnesses are called
+      to give evidence on behalf of that party. R.R.O. 1990, Reg. 194, r. 52.06 (2); O. Reg. 575/07, s.
+      3; O. Reg. 248/21, s. 7.
+    text_sha256: 2c5426f8d5f90104c16d9740b3452ddcb14c5346dfb5ce90b0b69c67a9448076
+    source_lines:
+    - 4
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 52.06 (3)
+    heading: No Communication with Excluded Witnesses
+    heading_source_line: 5
+    text: (3) Where an order is made excluding a witness from the courtroom, there shall be no communication
+      to the witness of any evidence given during his or her absence from the courtroom, except with leave
+      of the trial judge, until after the witness has been called and has given evidence. R.R.O. 1990,
+      Reg. 194, r. 52.06 (3).
+    text_sha256: 8d6e9767ffefd1766bf21cc6aaa10ea1c9c73603ddd90c96aadfa444b475f1c2
+    source_lines:
+    - 6
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 52.06 (4)
+    heading: Exclusion of Persons Interfering with Trial
+    heading_source_line: 7
+    text: (4) Nothing in this rule prevents the trial judge from excluding from the courtroom any person
+      who is interfering with the proper conduct of the trial. R.R.O. 1990, Reg. 194, r. 52.06 (4).
+    text_sha256: bb4365a8a39b8a4262f70552749da6313bbdab5c0e6240d430117ecc457c72c0
+    source_lines:
+    - 8
+- number: '52.07'
+  title: Order of Presentation in Jury Trials
+  order: 444
+  status: in_force
+  text: |-
+    52.07 (1) On the trial of an action with a jury, the order of presentation shall be regulated as follows, unless the trial judge directs otherwise:
+    1. The plaintiff may make an opening address and, subject to paragraph 2, shall then adduce evidence.
+    2. A defendant may, with leave of the trial judge, make an opening address immediately after the opening address of the plaintiff, and before the plaintiff adduces any evidence.
+    3. When the plaintiff’s evidence is concluded, the defendant may make an opening address, unless he or she has already done so, and shall then adduce evidence.
+    4. When the defendant’s evidence is concluded, the plaintiff may adduce any proper reply evidence and the defendant shall then make a closing address, followed by the closing address of the plaintiff.
+    5. Where a defendant adduces no evidence after the conclusion of the plaintiff’s evidence, the plaintiff shall make a closing address, followed by the closing address of the defendant. R.R.O. 1990, Reg. 194, r. 52.07 (1).
+    (2) Where the burden of proof in respect of all matters in issue in the action lies on the defendant, the trial judge may reverse the order of presentation. R.R.O. 1990, Reg. 194, r. 52.07 (2).
+    (3) Where there are two or more defendants separately represented, the order of presentation shall be as directed by the trial judge. R.R.O. 1990, Reg. 194, r. 52.07 (3); O. Reg. 575/07, s. 25 (1).
+    (4) Where a party is represented by a lawyer, the right to address the jury shall be exercised by the lawyer. O. Reg. 575/07, s. 25 (2).
+  text_sha256: 335f8024972a49adba4f997244de1ef0b4186646bcd473e783cf5559753a0335
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK504
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 52.07 (1)
+    text: '52.07 (1) On the trial of an action with a jury, the order of presentation shall be regulated
+      as follows, unless the trial judge directs otherwise:'
+    text_sha256: d9dc1e262a20031ce9fa2c98bbd00d8de31f1e342b93dc1529e1e1b4a6c06296
+    source_lines:
+    - 1
+  - key: subrule-1.paragraph-1
+    kind: paragraph
+    label: '1.'
+    parent_key: subrule-1
+    pinpoint: rule 52.07 (1), paragraph 1
+    text: 1. The plaintiff may make an opening address and, subject to paragraph 2, shall then adduce
+      evidence.
+    text_sha256: 66952bf0f616a3daa23d0e5025392bd6c1e0abbeb0df40ea97a8b12c93e1939a
+    source_lines:
+    - 2
+  - key: subrule-1.paragraph-2
+    kind: paragraph
+    label: '2.'
+    parent_key: subrule-1
+    pinpoint: rule 52.07 (1), paragraph 2
+    text: 2. A defendant may, with leave of the trial judge, make an opening address immediately after
+      the opening address of the plaintiff, and before the plaintiff adduces any evidence.
+    text_sha256: 72a67041ba7df479684e62db36599e3e4ad2b1b5f10cb18cbeb7ac4480ca199b
+    source_lines:
+    - 3
+  - key: subrule-1.paragraph-3
+    kind: paragraph
+    label: '3.'
+    parent_key: subrule-1
+    pinpoint: rule 52.07 (1), paragraph 3
+    text: 3. When the plaintiff’s evidence is concluded, the defendant may make an opening address, unless
+      he or she has already done so, and shall then adduce evidence.
+    text_sha256: 46d6cfcf2da16dd37bd09e50216a1b60cb805e02e5da288e0b143fcbddc49fa4
+    source_lines:
+    - 4
+  - key: subrule-1.paragraph-4
+    kind: paragraph
+    label: '4.'
+    parent_key: subrule-1
+    pinpoint: rule 52.07 (1), paragraph 4
+    text: 4. When the defendant’s evidence is concluded, the plaintiff may adduce any proper reply evidence
+      and the defendant shall then make a closing address, followed by the closing address of the plaintiff.
+    text_sha256: 6313a9e6f0643287b4921ac1432512a373db96706e2f3598c353a6ace636cc4b
+    source_lines:
+    - 5
+  - key: subrule-1.paragraph-5
+    kind: paragraph
+    label: '5.'
+    parent_key: subrule-1
+    pinpoint: rule 52.07 (1), paragraph 5
+    text: 5. Where a defendant adduces no evidence after the conclusion of the plaintiff’s evidence, the
+      plaintiff shall make a closing address, followed by the closing address of the defendant. R.R.O.
+      1990, Reg. 194, r. 52.07 (1).
+    text_sha256: 9aa35a5cf42f3cd476605a90b26c02e51b2298f081eafb99e742497ceaad8556
+    source_lines:
+    - 6
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 52.07 (2)
+    text: (2) Where the burden of proof in respect of all matters in issue in the action lies on the defendant,
+      the trial judge may reverse the order of presentation. R.R.O. 1990, Reg. 194, r. 52.07 (2).
+    text_sha256: 162b5b5cd021b61a526e39641f67f8fc498fcbd14d9fa935cf3140af7465f0d5
+    source_lines:
+    - 7
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 52.07 (3)
+    text: (3) Where there are two or more defendants separately represented, the order of presentation
+      shall be as directed by the trial judge. R.R.O. 1990, Reg. 194, r. 52.07 (3); O. Reg. 575/07, s.
+      25 (1).
+    text_sha256: 65a18ffeeecbca9619b583ce18aef1d2c1a32e5b684499a904392f56a375f05c
+    source_lines:
+    - 8
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 52.07 (4)
+    text: (4) Where a party is represented by a lawyer, the right to address the jury shall be exercised
+      by the lawyer. O. Reg. 575/07, s. 25 (2).
+    text_sha256: 974f1bc532e44a10f962ac77163514bc1e603e73cec050b471f10c6d7066001f
+    source_lines:
+    - 9
+- number: '52.08'
+  title: Disagreement of the Jury
+  order: 445
+  status: in_force
+  text: |-
+    52.08 (1) Where the jury,
+    (a) disagrees;
+    (b) makes no finding on which judgment can be granted; or
+    (c) answers some but not all of the questions directed to it or gives conflicting answers, so that judgment cannot be granted on its findings,
+    the trial judge may direct that the action be retried with another jury at the same or any subsequent sitting, but where there is no evidence on which a judgment for the plaintiff could be based or where for any other reason the plaintiff is not entitled to judgment, the judge shall dismiss the action. R.R.O. 1990, Reg. 194, r. 52.08 (1).
+    (2) Where the answers given by a jury are sufficient to entitle a party to judgment on some but not all of the claims in the action, the judge may grant judgment on the claims in respect of which the answers are sufficient, and subrule (1) applies to the remaining claims. R.R.O. 1990, Reg. 194, r. 52.08 (2).
+  text_sha256: e3e54fab9911eec944edab480d8cb60ba9dd3cfcafd087e7daa16b70e0f29ed2
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK505
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 52.08 (1)
+    text: |-
+      52.08 (1) Where the jury,
+      the trial judge may direct that the action be retried with another jury at the same or any subsequent sitting, but where there is no evidence on which a judgment for the plaintiff could be based or where for any other reason the plaintiff is not entitled to judgment, the judge shall dismiss the action. R.R.O. 1990, Reg. 194, r. 52.08 (1).
+    text_sha256: 80c7a0bf6df398ac700e1ad177dac1ab29cee585e0de071eae6a5ea8bd6194b4
+    source_lines:
+    - 1
+    - 5
+  - key: subrule-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1
+    pinpoint: rule 52.08 (1) (a)
+    text: (a) disagrees;
+    text_sha256: 4e486a378de1d047143141cd4822971b134e57396f952197d22f5b6fc4daa809
+    source_lines:
+    - 2
+  - key: subrule-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1
+    pinpoint: rule 52.08 (1) (b)
+    text: (b) makes no finding on which judgment can be granted; or
+    text_sha256: 5e689503ee3b1d0ec90484e1aa412d38d8e01158ab20d2a2cd395ab578ea08d3
+    source_lines:
+    - 3
+  - key: subrule-1.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-1
+    pinpoint: rule 52.08 (1) (c)
+    text: (c) answers some but not all of the questions directed to it or gives conflicting answers, so
+      that judgment cannot be granted on its findings,
+    text_sha256: 99a57d49ef64e563447b12539494276817a94dc988ea5311ea5f8416c67a86f3
+    source_lines:
+    - 4
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 52.08 (2)
+    text: (2) Where the answers given by a jury are sufficient to entitle a party to judgment on some
+      but not all of the claims in the action, the judge may grant judgment on the claims in respect of
+      which the answers are sufficient, and subrule (1) applies to the remaining claims. R.R.O. 1990,
+      Reg. 194, r. 52.08 (2).
+    text_sha256: 43a22b028e905537f04036da9066ff8a9d885d3989932f28c27b099a81a91745
+    source_lines:
+    - 6
+- number: '52.09'
+  title: Recording Jury Verdict
+  order: 446
+  status: in_force
+  text: 52.09 The verdict of a jury shall be endorsed on the trial record or on a separate document in
+    accordance with subrule 59.02 (2), with necessary modifications. O. Reg. 689/20, s. 35.
+  text_sha256: f5f12e4b183fa691ac5f57515491f5efa4540b26c7fb9d1250ffdc9793d9c803
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK506
+- number: '52.10'
+  title: Failure to Prove a Fact or Document
+  order: 447
+  status: in_force
+  text: |-
+    52.10 Where, through accident, mistake or other cause, a party fails to prove some fact or document material to the party’s case,
+    (a) the judge may proceed with the trial subject to proof of the fact or document afterwards at such time and on such terms as the judge directs; or
+    (b) where the case is being tried by a jury, the judge may direct the jury to find a verdict as if the fact or document had been proved, and the verdict shall take effect on proof of the fact or document afterwards as directed, and, if it is not so proved, judgment shall be granted to the opposite party, unless the judge directs otherwise. R.R.O. 1990, Reg. 194, r. 52.10.
+  text_sha256: c302028763bccd8426fb0c0d747d0ceb3a91aa2286afa0d2f385216f5a2a6bd6
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK507
+  root_source_lines:
+  - 1
+  passages:
+  - key: clause-a
+    kind: clause
+    label: (a)
+    pinpoint: rule 52.10 (a)
+    text: (a) the judge may proceed with the trial subject to proof of the fact or document afterwards
+      at such time and on such terms as the judge directs; or
+    text_sha256: 807240a287700199187788d0e824ec860e8b12c0a0c26e6efa6336d30efb24c6
+    source_lines:
+    - 2
+  - key: clause-b
+    kind: clause
+    label: (b)
+    pinpoint: rule 52.10 (b)
+    text: (b) where the case is being tried by a jury, the judge may direct the jury to find a verdict
+      as if the fact or document had been proved, and the verdict shall take effect on proof of the fact
+      or document afterwards as directed, and, if it is not so proved, judgment shall be granted to the
+      opposite party, unless the judge directs otherwise. R.R.O. 1990, Reg. 194, r. 52.10.
+    text_sha256: 2599da00b83b5869b16ea49f9239d9c728e41b83e14023aa5c7c4a43f329e04f
+    source_lines:
+    - 3
+as_of_date: 2026-09-01
+verified_on: 2026-09-03
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK497

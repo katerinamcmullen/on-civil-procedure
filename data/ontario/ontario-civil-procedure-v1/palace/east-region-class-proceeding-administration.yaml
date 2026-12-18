@@ -1,0 +1,57 @@
+issue_id: issue.east-region-class-proceeding-administration
+name: East Region class-proceeding administration
+scope: >-
+  The East Region governing-source route, Regional Senior Judge assignment,
+  email subject and hearing-date request, and Commercial List-style case
+  management for proposed class proceedings.
+stages:
+  - commencing and obtaining judicial assignment for an East Region proposed class proceeding
+postures:
+  - a proposed class proceeding is commenced
+  - assignment of a class-proceedings judge and a hearing date is requested
+  - the proceeding requires continuing case management
+factual_forks:
+  - Governing legislation and Part III of the provincial direction apply.
+  - The Regional Senior Judge assigns a class-proceedings judge on request.
+  - Assignment and hearing-date requests use the Commercial List address and stated subject line.
+  - The proceeding follows a Commercial List-like case-management approach.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: affects
+    target_kind: issue
+    target_id: issue.class-proceeding-defined-terms-and-title
+  - relation: affects
+    target_kind: issue
+    target_id: issue.class-judgment-settlement-and-certification-directions
+  - relation: affects
+    target_kind: issue
+    target_id: issue.east-region-commercial-list-eligibility-and-urgent-routing
+  - relation: affects
+    target_kind: issue
+    target_id: issue.case-management-conferences
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-east-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-east-pd-56-to-59-class-proceedings
+completeness_items:
+  - Governing legislation and provincial-direction route.
+  - Regional Senior Judge assignment on request.
+  - Combined assignment and hearing-date email route and subject line.
+  - Similarity to Commercial List progression and case management.
+limits:
+  - >-
+    This room does not interpret class-proceedings legislation, determine
+    certification, select a judge or date, or define every aspect of similarity.
+  - >-
+    It does not commence, email, assign, schedule, certify, case manage, or hear
+    a class proceeding.
+coverage: reviewed
+as_of_date: 2025-06-30
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/practice-direction-for-the-east-region/#Part_2B_8211_Class_Proceedings

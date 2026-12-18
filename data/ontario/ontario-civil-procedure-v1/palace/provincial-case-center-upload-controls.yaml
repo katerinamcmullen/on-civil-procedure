@@ -1,0 +1,91 @@
+issue_id: issue.provincial-case-center-upload-controls
+name: Provincial Case Center upload controls
+scope: >-
+  Non-Toronto Case Center upload timing, filed-version priority, hearing-mode
+  coverage, master-bundle restriction, 500-page cap, and no-deletion rule under
+  paragraphs 22, 24 to 26, and 29 to 31 of the Consolidated Civil Provincial
+  Practice Direction.
+aliases:
+  - Case Center upload promptly after filing acceptance or invitation
+  - filed document prevails over uploaded version
+  - Case Center virtual or in person hearing documents
+  - no upload to master bundle
+  - Case Center document maximum 500 pages no deletion
+stages:
+  - preparing a non-Toronto Case Center upload
+  - managing a document after upload
+postures:
+  - filing acceptance has been confirmed
+  - a party has been invited into the Case Center case
+  - filed and uploaded versions differ
+  - a hearing is virtual or in person
+  - an uploaded document exceeds the page cap or is proposed for deletion
+entry_cues:
+  - prompt upload after acceptance or invitation
+  - filed version and uploaded version inconsistency
+  - virtual versus in-person hearing
+  - master bundle or 500-page document
+  - document before the court and no deletion
+governing_tests:
+  - Do the provincial Case Center directions apply outside Toronto?
+  - Has filing acceptance occurred or has the party been invited into the case?
+  - Which version controls if the filed and uploaded documents differ?
+  - Does the document exceed 500 pages or target the master bundle?
+  - Has the document already been uploaded and therefore placed before the court?
+factual_forks:
+  - Toronto follows its regional direction instead of these Case Center directions.
+  - A court order may alter the prompt-upload instruction.
+  - Rule 4.05.3 upload deadlines remain applicable alongside prompt uploading.
+  - Both virtual and in-person hearings use Case Center for court documents.
+  - Once uploaded, a document is before the court and is not deleted by a party.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.case-center-scope-uploads-and-deadlines
+  - relation: affects
+    target_kind: issue
+    target_id: issue.case-center-format-compendium-and-file-distinction
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.provincial-case-center-confidential-material-routing
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-4.05.3
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-civil-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-civil-pd-22
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-civil-pd-24
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-civil-pd-25
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-civil-pd-26
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-civil-pd-29-to-31
+completeness_items:
+  - Toronto exclusion in paragraph 22.
+  - Filed-version priority in paragraph 24.
+  - Hearing-mode coverage and upload timing in paragraphs 25 and 26.
+  - Master-bundle restriction, 500-page cap, and no-deletion rule in paragraphs 29 to 31.
+  - Rule 4.05.3 deadlines and provincial court-scope boundaries.
+  - Confidential-material routing follows as a distinct upload-control branch.
+limits:
+  - >-
+    This room does not verify acceptance or invitation, calculate a Rule
+    deadline, compare document versions, count pages, or determine court leave.
+  - >-
+    It does not upload, move, alter, delete, or restore a document and does not
+    cover form-specific bundle content.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/filing-procedures/provincial/consolidated-civil-provincial-practice-direction/#A_Uploading_Documents_to_Case_Center

@@ -1,0 +1,439 @@
+rule_group_id: rule-group.scj-criminal-rules-29
+authority_id: authority.scj-criminal-rules
+number: '29'
+title: Case Supervision Judges and Conferences
+order: 19
+status: in_force
+official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+provisions:
+- number: '29.01'
+  title: Authority for Rule
+  order: 109
+  status: in_force
+  text: 29.01 This rule is made under the authority of section 482.1(1) of the Criminal Code.
+  text_sha256: 413146f8a328240d93120e198d6353712acb5ab3c6fd58217a5b3b00ba398e3a
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+- number: '29.02'
+  title: Designation of Case Supervision Judge
+  order: 110
+  status: in_force
+  text: |-
+    General Rule
+    29.02 (1) The Regional Senior Judge, or a judge designated by the Regional Senior Judge, on the recommendation of the pre-trial conference judge or otherwise, may assign a case supervision judge to any case to be tried or otherwise determined in the region.
+    Criteria for Designation of Case Supervision Judge
+    (2) In considering whether to assign a case supervision judge to any proceeding, the Regional Senior Judge or designated judge shall take into account all the relevant circumstances, including, but not limited to:
+    (a) the recommendation of the pre-trial conference judge;
+    (b) the purpose of case supervision;
+    (c) the complexity of the proceeding, including issues of fact and law involved in any pre-trial applications;
+    (d) the importance to the parties and the administration of justice of the issues of fact and law raised in the proceedings;
+    (e) the number of parties involved in the proceedings and whether all parties are represented by counsel;
+    (f) the number of proceedings involving the same or related parties;
+    (g) the nature and extent of intervention by the case supervision judge that the proceedings are likely to require;
+    (h) the time reasonably required for any pre-trial applications in the proceedings;
+    (i) the time reasonably required for completion of the proceeding;
+    (j) the number of witnesses likely to testify in the proceeding; and,
+    (k) any other factors that the judge considers relevant.
+  text_sha256: 786ea0dcfe13e406b0fc2b3bc0550791733592f3678d5d008b2748286aeaeb1c
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 29.02 (1)
+    heading: General Rule
+    heading_source_line: 1
+    text: 29.02 (1) The Regional Senior Judge, or a judge designated by the Regional Senior Judge, on
+      the recommendation of the pre-trial conference judge or otherwise, may assign a case supervision
+      judge to any case to be tried or otherwise determined in the region.
+    text_sha256: fd28e260c8615c8a81d224d4878dc4ec77653d93f997d4e95e7c535822943824
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 29.02 (2)
+    heading: Criteria for Designation of Case Supervision Judge
+    heading_source_line: 3
+    text: '(2) In considering whether to assign a case supervision judge to any proceeding, the Regional
+      Senior Judge or designated judge shall take into account all the relevant circumstances, including,
+      but not limited to:'
+    text_sha256: 5f46c764d7b5cbdb8ad36c09997b6ea5ee62041cdbcb19bc95d7fa4e73195a05
+    source_lines:
+    - 4
+  - key: subrule-2.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-2
+    pinpoint: rule 29.02 (2) (a)
+    text: (a) the recommendation of the pre-trial conference judge;
+    text_sha256: e11bc265d8a7f7050da9b2a67be6ec48fd5fe8d1c1979ee70b3b113ad7d184cb
+    source_lines:
+    - 5
+  - key: subrule-2.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-2
+    pinpoint: rule 29.02 (2) (b)
+    text: (b) the purpose of case supervision;
+    text_sha256: 9476f538ac6f41db07ec69920ecd9414309da0f6d80527f1e6fe0b31993f1715
+    source_lines:
+    - 6
+  - key: subrule-2.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-2
+    pinpoint: rule 29.02 (2) (c)
+    text: (c) the complexity of the proceeding, including issues of fact and law involved in any pre-trial
+      applications;
+    text_sha256: 9409e40fbfdb9b336c72c0b43f3b2d59c1c32a8635a53db0ea0f8416fd8fbb29
+    source_lines:
+    - 7
+  - key: subrule-2.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-2
+    pinpoint: rule 29.02 (2) (d)
+    text: (d) the importance to the parties and the administration of justice of the issues of fact and
+      law raised in the proceedings;
+    text_sha256: f729c99b5bc6e64d95986c6006e61b37c209e857937f9595de5e2ba8cff5c109
+    source_lines:
+    - 8
+  - key: subrule-2.clause-e
+    kind: clause
+    label: (e)
+    parent_key: subrule-2
+    pinpoint: rule 29.02 (2) (e)
+    text: (e) the number of parties involved in the proceedings and whether all parties are represented
+      by counsel;
+    text_sha256: c2eaac8bb9c576c2556e2b6a654a12ddf80720a5ba4191b620da226c23b294c0
+    source_lines:
+    - 9
+  - key: subrule-2.clause-f
+    kind: clause
+    label: (f)
+    parent_key: subrule-2
+    pinpoint: rule 29.02 (2) (f)
+    text: (f) the number of proceedings involving the same or related parties;
+    text_sha256: bbd4dbd36b849b53c4f6cea20e5e7e75fe76da191514e41b47083283a9e77d66
+    source_lines:
+    - 10
+  - key: subrule-2.clause-g
+    kind: clause
+    label: (g)
+    parent_key: subrule-2
+    pinpoint: rule 29.02 (2) (g)
+    text: (g) the nature and extent of intervention by the case supervision judge that the proceedings
+      are likely to require;
+    text_sha256: 2fe31f0c6777e58c08bb3886a66b41e52825d8f26fb5c823e6a4657d7bfa9df0
+    source_lines:
+    - 11
+  - key: subrule-2.clause-h
+    kind: clause
+    label: (h)
+    parent_key: subrule-2
+    pinpoint: rule 29.02 (2) (h)
+    text: (h) the time reasonably required for any pre-trial applications in the proceedings;
+    text_sha256: 8e5baef79862208289f2e205eb34a5f8bf8b9e8c7c95148369bc42718c9b81bc
+    source_lines:
+    - 12
+  - key: subrule-2.clause-i
+    kind: clause
+    label: (i)
+    parent_key: subrule-2
+    pinpoint: rule 29.02 (2) (i)
+    text: (i) the time reasonably required for completion of the proceeding;
+    text_sha256: 23f0a40500146201ff6ca86bc80a94e0e714784a5b6b626ad9cfd60927910876
+    source_lines:
+    - 13
+  - key: subrule-2.clause-j
+    kind: clause
+    label: (j)
+    parent_key: subrule-2
+    pinpoint: rule 29.02 (2) (j)
+    text: (j) the number of witnesses likely to testify in the proceeding; and,
+    text_sha256: ddb930545059fe65d7f7e5aad119a225d49a88df4836cf517054c42877dd74c1
+    source_lines:
+    - 14
+  - key: subrule-2.clause-k
+    kind: clause
+    label: (k)
+    parent_key: subrule-2
+    pinpoint: rule 29.02 (2) (k)
+    text: (k) any other factors that the judge considers relevant.
+    text_sha256: 1ddee5ff450640e4e84172364588cb74803b44f0122637d610f83d8795d5b702
+    source_lines:
+    - 15
+- number: '29.03'
+  title: Assistance with Administrative Matters
+  order: 111
+  status: in_force
+  text: 29.03 The case supervision judge may designate court personnel to deal with administrative matters
+    relating to proceedings out of court, provided any accused affected by those matters is represented
+    by counsel.
+  text_sha256: ea6b7e448b4fd720c0d4d433645cd3fc8a84d2b4ffdf010c8fe75df7a6670307
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+- number: '29.04'
+  title: Case Supervision Conferences
+  order: 112
+  status: in_force
+  text: 29.04 The case supervision judge may schedule and convene a case supervision conference from time
+    to time, on their own initiative or at the request of a party, to ensure efficient case supervision
+    and the orderly and expeditious conduct of the proceedings.
+  text_sha256: 6acfc69e03050ea296a7e6eaf3e6d088f3a562f7834f5a669c53fab1c34c6218
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+- number: '29.05'
+  title: Attendance at Case Supervision Conference
+  order: 113
+  status: in_force
+  text: |-
+    General Rule
+    29.05 (1) Unless otherwise directed by the case supervision judge, the accused and the prosecutor shall attend the case supervision conference, be fully acquainted with the factual and legal issues likely to arise at the conference and be in a position to make decisions that bind the party during the proceedings.
+    Accused Represented by Counsel
+    (2) Unless otherwise ordered by the case supervision judge, an accused who is represented by counsel who has completed a Designation of Counsel in Form 18 is not required to attend a case supervision conference.
+    Requirement of Presence
+    (3) The case supervision judge may require that an accused represented by counsel and an investigating officer be present or available for consultation at the case supervision conference.
+  text_sha256: 7d3d51fdc83e674b459dc3dbd42c7ac3839661a79af0bdb81f57c0562c59cda0
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 29.05 (1)
+    heading: General Rule
+    heading_source_line: 1
+    text: 29.05 (1) Unless otherwise directed by the case supervision judge, the accused and the prosecutor
+      shall attend the case supervision conference, be fully acquainted with the factual and legal issues
+      likely to arise at the conference and be in a position to make decisions that bind the party during
+      the proceedings.
+    text_sha256: 40e154949d32dad76c2e02aae66f0e26fd800676fed9a687c495f2974c2747a4
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 29.05 (2)
+    heading: Accused Represented by Counsel
+    heading_source_line: 3
+    text: (2) Unless otherwise ordered by the case supervision judge, an accused who is represented by
+      counsel who has completed a Designation of Counsel in Form 18 is not required to attend a case supervision
+      conference.
+    text_sha256: f37587f99dd8cc349d1f70e1523cf10fb5247b2dfe6fd954dbedce304c493058
+    source_lines:
+    - 4
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 29.05 (3)
+    heading: Requirement of Presence
+    heading_source_line: 5
+    text: (3) The case supervision judge may require that an accused represented by counsel and an investigating
+      officer be present or available for consultation at the case supervision conference.
+    text_sha256: f7c7dc7f8935477059d8d482fd99d7d0c8703ad34cab3b9b03a0814aa79cccfc
+    source_lines:
+    - 6
+- number: '29.06'
+  title: Case Supervision Conference
+  order: 114
+  status: in_force
+  text: |-
+    General Nature of the Case Supervision Conference
+    29.06 (1) Unless otherwise directed by the case supervision judge, a case supervision conference in proceedings where all parties are represented by counsel, shall be conducted in the case supervision or pre-trial conference room, judges’ chambers or other suitable rooms in the courthouse.
+    Self-Represented Accused
+    (2) Where any party to a proceeding in which a case supervision conference is held is not represented by counsel, the case supervision conference shall be held in accordance with rule 28.05.
+    Specific Authority of the Case Supervision Judge
+    (3) The case supervision judge may:
+    (a) establish or revise any schedule for pre-trial applications, trial or other proceedings;
+    (b) secure the parties’ agreement or give directions about the order in which pre-trial applications or other preliminary applications shall be heard;
+    (c) secure the parties’ agreement or give directions about the manner in which evidence will be presented on pre-trial or other preliminary applications;
+    (d) secure the parties’ agreement to or give directions about a judge other than the trial judge hearing and determining pre-trial or other preliminary applications;
+    (e) secure the parties’ agreement or give directions about the manner in which decisions made by a judge other than the trial judge on pre-trial or other preliminary applications are to be incorporated into the record or other proceedings;
+    (f) secure the parties’ agreement or give directions about the materials to be filed in support of and in response to any pre-trial or other preliminary applications;
+    (g) establish a schedule for the service and filing of any materials required for any pre-trial or other preliminary applications;
+    (h) secure the parties’ agreement to or give directions about admissions of fact or other agreements about issues of fact and the attendances of witnesses on issues not in dispute;
+    (i) require the prosecutor to provide a list of the names of the persons who will or may be called as witnesses for the prosecution;
+    (j) secure the parties’ agreement or give directions about any interpreters or technological equipment required in the proceedings and make arrangements through court personnel to ensure such requirements are met;
+    (k) secure the parties’ agreement to or give directions about the manner in which evidence may be presented at trial to assist its comprehension by jurors;
+    (l) identify contested issues of fact and law and explore methods to resolve them; and,
+    (m) recommend the appointment of a case management judge under rule 29A or 29B.
+    Role of Trial Judge
+    (4) Any directions given by the case supervision judge are subject to revision by the judge presiding in the proceedings according to the best interests of the administration of justice.
+  text_sha256: 27b377ead02b42c9b4b17f35416b73e963324016e8dcd5c50009d6db75a5cebb
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 29.06 (1)
+    heading: General Nature of the Case Supervision Conference
+    heading_source_line: 1
+    text: 29.06 (1) Unless otherwise directed by the case supervision judge, a case supervision conference
+      in proceedings where all parties are represented by counsel, shall be conducted in the case supervision
+      or pre-trial conference room, judges’ chambers or other suitable rooms in the courthouse.
+    text_sha256: e45abcd1554fea3e5c435ccb2d3349fb65ded88a6a4bef270ac5df0a1accac9f
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 29.06 (2)
+    heading: Self-Represented Accused
+    heading_source_line: 3
+    text: (2) Where any party to a proceeding in which a case supervision conference is held is not represented
+      by counsel, the case supervision conference shall be held in accordance with rule 28.05.
+    text_sha256: 56231eed80782af53a1c78485d9572f38b45c9c030a9193106a433da4ce363ed
+    source_lines:
+    - 4
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 29.06 (3)
+    heading: Specific Authority of the Case Supervision Judge
+    heading_source_line: 5
+    text: '(3) The case supervision judge may:'
+    text_sha256: 942a630831a97d549e62629e3698f62662e917575d5196dbfa89ef1cca1ed102
+    source_lines:
+    - 6
+  - key: subrule-3.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-3
+    pinpoint: rule 29.06 (3) (a)
+    text: (a) establish or revise any schedule for pre-trial applications, trial or other proceedings;
+    text_sha256: f66d6a8e92565ec4f66b1b35059d723c6e72eedc8ca54d242c30da0e73220167
+    source_lines:
+    - 7
+  - key: subrule-3.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-3
+    pinpoint: rule 29.06 (3) (b)
+    text: (b) secure the parties’ agreement or give directions about the order in which pre-trial applications
+      or other preliminary applications shall be heard;
+    text_sha256: 2f76b07ca5dde1b9083bab29843993990785ebd0f3c7e0f8f7f14b4418545b6c
+    source_lines:
+    - 8
+  - key: subrule-3.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-3
+    pinpoint: rule 29.06 (3) (c)
+    text: (c) secure the parties’ agreement or give directions about the manner in which evidence will
+      be presented on pre-trial or other preliminary applications;
+    text_sha256: 745975cf3691a85535120d6438079a723bf71524029a7d3351dcb8d0751348a2
+    source_lines:
+    - 9
+  - key: subrule-3.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-3
+    pinpoint: rule 29.06 (3) (d)
+    text: (d) secure the parties’ agreement to or give directions about a judge other than the trial judge
+      hearing and determining pre-trial or other preliminary applications;
+    text_sha256: 586299173c96f25ea5043cddbb7519e345b183fddfc54d4124561429e9313d0a
+    source_lines:
+    - 10
+  - key: subrule-3.clause-e
+    kind: clause
+    label: (e)
+    parent_key: subrule-3
+    pinpoint: rule 29.06 (3) (e)
+    text: (e) secure the parties’ agreement or give directions about the manner in which decisions made
+      by a judge other than the trial judge on pre-trial or other preliminary applications are to be incorporated
+      into the record or other proceedings;
+    text_sha256: 7d810b6ee485a7087b913e25ec5859880f81ef02a9112ef8471c4f9f78abc20e
+    source_lines:
+    - 11
+  - key: subrule-3.clause-f
+    kind: clause
+    label: (f)
+    parent_key: subrule-3
+    pinpoint: rule 29.06 (3) (f)
+    text: (f) secure the parties’ agreement or give directions about the materials to be filed in support
+      of and in response to any pre-trial or other preliminary applications;
+    text_sha256: f5e1eecf9e5b8e46deb86cd6fd8cc3ef236fa0549860d0d34507c12f55f2f2ad
+    source_lines:
+    - 12
+  - key: subrule-3.clause-g
+    kind: clause
+    label: (g)
+    parent_key: subrule-3
+    pinpoint: rule 29.06 (3) (g)
+    text: (g) establish a schedule for the service and filing of any materials required for any pre-trial
+      or other preliminary applications;
+    text_sha256: 66fc950914e2e92e4d3ab85bf83c3bbea0d2deb455cd3622de2751dc033ace81
+    source_lines:
+    - 13
+  - key: subrule-3.clause-h
+    kind: clause
+    label: (h)
+    parent_key: subrule-3
+    pinpoint: rule 29.06 (3) (h)
+    text: (h) secure the parties’ agreement to or give directions about admissions of fact or other agreements
+      about issues of fact and the attendances of witnesses on issues not in dispute;
+    text_sha256: 34ec3cfb0c0072753b215ef8c38c78fa3d53ed3183f81c2693e9f695af14fa7c
+    source_lines:
+    - 14
+  - key: subrule-3.clause-i
+    kind: clause
+    label: (i)
+    parent_key: subrule-3
+    pinpoint: rule 29.06 (3) (i)
+    text: (i) require the prosecutor to provide a list of the names of the persons who will or may be
+      called as witnesses for the prosecution;
+    text_sha256: 43c8a7326f497369d932f8f319e5130f40dbdf0b57bad0c672dc99e938b65833
+    source_lines:
+    - 15
+  - key: subrule-3.clause-j
+    kind: clause
+    label: (j)
+    parent_key: subrule-3
+    pinpoint: rule 29.06 (3) (j)
+    text: (j) secure the parties’ agreement or give directions about any interpreters or technological
+      equipment required in the proceedings and make arrangements through court personnel to ensure such
+      requirements are met;
+    text_sha256: 25d590cfd6e81e074c5d635fd662251b13cbc37a9f325c874bf4189bad2e7b29
+    source_lines:
+    - 16
+  - key: subrule-3.clause-k
+    kind: clause
+    label: (k)
+    parent_key: subrule-3
+    pinpoint: rule 29.06 (3) (k)
+    text: (k) secure the parties’ agreement to or give directions about the manner in which evidence may
+      be presented at trial to assist its comprehension by jurors;
+    text_sha256: d60d367dec1f21e01c53f55a9a456ad948c022bc860e0112e11b7d1933c06931
+    source_lines:
+    - 17
+  - key: subrule-3.clause-l
+    kind: clause
+    label: (l)
+    parent_key: subrule-3
+    pinpoint: rule 29.06 (3) (l)
+    text: (l) identify contested issues of fact and law and explore methods to resolve them; and,
+    text_sha256: 45208699f2955809297e1b1d88beabc0fc448c312fec98e23cd56e56b7d312b3
+    source_lines:
+    - 18
+  - key: subrule-3.clause-m
+    kind: clause
+    label: (m)
+    parent_key: subrule-3
+    pinpoint: rule 29.06 (3) (m)
+    text: (m) recommend the appointment of a case management judge under rule 29A or 29B.
+    text_sha256: b5e2872dea727299e75c0a80782bc2c5aaad12407670ec17b40d61a8ba47daf7
+    source_lines:
+    - 19
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 29.06 (4)
+    heading: Role of Trial Judge
+    heading_source_line: 20
+    text: (4) Any directions given by the case supervision judge are subject to revision by the judge
+      presiding in the proceedings according to the best interests of the administration of justice.
+    text_sha256: 7535a3db7ef6994326f1abf1bc62a20803f954136a2c79ab07e7982663fecb47
+    source_lines:
+    - 21
+as_of_date: &id001 2026-09-01
+verified_on: *id001
+verification_status: verified
+official_source: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf

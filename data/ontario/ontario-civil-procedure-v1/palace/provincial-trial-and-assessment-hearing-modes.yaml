@@ -1,0 +1,91 @@
+issue_id: issue.provincial-trial-and-assessment-hearing-modes
+name: Provincial trial and assessment hearing modes
+scope: >-
+  Province-wide in-person defaults for judge-alone and civil jury trials,
+  virtual judge-alone and hybrid or virtual-witness possibilities, and the
+  virtual default for specified assessment hearings under paragraph 56 (viii)
+  to (x).
+aliases:
+  - Ontario judge-alone trial in-person default
+  - virtual civil trial party consent court approval
+  - civil jury trial in-person appearance
+  - hybrid trial or virtual witness
+  - solicitor fee assessment virtual hearing
+stages:
+  - identifying the expected trial or assessment hearing mode
+postures:
+  - a judge-alone civil trial is scheduled
+  - all parties seek a virtual judge-alone trial
+  - a civil jury trial is scheduled
+  - a party seeks a hybrid trial or virtual witness
+  - solicitor fees or judge-referred costs will be assessed
+entry_cues:
+  - judge-alone trial appearance mode
+  - jury trial in person
+  - consent to virtual trial
+  - hybrid proceeding or virtual testimony
+  - assessment hearing virtual appearance
+governing_tests:
+  - Is the trial judge-alone or before a civil jury?
+  - If a virtual judge-alone trial is proposed, do all parties consent?
+  - Has the court approved the virtual judge-alone trial?
+  - Is a hybrid trial or virtual witness requested for consideration?
+  - Is the hearing an assessment for solicitor fees or judge-referred costs?
+factual_forks:
+  - Judge-alone and civil jury trials default to in person.
+  - A virtual judge-alone trial requires all-party consent and court approval.
+  - Hybrid proceedings and virtual witnesses remain possibilities for either trial type.
+  - The specified assessment hearings default to virtual.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.provincial-civil-hearing-mode-framework
+  - relation: affects
+    target_kind: issue
+    target_id: issue.trial-attendance-and-adjournment
+  - relation: affects
+    target_kind: issue
+    target_id: issue.trial-witness-attendance
+  - relation: affects
+    target_kind: issue
+    target_id: issue.costs-assessment-initiation
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-civil-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-civil-pd-50
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-civil-pd-51-to-54
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-civil-pd-55
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-civil-pd-56-framework
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-civil-pd-56-8-to-9
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-civil-pd-56-10
+completeness_items:
+  - Judge-alone and civil jury in-person defaults.
+  - All-party consent and court approval for a virtual judge-alone trial.
+  - Hybrid and virtual-witness possibilities for both trial types.
+  - Virtual default for solicitor-fee and judge-referred costs assessments.
+  - Common provincial discretion and regional-overlay qualifications.
+limits:
+  - >-
+    This room does not select a trial mode, establish consent, decide court
+    approval, assess a witness request, or classify another hearing.
+  - >-
+    It does not schedule or conduct a trial or assessment, determine jury
+    entitlement, assess costs, or provide virtual connection details.
+coverage: reviewed
+as_of_date: 2026-03-17
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/filing-procedures/provincial/consolidated-civil-provincial-practice-direction/#3_Presumptive_Guidelines

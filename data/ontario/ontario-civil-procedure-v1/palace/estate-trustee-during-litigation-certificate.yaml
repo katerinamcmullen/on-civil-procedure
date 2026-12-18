@@ -1,0 +1,51 @@
+issue_id: issue.estate-trustee-during-litigation-certificate
+name: Estate trustee during litigation certificate
+scope: >-
+  The appointment order, security, additional material, and certificate for an
+  estate trustee during litigation under Rule 74.10.
+aliases:
+  - Rule 74.10 estate trustee during litigation
+  - administrator pending estate action certificate
+  - litigation estate trustee appointment order
+stages:
+  - after appointment during litigation
+  - applying for the certificate
+  - issuing the certificate
+postures:
+  - the court has appointed the applicant as trustee during litigation
+  - security or additional court-directed material is required
+entry_cues:
+  - copy of order appointing trustee during litigation
+  - security under Estates Act
+  - court-directed material and prescribed certificate
+governing_tests:
+  - Is there an order appointing the applicant as estate trustee during litigation?
+  - Is a copy of that order included with the application?
+  - Has required security and any additional court-directed material been supplied?
+  - Does the resulting certificate use the prescribed appointment-certificate form?
+factual_forks:
+  - The certificate application depends on an existing appointment order.
+  - Security and additional material depend on the referenced Act and any court direction.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.estate-non-contentious-definitions
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-74.10
+completeness_items:
+  - Appointment order, required security, and additional court-directed material under subrule 74.10 (1).
+  - Prescribed certificate under subrule 74.10 (2).
+limits:
+  - >-
+    This room does not decide whether a litigation appointment is needed,
+    interpret the order, determine powers, security, or additional material, or
+    address the merits of the estate litigation.
+  - >-
+    It does not seek an appointment order, provide security, issue a
+    certificate, or model the prescribed forms or Estates Act.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK679

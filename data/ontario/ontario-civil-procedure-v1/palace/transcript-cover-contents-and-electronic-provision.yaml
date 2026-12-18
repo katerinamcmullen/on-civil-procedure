@@ -1,0 +1,57 @@
+issue_id: issue.transcript-cover-contents-and-electronic-provision
+name: Transcript cover, contents, and electronic provision
+scope: >-
+  Transcript cover-page and table-of-contents details plus electronic provision
+  and its commencement transition under Rule 4.09 (11) to (13).
+aliases:
+  - transcript cover page hearing examination judge lawyers
+  - transcript table contents witnesses jury charge reasons exhibits
+  - transcript ordered completed parties notified dates
+  - transcript provided electronic format transition Court of Appeal
+stages:
+  - completing and providing a transcript
+postures:
+  - a transcript of in-court or out-of-court evidence is finalized
+  - a transcript is served, filed, sent, or otherwise provided
+  - the proceeding's commencement date controls the electronic transition
+entry_cues:
+  - court title nature place date presiding officer and lawyers
+  - witness examinations jury charge reasons and exhibit page references
+  - order completion and notification dates
+  - electronic provision unless order or appellate exception
+governing_tests:
+  - Does the cover page contain every required identity and event detail?
+  - Does the table of contents identify each specified event and page?
+  - Are the three transcript-production dates stated at the foot of the page?
+  - Does the proceeding fall within the commencement transition?
+  - Does a court order or Court of Appeal proceeding displace electronic provision?
+factual_forks:
+  - The table of contents covers witness stages, jury-charge stages, reasons, and exhibits.
+  - Electronic provision applies only to proceedings within the stated commencement transition.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.transcript-layout-and-question-answer-format
+  - relation: affects
+    target_kind: issue
+    target_id: issue.case-center-scope-uploads-and-deadlines
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-4.09
+completeness_items:
+  - Every cover-page item under clause 4.09 (11) (a).
+  - Every table-of-contents item and production date under clause 4.09 (11) (b).
+  - >-
+    Electronic format, court-order and appellate exceptions, and transition
+    under subrules 4.09 (12) and (13).
+limits:
+  - >-
+    This room does not identify missing transcript events, calculate an operative
+    transition date, determine an exception, or verify electronic format.
+  - >-
+    It does not create, index, serve, file, send, or provide a transcript.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK49

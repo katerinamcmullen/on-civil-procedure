@@ -1,0 +1,63 @@
+issue_id: issue.default-judgment-remainder-interest-and-costs
+name: Default-judgment remainder, interest, and costs
+scope: >-
+  The effect of partial satisfaction, a pleaded nonstandard postjudgment rate,
+  and the registrar's ordinary and exceptional costs treatment under Rule
+  19.04 (4) to (6).
+aliases:
+  - partially paid default judgment remainder
+  - claimed postjudgment interest rate default judgment
+  - registrar Tariff A default costs
+  - costs determined on reference or assessment
+stages:
+  - settling the terms of registrar-signed default judgment
+postures:
+  - part of the claim has been satisfied
+  - a different postjudgment rate was claimed
+  - costs must be fixed or left for later determination
+entry_cues:
+  - unsatisfied remainder
+  - pleaded postjudgment rate differs from statutory rate
+  - Tariff A costs
+  - reference or assessment exception
+governing_tests:
+  - Has the claim been partially satisfied and what remains?
+  - Was a different postjudgment-interest rate claimed in the pleading?
+  - Does the registrar fix costs, or does reference or assessment apply?
+factual_forks:
+  - Partial satisfaction confines judgment to the remainder.
+  - A qualifying pleaded postjudgment rate carries into the judgment.
+  - Reference or assessment displaces immediate registrar fixing of costs.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.registrar-default-judgment-claim-categories
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.default-judgment-does-not-bar-other-relief
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.setting-aside-or-varying-default-judgment
+  - relation: affects
+    target_kind: issue
+    target_id: issue.costs-assessment-initiation
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-19.04
+completeness_items:
+  - The partial-satisfaction limit under subrule 19.04 (4).
+  - The pleaded-rate consequence under subrule (5).
+  - Ordinary costs fixing and both exceptions under subrule (6).
+limits:
+  - >-
+    This room does not determine satisfaction, calculate the remainder or
+    interest, interpret the applicable statutory rate or Tariff A, or quantify
+    costs.
+  - >-
+    It does not alter a judgment, fix or assess costs, conduct a reference,
+    collect payment, or make an order.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK165

@@ -1,0 +1,18 @@
+proposition_id: proposition.future-damages-gross-up-uses-fixed-income-assumption-and-formula
+statement: >-
+  For an award amount offsetting income tax on investment income, the court
+  shall assume the entire award is invested in fixed-income securities and use
+  g = (1 + i) / (1 + d) - 1, rounded to the nearest one-tenth per cent. The
+  nominal-rate input i uses the last-Wednesday-in-each-month Series V80691331
+  observations from March through August of the prior year, while d uses the
+  real-rate and later-period values specified by subrule 53.09 (2).
+role: governing
+authority_refs:
+  - authority_id: authority.rules-of-civil-procedure
+    provision_id: provision.rules-53.09
+issue_ids:
+  - issue.future-damages-and-prejudgment-interest
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK517

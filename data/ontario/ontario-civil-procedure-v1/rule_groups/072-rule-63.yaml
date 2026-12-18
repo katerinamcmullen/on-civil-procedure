@@ -1,0 +1,347 @@
+rule_group_id: rule-group.rules-63
+authority_id: authority.rules-of-civil-procedure
+number: '63'
+title: STAY PENDING APPEAL
+order: 72
+status: in_force
+official_locator: https://www.ontario.ca/laws/regulation/900194#BK628
+provisions:
+- number: '63.01'
+  title: Automatic Stay on Delivery of Notice of Appeal
+  order: 556
+  status: in_force
+  text: |-
+    Payment of Money
+    63.01 (1) The delivery of a notice of appeal from an interlocutory or final order stays, until the disposition of the appeal, any provision of the order for the payment of money, except a provision that awards support or enforces a support order. O. Reg. 465/93, s. 8.
+    Exception, Default Judgment
+    (2) The delivery of a notice of appeal from an order refusing to set aside a default judgment does not stay the default judgment, but it may be stayed by order and rule 63.02 applies as if the appeal were from the default judgment. O. Reg. 465/93, s. 8.
+    Eviction Order Under Residential Tenancies Act, 2006
+    (3) The delivery of a notice of appeal from an interlocutory or final order made under the Residential Tenancies Act, 2006 stays, until the disposition of the appeal, any provision of the order,
+    (a) declaring a tenancy agreement terminated or evicting a person; or
+    (b) terminating a member’s occupancy of a member unit in a non-profit housing co-operative and evicting the member. O. Reg. 43/14, s. 20 (2).
+    Co-operative Housing Orders
+    (4) The delivery of a notice of appeal from an interlocutory or final order made under the Co-operative Corporations Act stays, until the disposition of the appeal, any provision of the order declaring occupancy rights terminated or directing that a writ of possession issue. O. Reg. 465/93, s. 8.
+    Lifting Stay
+    (5) A judge of the court to which the appeal is taken may order, on such terms as are just, that the stay provided by subrule (1), (3) or (4) does not apply. O. Reg. 465/93, s. 8.
+  text_sha256: 8942bca7f5bea427451e542218a85cfaaa8fae2ca7280857ca3ca10b7eb525b6
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK629
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 63.01 (1)
+    heading: Payment of Money
+    heading_source_line: 1
+    text: 63.01 (1) The delivery of a notice of appeal from an interlocutory or final order stays, until
+      the disposition of the appeal, any provision of the order for the payment of money, except a provision
+      that awards support or enforces a support order. O. Reg. 465/93, s. 8.
+    text_sha256: afe1de474229b30d1bf6ec4f00065a6cccd7565ce2bf8f0c74b34b980ba032da
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 63.01 (2)
+    heading: Exception, Default Judgment
+    heading_source_line: 3
+    text: (2) The delivery of a notice of appeal from an order refusing to set aside a default judgment
+      does not stay the default judgment, but it may be stayed by order and rule 63.02 applies as if the
+      appeal were from the default judgment. O. Reg. 465/93, s. 8.
+    text_sha256: f07b56a789e1b36470a5d5626974e89b7c6dd5a6023872930738db33d8b84348
+    source_lines:
+    - 4
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 63.01 (3)
+    heading: Eviction Order Under Residential Tenancies Act, 2006
+    heading_source_line: 5
+    text: (3) The delivery of a notice of appeal from an interlocutory or final order made under the Residential
+      Tenancies Act, 2006 stays, until the disposition of the appeal, any provision of the order,
+    text_sha256: 87d0c375ffef99f9e581c571817b23a5fb039e5a2b83236cb1181cdf8b8ef369
+    source_lines:
+    - 6
+  - key: subrule-3.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-3
+    pinpoint: rule 63.01 (3) (a)
+    text: (a) declaring a tenancy agreement terminated or evicting a person; or
+    text_sha256: 9069cc59116f20f47b4b69002d51aa3ee753e712830e50889709bf9b07429d4a
+    source_lines:
+    - 7
+  - key: subrule-3.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-3
+    pinpoint: rule 63.01 (3) (b)
+    text: (b) terminating a member’s occupancy of a member unit in a non-profit housing co-operative and
+      evicting the member. O. Reg. 43/14, s. 20 (2).
+    text_sha256: 40fcdda116233cf473de39bdbf6bed52f4761d9f9c38e63c31c1a748314fb6f6
+    source_lines:
+    - 8
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 63.01 (4)
+    heading: Co-operative Housing Orders
+    heading_source_line: 9
+    text: (4) The delivery of a notice of appeal from an interlocutory or final order made under the Co-operative
+      Corporations Act stays, until the disposition of the appeal, any provision of the order declaring
+      occupancy rights terminated or directing that a writ of possession issue. O. Reg. 465/93, s. 8.
+    text_sha256: 9feb2a0abc61cc2a72fdf5d4d4e6c635dae644aacb99c8a10ee0ebe363f0975f
+    source_lines:
+    - 10
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 63.01 (5)
+    heading: Lifting Stay
+    heading_source_line: 11
+    text: (5) A judge of the court to which the appeal is taken may order, on such terms as are just,
+      that the stay provided by subrule (1), (3) or (4) does not apply. O. Reg. 465/93, s. 8.
+    text_sha256: 8415694890cafef9ec7797f5e02c83e315173e3db11b1e1084079bf9328ff216
+    source_lines:
+    - 12
+- number: '63.02'
+  title: Stay by Order
+  order: 557
+  status: in_force
+  text: |-
+    By Trial Court or Appeal Court
+    63.02 (1) An interlocutory or final order may be stayed on such terms as are just,
+    (a) by an order of the court whose decision is to be appealed;
+    (b) by an order of a judge of the court to which a motion for leave to appeal has been made or to which an appeal has been taken. O. Reg. 465/93, s. 8.
+    Expiry of Trial Court Stay
+    (2) A stay granted under clause (1) (a) expires if no notice of motion for leave to appeal or no notice of appeal, as the case may be, is delivered and the time for the delivery of the relevant notice has expired. O. Reg. 534/95, s. 7.
+    Setting aside or Varying Stay
+    (3) A stay granted under subrule (1) may be set aside or varied, on such terms as are just, by a judge of the court to which a motion for leave to appeal may be or has been made or to which an appeal may be or has been taken. O. Reg. 465/93, s. 8.
+    Support Order
+    (4) A party who obtains a stay of a support order shall obtain a certificate of stay under subrule 63.03 (4) and file it forthwith in the office of the Director of the Family Responsibility Office. O. Reg. 292/98, s. 2.
+  text_sha256: 3398520151d8e87dec5894c644823fd24f154a43e34a849f0a536f1aa0fc90cc
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK630
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 63.02 (1)
+    heading: By Trial Court or Appeal Court
+    heading_source_line: 1
+    text: 63.02 (1) An interlocutory or final order may be stayed on such terms as are just,
+    text_sha256: c8094c238dbdac339d3ecfa80569d8a70836767cb73a94d4a2746fb717fc7450
+    source_lines:
+    - 2
+  - key: subrule-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1
+    pinpoint: rule 63.02 (1) (a)
+    text: (a) by an order of the court whose decision is to be appealed;
+    text_sha256: ec6eb4e1fdabcb736c8720bcdd29b96a62f78e1563b4fba4b576d46f1c6132f0
+    source_lines:
+    - 3
+  - key: subrule-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1
+    pinpoint: rule 63.02 (1) (b)
+    text: (b) by an order of a judge of the court to which a motion for leave to appeal has been made
+      or to which an appeal has been taken. O. Reg. 465/93, s. 8.
+    text_sha256: a2a9011ceaff2f98fb7b542719e569153548445ac3771eda7b5eccdb9cb27908
+    source_lines:
+    - 4
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 63.02 (2)
+    heading: Expiry of Trial Court Stay
+    heading_source_line: 5
+    text: (2) A stay granted under clause (1) (a) expires if no notice of motion for leave to appeal or
+      no notice of appeal, as the case may be, is delivered and the time for the delivery of the relevant
+      notice has expired. O. Reg. 534/95, s. 7.
+    text_sha256: 1f9d6c1962958d72c10f9e840a52a52c96ac943dc7db6196dd7b6306fa984c40
+    source_lines:
+    - 6
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 63.02 (3)
+    heading: Setting aside or Varying Stay
+    heading_source_line: 7
+    text: (3) A stay granted under subrule (1) may be set aside or varied, on such terms as are just,
+      by a judge of the court to which a motion for leave to appeal may be or has been made or to which
+      an appeal may be or has been taken. O. Reg. 465/93, s. 8.
+    text_sha256: 754b134e0fe2d665e578d7e51f22aa0d07b75fc92b2da2638b2e50920d8dc56d
+    source_lines:
+    - 8
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 63.02 (4)
+    heading: Support Order
+    heading_source_line: 9
+    text: (4) A party who obtains a stay of a support order shall obtain a certificate of stay under subrule
+      63.03 (4) and file it forthwith in the office of the Director of the Family Responsibility Office.
+      O. Reg. 292/98, s. 2.
+    text_sha256: 001602f77bffb4fadf147ccc84e12f4778d9879ed40209cac06046031c1ddf65
+    source_lines:
+    - 10
+- number: '63.03'
+  title: Effect of Stay
+  order: 558
+  status: in_force
+  text: |-
+    Generally
+    63.03 (1) Where an order is stayed, no steps may be taken under the order or for its enforcement, except,
+    (a) by order of a judge of the court to which a motion for leave to appeal has been made or an appeal has been taken; or
+    (b) as provided in subrules (2) and (3). R.R.O. 1990, Reg. 194, r. 63.03 (1).
+    Entry of Order and Assessment of Costs
+    (2) A stay does not prevent the settling, issuing and entering of the order or the assessment of costs. R.R.O. 1990, Reg. 194, r. 63.03 (2); O. Reg. 12/24, s. 7.
+    Writ of Execution
+    (3) A stay does not prevent the issue of a writ of execution or the filing of the writ in a sheriff’s office or land registry office, but no instruction or direction to enforce the writ shall be given to a sheriff while the stay remains in effect. R.R.O. 1990, Reg. 194, r. 63.03 (3).
+    Certificate of Stay
+    (4) Where an order is stayed, the registrar of the court,
+    (a) that granted the stay; or
+    (b) to which an appeal has been taken,
+    shall issue, on requisition by a party to the appeal, a certificate of stay (Form 63A) and, when the certificate has been filed with the sheriff, the sheriff shall not commence or continue enforcement of the order until satisfied that the stay is no longer in effect. R.R.O. 1990, Reg. 194, r. 63.03 (4); O. Reg. 288/99, s. 22 (1).
+    (5) A requisition for a certificate of stay under subrule (4) shall state whether the stay is under subrule 63.01 (1) or by order under subrule 63.02 (1), and if by order, shall set out particulars of the order. R.R.O. 1990, Reg. 194, r. 63.03 (5); O. Reg. 288/99, s. 22 (2).
+    (5.1) If an order of the Landlord and Tenant Board is stayed under subsection 25 (1) of the Statutory Powers Procedure Act, the registrar of the court to which an appeal has been taken shall issue, on requisition by a party to the appeal, a certificate of stay (Form 63B) and, when the certificate has been filed with the sheriff, the sheriff shall not commence or continue enforcement of the order until satisfied that the stay is no longer in effect. O. Reg. 288/99, s. 22 (3); O. Reg. 43/14, s. 21 (1).
+    (5.2) A requisition for a certificate of stay under subrule (5.1) shall state that there is no order of the Landlord and Tenant Board that would prevent the automatic stay pending appeal. O. Reg. 288/99, s. 22 (3); O. Reg. 43/14, s. 21 (2).
+    Setting Aside Writ of Execution
+    (6) A judge of the court to which a motion for leave to appeal has been made or an appeal has been taken may set aside the issue or filing of a writ of execution where the moving party or appellant gives security satisfactory to the court. R.R.O. 1990, Reg. 194, r. 63.03 (6).
+  text_sha256: 58d7fff5a4e1eb523a7c82a8cfbb9f7ff7680f31dd2e4f4f8c17f6688adbd4e6
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK631
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 63.03 (1)
+    heading: Generally
+    heading_source_line: 1
+    text: 63.03 (1) Where an order is stayed, no steps may be taken under the order or for its enforcement,
+      except,
+    text_sha256: 592a54c2dfb70968964f81b8fa40c0af35d6a7e5e45510a4bfaebe020d154e61
+    source_lines:
+    - 2
+  - key: subrule-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1
+    pinpoint: rule 63.03 (1) (a)
+    text: (a) by order of a judge of the court to which a motion for leave to appeal has been made or
+      an appeal has been taken; or
+    text_sha256: 4d7b5a0ee26c5b0d32438744abc0b55b3af6ee8d1d1d367fe7c3df4b32f18658
+    source_lines:
+    - 3
+  - key: subrule-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1
+    pinpoint: rule 63.03 (1) (b)
+    text: (b) as provided in subrules (2) and (3). R.R.O. 1990, Reg. 194, r. 63.03 (1).
+    text_sha256: ada4857abbb065c27ec8d06f4141ea00fbab2458513476627cebd50e5679efea
+    source_lines:
+    - 4
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 63.03 (2)
+    heading: Entry of Order and Assessment of Costs
+    heading_source_line: 5
+    text: (2) A stay does not prevent the settling, issuing and entering of the order or the assessment
+      of costs. R.R.O. 1990, Reg. 194, r. 63.03 (2); O. Reg. 12/24, s. 7.
+    text_sha256: 378882c2f8ca25e20f1879a1358ed6fb676bd8b3c863f3a767db8e360c464601
+    source_lines:
+    - 6
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 63.03 (3)
+    heading: Writ of Execution
+    heading_source_line: 7
+    text: (3) A stay does not prevent the issue of a writ of execution or the filing of the writ in a
+      sheriff’s office or land registry office, but no instruction or direction to enforce the writ shall
+      be given to a sheriff while the stay remains in effect. R.R.O. 1990, Reg. 194, r. 63.03 (3).
+    text_sha256: 779528073d85ca9de7a6e561748580f817d3f9017dab638e795e52452da4af4c
+    source_lines:
+    - 8
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 63.03 (4)
+    heading: Certificate of Stay
+    heading_source_line: 9
+    text: |-
+      (4) Where an order is stayed, the registrar of the court,
+      shall issue, on requisition by a party to the appeal, a certificate of stay (Form 63A) and, when the certificate has been filed with the sheriff, the sheriff shall not commence or continue enforcement of the order until satisfied that the stay is no longer in effect. R.R.O. 1990, Reg. 194, r. 63.03 (4); O. Reg. 288/99, s. 22 (1).
+    text_sha256: 2d4206ad1f07cf98d02810fa96e4af400e9de86c194c859124bcda24742ce233
+    source_lines:
+    - 10
+    - 13
+  - key: subrule-4.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-4
+    pinpoint: rule 63.03 (4) (a)
+    text: (a) that granted the stay; or
+    text_sha256: b8f2e9b0d073bd3f680b290352191de5d3a326ad47ee840ebf7e737088d8a9f0
+    source_lines:
+    - 11
+  - key: subrule-4.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-4
+    pinpoint: rule 63.03 (4) (b)
+    text: (b) to which an appeal has been taken,
+    text_sha256: 7c9c14fb505c9f7e2ce4072685aaed715d1b45294a7a2d459d44c62bbc037d50
+    source_lines:
+    - 12
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 63.03 (5)
+    text: (5) A requisition for a certificate of stay under subrule (4) shall state whether the stay is
+      under subrule 63.01 (1) or by order under subrule 63.02 (1), and if by order, shall set out particulars
+      of the order. R.R.O. 1990, Reg. 194, r. 63.03 (5); O. Reg. 288/99, s. 22 (2).
+    text_sha256: 0af30eb12a78431e6f4b91cbd25a2185f163ebc2eca20cf2f68b8195462cc5c7
+    source_lines:
+    - 14
+  - key: subrule-5-1
+    kind: subrule
+    label: (5.1)
+    pinpoint: rule 63.03 (5.1)
+    text: (5.1) If an order of the Landlord and Tenant Board is stayed under subsection 25 (1) of the
+      Statutory Powers Procedure Act, the registrar of the court to which an appeal has been taken shall
+      issue, on requisition by a party to the appeal, a certificate of stay (Form 63B) and, when the certificate
+      has been filed with the sheriff, the sheriff shall not commence or continue enforcement of the order
+      until satisfied that the stay is no longer in effect. O. Reg. 288/99, s. 22 (3); O. Reg. 43/14,
+      s. 21 (1).
+    text_sha256: e2e5d9d5e0bbe97b9bbf784f257de273b54cbcc09bcb178948fab78cd4185899
+    source_lines:
+    - 15
+  - key: subrule-5-2
+    kind: subrule
+    label: (5.2)
+    pinpoint: rule 63.03 (5.2)
+    text: (5.2) A requisition for a certificate of stay under subrule (5.1) shall state that there is
+      no order of the Landlord and Tenant Board that would prevent the automatic stay pending appeal.
+      O. Reg. 288/99, s. 22 (3); O. Reg. 43/14, s. 21 (2).
+    text_sha256: f1fed7afd5049a573d1b3d7a40e9ff163234c385808eda1237e0838b9ef4253c
+    source_lines:
+    - 16
+  - key: subrule-6
+    kind: subrule
+    label: (6)
+    pinpoint: rule 63.03 (6)
+    heading: Setting Aside Writ of Execution
+    heading_source_line: 17
+    text: (6) A judge of the court to which a motion for leave to appeal has been made or an appeal has
+      been taken may set aside the issue or filing of a writ of execution where the moving party or appellant
+      gives security satisfactory to the court. R.R.O. 1990, Reg. 194, r. 63.03 (6).
+    text_sha256: 322869b57c00285b7c2b6c93615a4968e04f6c66a129a506b87485567948df63
+    source_lines:
+    - 18
+as_of_date: 2026-09-01
+verified_on: 2026-09-03
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK628

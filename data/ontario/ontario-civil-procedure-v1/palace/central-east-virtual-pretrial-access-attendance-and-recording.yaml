@@ -1,0 +1,62 @@
+issue_id: issue.central-east-virtual-pretrial-access-attendance-and-recording
+name: Central East virtual pre-trial access, attendance, and recording
+scope: >-
+  Central East Zoom-link timing, permitted pre-trial attendees, participant
+  recording prohibition, self-represented-party court-recording exception, and
+  judicial release gate.
+stages:
+  - joining and conducting a Central East virtual civil pre-trial
+postures:
+  - the pre-trial is one or two days away
+  - a person seeks to attend the pre-trial
+  - a participant or court staff member may record
+  - someone seeks a recording or transcript after the pre-trial
+factual_forks:
+  - The Zoom link is supplied through Case Center shortly before the event.
+  - Attendance is confined to the four listed participant groups.
+  - Participants cannot record the pre-trial.
+  - A self-represented party engages a narrow court-staff recording exception.
+  - Release of either the recording or transcript requires a judge's order.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: affects
+    target_kind: issue
+    target_id: issue.case-center-scope-uploads-and-deadlines
+  - relation: affects
+    target_kind: issue
+    target_id: issue.pretrial-attendance-authority-and-agenda
+  - relation: affects
+    target_kind: issue
+    target_id: issue.pretrial-confidentiality-and-presiding-judge-separation
+  - relation: affects
+    target_kind: issue
+    target_id: issue.provincial-conference-and-scheduling-hearing-modes
+  - relation: affects
+    target_kind: issue
+    target_id: issue.computation-and-extension-of-time
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-east-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-east-pd-132-to-134
+completeness_items:
+  - Zoom-link source and approximate one-to-two-day availability.
+  - Every permitted attendee category.
+  - Participant prohibition and complete self-represented-party exception.
+  - Judicial order gate for recording or transcript release.
+limits:
+  - >-
+    This room does not determine whether someone falls within a listed group,
+    whether court recording is needed, or whether release should be ordered.
+  - >-
+    It does not provide a Zoom link, admit participants, record, transcribe,
+    release materials, seek an order, or conduct the pre-trial.
+coverage: reviewed
+as_of_date: 2026-07-07
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-for-the-central-east-region/#d_Pre-trial_Virtual_Hearing_Information

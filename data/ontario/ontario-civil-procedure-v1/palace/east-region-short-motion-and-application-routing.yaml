@@ -1,0 +1,65 @@
+issue_id: issue.east-region-short-motion-and-application-routing
+name: East Region short motion and application routing
+scope: >-
+  The East Region time threshold, county motions-day route, immediate notice
+  filing and fee requirement, and strict-Rules boundary for short matters.
+stages:
+  - classifying and booking a short East Region motion or application
+postures:
+  - estimated argument is 60 minutes or less
+  - a local direction permits a threshold up to 120 minutes
+  - a motion date has just been booked
+factual_forks:
+  - The ordinary regional threshold is 60 minutes or less.
+  - A local direction may extend the threshold to 120 minutes or less.
+  - The applicable county's motions day and local practice control the return route.
+  - Booking is followed immediately by filing the notice and paying the fee.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.east-region-motion-and-application-confirmation
+  - relation: affects
+    target_kind: issue
+    target_id: issue.motion-county-and-hearing-date
+  - relation: affects
+    target_kind: issue
+    target_id: issue.application-place-date-and-counterapplication
+  - relation: affects
+    target_kind: issue
+    target_id: issue.motion-notice-filing-and-abandonment
+  - relation: affects
+    target_kind: issue
+    target_id: issue.computation-and-extension-of-time
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-east-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-east-pd-19-to-20-civil-part-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-east-pd-21-short-motion-and-application
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-east-pd-24-to-25-notice-and-rules
+completeness_items:
+  - Ordinary and locally extended short-matter thresholds.
+  - County motions-day, 10:00 a.m., contrary-direction, and local-practice qualifiers.
+  - Immediate notice filing and fee after booking.
+  - Strict application of Rules timelines.
+limits:
+  - >-
+    This room does not estimate argument time, identify a local threshold,
+    choose a county, calculate a timeline, or determine fee payment.
+  - >-
+    It does not book, file, pay, schedule, add a matter to a list, or conduct a
+    hearing.
+coverage: reviewed
+as_of_date: 2025-06-30
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/practice-direction-for-the-east-region/#B_Short_Applications_and_Motions

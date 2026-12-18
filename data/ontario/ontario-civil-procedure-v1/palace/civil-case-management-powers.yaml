@@ -1,0 +1,51 @@
+issue_id: issue.civil-case-management-powers
+name: Civil case management powers
+scope: >-
+  Timing, conference, registrar-order, timetable, directions, costs, and
+  initiative powers under Rule 77.04.
+aliases:
+  - Rule 77 case management judge powers
+  - amend timetable extend time set aside registrar order
+  - require parties to attend or join conference call
+stages:
+  - managing an assigned proceeding
+postures:
+  - a timetable or prescribed time requires adjustment
+  - a registrar order or case conference requires intervention
+  - non-compliance or another management issue arises
+entry_cues:
+  - extend or abridge time
+  - adjourn case conference
+  - orders terms directions and costs
+  - court-initiated appearance or conference call
+governing_tests:
+  - Which listed management power addresses the issue?
+  - Is a court-initiated appearance or conference call required?
+  - Does another Rule 77 power also apply?
+factual_forks:
+  - The listed powers supplement rather than replace other Rule 77 powers.
+  - A judge or associate judge may initiate attendance to address non-compliance.
+edges:
+  - relation: affects
+    target_kind: issue
+    target_id: issue.case-managed-motions
+  - relation: affects
+    target_kind: issue
+    target_id: issue.case-management-conferences
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-77.04
+completeness_items:
+  - Listed powers under subrule 77.04 (1).
+  - Court-initiated attendance and cumulative powers under subrules 77.04 (2) and (3).
+limits:
+  - >-
+    This room does not decide whether or how a discretionary power should be
+    exercised or calculate an amended time.
+  - >-
+    It does not change an order or timetable, convene attendance, or award costs.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK752

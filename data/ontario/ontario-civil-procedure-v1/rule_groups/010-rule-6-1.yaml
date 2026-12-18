@@ -1,0 +1,113 @@
+rule_group_id: rule-group.rules-6.1
+authority_id: authority.rules-of-civil-procedure
+number: '6.1'
+title: SEPARATE HEARINGS
+order: 10
+status: in_force
+official_locator: https://www.ontario.ca/laws/regulation/900194#BK65
+provisions:
+- number: 6.1.01
+  title: Separate Hearings
+  order: 56
+  status: in_force
+  text: |-
+    6.1.01 (1) The court may order a separate hearing on one or more issues in a proceeding, including separate hearings on the issues of liability and damages,
+    (a) on a party’s motion, with or without the consent of the other parties; or
+    (b) at a conference under Rule 50, with the consent of the parties. O. Reg. 175/24, s. 1.
+    (2) In determining whether to order a separate hearing, the court shall consider,
+    (a) whether ordering a separate hearing will dispose of some or all of the issues, shorten or simplify the rest of the proceeding or result in a substantial saving of costs;
+    (b) whether the issues are clearly severable and can be heard separately without unduly repeating evidence or risking inconsistent findings of fact;
+    (c) whether ordering a separate hearing would unduly prejudice or advantage a party, including the impact on any counterclaim, crossclaim or third or subsequent party claim or, in cases where a jury notice has been delivered, on a party’s election to have the action heard by a jury;
+    (d) the impact of ordering a separate hearing at the applicable stage in the proceeding; and
+    (e) any other relevant matter. O. Reg. 175/24, s. 1.
+  text_sha256: a1f8bec5e7be7dec8480559aa4b1369f3cf6dfde09ab4a9bf20cb6de5741d8e1
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK66
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 6.1.01 (1)
+    text: 6.1.01 (1) The court may order a separate hearing on one or more issues in a proceeding, including
+      separate hearings on the issues of liability and damages,
+    text_sha256: 7db0c5ba86d2753360dacbb942d112efeeeebfe427f9a563eeff3710365132ed
+    source_lines:
+    - 1
+  - key: subrule-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1
+    pinpoint: rule 6.1.01 (1) (a)
+    text: (a) on a party’s motion, with or without the consent of the other parties; or
+    text_sha256: cc6abe52ffbb5bd6e6b0683fdc2163c4407f4a9039850fabd69e28e344bc8b3f
+    source_lines:
+    - 2
+  - key: subrule-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1
+    pinpoint: rule 6.1.01 (1) (b)
+    text: (b) at a conference under Rule 50, with the consent of the parties. O. Reg. 175/24, s. 1.
+    text_sha256: 0db476e3e34bb09a33c25e9c21a84c162dfb34ec2808666b81b9a4f24d972a55
+    source_lines:
+    - 3
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 6.1.01 (2)
+    text: (2) In determining whether to order a separate hearing, the court shall consider,
+    text_sha256: 0936ff85f3bd7211e3e8d03f36fe4e8ec620e1d6bf7411af70a17f582f4f40eb
+    source_lines:
+    - 4
+  - key: subrule-2.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-2
+    pinpoint: rule 6.1.01 (2) (a)
+    text: (a) whether ordering a separate hearing will dispose of some or all of the issues, shorten or
+      simplify the rest of the proceeding or result in a substantial saving of costs;
+    text_sha256: 7017348436097a78af74cbe7459d607dbed1ced02f83a11430f37f6c053c3e46
+    source_lines:
+    - 5
+  - key: subrule-2.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-2
+    pinpoint: rule 6.1.01 (2) (b)
+    text: (b) whether the issues are clearly severable and can be heard separately without unduly repeating
+      evidence or risking inconsistent findings of fact;
+    text_sha256: 388cfb2eb3fd4473e410f290aa94e63f5344cc1d26507870b1b88f41abd242ae
+    source_lines:
+    - 6
+  - key: subrule-2.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-2
+    pinpoint: rule 6.1.01 (2) (c)
+    text: (c) whether ordering a separate hearing would unduly prejudice or advantage a party, including
+      the impact on any counterclaim, crossclaim or third or subsequent party claim or, in cases where
+      a jury notice has been delivered, on a party’s election to have the action heard by a jury;
+    text_sha256: b98cf1c20ffe6b9404d140038aaa7b32e3d54f4162cb4dfb56d30c03fd07f73c
+    source_lines:
+    - 7
+  - key: subrule-2.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-2
+    pinpoint: rule 6.1.01 (2) (d)
+    text: (d) the impact of ordering a separate hearing at the applicable stage in the proceeding; and
+    text_sha256: 30a6bd9a98e41ba8a87825ff126e29c4e603c2aea62c2e8530e0bd214f4b221f
+    source_lines:
+    - 8
+  - key: subrule-2.clause-e
+    kind: clause
+    label: (e)
+    parent_key: subrule-2
+    pinpoint: rule 6.1.01 (2) (e)
+    text: (e) any other relevant matter. O. Reg. 175/24, s. 1.
+    text_sha256: 3de4fa443aea467c66a7594e9aa7c263b0c8625d7a0fb5218784974e11907076
+    source_lines:
+    - 9
+as_of_date: 2026-09-01
+verified_on: 2026-09-03
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK65

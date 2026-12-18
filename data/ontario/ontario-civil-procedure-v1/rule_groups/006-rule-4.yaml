@@ -1,0 +1,3139 @@
+rule_group_id: rule-group.rules-4
+authority_id: authority.rules-of-civil-procedure
+number: '4'
+title: COURT DOCUMENTS
+order: 6
+status: in_force
+official_locator: https://www.ontario.ca/laws/regulation/900194#BK33
+provisions:
+- number: '4.01'
+  title: Document Standards
+  order: 29
+  status: in_force
+  text: |-
+    4.01 A document in writing in a proceeding shall meet the following standards:
+    1. In the case of a document in paper format,
+    i. the text shall be printed, typed, written or reproduced legibly, with double spaces between the lines and a margin of approximately 40 millimetres on the left-hand side,
+    ii. the characters used shall be of at least 12 point or 10 pitch size,
+    iii. good quality white paper or good quality near white recycled paper 216 millimetres by 279 millimetres shall be used, and
+    iv. text may appear on one side or on both sides of the paper.
+    2. In the case of a document that is filed or submitted in electronic format using software authorized by the Ministry of the Attorney General for the purpose, the document must meet,
+    i. the requirements set out in subparagraph 1 i and ii, and
+    ii. any requirements specified by the authorized software. O. Reg. 689/20, s. 2.
+  text_sha256: e91db7286aad760b8908990e7101e258213b69216ae02e5687a1108e543ac438
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK34
+  root_source_lines:
+  - 1
+  passages:
+  - key: paragraph-1
+    kind: paragraph
+    label: '1.'
+    pinpoint: rule 4.01, paragraph 1
+    text: 1. In the case of a document in paper format,
+    text_sha256: 981b0fa86b4dd2f2a1d32da18f6ed85084432e76f6795bec93cb6c778b113c4a
+    source_lines:
+    - 2
+  - key: paragraph-1.paragraph-i
+    kind: paragraph
+    label: i.
+    parent_key: paragraph-1
+    pinpoint: rule 4.01, paragraph 1/i
+    text: i. the text shall be printed, typed, written or reproduced legibly, with double spaces between
+      the lines and a margin of approximately 40 millimetres on the left-hand side,
+    text_sha256: 18cc7dc1dc3d7ff0dfba994973327d24d66da929d3a838f867bfb2cf217f409e
+    source_lines:
+    - 3
+  - key: paragraph-1.paragraph-ii
+    kind: paragraph
+    label: ii.
+    parent_key: paragraph-1
+    pinpoint: rule 4.01, paragraph 1/ii
+    text: ii. the characters used shall be of at least 12 point or 10 pitch size,
+    text_sha256: 231c462e093ba34afbfc5a5a0ddae346c781af37a5db99c7fa2117d481595566
+    source_lines:
+    - 4
+  - key: paragraph-1.paragraph-iii
+    kind: paragraph
+    label: iii.
+    parent_key: paragraph-1
+    pinpoint: rule 4.01, paragraph 1/iii
+    text: iii. good quality white paper or good quality near white recycled paper 216 millimetres by 279
+      millimetres shall be used, and
+    text_sha256: 591122b41ed53e237e462b73a3be34aecce7ee6f7cc6c0b626850646668735a3
+    source_lines:
+    - 5
+  - key: paragraph-1.paragraph-iv
+    kind: paragraph
+    label: iv.
+    parent_key: paragraph-1
+    pinpoint: rule 4.01, paragraph 1/iv
+    text: iv. text may appear on one side or on both sides of the paper.
+    text_sha256: a9ad2e2f202a22846de860f19e7d5cff19287a1c2c25c6d68baeebf9549ed69a
+    source_lines:
+    - 6
+  - key: paragraph-2
+    kind: paragraph
+    label: '2.'
+    pinpoint: rule 4.01, paragraph 2
+    text: 2. In the case of a document that is filed or submitted in electronic format using software
+      authorized by the Ministry of the Attorney General for the purpose, the document must meet,
+    text_sha256: 57801c3c2a0e21b21838548437a4da9a0d931bb573634b3b86ede56da9c55813
+    source_lines:
+    - 7
+  - key: paragraph-2.paragraph-i
+    kind: paragraph
+    label: i.
+    parent_key: paragraph-2
+    pinpoint: rule 4.01, paragraph 2/i
+    text: i. the requirements set out in subparagraph 1 i and ii, and
+    text_sha256: b4bce331a18f65125396df5b2356042ae334f7021fa746e3b0841e33f4018016
+    source_lines:
+    - 8
+  - key: paragraph-2.paragraph-ii
+    kind: paragraph
+    label: ii.
+    parent_key: paragraph-2
+    pinpoint: rule 4.01, paragraph 2/ii
+    text: ii. any requirements specified by the authorized software. O. Reg. 689/20, s. 2.
+    text_sha256: 9354200e939548ecf50cd9431c563479efcf52e7dde79d5531046d03f510a97c
+    source_lines:
+    - 9
+- number: 4.01.1
+  title: Electronic Signatures
+  order: 30
+  status: in_force
+  text: |-
+    4.01.1 (1) In this rule,
+    “electronic signature” means electronic information that a person creates or adopts in order to sign a document and that is in, attached to or associated with the document. O. Reg. 689/20, s. 3.
+    Electronic Signatures Permitted
+    (2) A document that may or must be signed by the court, a registrar, a judge or an officer under these rules may be signed with an electronic signature. O. Reg. 689/20, s. 3.
+  text_sha256: 1efedf1aee2d8f300d6578a845e1f319f6c9b69fbfdcd54f32390886042c5c01
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK35
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 4.01.1 (1)
+    text: 4.01.1 (1) In this rule,
+    text_sha256: d62fefca6685b8eda326ab7ce0b243042c5689454495ec0992cebf70a5d08772
+    source_lines:
+    - 1
+  - key: subrule-1.definition-electronic-signature
+    kind: definition
+    label: electronic signature
+    parent_key: subrule-1
+    pinpoint: rule 4.01.1 (1), definition “electronic signature”
+    text: “electronic signature” means electronic information that a person creates or adopts in order
+      to sign a document and that is in, attached to or associated with the document. O. Reg. 689/20,
+      s. 3.
+    text_sha256: 3d599480eb7bda2a62b740cc91413b4f98a3470945e7437bbe6edd1444e52c46
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 4.01.1 (2)
+    heading: Electronic Signatures Permitted
+    heading_source_line: 3
+    text: (2) A document that may or must be signed by the court, a registrar, a judge or an officer under
+      these rules may be signed with an electronic signature. O. Reg. 689/20, s. 3.
+    text_sha256: 52f548d410b6d0d300f506f528026ae4d1819898b26db3ab4fe607230e556082
+    source_lines:
+    - 4
+- number: '4.02'
+  title: Contents
+  order: 31
+  status: in_force
+  text: |-
+    General Heading
+    4.02 (1) Every document in a proceeding shall have a heading in accordance with Form 4A (actions) or 4B (applications) that sets out,
+    (a) the name of the court and the court file number; and
+    (b) the title of the proceeding in accordance with rule 14.06 (action or application), but in a document other than an originating process, pleading, record, order or report, where there are more than two parties to the proceeding, a short title showing the names of the first party on each side followed by the words “and others” may be used. R.R.O. 1990, Reg. 194, r. 4.02 (1); O. Reg. 131/04, s. 3.
+    (1.1) Clause (1) (b) does not apply to documents in a proceeding under Rule 74, 74.1 or 75. O. Reg. 484/94, s. 3; O. Reg. 111/21, s. 1.
+    Body of Document
+    (2) Every document in a proceeding shall contain,
+    (a) the title of the document;
+    (b) its date;
+    (c) where the document is filed by a party and not issued by a registrar or is an originating process, the name, address and telephone number of the lawyer filing the document or, where a party acts in person, his or her name, address for service and telephone number; and
+    (d) where the document is issued by a registrar, the address of the court office in which the proceeding was commenced or, in the case of an application to the Divisional Court, the address of the court office in the place where the application is to be heard. R.R.O. 1990, Reg. 194, r. 4.02 (2); O. Reg. 575/07, s. 1; O. Reg. 248/21, s. 13.
+    Backsheet
+    (3) Every document in a proceeding shall have a backsheet in accordance with Form 4C that sets out,
+    (a) the short title of the proceeding;
+    (b) the name of the court and the court file number;
+    (c) in the case of an affidavit, the deponent’s name and the date when he or she swore it;
+    (d) the location of the court office in which the proceeding was commenced;
+    (e) the title of the document;
+    (f) if a lawyer is serving or filing the document, the lawyer’s name, address, telephone number, email address and law society membership number;
+    (g) if a party is acting in person, his or her name, address for service, telephone number and email address (if any); and
+    (h) if the document is to be served, the email address, if known, of the person on whom the document is to be served. R.R.O. 1990, Reg. 194, r. 4.02 (3); O. Reg. 333/96, s. 1 (1); O. Reg. 457/01, s. 1; O. Reg. 575/07, s. 1; O. Reg. 281/16, s. 1; O. Reg. 689/20, s. 4; O. Reg. 248/21, s. 13.
+    (4) Revoked: O. Reg. 333/96, s. 1 (2).
+  text_sha256: b10a6271653c124f65b756d8046f4871a5ce53210566f3ccc3519afc59be3068
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK36
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 4.02 (1)
+    heading: General Heading
+    heading_source_line: 1
+    text: 4.02 (1) Every document in a proceeding shall have a heading in accordance with Form 4A (actions)
+      or 4B (applications) that sets out,
+    text_sha256: d4eaee4d7150bf11edfc11120f5f235dcc993ce01cb7182e4006402a93562383
+    source_lines:
+    - 2
+  - key: subrule-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1
+    pinpoint: rule 4.02 (1) (a)
+    text: (a) the name of the court and the court file number; and
+    text_sha256: aa94b9c071f55b54e44b29919c9bad30b859ad38597dea40f588932b9dd9a6cd
+    source_lines:
+    - 3
+  - key: subrule-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1
+    pinpoint: rule 4.02 (1) (b)
+    text: (b) the title of the proceeding in accordance with rule 14.06 (action or application), but in
+      a document other than an originating process, pleading, record, order or report, where there are
+      more than two parties to the proceeding, a short title showing the names of the first party on each
+      side followed by the words “and others” may be used. R.R.O. 1990, Reg. 194, r. 4.02 (1); O. Reg.
+      131/04, s. 3.
+    text_sha256: 5bdf48fa0c02b4e6630564befb8287d905445ecd042add527dc1682d4dbaa6ff
+    source_lines:
+    - 4
+  - key: subrule-1-1
+    kind: subrule
+    label: (1.1)
+    pinpoint: rule 4.02 (1.1)
+    text: (1.1) Clause (1) (b) does not apply to documents in a proceeding under Rule 74, 74.1 or 75.
+      O. Reg. 484/94, s. 3; O. Reg. 111/21, s. 1.
+    text_sha256: d348baef38616443ba1e1a1eb1b7341fbec2a3c9b77f75a446e506482fcce69c
+    source_lines:
+    - 5
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 4.02 (2)
+    heading: Body of Document
+    heading_source_line: 6
+    text: (2) Every document in a proceeding shall contain,
+    text_sha256: 3d3b0c94a64f86e5d2ecd853ffe2581244d289081072727854245fbef91bbc29
+    source_lines:
+    - 7
+  - key: subrule-2.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-2
+    pinpoint: rule 4.02 (2) (a)
+    text: (a) the title of the document;
+    text_sha256: c2c88e30e436efa68193cf33304cd0b8da513be3a159372e403a66ae28431462
+    source_lines:
+    - 8
+  - key: subrule-2.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-2
+    pinpoint: rule 4.02 (2) (b)
+    text: (b) its date;
+    text_sha256: e4b01a4aae93192a7b1760a69eb979b080b4f809c70dacecd757916ed73c0d8f
+    source_lines:
+    - 9
+  - key: subrule-2.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-2
+    pinpoint: rule 4.02 (2) (c)
+    text: (c) where the document is filed by a party and not issued by a registrar or is an originating
+      process, the name, address and telephone number of the lawyer filing the document or, where a party
+      acts in person, his or her name, address for service and telephone number; and
+    text_sha256: 6240927d984594b8af6c53b138154adeb9297ab882a816d3d0c511c8e50f5752
+    source_lines:
+    - 10
+  - key: subrule-2.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-2
+    pinpoint: rule 4.02 (2) (d)
+    text: (d) where the document is issued by a registrar, the address of the court office in which the
+      proceeding was commenced or, in the case of an application to the Divisional Court, the address
+      of the court office in the place where the application is to be heard. R.R.O. 1990, Reg. 194, r.
+      4.02 (2); O. Reg. 575/07, s. 1; O. Reg. 248/21, s. 13.
+    text_sha256: 91bd35c8a9f134dde1c3ab7ce30e6edf180788d5e5ceab9a555e3e5de7da42a0
+    source_lines:
+    - 11
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 4.02 (3)
+    heading: Backsheet
+    heading_source_line: 12
+    text: (3) Every document in a proceeding shall have a backsheet in accordance with Form 4C that sets
+      out,
+    text_sha256: 6425a5d640dbd52480be3d90b79c2efc4b5bdc5ad4a57f74006d62f2dc3a1989
+    source_lines:
+    - 13
+  - key: subrule-3.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-3
+    pinpoint: rule 4.02 (3) (a)
+    text: (a) the short title of the proceeding;
+    text_sha256: ed9cbe50708d028432643af4c636cb5edd0310d293f80170435c242f3a9b9e91
+    source_lines:
+    - 14
+  - key: subrule-3.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-3
+    pinpoint: rule 4.02 (3) (b)
+    text: (b) the name of the court and the court file number;
+    text_sha256: b4ceff743e34cbaccce3cf39d9199414ef99d9e8f7d19196591280f591a2730a
+    source_lines:
+    - 15
+  - key: subrule-3.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-3
+    pinpoint: rule 4.02 (3) (c)
+    text: (c) in the case of an affidavit, the deponent’s name and the date when he or she swore it;
+    text_sha256: cc762964a72ec9e19cc487c75dfbf87fbcf65d465fc3bc2275e9e89a2e8b3c24
+    source_lines:
+    - 16
+  - key: subrule-3.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-3
+    pinpoint: rule 4.02 (3) (d)
+    text: (d) the location of the court office in which the proceeding was commenced;
+    text_sha256: d9d4d4ba797672e4b37b6d5ef559a5d275c32e3b5377b79f0cc06fc035142573
+    source_lines:
+    - 17
+  - key: subrule-3.clause-e
+    kind: clause
+    label: (e)
+    parent_key: subrule-3
+    pinpoint: rule 4.02 (3) (e)
+    text: (e) the title of the document;
+    text_sha256: ef525518bcdd0c4bcdbaa51a65d706f98df72e9d53810fee10207c1ec322739e
+    source_lines:
+    - 18
+  - key: subrule-3.clause-f
+    kind: clause
+    label: (f)
+    parent_key: subrule-3
+    pinpoint: rule 4.02 (3) (f)
+    text: (f) if a lawyer is serving or filing the document, the lawyer’s name, address, telephone number,
+      email address and law society membership number;
+    text_sha256: 5ba26fd8298febf435cd8c028d79da9608a9880d411c9fac4bb39b09f32ff6ba
+    source_lines:
+    - 19
+  - key: subrule-3.clause-g
+    kind: clause
+    label: (g)
+    parent_key: subrule-3
+    pinpoint: rule 4.02 (3) (g)
+    text: (g) if a party is acting in person, his or her name, address for service, telephone number and
+      email address (if any); and
+    text_sha256: c34de618fd02f5d4759b9f758ed99353fd55312e9ea483c4a0f37e27bd5d0385
+    source_lines:
+    - 20
+  - key: subrule-3.clause-h
+    kind: clause
+    label: (h)
+    parent_key: subrule-3
+    pinpoint: rule 4.02 (3) (h)
+    text: (h) if the document is to be served, the email address, if known, of the person on whom the
+      document is to be served. R.R.O. 1990, Reg. 194, r. 4.02 (3); O. Reg. 333/96, s. 1 (1); O. Reg.
+      457/01, s. 1; O. Reg. 575/07, s. 1; O. Reg. 281/16, s. 1; O. Reg. 689/20, s. 4; O. Reg. 248/21,
+      s. 13.
+    text_sha256: d89010c569da8402f4c4b9d5f62a1c545d74d7d0a283be12d7ea7b342b9c820f
+    source_lines:
+    - 21
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 4.02 (4)
+    text: '(4) Revoked: O. Reg. 333/96, s. 1 (2).'
+    text_sha256: d69317f38678dfbae08567a2fcc1689f49253c68ed4d46f07f19be3fd9410ec8
+    source_lines:
+    - 22
+- number: 4.02.1
+  title: Bilingual Documents
+  order: 32
+  status: in_force
+  text: 4.02.1 A pleading or any other document written in French that may be filed under section 126
+    of the Courts of Justice Act may also include a version of all or part of the text written in English.
+    O. Reg. 584/17, s. 1.
+  text_sha256: 216bf491103b60505aedd4e99b172fa909c59848adc20a05d4624b1268c369ff
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK37
+- number: '4.03'
+  title: Certified Copies of Court Documents
+  order: 33
+  status: in_force
+  text: |-
+    4.03 (1) The registrar shall provide a certified copy of a document that is in the court file to a person who is entitled to see the document under section 137 of the Courts of Justice Act, if the person files a requisition (Form 4E) and pays the prescribed fee, if any. O. Reg. 689/20, s. 5.
+    Certified Copy in Electronic Format
+    (2) The registrar may provide a certified copy in electronic format of a document that is in the court file. O. Reg. 689/20, s. 5.
+    Valid Certification
+    (3) For the purposes of these rules, a copy of a document is validly certified under this rule if,
+    (a) the copy bears the registrar’s signature and the date of certification; and
+    (b) in the case of a copy that is provided in electronic format, the copy accurately reproduces the information set out in the document, even if the way in which information is displayed in the document and in the copy differs. O. Reg. 689/20, s. 5.
+    Printed Version of Electronic Certified Copy may be Used
+    (4) If a certified copy of a document is provided by the registrar in electronic format, a requirement under these rules that a person provide a certified copy of a document to another person in paper format may be satisfied by printing the electronic certified copy by any means that produces the document in paper format and providing the printed version of the certified copy. O. Reg. 689/20, s. 5.
+  text_sha256: 8d068b3e8dd573b80581b3619a9941a97e5ad6a6fb1217f505b13161508797e7
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK38
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 4.03 (1)
+    text: 4.03 (1) The registrar shall provide a certified copy of a document that is in the court file
+      to a person who is entitled to see the document under section 137 of the Courts of Justice Act,
+      if the person files a requisition (Form 4E) and pays the prescribed fee, if any. O. Reg. 689/20,
+      s. 5.
+    text_sha256: a43659be5a97dbc4cf46f72e8881d2c1adf35b7d78202a05a45ad8b26add03fa
+    source_lines:
+    - 1
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 4.03 (2)
+    heading: Certified Copy in Electronic Format
+    heading_source_line: 2
+    text: (2) The registrar may provide a certified copy in electronic format of a document that is in
+      the court file. O. Reg. 689/20, s. 5.
+    text_sha256: 362f1ce577ef73bae59bb6d5c01d88cbf75fc3bff222fae64e7bed96090d0ad0
+    source_lines:
+    - 3
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 4.03 (3)
+    heading: Valid Certification
+    heading_source_line: 4
+    text: (3) For the purposes of these rules, a copy of a document is validly certified under this rule
+      if,
+    text_sha256: d2c5a598b4657afab340102c0e9a73d903cc1fd003f7f545ee3dab4198cf9ef2
+    source_lines:
+    - 5
+  - key: subrule-3.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-3
+    pinpoint: rule 4.03 (3) (a)
+    text: (a) the copy bears the registrar’s signature and the date of certification; and
+    text_sha256: 73f90c615d0a0313f76f888c44f96d41d04a1772aa7b04759f54da99009863c2
+    source_lines:
+    - 6
+  - key: subrule-3.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-3
+    pinpoint: rule 4.03 (3) (b)
+    text: (b) in the case of a copy that is provided in electronic format, the copy accurately reproduces
+      the information set out in the document, even if the way in which information is displayed in the
+      document and in the copy differs. O. Reg. 689/20, s. 5.
+    text_sha256: 21f8c1d51e451068968f8bdba515649e2088dd0f959ee96d01008ea6141a41eb
+    source_lines:
+    - 7
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 4.03 (4)
+    heading: Printed Version of Electronic Certified Copy may be Used
+    heading_source_line: 8
+    text: (4) If a certified copy of a document is provided by the registrar in electronic format, a requirement
+      under these rules that a person provide a certified copy of a document to another person in paper
+      format may be satisfied by printing the electronic certified copy by any means that produces the
+      document in paper format and providing the printed version of the certified copy. O. Reg. 689/20,
+      s. 5.
+    text_sha256: 56a33e821841da6c60eb1aed5609f15db2edd2e04ff9611d3e4099f506e9d392
+    source_lines:
+    - 9
+- number: '4.04'
+  title: Notice to be Given in Writing or Electronically
+  order: 34
+  status: in_force
+  text: |-
+    4.04 (1) A notice required to be given by these rules shall be given,
+    (a) in writing; or
+    (b) electronically, if the use of electronic means is authorized. O. Reg. 427/01, s. 5 (1).
+    (2), (3) Revoked: O. Reg. 14/04, s. 3.
+  text_sha256: 04c09a01d778355bff3f11444200e5c1c1c4b82532e96a0d8238db27f9194fe2
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK39
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 4.04 (1)
+    text: 4.04 (1) A notice required to be given by these rules shall be given,
+    text_sha256: aed77182281b0823956da9788f2ac7249495bb37ac84a2608f275c8bde58d870
+    source_lines:
+    - 1
+  - key: subrule-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1
+    pinpoint: rule 4.04 (1) (a)
+    text: (a) in writing; or
+    text_sha256: d2d7ea760813245a300304a8befc64d804ac82233a157afc7c0b0214baf57999
+    source_lines:
+    - 2
+  - key: subrule-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1
+    pinpoint: rule 4.04 (1) (b)
+    text: (b) electronically, if the use of electronic means is authorized. O. Reg. 427/01, s. 5 (1).
+    text_sha256: 89857b7389d9322f2c60f07a15f86946fd4563fa163ad0a1b2eec81b409ef6bc
+    source_lines:
+    - 3
+  - key: subrule-2-and-3
+    kind: subrule
+    label: (2), (3)
+    pinpoint: rule 4.04 (2), (3)
+    text: '(2), (3) Revoked: O. Reg. 14/04, s. 3.'
+    text_sha256: 88489b58c2e1e61025f4b2b9347a6e4330ee7091a1395528e7bcfb7628f6cd41
+    source_lines:
+    - 4
+- number: '4.05'
+  title: Issuing and Filing of Documents
+  order: 35
+  status: in_force
+  text: |-
+    Issuing Documents
+    4.05 (1) A document may be issued on personal attendance in the court office by the party seeking to issue it or by someone on the party’s behalf, unless these rules provide otherwise. R.R.O. 1990, Reg. 194, r. 4.05 (1); O. Reg. 452/98, s. 3 (1); O. Reg. 43/14, s. 3 (1).
+    Electronic Issuing
+    (1.1) Any document to be issued under these rules may be issued electronically,
+    (a) by the registrar dating, signing and sealing with an electronic version of the seal of the court a copy of the document in electronic format; or
+    (b) by use of the software authorized by the Ministry of the Attorney General for the purpose. O. Reg. 689/20, s. 6 (1).
+    Deemed Issuing
+    (1.2) A document issued under subrule (1.1) shall be deemed to have been issued by the Superior Court of Justice. O. Reg. 14/04, s. 4 (1).
+    (1.2.1), (1.2.2) Revoked: O. Reg. 14/04, s. 4 (1).
+    Notice — Document Issued
+    (1.3) After a document is issued electronically, notice that it was issued shall be sent to the party that had it issued. O. Reg. 427/01, s. 6 (3).
+    Place of Filing
+    (2) The following requirements govern the place of filing of documents in proceedings, unless the documents are filed in the course of a hearing or these rules provide otherwise:
+    1. All documents required to be filed in a proceeding shall be filed in the court office in which the proceeding was commenced, subject to paragraphs 2, 3 and 4.
+    2. If the proceeding has been transferred to another county in accordance with rule 13.1.02, the documents shall be filed in the court office in the new county, subject to paragraph 3.
+    3. An affidavit, transcript, record or factum to be used at a hearing shall be filed in the court office in the county where the hearing is to be held.
+    4. Documents relating to a motion to transfer a proceeding to another county under rule 13.1.02 shall be filed in the court office of the county to which the transfer is sought, if subrule 13.1.02 (3.1) applies. O. Reg. 14/04, s. 4 (2); O. Reg. 438/08, s. 7.
+    (3) Revoked: O. Reg. 14/04, s. 4 (2).
+    Filing by Leaving in Court Office or by Mail
+    (4) Any document, other than one that is to be issued, may be filed by leaving it in the proper court office or mailing it to the proper court office, accompanied by the prescribed fee. R.R.O. 1990, Reg. 194, r. 4.05 (4).
+    Electronic Filing
+    (4.1) If these rules permit or require a document to be filed electronically, the software authorized by the Ministry of the Attorney General for the purpose shall be used for the filing. O. Reg. 43/14, s. 3 (3).
+    (4.1.1) Revoked: O. Reg. 487/16, s. 2 (1).
+    (4.1.2) Revoked: O. Reg. 14/04, s. 4 (3).
+    Confirmation of Filing
+    (4.2) The electronic filing of a document in accordance with this rule shall be confirmed by way of a notice of accepted filing given through the authorized software. O. Reg. 584/17, s. 2 (1).
+    Date of Filing where Filed by Mail
+    (5) Where a document is filed by mail, the date of the filing stamp of the court office on the document shall be deemed to be the date of its filing, unless the court orders otherwise. R.R.O. 1990, Reg. 194, r. 4.05 (5).
+    Where Document Filed by Mail not Received
+    (6) Where a court office has no record of the receipt of a document alleged to have been filed by mail, the document shall be deemed not to have been filed, unless the court orders otherwise. R.R.O. 1990, Reg. 194, r. 4.05 (6).
+    Date of Electronic Issuance, Filing
+    (7) A document that is issued or filed electronically is considered to have been issued or filed, as the case may be, on the date indicated on the document by the registrar or the authorized software. O. Reg. 689/20, s. 6 (2).
+    Issuance, Filing Outside of Business Hours
+    (8) If a document is issued or filed electronically outside of regular business hours, the registrar or the authorized software shall indicate that the document was issued or filed, as the case may be, on the next day that is not a holiday. O. Reg. 689/20, s. 6 (2).
+    Documents Issued, Filed using Teranet Software
+    (9) Subrule (8) does not apply with respect to the issuance or filing of a document using the Teranet software, as defined in rule 60.07. O. Reg. 221/25, s. 1.
+    Requirement to Keep Original
+    (10) A person who electronically files a document that was originally signed, certified or commissioned in paper format shall,
+    (a) retain the original document in paper format until the thirtieth day after the expiry of the period for an appeal in the proceeding; and
+    (b) make the original document in paper format available for inspection and copying no later than five days after a request of the court or of any party to the proceeding to do so. O. Reg. 584/17, s. 2 (2); O. Reg. 248/21, s. 12.
+    Conversion from Paper Format
+    (11) In the case of a proceeding that is commenced or continued in the City of Toronto, the registrar may prepare an electronic copy of any document that was filed or issued in the proceeding in paper format and include it in the court file. O. Reg. 226/25, s. 1.
+    (12) If the registrar prepares an electronic copy of a paper document, the registrar may return the paper document to the person who filed it or to whom it was issued, in which case subrule (10) applies with necessary modifications to the returned document. O. Reg. 226/25, s. 1.
+    (13) Subrules (11) and (12) apply with necessary modifications with respect to documents filed with the sheriff in the City of Toronto, in which case a reference in those subrules to the registrar shall be read as a reference to the sheriff. O. Reg. 226/25, s. 1.
+    (14) An electronic copy of a filed or issued document that is prepared under subrule (11) shall be considered to be the document as it was filed or issued in the proceeding. O. Reg. 226/25, s. 1.
+  text_sha256: 7603ed34cc26fbb78330529449238b96d8b758fd54a46035194bc3f1e0527b33
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK40
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 4.05 (1)
+    heading: Issuing Documents
+    heading_source_line: 1
+    text: 4.05 (1) A document may be issued on personal attendance in the court office by the party seeking
+      to issue it or by someone on the party’s behalf, unless these rules provide otherwise. R.R.O. 1990,
+      Reg. 194, r. 4.05 (1); O. Reg. 452/98, s. 3 (1); O. Reg. 43/14, s. 3 (1).
+    text_sha256: fd58362856e68a400b0b2fb2aa8d46faaed535f5a8ed627d40f8ee0cb6845e88
+    source_lines:
+    - 2
+  - key: subrule-1-1
+    kind: subrule
+    label: (1.1)
+    pinpoint: rule 4.05 (1.1)
+    heading: Electronic Issuing
+    heading_source_line: 3
+    text: (1.1) Any document to be issued under these rules may be issued electronically,
+    text_sha256: d252057b81e1fbd53830b49befa58ace376e86d444d9e11bfbf071057b4d5150
+    source_lines:
+    - 4
+  - key: subrule-1-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1-1
+    pinpoint: rule 4.05 (1.1) (a)
+    text: (a) by the registrar dating, signing and sealing with an electronic version of the seal of the
+      court a copy of the document in electronic format; or
+    text_sha256: 0544b077203a74f3d2ab8aca5579a3b254a1b3f0299beee50e48c5cda95973f1
+    source_lines:
+    - 5
+  - key: subrule-1-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1-1
+    pinpoint: rule 4.05 (1.1) (b)
+    text: (b) by use of the software authorized by the Ministry of the Attorney General for the purpose.
+      O. Reg. 689/20, s. 6 (1).
+    text_sha256: 8ba07c777feded5f28cfc160bd11b00dca08e5cc5e0d768c0b17a1643a01b58d
+    source_lines:
+    - 6
+  - key: subrule-1-2
+    kind: subrule
+    label: (1.2)
+    pinpoint: rule 4.05 (1.2)
+    heading: Deemed Issuing
+    heading_source_line: 7
+    text: (1.2) A document issued under subrule (1.1) shall be deemed to have been issued by the Superior
+      Court of Justice. O. Reg. 14/04, s. 4 (1).
+    text_sha256: a0d34e140ce2c41c9d185736862e6257ad99b9586ae207102cb854841abcf73b
+    source_lines:
+    - 8
+  - key: subrule-1-2-1-and-1-2-2
+    kind: subrule
+    label: (1.2.1), (1.2.2)
+    pinpoint: rule 4.05 (1.2.1), (1.2.2)
+    text: '(1.2.1), (1.2.2) Revoked: O. Reg. 14/04, s. 4 (1).'
+    text_sha256: d44bbe0c7ccc4a9a291b962e54554ce005e34a925d75648f5a3761a0e1d429b7
+    source_lines:
+    - 9
+  - key: subrule-1-3
+    kind: subrule
+    label: (1.3)
+    pinpoint: rule 4.05 (1.3)
+    heading: Notice — Document Issued
+    heading_source_line: 10
+    text: (1.3) After a document is issued electronically, notice that it was issued shall be sent to
+      the party that had it issued. O. Reg. 427/01, s. 6 (3).
+    text_sha256: 74ddd3cd4975781057ad50dcaf71c7ff464a2390c372b71bba297eb984fcd6ae
+    source_lines:
+    - 11
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 4.05 (2)
+    heading: Place of Filing
+    heading_source_line: 12
+    text: '(2) The following requirements govern the place of filing of documents in proceedings, unless
+      the documents are filed in the course of a hearing or these rules provide otherwise:'
+    text_sha256: d54a10a74d49a50430a8fafd597f140e3af8c09153c43458e382620fac10b2c8
+    source_lines:
+    - 13
+  - key: subrule-2.paragraph-1
+    kind: paragraph
+    label: '1.'
+    parent_key: subrule-2
+    pinpoint: rule 4.05 (2), paragraph 1
+    text: 1. All documents required to be filed in a proceeding shall be filed in the court office in
+      which the proceeding was commenced, subject to paragraphs 2, 3 and 4.
+    text_sha256: 38a2b3f31897b1d5c19fc0c6a1a6d78ff37ff0547c6efabf291424d591d2bcd4
+    source_lines:
+    - 14
+  - key: subrule-2.paragraph-2
+    kind: paragraph
+    label: '2.'
+    parent_key: subrule-2
+    pinpoint: rule 4.05 (2), paragraph 2
+    text: 2. If the proceeding has been transferred to another county in accordance with rule 13.1.02,
+      the documents shall be filed in the court office in the new county, subject to paragraph 3.
+    text_sha256: fc7bc9481460a97fdc222543515b0e8797eacd8d307ebe2a139a88eb0b4fa0bc
+    source_lines:
+    - 15
+  - key: subrule-2.paragraph-3
+    kind: paragraph
+    label: '3.'
+    parent_key: subrule-2
+    pinpoint: rule 4.05 (2), paragraph 3
+    text: 3. An affidavit, transcript, record or factum to be used at a hearing shall be filed in the
+      court office in the county where the hearing is to be held.
+    text_sha256: afa854c098e2a92d91f27128de8ac6710fe8c3b65231d4d83e9b51da471b859f
+    source_lines:
+    - 16
+  - key: subrule-2.paragraph-4
+    kind: paragraph
+    label: '4.'
+    parent_key: subrule-2
+    pinpoint: rule 4.05 (2), paragraph 4
+    text: 4. Documents relating to a motion to transfer a proceeding to another county under rule 13.1.02
+      shall be filed in the court office of the county to which the transfer is sought, if subrule 13.1.02
+      (3.1) applies. O. Reg. 14/04, s. 4 (2); O. Reg. 438/08, s. 7.
+    text_sha256: 344aea1f8e8c1a1edbe51d597992cf527e4c44af6f016a029207cd3234f80844
+    source_lines:
+    - 17
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 4.05 (3)
+    text: '(3) Revoked: O. Reg. 14/04, s. 4 (2).'
+    text_sha256: 3fa96919bcca8f04dcab6221709923943d0a523890ea228df1c2254d1a2ded07
+    source_lines:
+    - 18
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 4.05 (4)
+    heading: Filing by Leaving in Court Office or by Mail
+    heading_source_line: 19
+    text: (4) Any document, other than one that is to be issued, may be filed by leaving it in the proper
+      court office or mailing it to the proper court office, accompanied by the prescribed fee. R.R.O.
+      1990, Reg. 194, r. 4.05 (4).
+    text_sha256: 1361b6cdae1b66da66ddc5d3a287507c7731315ef68ef914d6275db1ecccfaa1
+    source_lines:
+    - 20
+  - key: subrule-4-1
+    kind: subrule
+    label: (4.1)
+    pinpoint: rule 4.05 (4.1)
+    heading: Electronic Filing
+    heading_source_line: 21
+    text: (4.1) If these rules permit or require a document to be filed electronically, the software authorized
+      by the Ministry of the Attorney General for the purpose shall be used for the filing. O. Reg. 43/14,
+      s. 3 (3).
+    text_sha256: 9cece1bd4600b220eeb87adf2745d04aacd2e45a08f31a0ebab63c9e64ee8dbb
+    source_lines:
+    - 22
+  - key: subrule-4-1-1
+    kind: subrule
+    label: (4.1.1)
+    pinpoint: rule 4.05 (4.1.1)
+    text: '(4.1.1) Revoked: O. Reg. 487/16, s. 2 (1).'
+    text_sha256: c1f03e00162056f5a959a5d027151e7aae8fe121baee83336850499b7954de1b
+    source_lines:
+    - 23
+  - key: subrule-4-1-2
+    kind: subrule
+    label: (4.1.2)
+    pinpoint: rule 4.05 (4.1.2)
+    text: '(4.1.2) Revoked: O. Reg. 14/04, s. 4 (3).'
+    text_sha256: 2cbc2392f586a7cf265e62f4852d2d00c8af5136807827fd0361684eeefcbe95
+    source_lines:
+    - 24
+  - key: subrule-4-2
+    kind: subrule
+    label: (4.2)
+    pinpoint: rule 4.05 (4.2)
+    heading: Confirmation of Filing
+    heading_source_line: 25
+    text: (4.2) The electronic filing of a document in accordance with this rule shall be confirmed by
+      way of a notice of accepted filing given through the authorized software. O. Reg. 584/17, s. 2 (1).
+    text_sha256: 2f3f597c5d1ecd2f48cd17c3fe903ba9c175d9922673cf5259b6c0f8b4778551
+    source_lines:
+    - 26
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 4.05 (5)
+    heading: Date of Filing where Filed by Mail
+    heading_source_line: 27
+    text: (5) Where a document is filed by mail, the date of the filing stamp of the court office on the
+      document shall be deemed to be the date of its filing, unless the court orders otherwise. R.R.O.
+      1990, Reg. 194, r. 4.05 (5).
+    text_sha256: c141597bd3bdce95a55d60b47ef98c37b0caedb70ca44b8c05a61fa9fca6de37
+    source_lines:
+    - 28
+  - key: subrule-6
+    kind: subrule
+    label: (6)
+    pinpoint: rule 4.05 (6)
+    heading: Where Document Filed by Mail not Received
+    heading_source_line: 29
+    text: (6) Where a court office has no record of the receipt of a document alleged to have been filed
+      by mail, the document shall be deemed not to have been filed, unless the court orders otherwise.
+      R.R.O. 1990, Reg. 194, r. 4.05 (6).
+    text_sha256: 31702233d3f4aadccc1148e2879618ff7475114ff60fca259e9f880178471db4
+    source_lines:
+    - 30
+  - key: subrule-7
+    kind: subrule
+    label: (7)
+    pinpoint: rule 4.05 (7)
+    heading: Date of Electronic Issuance, Filing
+    heading_source_line: 31
+    text: (7) A document that is issued or filed electronically is considered to have been issued or filed,
+      as the case may be, on the date indicated on the document by the registrar or the authorized software.
+      O. Reg. 689/20, s. 6 (2).
+    text_sha256: 4281df14583a17018d35efb15908b4fe572ca89f87b45d452223b98ec9ddb730
+    source_lines:
+    - 32
+  - key: subrule-8
+    kind: subrule
+    label: (8)
+    pinpoint: rule 4.05 (8)
+    heading: Issuance, Filing Outside of Business Hours
+    heading_source_line: 33
+    text: (8) If a document is issued or filed electronically outside of regular business hours, the registrar
+      or the authorized software shall indicate that the document was issued or filed, as the case may
+      be, on the next day that is not a holiday. O. Reg. 689/20, s. 6 (2).
+    text_sha256: 9039f8dbf5eabca5682b7b2a5ba9405ce6a90dcdfa561f803001a1547c9bf77f
+    source_lines:
+    - 34
+  - key: subrule-9
+    kind: subrule
+    label: (9)
+    pinpoint: rule 4.05 (9)
+    heading: Documents Issued, Filed using Teranet Software
+    heading_source_line: 35
+    text: (9) Subrule (8) does not apply with respect to the issuance or filing of a document using the
+      Teranet software, as defined in rule 60.07. O. Reg. 221/25, s. 1.
+    text_sha256: 1fe52c6d9cf8ec76efaaafc7e0553eb757e36cdec355f822a1eff992461fb048
+    source_lines:
+    - 36
+  - key: subrule-10
+    kind: subrule
+    label: (10)
+    pinpoint: rule 4.05 (10)
+    heading: Requirement to Keep Original
+    heading_source_line: 37
+    text: (10) A person who electronically files a document that was originally signed, certified or commissioned
+      in paper format shall,
+    text_sha256: 03c41b1c79353116898be6c197bc460bca61acc7871a0456b253c57d9be38745
+    source_lines:
+    - 38
+  - key: subrule-10.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-10
+    pinpoint: rule 4.05 (10) (a)
+    text: (a) retain the original document in paper format until the thirtieth day after the expiry of
+      the period for an appeal in the proceeding; and
+    text_sha256: 30ae26dbffd3c81a2cf3d6abed3586873718a4b152747d5a6ba9aa85a991e483
+    source_lines:
+    - 39
+  - key: subrule-10.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-10
+    pinpoint: rule 4.05 (10) (b)
+    text: (b) make the original document in paper format available for inspection and copying no later
+      than five days after a request of the court or of any party to the proceeding to do so. O. Reg.
+      584/17, s. 2 (2); O. Reg. 248/21, s. 12.
+    text_sha256: fd7726e5963964474c3a6d578abe253dcd7bb64281d2f4436b6b99d604331268
+    source_lines:
+    - 40
+  - key: subrule-11
+    kind: subrule
+    label: (11)
+    pinpoint: rule 4.05 (11)
+    heading: Conversion from Paper Format
+    heading_source_line: 41
+    text: (11) In the case of a proceeding that is commenced or continued in the City of Toronto, the
+      registrar may prepare an electronic copy of any document that was filed or issued in the proceeding
+      in paper format and include it in the court file. O. Reg. 226/25, s. 1.
+    text_sha256: 633ab15097ed9a3c8454f0810c1ba3bced2398c58c5e5c030b5014ed8851bf13
+    source_lines:
+    - 42
+  - key: subrule-12
+    kind: subrule
+    label: (12)
+    pinpoint: rule 4.05 (12)
+    text: (12) If the registrar prepares an electronic copy of a paper document, the registrar may return
+      the paper document to the person who filed it or to whom it was issued, in which case subrule (10)
+      applies with necessary modifications to the returned document. O. Reg. 226/25, s. 1.
+    text_sha256: 3c68821fcb91066d1d6f97eed915f3c9dc555941cb94f7f1b3972360be596114
+    source_lines:
+    - 43
+  - key: subrule-13
+    kind: subrule
+    label: (13)
+    pinpoint: rule 4.05 (13)
+    text: (13) Subrules (11) and (12) apply with necessary modifications with respect to documents filed
+      with the sheriff in the City of Toronto, in which case a reference in those subrules to the registrar
+      shall be read as a reference to the sheriff. O. Reg. 226/25, s. 1.
+    text_sha256: 72a07f2af87d5d85816979428308d2aa0c744ecc5e13bdda1582de443adce29e
+    source_lines:
+    - 44
+  - key: subrule-14
+    kind: subrule
+    label: (14)
+    pinpoint: rule 4.05 (14)
+    text: (14) An electronic copy of a filed or issued document that is prepared under subrule (11) shall
+      be considered to be the document as it was filed or issued in the proceeding. O. Reg. 226/25, s.
+      1.
+    text_sha256: fe96560ba290e5b1a37a73778ae94c1f6cafd482faf34f03b7da80f9141cfd7a
+    source_lines:
+    - 45
+- number: 4.05.1
+  title: Civil Claims Online Portal
+  order: 36
+  status: in_force
+  text: |-
+    4.05.1 (1) In this rule,
+    “Civil Claims Online Portal” means the software authorized by the Ministry of the Attorney General for the purposes of this rule and that is available on the internet under the name “Civil Claims Online Portal” in English and “Portail en ligne pour les actions civiles” in French. O. Reg. 584/17, s. 3 (1).
+    Non-Application, City of Toronto
+    (1.1) This rule does not apply with respect to proceedings commenced or continued in the City of Toronto. O. Reg. 226/25, s. 2.
+    Documents That May be Filed Through Portal
+    (2) Subject to subrule (3), the following documents may be filed electronically through the Civil Claims Online Portal:
+    1. A statement of claim (Form 14A, 14B or 14D).
+    2. A notice of action (Form 14C).
+    2.1 A statement of defence (Form 18A), including one that includes a counterclaim against parties to the main action only (Form 27A) or a crossclaim (Form 28A).
+    2.2 A notice of intent to defend (Form 18B).
+    2.3 A notice of discontinuance (Form 23A), and a consent to discontinuance filed for the purposes of clause 23.01 (1) (c).
+    2.4 A defence to counterclaim (Form 27C).
+    2.5 A defence to crossclaim (Form 28B).
+    2.6 Form 29A (third party claim), including with respect to a fourth or subsequent party claim or claim by a defendant to a counterclaim or crossclaim.
+    2.7 Form 29B (third party defence), including with respect to a defence by a fourth or subsequent party.
+    2.8 A jury notice (Form 47A).
+    3. An affidavit for the purposes of subrule 7.02 (2) or 7.03 (3).
+    4. A requisition or written statement under clause 5 (1) (a) of Ontario Regulation 53/01 (Bilingual Proceedings) made under the Courts of Justice Act.
+    5. Revoked: O. Reg. 12/24, s. 1 (1).
+    5.1 A certificate of action under section 36 of the Construction Act (Form 14 under that Act).
+    6. Any consent or court order required to be filed together with a document referred to in this subrule.
+    7. Proof of service under rule 16.09 or in Form 17A, 17B or 17C of a document that is filed electronically under this subrule. O. Reg. 584/17, s. 3 (1-3); O. Reg. 456/19, s. 1 (1, 2); O. Reg. 12/24, s. 1 (1); O. Reg. 173/25, s. 1.
+    Agreement
+    (3) Subrule (2) does not apply unless the party filing the document through the Civil Claims Online Portal agrees to its terms of use, including providing an email address at which he or she agrees to accept documents from the court electronically. O. Reg. 584/17, s. 3 (1).
+    (4) Revoked: O. Reg. 12/24, s. 1 (2).
+    Inconsistencies
+    (5) In the event of an inconsistency between information provided in a document filed electronically by a person through the Civil Claims Online Portal and information provided by the person through the Civil Claims Online Portal that is not in the electronically filed document,
+    (a) the information in the electronically filed document prevails, except with respect to the county specified by the person for the purposes of Rule 13.1 where the information provided through the Civil Claims Online Portal prevails; and
+    (b) the registrar may request from the person written clarification, in the manner specified by the registrar, respecting the inconsistency, and the person shall promptly provide it. O. Reg. 584/17, s. 3 (1).
+    (6) Revoked: O. Reg. 441/20, s. 1.
+    Documents That May be Issued Through Portal
+    (7) The following documents may be issued electronically through the Civil Claims Online Portal:
+    1. A statement of claim in Form 14A or 14B.
+    2. A notice of action (Form 14C).
+    3. A third, fourth or subsequent party claim (Form 29A).
+    4. A certificate of action under section 36 of the Construction Act (Form 14 under that Act). O. Reg. 584/17, s. 3 (1); O. Reg. 456/19, s. 1 (3).
+  text_sha256: 7266b6cc4ce72a22f21fe8687637b3e4093b96b0387e62a5cffe3b9f3e7cf00a
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK41
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 4.05.1 (1)
+    text: 4.05.1 (1) In this rule,
+    text_sha256: 8674307a660562341adef7482e1cc4029424c549191220ecf916f82ea64b1fe1
+    source_lines:
+    - 1
+  - key: subrule-1.definition-civil-claims-online-portal
+    kind: definition
+    label: Civil Claims Online Portal
+    parent_key: subrule-1
+    pinpoint: rule 4.05.1 (1), definition “Civil Claims Online Portal”
+    text: “Civil Claims Online Portal” means the software authorized by the Ministry of the Attorney General
+      for the purposes of this rule and that is available on the internet under the name “Civil Claims
+      Online Portal” in English and “Portail en ligne pour les actions civiles” in French. O. Reg. 584/17,
+      s. 3 (1).
+    text_sha256: fe1c680bb1d5ac3e63163818e59be979c959be8a2f3874835a243b3399a2bab6
+    source_lines:
+    - 2
+  - key: subrule-1-1
+    kind: subrule
+    label: (1.1)
+    pinpoint: rule 4.05.1 (1.1)
+    heading: Non-Application, City of Toronto
+    heading_source_line: 3
+    text: (1.1) This rule does not apply with respect to proceedings commenced or continued in the City
+      of Toronto. O. Reg. 226/25, s. 2.
+    text_sha256: e5126900d69bec196e2e03cfabca47c1459cc0785aed25731f2d68687aa566ee
+    source_lines:
+    - 4
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 4.05.1 (2)
+    heading: Documents That May be Filed Through Portal
+    heading_source_line: 5
+    text: '(2) Subject to subrule (3), the following documents may be filed electronically through the
+      Civil Claims Online Portal:'
+    text_sha256: e10ca173d0e7d87a8923aafb15fa45fddb5b9389a35fcb7de983bbf4dd9b8724
+    source_lines:
+    - 6
+  - key: subrule-2.paragraph-1
+    kind: paragraph
+    label: '1.'
+    parent_key: subrule-2
+    pinpoint: rule 4.05.1 (2), paragraph 1
+    text: 1. A statement of claim (Form 14A, 14B or 14D).
+    text_sha256: 8cf55f97bcfc82e7a7cba6fd7d7cd2119c28d56844f53662857d10f47316a1e8
+    source_lines:
+    - 7
+  - key: subrule-2.paragraph-2
+    kind: paragraph
+    label: '2.'
+    parent_key: subrule-2
+    pinpoint: rule 4.05.1 (2), paragraph 2
+    text: 2. A notice of action (Form 14C).
+    text_sha256: 5f316a96ba06ae331f5b185b24c39e39e767734cd9dfc8d805560b66b9e671b9
+    source_lines:
+    - 8
+  - key: subrule-2.paragraph-2-1
+    kind: paragraph
+    label: '2.1'
+    parent_key: subrule-2
+    pinpoint: rule 4.05.1 (2), paragraph 2.1
+    text: 2.1 A statement of defence (Form 18A), including one that includes a counterclaim against parties
+      to the main action only (Form 27A) or a crossclaim (Form 28A).
+    text_sha256: 0cc087ddc839b01277b776e18aa5264d45903a32da243408663cc703b08c83cc
+    source_lines:
+    - 9
+  - key: subrule-2.paragraph-2-2
+    kind: paragraph
+    label: '2.2'
+    parent_key: subrule-2
+    pinpoint: rule 4.05.1 (2), paragraph 2.2
+    text: 2.2 A notice of intent to defend (Form 18B).
+    text_sha256: ef8f8076776149c5a24321b25991c83520ac7319ba7bcffc75ac00693da477ff
+    source_lines:
+    - 10
+  - key: subrule-2.paragraph-2-3
+    kind: paragraph
+    label: '2.3'
+    parent_key: subrule-2
+    pinpoint: rule 4.05.1 (2), paragraph 2.3
+    text: 2.3 A notice of discontinuance (Form 23A), and a consent to discontinuance filed for the purposes
+      of clause 23.01 (1) (c).
+    text_sha256: f56ef3fed0e301a13646d2f5079bc6f452df25af65b49d94972e814d99f8499b
+    source_lines:
+    - 11
+  - key: subrule-2.paragraph-2-4
+    kind: paragraph
+    label: '2.4'
+    parent_key: subrule-2
+    pinpoint: rule 4.05.1 (2), paragraph 2.4
+    text: 2.4 A defence to counterclaim (Form 27C).
+    text_sha256: bb343a5c4bc8987a53322d6f7307087f2f17f70e99de55444a0bd20f17b2e876
+    source_lines:
+    - 12
+  - key: subrule-2.paragraph-2-5
+    kind: paragraph
+    label: '2.5'
+    parent_key: subrule-2
+    pinpoint: rule 4.05.1 (2), paragraph 2.5
+    text: 2.5 A defence to crossclaim (Form 28B).
+    text_sha256: 9b453167396ef06a6a7d31a85edd0bc1d31e088cf1977498be8ed258f9a3363b
+    source_lines:
+    - 13
+  - key: subrule-2.paragraph-2-6
+    kind: paragraph
+    label: '2.6'
+    parent_key: subrule-2
+    pinpoint: rule 4.05.1 (2), paragraph 2.6
+    text: 2.6 Form 29A (third party claim), including with respect to a fourth or subsequent party claim
+      or claim by a defendant to a counterclaim or crossclaim.
+    text_sha256: acbcc36c8de05f955e41a78e664049d5f67318b14869512b95ff4dda3fcbe65c
+    source_lines:
+    - 14
+  - key: subrule-2.paragraph-2-7
+    kind: paragraph
+    label: '2.7'
+    parent_key: subrule-2
+    pinpoint: rule 4.05.1 (2), paragraph 2.7
+    text: 2.7 Form 29B (third party defence), including with respect to a defence by a fourth or subsequent
+      party.
+    text_sha256: fa2f9f97cdb041852abf456f57f618a8baae69cd121954b9328512d416659430
+    source_lines:
+    - 15
+  - key: subrule-2.paragraph-2-8
+    kind: paragraph
+    label: '2.8'
+    parent_key: subrule-2
+    pinpoint: rule 4.05.1 (2), paragraph 2.8
+    text: 2.8 A jury notice (Form 47A).
+    text_sha256: ad71058da0a577f2691d10bc3ed706c0bf20bebfd4f2e608e238c06d75f4bdcb
+    source_lines:
+    - 16
+  - key: subrule-2.paragraph-3
+    kind: paragraph
+    label: '3.'
+    parent_key: subrule-2
+    pinpoint: rule 4.05.1 (2), paragraph 3
+    text: 3. An affidavit for the purposes of subrule 7.02 (2) or 7.03 (3).
+    text_sha256: e75d57eb20171d52b21be4e9583080a615d7039852f1dc851c85c70431d37521
+    source_lines:
+    - 17
+  - key: subrule-2.paragraph-4
+    kind: paragraph
+    label: '4.'
+    parent_key: subrule-2
+    pinpoint: rule 4.05.1 (2), paragraph 4
+    text: 4. A requisition or written statement under clause 5 (1) (a) of Ontario Regulation 53/01 (Bilingual
+      Proceedings) made under the Courts of Justice Act.
+    text_sha256: 0d0da9d8f87515dcf2a8ba6c618c3cbb7c7158b03b0676b02f5cbae746dde041
+    source_lines:
+    - 18
+  - key: subrule-2.paragraph-5
+    kind: paragraph
+    label: '5.'
+    parent_key: subrule-2
+    pinpoint: rule 4.05.1 (2), paragraph 5
+    text: '5. Revoked: O. Reg. 12/24, s. 1 (1).'
+    text_sha256: 7210a21ce871204fca56b9886f1470152e9678c13b8f7745aa093ee05c9f123b
+    source_lines:
+    - 19
+  - key: subrule-2.paragraph-5-1
+    kind: paragraph
+    label: '5.1'
+    parent_key: subrule-2
+    pinpoint: rule 4.05.1 (2), paragraph 5.1
+    text: 5.1 A certificate of action under section 36 of the Construction Act (Form 14 under that Act).
+    text_sha256: c4acbeee70ca7c7cc21603ce5dd32ea7c85fded9cf1b7f2e0662ae76442a4939
+    source_lines:
+    - 20
+  - key: subrule-2.paragraph-6
+    kind: paragraph
+    label: '6.'
+    parent_key: subrule-2
+    pinpoint: rule 4.05.1 (2), paragraph 6
+    text: 6. Any consent or court order required to be filed together with a document referred to in this
+      subrule.
+    text_sha256: 266bd435072db8fcebc6d8fa8400c13015d7e2529b7007d5912bb4e15c730f37
+    source_lines:
+    - 21
+  - key: subrule-2.paragraph-7
+    kind: paragraph
+    label: '7.'
+    parent_key: subrule-2
+    pinpoint: rule 4.05.1 (2), paragraph 7
+    text: 7. Proof of service under rule 16.09 or in Form 17A, 17B or 17C of a document that is filed
+      electronically under this subrule. O. Reg. 584/17, s. 3 (1-3); O. Reg. 456/19, s. 1 (1, 2); O. Reg.
+      12/24, s. 1 (1); O. Reg. 173/25, s. 1.
+    text_sha256: 776c6cb286b4d524802b05c7b07b43a8bba7ad6121b4ed8880c8935351f40bf5
+    source_lines:
+    - 22
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 4.05.1 (3)
+    heading: Agreement
+    heading_source_line: 23
+    text: (3) Subrule (2) does not apply unless the party filing the document through the Civil Claims
+      Online Portal agrees to its terms of use, including providing an email address at which he or she
+      agrees to accept documents from the court electronically. O. Reg. 584/17, s. 3 (1).
+    text_sha256: f118e28818574df6cfe4a3db063db59f44cbf183004818e03aaa2e184e616b5c
+    source_lines:
+    - 24
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 4.05.1 (4)
+    text: '(4) Revoked: O. Reg. 12/24, s. 1 (2).'
+    text_sha256: fe769c76ff1570fca18ae1a684ab22585b459e828e4a7d66e6afdc0256ca9b24
+    source_lines:
+    - 25
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 4.05.1 (5)
+    heading: Inconsistencies
+    heading_source_line: 26
+    text: (5) In the event of an inconsistency between information provided in a document filed electronically
+      by a person through the Civil Claims Online Portal and information provided by the person through
+      the Civil Claims Online Portal that is not in the electronically filed document,
+    text_sha256: 539178a796ec51b67f286749ae14529b9d17fae74071e8ca93caddf8fd53da6f
+    source_lines:
+    - 27
+  - key: subrule-5.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-5
+    pinpoint: rule 4.05.1 (5) (a)
+    text: (a) the information in the electronically filed document prevails, except with respect to the
+      county specified by the person for the purposes of Rule 13.1 where the information provided through
+      the Civil Claims Online Portal prevails; and
+    text_sha256: 59f3258ad6186573442921645a879105992bf02530d4c6856808476b9a43fe93
+    source_lines:
+    - 28
+  - key: subrule-5.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-5
+    pinpoint: rule 4.05.1 (5) (b)
+    text: (b) the registrar may request from the person written clarification, in the manner specified
+      by the registrar, respecting the inconsistency, and the person shall promptly provide it. O. Reg.
+      584/17, s. 3 (1).
+    text_sha256: 17b0f26c86d2e3af619feef53b436f7029143293563ba62d75743a2348570281
+    source_lines:
+    - 29
+  - key: subrule-6
+    kind: subrule
+    label: (6)
+    pinpoint: rule 4.05.1 (6)
+    text: '(6) Revoked: O. Reg. 441/20, s. 1.'
+    text_sha256: a515242341a739954f9e95e2313566ec6024e3e08027b87fe5ac52f3eadd9b6d
+    source_lines:
+    - 30
+  - key: subrule-7
+    kind: subrule
+    label: (7)
+    pinpoint: rule 4.05.1 (7)
+    heading: Documents That May be Issued Through Portal
+    heading_source_line: 31
+    text: '(7) The following documents may be issued electronically through the Civil Claims Online Portal:'
+    text_sha256: 8da921fd0ac8868f598638f6ecefc95419241dbe6fe53b124c0f6d6170f32902
+    source_lines:
+    - 32
+  - key: subrule-7.paragraph-1
+    kind: paragraph
+    label: '1.'
+    parent_key: subrule-7
+    pinpoint: rule 4.05.1 (7), paragraph 1
+    text: 1. A statement of claim in Form 14A or 14B.
+    text_sha256: 0fed789f16ad01cef6f8867342a06edf6003f082485e54331bdce63e869125a3
+    source_lines:
+    - 33
+  - key: subrule-7.paragraph-2
+    kind: paragraph
+    label: '2.'
+    parent_key: subrule-7
+    pinpoint: rule 4.05.1 (7), paragraph 2
+    text: 2. A notice of action (Form 14C).
+    text_sha256: 5f316a96ba06ae331f5b185b24c39e39e767734cd9dfc8d805560b66b9e671b9
+    source_lines:
+    - 34
+  - key: subrule-7.paragraph-3
+    kind: paragraph
+    label: '3.'
+    parent_key: subrule-7
+    pinpoint: rule 4.05.1 (7), paragraph 3
+    text: 3. A third, fourth or subsequent party claim (Form 29A).
+    text_sha256: fad053918326a9e798eb877547825ba5e7d9cc635a466de3fef7a7730894de32
+    source_lines:
+    - 35
+  - key: subrule-7.paragraph-4
+    kind: paragraph
+    label: '4.'
+    parent_key: subrule-7
+    pinpoint: rule 4.05.1 (7), paragraph 4
+    text: 4. A certificate of action under section 36 of the Construction Act (Form 14 under that Act).
+      O. Reg. 584/17, s. 3 (1); O. Reg. 456/19, s. 1 (3).
+    text_sha256: adcbdbe128b9e27d8b5644328e738675e9d02c20bf5f9230b779179d4fad607c
+    source_lines:
+    - 36
+- number: 4.05.2
+  title: Civil Submissions Online Portal
+  order: 37
+  status: in_force
+  text: |-
+    4.05.2 (1) In this rule,
+    “Civil Submissions Online Portal” means the software authorized by the Ministry of the Attorney General for the purposes of this rule and that is available on the internet under the name “Civil Submissions Online Portal” in English and “Portail en ligne pour soumettre des documents dans les actions civiles” in French. O. Reg. 441/20, s. 2.
+    Non-Application, City of Toronto
+    (1.1) This rule does not apply with respect to proceedings commenced or continued in the City of Toronto. O. Reg. 226/25, s. 3.
+    Documents That May be Filed
+    (2) Any document that may or must be filed under these rules may be filed electronically by submitting the document through the Civil Submissions Online Portal if the Civil Submissions Online Portal provides for the electronic filing of the document, other than the following documents:
+    1. A document listed under subrule 4.05.1 (2).
+    2. A document that may or must be filed with the sheriff by an authorized Teranet user using the Teranet software, as those terms are defined in rule 60.07. O. Reg. 221/25, s. 2 (1).
+    Registrar’s Acceptance Required
+    (3) A document submitted for filing through the Civil Submissions Online Portal is filed only if it is accepted by the registrar. O. Reg. 248/21, s. 1 (1).
+    Confirmation
+    (4) If the registrar accepts the document for filing, the registrar shall send confirmation of the filing by email. O. Reg. 441/20, s. 2.
+    Filing Date
+    (5) A document filed under subrule (3) is considered to have been filed on the day indicated in the confirmation sent by the registrar. O. Reg. 441/20, s. 2.
+    Documents That May be Issued
+    (6) Any document that may or must be issued under these rules, other than a document listed under subrule 4.05.1 (7), may be issued electronically by submitting the document through the Civil Submissions Online Portal, if the Civil Submissions Online Portal provides for the electronic issuance of the document. O. Reg. 248/21, s. 1 (1); O. Reg. 221/25, s. 2 (2).
+    Registrar’s Acceptance Required
+    (7) A document submitted for issuance through the Civil Submissions Online Portal will be issued only if it is accepted by the registrar. O. Reg. 248/21, s. 1 (1).
+    Confirmation
+    (8) If the registrar accepts the document for issuance, the registrar shall issue the document and send confirmation of the issuance by email, together with the issued document. O. Reg. 441/20, s. 2.
+    Issuance Date
+    (9) A document issued by the registrar under subrule (8) is considered to have been issued on the day indicated in the confirmation sent by the registrar. O. Reg. 441/20, s. 2.
+    Filing, Issuance of Other Documents
+    (10) Despite subrules (2) and (6), a document listed under subrule 4.05.1 (2) or (7) may be filed or issued, as the case may be, electronically by using the Civil Submissions Online Portal in accordance with this rule, if a prescribed fee is not required to be paid for the filing or issuance of the document. O. Reg. 441/20, s. 2.
+    If Clarification Needed
+    (11) The registrar may request from a person written clarification with respect to a document that is submitted for filing or issuance, and the person shall provide the clarification in the manner specified by the registrar. O. Reg. 441/20, s. 2; O. Reg. 248/21, s. 1 (2).
+    No Filing or Issuance Without Acceptance
+    (12) For greater certainty, a document that is not accepted by the registrar for filing or issuance following submission through the Civil Submissions Online Portal is not considered to have been filed or issued, as the case may be. O. Reg. 248/21, s. 1 (3); O. Reg. 221/25, s. 2 (3).
+    Requirement to Agree to Terms of Use
+    (13) Despite subrules (2) and (6), a document may not be filed or issued electronically by using the Civil Submissions Online Portal unless the person requesting the filing or issuance agrees to its terms of use, including providing an email address at which the person agrees to accept documents from the court electronically. O. Reg. 441/20, s. 2.
+    Non-Application of Certain Subrules
+    (14) Subrules 4.05 (4.2), (7) and (8) do not apply with respect to a document filed or issued electronically by using the Civil Submissions Online Portal. O. Reg. 441/20, s. 2.
+  text_sha256: 37ce8198130ed970e3e38df335c7c480b3fd31a804080daed242eccdedd4027a
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK42
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 4.05.2 (1)
+    text: 4.05.2 (1) In this rule,
+    text_sha256: e8c3c15f7f9fd07a870539b3661bd733601a0884309cf364614fcebd7c5b2fde
+    source_lines:
+    - 1
+  - key: subrule-1.definition-civil-submissions-online-portal
+    kind: definition
+    label: Civil Submissions Online Portal
+    parent_key: subrule-1
+    pinpoint: rule 4.05.2 (1), definition “Civil Submissions Online Portal”
+    text: “Civil Submissions Online Portal” means the software authorized by the Ministry of the Attorney
+      General for the purposes of this rule and that is available on the internet under the name “Civil
+      Submissions Online Portal” in English and “Portail en ligne pour soumettre des documents dans les
+      actions civiles” in French. O. Reg. 441/20, s. 2.
+    text_sha256: 2a9a2a027524a87c9e408c7b0aa8814333139ef3b3ed9a3cd78069f2e8a603c8
+    source_lines:
+    - 2
+  - key: subrule-1-1
+    kind: subrule
+    label: (1.1)
+    pinpoint: rule 4.05.2 (1.1)
+    heading: Non-Application, City of Toronto
+    heading_source_line: 3
+    text: (1.1) This rule does not apply with respect to proceedings commenced or continued in the City
+      of Toronto. O. Reg. 226/25, s. 3.
+    text_sha256: 7c7681672c51a92512477a833c56693e80498d65cc1f6fdc99361098b92fa48e
+    source_lines:
+    - 4
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 4.05.2 (2)
+    heading: Documents That May be Filed
+    heading_source_line: 5
+    text: '(2) Any document that may or must be filed under these rules may be filed electronically by
+      submitting the document through the Civil Submissions Online Portal if the Civil Submissions Online
+      Portal provides for the electronic filing of the document, other than the following documents:'
+    text_sha256: 7fbf4231f3d7ab14d27933efa19ebacd70d1830d57760d427cf7204597cdf08e
+    source_lines:
+    - 6
+  - key: subrule-2.paragraph-1
+    kind: paragraph
+    label: '1.'
+    parent_key: subrule-2
+    pinpoint: rule 4.05.2 (2), paragraph 1
+    text: 1. A document listed under subrule 4.05.1 (2).
+    text_sha256: 1764c979640212e47bf9f62ea1c1f881aa331b1d70ed6ab15708457f1a65d651
+    source_lines:
+    - 7
+  - key: subrule-2.paragraph-2
+    kind: paragraph
+    label: '2.'
+    parent_key: subrule-2
+    pinpoint: rule 4.05.2 (2), paragraph 2
+    text: 2. A document that may or must be filed with the sheriff by an authorized Teranet user using
+      the Teranet software, as those terms are defined in rule 60.07. O. Reg. 221/25, s. 2 (1).
+    text_sha256: 29d6e9b285bf5da76f48100101e9066b051c4108a7f548f5489f0fc925048aea
+    source_lines:
+    - 8
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 4.05.2 (3)
+    heading: Registrar’s Acceptance Required
+    heading_source_line: 9
+    text: (3) A document submitted for filing through the Civil Submissions Online Portal is filed only
+      if it is accepted by the registrar. O. Reg. 248/21, s. 1 (1).
+    text_sha256: 2764366eb157c2d63f3a10ff2f7c0ddac69ca7075224511254f9aee7549a50da
+    source_lines:
+    - 10
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 4.05.2 (4)
+    heading: Confirmation
+    heading_source_line: 11
+    text: (4) If the registrar accepts the document for filing, the registrar shall send confirmation
+      of the filing by email. O. Reg. 441/20, s. 2.
+    text_sha256: de59937dfcc74785ec1439397b9229d1ae3b71293bd2c1423451e755713878d3
+    source_lines:
+    - 12
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 4.05.2 (5)
+    heading: Filing Date
+    heading_source_line: 13
+    text: (5) A document filed under subrule (3) is considered to have been filed on the day indicated
+      in the confirmation sent by the registrar. O. Reg. 441/20, s. 2.
+    text_sha256: b5f80f287bb0813e011c480321b1910e44cae168ea6157845fee323fe88ae0f0
+    source_lines:
+    - 14
+  - key: subrule-6
+    kind: subrule
+    label: (6)
+    pinpoint: rule 4.05.2 (6)
+    heading: Documents That May be Issued
+    heading_source_line: 15
+    text: (6) Any document that may or must be issued under these rules, other than a document listed
+      under subrule 4.05.1 (7), may be issued electronically by submitting the document through the Civil
+      Submissions Online Portal, if the Civil Submissions Online Portal provides for the electronic issuance
+      of the document. O. Reg. 248/21, s. 1 (1); O. Reg. 221/25, s. 2 (2).
+    text_sha256: 28e05a324eddd4f8f856d17782d6dd060ac0a5436f748eb0aff6cd5c25066f00
+    source_lines:
+    - 16
+  - key: subrule-7
+    kind: subrule
+    label: (7)
+    pinpoint: rule 4.05.2 (7)
+    heading: Registrar’s Acceptance Required
+    heading_source_line: 17
+    text: (7) A document submitted for issuance through the Civil Submissions Online Portal will be issued
+      only if it is accepted by the registrar. O. Reg. 248/21, s. 1 (1).
+    text_sha256: b826215060d8a771e3c84b90364d99d58d44f68340df218da55e36d5337dfb48
+    source_lines:
+    - 18
+  - key: subrule-8
+    kind: subrule
+    label: (8)
+    pinpoint: rule 4.05.2 (8)
+    heading: Confirmation
+    heading_source_line: 19
+    text: (8) If the registrar accepts the document for issuance, the registrar shall issue the document
+      and send confirmation of the issuance by email, together with the issued document. O. Reg. 441/20,
+      s. 2.
+    text_sha256: 1849a7b768b19ace28ac749fcb732ccd50252173c481dd558c8caed96aa29fe2
+    source_lines:
+    - 20
+  - key: subrule-9
+    kind: subrule
+    label: (9)
+    pinpoint: rule 4.05.2 (9)
+    heading: Issuance Date
+    heading_source_line: 21
+    text: (9) A document issued by the registrar under subrule (8) is considered to have been issued on
+      the day indicated in the confirmation sent by the registrar. O. Reg. 441/20, s. 2.
+    text_sha256: 5317606bc205b36857dc270ad50b1a9d67830915e2ab6bc73dec84656d5646f6
+    source_lines:
+    - 22
+  - key: subrule-10
+    kind: subrule
+    label: (10)
+    pinpoint: rule 4.05.2 (10)
+    heading: Filing, Issuance of Other Documents
+    heading_source_line: 23
+    text: (10) Despite subrules (2) and (6), a document listed under subrule 4.05.1 (2) or (7) may be
+      filed or issued, as the case may be, electronically by using the Civil Submissions Online Portal
+      in accordance with this rule, if a prescribed fee is not required to be paid for the filing or issuance
+      of the document. O. Reg. 441/20, s. 2.
+    text_sha256: f0642f5c7ec5da25528917c2127048ddce9e10c922f665de77078f92dab61795
+    source_lines:
+    - 24
+  - key: subrule-11
+    kind: subrule
+    label: (11)
+    pinpoint: rule 4.05.2 (11)
+    heading: If Clarification Needed
+    heading_source_line: 25
+    text: (11) The registrar may request from a person written clarification with respect to a document
+      that is submitted for filing or issuance, and the person shall provide the clarification in the
+      manner specified by the registrar. O. Reg. 441/20, s. 2; O. Reg. 248/21, s. 1 (2).
+    text_sha256: 0408cb7f3f5891fd4299cc8874ebc690d6bf9322aef3d51002ce3c1deb988ddc
+    source_lines:
+    - 26
+  - key: subrule-12
+    kind: subrule
+    label: (12)
+    pinpoint: rule 4.05.2 (12)
+    heading: No Filing or Issuance Without Acceptance
+    heading_source_line: 27
+    text: (12) For greater certainty, a document that is not accepted by the registrar for filing or issuance
+      following submission through the Civil Submissions Online Portal is not considered to have been
+      filed or issued, as the case may be. O. Reg. 248/21, s. 1 (3); O. Reg. 221/25, s. 2 (3).
+    text_sha256: 144af3da270b93e2dd5f269bf0205fcb607817268c0aa521be192bc73d15ef9e
+    source_lines:
+    - 28
+  - key: subrule-13
+    kind: subrule
+    label: (13)
+    pinpoint: rule 4.05.2 (13)
+    heading: Requirement to Agree to Terms of Use
+    heading_source_line: 29
+    text: (13) Despite subrules (2) and (6), a document may not be filed or issued electronically by using
+      the Civil Submissions Online Portal unless the person requesting the filing or issuance agrees to
+      its terms of use, including providing an email address at which the person agrees to accept documents
+      from the court electronically. O. Reg. 441/20, s. 2.
+    text_sha256: db9a1a86e16d88d373cff4acd7df5572585ac269301746d0c22f1462b00fe8df
+    source_lines:
+    - 30
+  - key: subrule-14
+    kind: subrule
+    label: (14)
+    pinpoint: rule 4.05.2 (14)
+    heading: Non-Application of Certain Subrules
+    heading_source_line: 31
+    text: (14) Subrules 4.05 (4.2), (7) and (8) do not apply with respect to a document filed or issued
+      electronically by using the Civil Submissions Online Portal. O. Reg. 441/20, s. 2.
+    text_sha256: c8327631383fd15aa3f4d6e5fd1f750cb7c72859739c83acf701cafe05e93d9b
+    source_lines:
+    - 32
+- number: 4.05.2.1
+  title: Ontario Courts Public Portal
+  order: 38
+  status: in_force
+  text: |-
+    4.05.2.1 (1) In this rule,
+    “Ontario Courts Public Portal” means the software authorized by the Ministry of the Attorney General for the purposes of this rule and that is available on the internet under the name “Ontario Courts Public Portal” in English and “Portail public des tribunaux de l’Ontario” in French. O. Reg. 226/25, s. 4.
+    Application, City of Toronto
+    (2) This rule applies with respect to,
+    (a) the filing and issuance of documents in proceedings commenced or continued in the City of Toronto; and
+    (b) the filing of documents with the sheriff in the City of Toronto. O. Reg. 226/25, s. 4.
+    Permitted Use
+    (3) Any document that, under these rules, may or must be filed with the registrar or sheriff or issued may be submitted for filing or issuance electronically through the Ontario Courts Public Portal if,
+    (a) the Portal provides for the electronic filing or issuance of the document; and
+    (b) the person requesting the filing or issuance of the document has agreed to the Portal’s terms of use and submitted, through the Portal, an email address at which the person agrees to accept documents electronically. O. Reg. 226/25, s. 4.
+    Subject to Confirmation
+    (4) A document submitted for filing or issuance through the Ontario Courts Public Portal is considered to have been filed or issued only if the registrar or sheriff sends confirmation of the filing or issuance by email. O. Reg. 226/25, s. 4.
+    Filing or Issuance Date
+    (5) A document submitted for filing or issuance through the Ontario Courts Public Portal is considered to have been filed or issued on the filing or issuance date indicated in the confirmation. O. Reg. 226/25, s. 4.
+    Inconsistencies
+    (6) In the event of an inconsistency between information provided in a document submitted and accepted for filing or issuance electronically through the Ontario Courts Public Portal and information provided through the Portal by the person submitting the document,
+    (a) the information in the document as accepted for filing or issuance prevails, except with respect to the county specified by the person for the purposes of Rule 13.1, if applicable, where the information provided through the Portal prevails; and
+    (b) the registrar or sheriff may request from the person written clarification, in the manner specified by the registrar or sheriff, respecting the inconsistency, and the person shall promptly provide it. O. Reg. 226/25, s. 4.
+    Non-Application of Certain Subrules
+    (7) Subrules 4.05 (4.2), (7) and (8) do not apply with respect to a document filed or issued electronically by using the Ontario Courts Public Portal. O. Reg. 226/25, s. 4.
+  text_sha256: 360e81627b68e4710586da5764dfede0bc638c9104ac1307a043d077e9c206b1
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK43
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 4.05.2.1 (1)
+    text: 4.05.2.1 (1) In this rule,
+    text_sha256: f2597da5cdfd15b40accdd7827453c62c7f615c7514bd28bfe0ec80deb9921b1
+    source_lines:
+    - 1
+  - key: subrule-1.definition-ontario-courts-public-portal
+    kind: definition
+    label: Ontario Courts Public Portal
+    parent_key: subrule-1
+    pinpoint: rule 4.05.2.1 (1), definition “Ontario Courts Public Portal”
+    text: “Ontario Courts Public Portal” means the software authorized by the Ministry of the Attorney
+      General for the purposes of this rule and that is available on the internet under the name “Ontario
+      Courts Public Portal” in English and “Portail public des tribunaux de l’Ontario” in French. O. Reg.
+      226/25, s. 4.
+    text_sha256: c5cba48e79d83a2d01f3d389d4aad5cabcf64ffeb5837f6f08c8499e98fd5ec1
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 4.05.2.1 (2)
+    heading: Application, City of Toronto
+    heading_source_line: 3
+    text: (2) This rule applies with respect to,
+    text_sha256: fdf94277e09532549ed704ce1c10b97482cd1ab18426cb5fe6af2740e6589bc1
+    source_lines:
+    - 4
+  - key: subrule-2.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-2
+    pinpoint: rule 4.05.2.1 (2) (a)
+    text: (a) the filing and issuance of documents in proceedings commenced or continued in the City of
+      Toronto; and
+    text_sha256: 0f4d98c3e43b59168f1d2ec72f351342b8be79c18eda0b6b2fa2ab03b969cdd5
+    source_lines:
+    - 5
+  - key: subrule-2.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-2
+    pinpoint: rule 4.05.2.1 (2) (b)
+    text: (b) the filing of documents with the sheriff in the City of Toronto. O. Reg. 226/25, s. 4.
+    text_sha256: 973dbeb06d94500527161529c61ea7be7afd6d6111ca95a4873ddcef4bf9c5cc
+    source_lines:
+    - 6
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 4.05.2.1 (3)
+    heading: Permitted Use
+    heading_source_line: 7
+    text: (3) Any document that, under these rules, may or must be filed with the registrar or sheriff
+      or issued may be submitted for filing or issuance electronically through the Ontario Courts Public
+      Portal if,
+    text_sha256: 889ed1cd6c776074133852bdb67716d626ec0983a308878751899ad48182beaf
+    source_lines:
+    - 8
+  - key: subrule-3.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-3
+    pinpoint: rule 4.05.2.1 (3) (a)
+    text: (a) the Portal provides for the electronic filing or issuance of the document; and
+    text_sha256: 0ea6f900f878d6551a90bd01bd3bb8380393c6eb9175f402400b405f8fbab60b
+    source_lines:
+    - 9
+  - key: subrule-3.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-3
+    pinpoint: rule 4.05.2.1 (3) (b)
+    text: (b) the person requesting the filing or issuance of the document has agreed to the Portal’s
+      terms of use and submitted, through the Portal, an email address at which the person agrees to accept
+      documents electronically. O. Reg. 226/25, s. 4.
+    text_sha256: 14e2f0325691a445742ec05cadeef7d04eb68ac1c90ccf533991c755db75fe9b
+    source_lines:
+    - 10
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 4.05.2.1 (4)
+    heading: Subject to Confirmation
+    heading_source_line: 11
+    text: (4) A document submitted for filing or issuance through the Ontario Courts Public Portal is
+      considered to have been filed or issued only if the registrar or sheriff sends confirmation of the
+      filing or issuance by email. O. Reg. 226/25, s. 4.
+    text_sha256: b5723c2d6703783be5f8bfd3933a22bd911ad7d2c4ce347df6989d05c51154ae
+    source_lines:
+    - 12
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 4.05.2.1 (5)
+    heading: Filing or Issuance Date
+    heading_source_line: 13
+    text: (5) A document submitted for filing or issuance through the Ontario Courts Public Portal is
+      considered to have been filed or issued on the filing or issuance date indicated in the confirmation.
+      O. Reg. 226/25, s. 4.
+    text_sha256: c017b6aefd625654bd3e1486b6ee9a373f5c91481a1b80752e8dd3b617fe9697
+    source_lines:
+    - 14
+  - key: subrule-6
+    kind: subrule
+    label: (6)
+    pinpoint: rule 4.05.2.1 (6)
+    heading: Inconsistencies
+    heading_source_line: 15
+    text: (6) In the event of an inconsistency between information provided in a document submitted and
+      accepted for filing or issuance electronically through the Ontario Courts Public Portal and information
+      provided through the Portal by the person submitting the document,
+    text_sha256: 239e7f6628180ee31cc6a804cebaad7b2454d79da1ead27a6edc635d4386a766
+    source_lines:
+    - 16
+  - key: subrule-6.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-6
+    pinpoint: rule 4.05.2.1 (6) (a)
+    text: (a) the information in the document as accepted for filing or issuance prevails, except with
+      respect to the county specified by the person for the purposes of Rule 13.1, if applicable, where
+      the information provided through the Portal prevails; and
+    text_sha256: 87aa0ef2b588a40f4c70a4d5a87d1288893dc56ae9e273bc8f91567405b9fb5b
+    source_lines:
+    - 17
+  - key: subrule-6.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-6
+    pinpoint: rule 4.05.2.1 (6) (b)
+    text: (b) the registrar or sheriff may request from the person written clarification, in the manner
+      specified by the registrar or sheriff, respecting the inconsistency, and the person shall promptly
+      provide it. O. Reg. 226/25, s. 4.
+    text_sha256: 32ed9f941c17dfc8c30ad0898af37f0790d31427d324009ce556ea71c8254b1a
+    source_lines:
+    - 18
+  - key: subrule-7
+    kind: subrule
+    label: (7)
+    pinpoint: rule 4.05.2.1 (7)
+    heading: Non-Application of Certain Subrules
+    heading_source_line: 19
+    text: (7) Subrules 4.05 (4.2), (7) and (8) do not apply with respect to a document filed or issued
+      electronically by using the Ontario Courts Public Portal. O. Reg. 226/25, s. 4.
+    text_sha256: 9ecdeb2dd14c798d501c1bbb29fc38341f45039f68b1b2d170ec892b7762ad54
+    source_lines:
+    - 20
+- number: 4.05.3
+  title: Case Center
+  order: 39
+  status: in_force
+  text: |-
+    4.05.3 (1) In this rule,
+    “Case Center” means the software authorized by the Ministry of the Attorney General for the purposes of this rule and that is available on the internet under the name “Case Center”. O. Reg. 689/20, s. 7; O. Reg. 301/24, s. 1.
+    Application
+    (2) Unless the court directs otherwise, this rule applies to all or part of any hearing, pre-trial conference or case conference held in the Superior Court of Justice or the Divisional Court. O. Reg. 300/24, s. 2 (1).
+    Requirement to Use Case Center
+    (3) Every party participating in the hearing or conference shall provide the following documents to the court by uploading them to Case Center in accordance with this rule:
+    1. A copy of every document filed with the court by the party in respect of the hearing or conference.
+    2. Subject to subrule (5), a copy of any other document in the court file on which the party intends to rely at the hearing or conference that has not already been uploaded to Case Center by another party.
+    3. Unless the court directs otherwise and subject to subrule (3.1), a compendium that meets the requirements of subrule (7). O. Reg. 300/24, s. 2 (1).
+    Modification, City of Toronto
+    (3.0.1) In the case of a proceeding that is commenced or continued in the City of Toronto, the documents referred to in paragraphs 1 and 2 of subrule (3) in respect of each party shall be uploaded to Case Center by the registrar and not by the party. O. Reg. 226/25, s. 5 (1).
+    Compendium
+    (3.1) A compendium is not required to be provided with respect to a conference or the hearing of an unopposed motion or motion on consent, unless the court directs otherwise. O. Reg. 300/24, s. 2 (1).
+    Deadline
+    (4) Subject to subrules (4.1) and (5), the documents listed in subrule (3) must be uploaded to Case Center by the following deadline:
+    1. In the case of the hearing of a motion or application where the party is required to give the registrar a confirmation of motion (Form 37B) or confirmation of application (Form 38B), the deadline is 2 p.m. three days before the hearing date, unless the court orders otherwise.
+    2. In any other case, the deadline is five days before the date of the hearing or conference, unless the court orders otherwise. O. Reg. 689/20, s. 7; O. Reg. 224/22, s. 1; O. Reg. 300/24, s. 2 (6); O. Reg. 301/24, s. 1; O. Reg. 226/25, s. 5 (2).
+    (4.1) Subrule (4) does not apply to the registrar. O. Reg. 226/25, s. 5 (3).
+    Transcripts
+    (5) A transcript for use at a trial shall not be uploaded to Case Center until a party refers to the transcript at trial and files a copy of it in accordance with subrule 34.18 (4), and, for greater certainty, that subrule also applies with respect to the copy uploaded to Case Center. O. Reg. 689/20, s. 7; O. Reg. 300/24, s. 2 (6); O. Reg. 301/24, s. 1.
+    Document Requirements
+    (6) A document that is uploaded to Case Center must meet the following requirements:
+    1. The document must be uploaded in the following formats:
+    i. A copy of a draft order or factum must be uploaded in both Portable Document Format (PDF) and Word format.
+    ii. Any other document must be uploaded only in Portable Document Format (PDF) or, if appropriate, in Excel format, except that an exhibit may be uploaded in any format accepted by Case Center.
+    2. The document name, as uploaded to Case Center, must indicate,
+    i. the document type,
+    ii. the type of party uploading the document,
+    iii. the name of the party uploading the document, and
+    iv. the date on which the document was created or signed, in the format DD-MMM-YYYY (e.g. 12-JAN-2021).
+    3. A copy of a factum that is uploaded to Case Center must meet the requirements that are specified in subrule 4.06.1 (3) for an electronically filed factum, even if the factum was originally filed in paper format.
+    4. A copy of a book of authorities that is uploaded to Case Center must meet the requirements that are specified in subrule 4.06.1 (5) for an electronically filed book of authorities, even if the book of authorities was originally filed in paper format. O. Reg. 689/20, s. 7; O. Reg. 711/20, s. 3; O. Reg. 300/24, s. 2 (2-4, 6); O. Reg. 301/24, s. 1.
+    Compendium Requirements
+    (7) For the purposes of paragraph 3 of subrule (3), the compendium must meet the following requirements:
+    1. The compendium must include a table of contents listing only those authorities, transcripts, previous orders and other documents on which the party intends to rely during the hearing or conference, as applicable, hyperlinked in accordance with paragraph 3.
+    2. The compendium must include the relevant excerpts of every document listed in the table of contents, with a separate section for each document.
+    3. Each document listed in the table of contents must be hyperlinked,
+    i. to the section of the compendium containing the excerpt or excerpts of the document, and
+    ii. if the document is published on a website referred to in subrule (7.1), to the published document or, if possible, the relevant provision or portion of the published document. O. Reg. 300/24, s. 2 (5).
+    (7.1) Subparagraph 3 ii of subrule (7) applies with respect to the Canadian Legal Information Institute website (CanLII), e-Laws or another Government of Ontario website, the federal Justice Laws website and any other similar website that is accessible without charge or subscription. O. Reg. 300/24, s. 2 (5).
+    Document Must be Identical to Document in Court File
+    (8) A party who uploads a document to Case Center or the registrar, as the case may be, shall ensure that the document is identical to that document as contained in the court file, subject to any modifications required by this rule or the court. O. Reg. 689/20, s. 7; O. Reg. 300/24, s. 2 (6); O. Reg. 301/24, s. 1; O. Reg. 226/25, s. 5 (4).
+    Requirement to Keep Original
+    (9) If a party uploads a document to Case Center that is not in the court file, the party shall,
+    (a) retain the original document until the 30th day after the expiry of the period for an appeal in the proceeding; and
+    (b) on the request of the court, the registrar or another party, make the original document available to the court, registrar or party for inspection no later than five days after the request is made. O. Reg. 689/20, s. 7; O. Reg. 300/24, s. 2 (6); O. Reg. 301/24, s. 1; O. Reg. 226/25, s. 5 (5).
+    Document in Court File Prevails
+    (10) In the event of an inconsistency between information provided in a document in the court file and information provided in a document uploaded to Case Center, the information in the document in the court file prevails. O. Reg. 689/20, s. 7; O. Reg. 300/24, s. 2 (6); O. Reg. 301/24, s. 1.
+    Does Not Amount to Filing or Service
+    (11) For greater certainty, uploading documents to Case Center does not amount to the filing or service of those documents under these rules. O. Reg. 689/20, s. 7; O. Reg. 300/24, s. 2 (6); O. Reg. 301/24, s. 1.
+  text_sha256: 63d259c1924ec049ff37e264842ef200614c5e3e183a2cff2ddc24cfb886a17c
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK44
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 4.05.3 (1)
+    text: 4.05.3 (1) In this rule,
+    text_sha256: 9d32fdd7659ca27e0acf24328aa4b41401aecd97bbfdc2f82ffb8b96327909e0
+    source_lines:
+    - 1
+  - key: subrule-1.definition-case-center
+    kind: definition
+    label: Case Center
+    parent_key: subrule-1
+    pinpoint: rule 4.05.3 (1), definition “Case Center”
+    text: “Case Center” means the software authorized by the Ministry of the Attorney General for the
+      purposes of this rule and that is available on the internet under the name “Case Center”. O. Reg.
+      689/20, s. 7; O. Reg. 301/24, s. 1.
+    text_sha256: bc27bcd84fbbe956820fb7b61af253ab64e5b64bdb6c22918fe09622fced162a
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 4.05.3 (2)
+    heading: Application
+    heading_source_line: 3
+    text: (2) Unless the court directs otherwise, this rule applies to all or part of any hearing, pre-trial
+      conference or case conference held in the Superior Court of Justice or the Divisional Court. O.
+      Reg. 300/24, s. 2 (1).
+    text_sha256: 41d97ff1e149eba9d241d74a06d0c5a65695af4900e645caade426ebe3e20341
+    source_lines:
+    - 4
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 4.05.3 (3)
+    heading: Requirement to Use Case Center
+    heading_source_line: 5
+    text: '(3) Every party participating in the hearing or conference shall provide the following documents
+      to the court by uploading them to Case Center in accordance with this rule:'
+    text_sha256: 53241b132c082f21abfeee21b883cb86f475d203b96c90ad9a8934f025a28765
+    source_lines:
+    - 6
+  - key: subrule-3.paragraph-1
+    kind: paragraph
+    label: '1.'
+    parent_key: subrule-3
+    pinpoint: rule 4.05.3 (3), paragraph 1
+    text: 1. A copy of every document filed with the court by the party in respect of the hearing or conference.
+    text_sha256: 2beb9e019b84f8d4cbe139e312d66136c3431ab7e2d2192cb120b9ed64cff479
+    source_lines:
+    - 7
+  - key: subrule-3.paragraph-2
+    kind: paragraph
+    label: '2.'
+    parent_key: subrule-3
+    pinpoint: rule 4.05.3 (3), paragraph 2
+    text: 2. Subject to subrule (5), a copy of any other document in the court file on which the party
+      intends to rely at the hearing or conference that has not already been uploaded to Case Center by
+      another party.
+    text_sha256: 11a8cccf15be1c48f78b41f84541d31b2b098e0aa527b4fb3beb61f5053f59ba
+    source_lines:
+    - 8
+  - key: subrule-3.paragraph-3
+    kind: paragraph
+    label: '3.'
+    parent_key: subrule-3
+    pinpoint: rule 4.05.3 (3), paragraph 3
+    text: 3. Unless the court directs otherwise and subject to subrule (3.1), a compendium that meets
+      the requirements of subrule (7). O. Reg. 300/24, s. 2 (1).
+    text_sha256: 12538ca096559ed80a443f2a8b691908745189e8a26e0826c45d08d8b02f078d
+    source_lines:
+    - 9
+  - key: subrule-3-0-1
+    kind: subrule
+    label: (3.0.1)
+    pinpoint: rule 4.05.3 (3.0.1)
+    heading: Modification, City of Toronto
+    heading_source_line: 10
+    text: (3.0.1) In the case of a proceeding that is commenced or continued in the City of Toronto, the
+      documents referred to in paragraphs 1 and 2 of subrule (3) in respect of each party shall be uploaded
+      to Case Center by the registrar and not by the party. O. Reg. 226/25, s. 5 (1).
+    text_sha256: 4edaf131518d96edda2713f8c21dc04a0c9debc8f4adb84f1a9feb431f53b8e1
+    source_lines:
+    - 11
+  - key: subrule-3-1
+    kind: subrule
+    label: (3.1)
+    pinpoint: rule 4.05.3 (3.1)
+    heading: Compendium
+    heading_source_line: 12
+    text: (3.1) A compendium is not required to be provided with respect to a conference or the hearing
+      of an unopposed motion or motion on consent, unless the court directs otherwise. O. Reg. 300/24,
+      s. 2 (1).
+    text_sha256: e87fe6033a950bb6bfa4ea024349bfbf312a167cd9b7b8a11f498e2813e72cd6
+    source_lines:
+    - 13
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 4.05.3 (4)
+    heading: Deadline
+    heading_source_line: 14
+    text: '(4) Subject to subrules (4.1) and (5), the documents listed in subrule (3) must be uploaded
+      to Case Center by the following deadline:'
+    text_sha256: 2c7ee33e1627b78f162f5b257ee073cd3c91c0e92441594e227f1fc08386c6ed
+    source_lines:
+    - 15
+  - key: subrule-4.paragraph-1
+    kind: paragraph
+    label: '1.'
+    parent_key: subrule-4
+    pinpoint: rule 4.05.3 (4), paragraph 1
+    text: 1. In the case of the hearing of a motion or application where the party is required to give
+      the registrar a confirmation of motion (Form 37B) or confirmation of application (Form 38B), the
+      deadline is 2 p.m. three days before the hearing date, unless the court orders otherwise.
+    text_sha256: 852c26ff3b593e738097ef7bd999cc926709cb5171c9e17346efe64d5e0112ba
+    source_lines:
+    - 16
+  - key: subrule-4.paragraph-2
+    kind: paragraph
+    label: '2.'
+    parent_key: subrule-4
+    pinpoint: rule 4.05.3 (4), paragraph 2
+    text: 2. In any other case, the deadline is five days before the date of the hearing or conference,
+      unless the court orders otherwise. O. Reg. 689/20, s. 7; O. Reg. 224/22, s. 1; O. Reg. 300/24, s.
+      2 (6); O. Reg. 301/24, s. 1; O. Reg. 226/25, s. 5 (2).
+    text_sha256: bf74713bef62d6620d4075e377f07795f590318b5548b9a136315af7364261d6
+    source_lines:
+    - 17
+  - key: subrule-4-1
+    kind: subrule
+    label: (4.1)
+    pinpoint: rule 4.05.3 (4.1)
+    text: (4.1) Subrule (4) does not apply to the registrar. O. Reg. 226/25, s. 5 (3).
+    text_sha256: 029601c0b6a3d5ce89798b46e5505e95e6a21140dc4abc41bb7b9536d3c263c5
+    source_lines:
+    - 18
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 4.05.3 (5)
+    heading: Transcripts
+    heading_source_line: 19
+    text: (5) A transcript for use at a trial shall not be uploaded to Case Center until a party refers
+      to the transcript at trial and files a copy of it in accordance with subrule 34.18 (4), and, for
+      greater certainty, that subrule also applies with respect to the copy uploaded to Case Center. O.
+      Reg. 689/20, s. 7; O. Reg. 300/24, s. 2 (6); O. Reg. 301/24, s. 1.
+    text_sha256: 1aaf233dbf9d9f831897a7bad71889344402c662bc9ea098ccc7e3a9eb5c4d7a
+    source_lines:
+    - 20
+  - key: subrule-6
+    kind: subrule
+    label: (6)
+    pinpoint: rule 4.05.3 (6)
+    heading: Document Requirements
+    heading_source_line: 21
+    text: '(6) A document that is uploaded to Case Center must meet the following requirements:'
+    text_sha256: 56eb1879aca982e94fa06a8feb17d79983bcc86758b1aac6c238f1e20e358db9
+    source_lines:
+    - 22
+  - key: subrule-6.paragraph-1
+    kind: paragraph
+    label: '1.'
+    parent_key: subrule-6
+    pinpoint: rule 4.05.3 (6), paragraph 1
+    text: '1. The document must be uploaded in the following formats:'
+    text_sha256: 74f92a51d043078f71a6d1285f00eb799f0c3482afbb42b71569444e5660bb21
+    source_lines:
+    - 23
+  - key: subrule-6.paragraph-1.paragraph-i
+    kind: paragraph
+    label: i.
+    parent_key: subrule-6.paragraph-1
+    pinpoint: rule 4.05.3 (6), paragraph 1/i
+    text: i. A copy of a draft order or factum must be uploaded in both Portable Document Format (PDF)
+      and Word format.
+    text_sha256: 90f9f3096e5acb4a10cc7c7ec75c5afef3557aded95220fa41950233cfa086e8
+    source_lines:
+    - 24
+  - key: subrule-6.paragraph-1.paragraph-ii
+    kind: paragraph
+    label: ii.
+    parent_key: subrule-6.paragraph-1
+    pinpoint: rule 4.05.3 (6), paragraph 1/ii
+    text: ii. Any other document must be uploaded only in Portable Document Format (PDF) or, if appropriate,
+      in Excel format, except that an exhibit may be uploaded in any format accepted by Case Center.
+    text_sha256: 023fae61894c55563a836a8e98e99f08077f9b287df0677d6ee11ecc31849f9c
+    source_lines:
+    - 25
+  - key: subrule-6.paragraph-2
+    kind: paragraph
+    label: '2.'
+    parent_key: subrule-6
+    pinpoint: rule 4.05.3 (6), paragraph 2
+    text: 2. The document name, as uploaded to Case Center, must indicate,
+    text_sha256: fb316ad69377cc782dbf99d71b7f7868d13a52a178146eee28903029457a22b7
+    source_lines:
+    - 26
+  - key: subrule-6.paragraph-2.paragraph-i
+    kind: paragraph
+    label: i.
+    parent_key: subrule-6.paragraph-2
+    pinpoint: rule 4.05.3 (6), paragraph 2/i
+    text: i. the document type,
+    text_sha256: 20f741b194e13f1b5ab2fcf8cb1f441ca8083aa4811e5cf39f7a14ae43fcc728
+    source_lines:
+    - 27
+  - key: subrule-6.paragraph-2.paragraph-ii
+    kind: paragraph
+    label: ii.
+    parent_key: subrule-6.paragraph-2
+    pinpoint: rule 4.05.3 (6), paragraph 2/ii
+    text: ii. the type of party uploading the document,
+    text_sha256: 2b7ee7894ed95f47512b2cfdf84522c8f57583bc61f52259732f6aa9df23ac56
+    source_lines:
+    - 28
+  - key: subrule-6.paragraph-2.paragraph-iii
+    kind: paragraph
+    label: iii.
+    parent_key: subrule-6.paragraph-2
+    pinpoint: rule 4.05.3 (6), paragraph 2/iii
+    text: iii. the name of the party uploading the document, and
+    text_sha256: 50dcabe3a2caf6fc579b9ae1a9107fdc7df6c33169140438e9ab30f8af21cbde
+    source_lines:
+    - 29
+  - key: subrule-6.paragraph-2.paragraph-iv
+    kind: paragraph
+    label: iv.
+    parent_key: subrule-6.paragraph-2
+    pinpoint: rule 4.05.3 (6), paragraph 2/iv
+    text: iv. the date on which the document was created or signed, in the format DD-MMM-YYYY (e.g. 12-JAN-2021).
+    text_sha256: 48b3ac94259a6e537f3909bb5a2b1f99e4c15a03ade4368aad294a8dbfd48738
+    source_lines:
+    - 30
+  - key: subrule-6.paragraph-3
+    kind: paragraph
+    label: '3.'
+    parent_key: subrule-6
+    pinpoint: rule 4.05.3 (6), paragraph 3
+    text: 3. A copy of a factum that is uploaded to Case Center must meet the requirements that are specified
+      in subrule 4.06.1 (3) for an electronically filed factum, even if the factum was originally filed
+      in paper format.
+    text_sha256: fc15550ed9718fe871e6e7c38537cff7c0902bef48e3c9177ef6ccef7b5181c9
+    source_lines:
+    - 31
+  - key: subrule-6.paragraph-4
+    kind: paragraph
+    label: '4.'
+    parent_key: subrule-6
+    pinpoint: rule 4.05.3 (6), paragraph 4
+    text: 4. A copy of a book of authorities that is uploaded to Case Center must meet the requirements
+      that are specified in subrule 4.06.1 (5) for an electronically filed book of authorities, even if
+      the book of authorities was originally filed in paper format. O. Reg. 689/20, s. 7; O. Reg. 711/20,
+      s. 3; O. Reg. 300/24, s. 2 (2-4, 6); O. Reg. 301/24, s. 1.
+    text_sha256: 84ab79cd6b233452030c0aaed83204bc3ede8ab60fde5418e07a43668d5354a9
+    source_lines:
+    - 32
+  - key: subrule-7
+    kind: subrule
+    label: (7)
+    pinpoint: rule 4.05.3 (7)
+    heading: Compendium Requirements
+    heading_source_line: 33
+    text: '(7) For the purposes of paragraph 3 of subrule (3), the compendium must meet the following
+      requirements:'
+    text_sha256: c84b296d7ba92e9cd5e54407a8b79ceac93959c67317528442f7a6a0aad98354
+    source_lines:
+    - 34
+  - key: subrule-7.paragraph-1
+    kind: paragraph
+    label: '1.'
+    parent_key: subrule-7
+    pinpoint: rule 4.05.3 (7), paragraph 1
+    text: 1. The compendium must include a table of contents listing only those authorities, transcripts,
+      previous orders and other documents on which the party intends to rely during the hearing or conference,
+      as applicable, hyperlinked in accordance with paragraph 3.
+    text_sha256: 0dcf3069929356154f3c1f1e14f28983f07280d84ca7a91ad6a4cfeb221a680f
+    source_lines:
+    - 35
+  - key: subrule-7.paragraph-2
+    kind: paragraph
+    label: '2.'
+    parent_key: subrule-7
+    pinpoint: rule 4.05.3 (7), paragraph 2
+    text: 2. The compendium must include the relevant excerpts of every document listed in the table of
+      contents, with a separate section for each document.
+    text_sha256: 6446f427d873258c1755d3dfd360a85dcb943703ad206c0c30e6f5840a48c604
+    source_lines:
+    - 36
+  - key: subrule-7.paragraph-3
+    kind: paragraph
+    label: '3.'
+    parent_key: subrule-7
+    pinpoint: rule 4.05.3 (7), paragraph 3
+    text: 3. Each document listed in the table of contents must be hyperlinked,
+    text_sha256: 0651fc6400ec6a1291dda3a1a7e2c3dea73e145a9e0eeedaa2c913684004e5e7
+    source_lines:
+    - 37
+  - key: subrule-7.paragraph-3.paragraph-i
+    kind: paragraph
+    label: i.
+    parent_key: subrule-7.paragraph-3
+    pinpoint: rule 4.05.3 (7), paragraph 3/i
+    text: i. to the section of the compendium containing the excerpt or excerpts of the document, and
+    text_sha256: d1d7fb302943a132c3792c4b14efa7a7cca7e46a024e38bee492d96f8475e78c
+    source_lines:
+    - 38
+  - key: subrule-7.paragraph-3.paragraph-ii
+    kind: paragraph
+    label: ii.
+    parent_key: subrule-7.paragraph-3
+    pinpoint: rule 4.05.3 (7), paragraph 3/ii
+    text: ii. if the document is published on a website referred to in subrule (7.1), to the published
+      document or, if possible, the relevant provision or portion of the published document. O. Reg. 300/24,
+      s. 2 (5).
+    text_sha256: de746eef0abaee24fdf2866828600737d750b8df508e80b465b97808fb7ba807
+    source_lines:
+    - 39
+  - key: subrule-7-1
+    kind: subrule
+    label: (7.1)
+    pinpoint: rule 4.05.3 (7.1)
+    text: (7.1) Subparagraph 3 ii of subrule (7) applies with respect to the Canadian Legal Information
+      Institute website (CanLII), e-Laws or another Government of Ontario website, the federal Justice
+      Laws website and any other similar website that is accessible without charge or subscription. O.
+      Reg. 300/24, s. 2 (5).
+    text_sha256: b76d060adb5f643d9ed6f7e95bbf994712782f4f592be3da7d56a65c45236c0a
+    source_lines:
+    - 40
+  - key: subrule-8
+    kind: subrule
+    label: (8)
+    pinpoint: rule 4.05.3 (8)
+    heading: Document Must be Identical to Document in Court File
+    heading_source_line: 41
+    text: (8) A party who uploads a document to Case Center or the registrar, as the case may be, shall
+      ensure that the document is identical to that document as contained in the court file, subject to
+      any modifications required by this rule or the court. O. Reg. 689/20, s. 7; O. Reg. 300/24, s. 2
+      (6); O. Reg. 301/24, s. 1; O. Reg. 226/25, s. 5 (4).
+    text_sha256: 9735c6b50882d4ab59f7ab91380177c842ae5458507551adcf35d47a0c8d68ed
+    source_lines:
+    - 42
+  - key: subrule-9
+    kind: subrule
+    label: (9)
+    pinpoint: rule 4.05.3 (9)
+    heading: Requirement to Keep Original
+    heading_source_line: 43
+    text: (9) If a party uploads a document to Case Center that is not in the court file, the party shall,
+    text_sha256: 977c650789ff4d393d6041335c87c2fbf305567ac0272ecf2e45323c69526772
+    source_lines:
+    - 44
+  - key: subrule-9.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-9
+    pinpoint: rule 4.05.3 (9) (a)
+    text: (a) retain the original document until the 30th day after the expiry of the period for an appeal
+      in the proceeding; and
+    text_sha256: 7b259918c9ff5370f09c6e643d195551a46f8b24a598e177aacf873267f47789
+    source_lines:
+    - 45
+  - key: subrule-9.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-9
+    pinpoint: rule 4.05.3 (9) (b)
+    text: (b) on the request of the court, the registrar or another party, make the original document
+      available to the court, registrar or party for inspection no later than five days after the request
+      is made. O. Reg. 689/20, s. 7; O. Reg. 300/24, s. 2 (6); O. Reg. 301/24, s. 1; O. Reg. 226/25, s.
+      5 (5).
+    text_sha256: 59ad905816b97560bcb6ab578c3e9f2551add4625bd890f4ea0010eb9bdb6692
+    source_lines:
+    - 46
+  - key: subrule-10
+    kind: subrule
+    label: (10)
+    pinpoint: rule 4.05.3 (10)
+    heading: Document in Court File Prevails
+    heading_source_line: 47
+    text: (10) In the event of an inconsistency between information provided in a document in the court
+      file and information provided in a document uploaded to Case Center, the information in the document
+      in the court file prevails. O. Reg. 689/20, s. 7; O. Reg. 300/24, s. 2 (6); O. Reg. 301/24, s. 1.
+    text_sha256: 8071cbbc0f4f94bba95cfd17c9820f5f0b89973f4b82f659f61b8b2a8d930de4
+    source_lines:
+    - 48
+  - key: subrule-11
+    kind: subrule
+    label: (11)
+    pinpoint: rule 4.05.3 (11)
+    heading: Does Not Amount to Filing or Service
+    heading_source_line: 49
+    text: (11) For greater certainty, uploading documents to Case Center does not amount to the filing
+      or service of those documents under these rules. O. Reg. 689/20, s. 7; O. Reg. 300/24, s. 2 (6);
+      O. Reg. 301/24, s. 1.
+    text_sha256: 0e28a6adf0f9391d12635024296f8552c582edf5a20e656691877c5f862141b9
+    source_lines:
+    - 50
+- number: '4.06'
+  title: Affidavits
+  order: 40
+  status: in_force
+  text: |-
+    Format
+    4.06 (1) An affidavit used in a proceeding shall,
+    (a) be in Form 4D;
+    (b) be expressed in the first person;
+    (c) state the full name of the deponent and, if the deponent is a party or a lawyer, officer, director, member or employee of a party, shall state that fact;
+    (d) be divided into paragraphs, numbered consecutively, with each paragraph being confined as far as possible to a particular statement of fact; and
+    (e) be signed by the deponent and sworn or affirmed in accordance with the Commissioners for Taking Affidavits Act. R.R.O. 1990, Reg. 194, r. 4.06 (1); O. Reg. 575/07, s. 1; O. Reg. 689/20, s. 8.
+    Contents
+    (2) An affidavit shall be confined to the statement of facts within the personal knowledge of the deponent or to other evidence that the deponent could give if testifying as a witness in court, except where these rules provide otherwise. R.R.O. 1990, Reg. 194, r. 4.06 (2).
+    Exhibits
+    (3) An exhibit that is referred to in an affidavit shall be marked as such by the person taking the affidavit and where the exhibit,
+    (a) is referred to as being attached to the affidavit, it shall be attached to and filed with the affidavit;
+    (b) is referred to as being produced and shown to the deponent, it shall not be attached to the affidavit or filed with it, but shall be left with the registrar for the use of the court, and on the disposition of the matter in respect of which the affidavit was filed, the exhibit shall be returned to the lawyer or party who filed the affidavit, unless the court orders otherwise; and
+    (c) is a document, a copy shall be served with the affidavit, unless it is impractical to do so. R.R.O. 1990, Reg. 194, r. 4.06 (3); O. Reg. 575/07, s. 1.
+    By Two or More Deponents
+    (4) Where an affidavit is made by two or more deponents, there shall be a separate jurat for each deponent, unless all the deponents make the affidavit before the same person at the same time, in which case one jurat containing the words “Sworn (or affirmed) by the above-named deponents” may be used. R.R.O. 1990, Reg. 194, r. 4.06 (4).
+    For a Corporation
+    (5) Where these rules require an affidavit to be made by a party and the party is a corporation, the affidavit may be made for the corporation by an officer, director or employee of the corporation. R.R.O. 1990, Reg. 194, r. 4.06 (5).
+    For a Partnership
+    (6) Where these rules require an affidavit to be made by a party and the party is a partnership, the affidavit may be made for the partnership by a member or employee of the partnership. R.R.O. 1990, Reg. 194, r. 4.06 (6).
+    By an Illiterate or Blind Person
+    (7) Where it appears to a person taking an affidavit that the deponent is illiterate or blind, the person shall certify in the jurat that the affidavit was read in his or her presence to the deponent, that the deponent appeared to understand it, and that the deponent signed the affidavit or placed his or her mark on it in the presence of the person taking the affidavit. R.R.O. 1990, Reg. 194, r. 4.06 (7).
+    By a Person who does not Understand the Language
+    (8) Where it appears to a person taking an affidavit that the deponent does not understand the language used in the affidavit, the person shall certify in the jurat that the affidavit was interpreted to the deponent in the person’s presence by a named interpreter who took an oath or made an affirmation before him or her to interpret the affidavit correctly. R.R.O. 1990, Reg. 194, r. 4.06 (8).
+    Alterations
+    (9) Any interlineation, erasure or other alteration in an affidavit shall be initialled by the person taking the affidavit and, unless so initialled, the affidavit shall not be used without leave of the presiding judge or officer. R.R.O. 1990, Reg. 194, r. 4.06 (9).
+  text_sha256: 267413a9f4d4b1e454d0681a9f1bcce8cf0e3c45adb12c72c75d413c7458ed58
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK45
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 4.06 (1)
+    heading: Format
+    heading_source_line: 1
+    text: 4.06 (1) An affidavit used in a proceeding shall,
+    text_sha256: a9e4a942b00b46b66ec80bcf01c1e6d1efd480e7eeea613dff7a9a075dc56812
+    source_lines:
+    - 2
+  - key: subrule-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1
+    pinpoint: rule 4.06 (1) (a)
+    text: (a) be in Form 4D;
+    text_sha256: 196d1714ae420ff7880742aeaed1e4f1eca7e6312286b7543a2350a550a012a3
+    source_lines:
+    - 3
+  - key: subrule-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1
+    pinpoint: rule 4.06 (1) (b)
+    text: (b) be expressed in the first person;
+    text_sha256: ae7105ced0be99e1770378d8bcd9bf72c8b7b00ff86dc4224e8b71bbc53cc05b
+    source_lines:
+    - 4
+  - key: subrule-1.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-1
+    pinpoint: rule 4.06 (1) (c)
+    text: (c) state the full name of the deponent and, if the deponent is a party or a lawyer, officer,
+      director, member or employee of a party, shall state that fact;
+    text_sha256: 2873f631cc3608170465763a79ace2694810237e9c7088676985744c2ad4c909
+    source_lines:
+    - 5
+  - key: subrule-1.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-1
+    pinpoint: rule 4.06 (1) (d)
+    text: (d) be divided into paragraphs, numbered consecutively, with each paragraph being confined as
+      far as possible to a particular statement of fact; and
+    text_sha256: b63574554e4e97423165fdd5bc5d0e900e1c837a163334d1c8ca8e5d66431f52
+    source_lines:
+    - 6
+  - key: subrule-1.clause-e
+    kind: clause
+    label: (e)
+    parent_key: subrule-1
+    pinpoint: rule 4.06 (1) (e)
+    text: (e) be signed by the deponent and sworn or affirmed in accordance with the Commissioners for
+      Taking Affidavits Act. R.R.O. 1990, Reg. 194, r. 4.06 (1); O. Reg. 575/07, s. 1; O. Reg. 689/20,
+      s. 8.
+    text_sha256: 9e1cb17e72132373c31acebb5e8ec56c72b9dc0619d5cd03a58b3e6bbba1bffc
+    source_lines:
+    - 7
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 4.06 (2)
+    heading: Contents
+    heading_source_line: 8
+    text: (2) An affidavit shall be confined to the statement of facts within the personal knowledge of
+      the deponent or to other evidence that the deponent could give if testifying as a witness in court,
+      except where these rules provide otherwise. R.R.O. 1990, Reg. 194, r. 4.06 (2).
+    text_sha256: 0b039ed587ac583acd4205a5815d3c484a0192c4a177c5e116863fae0133df7a
+    source_lines:
+    - 9
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 4.06 (3)
+    heading: Exhibits
+    heading_source_line: 10
+    text: (3) An exhibit that is referred to in an affidavit shall be marked as such by the person taking
+      the affidavit and where the exhibit,
+    text_sha256: 13cf27f5b3bd1cafe4aa2c46f3192661867316d5abb20185d387b6a65d8c5a4f
+    source_lines:
+    - 11
+  - key: subrule-3.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-3
+    pinpoint: rule 4.06 (3) (a)
+    text: (a) is referred to as being attached to the affidavit, it shall be attached to and filed with
+      the affidavit;
+    text_sha256: f92a5630a369b1930eca963b677fa89778587c5fa1b74e07a0e9735e33143761
+    source_lines:
+    - 12
+  - key: subrule-3.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-3
+    pinpoint: rule 4.06 (3) (b)
+    text: (b) is referred to as being produced and shown to the deponent, it shall not be attached to
+      the affidavit or filed with it, but shall be left with the registrar for the use of the court, and
+      on the disposition of the matter in respect of which the affidavit was filed, the exhibit shall
+      be returned to the lawyer or party who filed the affidavit, unless the court orders otherwise; and
+    text_sha256: 5a90e26c74133ae7dadd0791fe7290896729c9f8dea0c2a1c2d5d3fb9221a915
+    source_lines:
+    - 13
+  - key: subrule-3.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-3
+    pinpoint: rule 4.06 (3) (c)
+    text: (c) is a document, a copy shall be served with the affidavit, unless it is impractical to do
+      so. R.R.O. 1990, Reg. 194, r. 4.06 (3); O. Reg. 575/07, s. 1.
+    text_sha256: a514c018d449d4205fc95aab6028c6d13e36b0dbd995c621e1594b5a3a79aa8c
+    source_lines:
+    - 14
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 4.06 (4)
+    heading: By Two or More Deponents
+    heading_source_line: 15
+    text: (4) Where an affidavit is made by two or more deponents, there shall be a separate jurat for
+      each deponent, unless all the deponents make the affidavit before the same person at the same time,
+      in which case one jurat containing the words “Sworn (or affirmed) by the above-named deponents”
+      may be used. R.R.O. 1990, Reg. 194, r. 4.06 (4).
+    text_sha256: 89bd0acb74d77a2a966af89c4407a33fc338cdf124b2f25b5b7a13e3bdf0ce23
+    source_lines:
+    - 16
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 4.06 (5)
+    heading: For a Corporation
+    heading_source_line: 17
+    text: (5) Where these rules require an affidavit to be made by a party and the party is a corporation,
+      the affidavit may be made for the corporation by an officer, director or employee of the corporation.
+      R.R.O. 1990, Reg. 194, r. 4.06 (5).
+    text_sha256: 8c0240d8b53cc4c90a3173059f43ea976c7eb9ea23f139629391b6b9e8cc24cc
+    source_lines:
+    - 18
+  - key: subrule-6
+    kind: subrule
+    label: (6)
+    pinpoint: rule 4.06 (6)
+    heading: For a Partnership
+    heading_source_line: 19
+    text: (6) Where these rules require an affidavit to be made by a party and the party is a partnership,
+      the affidavit may be made for the partnership by a member or employee of the partnership. R.R.O.
+      1990, Reg. 194, r. 4.06 (6).
+    text_sha256: 7dcb583c0d9174b9b87690a3d68bbfd79a00f7effbeca361127a3011fefb4b77
+    source_lines:
+    - 20
+  - key: subrule-7
+    kind: subrule
+    label: (7)
+    pinpoint: rule 4.06 (7)
+    heading: By an Illiterate or Blind Person
+    heading_source_line: 21
+    text: (7) Where it appears to a person taking an affidavit that the deponent is illiterate or blind,
+      the person shall certify in the jurat that the affidavit was read in his or her presence to the
+      deponent, that the deponent appeared to understand it, and that the deponent signed the affidavit
+      or placed his or her mark on it in the presence of the person taking the affidavit. R.R.O. 1990,
+      Reg. 194, r. 4.06 (7).
+    text_sha256: 578e1bd5df62251f53af351e80cfca23b2de5980f07e9c43653eb76677f92c1b
+    source_lines:
+    - 22
+  - key: subrule-8
+    kind: subrule
+    label: (8)
+    pinpoint: rule 4.06 (8)
+    heading: By a Person who does not Understand the Language
+    heading_source_line: 23
+    text: (8) Where it appears to a person taking an affidavit that the deponent does not understand the
+      language used in the affidavit, the person shall certify in the jurat that the affidavit was interpreted
+      to the deponent in the person’s presence by a named interpreter who took an oath or made an affirmation
+      before him or her to interpret the affidavit correctly. R.R.O. 1990, Reg. 194, r. 4.06 (8).
+    text_sha256: 47c288ebefe26435fe7f2badea33165895eb04d23b92740c457d7d391bfd213e
+    source_lines:
+    - 24
+  - key: subrule-9
+    kind: subrule
+    label: (9)
+    pinpoint: rule 4.06 (9)
+    heading: Alterations
+    heading_source_line: 25
+    text: (9) Any interlineation, erasure or other alteration in an affidavit shall be initialled by the
+      person taking the affidavit and, unless so initialled, the affidavit shall not be used without leave
+      of the presiding judge or officer. R.R.O. 1990, Reg. 194, r. 4.06 (9).
+    text_sha256: bdf5f166f18a97ce4d842e7f7ef61a032b9b096149293158127eafc3371a46c1
+    source_lines:
+    - 26
+- number: 4.06.1
+  title: Factums
+  order: 41
+  status: in_force
+  text: |-
+    4.06.1 (1) A factum that is required to be filed by these rules shall consist of a concise argument stating the facts and law relied on by the party filing the factum. O. Reg. 300/24, s. 3.
+    Citations
+    (2) Each citation to an authority in a factum must include a reference to the relevant paragraph, provision or page number of the authority. O. Reg. 300/24, s. 3.
+    (2.1) A factum shall include a statement signed by the party’s lawyer, or on the lawyer’s behalf by someone the lawyer has specifically authorized, certifying that the person signing the statement is satisfied that,
+    (a) every authority cited in the factum is authentic; and
+    (b) every quotation from an authority that appears in the factum accurately reproduces the text of the authority. O. Reg. 275/26, s. 1 (1).
+    (2.1.1) If a party is acting in person, the statement shall be signed by the party, in accordance with subrule 15.01.1 (1). O. Reg. 275/26, s. 1 (1).
+    (2.2) An authority that is published on a government website or otherwise by a government printer, on the Canadian Legal Information Institute website (CanLII), on a court’s website or by a commercial publisher of court decisions is presumed to be authentic for the purposes of subrule (2.1), absent evidence to the contrary. O. Reg. 384/24, s. 1; O. Reg. 275/26, s. 1 (2).
+    If Filed Electronically
+    (3) A factum that is filed electronically must meet the following requirements:
+    1. The factum must include bookmarks, as appropriate, for each section.
+    2. Each citation to an authority that is published on a website referred to in subrule 4.05.3 (7.1) must be hyperlinked to the published authority or, if possible, to the relevant provision or portion of the published authority. O. Reg. 300/24, s. 3.
+    When Book of Authorities is Also Required
+    (4) Except in a proceeding in the Court of Appeal, if a factum is filed electronically and contains one or more cited authorities that cannot be hyperlinked in accordance with subrule (3), or is filed in paper format, a book of authorities that meets the requirements of subrule (5) shall be served and filed together with the factum. O. Reg. 300/24, s. 3.
+    Contents
+    (5) Unless the court orders otherwise, a book of authorities shall contain the following information and documents:
+    1. A table of contents listing each authority cited in the factum.
+    2. If the book of authorities is being filed in electronic format,
+    i. for each cited authority that is published on a website referred to in subrule 4.05.3 (7.1), a hyperlink from the table of contents to that document, and
+    ii. for each cited authority that is not published on a website referred to in subrule 4.05.3 (7.1), a copy of that authority with a hyperlink to it from the table of contents.
+    3. If the book of authorities is being filed in paper format, a copy of each cited authority. O. Reg. 300/24, s. 3.
+    Other Requirements
+    (6) Any other requirements in these rules respecting factums or books of authorities apply in addition to the requirements of this rule, unless the rules provide otherwise. O. Reg. 300/24, s. 3.
+  text_sha256: cfb061c2dac102c42fdc4c9dbf16c03949cb3dfe43683d85e8dea0b656856a5f
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK46
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 4.06.1 (1)
+    text: 4.06.1 (1) A factum that is required to be filed by these rules shall consist of a concise argument
+      stating the facts and law relied on by the party filing the factum. O. Reg. 300/24, s. 3.
+    text_sha256: 074a28a07475d630c10fa2a6712e5244b6589f5cf27bd066e12cfbc6bda6f979
+    source_lines:
+    - 1
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 4.06.1 (2)
+    heading: Citations
+    heading_source_line: 2
+    text: (2) Each citation to an authority in a factum must include a reference to the relevant paragraph,
+      provision or page number of the authority. O. Reg. 300/24, s. 3.
+    text_sha256: bf2c14b6add2fea3d5c185564f7d8749465f23844ca9fbbea1f386a093abc87c
+    source_lines:
+    - 3
+  - key: subrule-2-1
+    kind: subrule
+    label: (2.1)
+    pinpoint: rule 4.06.1 (2.1)
+    text: (2.1) A factum shall include a statement signed by the party’s lawyer, or on the lawyer’s behalf
+      by someone the lawyer has specifically authorized, certifying that the person signing the statement
+      is satisfied that,
+    text_sha256: 5df33ff95d3ddb4508c5e578b307f01a97b19d6362bfc9e156810c110297c340
+    source_lines:
+    - 4
+  - key: subrule-2-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-2-1
+    pinpoint: rule 4.06.1 (2.1) (a)
+    text: (a) every authority cited in the factum is authentic; and
+    text_sha256: 1db9ecf805a04506e4659d70e2b1e2b781e38fa24fcf1bcc931380bad85cbe3f
+    source_lines:
+    - 5
+  - key: subrule-2-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-2-1
+    pinpoint: rule 4.06.1 (2.1) (b)
+    text: (b) every quotation from an authority that appears in the factum accurately reproduces the text
+      of the authority. O. Reg. 275/26, s. 1 (1).
+    text_sha256: 09f461df15f048d3740a49407489fe9e60705640456804545eeea64301aa1fd0
+    source_lines:
+    - 6
+  - key: subrule-2-1-1
+    kind: subrule
+    label: (2.1.1)
+    pinpoint: rule 4.06.1 (2.1.1)
+    text: (2.1.1) If a party is acting in person, the statement shall be signed by the party, in accordance
+      with subrule 15.01.1 (1). O. Reg. 275/26, s. 1 (1).
+    text_sha256: 53cafa43c0f767cba317e387d8b333c50ed8d799c3009e65e58a88e18afffa67
+    source_lines:
+    - 7
+  - key: subrule-2-2
+    kind: subrule
+    label: (2.2)
+    pinpoint: rule 4.06.1 (2.2)
+    text: (2.2) An authority that is published on a government website or otherwise by a government printer,
+      on the Canadian Legal Information Institute website (CanLII), on a court’s website or by a commercial
+      publisher of court decisions is presumed to be authentic for the purposes of subrule (2.1), absent
+      evidence to the contrary. O. Reg. 384/24, s. 1; O. Reg. 275/26, s. 1 (2).
+    text_sha256: 7c7b8bef034ed301df8f7789e46d01701e8ba5865f12101bb63f2928c85fb7bd
+    source_lines:
+    - 8
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 4.06.1 (3)
+    heading: If Filed Electronically
+    heading_source_line: 9
+    text: '(3) A factum that is filed electronically must meet the following requirements:'
+    text_sha256: 8b5e135da91291dfe1904b10e7feeb50745a089028822cecfd74953ea146ea5b
+    source_lines:
+    - 10
+  - key: subrule-3.paragraph-1
+    kind: paragraph
+    label: '1.'
+    parent_key: subrule-3
+    pinpoint: rule 4.06.1 (3), paragraph 1
+    text: 1. The factum must include bookmarks, as appropriate, for each section.
+    text_sha256: da920e6bce3e0c8fca7a7c85bf0e1050be6b200106ce38f0c4ddc82b0fb28621
+    source_lines:
+    - 11
+  - key: subrule-3.paragraph-2
+    kind: paragraph
+    label: '2.'
+    parent_key: subrule-3
+    pinpoint: rule 4.06.1 (3), paragraph 2
+    text: 2. Each citation to an authority that is published on a website referred to in subrule 4.05.3
+      (7.1) must be hyperlinked to the published authority or, if possible, to the relevant provision
+      or portion of the published authority. O. Reg. 300/24, s. 3.
+    text_sha256: 39c6e63f7a6756c3a3f030fd0a2b1da00cdb037b901482d8efeb78ef8f6bcd77
+    source_lines:
+    - 12
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 4.06.1 (4)
+    heading: When Book of Authorities is Also Required
+    heading_source_line: 13
+    text: (4) Except in a proceeding in the Court of Appeal, if a factum is filed electronically and contains
+      one or more cited authorities that cannot be hyperlinked in accordance with subrule (3), or is filed
+      in paper format, a book of authorities that meets the requirements of subrule (5) shall be served
+      and filed together with the factum. O. Reg. 300/24, s. 3.
+    text_sha256: cb41eded98f7c197bdf506f3578bbaf37e4471850c353ed7cfc80ec6fe5f905d
+    source_lines:
+    - 14
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 4.06.1 (5)
+    heading: Contents
+    heading_source_line: 15
+    text: '(5) Unless the court orders otherwise, a book of authorities shall contain the following information
+      and documents:'
+    text_sha256: 007d72ed713c14d6037e90b6f0bbfb03d6d391d9bbe84209b39e9de6e95ed246
+    source_lines:
+    - 16
+  - key: subrule-5.paragraph-1
+    kind: paragraph
+    label: '1.'
+    parent_key: subrule-5
+    pinpoint: rule 4.06.1 (5), paragraph 1
+    text: 1. A table of contents listing each authority cited in the factum.
+    text_sha256: 106e68952e7b3df04d7b28b5b99b50188c7158401d9fdc27951d0e219b30a58b
+    source_lines:
+    - 17
+  - key: subrule-5.paragraph-2
+    kind: paragraph
+    label: '2.'
+    parent_key: subrule-5
+    pinpoint: rule 4.06.1 (5), paragraph 2
+    text: 2. If the book of authorities is being filed in electronic format,
+    text_sha256: e375cbc6169e03c670986ee16818f538d41d60972d8947d7f99b6e0909b85a6d
+    source_lines:
+    - 18
+  - key: subrule-5.paragraph-2.paragraph-i
+    kind: paragraph
+    label: i.
+    parent_key: subrule-5.paragraph-2
+    pinpoint: rule 4.06.1 (5), paragraph 2/i
+    text: i. for each cited authority that is published on a website referred to in subrule 4.05.3 (7.1),
+      a hyperlink from the table of contents to that document, and
+    text_sha256: 6bf66a4439c9eb9a3c9846be298ae5db7870f8a9feb31ec87f7cf102696e7cc1
+    source_lines:
+    - 19
+  - key: subrule-5.paragraph-2.paragraph-ii
+    kind: paragraph
+    label: ii.
+    parent_key: subrule-5.paragraph-2
+    pinpoint: rule 4.06.1 (5), paragraph 2/ii
+    text: ii. for each cited authority that is not published on a website referred to in subrule 4.05.3
+      (7.1), a copy of that authority with a hyperlink to it from the table of contents.
+    text_sha256: 1d57beee39bf42d18cc1011d977c17ba41e8e0f29a2f47b9c24f83bb0f1a101b
+    source_lines:
+    - 20
+  - key: subrule-5.paragraph-3
+    kind: paragraph
+    label: '3.'
+    parent_key: subrule-5
+    pinpoint: rule 4.06.1 (5), paragraph 3
+    text: 3. If the book of authorities is being filed in paper format, a copy of each cited authority.
+      O. Reg. 300/24, s. 3.
+    text_sha256: 3e806b3b042fc1896c3d3be73f8f340cfce30cfd848626b827446035f531d42a
+    source_lines:
+    - 21
+  - key: subrule-6
+    kind: subrule
+    label: (6)
+    pinpoint: rule 4.06.1 (6)
+    heading: Other Requirements
+    heading_source_line: 22
+    text: (6) Any other requirements in these rules respecting factums or books of authorities apply in
+      addition to the requirements of this rule, unless the rules provide otherwise. O. Reg. 300/24, s.
+      3.
+    text_sha256: 29577f7480f054d0fc2f593574a817c4b34628d9072bdb444c1fd3d43b2491cf
+    source_lines:
+    - 23
+- number: '4.07'
+  title: Binding of Documents
+  order: 42
+  status: in_force
+  text: |-
+    Records
+    4.07 (1) Records for motions, applications, trials and appeals shall have a light blue backsheet. O. Reg. 219/91, s. 2.
+    (1.1) Front covers of records for motions shall be,
+    (a) green, in the case of a responding party’s motion record;
+    (b) orange, in the case of a record for a motion under clause 134 (4) (b) of the Courts of Justice Act (motion to receive further evidence); and
+    (c) white, in any other case. O. Reg. 82/17, s. 1.
+    Transcripts
+    (2) Transcripts of evidence for use on a motion or application or at trial shall have a light grey backsheet. O. Reg. 219/91, s. 2.
+    Appeal Book and Compendium
+    (3) An appeal book and compendium shall be bound front and back in buff covers. O. Reg. 19/03, s. 1 (1).
+    Transcripts on Appeal
+    (4) Transcripts of evidence for use in an appeal shall be bound front and back in red covers, except where the transcript forms part of the appeal book and compendium or record and, where there is more than one volume of transcripts, the volumes shall be clearly numbered. O. Reg. 219/91, s. 2; O. Reg. 19/03, s. 1 (2).
+    Factums and Books of Authorities
+    (5) Factums and books of authorities shall be bound front and back,
+    (a) in white covers, if filed by an applicant, moving party or appellant; or
+    (b) in green covers, if filed by a respondent or responding party. O. Reg. 300/24, s. 4 (1).
+    (5.1) Revoked: O. Reg. 19/03, s. 1 (3).
+    Cover Stock
+    (6) Backsheets and covers shall be of 176g/m2 cover stock. O. Reg. 219/91, s. 2.
+    Electronic Documents
+    (7) This rule does not apply to a document that is filed electronically in accordance with these rules or uploaded to Case Center under rule 4.05.3; however, if the same document is filed or provided to the court in paper format, this rule applies to the paper version of the document. O. Reg. 689/20, s. 9; O. Reg. 300/24, s. 4 (2); O. Reg. 301/24, s. 1.
+  text_sha256: 8825c57e9524e8a4c82b334a7583ceaf05eec3fd024ed8e4f80a74437e6d9b3e
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK47
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 4.07 (1)
+    heading: Records
+    heading_source_line: 1
+    text: 4.07 (1) Records for motions, applications, trials and appeals shall have a light blue backsheet.
+      O. Reg. 219/91, s. 2.
+    text_sha256: 94a23450a1993842fc19d585683cccee5d5ec4750939f9dbfd1df69a7cb14db4
+    source_lines:
+    - 2
+  - key: subrule-1-1
+    kind: subrule
+    label: (1.1)
+    pinpoint: rule 4.07 (1.1)
+    text: (1.1) Front covers of records for motions shall be,
+    text_sha256: e1810e91a318517bd80f07d6139769fff035419f234b28ad0c0dddd88df5fdef
+    source_lines:
+    - 3
+  - key: subrule-1-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1-1
+    pinpoint: rule 4.07 (1.1) (a)
+    text: (a) green, in the case of a responding party’s motion record;
+    text_sha256: 63daa54f0f4b989fb55e96a0af0c12a7e210deba1046ca8c7435b6a49329426c
+    source_lines:
+    - 4
+  - key: subrule-1-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1-1
+    pinpoint: rule 4.07 (1.1) (b)
+    text: (b) orange, in the case of a record for a motion under clause 134 (4) (b) of the Courts of Justice
+      Act (motion to receive further evidence); and
+    text_sha256: f682a019d72136ba3f4638e3f311bb87e78634f14ab45078e74d85a60ad3970c
+    source_lines:
+    - 5
+  - key: subrule-1-1.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-1-1
+    pinpoint: rule 4.07 (1.1) (c)
+    text: (c) white, in any other case. O. Reg. 82/17, s. 1.
+    text_sha256: 1441e70d2c510b4524375d9023e9ffdb61e6337716b0cc0c7d6f76799087249e
+    source_lines:
+    - 6
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 4.07 (2)
+    heading: Transcripts
+    heading_source_line: 7
+    text: (2) Transcripts of evidence for use on a motion or application or at trial shall have a light
+      grey backsheet. O. Reg. 219/91, s. 2.
+    text_sha256: fa02f70c565d0fa9f75d82398ef2d1e73d7187f61c2086fd3eaa57cfc61220ac
+    source_lines:
+    - 8
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 4.07 (3)
+    heading: Appeal Book and Compendium
+    heading_source_line: 9
+    text: (3) An appeal book and compendium shall be bound front and back in buff covers. O. Reg. 19/03,
+      s. 1 (1).
+    text_sha256: 06d02b5bbe69112d35ed7b7f0443c98663ac68d02b506c9392d50f843daf6a21
+    source_lines:
+    - 10
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 4.07 (4)
+    heading: Transcripts on Appeal
+    heading_source_line: 11
+    text: (4) Transcripts of evidence for use in an appeal shall be bound front and back in red covers,
+      except where the transcript forms part of the appeal book and compendium or record and, where there
+      is more than one volume of transcripts, the volumes shall be clearly numbered. O. Reg. 219/91, s.
+      2; O. Reg. 19/03, s. 1 (2).
+    text_sha256: dc245666bfddec3be95bce8899439e640cf1f5d762bd3c620fc54433f8288e44
+    source_lines:
+    - 12
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 4.07 (5)
+    heading: Factums and Books of Authorities
+    heading_source_line: 13
+    text: (5) Factums and books of authorities shall be bound front and back,
+    text_sha256: a72748eb07e3bb7ef1f683a7e03be5631038a10070ab599841c3088b601061b3
+    source_lines:
+    - 14
+  - key: subrule-5.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-5
+    pinpoint: rule 4.07 (5) (a)
+    text: (a) in white covers, if filed by an applicant, moving party or appellant; or
+    text_sha256: cc88663a8d5edfba006d3940541694fd4f7c03c6c5a7a8c3fdd32d9dad04a89c
+    source_lines:
+    - 15
+  - key: subrule-5.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-5
+    pinpoint: rule 4.07 (5) (b)
+    text: (b) in green covers, if filed by a respondent or responding party. O. Reg. 300/24, s. 4 (1).
+    text_sha256: 305b9d6f0a12b0b46bcc897083b15726861e2181cdbbfb5674af7c7e40a5a4d8
+    source_lines:
+    - 16
+  - key: subrule-5-1
+    kind: subrule
+    label: (5.1)
+    pinpoint: rule 4.07 (5.1)
+    text: '(5.1) Revoked: O. Reg. 19/03, s. 1 (3).'
+    text_sha256: 82e5144d0cd027f166c90a03d525c3c07b9630f44b95ffd71cfaca59b71be1a5
+    source_lines:
+    - 17
+  - key: subrule-6
+    kind: subrule
+    label: (6)
+    pinpoint: rule 4.07 (6)
+    heading: Cover Stock
+    heading_source_line: 18
+    text: (6) Backsheets and covers shall be of 176g/m2 cover stock. O. Reg. 219/91, s. 2.
+    text_sha256: f5c8648815117a9ff3b6d0f07c639cb1569e364fd5e62ac75f480b327e6e505b
+    source_lines:
+    - 19
+  - key: subrule-7
+    kind: subrule
+    label: (7)
+    pinpoint: rule 4.07 (7)
+    heading: Electronic Documents
+    heading_source_line: 20
+    text: (7) This rule does not apply to a document that is filed electronically in accordance with these
+      rules or uploaded to Case Center under rule 4.05.3; however, if the same document is filed or provided
+      to the court in paper format, this rule applies to the paper version of the document. O. Reg. 689/20,
+      s. 9; O. Reg. 300/24, s. 4 (2); O. Reg. 301/24, s. 1.
+    text_sha256: cb1e3c73119afe010e77847e670053c7548572bf8d4a7a0504096d01a78bfb52
+    source_lines:
+    - 21
+- number: '4.08'
+  title: Requisition
+  order: 43
+  status: in_force
+  text: 4.08 Where a party is entitled to require the registrar to carry out a duty under these rules,
+    the party may do so by filing a requisition (Form 4E) and paying the prescribed fee, if any. R.R.O.
+    1990, Reg. 194, r. 4.08.
+  text_sha256: f5cabc5934e8006ae52097fa9f07592a23102623ddb1d27023898b9729e98507
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK48
+- number: '4.09'
+  title: Transcripts
+  order: 44
+  status: in_force
+  text: |-
+    Paper Size
+    4.09 (1) Evidence shall be transcribed on paper 216 millimetres by 279 millimetres in size with a margin 25 millimetres wide on the left side delimited by a vertical line. R.R.O. 1990, Reg. 194, r. 4.09 (1).
+    Heading
+    (2) The name of the court or, in the case of an examiner, the examiner’s name, title and location shall be stated on a single line no more than 15 millimetres from the top of the first page. R.R.O. 1990, Reg. 194, r. 4.09 (2).
+    Standards
+    (3) The text shall be typed on thirty-two lines numbered in the margin at every fifth line. R.R.O. 1990, Reg. 194, r. 4.09 (3); O. Reg. 689/20, s. 10 (1).
+    (4) Headings, such as swearing of a witness, direct examination and cross-examination, shall be capitalized and separated from the preceding text by the space of a numbered line, and the number of lines of text on the page may be reduced by one for each heading that appears on the page. R.R.O. 1990, Reg. 194, r. 4.09 (4).
+    (5) Every question shall commence on a new line and shall begin with the designation “Q.”, followed, within 10 millimetres, by the question. R.R.O. 1990, Reg. 194, r. 4.09 (5).
+    (6) Every answer shall commence on a new line and shall begin with the designation “A.”, followed, within 10 millimetres, by the answer. R.R.O. 1990, Reg. 194, r. 4.09 (6).
+    (7) The first line of a question or answer shall be indented 35 millimetres from the margin and shall be 130 millimetres in length. R.R.O. 1990, Reg. 194, r. 4.09 (7).
+    (8) In a transcript of evidence taken in court, every line of a question or answer, other than the first line, shall begin at the margin and shall be 165 millimetres in length. R.R.O. 1990, Reg. 194, r. 4.09 (8).
+    (9) In a transcript of evidence taken out of court, every line of a question or answer, other than the first line, shall begin 15 millimetres from the margin and shall be 150 millimetres in length, and questions shall be numbered consecutively by means of a number placed in the 15 millimetres to the right of the margin. R.R.O. 1990, Reg. 194, r. 4.09 (9).
+    (10) Lines of text other than questions and answers shall be indented 35 millimetres from the margin and shall be 130 millimetres in length. R.R.O. 1990, Reg. 194, r. 4.09 (10).
+    (11) Every transcript of evidence taken in court or out of court shall have,
+    (a) a cover page setting out,
+    (i) the court,
+    (ii) the title of the proceeding,
+    (iii) the nature of the hearing or examination,
+    (iv) the place and date of the hearing or examination,
+    (v) the name of the presiding judge or officer, and
+    (vi) the names of the lawyers representing the parties; and
+    (b) a table of contents setting out,
+    (i) the name of each witness with the page number at which the examination, cross-examination and re-examination of the witness commence,
+    (ii) the page number at which the charge to the jury, the objections to the charge and the re-charge commence,
+    (iii) the page number at which the reasons for judgment commence,
+    (iv) a list of the exhibits with the page number at which they were made exhibits, and
+    (v) at the foot of the page, the date the transcript was ordered, the date it was completed and the date the parties were notified of its completion. R.R.O. 1990, Reg. 194, r. 4.09 (11); O. Reg. 575/07, s. 8.
+    Transcripts to be Provided in Electronic Format
+    (12) Unless the court orders otherwise, a transcript that is served, filed, sent or otherwise provided under these rules shall be served, filed, sent or provided in electronic format, except in proceedings in the Court of Appeal. O. Reg. 689/20, s. 10 (2).
+    Same, Transition
+    (13) Subrule (12) applies to proceedings commenced on or after the day on which subsection 10 (2) of Ontario Regulation 689/20 came into force. O. Reg. 689/20, s. 10 (2).
+  text_sha256: 2edbc718376d06fab2e9ebb6184bcf8e615cd52d9a15da15edfd844c7f1ba355
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK49
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 4.09 (1)
+    heading: Paper Size
+    heading_source_line: 1
+    text: 4.09 (1) Evidence shall be transcribed on paper 216 millimetres by 279 millimetres in size with
+      a margin 25 millimetres wide on the left side delimited by a vertical line. R.R.O. 1990, Reg. 194,
+      r. 4.09 (1).
+    text_sha256: c0213ed7fc71b17b4f2f4254a51761043de79066c5dd3c7cdb98096cab37e59e
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 4.09 (2)
+    heading: Heading
+    heading_source_line: 3
+    text: (2) The name of the court or, in the case of an examiner, the examiner’s name, title and location
+      shall be stated on a single line no more than 15 millimetres from the top of the first page. R.R.O.
+      1990, Reg. 194, r. 4.09 (2).
+    text_sha256: 97db5396455886adbaa858f16022daa1be86f69dc64e993a1e6515546f4d78bc
+    source_lines:
+    - 4
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 4.09 (3)
+    heading: Standards
+    heading_source_line: 5
+    text: (3) The text shall be typed on thirty-two lines numbered in the margin at every fifth line.
+      R.R.O. 1990, Reg. 194, r. 4.09 (3); O. Reg. 689/20, s. 10 (1).
+    text_sha256: 93fa00194f47df0e0aac7e0805d37f2cac63115b4e90b0f520382cb7791aa703
+    source_lines:
+    - 6
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 4.09 (4)
+    text: (4) Headings, such as swearing of a witness, direct examination and cross-examination, shall
+      be capitalized and separated from the preceding text by the space of a numbered line, and the number
+      of lines of text on the page may be reduced by one for each heading that appears on the page. R.R.O.
+      1990, Reg. 194, r. 4.09 (4).
+    text_sha256: f7e58987c2c9270e21314abfbf19fa78f29178277c2b60cbae0fd49a6d596b3e
+    source_lines:
+    - 7
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 4.09 (5)
+    text: (5) Every question shall commence on a new line and shall begin with the designation “Q.”, followed,
+      within 10 millimetres, by the question. R.R.O. 1990, Reg. 194, r. 4.09 (5).
+    text_sha256: 64f7e5cccade50d0746c2f22307fe3cb0accf467aada3f5a0a02e24262fff396
+    source_lines:
+    - 8
+  - key: subrule-6
+    kind: subrule
+    label: (6)
+    pinpoint: rule 4.09 (6)
+    text: (6) Every answer shall commence on a new line and shall begin with the designation “A.”, followed,
+      within 10 millimetres, by the answer. R.R.O. 1990, Reg. 194, r. 4.09 (6).
+    text_sha256: ee093e1801dab562fe5cd589c430db8f89fdda96684c1e85d6756f7e12fb998b
+    source_lines:
+    - 9
+  - key: subrule-7
+    kind: subrule
+    label: (7)
+    pinpoint: rule 4.09 (7)
+    text: (7) The first line of a question or answer shall be indented 35 millimetres from the margin
+      and shall be 130 millimetres in length. R.R.O. 1990, Reg. 194, r. 4.09 (7).
+    text_sha256: 249672090eba1c52d2d6019f0e706f0f1826efcee73a66f1a3884fbcdf333c64
+    source_lines:
+    - 10
+  - key: subrule-8
+    kind: subrule
+    label: (8)
+    pinpoint: rule 4.09 (8)
+    text: (8) In a transcript of evidence taken in court, every line of a question or answer, other than
+      the first line, shall begin at the margin and shall be 165 millimetres in length. R.R.O. 1990, Reg.
+      194, r. 4.09 (8).
+    text_sha256: 9a39b9c9bfe727ac9f4a5a659bd3bc294ddfcd78d79d2683dc8adac33348d6cc
+    source_lines:
+    - 11
+  - key: subrule-9
+    kind: subrule
+    label: (9)
+    pinpoint: rule 4.09 (9)
+    text: (9) In a transcript of evidence taken out of court, every line of a question or answer, other
+      than the first line, shall begin 15 millimetres from the margin and shall be 150 millimetres in
+      length, and questions shall be numbered consecutively by means of a number placed in the 15 millimetres
+      to the right of the margin. R.R.O. 1990, Reg. 194, r. 4.09 (9).
+    text_sha256: 1fe75aa981bbaff742662515356ae94ca6687ec0936947f8c5c49dd72d8f5dcf
+    source_lines:
+    - 12
+  - key: subrule-10
+    kind: subrule
+    label: (10)
+    pinpoint: rule 4.09 (10)
+    text: (10) Lines of text other than questions and answers shall be indented 35 millimetres from the
+      margin and shall be 130 millimetres in length. R.R.O. 1990, Reg. 194, r. 4.09 (10).
+    text_sha256: cb8d70a7e0101008bb78e82ca1db8a39574cfc2a87a139064813c4212f0d8b2a
+    source_lines:
+    - 13
+  - key: subrule-11
+    kind: subrule
+    label: (11)
+    pinpoint: rule 4.09 (11)
+    text: (11) Every transcript of evidence taken in court or out of court shall have,
+    text_sha256: 89986a02ab5ad7f1bc75785fe8792a626ab580499ec93de4ae62b7a2164a81b3
+    source_lines:
+    - 14
+  - key: subrule-11.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-11
+    pinpoint: rule 4.09 (11) (a)
+    text: (a) a cover page setting out,
+    text_sha256: 8fc4d294105c5df832ebc7f3b1cd8cffc095d67a2a64ab849b76c3e48c94963e
+    source_lines:
+    - 15
+  - key: subrule-11.clause-a.subclause-i
+    kind: subclause
+    label: (i)
+    parent_key: subrule-11.clause-a
+    pinpoint: rule 4.09 (11) (a) (i)
+    text: (i) the court,
+    text_sha256: d8b5f26176bd4ddf0beb291b2513ae090e2e8ed8ba84e0f383524f6eb31c136c
+    source_lines:
+    - 16
+  - key: subrule-11.clause-a.subclause-ii
+    kind: subclause
+    label: (ii)
+    parent_key: subrule-11.clause-a
+    pinpoint: rule 4.09 (11) (a) (ii)
+    text: (ii) the title of the proceeding,
+    text_sha256: dbad715322472e8171aec30594ec39032ce02b522af646d112814f5c14738c81
+    source_lines:
+    - 17
+  - key: subrule-11.clause-a.subclause-iii
+    kind: subclause
+    label: (iii)
+    parent_key: subrule-11.clause-a
+    pinpoint: rule 4.09 (11) (a) (iii)
+    text: (iii) the nature of the hearing or examination,
+    text_sha256: 10d0f00e327a07f59baa9b080329f720151dd3d021fe0a8de5dc54116110b789
+    source_lines:
+    - 18
+  - key: subrule-11.clause-a.subclause-iv
+    kind: subclause
+    label: (iv)
+    parent_key: subrule-11.clause-a
+    pinpoint: rule 4.09 (11) (a) (iv)
+    text: (iv) the place and date of the hearing or examination,
+    text_sha256: 7d597bbcfa497aa38b348eb47943ca769f750cec3794a81b4ad09321c1106375
+    source_lines:
+    - 19
+  - key: subrule-11.clause-a.subclause-v
+    kind: subclause
+    label: (v)
+    parent_key: subrule-11.clause-a
+    pinpoint: rule 4.09 (11) (a) (v)
+    text: (v) the name of the presiding judge or officer, and
+    text_sha256: 3d027e594da848249109c424942842604deb9dce8772fdeaba818183b20e7f9a
+    source_lines:
+    - 20
+  - key: subrule-11.clause-a.subclause-vi
+    kind: subclause
+    label: (vi)
+    parent_key: subrule-11.clause-a
+    pinpoint: rule 4.09 (11) (a) (vi)
+    text: (vi) the names of the lawyers representing the parties; and
+    text_sha256: a31ed39f74a6477108b4570480a48e5d8829e6e98c38867126fcd40525c07b9f
+    source_lines:
+    - 21
+  - key: subrule-11.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-11
+    pinpoint: rule 4.09 (11) (b)
+    text: (b) a table of contents setting out,
+    text_sha256: 2d401a6a56dafd4feefeb03819e220d8f7ab28da2a3493254a0961c38aed2916
+    source_lines:
+    - 22
+  - key: subrule-11.clause-b.subclause-i
+    kind: subclause
+    label: (i)
+    parent_key: subrule-11.clause-b
+    pinpoint: rule 4.09 (11) (b) (i)
+    text: (i) the name of each witness with the page number at which the examination, cross-examination
+      and re-examination of the witness commence,
+    text_sha256: 054177af907295205c7dcfe0234d74537fc82fa6408d221a5b0d0fc61c931f15
+    source_lines:
+    - 23
+  - key: subrule-11.clause-b.subclause-ii
+    kind: subclause
+    label: (ii)
+    parent_key: subrule-11.clause-b
+    pinpoint: rule 4.09 (11) (b) (ii)
+    text: (ii) the page number at which the charge to the jury, the objections to the charge and the re-charge
+      commence,
+    text_sha256: 2d0446ea8b597338f3a0a370663ff0146cc6c5b798662fa2062569a0ba473fb7
+    source_lines:
+    - 24
+  - key: subrule-11.clause-b.subclause-iii
+    kind: subclause
+    label: (iii)
+    parent_key: subrule-11.clause-b
+    pinpoint: rule 4.09 (11) (b) (iii)
+    text: (iii) the page number at which the reasons for judgment commence,
+    text_sha256: 99e7784593c44b5ebbe0c9b607d002bb9e17335d110def5fd3e5e031d72c7f28
+    source_lines:
+    - 25
+  - key: subrule-11.clause-b.subclause-iv
+    kind: subclause
+    label: (iv)
+    parent_key: subrule-11.clause-b
+    pinpoint: rule 4.09 (11) (b) (iv)
+    text: (iv) a list of the exhibits with the page number at which they were made exhibits, and
+    text_sha256: 8b3eef49bb159f2eedabc7c64d9deef4704ac3b89a3b658a24d8ba98a3bbae52
+    source_lines:
+    - 26
+  - key: subrule-11.clause-b.subclause-v
+    kind: subclause
+    label: (v)
+    parent_key: subrule-11.clause-b
+    pinpoint: rule 4.09 (11) (b) (v)
+    text: (v) at the foot of the page, the date the transcript was ordered, the date it was completed
+      and the date the parties were notified of its completion. R.R.O. 1990, Reg. 194, r. 4.09 (11); O.
+      Reg. 575/07, s. 8.
+    text_sha256: 868eeac9db50b5e97c9f4a398855b89f9fdc4e6308e2e01b5c6a3481987c9167
+    source_lines:
+    - 27
+  - key: subrule-12
+    kind: subrule
+    label: (12)
+    pinpoint: rule 4.09 (12)
+    heading: Transcripts to be Provided in Electronic Format
+    heading_source_line: 28
+    text: (12) Unless the court orders otherwise, a transcript that is served, filed, sent or otherwise
+      provided under these rules shall be served, filed, sent or provided in electronic format, except
+      in proceedings in the Court of Appeal. O. Reg. 689/20, s. 10 (2).
+    text_sha256: 07adfaf77b1ef7d611e22968707a7ab32b36b01de3b8328f23fb641950a38950
+    source_lines:
+    - 29
+  - key: subrule-13
+    kind: subrule
+    label: (13)
+    pinpoint: rule 4.09 (13)
+    heading: Same, Transition
+    heading_source_line: 30
+    text: (13) Subrule (12) applies to proceedings commenced on or after the day on which subsection 10
+      (2) of Ontario Regulation 689/20 came into force. O. Reg. 689/20, s. 10 (2).
+    text_sha256: c031daaa0481a86490145f36a20e9f0564fce610e6437c90021c9febd9095d04
+    source_lines:
+    - 31
+- number: '4.10'
+  title: Transmission of Documents
+  order: 45
+  status: in_force
+  text: |-
+    4.10 (1) Where documents filed with the court or exhibits in the custody of an officer are required for use at another location, the registrar shall send them to the registrar at the other location on a party’s requisition, on payment of the prescribed fee. R.R.O. 1990, Reg. 194, r. 4.10 (1).
+    (2) Documents or exhibits that have been filed at or sent to a location other than where the proceeding was commenced for a hearing at that location shall be sent by the registrar, after the completion of the hearing, to the registrar at the court office where the proceeding was commenced. R.R.O. 1990, Reg. 194, r. 4.10 (2).
+  text_sha256: 373129d36ba99dff0a71cd7a17cd3b15e152642a9b01df52a9929287a230f27f
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK50
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 4.10 (1)
+    text: 4.10 (1) Where documents filed with the court or exhibits in the custody of an officer are required
+      for use at another location, the registrar shall send them to the registrar at the other location
+      on a party’s requisition, on payment of the prescribed fee. R.R.O. 1990, Reg. 194, r. 4.10 (1).
+    text_sha256: 9432a643d120fcf5231d155e7b11d3e7d5cd5f0af2ed0e0980d2c652b05cfb0e
+    source_lines:
+    - 1
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 4.10 (2)
+    text: (2) Documents or exhibits that have been filed at or sent to a location other than where the
+      proceeding was commenced for a hearing at that location shall be sent by the registrar, after the
+      completion of the hearing, to the registrar at the court office where the proceeding was commenced.
+      R.R.O. 1990, Reg. 194, r. 4.10 (2).
+    text_sha256: b4333c1cf1ce8cad778c4a87fbb86be2f8e8691180b4693fc5872cbee2c7eda7
+    source_lines:
+    - 2
+- number: '4.11'
+  title: Notice of Constitutional Question
+  order: 46
+  status: in_force
+  text: 4.11 The notice of constitutional question referred to in section 109 of the Courts of Justice
+    Act shall be in Form 4F. R.R.O. 1990, Reg. 194, r. 4.11.
+  text_sha256: 4f8ce370ef9245188351deed6279d3e64a70a3f2e1c6d764e966d77b531c051c
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK51
+- number: '4.12'
+  title: Emailing of Documents, Communications by Registrar
+  order: 47
+  status: in_force
+  text: |-
+    Documents
+    4.12 (1) Any document that the court or registrar may or must send, give or otherwise provide to a person under these rules may be sent to the person in electronic format by email to,
+    (a) the email address most recently indicated for the person in the applicable court file, if any; or
+    (b) in the case of a lawyer whose email address is not indicated in the court file, the email address for the lawyer as published on the Law Society of Ontario’s website. O. Reg. 689/20, s. 11.
+    Communications
+    (2) Any communication that the court or registrar may or must send to a person in connection with a proceeding under these rules may be sent to the person in electronic format by email to,
+    (a) the email address most recently indicated for the person in the applicable court file, if any; or
+    (b) in the case of a lawyer whose email address is not indicated in the court file, the email address for the lawyer as published on the Law Society of Ontario’s website. O. Reg. 689/20, s. 11.
+    Application
+    (3) This rule applies despite anything to the contrary in these rules. O. Reg. 689/20, s. 11.
+  text_sha256: a484c93223ca940ef778135c3c6afdd6c4ebdc642c04b9f4d220dd6c27dea355
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK52
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 4.12 (1)
+    heading: Documents
+    heading_source_line: 1
+    text: 4.12 (1) Any document that the court or registrar may or must send, give or otherwise provide
+      to a person under these rules may be sent to the person in electronic format by email to,
+    text_sha256: 712e377b0ca1c9432ec2775e51f0b5fec041dd70cfb8ae6b9518bcfa07e22c5f
+    source_lines:
+    - 2
+  - key: subrule-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1
+    pinpoint: rule 4.12 (1) (a)
+    text: (a) the email address most recently indicated for the person in the applicable court file, if
+      any; or
+    text_sha256: aaa1712b2ad9be2a3bf45b38eb6738136a30474d3429d912ab99c6bbd2862346
+    source_lines:
+    - 3
+  - key: subrule-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1
+    pinpoint: rule 4.12 (1) (b)
+    text: (b) in the case of a lawyer whose email address is not indicated in the court file, the email
+      address for the lawyer as published on the Law Society of Ontario’s website. O. Reg. 689/20, s.
+      11.
+    text_sha256: a0e8cab825e682e108cc73257ba5bab322e672ba0aeb6033cc50fb8ce45a6fea
+    source_lines:
+    - 4
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 4.12 (2)
+    heading: Communications
+    heading_source_line: 5
+    text: (2) Any communication that the court or registrar may or must send to a person in connection
+      with a proceeding under these rules may be sent to the person in electronic format by email to,
+    text_sha256: 00cb318141390781b8a7d781c0e35cf22e55d2e466d645fa7315922d94b024e9
+    source_lines:
+    - 6
+  - key: subrule-2.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-2
+    pinpoint: rule 4.12 (2) (a)
+    text: (a) the email address most recently indicated for the person in the applicable court file, if
+      any; or
+    text_sha256: aaa1712b2ad9be2a3bf45b38eb6738136a30474d3429d912ab99c6bbd2862346
+    source_lines:
+    - 7
+  - key: subrule-2.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-2
+    pinpoint: rule 4.12 (2) (b)
+    text: (b) in the case of a lawyer whose email address is not indicated in the court file, the email
+      address for the lawyer as published on the Law Society of Ontario’s website. O. Reg. 689/20, s.
+      11.
+    text_sha256: a0e8cab825e682e108cc73257ba5bab322e672ba0aeb6033cc50fb8ce45a6fea
+    source_lines:
+    - 8
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 4.12 (3)
+    heading: Application
+    heading_source_line: 9
+    text: (3) This rule applies despite anything to the contrary in these rules. O. Reg. 689/20, s. 11.
+    text_sha256: ff12ad049c9484ee349a390c3be66b3fabae63302d99d4329531cf16cd1deb06
+    source_lines:
+    - 10
+as_of_date: 2026-09-01
+verified_on: 2026-09-03
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK33

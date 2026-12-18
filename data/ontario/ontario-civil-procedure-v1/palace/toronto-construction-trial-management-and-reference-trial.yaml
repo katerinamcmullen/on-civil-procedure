@@ -1,0 +1,61 @@
+issue_id: issue.toronto-construction-trial-management-and-reference-trial
+name: Toronto construction trial management and reference trial
+scope: >-
+  Assigned-reference scheduling, inaugural conference and reference-judge
+  route, adjournment approval, direct trial scheduling, and trial-mode
+  discussion for a construction-lien reference.
+stages:
+  - scheduling a trial-management conference in a reference
+  - scheduling and preparing for a construction-lien reference trial
+postures:
+  - a reference associate judge is or is not assigned
+  - a booked trial-management conference may need adjournment
+  - an in-person or videoconference reference trial is contemplated
+factual_forks:
+  - An assigned reference judge's coordinator handles conference requests.
+  - Without an assigned judge, an order for trial fixes the inaugural conference.
+  - >-
+    The associate judge assigned in the order to hear the first conference
+    becomes the reference judge when the reference is constituted at that hearing.
+  - An adjournment needs the reference judge's approval and may carry directions.
+  - A reference trial is scheduled directly and its mode is discussed beforehand.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: affects
+    target_kind: issue
+    target_id: issue.toronto-associate-judge-reference-proceedings
+  - relation: affects
+    target_kind: issue
+    target_id: issue.directing-a-reference
+  - relation: affects
+    target_kind: issue
+    target_id: issue.method-of-attendance-and-objections
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-construction-8-trial-management
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-construction-10-reference-trial
+completeness_items:
+  - Assigned-reference conference-request route.
+  - No-assignment order-for-trial route and inaugural assignment effect.
+  - Adjournment request, approval, and possible directions.
+  - Direct reference-trial scheduling and pre-directions mode discussion.
+limits:
+  - >-
+    This room does not determine assignment, reference constitution,
+    adjournment, directions, trial readiness, mode, concern, or objection.
+  - >-
+    It does not request, assign, constitute, adjourn, schedule, direct, conduct,
+    try, hear, or decide a reference.
+coverage: reviewed
+as_of_date: 2025-10-14
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-toronto-region/#J_Procedures_for_Actions_Governed_by_the_Construction_Act

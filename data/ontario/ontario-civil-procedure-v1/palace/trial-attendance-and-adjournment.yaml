@@ -1,0 +1,56 @@
+issue_id: issue.trial-attendance-and-adjournment
+name: Trial attendance and adjournment
+scope: >-
+  The stated consequences when parties fail to attend after an action is called
+  for trial, relief from a judgment obtained against an absent party, and the
+  power to postpone or adjourn a trial under Rules 52.01 and 52.02.
+aliases:
+  - Rule 52.01 Failure to Attend at Trial
+  - Rule 52.02 Adjournment of Trial
+stages:
+  - trial
+postures:
+  - all parties fail to attend when the action is called
+  - a plaintiff or defendant fails to attend when the action is called
+  - judgment was obtained against a party who failed to attend
+  - a postponement or adjournment is sought
+entry_cues:
+  - Rule 52.01 party non-attendance
+  - Rule 52.01 judgment against an absent party
+  - Rule 52.02 trial postponement or adjournment
+governing_tests:
+  - Did all parties fail to attend, or did a party fail to attend?
+  - Was an absent party the plaintiff or defendant?
+  - Was judgment obtained against the absent party?
+  - Is a postponement or adjournment sought?
+factual_forks:
+  - All-party non-attendance engages the trial-list route.
+  - Party non-attendance engages different stated options depending on which party is absent.
+  - A judgment against an absent party has a set-aside or variation route on just terms.
+  - A postponement or adjournment may address time, place, and terms.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.trial-and-evidence
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-52.01
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-52.02
+completeness_items:
+  - All-party and party non-attendance branches and the stated trial-judge options in Rule 52.01.
+  - Relief from a judgment against an absent party under subrule 52.01 (3).
+  - Postponement or adjournment under Rule 52.02.
+limits:
+  - >-
+    This room does not decide whether a party failed to attend, whether an
+    order or term is just, or whether a claim or counterclaim has been proved.
+  - >-
+    It does not predict an adjournment, dismissal, judgment, set-aside, or other
+    order, and does not cover scheduling directions or motion procedure.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK498

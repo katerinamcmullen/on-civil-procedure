@@ -1,0 +1,58 @@
+issue_id: issue.alleged-partner-notice-and-deemed-status
+name: Alleged-partner notice and deemed status
+scope: >-
+  Notice when personal enforcement is sought against an alleged partner and the
+  deemed-partner consequence unless that person separately denies status under
+  Rule 8.03.
+aliases:
+  - serve alleged partner for personal enforcement
+  - originating process notice partner material time
+  - person deemed partner unless separate defence
+  - deny partnership at material time
+stages:
+  - identifying a person for personal enforcement of a partnership order
+postures:
+  - an order enforceable personally against an alleged partner is sought
+  - the person is served with originating process and the prescribed notice
+  - the person may separately deny having been a partner at the material time
+entry_cues:
+  - serve alleged partner personally
+  - state the specified material time
+  - deemed partner consequence
+  - separate defence denying partner status
+governing_tests:
+  - Is personal enforcement against a person as partner being sought?
+  - Was the person served with the originating process and required notice?
+  - Does the notice specify the alleged material time?
+  - Did the person separately defend by denying partnership at that time?
+factual_forks:
+  - The notice route is engaged when personal enforcement as a partner is sought.
+  - Service produces deemed partner status unless the person separately denies it.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.partnership-and-sole-proprietorship-business-name-proceedings
+  - relation: affects
+    target_kind: issue
+    target_id: issue.service
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.partnership-order-enforcement-routes
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-8.03
+completeness_items:
+  - Personal-enforcement notice route under subrule 8.03 (1).
+  - Deemed-partner consequence and separate-denial response under subrule 8.03 (2).
+limits:
+  - >-
+    This room does not determine partner status, material time, notice content,
+    service validity, defence sufficiency, liability, or enforcement entitlement.
+  - >-
+    It does not prepare or serve documents, deem a person a partner, defend,
+    obtain an order, or enforce against a person.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK82

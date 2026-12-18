@@ -1,0 +1,61 @@
+issue_id: issue.toronto-construction-order-for-trial
+name: Toronto construction order for trial
+scope: >-
+  Judge-reference prerequisite, affected-person availability, Calendly
+  reservation, motion record, readiness, prohibition on placeholder booking,
+  and ten-day cancellation risk for fixing a construction-lien trial through
+  the first trial-management conference.
+stages:
+  - obtaining the first trial-management conference and an order fixing trial
+postures:
+  - a judgment or order of reference has or has not been obtained from a judge
+  - no reference associate judge is yet assigned
+  - the order-for-trial motion is or is not ready to file
+factual_forks:
+  - A judge-made reference precedes the conference date and order-for-trial motion.
+  - Availability is canvassed with all affected persons and entitled lien claimants.
+  - Failure to preselect a date may cause rejection.
+  - The motion includes pleadings, status, reference order, and reservation confirmation.
+  - Placeholder reservations are prohibited.
+  - Failure to file the ready motion within ten days may cancel the reservation.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.toronto-construction-trial-management-and-reference-trial
+  - relation: affects
+    target_kind: issue
+    target_id: issue.toronto-construction-motion-and-hearing-materials
+  - relation: affects
+    target_kind: issue
+    target_id: issue.directing-a-reference
+  - relation: affects
+    target_kind: issue
+    target_id: issue.motion-record-contents-and-supplemental-materials
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-construction-20-order-for-trial
+completeness_items:
+  - Judge-reference prerequisite and sequencing.
+  - Affected-person and lien-claimant availability canvass.
+  - Date preselection and rejection consequence.
+  - Pleadings, status, reference judgment or order, and confirmation record.
+  - No-placeholder requirement and ten-day cancellation risk.
+limits:
+  - >-
+    This room does not interpret the Construction Act, determine reference,
+    notice entitlement, readiness, date availability, record sufficiency, or cancellation.
+  - >-
+    It does not obtain a reference, canvass, reserve, prepare, file, cancel,
+    fix a trial, schedule a conference, hear, or decide a motion.
+coverage: reviewed
+as_of_date: 2025-10-14
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-toronto-region/#J_Procedures_for_Actions_Governed_by_the_Construction_Act

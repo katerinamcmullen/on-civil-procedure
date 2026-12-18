@@ -1,0 +1,77 @@
+issue_id: issue.toronto-time-sensitive-filing-and-urgent-judge-request
+name: Toronto time-sensitive filing and urgent judge request
+scope: >-
+  The Toronto OCPP classification for an urgent or near-term civil filing, and
+  the portal flag and companion-email route for an urgent request before a
+  judge that cannot wait until the next Civil Practice Court (CPC).
+stages:
+  - classifying a Toronto OCPP filing as time-sensitive
+  - seeking an urgent attendance before a Toronto judge
+postures:
+  - a hearing, deadline or required procedural step is near
+  - the court already deemed a filing time-sensitive
+  - an urgent civil matter cannot wait until the next Civil Practice Court
+factual_forks:
+  - >-
+    Three or fewer business days triggers the time-sensitive classification;
+    four or more business days does not.
+  - A prior court determination makes the portal selection automatic.
+  - >-
+    The urgent judge route requires both an OCPP submission flagged as
+    time-sensitive and notice to the specified civil email address.
+  - >-
+    Ontario's general online-filing guidance says not to submit urgent or
+    near-term Toronto documents online, which conflicts with the Toronto
+    direction's OCPP route.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: affects
+    target_kind: issue
+    target_id: issue.ontario-courts-public-portal
+  - relation: affects
+    target_kind: issue
+    target_id: issue.computation-and-extension-of-time
+  - relation: affects
+    target_kind: issue
+    target_id: issue.motion-county-and-hearing-date
+  - relation: affects
+    target_kind: issue
+    target_id: issue.application-place-date-and-counterapplication
+  - relation: affects
+    target_kind: issue
+    target_id: issue.urgent-motion-before-proceeding-commencement
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-civil-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-6-time-sensitive-filings
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-6-time-sensitive-auto-selection
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-judge-urgent-hearing-request
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.ontario-civil-online-filing-time-sensitive-exclusion
+completeness_items:
+  - The three-or-fewer and four-or-more business-day classification boundary.
+  - The automatic-selection note after paragraph 6.
+  - The urgent judge request's OCPP flag and civil-email requirements.
+  - The conflicting general online-filing exclusion for urgent and near-term documents.
+limits:
+  - >-
+    This room does not decide whether a matter is urgent or may wait, calculate
+    business days, determine a filing deadline, or guarantee prioritization.
+  - >-
+    It does not submit a request, select a portal flag, send email, schedule an
+    attendance, provide a form, or decide the requested relief.
+coverage: reviewed
+as_of_date: 2026-03-31
+verified_on: 2026-08-14
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-toronto-region/

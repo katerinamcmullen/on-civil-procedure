@@ -1,0 +1,214 @@
+rule_group_id: rule-group.coa-criminal-appeal-rules-44
+authority_id: authority.coa-criminal-appeal-rules
+number: '44'
+title: PERFECTING THE APPEAL
+order: 44
+status: in_force
+official_locator: https://www.ontariocourts.ca/coa/criminal-appeal-rules/#44_PERFECTING_THE_APPEAL
+provisions:
+- number: '44'
+  title: PERFECTING THE APPEAL
+  order: 44
+  status: in_force
+  text: |-
+    Duty on Appellant to Perfect Appeal
+    (1) The appellant is responsible for perfecting the appeal.
+    Procedure
+    (2) Unless otherwise directed or ordered by a practice direction, the court or a judge, in order to perfect the appeal, the appellant shall serve on each party to the appeal and any person entitled by statute or an order of the court to be heard on the appeal and file:
+    (a) The appeal book;
+    (b) The transcript, unless the transcript has been delivered directly to the parties and other persons entitled to be heard by the authorized transcriptionist under rule 37 or no transcript is required other than that which is included as part of the appeal book pursuant to paragraph 39(1)(k);
+    (c) The appellant’s factum; and
+    (d) The certificate of perfection in Form 19 stating:
+    (i) That the appeal book, transcript (if applicable) and appellant’s factum have been served and filed;
+    (ii) That the transcript is complete;
+    (iii) The estimated total length of time for oral argument (if applicable);
+    (iv) The name and contact information for each party and person entitled by statute or an order of the court to be heard on the appeal; and
+    (v) The proposed manner of hearing.
+    Timelines
+    (3) Except as otherwise provided in subrules 44(4)-(6), the appellant shall perfect the appeal by complying with subrule 44(2) within ninety days after the filing of the certificate of transcript completion (Form 16A) or the notice of failure to submit certificate of transcript completion (Form 16B), whichever is earlier, or such other period as is directed by a judge or the Registrar.
+    (4) In an appeal from the decision of the summary conviction appeal court, the appellant shall perfect the appeal by complying with subrule 44(2) within the timelines set out in rule 25 or rule 26, as applicable, or such other period as is directed by a judge or the Registrar.
+    (5) In any other appeal from the decision of a judge of the Superior Court of Justice not sitting as a trial judge, the appellant shall perfect the appeal by complying with subrule 44(2):
+    (a) Where no transcript is required other than that filed in the proceedings below, within sixty days after filing the notice of appeal;
+    (b) Where any additional transcript is required in such cases, within sixty days after the filing of the certificate of transcript completion (Form 16A) or the notice of failure to submit certificate of transcript completion (Form 16B), whichever is earlier;
+    or such other period as is directed by a judge or the Registrar.
+    (6) In the case of an appeal from sentence only, the appellant shall perfect the appeal by complying with subrule 44(2) within thirty days after the filing of the certificate of transcript completion (Form 16A) or the notice of failure to submit certificate of transcript completion (Form 16B), whichever is earlier, or such other period as is directed by a judge or the Registrar.
+  text_sha256: 0ee4beeb157eeb087b4b412b5755c25a6e6eccf81ad9d0f761604df3fd92f71d
+  official_locator: https://www.ontariocourts.ca/coa/criminal-appeal-rules/#44_PERFECTING_THE_APPEAL
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 44 (1)
+    heading: Duty on Appellant to Perfect Appeal
+    heading_source_line: 1
+    text: (1) The appellant is responsible for perfecting the appeal.
+    text_sha256: 754f2a92bd6a619144f62a9ec31b246115eab485a57a419849ca427a5bc5e0b4
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 44 (2)
+    heading: Procedure
+    heading_source_line: 3
+    text: '(2) Unless otherwise directed or ordered by a practice direction, the court or a judge, in
+      order to perfect the appeal, the appellant shall serve on each party to the appeal and any person
+      entitled by statute or an order of the court to be heard on the appeal and file:'
+    text_sha256: 9194bf092bf8d7b025b2716437a07a422125cd75a78422c5d952c44794edece1
+    source_lines:
+    - 4
+  - key: subrule-2.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-2
+    pinpoint: rule 44 (2) (a)
+    text: (a) The appeal book;
+    text_sha256: defbe9f707959884606fc2bb08e5b3b9316d3515cb0e0c8a23cb05c76576a9e4
+    source_lines:
+    - 5
+  - key: subrule-2.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-2
+    pinpoint: rule 44 (2) (b)
+    text: (b) The transcript, unless the transcript has been delivered directly to the parties and other
+      persons entitled to be heard by the authorized transcriptionist under rule 37 or no transcript is
+      required other than that which is included as part of the appeal book pursuant to paragraph 39(1)(k);
+    text_sha256: 62a554d4e195b6ee1e8300cbbac2724f6807bacfb9f89f0649b0cc7b8e00a922
+    source_lines:
+    - 6
+  - key: subrule-2.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-2
+    pinpoint: rule 44 (2) (c)
+    text: (c) The appellant’s factum; and
+    text_sha256: 5d28f65c05f566655b66af6f88a8eba77533dc7f9925620c0d140b98a4d163f5
+    source_lines:
+    - 7
+  - key: subrule-2.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-2
+    pinpoint: rule 44 (2) (d)
+    text: '(d) The certificate of perfection in Form 19 stating:'
+    text_sha256: d792fe1830a5b99feb45d284966e1e976d4f91655188243972330c0059198c5a
+    source_lines:
+    - 8
+  - key: subrule-2.clause-d.subclause-i
+    kind: subclause
+    label: (i)
+    parent_key: subrule-2.clause-d
+    pinpoint: rule 44 (2) (d) (i)
+    text: (i) That the appeal book, transcript (if applicable) and appellant’s factum have been served
+      and filed;
+    text_sha256: 9760fe5a0109bdd1b5f067e49f1ec1bd91379d0240ae11e8f9ec925eba07df93
+    source_lines:
+    - 9
+  - key: subrule-2.clause-d.subclause-ii
+    kind: subclause
+    label: (ii)
+    parent_key: subrule-2.clause-d
+    pinpoint: rule 44 (2) (d) (ii)
+    text: (ii) That the transcript is complete;
+    text_sha256: 9783c6ba1052d65229ccba7925381ce8ac8b9f48d8c513818552be5389c8d1b5
+    source_lines:
+    - 10
+  - key: subrule-2.clause-d.subclause-iii
+    kind: subclause
+    label: (iii)
+    parent_key: subrule-2.clause-d
+    pinpoint: rule 44 (2) (d) (iii)
+    text: (iii) The estimated total length of time for oral argument (if applicable);
+    text_sha256: 491d1bc09f280cedb71884a2717b65ef6cb28e3bf5c4ce0fc71e830bfe62ede3
+    source_lines:
+    - 11
+  - key: subrule-2.clause-d.subclause-iv
+    kind: subclause
+    label: (iv)
+    parent_key: subrule-2.clause-d
+    pinpoint: rule 44 (2) (d) (iv)
+    text: (iv) The name and contact information for each party and person entitled by statute or an order
+      of the court to be heard on the appeal; and
+    text_sha256: 2c2c2461f77bcf6247ef8e82387b53d1ffa3099b2e6072c2f060cfc6edd5463f
+    source_lines:
+    - 12
+  - key: subrule-2.clause-d.subclause-v
+    kind: subclause
+    label: (v)
+    parent_key: subrule-2.clause-d
+    pinpoint: rule 44 (2) (d) (v)
+    text: (v) The proposed manner of hearing.
+    text_sha256: 80fd6a8fe114f8acefb804c256cd096e03d62091faedcf9a8ab151e6beb2208d
+    source_lines:
+    - 13
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 44 (3)
+    heading: Timelines
+    heading_source_line: 14
+    text: (3) Except as otherwise provided in subrules 44(4)-(6), the appellant shall perfect the appeal
+      by complying with subrule 44(2) within ninety days after the filing of the certificate of transcript
+      completion (Form 16A) or the notice of failure to submit certificate of transcript completion (Form
+      16B), whichever is earlier, or such other period as is directed by a judge or the Registrar.
+    text_sha256: 9ea0344eb27e4a7ba6cc4470507d51c6c912c957d13a18cc3b4d26b5b428a8d1
+    source_lines:
+    - 15
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 44 (4)
+    text: (4) In an appeal from the decision of the summary conviction appeal court, the appellant shall
+      perfect the appeal by complying with subrule 44(2) within the timelines set out in rule 25 or rule
+      26, as applicable, or such other period as is directed by a judge or the Registrar.
+    text_sha256: b848277bf77196e70dd0e4c8315749baa6fd98eb39504b6770abafb33c5a3053
+    source_lines:
+    - 16
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 44 (5)
+    text: |-
+      (5) In any other appeal from the decision of a judge of the Superior Court of Justice not sitting as a trial judge, the appellant shall perfect the appeal by complying with subrule 44(2):
+      or such other period as is directed by a judge or the Registrar.
+    text_sha256: 37c714b140dc2d73b4f46797b7f65cb5caf49f395d5e1b16b92a3cc8490511e7
+    source_lines:
+    - 17
+    - 20
+  - key: subrule-5.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-5
+    pinpoint: rule 44 (5) (a)
+    text: (a) Where no transcript is required other than that filed in the proceedings below, within sixty
+      days after filing the notice of appeal;
+    text_sha256: 25e2ca794a143110f3838987066501f9bfeca86d640e8252815fa2e9d5031a69
+    source_lines:
+    - 18
+  - key: subrule-5.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-5
+    pinpoint: rule 44 (5) (b)
+    text: (b) Where any additional transcript is required in such cases, within sixty days after the filing
+      of the certificate of transcript completion (Form 16A) or the notice of failure to submit certificate
+      of transcript completion (Form 16B), whichever is earlier;
+    text_sha256: 9c62b3a9b350aaf1a6b2cc12878c2d5c29a3f8c765ac650d16e681fee417aa3d
+    source_lines:
+    - 19
+  - key: subrule-6
+    kind: subrule
+    label: (6)
+    pinpoint: rule 44 (6)
+    text: (6) In the case of an appeal from sentence only, the appellant shall perfect the appeal by complying
+      with subrule 44(2) within thirty days after the filing of the certificate of transcript completion
+      (Form 16A) or the notice of failure to submit certificate of transcript completion (Form 16B), whichever
+      is earlier, or such other period as is directed by a judge or the Registrar.
+    text_sha256: a71c3ccd8e3feeadf83e135340d6aab1f5a40f132a27329ec20d3721c1729c73
+    source_lines:
+    - 21
+as_of_date: &id001 2026-09-01
+verified_on: *id001
+verification_status: verified
+official_source: https://www.ontariocourts.ca/coa/criminal-appeal-rules/#44_PERFECTING_THE_APPEAL

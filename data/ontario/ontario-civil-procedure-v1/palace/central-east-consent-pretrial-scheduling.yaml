@@ -1,0 +1,63 @@
+issue_id: issue.central-east-consent-pretrial-scheduling
+name: Central East consent pre-trial scheduling
+scope: >-
+  Party-initiated Central East civil pre-trial scheduling when every counsel
+  and self-represented party consents to the date.
+stages:
+  - selecting and notifying parties of a consent pre-trial date
+postures:
+  - an outstanding action requires a pre-trial
+  - all counsel and self-represented parties consent to a proposed date
+  - the scheduling party receives Calendly notifications
+  - a party has not consented to the scheduled date
+factual_forks:
+  - No certification that the action can settle is required.
+  - Counsel with carriage initiates the booking; the court does not.
+  - Every party must receive the automated scheduling communications.
+  - Missing consent causes court cancellation of the selected date.
+  - Rule 50.03.1 readiness remains required for the pre-trial date.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: alternative_to
+    target_kind: issue
+    target_id: issue.central-east-opposed-pretrial-scheduling
+  - relation: affects
+    target_kind: issue
+    target_id: issue.action-pretrial-conference-scheduling
+  - relation: affects
+    target_kind: issue
+    target_id: issue.pretrial-readiness-certificate-and-brief
+  - relation: affects
+    target_kind: issue
+    target_id: issue.provincial-conference-and-scheduling-hearing-modes
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.central-east-pretrial-attendance-report-and-expert-readiness
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-east-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-east-pd-109-to-110
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-east-pd-111-to-116
+completeness_items:
+  - Regional availability and no settlement-capability certification.
+  - Party initiation, all-party consent, Calendly booking, and notification route.
+  - Rule 50.03.1 readiness acknowledgement and cancellation for missing consent.
+limits:
+  - >-
+    This room does not determine whether an action is outstanding, whether
+    every person consented, or whether Rule 50.03.1 will be satisfied.
+  - >-
+    It does not access Calendly, choose or book a date, add guests, forward
+    messages, certify readiness, cancel a date, or conduct a pre-trial.
+coverage: reviewed
+as_of_date: 2026-07-07
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-for-the-central-east-region/#a_Pre-trial_with_Consent_Date_of_all_Parties

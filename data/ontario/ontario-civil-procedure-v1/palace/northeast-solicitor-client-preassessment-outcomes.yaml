@@ -1,0 +1,49 @@
+issue_id: issue.northeast-solicitor-client-preassessment-outcomes
+name: Northeast solicitor-client pre-assessment outcomes
+scope: >-
+  Mediation, settlement endorsement and certificate, unresolved-assessment
+  readiness and scheduling, court notice timing, and nonattendance consequences.
+stages:
+  - resolving or readying a Northeast solicitor-client costs assessment
+postures:
+  - the dispute settles at pre-assessment
+  - the dispute remains unresolved
+  - a party fails to attend the pre-assessment
+factual_forks:
+  - Settlement produces an endorsement and assessment certificate.
+  - An unresolved matter receives filing, service, bill, amount, issue, time, and date directions.
+  - The court sends the assessment appointment notice within seven days after it receives the endorsement.
+  - A nonattending party loses notice and service of later steps.
+  - The assessment hearing may be fixed without notice to the nonattending party.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: affects
+    target_kind: issue
+    target_id: issue.costs-assessment-allowances-and-factors
+  - relation: affects
+    target_kind: issue
+    target_id: issue.assessment-certificate-objections-and-appeal
+  - relation: affects
+    target_kind: issue
+    target_id: issue.special-costs-assessments
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-northeast-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-northeast-pd-27-to-31-costs-preassessment-outcomes
+completeness_items:
+  - Mediation and settled endorsement and certificate route.
+  - Seven unresolved-readiness tasks and seven-day court notice timing.
+  - Nonattendance loss-of-notice and without-party scheduling consequences.
+limits:
+  - This room does not determine settlement, readiness, issues, amount, timing, or attendance.
+  - It does not mediate, endorse, certify, notify, schedule, assess, or decide costs.
+coverage: reviewed
+as_of_date: 2026-05-01
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-for-the-northeast-region/#F_Solicitor-Client_Costs_Assessments

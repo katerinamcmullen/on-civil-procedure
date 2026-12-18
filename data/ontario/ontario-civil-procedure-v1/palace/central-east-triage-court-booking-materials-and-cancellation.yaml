@@ -1,0 +1,61 @@
+issue_id: issue.central-east-triage-court-booking-materials-and-cancellation
+name: Central East Triage Court booking, materials, and cancellation
+scope: >-
+  Calendly booking and notification, the file-then-upload memorandum and trial
+  record requirements, no-gown rule, and consent-only cancellation process.
+stages:
+  - booking and preparing for Central East Triage Court
+  - cancelling a Central East Triage Court appearance
+postures:
+  - the scheduling party is booking a Triage Court appointment
+  - counsel is preparing the memorandum and trial record
+  - one or all parties seek to cancel the appearance
+factual_forks:
+  - All-party guest inclusion or message forwarding supplies notice.
+  - The memorandum is filed before upload and has a two-page cap.
+  - The trial record goes in the Case Center Trial bundle.
+  - A unilateral cancellation attempt does not remove the appearance.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.central-east-triage-court-scope-and-location
+  - relation: affects
+    target_kind: issue
+    target_id: issue.central-east-calendly-civil-scheduling
+  - relation: affects
+    target_kind: issue
+    target_id: issue.provincial-civil-practice-direction-filing-boundary
+  - relation: affects
+    target_kind: issue
+    target_id: issue.case-center-scope-uploads-and-deadlines
+  - relation: affects
+    target_kind: issue
+    target_id: issue.trial-record-content-certificate-and-updates
+  - relation: affects
+    target_kind: issue
+    target_id: issue.computation-and-extension-of-time
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-east-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-east-pd-145-to-151
+completeness_items:
+  - Calendly booking, guest, automated-confirmation, and forwarding steps.
+  - File-then-upload order, memorandum content, page cap, and three-day deadline.
+  - Trial-record upload to the Case Center Trial bundle.
+  - No-gown rule.
+  - All-party consent, unilateral-attempt consequence, and cancel-button timing.
+limits:
+  - >-
+    This room does not calculate a deadline, determine agreement, assess a
+    memorandum, identify parties, or verify a filing, upload, or cancellation.
+  - >-
+    It does not book, add guests, forward messages, prepare, file or upload
+    material, cancel an appearance, gown, schedule, or conduct Triage Court.
+coverage: reviewed
+as_of_date: 2026-07-07
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-for-the-central-east-region/#G_Fixing_Trial_Dates_and_TRIAGE_COURT_previously_Central_East_Trial_Scheduling_Court_CETSC

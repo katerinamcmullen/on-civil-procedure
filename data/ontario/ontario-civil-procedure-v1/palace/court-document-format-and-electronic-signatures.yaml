@@ -1,0 +1,55 @@
+issue_id: issue.court-document-format-and-electronic-signatures
+name: Court document format and electronic signatures
+scope: >-
+  Paper and authorized-software document standards and electronic signatures
+  by court officials under Rules 4.01 and 4.01.1.
+aliases:
+  - court document paper size margin font double spaced
+  - electronic filing software document format
+  - registrar judge officer electronic signature
+stages:
+  - preparing a written court document
+postures:
+  - a paper document must meet physical standards
+  - a document will be filed or submitted through authorized software
+  - a court official signs electronically
+entry_cues:
+  - legible text 40 millimetre margin 12 point or 10 pitch
+  - white paper 216 by 279 millimetres one or both sides
+  - authorized software requirements
+  - electronic information created or adopted to sign
+governing_tests:
+  - Is the document paper or submitted through authorized software?
+  - Does it meet the applicable text, margin, character, paper, and software standards?
+  - Is the signer a court, registrar, judge, or officer permitted to sign under the Rules?
+  - Is the electronic information in, attached to, or associated with the document?
+factual_forks:
+  - Paper and authorized-software documents share legibility, spacing, margin, and character requirements.
+  - The electronic-signature permission in Rule 4.01.1 concerns the listed court actors.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.forms-and-filing
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.court-document-content-and-bilingual-text
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-4.01
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-4.01.1
+completeness_items:
+  - Every paper and electronic document standard in Rule 4.01.
+  - Definition and permission in Rule 4.01.1.
+limits:
+  - >-
+    This room does not inspect a document, verify software authorization,
+    authenticate a signature, or determine filing acceptance.
+  - >-
+    It does not format, sign, submit, or file a document.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK34

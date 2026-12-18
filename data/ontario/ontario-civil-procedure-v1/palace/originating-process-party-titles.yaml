@@ -1,0 +1,65 @@
+issue_id: issue.originating-process-party-titles
+name: Originating-process party titles
+scope: >-
+  Required party names and capacities in originating-process titles, action and
+  application role labels, application authority statement, and specified
+  estate exceptions under Rule 14.06.
+aliases:
+  - originating process title all parties capacity
+  - action plaintiff defendant title
+  - application applicant respondent statutory rule authority
+  - estate proceeding title exception Rule 74 75
+stages:
+  - preparing the title of an originating process
+postures:
+  - parties act in personal or another capacity
+  - an action title requires claimant and opposing-party labels
+  - an application title and authority statement are prepared
+  - the proceeding falls under a listed estate rule
+entry_cues:
+  - name every party and nonpersonal capacity
+  - plaintiff and defendant
+  - applicant and respondent if any
+  - state statutory provision or rule for application
+  - estate-rule title exception
+governing_tests:
+  - Does the title name every party and state each nonpersonal capacity?
+  - In an action, are the commencing and opposing parties labelled plaintiff and defendant?
+  - In an application, are the parties labelled applicant and respondent if there is one?
+  - Does the notice of application state its statutory or Rules authority, if any?
+  - Is the proceeding within Rule 74, 74.1, or 75 and therefore excepted?
+factual_forks:
+  - Every originating process ordinarily identifies all parties and nonpersonal capacities.
+  - Actions and applications use different party-role labels.
+  - An application also states its statutory or Rules basis if one exists.
+  - Proceedings under the three listed estate rules are excepted.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.originating-process-commencement-exceptions-and-later-facts
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.registrar-originating-process-issuance
+  - relation: affects
+    target_kind: issue
+    target_id: issue.court-document-content-and-bilingual-text
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-14.06
+completeness_items:
+  - All-party and nonpersonal-capacity requirements under subrule 14.06 (1).
+  - Action party-role labels under subrule 14.06 (2).
+  - Application party-role labels and authority statement under subrule 14.06 (3).
+  - Every estate-rule exception under subrule 14.06 (4).
+limits:
+  - >-
+    This room does not identify parties, determine capacity, classify a proceeding,
+    interpret authority, assess an exception, or validate title wording.
+  - >-
+    It does not create or link form records, draft or amend a title, commence,
+    issue, file, or adjudicate a proceeding.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK123

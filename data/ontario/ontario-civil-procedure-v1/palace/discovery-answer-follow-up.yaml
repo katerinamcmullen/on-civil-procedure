@@ -1,0 +1,93 @@
+issue_id: issue.discovery-answer-follow-up
+name: Discovery answer follow-up
+scope: >-
+  Attribution of an unobjected lawyer's answer, refusals, questions taken under
+  advisement, undertakings, and later correction of discovery answers under
+  Rules 31.07 to 31.09, including the stated trial-use consequences.
+aliases:
+  - Rule 31.07 failure to answer
+  - Rule 31.08 effect of lawyer answering
+  - Rule 31.09 correcting discovery answers
+  - discovery refusals advisements and undertakings
+  - discovery answer corrections
+stages:
+  - examination for discovery
+  - after examination for discovery
+  - trial preparation
+postures:
+  - a lawyer answered an oral discovery question without objection
+  - a question was refused or taken under advisement
+  - an undertaking to answer remains outstanding
+  - a discovery answer was later found incorrect or incomplete
+  - a discovery answer is no longer correct and complete
+  - a party seeks to use withheld or uncorrected information at trial
+entry_cues:
+  - who must answer and when a lawyer's answer is attributed to the examinee
+  - repudiating contradicting or qualifying a lawyer's answer
+  - when a response becomes a failure to answer
+  - the 60-day period for an advisement or undertaking
+  - whether an undertaking remains obligatory after 60 days
+  - correcting a discovery answer in writing
+  - verification or further examination after a correction
+  - trial consequences of a failure to answer or correct
+governing_tests:
+  - Did the lawyer answer without objection and did the examinee respond before conclusion?
+  - Was the question refused, taken under advisement, or made the subject of an undertaking?
+  - >-
+    If the response was an advisement or undertaking, was an answer provided
+    within 60 days after the response?
+  - >-
+    Did a party later discover that an answer was incorrect, incomplete, or no
+    longer correct and complete?
+  - Was the corrected information provided forthwith in writing to every other party?
+factual_forks:
+  - An unobjected lawyer's answer is deemed the examinee's unless timely displaced.
+  - A refusal is a failure to answer immediately, whether based on privilege or otherwise.
+  - >-
+    Advisements and undertakings become failures if no answer is provided
+    within 60 days after the response.
+  - The 60-day period runs from the response, not preparation or delivery of a transcript.
+  - An undertaking remains obligatory after it becomes a failure to answer.
+  - >-
+    Rule 31.09 distinguishes favourable from unfavourable information when a
+    party fails to correct an answer.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.discovery-and-documentary-production
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.discovery-evidence-at-trial
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-31.07
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-31.08
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-31.09
+completeness_items:
+  - The three failure-to-answer branches in subrule 31.07 (1).
+  - >-
+    The trial-use consequence, additional-sanctions clause, and continuing
+    undertaking obligation in subrules 31.07 (2) to (4).
+  - The lawyer-answer attribution and displacement rule in Rule 31.08.
+  - >-
+    The correction triggers, written notice, hearing use, and adverse-party
+    rights in subrules 31.09 (1) and (2).
+  - The favourable- and unfavourable-information branches in subrule 31.09 (3).
+limits:
+  - >-
+    This room does not decide whether a question was proper, privilege applies,
+    an answer is adequate, a correction trigger occurred, or information is
+    favourable or unfavourable.
+  - >-
+    It does not calculate the 60-day date or define "forthwith," predict leave,
+    orders, or sanctions, or cover motions to compel, Rule 34.15 procedure,
+    post-set-down procedure, transcripts, other discovery duties, or forms.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK316

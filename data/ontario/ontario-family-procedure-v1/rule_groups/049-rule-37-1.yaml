@@ -1,0 +1,483 @@
+rule_group_id: rule-group.family-rules-37.1
+authority_id: authority.family-law-rules
+number: '37.1'
+title: FAMILY LAW ACT PROVISIONAL ORDERS
+order: 49
+status: in_force
+official_locator: https://www.ontario.ca/laws/regulation/990114#BK96
+provisions:
+- number: '37.1'
+  title: Family Law Act provisional orders
+  order: 49
+  status: in_force
+  text: |-
+    Application
+    37.1 (1) This rule applies to orders made under section 44 of the Family Law Act. O. Reg. 151/21, s. 3 (1).
+    Definitions
+    (2) In this rule,
+    “confirming court” means,
+    (a) the Ontario Court of Justice sitting in the municipality where the respondent resides, or
+    (b) the Family Court of the Superior Court of Justice, if the respondent resides in an area where that court has jurisdiction; (“tribunal d’homologation”)
+    “originating court” means,
+    (a) the Ontario Court of Justice sitting in the municipality where the provisional order is made, or
+    (b) the Family Court of the Superior Court of Justice when it makes the provisional order; (“tribunal d’origine”)
+    “send”, when used in reference to a person, means to,
+    (a) mail to the person’s licensed representative or, if none, to the person,
+    (b) send by courier to the person’s licensed representative or, if none, to the person,
+    (c) deposit at a document exchange to which the person’s licensed representative belongs, or
+    (d) fax to the person’s licensed representative or, if none, to the person. (“envoyer”) O. Reg. 56/03, s. 6; O. Reg. 151/21, s. 3 (2); O. Reg. 172/25, s. 14 (1).
+    Documents to be sent to confirming court
+    (3) When the court makes a provisional order under section 44 of the Family Law Act, the clerk shall send the following to the confirming court:
+    1. One copy of,
+    i. the application (Form 8),
+    ii. the applicant’s financial statement (Form 13),
+    iii. a statement giving any information about the respondent’s identification, whereabouts, income, assets and liabilities, and
+    iv. proof that the application was served on the respondent.
+    2. Three certified copies of,
+    i. the applicant’s evidence and, if reasonably possible, the exhibits, and
+    ii. the provisional order. O. Reg. 56/03, s. 6; O. Reg. 151/21, s. 3 (3, 4).
+    (4) Revoked: O. Reg. 151/21, s. 3 (5).
+    Notice of confirmation hearing
+    (5) A clerk of a confirming court who receives a provisional order shall,
+    (a) serve on the respondent, by special service (subrule 6 (3)),
+    (i) a notice of hearing (Form 37),
+    (ii) a copy of the documents sent by the originating court, and
+    (iii) blank response forms; and
+    (b) send a notice of hearing and an information sheet (Form 37A) to,
+    (i) the applicant, and
+    (ii) the clerk of the originating court.
+    (iii) Revoked: O. Reg. 151/21, s. 3 (7).
+    O. Reg. 56/03, s. 6; O. Reg. 151/21, s. 3 (6, 7).
+    (6) Revoked: O. Reg. 151/21, s. 3 (8).
+    Written hearing
+    (7) Unless the court orders otherwise under subrule (9), the application shall be dealt with on the basis of written documents without the parties or any other person needing to come to court. O. Reg. 56/03, s. 6; O. Reg. 172/25, s. 14 (2).
+    Request for oral hearing
+    (8) The respondent may request an oral hearing by filing a motion form (Form 14B) within 30 days after being served with the notice of hearing. O. Reg. 56/03, s. 6; O. Reg. 69/15, s. 13.
+    Order for oral hearing
+    (9) The court may order an oral hearing, on the applicant’s motion or on its own initiative, if it is satisfied that an oral hearing is necessary to deal with the case justly. O. Reg. 56/03, s. 6.
+    Court receives request for further evidence
+    (10) When an originating court receives a request for further evidence from the confirming court, the clerk shall send to the applicant a notice for taking further evidence (Form 37E) and a copy of the documents sent by the confirming court. O. Reg. 56/03, s. 6; O. Reg. 151/21, s. 3 (9).
+    Court sends request for further evidence
+    (11) When a confirming court requests further evidence from the originating court,
+    (a) the confirming court shall adjourn the confirmation hearing to a new date; and
+    (b) the clerk shall send to the originating court two certified copies of the evidence taken in the confirming court. O. Reg. 56/03, s. 6; O. Reg. 151/21, s. 3 (9).
+    Continuing the confirmation hearing
+    (12) When a confirming court receives further evidence from the originating court, the clerk shall promptly prepare a notice of continuation of hearing (Form 37C) and send it, with copies of the evidence, to the respondent. O. Reg. 151/21, s. 3 (10).
+    Respondent’s affidavit
+    (13) If the respondent wishes to respond to the further evidence, he or she shall file an affidavit containing the response with the court, within 30 days after receiving the notice of continuation of hearing. O. Reg. 56/03, s. 6.
+  text_sha256: 0c762098ec184382c7c6ba037aad5131196b1eb0f682067e354a5a5815e285fc
+  official_locator: https://www.ontario.ca/laws/regulation/990114#BK97
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 37.1 (1)
+    heading: Application
+    heading_source_line: 1
+    text: 37.1 (1) This rule applies to orders made under section 44 of the Family Law Act. O. Reg. 151/21,
+      s. 3 (1).
+    text_sha256: 7b2146d8d99cc8030e9796db062b689f915868c444ede09272ce40bed6e7f872
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 37.1 (2)
+    heading: Definitions
+    heading_source_line: 3
+    text: (2) In this rule,
+    text_sha256: b95439d97b896d4a7e243b42be0f2207b3475209ae4ba460737dd1439b0a1acd
+    source_lines:
+    - 4
+  - key: subrule-2.definition-confirming-court
+    kind: definition
+    label: confirming court
+    parent_key: subrule-2
+    pinpoint: rule 37.1 (2), definition “confirming court”
+    text: “confirming court” means,
+    text_sha256: cfe04697c10facdb4cca94c9f2aacc62e822aee2cb954c48785ee6e2449bbc05
+    source_lines:
+    - 5
+  - key: subrule-2.definition-confirming-court.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-2.definition-confirming-court
+    pinpoint: rule 37.1 (2), definition “confirming court” (a)
+    text: (a) the Ontario Court of Justice sitting in the municipality where the respondent resides, or
+    text_sha256: 77e1d5a57416d0992b53152310ef4d8d78bce0d1e8b5b1c5339defed689ee6af
+    source_lines:
+    - 6
+  - key: subrule-2.definition-confirming-court.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-2.definition-confirming-court
+    pinpoint: rule 37.1 (2), definition “confirming court” (b)
+    text: (b) the Family Court of the Superior Court of Justice, if the respondent resides in an area
+      where that court has jurisdiction; (“tribunal d’homologation”)
+    text_sha256: 29dc79ee69f5d7b6cb0e965db33a1820b65d46ca87f4568fd7d031eb68aa7b89
+    source_lines:
+    - 7
+  - key: subrule-2.definition-originating-court
+    kind: definition
+    label: originating court
+    parent_key: subrule-2
+    pinpoint: rule 37.1 (2), definition “originating court”
+    text: “originating court” means,
+    text_sha256: 8117ba85cdf75bb1f4456182abc12cb57733cd6420eb055540dfc2a7338954d8
+    source_lines:
+    - 8
+  - key: subrule-2.definition-originating-court.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-2.definition-originating-court
+    pinpoint: rule 37.1 (2), definition “originating court” (a)
+    text: (a) the Ontario Court of Justice sitting in the municipality where the provisional order is
+      made, or
+    text_sha256: bbd4372c94f1240c1b3ac4301777ac63ddca4a7803caf878c67b807612d7f500
+    source_lines:
+    - 9
+  - key: subrule-2.definition-originating-court.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-2.definition-originating-court
+    pinpoint: rule 37.1 (2), definition “originating court” (b)
+    text: (b) the Family Court of the Superior Court of Justice when it makes the provisional order; (“tribunal
+      d’origine”)
+    text_sha256: 12ce470aa85a3aae1bfc62a70289b8e56ee7a3da268f20c25e394bd8a8da77a2
+    source_lines:
+    - 10
+  - key: subrule-2.definition-send
+    kind: definition
+    label: send
+    parent_key: subrule-2
+    pinpoint: rule 37.1 (2), definition “send”
+    text: “send”, when used in reference to a person, means to,
+    text_sha256: 805ea524a5931b12997192b1a6afae0fdfa1876c5058e6cd56453f98dc076356
+    source_lines:
+    - 11
+  - key: subrule-2.definition-send.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-2.definition-send
+    pinpoint: rule 37.1 (2), definition “send” (a)
+    text: (a) mail to the person’s licensed representative or, if none, to the person,
+    text_sha256: 6f487ff2d97ae38dbc51481f956ce55ad02de45f018ca4cd979d96f7b1b55213
+    source_lines:
+    - 12
+  - key: subrule-2.definition-send.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-2.definition-send
+    pinpoint: rule 37.1 (2), definition “send” (b)
+    text: (b) send by courier to the person’s licensed representative or, if none, to the person,
+    text_sha256: f020789284f8d81229aa03fd3a38d9175ffab4da41e2f65c696b0d1dfbbdd727
+    source_lines:
+    - 13
+  - key: subrule-2.definition-send.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-2.definition-send
+    pinpoint: rule 37.1 (2), definition “send” (c)
+    text: (c) deposit at a document exchange to which the person’s licensed representative belongs, or
+    text_sha256: a8ca7930d5f27b603b1e3a9b2bedaed7c02b50c2466c7d1e59cca916f5e5e182
+    source_lines:
+    - 14
+  - key: subrule-2.definition-send.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-2.definition-send
+    pinpoint: rule 37.1 (2), definition “send” (d)
+    text: (d) fax to the person’s licensed representative or, if none, to the person. (“envoyer”) O. Reg.
+      56/03, s. 6; O. Reg. 151/21, s. 3 (2); O. Reg. 172/25, s. 14 (1).
+    text_sha256: 36835feb73222dd18ac2748193f7d6ae7387ba8c8ec72104f3db8fbb4e1eb7ac
+    source_lines:
+    - 15
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 37.1 (3)
+    heading: Documents to be sent to confirming court
+    heading_source_line: 16
+    text: '(3) When the court makes a provisional order under section 44 of the Family Law Act, the clerk
+      shall send the following to the confirming court:'
+    text_sha256: 47482503bf35d034cb3e0f51ee112797cbb6f6668dd31c6f6d0db02f234ae36a
+    source_lines:
+    - 17
+  - key: subrule-3.paragraph-1
+    kind: paragraph
+    label: '1.'
+    parent_key: subrule-3
+    pinpoint: rule 37.1 (3), paragraph 1
+    text: 1. One copy of,
+    text_sha256: 31f8be641e191e9539a03d2c560101bf62632fcbf414f2d41ab9b96828fa8a6c
+    source_lines:
+    - 18
+  - key: subrule-3.paragraph-1.paragraph-i
+    kind: paragraph
+    label: i.
+    parent_key: subrule-3.paragraph-1
+    pinpoint: rule 37.1 (3), paragraph 1/i
+    text: i. the application (Form 8),
+    text_sha256: f670376f3d3d960c6272c653ff797bf2252ac5b71a72cd1a11f96592e98274b4
+    source_lines:
+    - 19
+  - key: subrule-3.paragraph-1.paragraph-ii
+    kind: paragraph
+    label: ii.
+    parent_key: subrule-3.paragraph-1
+    pinpoint: rule 37.1 (3), paragraph 1/ii
+    text: ii. the applicant’s financial statement (Form 13),
+    text_sha256: a8840d5085ff6cc5b948c33ceee1defc528b7c9dbb3fe2637a259b77d867f14d
+    source_lines:
+    - 20
+  - key: subrule-3.paragraph-1.paragraph-iii
+    kind: paragraph
+    label: iii.
+    parent_key: subrule-3.paragraph-1
+    pinpoint: rule 37.1 (3), paragraph 1/iii
+    text: iii. a statement giving any information about the respondent’s identification, whereabouts,
+      income, assets and liabilities, and
+    text_sha256: 866edcbdb1e45ab12ac28ce60bf538717314b171abd24d175c9b4173d2a2cab9
+    source_lines:
+    - 21
+  - key: subrule-3.paragraph-1.paragraph-iv
+    kind: paragraph
+    label: iv.
+    parent_key: subrule-3.paragraph-1
+    pinpoint: rule 37.1 (3), paragraph 1/iv
+    text: iv. proof that the application was served on the respondent.
+    text_sha256: 2d80af6381e70465fb66db425c2a707b2f8c0ad30deb513e279d38a93f57cb1b
+    source_lines:
+    - 22
+  - key: subrule-3.paragraph-2
+    kind: paragraph
+    label: '2.'
+    parent_key: subrule-3
+    pinpoint: rule 37.1 (3), paragraph 2
+    text: 2. Three certified copies of,
+    text_sha256: dca9c3edd9385ab3e4a67331590d047e4a87a7b7e416262f0af623ef59573101
+    source_lines:
+    - 23
+  - key: subrule-3.paragraph-2.paragraph-i
+    kind: paragraph
+    label: i.
+    parent_key: subrule-3.paragraph-2
+    pinpoint: rule 37.1 (3), paragraph 2/i
+    text: i. the applicant’s evidence and, if reasonably possible, the exhibits, and
+    text_sha256: 8d8b9e054bdfe4f6696d328ba85aaae2d52c9815da79cccd6e1ef23169a08679
+    source_lines:
+    - 24
+  - key: subrule-3.paragraph-2.paragraph-ii
+    kind: paragraph
+    label: ii.
+    parent_key: subrule-3.paragraph-2
+    pinpoint: rule 37.1 (3), paragraph 2/ii
+    text: ii. the provisional order. O. Reg. 56/03, s. 6; O. Reg. 151/21, s. 3 (3, 4).
+    text_sha256: 550e0e0bd6a438eefc29990eefaae380cc45eae8c674d231563d43b1b3d794b9
+    source_lines:
+    - 25
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 37.1 (4)
+    text: '(4) Revoked: O. Reg. 151/21, s. 3 (5).'
+    text_sha256: 87922d395718855c43724174d11b275c30cdc9bb8d2f20de626e0e362e1bea05
+    source_lines:
+    - 26
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 37.1 (5)
+    heading: Notice of confirmation hearing
+    heading_source_line: 27
+    text: |-
+      (5) A clerk of a confirming court who receives a provisional order shall,
+      O. Reg. 56/03, s. 6; O. Reg. 151/21, s. 3 (6, 7).
+    text_sha256: 9f251166ab90da996c234f0c56c1f600f9088de30d87837cff6b5b5e26a86026
+    source_lines:
+    - 28
+    - 37
+  - key: subrule-5.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-5
+    pinpoint: rule 37.1 (5) (a)
+    text: (a) serve on the respondent, by special service (subrule 6 (3)),
+    text_sha256: 007a7357565877c0be3c19e69a5bc17526095cd46ac8438210dc2565b0bc4bc6
+    source_lines:
+    - 29
+  - key: subrule-5.clause-a.subclause-i
+    kind: subclause
+    label: (i)
+    parent_key: subrule-5.clause-a
+    pinpoint: rule 37.1 (5) (a) (i)
+    text: (i) a notice of hearing (Form 37),
+    text_sha256: c0019afb7536770930f573ea20f7992e6cf89b56914644fb105b3f923fd56a10
+    source_lines:
+    - 30
+  - key: subrule-5.clause-a.subclause-ii
+    kind: subclause
+    label: (ii)
+    parent_key: subrule-5.clause-a
+    pinpoint: rule 37.1 (5) (a) (ii)
+    text: (ii) a copy of the documents sent by the originating court, and
+    text_sha256: b2f36604d31252cf8193ddf4c18d25de8530a43b746c64fab309f906b4e61df4
+    source_lines:
+    - 31
+  - key: subrule-5.clause-a.subclause-iii
+    kind: subclause
+    label: (iii)
+    parent_key: subrule-5.clause-a
+    pinpoint: rule 37.1 (5) (a) (iii)
+    text: (iii) blank response forms; and
+    text_sha256: 2beb1e5b058684b38f9cff85f0759130eb4585fdad58e2c49570244980427d03
+    source_lines:
+    - 32
+  - key: subrule-5.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-5
+    pinpoint: rule 37.1 (5) (b)
+    text: (b) send a notice of hearing and an information sheet (Form 37A) to,
+    text_sha256: f312072759bb48578e10ebea4f401489091fb856307310d1e62744ee1b6a07d9
+    source_lines:
+    - 33
+  - key: subrule-5.clause-b.subclause-i
+    kind: subclause
+    label: (i)
+    parent_key: subrule-5.clause-b
+    pinpoint: rule 37.1 (5) (b) (i)
+    text: (i) the applicant, and
+    text_sha256: afc2972c39795a7aa07ea3a94bfb521166934b36c9b1eefc5a0d05f14be5dea9
+    source_lines:
+    - 34
+  - key: subrule-5.clause-b.subclause-ii
+    kind: subclause
+    label: (ii)
+    parent_key: subrule-5.clause-b
+    pinpoint: rule 37.1 (5) (b) (ii)
+    text: (ii) the clerk of the originating court.
+    text_sha256: 758f71d24d3af3387815042e3494b412d7dcea3924ade448bb19ef91b65e4806
+    source_lines:
+    - 35
+  - key: subrule-5.clause-b.subclause-iii
+    kind: subclause
+    label: (iii)
+    parent_key: subrule-5.clause-b
+    pinpoint: rule 37.1 (5) (b) (iii)
+    text: '(iii) Revoked: O. Reg. 151/21, s. 3 (7).'
+    text_sha256: f54edf194933f29c9611b1d7b5f68958543ed5724c48a1ed09c709e41ae0b589
+    source_lines:
+    - 36
+  - key: subrule-6
+    kind: subrule
+    label: (6)
+    pinpoint: rule 37.1 (6)
+    text: '(6) Revoked: O. Reg. 151/21, s. 3 (8).'
+    text_sha256: 96880a0efd2355850aa3e230df4bdb44acc8ef385410a8b1485fab7545b48a70
+    source_lines:
+    - 38
+  - key: subrule-7
+    kind: subrule
+    label: (7)
+    pinpoint: rule 37.1 (7)
+    heading: Written hearing
+    heading_source_line: 39
+    text: (7) Unless the court orders otherwise under subrule (9), the application shall be dealt with
+      on the basis of written documents without the parties or any other person needing to come to court.
+      O. Reg. 56/03, s. 6; O. Reg. 172/25, s. 14 (2).
+    text_sha256: aa8eec74c373a2ce0a5a1b45a2f332cbb9c24204b426352fd5441b9850d9dc29
+    source_lines:
+    - 40
+  - key: subrule-8
+    kind: subrule
+    label: (8)
+    pinpoint: rule 37.1 (8)
+    heading: Request for oral hearing
+    heading_source_line: 41
+    text: (8) The respondent may request an oral hearing by filing a motion form (Form 14B) within 30
+      days after being served with the notice of hearing. O. Reg. 56/03, s. 6; O. Reg. 69/15, s. 13.
+    text_sha256: 07e5e88c60118ee3a179f2aeeaa2a0cde0f3f9b986b47fad8d09ee1f02da5c52
+    source_lines:
+    - 42
+  - key: subrule-9
+    kind: subrule
+    label: (9)
+    pinpoint: rule 37.1 (9)
+    heading: Order for oral hearing
+    heading_source_line: 43
+    text: (9) The court may order an oral hearing, on the applicant’s motion or on its own initiative,
+      if it is satisfied that an oral hearing is necessary to deal with the case justly. O. Reg. 56/03,
+      s. 6.
+    text_sha256: 2fcb04df690819724979e7d2795c87590810957164fbb3fd73ae34ca90e3b6b1
+    source_lines:
+    - 44
+  - key: subrule-10
+    kind: subrule
+    label: (10)
+    pinpoint: rule 37.1 (10)
+    heading: Court receives request for further evidence
+    heading_source_line: 45
+    text: (10) When an originating court receives a request for further evidence from the confirming court,
+      the clerk shall send to the applicant a notice for taking further evidence (Form 37E) and a copy
+      of the documents sent by the confirming court. O. Reg. 56/03, s. 6; O. Reg. 151/21, s. 3 (9).
+    text_sha256: 18270c8a254dbc66571449b6d0dbf75180058db16812d1fd67cea21112a3f4bb
+    source_lines:
+    - 46
+  - key: subrule-11
+    kind: subrule
+    label: (11)
+    pinpoint: rule 37.1 (11)
+    heading: Court sends request for further evidence
+    heading_source_line: 47
+    text: (11) When a confirming court requests further evidence from the originating court,
+    text_sha256: e353cc5a66380bf368f786f49f95cf0ee626d833916166ad45b43b0cd28bdadb
+    source_lines:
+    - 48
+  - key: subrule-11.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-11
+    pinpoint: rule 37.1 (11) (a)
+    text: (a) the confirming court shall adjourn the confirmation hearing to a new date; and
+    text_sha256: 1cf43e2c28bc65e322486ea630b93a76477eb8d0c76c6bd6b900d6af51a0bdfb
+    source_lines:
+    - 49
+  - key: subrule-11.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-11
+    pinpoint: rule 37.1 (11) (b)
+    text: (b) the clerk shall send to the originating court two certified copies of the evidence taken
+      in the confirming court. O. Reg. 56/03, s. 6; O. Reg. 151/21, s. 3 (9).
+    text_sha256: c4906b48e83f2b83546046f82d940d2279e89c3135c1d58466d7f8071d169a9d
+    source_lines:
+    - 50
+  - key: subrule-12
+    kind: subrule
+    label: (12)
+    pinpoint: rule 37.1 (12)
+    heading: Continuing the confirmation hearing
+    heading_source_line: 51
+    text: (12) When a confirming court receives further evidence from the originating court, the clerk
+      shall promptly prepare a notice of continuation of hearing (Form 37C) and send it, with copies of
+      the evidence, to the respondent. O. Reg. 151/21, s. 3 (10).
+    text_sha256: 1b2814b4a1b1a3e90bef48484ff7e6889f4134c03b32452dec5232ccc741320f
+    source_lines:
+    - 52
+  - key: subrule-13
+    kind: subrule
+    label: (13)
+    pinpoint: rule 37.1 (13)
+    heading: Respondent’s affidavit
+    heading_source_line: 53
+    text: (13) If the respondent wishes to respond to the further evidence, he or she shall file an affidavit
+      containing the response with the court, within 30 days after receiving the notice of continuation
+      of hearing. O. Reg. 56/03, s. 6.
+    text_sha256: 647ad3a65baed4190dd552b06903f2afd5a815c3d09672a9c5090d0cf435732a
+    source_lines:
+    - 54
+as_of_date: 2026-08-26
+verified_on: 2026-08-30
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/990114#BK96

@@ -1,0 +1,59 @@
+issue_id: issue.possession-writ-leave-and-duration
+name: Possession-writ leave and duration
+scope: >-
+  Leave timing and actual-possessor notice for a writ of possession, its
+  one-year duration and renewal, and the stated eviction-order treatment under
+  Rule 60.10.
+aliases:
+  - Rule 60.10 writ of possession
+  - actual possessor sufficient notice
+  - one-year possession writ renewal
+stages:
+  - when a possession order is made
+  - leave motion without notice
+  - before writ expiry
+postures:
+  - a party is entitled to possession
+  - people are in actual possession of the land
+  - the writ or a filed eviction order approaches expiry
+entry_cues:
+  - Rule 60.10 leave
+  - notice enabling actual possessors to seek relief
+  - one-year force and renewal
+  - filed residential-tenancy eviction order
+governing_tests:
+  - Was leave sought without notice or when the possession order was made?
+  - Did every actual possessor receive enough proceeding notice to seek relief?
+  - What authorizing-order, effective, or renewal date controls the one-year period?
+factual_forks:
+  - Leave may be obtained on a without-notice motion or when the possession order is made.
+  - Sufficient notice to every actual possessor is a condition of leave.
+  - A qualifying filed eviction order runs from its effective date rather than a separate authorizing-order date.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.enforcement
+  - relation: affects
+    target_kind: issue
+    target_id: issue.motions-and-applications
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-60.10
+completeness_items:
+  - Leave routes under subrule 60.10 (1).
+  - Actual-possessor notice condition under subrule 60.10 (2).
+  - One-year duration and renewal under subrule 60.10 (3).
+  - Filed eviction-order duration and renewal under subrule 60.10 (4).
+limits:
+  - >-
+    This room does not decide possession entitlement, identify every actual
+    possessor, determine whether notice was sufficient, grant leave, or decide
+    renewal.
+  - >-
+    It does not bring a motion, calculate expiry, issue or renew a writ, or
+    execute an eviction or possession order.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK593

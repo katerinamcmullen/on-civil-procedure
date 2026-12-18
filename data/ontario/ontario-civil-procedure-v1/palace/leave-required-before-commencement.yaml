@@ -1,0 +1,57 @@
+issue_id: issue.leave-required-before-commencement
+name: Leave required before commencement
+scope: >-
+  Motion procedure when leave to commence is required and the without-notice
+  and interest-of-justice conditions for the external small-claims-jurisdiction
+  route identified in Rule 14.01.1.
+aliases:
+  - leave required commence proceeding motion
+  - statute rules otherwise leave route
+  - Superior action within small claims jurisdiction without notice
+  - interest of justice leave commencement
+stages:
+  - obtaining required leave before commencement
+postures:
+  - a statute or rule requires leave to commence
+  - no different leave procedure is provided
+  - the specified external small-claims-jurisdiction route is invoked
+entry_cues:
+  - obtain leave by motion
+  - without notice unless court orders otherwise
+  - interest-of-justice threshold
+governing_tests:
+  - Is leave legally required before the proceeding may be commenced?
+  - Does a statute or rule prescribe a route other than motion?
+  - Is the specified external route for a Superior action within small-claims jurisdiction invoked?
+  - Has the court required notice on that motion?
+  - Is granting leave in the interest of justice?
+factual_forks:
+  - Motion is the default method unless a statute or the Rules say otherwise.
+  - The specified external route permits a without-notice motion unless the court changes it.
+  - That external route uses an interest-of-justice threshold.
+edges:
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.originating-process-commencement-exceptions-and-later-facts
+  - relation: affects
+    target_kind: issue
+    target_id: issue.motions-and-applications
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-14.01.1
+completeness_items:
+  - Default motion route and statute-or-rule exception under subrule 14.01.1 (1).
+  - Without-notice default and court-order qualification under subrule 14.01.1 (2).
+  - Interest-of-justice threshold under subrule 14.01.1 (3).
+limits:
+  - >-
+    This room does not interpret or reproduce the external enactment, determine
+    jurisdiction, establish a leave requirement, assess justice, or grant leave.
+  - >-
+    It does not give legal advice about small-claims routing, bring or serve a
+    motion, commence an action, or make an order.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK118

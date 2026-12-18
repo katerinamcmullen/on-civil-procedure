@@ -1,0 +1,121 @@
+rule_group_id: rule-group.rules-18
+authority_id: authority.rules-of-civil-procedure
+number: '18'
+title: TIME FOR DELIVERY OF STATEMENT OF DEFENCE
+order: 23
+status: in_force
+official_locator: https://www.ontario.ca/laws/regulation/900194#BK157
+provisions:
+- number: '18.01'
+  title: Time for Delivery of Statement of Defence
+  order: 135
+  status: in_force
+  text: |-
+    18.01 Except as provided in rule 18.02 or subrule 19.01 (5) (late delivery of defence) or 27.04 (2) (counterclaim against plaintiff and non-party), a statement of defence (Form 18A) shall be delivered,
+    (a) within twenty days after service of the statement of claim, where the defendant is served in Ontario;
+    (b) within forty days after service of the statement of claim, where the defendant is served elsewhere in Canada or in the United States of America; or
+    (c) within sixty days after service of the statement of claim, where the defendant is served anywhere else. R.R.O. 1990, Reg. 194, r. 18.01.
+  text_sha256: 2a22d0acd5f82400415ae7fb81dd55b63900add69f4c968d1d424a6d82eaccf8
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK158
+  root_source_lines:
+  - 1
+  passages:
+  - key: clause-a
+    kind: clause
+    label: (a)
+    pinpoint: rule 18.01 (a)
+    text: (a) within twenty days after service of the statement of claim, where the defendant is served
+      in Ontario;
+    text_sha256: 4b73b80e1577504620c0e2b666bebdd57e098bbf5b323b09dd7c504ae1e6393d
+    source_lines:
+    - 2
+  - key: clause-b
+    kind: clause
+    label: (b)
+    pinpoint: rule 18.01 (b)
+    text: (b) within forty days after service of the statement of claim, where the defendant is served
+      elsewhere in Canada or in the United States of America; or
+    text_sha256: 4769a073f8937663681d8721d35b6ee4fe84edc70fabcbb8dbce9ea54bc252f1
+    source_lines:
+    - 3
+  - key: clause-c
+    kind: clause
+    label: (c)
+    pinpoint: rule 18.01 (c)
+    text: (c) within sixty days after service of the statement of claim, where the defendant is served
+      anywhere else. R.R.O. 1990, Reg. 194, r. 18.01.
+    text_sha256: 60cf7e5eb1103bd3d1fdefd45a984be37f63a5dbfa8ed36c519756e446a1b65f
+    source_lines:
+    - 4
+- number: '18.02'
+  title: Notice of Intent to Defend
+  order: 136
+  status: in_force
+  text: |-
+    18.02 (1) A defendant who is served with a statement of claim and intends to defend the action may deliver a notice of intent to defend (Form 18B) within the time prescribed for delivery of a statement of defence. R.R.O. 1990, Reg. 194, r. 18.02 (1).
+    (2) A defendant who delivers a notice of intent to defend within the prescribed time is entitled to ten days, in addition to the time prescribed by rule 18.01, within which to deliver a statement of defence. R.R.O. 1990, Reg. 194, r. 18.02 (2).
+    (3) Subrules (1) and (2) apply, with necessary modifications, to,
+    (a) a defendant to a counterclaim who is not already a party to the main action and who has been served with a statement of defence and counterclaim; and
+    (b) a third party who has been served with a third party claim. R.R.O. 1990, Reg. 194, r. 18.02 (3).
+  text_sha256: fa0acc0d2666b52876a0fd6c602ccd8bb2d6e6ac476351c6a3bad89c3eac54eb
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK159
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 18.02 (1)
+    text: 18.02 (1) A defendant who is served with a statement of claim and intends to defend the action
+      may deliver a notice of intent to defend (Form 18B) within the time prescribed for delivery of a
+      statement of defence. R.R.O. 1990, Reg. 194, r. 18.02 (1).
+    text_sha256: 25eb9a0b5ddcfe5d2691788abd717d08d5af7517350b6fb37b811f7bf32a0575
+    source_lines:
+    - 1
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 18.02 (2)
+    text: (2) A defendant who delivers a notice of intent to defend within the prescribed time is entitled
+      to ten days, in addition to the time prescribed by rule 18.01, within which to deliver a statement
+      of defence. R.R.O. 1990, Reg. 194, r. 18.02 (2).
+    text_sha256: 2f53a510994ff27dae6137622bc41e20a842304fc30ba871b6a70311ad92590c
+    source_lines:
+    - 2
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 18.02 (3)
+    text: (3) Subrules (1) and (2) apply, with necessary modifications, to,
+    text_sha256: e38514e62db2e751dbed69b976394a48d773d709341006301099f8d65f1deb60
+    source_lines:
+    - 3
+  - key: subrule-3.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-3
+    pinpoint: rule 18.02 (3) (a)
+    text: (a) a defendant to a counterclaim who is not already a party to the main action and who has
+      been served with a statement of defence and counterclaim; and
+    text_sha256: 5dc15992a93cf71b830b9601844e099afb6a15aa2f19b2770e470c3e29ba4aa9
+    source_lines:
+    - 4
+  - key: subrule-3.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-3
+    pinpoint: rule 18.02 (3) (b)
+    text: (b) a third party who has been served with a third party claim. R.R.O. 1990, Reg. 194, r. 18.02
+      (3).
+    text_sha256: 446e99b3d9dff9fb306c88772548fe5c1d7e553784b6f484cacc430c21b0a669
+    source_lines:
+    - 5
+- number: '18.03'
+  title: Revoked
+  order: 137
+  status: revoked
+  text: '18.03 Revoked: O. Reg. 457/01, s. 4.'
+  text_sha256: 3e7356cbb0851f6e392818d5675bfe5815ab8f8f71eb3a518effd0b342cdb230
+  official_locator: https://www.ontario.ca/laws/regulation/900194
+as_of_date: 2026-09-01
+verified_on: 2026-09-03
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK157

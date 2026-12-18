@@ -1,0 +1,48 @@
+issue_id: issue.toronto-class-action-assignment
+name: Toronto class-action case-management assignment
+scope: >-
+  Issuance-and-filing prerequisite, email request, judicial assignment, and
+  notification route for assigning a proposed Toronto class action to a Class
+  Action Case Management Judge.
+stages:
+  - requesting case-management assignment for a proposed Toronto class action
+postures:
+  - the proposed class action has or has not been issued and filed in Toronto
+  - no Class Action Case Management Judge has yet been assigned
+factual_forks:
+  - The assignment request follows issuance and filing in the Toronto civil court.
+  - The request uses the Toronto class-action email address.
+  - The assigned judge's judicial assistant notifies the parties by email.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.toronto-class-action-case-management-conference
+  - relation: affects
+    target_kind: issue
+    target_id: issue.class-proceeding-defined-terms-and-title
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-class-1-assignment
+completeness_items:
+  - Proposed class-action status and Toronto issuance and filing.
+  - Assignment-request channel.
+  - Assignment and judicial-assistant notification.
+limits:
+  - >-
+    This room does not determine class-action status, issuance, filing,
+    assignment eligibility, judge selection, or notice sufficiency.
+  - >-
+    It does not issue, file, email, assign, notify, case-manage, certify, or
+    decide a class action.
+coverage: reviewed
+as_of_date: 2025-10-14
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-toronto-region/#I1_Initiating_a_Class_Action

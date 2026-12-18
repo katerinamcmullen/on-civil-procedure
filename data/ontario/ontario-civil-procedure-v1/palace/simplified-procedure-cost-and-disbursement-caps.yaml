@@ -1,0 +1,49 @@
+issue_id: issue.simplified-procedure-cost-and-disbursement-caps
+name: Simplified procedure cost and disbursement caps
+scope: >-
+  $50,000 costs cap, $25,000 disbursement cap, HST exclusion, exceptions, and
+  pre-2020 transition under Rule 76.12.1.
+aliases:
+  - simplified procedure fifty thousand cost cap
+  - Rule 76 twenty-five thousand disbursement limit
+  - pre-2020 action costs cap exception
+stages:
+  - determining costs after or during a Rule 76 action
+postures:
+  - a party seeks costs or disbursements above the ordinary cap
+  - the action began before January 1, 2020
+entry_cues:
+  - HST excluded from caps
+  - Rule 76.13 or Act exception
+  - commencement-date transition
+governing_tests:
+  - Is the recovery sought above $50,000 in costs or $25,000 in disbursements, excluding HST?
+  - Does Rule 76.13 or an Act provide an exception?
+  - Was the action commenced before January 1, 2020, so the cap does not apply?
+factual_forks:
+  - Current actions have separate costs and disbursement caps exclusive of HST.
+  - Rule 76.13, another Act, or pre-2020 commencement can displace the caps.
+edges:
+  - relation: affects
+    target_kind: issue
+    target_id: issue.simplified-procedure-route-change-and-valuation-costs
+  - relation: affects
+    target_kind: issue
+    target_id: issue.simplified-procedure-low-award-cost-consequences
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-76.12.1
+completeness_items:
+  - Costs, disbursement, HST, and exception terms under subrule 76.12.1 (1).
+  - Pre-January 1, 2020 transition under subrule 76.12.1 (2).
+limits:
+  - >-
+    This room does not calculate costs, disbursements or HST, interpret another
+    Act, or decide whether an exception applies.
+  - >-
+    It adds no separate statutory authority and does not award or assess costs.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK745

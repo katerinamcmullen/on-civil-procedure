@@ -1,0 +1,54 @@
+issue_id: issue.crossclaim-added-by-amending-defence
+name: Crossclaim added by amending an existing defence
+scope: >-
+  Addition of a crossclaim after a delivered defence omitted one, including
+  the incorporated Rule 26 amendment, marking, service, and response route
+  under Rule 28.03.
+aliases:
+  - Rule 28 add crossclaim after defence delivered
+  - amend statement of defence to add crossclaim
+  - Rule 26 marking and response to amended defence and crossclaim
+stages:
+  - adding a crossclaim after delivering a defence
+postures:
+  - a delivered statement of defence contains no crossclaim
+  - a defendant now wishes to crossclaim
+entry_cues:
+  - defence already delivered without crossclaim
+  - amend defence under Rules 26.02 and 26.03
+  - amended defence and crossclaim
+  - Rule 26 response period
+governing_tests:
+  - Has the defendant already delivered a defence without a crossclaim?
+  - Have the Rule 26.02 permission requirements been satisfied?
+  - Has the amendment been made and marked under Rule 26.03?
+  - Which Rule 26.05 response consequence applies?
+factual_forks:
+  - A delivered defence that omitted a crossclaim may use the Rule 26 route.
+  - Rules 26.02 and 26.03 govern permission, method, and marking.
+  - Rule 26.05 governs responses to the amended defence and crossclaim.
+edges:
+  - relation: affects
+    target_kind: issue
+    target_id: issue.crossclaim-document-and-commencement-by-delivery
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.amended-pleading-service-and-originating-process-branches
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-28.03
+completeness_items:
+  - Delivered defence, omitted crossclaim, and later wish to crossclaim.
+  - Incorporated amendment permission, method, marking, and response requirements.
+limits:
+  - >-
+    This room does not decide whether amendment is permitted, whether a claim
+    is a crossclaim, or whether a document is properly amended or answered.
+  - >-
+    It does not amend, deliver, serve, or file a pleading, calculate a response
+    period, grant leave, make an order, or update a proceeding.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK259

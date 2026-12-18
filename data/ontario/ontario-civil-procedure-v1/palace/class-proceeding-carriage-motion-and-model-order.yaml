@@ -1,0 +1,65 @@
+issue_id: issue.class-proceeding-carriage-motion-and-model-order
+name: Class-proceeding carriage motion and model order
+scope: >-
+  Carriage-motion timing and selection under section 13.1 of the Class
+  Proceedings Act, 1992, together with provincial case-management and approved
+  model-order requirements for the motion.
+aliases:
+  - class proceeding carriage motion
+  - overlapping class proceedings same class members
+  - representative plaintiff motion to stay another class proceeding
+  - class action carriage model order
+stages:
+  - after overlapping proceedings under the Act have been commenced
+  - preparing or hearing a carriage motion
+postures:
+  - two or more proceedings involve the same or similar subject matter
+  - some or all of the same class members are included in the proceedings
+  - representative plaintiffs seek carriage of the class members' claims
+  - a draft carriage order is being prepared
+entry_cues:
+  - carriage motion within 60 days after the first proceeding
+  - proceeding that best advances class members' claims
+  - efficient and cost-effective determination using statutory considerations
+  - case management of class pre-trial motions
+  - draft order blacklined to the approved carriage model order
+governing_tests:
+  - Do the proceedings have the statutory subject-matter and class-member overlap?
+  - Was the carriage motion brought within 60 days after the first proceeding began?
+  - Which proceeding best advances the class members' claims under the statutory considerations?
+  - What stay, finality, future-proceeding bar, and costs consequences follow?
+  - Is the draft carriage order blacklined to the approved model with variations shown?
+factual_forks:
+  - The statutory overlap permits a representative plaintiff to seek a stay.
+  - The selection turns on efficiency, cost-effectiveness, and the listed considerations.
+  - A carriage decision carries statutory finality, commencement-bar, and costs consequences.
+  - The class proceeding is case-managed and the approved carriage model governs draft-order comparison.
+edges:
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.class-proceedings-act-1992-13.1
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-civil-pd-77
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-civil-pd-78
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-civil-pd-78-carriage-model-order
+completeness_items:
+  - Statutory overlap, moving party, timing, selection considerations, and order consequences.
+  - Provincial case-management direction for class pre-trial motions.
+  - Draft-order blackline requirement and the current carriage model order.
+limits:
+  - >-
+    This room does not assess the competing proceedings, weigh a statutory
+    consideration, choose counsel or a representative, or decide carriage.
+  - >-
+    It does not supply case-law factors beyond section 13.1, prepare motion
+    materials, draft an order, calculate costs, stay a proceeding, or file a document.
+coverage: reviewed
+as_of_date: 2026-08-25
+verified_on: 2026-08-28
+verification_status: verified
+official_source: https://www.ontario.ca/laws/statute/92c06#BK16

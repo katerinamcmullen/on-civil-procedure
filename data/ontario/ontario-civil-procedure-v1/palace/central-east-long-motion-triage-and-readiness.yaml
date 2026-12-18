@@ -1,0 +1,112 @@
+issue_id: issue.central-east-long-motion-triage-and-readiness
+name: Central East long-motion triage and readiness
+scope: >-
+  The Central East Triage Court and readiness route for summary judgment
+  motions and other civil motions or applications over one hour, including
+  hearing mode, existing running-list matters, filing and upload readiness,
+  long-application initiation, opposed scheduling, and timetabling.
+stages:
+  - preparing a Central East long motion or application for Triage Court
+  - obtaining a readiness and hearing-date decision
+postures:
+  - the motion or application is expected to take more than one hour
+  - a summary judgment motion requires long-motion triage
+  - a long motion was already on the running list
+  - a long application has not yet received a court file number
+  - attendance at Triage Court is opposed
+  - the parties cannot agree on the remaining long-motion timetable
+factual_forks:
+  - Triage Court decides readiness before a long-motion hearing date is assigned.
+  - Long motions are heard in person unless the presiding judge specifies otherwise.
+  - Existing running-list matters require counsel to obtain a new triage date without notice from the Trial Coordinator.
+  - Filing and Case Center upload follow a triage date and precede Triage Court by at least fourteen days.
+  - Consent and opposed requests use different triage materials.
+  - Timetable disagreement after thirty days moves to a civil conference before a judge.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: affects
+    target_kind: issue
+    target_id: issue.method-of-attendance-and-objections
+  - relation: affects
+    target_kind: issue
+    target_id: issue.case-center-scope-uploads-and-deadlines
+  - relation: affects
+    target_kind: issue
+    target_id: issue.provincial-hearing-time-estimate-consequences
+  - relation: affects
+    target_kind: issue
+    target_id: issue.motion-county-and-hearing-date
+  - relation: affects
+    target_kind: issue
+    target_id: issue.summary-judgment-movants-timing-and-scope
+  - relation: affects
+    target_kind: issue
+    target_id: issue.computation-and-extension-of-time
+  - relation: affects
+    target_kind: issue
+    target_id: issue.application-originating-process-and-statutory-route
+  - relation: affects
+    target_kind: issue
+    target_id: issue.rule-50-case-conference-route-agenda-and-powers
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-east-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-east-pd-60
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-east-pd-existing-running-list
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-east-pd-61-to-65
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-east-pd-66
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-east-pd-67-to-70
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-east-pd-71-to-73
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.central-east-long-motion-adjournment-and-cancellation
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.central-east-long-motion-confirmation-and-materials
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.central-east-civil-case-conference-request-and-readiness
+  - relation: alternative_to
+    target_kind: issue
+    target_id: issue.central-east-urgent-motion-and-application-scheduling
+completeness_items:
+  - Long-motion classification and Triage Court readiness decision.
+  - In-person presumption and bounded virtual-hearing request route.
+  - Existing running-list rescheduling responsibility and no-notice warning.
+  - Time-estimate discussion, triage-date prerequisite, and fourteen-day materials gate.
+  - Completed cross-examinations and readiness on two days' notice.
+  - Long-application sequence from triage date through court-file scheduling entry.
+  - Consent and opposed triage scheduling routes and response period.
+  - Written timetable, confirmation filing, and civil-conference fallback after thirty days.
+limits:
+  - >-
+    This room does not decide whether a matter is ready, whether a virtual mode
+    should be permitted, whether a proposed timetable is reasonable, or
+    whether delay should affect costs.
+  - >-
+    It does not calculate dates, schedule Triage Court, file or upload
+    materials, complete cross-examinations, contact court staff, request a
+    conference, reproduce a form, or predict a triage or costs decision.
+  - >-
+    It does not cover later Central East long-motion adjournment,
+    confirmation, hearing-material, urgent-motion, or costs routes.
+coverage: reviewed
+as_of_date: 2026-07-07
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-for-the-central-east-region/#6_Long_Motions_Summary_Judgment_Motions_and_Applications

@@ -1,0 +1,63 @@
+issue_id: issue.pretrial-documents-and-costs
+name: Pre-trial documents and costs
+scope: >-
+  Rules 50.11 and 50.12 on providing helpful intended-use documents, conference
+  costs, ordinary later assessment, and immediate costs for party-caused failure.
+aliases:
+  - Rules 50.11 and 50.12 pre-trial documents costs
+  - provide trial documents medical expert reports to presider
+  - conference costs order or assessed with proceeding
+  - unproductive pre-trial party conduct immediate costs
+stages:
+  - preparing documents for the pre-trial conference
+  - determining conference costs
+postures:
+  - intended trial or hearing documents may assist conference purposes
+  - the presider considers a conference costs order
+  - the conference was unproductive because of a party's conduct
+entry_cues:
+  - all helpful intended-use documents provided to presider
+  - medical and expert reports
+  - no conference order means later costs assessment
+  - immediate payment for party-caused unproductive conference
+governing_tests:
+  - Which intended trial or hearing documents may assist the conference purposes?
+  - Were those documents provided to the presiding judge or associate judge?
+  - Did the presider make an order for conference costs?
+  - If not, will those costs be assessed with the proceeding's costs?
+  - Was the conference unproductive for reasons relating to a party's conduct?
+factual_forks:
+  - Helpful intended-use documents include but are not limited to medical and expert reports.
+  - Without a conference costs order, costs remain for assessment with the proceeding.
+  - Party-caused lack of productivity permits an immediate-payment term.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.trial-and-evidence
+  - relation: affects
+    target_kind: issue
+    target_id: issue.expert-reports-and-testimony
+  - relation: affects
+    target_kind: issue
+    target_id: issue.costs-assessment-initiation
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-50.11
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-50.12
+completeness_items:
+  - Intended use, assistance, all-document reach, examples, recipient, and timing context.
+  - Costs power, default assessment route, unproductive finding, party conduct, and immediacy.
+limits:
+  - >-
+    This room does not determine intended use, assistance, document sufficiency,
+    productivity, causation, costs entitlement, amount, assessment, or payment timing.
+  - >-
+    It does not collect or provide documents, assess evidence, make or satisfy a
+    costs order, conduct an assessment, or decide party conduct.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK486

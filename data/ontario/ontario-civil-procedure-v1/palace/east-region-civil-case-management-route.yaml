@@ -1,0 +1,55 @@
+issue_id: issue.east-region-civil-case-management-route
+name: East Region civil case-management route
+scope: >-
+  The East Region distinction between formal Rule 37.15 assignment for a
+  particularly complex proceeding and Rule 50.13 case conferences available in
+  every civil proceeding.
+stages:
+  - selecting a formal or less formal East Region case-management route
+postures:
+  - one judge may need to hear all motions in a complex proceeding
+  - court direction or a ruling not requiring a formal motion is needed
+factual_forks:
+  - Formal assignment is reserved for a particularly complex proceeding.
+  - Less formal Rule 50.13 case management is available in every civil proceeding.
+  - A case conference can address direction or a ruling not needing a formal motion.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.east-region-ottawa-associate-judge-case-management
+  - relation: affects
+    target_kind: issue
+    target_id: issue.complicated-proceeding-motion-assignment
+  - relation: affects
+    target_kind: issue
+    target_id: issue.rule-50-case-conference-route-agenda-and-powers
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-east-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-east-pd-19-to-20-civil-part-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-east-pd-33-case-management
+completeness_items:
+  - Rule 37.15 appointing authority and complexity qualifier.
+  - Rule 50.13 availability in every civil proceeding.
+  - Case-conference use for direction or a ruling not requiring a formal motion.
+  - Route into the Ottawa Associate Judge overlay.
+limits:
+  - >-
+    This room does not assess complexity, appoint a judge, classify requested
+    relief, or determine whether a formal motion is required.
+  - >-
+    It does not request, assign, schedule, case manage, direct, rule, or hear a
+    proceeding.
+coverage: reviewed
+as_of_date: 2025-06-30
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/practice-direction-for-the-east-region/#F_Case_Management

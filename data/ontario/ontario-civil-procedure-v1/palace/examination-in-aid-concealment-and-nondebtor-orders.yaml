@@ -1,0 +1,58 @@
+issue_id: issue.examination-in-aid-concealment-and-nondebtor-orders
+name: Examination in aid concealment and non-debtor orders
+scope: >-
+  A contempt order after an examination reveals concealment or disposition of
+  property to defeat creditors, and court-ordered examination of another
+  person when enforcement is difficult, under subrules 60.18 (5) and (6).
+aliases:
+  - Rule 60.18 concealed property contempt
+  - examination of person other than debtor
+  - enforcement difficulty examination order
+stages:
+  - after a debtor examination
+  - when difficulty arises in enforcement
+  - seeking examination of another person
+postures:
+  - an examination indicates property was concealed or made away with
+  - a person may know relevant debtor-enforcement facts
+  - another just non-debtor examination is considered
+entry_cues:
+  - defeat or defraud creditors
+  - judge contempt order against debtor
+  - difficulty enforcing an order
+  - knowledgeable or other person examination
+governing_tests:
+  - Does the examination indicate concealment or disposition intended to defeat or defraud creditors?
+  - Has a difficulty arisen concerning enforcement of the order?
+  - Is the court satisfied that the proposed examinee may know the listed debtor matters?
+  - Is another examination order just?
+factual_forks:
+  - Indicated concealment or disposition to defeat or defraud creditors permits a judge to make a contempt order.
+  - Enforcement difficulty permits an order to examine a person with relevant knowledge.
+  - The court may also make another just order to examine a person other than the debtor.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.enforcement
+  - relation: affects
+    target_kind: issue
+    target_id: issue.contempt-orders-and-substitute-performance
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-60.18
+completeness_items:
+  - Debtor contempt order after indicated concealment or disposition under subrule 60.18 (5).
+  - Knowledgeable-person and other just examination orders under subrule 60.18 (6).
+limits:
+  - >-
+    This room does not find concealment, fraudulent purpose, enforcement
+    difficulty, relevant knowledge, contempt, or whether another examination is
+    just.
+  - >-
+    It does not seek or make a contempt or examination order or conduct an
+    examination.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK601

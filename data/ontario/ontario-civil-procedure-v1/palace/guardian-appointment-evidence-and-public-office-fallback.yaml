@@ -1,0 +1,66 @@
+issue_id: issue.guardian-appointment-evidence-and-public-office-fallback
+name: Guardian appointment evidence and public-office fallback
+scope: >-
+  Evidence for a litigation-guardian appointment and modified proof when the
+  proposed guardian is a public office under Rule 7.03.1 (9) and (10).
+aliases:
+  - litigation guardian appointment evidence cause action service disability
+  - proposed guardian residence relationship consent proper no adverse interest
+  - guardian retain lawyer costs not recovered
+  - Children's Lawyer Public Guardian no other proper person willing able
+stages:
+  - assembling evidence for a guardian-appointment motion
+postures:
+  - a private person is proposed as litigation guardian
+  - the Children's Lawyer or Public Guardian and Trustee is proposed
+  - the affected party is a minor
+  - the mover differs from the proposed guardian
+entry_cues:
+  - nature and dates of proceeding
+  - motion and request service evidence
+  - nature and extent of disability and birth date
+  - party and proposed guardian residence and relationship
+  - consent fitness conflict lawyer promise and unrecovered-cost risk
+governing_tests:
+  - Does the evidence describe the proceeding, claim and commencement dates, and required service?
+  - Does it address the disability, any minor birth date, and the affected party's residence?
+  - Does it address the proposed guardian's relationship and residence?
+  - >-
+    Does it prove consent, fitness, no adverse interest, future lawyer retention,
+    and cost-risk acknowledgment?
+  - >-
+    If a public office is proposed, is the private-person material displaced and
+    is the absence of another proper willing and able person proved?
+factual_forks:
+  - Service evidence varies when the mover is also the proposed guardian.
+  - A minor adds birth-date evidence.
+  - >-
+    A proposed public office replaces relationship and candidate assurances
+    with no-alternative evidence.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.court-appointed-guardian-trigger-and-identification-request
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.guardian-appointment-order-directions-and-lawyer-status
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-7.03.1
+completeness_items:
+  - >-
+    Every proceeding, service, disability, birth, and residence item under
+    clauses 7.03.1 (9) (a) to (g).
+  - Every private proposed-guardian item under clauses 7.03.1 (9) (h) to (j).
+  - Every public-office modification under subrule 7.03.1 (10).
+limits:
+  - >-
+    This room does not determine disability, residence, relationship, fitness,
+    conflict, consent, service, cost risk, or whether another person is suitable.
+  - >-
+    It does not investigate, prepare, swear, file, or assess appointment evidence.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK72

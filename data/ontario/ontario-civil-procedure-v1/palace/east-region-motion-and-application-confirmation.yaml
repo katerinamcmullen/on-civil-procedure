@@ -1,0 +1,59 @@
+issue_id: issue.east-region-motion-and-application-confirmation
+name: East Region motion and application confirmation
+scope: >-
+  The East Region five-business-day confirmation requirement, complete-material
+  description, cooperation expectation, and no-hearing consequence.
+stages:
+  - confirming an East Region motion or application
+postures:
+  - a regular or special-appointment motion or application has a hearing date
+  - related materials, endorsements, or orders have been filed or made
+  - the matter has not been confirmed
+factual_forks:
+  - Every motion and application requires confirmation, including a special appointment.
+  - Confirmation is due five business days before the hearing.
+  - The confirmation identifies every filed material and related prior disposition.
+  - An unconfirmed matter is not heard or added from the motions-court list.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: affects
+    target_kind: issue
+    target_id: issue.noticed-motion-confirmation-and-consequences
+  - relation: affects
+    target_kind: issue
+    target_id: issue.application-confirmation-and-no-hearing-consequence
+  - relation: affects
+    target_kind: issue
+    target_id: issue.case-center-scope-uploads-and-deadlines
+  - relation: affects
+    target_kind: issue
+    target_id: issue.computation-and-extension-of-time
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-east-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-east-pd-19-to-20-civil-part-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-east-pd-22-to-23-confirmation
+completeness_items:
+  - Application to regular and special-appointment motions and applications.
+  - Five-business-day Rules deadline and cooperation expectation.
+  - Complete description of filed materials, prior endorsements, and orders.
+  - No-hearing and no-list-addition consequences.
+limits:
+  - >-
+    This room does not calculate the deadline, assess cooperation or accuracy,
+    inventory a court file, or decide whether a matter is confirmed.
+  - >-
+    It does not prepare, communicate about, file, accept, add, remove, or hear
+    a confirmation or proceeding.
+coverage: reviewed
+as_of_date: 2025-06-30
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/practice-direction-for-the-east-region/#B_Short_Applications_and_Motions

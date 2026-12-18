@@ -1,0 +1,64 @@
+issue_id: issue.partnership-and-sole-proprietorship-business-name-proceedings
+name: Partnership and sole-proprietorship business-name proceedings
+scope: >-
+  Commencement by or against partnerships and sole proprietors using a firm or
+  business name, including common partners, under Rules 8.01 and 8.07.
+aliases:
+  - sue partnership in firm name
+  - partnership commence proceeding business name
+  - partnerships with common partner proceeding
+  - sole proprietor trade name lawsuit
+stages:
+  - commencing a proceeding involving a partnership or sole proprietor
+postures:
+  - two or more persons carry on business as partners
+  - partnerships on opposing sides have a partner in common
+  - a person carries on business under a name other than their own
+entry_cues:
+  - use the partnership firm name in the proceeding
+  - proceeding between partnerships with common partners
+  - sue or be sued under a sole-proprietorship business name
+  - apply partnership procedure with necessary modifications
+governing_tests:
+  - Is the proposed party composed of two or more persons acting as partners?
+  - Is the firm name being used to commence the proceeding?
+  - Do partnerships on opposing sides have one or more partners in common?
+  - Does an individual carry on business under a name other than their own?
+  - Which partnership rules apply to the sole proprietor with necessary modifications?
+factual_forks:
+  - Partnership proceedings may use the firm name even if opposing firms share a partner.
+  - A sole proprietor may use a business name other than the person's own name.
+  - Rules 8.01 to 8.06 extend to that sole-proprietor route with necessary modifications.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.parties-and-joinder
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.firm-name-defence-and-separate-defender-status
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.alleged-partner-notice-and-deemed-status
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.partnership-partner-disclosure-and-noncompliance
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-8.01
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-8.07
+completeness_items:
+  - Firm-name commencement and common-partner extension under Rule 8.01.
+  - Business-name commencement and modified partnership procedure under Rule 8.07.
+limits:
+  - >-
+    This room does not determine partnership or sole-proprietor status, legal
+    capacity, the proper firm or business name, standing, liability, or joinder.
+  - >-
+    It does not commence, title, issue, file, serve, defend, or enforce a proceeding.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK80

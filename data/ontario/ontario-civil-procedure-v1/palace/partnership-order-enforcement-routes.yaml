@@ -1,0 +1,60 @@
+issue_id: issue.partnership-order-enforcement-routes
+name: Partnership order enforcement routes
+scope: >-
+  Enforcement of a firm-name partnership order against partnership property,
+  a person served as an alleged partner, or another alleged partner under
+  Rule 8.06.
+aliases:
+  - enforce partnership order against firm property
+  - personal enforcement served deemed admitted adjudged partner
+  - enforce against alleged partner not served judge leave
+  - disputed partner liability determined as judge directs
+stages:
+  - enforcing an order against a partnership
+postures:
+  - enforcement is sought against partnership property
+  - enforcement is sought against a person served under Rule 8.03
+  - enforcement is sought against an alleged partner not served under Rule 8.03
+  - the alleged partner disputes liability
+entry_cues:
+  - partnership property available under firm-name order
+  - order or later order authorizes personal enforcement
+  - deemed admitted or adjudged partner at material time
+  - judge leave for previously unserved alleged partner
+governing_tests:
+  - Is the order against a partnership using its firm name?
+  - Is enforcement directed to partnership property?
+  - Does the order or a subsequent order provide for enforcement against the served person?
+  - Was that person deemed, admitted, or adjudged to be a partner at the material time?
+  - Was the other alleged partner served under Rule 8.03?
+  - If not served, is liability undisputed or determined as the judge directs?
+factual_forks:
+  - A firm-name partnership order may be enforced against partnership property.
+  - Personal enforcement against a served person requires the stated order and partner-status route.
+  - A previously unserved alleged partner route requires judge leave and resolution of any dispute.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.partnership-and-sole-proprietorship-business-name-proceedings
+  - relation: affects
+    target_kind: issue
+    target_id: issue.enforcement
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-8.06
+completeness_items:
+  - Partnership-property enforcement under subrule 8.06 (1).
+  - Served-person enforcement and every partner-status route under subrule 8.06 (2).
+  - Unserved alleged-partner leave route and liability branches under subrule 8.06 (3).
+limits:
+  - >-
+    This room does not determine ownership, partner status, material time,
+    personal liability, enforceability, entitlement to leave, or dispute merits.
+  - >-
+    It does not enforce an order, seize property, move, grant leave, adjudicate
+    liability, or direct a determination procedure.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK85

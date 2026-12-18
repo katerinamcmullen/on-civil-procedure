@@ -1,0 +1,41 @@
+issue_id: issue.northwest-regional-calendar-and-mode-baseline
+name: Northwest regional calendar and mode baseline
+scope: >-
+  The relationship with provincial mode guidelines and the three-centre
+  regional calendar used to provide the earliest available Northwest date.
+stages:
+  - identifying a Northwest civil event's regional scheduling context
+postures:
+  - a date may be available through Thunder Bay, Kenora, or Fort Frances
+factual_forks:
+  - Provincial presumptive-mode guidelines remain the starting point.
+  - Regional adaptations preserve historic access.
+  - The regional calendar provides the earliest available date across three centres.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: affects
+    target_kind: issue
+    target_id: issue.provincial-civil-hearing-mode-framework
+  - relation: affects
+    target_kind: issue
+    target_id: issue.method-of-attendance-and-objections
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-northwest-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-northwest-pd-1-to-2-regional-calendar
+completeness_items:
+  - Provincial-mode baseline and need for regional access adaptations.
+  - Three court locations and earliest-date regional calendar purpose.
+limits:
+  - This room does not determine mode, venue, date, availability, or whether an adaptation applies.
+  - It does not request, schedule, change, or conduct an appearance.
+coverage: reviewed
+as_of_date: 2025-09-29
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-for-the-northwest-region/#A_Presumptive_Modes_of_Appearance

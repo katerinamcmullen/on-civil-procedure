@@ -1,0 +1,98 @@
+rule_group_id: rule-group.coa-criminal-appeal-rules-41
+authority_id: authority.coa-criminal-appeal-rules
+number: '41'
+title: SENTENCE APPEALS
+order: 41
+status: in_force
+official_locator: https://www.ontariocourts.ca/coa/criminal-appeal-rules/#41_SENTENCE_APPEALS
+provisions:
+- number: '41'
+  title: SENTENCE APPEALS
+  order: 41
+  status: in_force
+  text: |-
+    Factums in Sentence Appeals
+    (1) In an appeal from sentence only, the factum of the appellant shall be in Form 18.
+    (2) Where the appellant in an appeal from sentence only is the Attorney General, such changes may be made in the form of the factum as are required.
+    Time for Oral Argument in Sentence Appeals
+    (3) Unless otherwise directed or ordered by a practice direction, the court or a judge, and subject to subrule 41(4), on the hearing of an appeal from sentence only, for oral argument:
+    (a) The appellant shall be limited to 15 minutes;
+    (b) The respondent shall be limited to 10 minutes; and
+    (c) The appellant shall be allowed 5 minutes to reply.
+    (4) In cases of unusual complexity, a party/the parties may seek additional time for oral argument by making a request by email to the Criminal Appeal Coordinator to arrange a conference call with all parties and a judge who has been designated by the Chief Justice to serve as the Criminal List Judge, and the Criminal List Judge, after hearing from the parties, shall determine the time assigned for oral argument.
+  text_sha256: d8c06ed6d603432420237f8f167af60bdcc0009ef68659ab2ed20ad3d9b3819f
+  official_locator: https://www.ontariocourts.ca/coa/criminal-appeal-rules/#41_SENTENCE_APPEALS
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 41 (1)
+    heading: Factums in Sentence Appeals
+    heading_source_line: 1
+    text: (1) In an appeal from sentence only, the factum of the appellant shall be in Form 18.
+    text_sha256: 9f2983e1068653c7c6e23b237246152401ca12ad60e66526322759cf083c2b8e
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 41 (2)
+    text: (2) Where the appellant in an appeal from sentence only is the Attorney General, such changes
+      may be made in the form of the factum as are required.
+    text_sha256: 78f1840150e4b08d700c4c3cdc95f351595f90f5ce6cf923f136bbd80c91f2dd
+    source_lines:
+    - 3
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 41 (3)
+    heading: Time for Oral Argument in Sentence Appeals
+    heading_source_line: 4
+    text: '(3) Unless otherwise directed or ordered by a practice direction, the court or a judge, and
+      subject to subrule 41(4), on the hearing of an appeal from sentence only, for oral argument:'
+    text_sha256: 0f455b3bb1a826625fb962a1b0d3d133987a66da83208bcc9c487b3008d8e4b2
+    source_lines:
+    - 5
+  - key: subrule-3.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-3
+    pinpoint: rule 41 (3) (a)
+    text: (a) The appellant shall be limited to 15 minutes;
+    text_sha256: 00429b660da29a55e64da0278e3e15b427b266e860470a0f63326a0a0837f018
+    source_lines:
+    - 6
+  - key: subrule-3.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-3
+    pinpoint: rule 41 (3) (b)
+    text: (b) The respondent shall be limited to 10 minutes; and
+    text_sha256: 09a1bef5ff396092e9ff364277111fd645676e4a256139a6e5f95eb3e7d4cfad
+    source_lines:
+    - 7
+  - key: subrule-3.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-3
+    pinpoint: rule 41 (3) (c)
+    text: (c) The appellant shall be allowed 5 minutes to reply.
+    text_sha256: 68c312916764f4beabda437ea7887758a82eeb162dc3586f143451be6732725a
+    source_lines:
+    - 8
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 41 (4)
+    text: (4) In cases of unusual complexity, a party/the parties may seek additional time for oral argument
+      by making a request by email to the Criminal Appeal Coordinator to arrange a conference call with
+      all parties and a judge who has been designated by the Chief Justice to serve as the Criminal List
+      Judge, and the Criminal List Judge, after hearing from the parties, shall determine the time assigned
+      for oral argument.
+    text_sha256: ba7398265cf825f7caf6fa98573f2806742a309ca3d1eac45847fa0d5141060f
+    source_lines:
+    - 9
+as_of_date: &id001 2026-09-01
+verified_on: *id001
+verification_status: verified
+official_source: https://www.ontariocourts.ca/coa/criminal-appeal-rules/#41_SENTENCE_APPEALS

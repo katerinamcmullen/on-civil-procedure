@@ -1,0 +1,15 @@
+proposition_id: proposition.service-email-message-must-identify-sender-transmission-and-problem-contact
+statement: >-
+  An email carrying a document served under the Rules must state the sender's
+  name, address, telephone number, and email address; the transmission date and
+  time; and the name and telephone number of a transmission-problem contact.
+role: governing
+authority_refs:
+  - authority_id: authority.rules-of-civil-procedure
+    provision_id: provision.rules-16.06.1
+issue_ids:
+  - issue.email-service-message-content
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK145

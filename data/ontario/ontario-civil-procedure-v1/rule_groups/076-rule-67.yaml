@@ -1,0 +1,152 @@
+rule_group_id: rule-group.rules-67
+authority_id: authority.rules-of-civil-procedure
+number: '67'
+title: PROCEEDINGS CONCERNING THE ESTATES OF MINORS
+order: 76
+status: in_force
+official_locator: https://www.ontario.ca/laws/regulation/900194#BK647
+provisions:
+- number: '67.01'
+  title: How Commenced
+  order: 570
+  status: in_force
+  text: 67.01 A proceeding for approval of the sale, mortgage, lease or other disposition of property
+    of a minor may be commenced by notice of application on notice to the Children’s Lawyer. R.R.O. 1990,
+    Reg. 194, r. 67.01; O. Reg. 69/95, s. 19.
+  text_sha256: b6a36e903bc16ad5240d8aadfa59b90c9396c3e3ed2aed9b4f0ea76736170f99
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK648
+- number: '67.02'
+  title: Affidavit in Support
+  order: 571
+  status: in_force
+  text: |-
+    67.02 (1) The affidavit in support of the application shall state,
+    (a) the nature and amount of all the property to which the minor is entitled;
+    (b) the nature and value of the property to be disposed of;
+    (c) what annual income the property yields; and
+    (d) the facts relied on to establish the necessity for the proposed disposition. R.R.O. 1990, Reg. 194, r. 67.02 (1).
+    (2) Where an allowance is sought for support of the minor, the affidavit shall state the amount required and the facts relied on to establish the need for the allowance and, where applicable, shall show the necessity for resorting to the property to provide the allowance. R.R.O. 1990, Reg. 194, r. 67.02 (2); O. Reg. 263/03, s. 7.
+    (3) Where the appointment of a guardian is sought, the affidavit shall state the reasons for the appointment and the facts relied on to justify the appointment of the person proposed. R.R.O. 1990, Reg. 194, r. 67.02 (3).
+  text_sha256: 175397b21d35f900670e268902cf85c7d330caf305c0ab61452b805320463791
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK649
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 67.02 (1)
+    text: 67.02 (1) The affidavit in support of the application shall state,
+    text_sha256: d63f8c6223d6409a8539de9498fdb44ccc6fae42c956ded746a6e76a69897dbf
+    source_lines:
+    - 1
+  - key: subrule-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1
+    pinpoint: rule 67.02 (1) (a)
+    text: (a) the nature and amount of all the property to which the minor is entitled;
+    text_sha256: c102f380485cc2992a51dfc224cfc1f0f5db8d8739065f31d562e52b216a25d3
+    source_lines:
+    - 2
+  - key: subrule-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1
+    pinpoint: rule 67.02 (1) (b)
+    text: (b) the nature and value of the property to be disposed of;
+    text_sha256: 159f12ad79bc4e1b7e3b1039308dcbc6bbd96f8c06b87a291bd291b85aa8a319
+    source_lines:
+    - 3
+  - key: subrule-1.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-1
+    pinpoint: rule 67.02 (1) (c)
+    text: (c) what annual income the property yields; and
+    text_sha256: 642eb0b72826f688c0f734496e7334d7d62e41d214300edbefb9dcd7a30ebe66
+    source_lines:
+    - 4
+  - key: subrule-1.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-1
+    pinpoint: rule 67.02 (1) (d)
+    text: (d) the facts relied on to establish the necessity for the proposed disposition. R.R.O. 1990,
+      Reg. 194, r. 67.02 (1).
+    text_sha256: cecc5605ccd45722b2f7df5e116efc6613ba39460b302f6602cdbc1aa5420b7e
+    source_lines:
+    - 5
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 67.02 (2)
+    text: (2) Where an allowance is sought for support of the minor, the affidavit shall state the amount
+      required and the facts relied on to establish the need for the allowance and, where applicable,
+      shall show the necessity for resorting to the property to provide the allowance. R.R.O. 1990, Reg.
+      194, r. 67.02 (2); O. Reg. 263/03, s. 7.
+    text_sha256: 11a17d25ea8310c98c6f522051504e1d796a041d5ed002ec1600925ca62b0a29
+    source_lines:
+    - 6
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 67.02 (3)
+    text: (3) Where the appointment of a guardian is sought, the affidavit shall state the reasons for
+      the appointment and the facts relied on to justify the appointment of the person proposed. R.R.O.
+      1990, Reg. 194, r. 67.02 (3).
+    text_sha256: d72d128bbff36d69ce64ea8e689c11185b0a15b7a2888f17c639e47a9f75bdfe
+    source_lines:
+    - 7
+- number: '67.03'
+  title: Where Consent Required
+  order: 572
+  status: in_force
+  text: |-
+    67.03 (1) Approval of the sale, mortgage, lease or other disposition of property of a minor over the age of sixteen years shall not be given unless the consent of the minor has been filed, together with a lawyer’s affidavit stating the lawyer’s belief that the minor understood the consent when the lawyer read and explained it. O. Reg. 575/07, s. 29.
+    (2) A judge hearing an application referred to in subrule (1) may dispense with the necessity of filing the minor’s consent and lawyer’s affidavit. O. Reg. 575/07, s. 29.
+    (3) The judge may examine the minor with respect to his or her consent. R.R.O. 1990, Reg. 194, r. 67.03 (3).
+    (4) Where the minor is outside Ontario, the judge may direct an inquiry to be made concerning the minor’s consent in such manner as is just. R.R.O. 1990, Reg. 194, r. 67.03 (4).
+  text_sha256: 0ac39840700c81a4873e47895a217fb098b0eac1facf9acb0d95ea0d6844618d
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK650
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 67.03 (1)
+    text: 67.03 (1) Approval of the sale, mortgage, lease or other disposition of property of a minor
+      over the age of sixteen years shall not be given unless the consent of the minor has been filed,
+      together with a lawyer’s affidavit stating the lawyer’s belief that the minor understood the consent
+      when the lawyer read and explained it. O. Reg. 575/07, s. 29.
+    text_sha256: 136ba6e0b4a00b63811f957ef6235aa85ccb1dc0f6a88744c96198dbcbe60f6d
+    source_lines:
+    - 1
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 67.03 (2)
+    text: (2) A judge hearing an application referred to in subrule (1) may dispense with the necessity
+      of filing the minor’s consent and lawyer’s affidavit. O. Reg. 575/07, s. 29.
+    text_sha256: dc44eafadbe9c575f60430ede4a44962f7ccfd1fb814981ef2e5db268277f618
+    source_lines:
+    - 2
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 67.03 (3)
+    text: (3) The judge may examine the minor with respect to his or her consent. R.R.O. 1990, Reg. 194,
+      r. 67.03 (3).
+    text_sha256: 9361c003b8728d614c518a18765f8a3ef63d886bfc28a7cfe1dfb55210f606c1
+    source_lines:
+    - 3
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 67.03 (4)
+    text: (4) Where the minor is outside Ontario, the judge may direct an inquiry to be made concerning
+      the minor’s consent in such manner as is just. R.R.O. 1990, Reg. 194, r. 67.03 (4).
+    text_sha256: 03e7ed42ed3e54441a6d7a9f7d74771c666b2ecc5823a17a615a39f63ecc4292
+    source_lines:
+    - 4
+as_of_date: 2026-09-01
+verified_on: 2026-09-03
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK647

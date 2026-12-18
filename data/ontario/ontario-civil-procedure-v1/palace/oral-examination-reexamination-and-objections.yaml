@@ -1,0 +1,73 @@
+issue_id: issue.oral-examination-reexamination-and-objections
+name: Oral-examination re-examination and objections
+scope: >-
+  The Rule 34.11 re-examination routes and timing, together with the Rule 34.12
+  requirements for recording objections, consensual answers, and court rulings
+  on answered or unanswered questions.
+aliases:
+  - Rule 34.11 re-examination after oral examination
+  - Rule 34.12 objection and ruling
+  - objected question answered with consent
+  - motion for ruling on unanswered examination question
+stages:
+  - oral examination
+  - immediately after examination or cross-examination
+  - before using objected-to evidence at a hearing
+postures:
+  - an examinee or another party seeks re-examination
+  - a question is objected to and may be answered by consent
+  - an answered question is proposed for hearing use
+  - an unanswered question requires a propriety ruling
+entry_cues:
+  - who may re-examine after discovery affidavit or execution examination
+  - immediate re-examination that is not cross-examination
+  - Rule 39 or Rule 36 re-examination route
+  - brief objection reason and question recorded
+  - ruling before an objected answer is used
+  - motion for ruling on unanswered question
+governing_tests:
+  - Which examination type determines who may re-examine?
+  - Was re-examination immediate and non-cross-examinative?
+  - Does Rule 39.03 or 36.02 govern instead?
+  - Were the question and brief objection reason recorded?
+  - Did the objector consent to an answer?
+  - Is a ruling required before use or sought for an unanswered question?
+factual_forks:
+  - Re-examination entitlement differs for discovery, affidavits, and execution.
+  - Motion and pre-trial evidence have their own re-examination provisions.
+  - An objected question may be answered with consent but still needs a ruling before use.
+  - An unanswered objected question has a motion route for a ruling.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.oral-examination-rule-scope
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.oral-examination-improper-conduct-and-default
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.oral-examination-recording-and-transcript
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-34.11
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-34.12
+completeness_items:
+  - The re-examination entitlements in subrules 34.11 (1) and (2).
+  - The timing, form, and other-Rule branches in subrules 34.11 (3) to (5).
+  - The objection record and consensual-answer use rule in subrules 34.12 (1) and (2).
+  - The motion route for an unanswered question in subrule 34.12 (3).
+limits:
+  - >-
+    This room does not decide entitlement, adverse interest, propriety of a
+    question, validity of consent or an objection, or admissibility or use.
+  - >-
+    It does not conduct re-examination, obtain a ruling, predict an order,
+    resolve privilege, apply Rules 36 or 39, or cover motion procedure or
+    official forms.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK344

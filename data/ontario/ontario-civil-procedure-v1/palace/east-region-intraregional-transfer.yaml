@@ -1,0 +1,57 @@
+issue_id: issue.east-region-intraregional-transfer
+name: East Region intraregional transfer
+scope: >-
+  The receiving-centre approval, written-motion presumption, urgency and contest
+  exceptions, and conditional-order route for a transfer between East Region
+  judicial centres.
+stages:
+  - seeking transfer between East Region judicial centres
+postures:
+  - an internal transfer is routine and uncontested
+  - an internal transfer is urgent or contested
+  - a judge other than the designated approving judges is asked to grant the order
+factual_forks:
+  - Approval belongs to the Regional Senior Judge or receiving-centre Local Administrative Judge.
+  - A non-urgent uncontested motion is in writing.
+  - Urgent or contested motions are exceptions to the written route.
+  - Another judge requires advance approval or a condition in the requested order.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: affects
+    target_kind: issue
+    target_id: issue.party-motion-to-transfer-county
+  - relation: affects
+    target_kind: issue
+    target_id: issue.transfer-motion-location-and-in-person-hearing
+  - relation: affects
+    target_kind: issue
+    target_id: issue.transferred-court-file-and-future-filings
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-east-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-east-pd-19-to-20-civil-part-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-east-pd-44-intraregional-transfer
+completeness_items:
+  - Regional Senior Judge and receiving Local Administrative Judge approval.
+  - Written-motion rule and urgent or contested exceptions.
+  - Advance approval alternative for another judge.
+  - Conditional wording alternative for another judge's order.
+limits:
+  - >-
+    This room does not determine urgency, contest, entitlement, destination,
+    receiving capacity, advance approval, or whether an order condition suffices.
+  - >-
+    It does not prepare, file, hear, approve, condition, order, or implement a
+    transfer.
+coverage: reviewed
+as_of_date: 2025-06-30
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/practice-direction-for-the-east-region/#I_Motions_to_Transfer_a_Civil_Proceeding_under_Rule_13102_of_the_Rules_of_Civil_Procedure

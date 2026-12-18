@@ -1,0 +1,57 @@
+issue_id: issue.third-party-claim-plaintiff-prejudice-or-delay-protection
+name: Third party claim plaintiff prejudice or delay protection
+scope: >-
+  The plaintiff's protection from third-party-claim prejudice or unnecessary
+  delay and motion for orders or terms, subject to no injustice to the
+  defendant or third party, under Rule 29.09.
+aliases:
+  - Rule 29 prejudice or delay to plaintiff from third party claim
+  - plaintiff motion for third party claim terms
+  - third party claim proceeds as separate action
+  - no injustice to defendant or third party
+stages:
+  - preventing third-party-claim prejudice or delay to the plaintiff
+postures:
+  - a third party claim may prejudice or unnecessarily delay the plaintiff
+  - the plaintiff seeks an order or terms on motion
+  - a separate-action order is contemplated
+entry_cues:
+  - plaintiff not prejudiced or unnecessarily delayed
+  - plaintiff motion
+  - necessary order or terms
+  - third party claim as separate action
+  - without injustice to defendant or third party
+governing_tests:
+  - May the third party claim prejudice or unnecessarily delay the plaintiff?
+  - What order or terms are necessary to prevent that consequence?
+  - Should the third party claim proceed as a separate action?
+  - Can the response be made without injustice to the defendant or third party?
+factual_forks:
+  - A third party claim must not prejudice or unnecessarily delay the plaintiff.
+  - The plaintiff may move for necessary orders or terms.
+  - A separate-action order is expressly available.
+  - Relief is limited by injustice to the defendant or third party.
+edges:
+  - relation: affects
+    target_kind: issue
+    target_id: issue.third-party-claim-procedural-directions
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-29.09
+completeness_items:
+  - Plaintiff, third party claim, prejudice, and unnecessary-delay prohibition.
+  - >-
+    Plaintiff motion, court order, terms, necessity, separate-action example,
+    and no-injustice limit for defendant and third party.
+limits:
+  - >-
+    This room does not predict prejudice, delay, or injustice, decide what
+    response is necessary, or determine whether separation is appropriate.
+  - >-
+    It does not bring a motion, impose terms, separate a claim, make an order,
+    or update a proceeding.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK277

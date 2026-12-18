@@ -1,0 +1,61 @@
+rule_group_id: rule-group.coa-criminal-appeal-rules-59
+authority_id: authority.coa-criminal-appeal-rules
+number: '59'
+title: PREPARING AN APPEAL TO BE HEARD
+order: 59
+status: in_force
+official_locator: https://www.ontariocourts.ca/coa/criminal-appeal-rules/#59_PREPARING_AN_APPEAL_TO_BE_HEARD
+provisions:
+- number: '59'
+  title: PREPARING AN APPEAL TO BE HEARD
+  order: 59
+  status: in_force
+  text: |-
+    (1) An inmate appeal may be listed for hearing upon the request of the Attorney General or upon the direction of a judge.
+    (2) Separate from the issue of how an appellant who is in custody shall appear before the court, which is governed by rule 60, the court may specify by practice direction or the court or a judge may direct or order how an inmate appeal (or a motion or an appearance in reference to an inmate appeal) shall be heard or how the manner of hearing for an inmate appeal (or a motion or an appearance in reference to an inmate appeal) shall be determined.
+    (3) Factums are not required for an inmate appeal.
+    (4) A certificate of perfection is not required for an inmate appeal.
+  text_sha256: 209c783dc42c27d6a744c203a2d398ae081ee1d5108a752291ad636a1ebb8794
+  official_locator: https://www.ontariocourts.ca/coa/criminal-appeal-rules/#59_PREPARING_AN_APPEAL_TO_BE_HEARD
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 59 (1)
+    text: (1) An inmate appeal may be listed for hearing upon the request of the Attorney General or upon
+      the direction of a judge.
+    text_sha256: 17bf2a32162511d8d08eaf13c0af8bba72ad60acbb1648879173ce425375b5ed
+    source_lines:
+    - 1
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 59 (2)
+    text: (2) Separate from the issue of how an appellant who is in custody shall appear before the court,
+      which is governed by rule 60, the court may specify by practice direction or the court or a judge
+      may direct or order how an inmate appeal (or a motion or an appearance in reference to an inmate
+      appeal) shall be heard or how the manner of hearing for an inmate appeal (or a motion or an appearance
+      in reference to an inmate appeal) shall be determined.
+    text_sha256: 32fcf7fc537c9d924bcd129d682c7dd64335745314a4221647e8eedf4043c6fa
+    source_lines:
+    - 2
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 59 (3)
+    text: (3) Factums are not required for an inmate appeal.
+    text_sha256: 7c60bf959817f9b0f14c1a967c3b6ed3e265cbc1d0bffd1e3efffee904d438bf
+    source_lines:
+    - 3
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 59 (4)
+    text: (4) A certificate of perfection is not required for an inmate appeal.
+    text_sha256: fec3755156783eec8dc9053d2a4673cba6a9a588658e2ebeb90eb26d42175263
+    source_lines:
+    - 4
+as_of_date: &id001 2026-09-01
+verified_on: *id001
+verification_status: verified
+official_source: https://www.ontariocourts.ca/coa/criminal-appeal-rules/#59_PREPARING_AN_APPEAL_TO_BE_HEARD

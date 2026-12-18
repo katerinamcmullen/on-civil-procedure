@@ -1,0 +1,48 @@
+issue_id: issue.central-east-calendly-civil-scheduling
+name: Central East Calendly civil scheduling
+scope: >-
+  The Central East Calendly routes for civil pre-trials, civil Triage Court,
+  and administrative-dismissal Triage Court, subject to event-specific steps.
+stages:
+  - choosing a Central East civil Calendly route
+postures:
+  - a civil pre-trial requires a consent booking
+  - a civil Triage Court appointment is needed
+  - an administrative-dismissal Triage Court appointment is needed
+factual_forks:
+  - Civil pre-trials have their own regional Calendly link.
+  - Both civil Triage Court routes use the regional civil Calendly link.
+  - Event-specific requirements continue to apply after selecting a link.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: affects
+    target_kind: issue
+    target_id: issue.central-east-consent-pretrial-scheduling
+  - relation: affects
+    target_kind: issue
+    target_id: issue.central-east-long-motion-triage-and-readiness
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-east-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-east-pd-21-to-24-civil
+completeness_items:
+  - Every civil event category listed for Central East Calendly.
+  - Separate civil pre-trial and shared civil Triage Court links.
+  - Court tip-sheet reference and event-specific-step qualification.
+limits:
+  - >-
+    This room does not determine event eligibility, party consent, appointment
+    availability, or compliance with event-specific steps.
+  - >-
+    It does not open Calendly, select or cancel an appointment, add guests,
+    send notifications, schedule an event, or conduct a hearing.
+coverage: reviewed
+as_of_date: 2026-07-07
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-for-the-central-east-region/#E_Scheduling_with_Calendly

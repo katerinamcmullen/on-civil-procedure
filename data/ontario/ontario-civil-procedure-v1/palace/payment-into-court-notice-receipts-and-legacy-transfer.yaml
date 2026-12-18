@@ -1,0 +1,57 @@
+issue_id: issue.payment-into-court-notice-receipts-and-legacy-transfer
+name: Payment into court notice, receipts, and legacy transfer
+scope: >-
+  Notice after settlement-based payment, receipt copies after other payment,
+  and the historical transfer rule under Rule 72.02 (9) to (11).
+aliases:
+  - Rule 72.02 notice of payment into court
+  - receipt copy to other parties
+  - legacy Repair and Storage Liens Act court money transfer
+stages:
+  - immediately after payment
+  - notifying interested parties
+  - transferring specified legacy money
+postures:
+  - payment follows an offer to settle or acceptance
+  - payment rests on another authority
+  - specified historical lien-act money remains outside Toronto after one year
+entry_cues:
+  - settlement payment notice served but not filed
+  - bank or Accountant receipt sent to other parties
+  - one-year transfer to Accountant unless court orders otherwise
+governing_tests:
+  - Was payment made under an offer to settle or acceptance, or another authority?
+  - For the settlement route, was immediate notice served on every interested party without filing it?
+  - For another-authority payment, was the applicable receipt copied immediately to every other party?
+  - Does the narrow historical lien-act transfer provision apply, and has the court ordered otherwise?
+factual_forks:
+  - Settlement-based payment uses a served but unfiled notice.
+  - Other payment uses a copy of the bank or Accountant receipt.
+  - The legacy transfer rule is confined by statute, place, commencement date, age of deposit, and any contrary court order.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.payment-into-court-documents-direction-and-receipt
+  - relation: affects
+    target_kind: issue
+    target_id: issue.settlement-and-offers
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-72.02
+completeness_items:
+  - Immediate service and non-filing of settlement-payment notice under subrule 72.02 (9).
+  - Immediate receipt-copy delivery for other payment authority under subrule 72.02 (10).
+  - Narrow historical transfer to the Accountant, subject to court order, under subrule 72.02 (11).
+limits:
+  - >-
+    This room does not determine who is interested, whether a settlement is
+    binding, whether notice was effective, or whether the legacy statutory and
+    temporal conditions apply.
+  - >-
+    It does not serve or file material, send receipts, transfer money, model
+    the prescribed notice form, or interpret the Repair and Storage Liens Act.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK661

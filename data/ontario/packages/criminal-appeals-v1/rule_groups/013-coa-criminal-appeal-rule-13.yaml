@@ -1,0 +1,49 @@
+rule_group_id: rule-group.coa-criminal-appeal-rules-13
+authority_id: authority.coa-criminal-appeal-rules
+number: '13'
+title: REPRESENTATION OF PARTIES
+order: 13
+status: in_force
+official_locator: https://www.ontariocourts.ca/coa/criminal-appeal-rules/#13_REPRESENTATION_OF_PARTIES
+provisions:
+- number: '13'
+  title: REPRESENTATION OF PARTIES
+  order: 13
+  status: in_force
+  text: |-
+    (1) Subject to rule 14, a lawyer who signs a notice of appeal on behalf of an appellant shall be deemed to be the lawyer of record for the appellant.
+    (2) A party to a proceeding that is a corporation shall be represented by a lawyer, except with leave of the court.
+    (3) Any other party to a proceeding may act in person or be represented by a lawyer.
+  text_sha256: 73fcbdcb9a4e7a74b1391c1dc6f52f01960fa9e90f630531df5ed597dbbe2705
+  official_locator: https://www.ontariocourts.ca/coa/criminal-appeal-rules/#13_REPRESENTATION_OF_PARTIES
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 13 (1)
+    text: (1) Subject to rule 14, a lawyer who signs a notice of appeal on behalf of an appellant shall
+      be deemed to be the lawyer of record for the appellant.
+    text_sha256: 3721befc80997e95fa9c307e42e33d50cf1fddd02f75170ec785c06fa3591796
+    source_lines:
+    - 1
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 13 (2)
+    text: (2) A party to a proceeding that is a corporation shall be represented by a lawyer, except with
+      leave of the court.
+    text_sha256: 5b64bd2de0a257ec930b1f586b5b51496cebe67d89e74e96255885a655028bb5
+    source_lines:
+    - 2
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 13 (3)
+    text: (3) Any other party to a proceeding may act in person or be represented by a lawyer.
+    text_sha256: 8cef2dc66e2aa74409e21cb745877aec74d24249dbe20ee4cebccc59254aa7e1
+    source_lines:
+    - 3
+as_of_date: &id001 2026-09-01
+verified_on: *id001
+verification_status: verified
+official_source: https://www.ontariocourts.ca/coa/criminal-appeal-rules/#13_REPRESENTATION_OF_PARTIES

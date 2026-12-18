@@ -1,0 +1,55 @@
+issue_id: issue.toronto-commercial-list-costs
+name: Toronto Commercial List costs
+scope: >-
+  Hearing-end submissions and fixing, advance discussion, Rule 57.01 material,
+  outcome-dependent entitlement, deferral, ordinary simultaneous disposition,
+  and noncompliance consequences for Commercial List costs.
+stages:
+  - preparing and making Commercial List costs submissions
+postures:
+  - a motion or application hearing is ending
+  - quantum may be agreed although entitlement depends on outcome
+  - settlement offers should not reach the merits judge before disposition
+  - a party did not comply with costs requirements
+factual_forks:
+  - Costs are ordinarily addressed and fixed after argument.
+  - Counsel discuss costs and usually can agree on quantum in advance.
+  - Rule 57.01 costs material is portal-filed before the hearing.
+  - The judge may defer costs but ordinarily disposes of them with the matter.
+  - Noncompliance may result in no costs order.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: affects
+    target_kind: issue
+    target_id: issue.costs-discretion-and-factors
+  - relation: affects
+    target_kind: issue
+    target_id: issue.costs-materials-and-assessment-directions
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-commercial-78-to-80-costs
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-57.01
+completeness_items:
+  - Hearing-end entitlement, scale, and quantum submissions.
+  - Advance discussion and usual quantum agreement.
+  - Rule 57.01 material and portal timing.
+  - Deferral example, simultaneous disposition norm, and noncompliance response.
+limits:
+  - >-
+    This room does not determine entitlement, scale, quantum, agreement,
+    material sufficiency, deferral, offer relevance, or noncompliance effect.
+  - >-
+    It does not negotiate, prepare, file, submit on, defer, fix, assess, or award costs.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-toronto-region/#G21_Costs

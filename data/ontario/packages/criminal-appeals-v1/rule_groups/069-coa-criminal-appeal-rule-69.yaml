@@ -1,0 +1,98 @@
+rule_group_id: rule-group.coa-criminal-appeal-rules-69
+authority_id: authority.coa-criminal-appeal-rules
+number: '69'
+title: FACTUMS
+order: 69
+status: in_force
+official_locator: https://www.ontariocourts.ca/coa/criminal-appeal-rules/#69_FACTUMS
+provisions:
+- number: '69'
+  title: FACTUMS
+  order: 69
+  status: in_force
+  text: |-
+    Titles of Factums
+    (1) Subject to subrule 69(2), the appellant shall serve and file a factum, titled “Appellant’s Factum”.
+    (2) Where the appellant is the accused and is not represented by a lawyer, the filing of an appellant’s factum is optional.
+    (3) Subject to subrules 69(4) and (5), all other parties to the appeal shall each serve and file a factum titled “Factum of the Respondent [name of party]”, unless they have communicated to the court and to the other parties in writing that they are adopting the position of another party or that they are not participating in the appeal.
+    (4) Where the accused is a respondent and is not represented by a lawyer, the filing of a respondent’s factum is optional.
+    (5) Where the Attorney General and the person in charge of the hospital in which the accused is in custody or to which the accused reports are both respondents, the filing of a respondent’s factum by the person in charge of the hospital is optional.
+    (6) Where the court appoints amicus curiae, the amicus curiae shall serve a factum on the parties titled “Factum of Amicus Curiae“.
+    Contents of Factums
+    (7) Factums shall be prepared in compliance with rule 40, with necessary modifications.
+  text_sha256: cb70a347f76738c77dd9e97a07806220d6e6f113b841401c4a7a6360db2e83b5
+  official_locator: https://www.ontariocourts.ca/coa/criminal-appeal-rules/#69_FACTUMS
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 69 (1)
+    heading: Titles of Factums
+    heading_source_line: 1
+    text: (1) Subject to subrule 69(2), the appellant shall serve and file a factum, titled “Appellant’s
+      Factum”.
+    text_sha256: 90423c7ef27be4c1d51499396c4211856649a395197e653cae970dffc354bd76
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 69 (2)
+    text: (2) Where the appellant is the accused and is not represented by a lawyer, the filing of an
+      appellant’s factum is optional.
+    text_sha256: 5fd83e987c8dff54c0791bf7e0bea47858e9e895ced27f918113050eb0de102f
+    source_lines:
+    - 3
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 69 (3)
+    text: (3) Subject to subrules 69(4) and (5), all other parties to the appeal shall each serve and
+      file a factum titled “Factum of the Respondent [name of party]”, unless they have communicated to
+      the court and to the other parties in writing that they are adopting the position of another party
+      or that they are not participating in the appeal.
+    text_sha256: b8433d5b4a3330f0ccd4366bf63d3523955dbeac1aefa8eed806df31ae331a1c
+    source_lines:
+    - 4
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 69 (4)
+    text: (4) Where the accused is a respondent and is not represented by a lawyer, the filing of a respondent’s
+      factum is optional.
+    text_sha256: 5bbe0eceef571f84527ed9f8640795b39a97be1d81da019f34b8bab4af9e9b8f
+    source_lines:
+    - 5
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 69 (5)
+    text: (5) Where the Attorney General and the person in charge of the hospital in which the accused
+      is in custody or to which the accused reports are both respondents, the filing of a respondent’s
+      factum by the person in charge of the hospital is optional.
+    text_sha256: a9c83ccfacc7ebdd7cf39e6089c666cd962821d9b59fccdbc5fe6b7fa3bb5e9c
+    source_lines:
+    - 6
+  - key: subrule-6
+    kind: subrule
+    label: (6)
+    pinpoint: rule 69 (6)
+    text: (6) Where the court appoints amicus curiae, the amicus curiae shall serve a factum on the parties
+      titled “Factum of Amicus Curiae“.
+    text_sha256: 50b5d42813f8aefa38d6b1926ae4017b4d36ffd04e214b1ee5c7398938e7e5a4
+    source_lines:
+    - 7
+  - key: subrule-7
+    kind: subrule
+    label: (7)
+    pinpoint: rule 69 (7)
+    heading: Contents of Factums
+    heading_source_line: 8
+    text: (7) Factums shall be prepared in compliance with rule 40, with necessary modifications.
+    text_sha256: 0873f5b70da40f37d4c3cfbbc0266bf6c63e31966afd8478877ccd41fd636269
+    source_lines:
+    - 9
+as_of_date: &id001 2026-09-01
+verified_on: *id001
+verification_status: verified
+official_source: https://www.ontariocourts.ca/coa/criminal-appeal-rules/#69_FACTUMS

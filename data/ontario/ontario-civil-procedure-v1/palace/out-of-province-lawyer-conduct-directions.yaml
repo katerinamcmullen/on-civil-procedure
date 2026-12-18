@@ -1,0 +1,49 @@
+issue_id: issue.out-of-province-lawyer-conduct-directions
+name: Out-of-province lawyer conduct directions
+scope: >-
+  A party's ability to move for directions governing the proceeding when a
+  lawyer from another province represents a party under Rule 15.07.
+aliases:
+  - lawyer from another province represents party directions
+  - out of province counsel conduct proceeding motion
+  - any party move for conduct directions
+  - extra provincial lawyer Ontario civil proceeding
+stages:
+  - seeking directions for out-of-province representation
+postures:
+  - a lawyer from another province represents a party
+  - any party considers a directions motion
+entry_cues:
+  - lawyer from another province
+  - representation in the proceeding
+  - move for directions
+  - conduct of proceeding
+governing_tests:
+  - Does a lawyer from another province represent a party?
+  - Is the requester a party to the proceeding?
+  - Does the motion seek directions for conduct of the proceeding?
+factual_forks:
+  - The lawyer's out-of-province status activates the directions route.
+  - Any party to the proceeding may invoke it.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.required-lawyer-self-representation-and-limited-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-15.07
+completeness_items:
+  - Out-of-province representation predicate under Rule 15.07.
+  - Eligible movants and conduct-directions scope.
+limits:
+  - >-
+    This room does not determine admission or licensing status, representation,
+    motion entitlement, professional obligations, or suitable directions.
+  - >-
+    It does not authorize a lawyer, bring a motion, regulate conduct, grant
+    directions, contact any regulator, or make an order.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK136

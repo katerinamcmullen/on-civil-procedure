@@ -1,0 +1,150 @@
+issue_id: issue.canada-federal-courts-procedure
+name: Federal Courts procedure
+scope: Current legislation and court material governing procedure in the Federal Court and Federal Court of Appeal.
+aliases:
+- Federal Court procedure
+- Federal Court of Appeal procedure
+stages:
+- identifying the governing Federal Courts procedure, official form, or filing guidance
+postures:
+- a Federal Court or Federal Court of Appeal procedural source must be located
+edges:
+- relation: governed_by
+  target_kind: authority
+  target_id: authority.federal-courts-act
+- relation: governed_by
+  target_kind: authority
+  target_id: authority.federal-courts-rules
+- relation: governed_by
+  target_kind: authority
+  target_id: authority.interpretation-act
+- relation: governed_by
+  target_kind: authority
+  target_id: authority.crown-liability-and-proceedings-act
+- relation: governed_by
+  target_kind: authority
+  target_id: authority.official-languages-act
+- relation: governed_by
+  target_kind: authority
+  target_id: authority.canada-evidence-act
+- relation: governed_by
+  target_kind: authority
+  target_id: authority.federal-court-general-practice-guidelines
+- relation: governed_by
+  target_kind: authority
+  target_id: authority.federal-court-e-filing
+- relation: governed_by
+  target_kind: authority
+  target_id: authority.federal-court-deadline-guideline
+- relation: governed_by
+  target_kind: authority
+  target_id: authority.federal-court-registry
+- relation: governed_by
+  target_kind: authority
+  target_id: authority.federal-court-registry-services
+- relation: governed_by
+  target_kind: authority
+  target_id: authority.federal-court-action-chart
+- relation: governed_by
+  target_kind: authority
+  target_id: authority.federal-court-simplified-action-chart
+- relation: governed_by
+  target_kind: authority
+  target_id: authority.federal-court-judicial-review-chart
+- relation: governed_by
+  target_kind: authority
+  target_id: authority.federal-court-motion-chart
+- relation: governed_by
+  target_kind: authority
+  target_id: authority.federal-court-action-checklist
+- relation: governed_by
+  target_kind: authority
+  target_id: authority.federal-court-judicial-review-checklist
+- relation: governed_by
+  target_kind: authority
+  target_id: authority.federal-court-bill-of-costs-guide
+- relation: governed_by
+  target_kind: authority
+  target_id: authority.federal-court-tariff-b-unit-value
+- relation: governed_by
+  target_kind: authority
+  target_id: authority.federal-court-e-motion
+- relation: governed_by
+  target_kind: authority
+  target_id: authority.federal-court-e-order
+- relation: governed_by
+  target_kind: authority
+  target_id: authority.federal-court-ai-notice
+- relation: governed_by
+  target_kind: authority
+  target_id: authority.federal-court-complex-proceedings-guidelines
+- relation: governed_by
+  target_kind: authority
+  target_id: authority.federal-court-indigenous-law-guidelines
+- relation: governed_by
+  target_kind: authority
+  target_id: authority.federal-court-ita-montreal-motions-notice
+- relation: governed_by
+  target_kind: authority
+  target_id: authority.federal-court-model-order-content
+- relation: governed_by
+  target_kind: authority
+  target_id: authority.federal-court-pmnoc-timetable-checklist
+- relation: governed_by
+  target_kind: authority
+  target_id: authority.patented-medicines-notice-of-compliance-regulations
+- relation: governed_by
+  target_kind: authority
+  target_id: authority.federal-court-document-retention-schedule
+- relation: governed_by
+  target_kind: authority
+  target_id: authority.fca-consolidated-practice-direction
+- relation: governed_by
+  target_kind: authority
+  target_id: authority.fca-appeal-jr-comparison
+- relation: governed_by
+  target_kind: authority
+  target_id: authority.fca-procedural-charts
+- relation: governed_by
+  target_kind: authority
+  target_id: authority.fca-document-examples
+- relation: governed_by
+  target_kind: authority
+  target_id: authority.fca-hearing-guide
+- relation: governed_by
+  target_kind: authority
+  target_id: authority.fca-costs-guide
+- relation: governed_by
+  target_kind: authority
+  target_id: authority.fca-interpreter-guidance
+- relation: governed_by
+  target_kind: authority
+  target_id: authority.fca-frequently-asked-questions
+- relation: governed_by
+  target_kind: authority
+  target_id: authority.fca-registry-guidance
+- relation: governed_by
+  target_kind: authority
+  target_id: authority.fca-e-filing-guide
+- relation: governed_by
+  target_kind: authority
+  target_id: authority.fca-e-filing-introduction
+- relation: governed_by
+  target_kind: authority
+  target_id: authority.fca-e-filing-terms
+- relation: governed_by
+  target_kind: authority
+  target_id: authority.fca-e-filing-faq
+- relation: governed_by
+  target_kind: authority
+  target_id: authority.fca-administrative-form-content
+completeness_items:
+- Current court-governing federal legislation, the complete Federal Courts Rules schedules, operational and specialized Federal Court guidance, and Federal Court of Appeal practice material are included.
+limits:
+- This room retrieves official procedural material; it does not decide its application or the outcome of a proceeding.
+- It excludes caselaw and subject-matter statutes that merely confer Federal Court jurisdiction.
+coverage: reviewed
+as_of_date: 2026-09-02
+verified_on: 2026-09-02
+verification_status: verified
+official_source: https://laws-lois.justice.gc.ca/eng/regulations/SOR-98-106/

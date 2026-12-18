@@ -1,0 +1,51 @@
+issue_id: issue.proof-burdens-and-evidentiary-support
+name: Proof, burdens, and evidentiary support
+scope: >-
+  Questions about what must be established and what material may support or
+  oppose a procedural request or trial issue in Ontario civil procedure,
+  including burdens, presumptions, affidavits, witnesses, exhibits, and expert
+  evidence.
+aliases:
+  - burden and standard of proof
+  - evidence supporting a motion
+  - witnesses and exhibits
+  - expert opinion evidence
+stages:
+  - motion or application preparation
+  - trial preparation
+  - hearing or trial
+postures:
+  - an evidentiary record for a motion or application is being assembled
+  - proof of an issue at trial is being considered
+  - expert, documentary, or witness evidence is proposed
+  - an objection, presumption, or burden question has arisen
+entry_cues:
+  - which fact or issue the material is intended to support or oppose
+  - who is said to bear a burden and at what stage
+  - what affidavits or other material support a motion or application
+  - what witnesses, exhibits, or expert material may be used at trial
+  - whether admissibility, privilege, sufficiency, or an evidentiary objection is raised
+rule_groups:
+  - "4.1"
+  - "36"
+  - "39"
+edges:
+  - relation: affects
+    target_kind: issue
+    target_id: issue.motions-and-applications
+  - relation: affects
+    target_kind: issue
+    target_id: issue.trial-and-evidence
+limits:
+  - >-
+    This room does not determine a burden, presumption, or standard of proof, or
+    decide admissibility, relevance, privilege, sufficiency, credibility,
+    weight, expert status, or the need for particular evidence.
+  - >-
+    It does not prepare evidence or an opinion, decide discovery obligations,
+    determine facts or merits, or predict an evidentiary ruling or outcome.
+coverage: skeleton
+as_of_date: 2026-07-30
+verified_on: 2026-08-04
+verification_status: needs_review
+official_source: https://www.ontario.ca/laws/statute/90e23

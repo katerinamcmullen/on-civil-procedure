@@ -1,0 +1,54 @@
+issue_id: issue.accepted-settlement-offer-noncompliance-remedies
+name: Accepted settlement-offer noncompliance remedies
+scope: >-
+  Rule 49.09's two routes when a party fails to comply with an accepted offer:
+  judgment on motion to a judge or continuation as if no offer were accepted.
+aliases:
+  - Rule 49.09 accepted offer noncompliance
+  - motion to judge for judgment on settlement terms
+  - continue proceeding as if no accepted offer
+  - failure to pay accepted settlement offer
+stages:
+  - enforcing or abandoning an accepted offer after noncompliance
+postures:
+  - one party has not performed an accepted offer term
+  - the compliant party seeks judgment on the accepted terms
+  - the compliant party instead wishes to continue the proceeding
+entry_cues:
+  - failure to comply with accepted offer
+  - motion to judge for judgment in offer terms
+  - continue as if no acceptance
+governing_tests:
+  - Was the offer accepted and which term was not complied with?
+  - Does the other party seek judgment on motion to a judge?
+  - Does the other party instead elect to continue the proceeding?
+factual_forks:
+  - Judgment in the accepted terms is discretionary on motion to a judge.
+  - Continuation treats the proceeding as though no offer had been accepted.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.settlement-and-offers
+  - relation: affects
+    target_kind: issue
+    target_id: issue.motions-and-applications
+  - relation: affects
+    target_kind: issue
+    target_id: issue.judgment-orders-and-costs
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-49.09
+completeness_items:
+  - Noncompliance trigger, entitled actor, both routes, decision-maker, and discretion.
+limits:
+  - >-
+    This room does not determine acceptance, term meaning, breach, election,
+    entitlement, judgment terms, or whether relief should be granted.
+  - >-
+    It does not perform an offer, bring or decide a motion, enter or enforce
+    judgment, continue a proceeding, or choose a remedy.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK468

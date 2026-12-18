@@ -1,0 +1,68 @@
+issue_id: issue.forum-and-litigation-guardian-costs
+name: Forum and litigation guardian costs
+scope: >-
+  Costs consequences connected with monetary jurisdiction, jurisdictional
+  dismissal, improperly sought relief, and litigation guardians under Rules
+  57.05 and 57.06.
+aliases:
+  - Rule 57.05 costs where action brought in wrong court
+  - Rule 57.06 costs of litigation guardian
+  - monetary jurisdiction and costs
+stages:
+  - judgment or jurisdictional dismissal
+  - costs disposition
+  - litigation guardian costs recovery
+postures:
+  - recovery or default judgment falls within Small Claims Court monetary jurisdiction
+  - a proceeding is dismissed for want of jurisdiction
+  - relief may have been claimed to invoke Superior Court jurisdiction
+  - a successful party or litigation guardian may bear guardian costs
+entry_cues:
+  - subrules 57.05 (1) to (3) monetary-jurisdiction costs consequences
+  - subrules 57.05 (4) and (5) jurisdictional dismissal and improperly sought relief
+  - Rule 57.06 litigation guardian costs
+governing_tests:
+  - Did the plaintiff recover or obtain default judgment within the smaller court's monetary jurisdiction?
+  - Did the action reach Superior Court through the statutory transfer route identified in subrule 57.05 (2)?
+  - Was the proceeding dismissed for want of jurisdiction?
+  - Was relief included to commence in Superior Court rather than the smaller court?
+  - Who is liable for the successful party's costs and what recovery condition applies to guardian costs?
+factual_forks:
+  - Ordinary recovery within the monetary limit and default judgment within that limit have different costs consequences.
+  - A transferred action is excepted from the no-costs discretion in subrule 57.05 (1).
+  - Jurisdictional dismissal and improperly included relief each permit a costs order through different routes.
+  - Recovery of guardian costs by a successful party and by the guardian from the person under disability are distinct.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.judgment-orders-and-costs
+  - relation: affects
+    target_kind: issue
+    target_id: issue.jurisdiction-and-forum
+  - relation: affects
+    target_kind: issue
+    target_id: issue.parties-and-joinder
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-57.05
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-57.06
+completeness_items:
+  - No-costs discretion, transferred-action exception, and default-judgment tariff under subrules 57.05 (1) to (3).
+  - Costs on jurisdictional dismissal and improperly included relief under subrules 57.05 (4) and (5).
+  - Successful-party and guardian recovery routes under Rule 57.06.
+limits:
+  - >-
+    This room does not determine monetary jurisdiction, characterize a
+    statutory transfer, decide whether the Superior Court has jurisdiction, or
+    find that relief was included for an improper forum purpose.
+  - >-
+    It does not cover Small Claims Court procedure, fix costs, determine the
+    party liable for a successful party's costs, or decide whether a guardian
+    may recover from a person under disability.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK555

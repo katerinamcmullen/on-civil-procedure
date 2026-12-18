@@ -1,0 +1,104 @@
+issue_id: issue.provincial-motion-and-application-hearing-modes
+name: Provincial motion and application hearing modes
+scope: >-
+  Province-wide in-writing, virtual and in-person defaults for consent,
+  without-notice, unopposed, contested short, contested long and costs motions
+  and for contested applications under paragraph 56 (v) to (vii) and (xi).
+aliases:
+  - Ontario consent or unopposed motion in-writing default
+  - contested short motion virtual appearance
+  - contested long motion in-person appearance
+  - application in-person hearing default
+  - costs motion decided in writing
+stages:
+  - selecting or challenging the expected mode of a motion or application
+postures:
+  - a motion is on consent without notice or unopposed
+  - a contested motion is short under a regional or court-site definition
+  - a contested motion or application is long under that definition
+  - a party requests a different mode or a direction supplies one
+  - a motion seeks costs
+entry_cues:
+  - consent motion paper hearing
+  - contested short motion virtual hearing
+  - contested long motion or application in person
+  - in-person request for a short motion
+  - virtual request for a long motion or application
+  - costs motion in writing
+governing_tests:
+  - Is the motion consent, without notice, unopposed or contested?
+  - Which applicable regional definition classifies the motion as short or long?
+  - Is the matter a contested long application?
+  - Has a party requested another mode and has the court agreed?
+  - Has the court or a regional direction directed another mode?
+  - Do the listed in-person factors bear on a contested short motion?
+factual_forks:
+  - Consent, without-notice and unopposed motions default to in writing.
+  - A contested short motion defaults to virtual.
+  - A contested long motion or application defaults to in person.
+  - A costs motion defaults to in writing.
+  - >-
+    A party request with court agreement, or a court or regional direction, may
+    alter the contested short- or long-matter default.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.provincial-civil-hearing-mode-framework
+  - relation: affects
+    target_kind: issue
+    target_id: issue.method-of-attendance-and-objections
+  - relation: affects
+    target_kind: issue
+    target_id: issue.motion-county-and-hearing-date
+  - relation: affects
+    target_kind: issue
+    target_id: issue.application-place-date-and-counterapplication
+  - relation: affects
+    target_kind: issue
+    target_id: issue.costs-discretion-and-factors
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-civil-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-civil-pd-50
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-civil-pd-51-to-54
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-civil-pd-55
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-civil-pd-56-framework
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-civil-pd-56-5
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-civil-pd-56-6
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-civil-pd-56-7
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-civil-pd-56-11
+completeness_items:
+  - Consent, without-notice and unopposed motion in-writing default.
+  - Contested short-motion virtual default, alternate routes and listed factors.
+  - Contested long-motion and application in-person default and alternate routes.
+  - Regional or court-site responsibility for defining short and long.
+  - Costs-motion in-writing default and common court-discretion qualification.
+limits:
+  - >-
+    This room does not classify a motion as short or long, identify the
+    applicable region, decide a request, or predict a court direction.
+  - >-
+    It does not determine consent, notice, opposition, costs entitlement,
+    hearing availability or scheduling instructions.
+coverage: reviewed
+as_of_date: 2026-03-17
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/filing-procedures/provincial/consolidated-civil-provincial-practice-direction/#3_Presumptive_Guidelines

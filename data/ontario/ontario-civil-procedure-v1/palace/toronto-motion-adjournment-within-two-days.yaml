@@ -1,0 +1,57 @@
+issue_id: issue.toronto-motion-adjournment-within-two-days
+name: Toronto motion adjournment within two days
+scope: >-
+  The Toronto restriction on granting an adjournment for a motion before a
+  judge or associate judge within two days of its scheduled hearing, and the
+  exception for extenuating and exceptional circumstances under paragraph 21.
+stages:
+  - after a Toronto motion hearing is scheduled
+  - seeking an adjournment close to the hearing
+postures:
+  - a motion is scheduled before a judge or associate judge in Toronto
+  - an adjournment is sought within two days of the hearing
+  - extenuating and exceptional circumstances may be asserted
+factual_forks:
+  - The restriction covers motions before both judges and associate judges.
+  - The source says two days without calling them business or clear days.
+  - Extenuating and exceptional circumstances are the stated exception.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.motion-disposition-and-expedited-proceeding
+  - relation: affects
+    target_kind: issue
+    target_id: issue.computation-and-extension-of-time
+  - relation: affects
+    target_kind: issue
+    target_id: issue.motion-county-and-hearing-date
+  - relation: affects
+    target_kind: issue
+    target_id: issue.provincial-hearing-time-estimate-consequences
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-civil-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-21
+completeness_items:
+  - Toronto civil scope and relationship to the provincial civil direction.
+  - Motions before judges and associate judges.
+  - The unqualified two-day boundary tied to the scheduled hearing date.
+  - The extenuating-and-exceptional-circumstances exception.
+limits:
+  - >-
+    This room does not calculate the two-day period, determine whether a request
+    falls within it, or decide whether the stated exception is established.
+  - >-
+    It does not request, grant, refuse, or schedule an adjournment, and does not
+    provide a form, deadline result, contact detail, or current hearing date.
+coverage: reviewed
+as_of_date: 2025-10-14
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-toronto-region/#D1e_Material_Filing_Directions_for_Motions_and_Applications_before_Judges_and_Associate_Judges

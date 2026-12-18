@@ -1,0 +1,61 @@
+issue_id: issue.originating-process-personal-alternative-and-deemed-service
+name: Originating-process personal, alternative, and deemed service
+scope: >-
+  Required personal or alternative service of originating process and deemed
+  service through specified defensive participation under Rule 16.01 (1) and
+  (2).
+aliases:
+  - originating process must serve personally or alternative
+  - defence notice intent appearance deemed service
+  - unserved party deemed served delivery date
+  - Rule 16 originating process service manner
+stages:
+  - serving an originating process
+postures:
+  - originating process awaits service
+  - a party participates defensively before formal service
+entry_cues:
+  - personal service under Rule 16.02
+  - alternative to personal service under Rule 16.03
+  - defence, intent to defend, or appearance delivered
+  - deemed service on delivery date
+governing_tests:
+  - Is the document an originating process?
+  - Was it served personally or by an authorized alternative?
+  - Was the party otherwise unserved when defensive participation occurred?
+  - Which of the three specified defensive documents did the party deliver?
+  - On what date was that document delivered?
+factual_forks:
+  - Formal service uses either the personal or authorized-alternative route.
+  - Specified defensive participation instead deems service on its delivery date.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.service
+  - relation: alternative_to
+    target_kind: issue
+    target_id: issue.ordinary-document-recipient-and-delivery-methods
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.personal-service-general-public-and-business-recipients
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.alternative-service-lawyer-acceptance-and-mail-acknowledgement
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-16.01
+completeness_items:
+  - Both authorized originating-process service branches under subrule 16.01 (1).
+  - Every defensive document, predicate, and deemed date under subrule 16.01 (2).
+limits:
+  - >-
+    This room does not classify a document, determine effective service,
+    validate defensive delivery, calculate time, or select a service method.
+  - >-
+    It does not serve or deliver a document, deem a legal event, file a defence,
+    notify a party, update a proceeding, or provide a service address.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK139

@@ -1,0 +1,268 @@
+rule_group_id: rule-group.rules-29.1
+authority_id: authority.rules-of-civil-procedure
+number: '29.1'
+title: DISCOVERY PLAN
+order: 36
+status: in_force
+official_locator: https://www.ontario.ca/laws/regulation/900194#BK284
+provisions:
+- number: 29.1.01
+  title: Non-application of Rule
+  order: 249
+  status: in_force
+  text: 29.1.01 This Rule does not apply to parties who are subject to a discovery plan established by
+    the court under these rules. O. Reg. 438/08, s. 25; O. Reg. 537/18, s. 5.
+  text_sha256: 17e5342a4ff64983b9d223f8b894ca7b03562620c2dc046d2ab1191d5bb434ef
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK285
+- number: 29.1.02
+  title: Definition
+  order: 250
+  status: in_force
+  text: |-
+    29.1.02 In this Rule,
+    “document” has the same meaning as in clause 30.01 (1) (a). O. Reg. 438/08, s. 25.
+  text_sha256: 3b1ba147cbfb71903bee53e1d95558ac907e8daf871501d4d2176360b268196d
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK286
+  root_source_lines:
+  - 1
+  passages:
+  - key: definition-document
+    kind: definition
+    label: document
+    pinpoint: rule 29.1.02, definition “document”
+    text: “document” has the same meaning as in clause 30.01 (1) (a). O. Reg. 438/08, s. 25.
+    text_sha256: 8bb561980b66a27656d7072427bed825ac269b16b4fae47cdbe712a51822834e
+    source_lines:
+    - 2
+- number: 29.1.03
+  title: Discovery Plan
+  order: 251
+  status: in_force
+  text: |-
+    Requirement for Plan
+    29.1.03 (1) Where a party to an action intends to obtain evidence under any of the following Rules, the parties to the action shall agree to a discovery plan in accordance with this rule:
+    1. Rule 30 (Discovery of Documents).
+    2. Rule 31 (Examination for Discovery).
+    3. Rule 32 (Inspection of Property).
+    4. Rule 33 (Medical Examination).
+    5. Rule 35 (Examination for Discovery by Written Questions). O. Reg. 438/08, s. 25.
+    Timing
+    (2) The discovery plan shall be agreed to before the earlier of,
+    (a) 60 days after the close of pleadings or such longer period as the parties may agree to; and
+    (b) attempting to obtain the evidence. O. Reg. 438/08, s. 25.
+    Contents
+    (3) The discovery plan shall be in writing, and shall include,
+    (a) the intended scope of documentary discovery under rule 30.02, taking into account relevance, costs and the importance and complexity of the issues in the particular action;
+    (b) dates for the service of each party’s affidavit of documents (Form 30A or 30B) under rule 30.03;
+    (c) information respecting the timing, costs and manner of the production of documents by the parties and any other persons;
+    (d) the names of persons intended to be produced for oral examination for discovery under Rule 31 and information respecting the timing and length of the examinations; and
+    (e) any other information intended to result in the expeditious and cost-effective completion of the discovery process in a manner that is proportionate to the importance and complexity of the action. O. Reg. 438/08, s. 25.
+    Principles re Electronic Discovery
+    (4) In preparing the discovery plan, the parties shall consult and have regard to the document titled “The Sedona Canada Principles Addressing Electronic Discovery” developed by and available from The Sedona Conference. O. Reg. 438/08, s. 25.
+  text_sha256: 8d83aad805d80d0167a302fad1c45ee61cb501b11ee181ebbc10634596c368fd
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK287
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 29.1.03 (1)
+    heading: Requirement for Plan
+    heading_source_line: 1
+    text: '29.1.03 (1) Where a party to an action intends to obtain evidence under any of the following
+      Rules, the parties to the action shall agree to a discovery plan in accordance with this rule:'
+    text_sha256: 09b15a73f58bb0623d348406cc5438aa6cb2c17f99df4ff043ace2ff1c10b70b
+    source_lines:
+    - 2
+  - key: subrule-1.paragraph-1
+    kind: paragraph
+    label: '1.'
+    parent_key: subrule-1
+    pinpoint: rule 29.1.03 (1), paragraph 1
+    text: 1. Rule 30 (Discovery of Documents).
+    text_sha256: ea6c5ee8ca2c347ae32e40286969f3aed2f76957aab2f5f6c2655d7c0e7eb455
+    source_lines:
+    - 3
+  - key: subrule-1.paragraph-2
+    kind: paragraph
+    label: '2.'
+    parent_key: subrule-1
+    pinpoint: rule 29.1.03 (1), paragraph 2
+    text: 2. Rule 31 (Examination for Discovery).
+    text_sha256: e0f719af06dac9b6cb500c7c655d7e689495571d4abd4bc3e2cec151bce0f6ac
+    source_lines:
+    - 4
+  - key: subrule-1.paragraph-3
+    kind: paragraph
+    label: '3.'
+    parent_key: subrule-1
+    pinpoint: rule 29.1.03 (1), paragraph 3
+    text: 3. Rule 32 (Inspection of Property).
+    text_sha256: 8ee32d6c6ab3aa97dbd7fd96c00afef7a1f493a86defd337644ebc55d65a427e
+    source_lines:
+    - 5
+  - key: subrule-1.paragraph-4
+    kind: paragraph
+    label: '4.'
+    parent_key: subrule-1
+    pinpoint: rule 29.1.03 (1), paragraph 4
+    text: 4. Rule 33 (Medical Examination).
+    text_sha256: 6cfdc66c61574938459b2ff9403e412d107e5b231791fb7b08c60906832538c7
+    source_lines:
+    - 6
+  - key: subrule-1.paragraph-5
+    kind: paragraph
+    label: '5.'
+    parent_key: subrule-1
+    pinpoint: rule 29.1.03 (1), paragraph 5
+    text: 5. Rule 35 (Examination for Discovery by Written Questions). O. Reg. 438/08, s. 25.
+    text_sha256: 41cb1e45aef26f3807e58c99e171d35d534a21d8fbf340783e508d22df5a753a
+    source_lines:
+    - 7
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 29.1.03 (2)
+    heading: Timing
+    heading_source_line: 8
+    text: (2) The discovery plan shall be agreed to before the earlier of,
+    text_sha256: c3a21fd645a88799f0909e07c801c63a31f40c0e00f514af87a01eb4acbda5ee
+    source_lines:
+    - 9
+  - key: subrule-2.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-2
+    pinpoint: rule 29.1.03 (2) (a)
+    text: (a) 60 days after the close of pleadings or such longer period as the parties may agree to;
+      and
+    text_sha256: ddb431e4e0abad73d255fa2f9124afdd2deb816c3b03a5757d595786dd2eca9b
+    source_lines:
+    - 10
+  - key: subrule-2.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-2
+    pinpoint: rule 29.1.03 (2) (b)
+    text: (b) attempting to obtain the evidence. O. Reg. 438/08, s. 25.
+    text_sha256: d670d6802e8b35a1eef89ea9e8e84a7fa03ce87d758ebe10e9883688dd1fdf63
+    source_lines:
+    - 11
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 29.1.03 (3)
+    heading: Contents
+    heading_source_line: 12
+    text: (3) The discovery plan shall be in writing, and shall include,
+    text_sha256: 5696d6f765b347a9b7fa3e0d5b5084994676954e76d9a1d2f574a2bc4144b3e1
+    source_lines:
+    - 13
+  - key: subrule-3.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-3
+    pinpoint: rule 29.1.03 (3) (a)
+    text: (a) the intended scope of documentary discovery under rule 30.02, taking into account relevance,
+      costs and the importance and complexity of the issues in the particular action;
+    text_sha256: cb1b8059e40edd389c2c7df06aeb4dfad3ec0d2141c5c4265972834b8632cf5e
+    source_lines:
+    - 14
+  - key: subrule-3.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-3
+    pinpoint: rule 29.1.03 (3) (b)
+    text: (b) dates for the service of each party’s affidavit of documents (Form 30A or 30B) under rule
+      30.03;
+    text_sha256: 4a862f12b17064ffcf20d92e3d8840bfde0f2a7169d772b21e9ff89410153524
+    source_lines:
+    - 15
+  - key: subrule-3.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-3
+    pinpoint: rule 29.1.03 (3) (c)
+    text: (c) information respecting the timing, costs and manner of the production of documents by the
+      parties and any other persons;
+    text_sha256: bea2382c4247e2518bac167a74972fd51ee6ed0bf2a2a5c39cbc272573fd8802
+    source_lines:
+    - 16
+  - key: subrule-3.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-3
+    pinpoint: rule 29.1.03 (3) (d)
+    text: (d) the names of persons intended to be produced for oral examination for discovery under Rule
+      31 and information respecting the timing and length of the examinations; and
+    text_sha256: d5887a304c559233be471e18f58117fccd61d07dcb62db6454b4e8c5c63f3110
+    source_lines:
+    - 17
+  - key: subrule-3.clause-e
+    kind: clause
+    label: (e)
+    parent_key: subrule-3
+    pinpoint: rule 29.1.03 (3) (e)
+    text: (e) any other information intended to result in the expeditious and cost-effective completion
+      of the discovery process in a manner that is proportionate to the importance and complexity of the
+      action. O. Reg. 438/08, s. 25.
+    text_sha256: 2880d0679118f26cd2e55b0b4d5f279ac443a31661ea5207ed3276aa1e9462eb
+    source_lines:
+    - 18
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 29.1.03 (4)
+    heading: Principles re Electronic Discovery
+    heading_source_line: 19
+    text: (4) In preparing the discovery plan, the parties shall consult and have regard to the document
+      titled “The Sedona Canada Principles Addressing Electronic Discovery” developed by and available
+      from The Sedona Conference. O. Reg. 438/08, s. 25.
+    text_sha256: bbb341d452857fe2f32c376f3a370879cdd3cbccf26051d010f2dc20ffcc7dc1
+    source_lines:
+    - 20
+- number: 29.1.04
+  title: Duty to Update Plan
+  order: 252
+  status: in_force
+  text: 29.1.04 The parties shall ensure that the discovery plan is updated to reflect any changes in
+    the information listed in subrule 29.1.03 (3). O. Reg. 438/08, s. 25.
+  text_sha256: 8dba72adc7b8bd1cbf681ece96c241557413d21ade45b8b722a7a9200637d7a3
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK288
+- number: 29.1.05
+  title: Failure to Agree to Plan
+  order: 253
+  status: in_force
+  text: |-
+    29.1.05 (1) On any motion under Rules 30 to 35 relating to discovery, the court may refuse to grant any relief or to award any costs if the parties have failed to agree to or update a discovery plan in accordance with this Rule. O. Reg. 438/08, s. 25.
+    Court may Impose Discovery Plan
+    (2) If the parties fail to agree to a discovery plan in accordance with this Rule, the court may order that examinations for discovery be conducted in accordance with a discovery plan established by the court, which may set a schedule for examinations and impose such limits on the right of discovery as are just. O. Reg. 537/18, s. 6.
+  text_sha256: 1a24eb88c1a603c49906b3fd1991b57e15d20d7e893341d1e6cf489ed2cdaea1
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK289
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 29.1.05 (1)
+    text: 29.1.05 (1) On any motion under Rules 30 to 35 relating to discovery, the court may refuse to
+      grant any relief or to award any costs if the parties have failed to agree to or update a discovery
+      plan in accordance with this Rule. O. Reg. 438/08, s. 25.
+    text_sha256: 82a62f3a1b610658979e00fec46a73e803e5459b2477459b907c3fad7aeec2e3
+    source_lines:
+    - 1
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 29.1.05 (2)
+    heading: Court may Impose Discovery Plan
+    heading_source_line: 2
+    text: (2) If the parties fail to agree to a discovery plan in accordance with this Rule, the court
+      may order that examinations for discovery be conducted in accordance with a discovery plan established
+      by the court, which may set a schedule for examinations and impose such limits on the right of discovery
+      as are just. O. Reg. 537/18, s. 6.
+    text_sha256: f19b0197fd562171f5ed9a4b9f426bae41601ec950a871199551500831feb498
+    source_lines:
+    - 3
+as_of_date: 2026-09-01
+verified_on: 2026-09-03
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK284

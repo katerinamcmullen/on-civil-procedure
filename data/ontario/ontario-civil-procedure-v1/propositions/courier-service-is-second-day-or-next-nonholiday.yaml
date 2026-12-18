@@ -1,0 +1,14 @@
+proposition_id: proposition.courier-service-is-second-day-or-next-nonholiday
+statement: >-
+  Courier service is effective on the second day after the courier receives the
+  document, or on the next non-holiday if that second day is a holiday.
+role: governing
+authority_refs:
+  - authority_id: authority.rules-of-civil-procedure
+    provision_id: provision.rules-16.06.2
+issue_ids:
+  - issue.courier-service-effective-date
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK146

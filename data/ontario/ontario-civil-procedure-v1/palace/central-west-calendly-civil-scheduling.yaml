@@ -1,0 +1,45 @@
+issue_id: issue.central-west-calendly-civil-scheduling
+name: Central West Calendly civil scheduling
+scope: >-
+  What Central West Calendly does, the procedural steps it does not replace,
+  and its civil-motion and pre-trial availability by courthouse.
+stages:
+  - reserving an eligible Central West civil appearance
+postures:
+  - the parties have consented to or conferred about a date
+  - a civil motion under one hour needs a date
+  - a civil pre-trial needs a date inside or outside Brampton
+factual_forks:
+  - Calendly reserves a date but does not complete filing, notice, or confirmation.
+  - Every Central West centre offers civil motions under one hour.
+  - Five centres offer civil pre-trials through Calendly.
+  - Brampton pre-trials use Assignment Court.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.central-west-short-motion-materials-and-scheduling
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.central-west-pretrial-scheduling-report-and-experts
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-west-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-west-pd-23-to-25-civil-calendly
+completeness_items:
+  - Booking function and remaining procedural obligations.
+  - All-centre short-motion availability.
+  - Courthouse-specific civil pre-trial route.
+limits:
+  - This room does not determine eligibility, consent, availability, or successful booking.
+  - It does not book, cancel, reschedule, file, notify, or confirm an appearance.
+coverage: reviewed
+as_of_date: 2026-06-01
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-for-the-central-west-region/#D_CALENDLY

@@ -1,0 +1,56 @@
+issue_id: issue.simplified-procedure-trial-readiness
+name: Simplified procedure trial readiness
+scope: >-
+  180-day set-down duty, party fallback, service and filing, and settlement
+  certification under Rule 76.09.
+aliases:
+  - set simplified action down within 180 days
+  - notice readiness pre-trial conference Rule 76
+  - certify simplified settlement discussion
+stages:
+  - setting a defended simplified action down
+postures:
+  - the plaintiff must set the action down
+  - another party acts after plaintiff default
+entry_cues:
+  - first defence or intent to defend filed
+  - every party to action and related claim served
+  - file forthwith with proof
+  - certify settlement discussion
+governing_tests:
+  - Has the first defence or intent-to-defend notice been filed?
+  - Did the plaintiff serve every party and file the readiness notice with proof within 180 days?
+  - If the plaintiff did not act, is another party setting the action down?
+  - Does the notice certify that the settlement discussion occurred?
+factual_forks:
+  - The plaintiff has the initial 180-day responsibility.
+  - Any other party may act if the plaintiff does not.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.simplified-procedure-scope-and-other-rules
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.simplified-procedure-expert-affidavits
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.simplified-procedure-trial-management-plan
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-76.09
+completeness_items:
+  - Plaintiff’s 180-day service and filing duty and party fallback under subrules 76.09 (1) and (2).
+  - Settlement-discussion certificate under subrule 76.09 (3).
+limits:
+  - >-
+    This room does not determine when the triggering filing occurred, calculate
+    a date from incomplete facts, prove service or discussion, or assess trial
+    readiness.
+  - >-
+    It does not serve or file a notice, set an action down, or create a form
+    record.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK740

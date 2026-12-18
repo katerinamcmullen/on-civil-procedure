@@ -1,0 +1,68 @@
+issue_id: issue.amended-pleading-response-and-trial-record-exception
+name: Amended pleading response and trial-record exception
+scope: >-
+  Response timing and deemed reliance on an original response, plus the
+  trial-record exception to an order, filing, and service under Rules 26.05 and
+  26.06.
+aliases:
+  - Rule 26 response to amended pleading
+  - longer remaining original period or ten days
+  - silence relies on original pleading response
+  - amendment on face of trial record
+  - no order filing or service after trial amendment
+stages:
+  - responding to an amended pleading
+  - recording a pleading amendment at trial
+postures:
+  - an amended pleading has been served
+  - a party responded to the original but not the amended pleading
+  - a pleading is amended on the face of the trial record
+entry_cues:
+  - response period after amended pleading service
+  - original response period remaining
+  - ten days after service
+  - deemed reliance on original response
+  - trial amendment without separate order filing or service
+governing_tests:
+  - How much time remains to respond to the original pleading?
+  - Has ten days elapsed after service of the amended pleading?
+  - Has the court ordered a different response period?
+  - Did the party answer the original pleading but not the amendment in time?
+  - Was the trial amendment made on the face of the record?
+  - Has the court required an order, filing, or service despite that trial route?
+factual_forks:
+  - The response uses whichever of the remaining period or ten days is longer.
+  - >-
+    A prior responder who does not answer the amendment in time is deemed to
+    rely on the original response.
+  - >-
+    A trial amendment made on the record ordinarily needs no separate order,
+    filing, or service.
+edges:
+  - relation: affects
+    target_kind: issue
+    target_id: issue.pleading-delivery-periods-and-close
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-26.05
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-26.06
+completeness_items:
+  - >-
+    Original response period, remaining time, amended service, ten-day period,
+    longer period, response, and contrary order.
+  - Prior response, later amendment, prescribed time, silence, and deemed reliance.
+  - Trial, face of record, order, filing, service, and contrary court order.
+limits:
+  - >-
+    This room does not establish service or response, calculate either period,
+    identify the longer period, or determine what occurred on the trial record.
+  - >-
+    It does not prepare, serve, file, or answer a pleading, enter a trial
+    amendment, dispense with a step, update a proceeding, or make an order.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK243

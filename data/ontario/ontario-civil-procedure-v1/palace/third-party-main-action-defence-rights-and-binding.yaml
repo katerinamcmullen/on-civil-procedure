@@ -1,0 +1,60 @@
+issue_id: issue.third-party-main-action-defence-rights-and-binding
+name: Third party main-action defence, rights, and binding effect
+scope: >-
+  The third party's optional main-action defence, resulting rights and
+  obligations, delivery and plaintiff-reply periods, and binding effect under
+  Rule 29.05.
+aliases:
+  - Rule 29 third party defends plaintiff main-action claim
+  - third party statement of defence in main action
+  - third party discovery trial appeal rights
+  - plaintiff reply to third party main defence ten days
+  - third party bound whether or not main action defended
+stages:
+  - deciding whether and how the third party will defend the main action
+postures:
+  - it may be appropriate for the third party to defend the plaintiff's claim
+  - the third party delivers or does not deliver a main-action defence
+  - the plaintiff considers replying to that defence
+entry_cues:
+  - any defence open to defendant
+  - same main-action rights and obligations
+  - discovery trial and appeal
+  - Rule 29.03 delivery period
+  - plaintiff reply within ten days
+  - bound under either election
+governing_tests:
+  - Is it appropriate for the third party to defend the plaintiff's claim?
+  - Which defences open to the defendant are raised?
+  - Was the main-action defence delivered within the Rule 29.03 period?
+  - Did the plaintiff reply within ten days after service?
+  - What rights, obligations, and binding consequences follow from each election?
+factual_forks:
+  - Where appropriate, a third party may defend the plaintiff's claim.
+  - >-
+    Delivery gives the third party the same main-action rights and obligations,
+    including for discovery, trial, and appeal.
+  - The defence uses the Rule 29.03 period and the plaintiff has ten days to reply.
+  - Either election binds the third party to the main-action determination.
+edges:
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-29.05
+completeness_items:
+  - Appropriateness, third party, plaintiff's claim, defendant, and every defence.
+  - Main-action defence, Rule 29.03 period, service, plaintiff reply, and ten days.
+  - >-
+    Same rights and obligations, discovery, trial, appeal, and binding effect
+    under both election branches.
+limits:
+  - >-
+    This room does not determine appropriateness or available defences,
+    calculate a period, establish service, or interpret an order or determination.
+  - >-
+    It does not draft or deliver a defence or reply, conduct discovery, trial,
+    or appeal, bind a party, decide a claim, or update a proceeding.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK273

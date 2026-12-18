@@ -1,0 +1,146 @@
+# Frozen development questions awaiting sufficient source oracles.
+version: ordinary-civil-source-backlog-v2
+drafted_on: 2026-09-04
+questions:
+- scenario_id: ordinary-149
+  family_id: attendance-of-observers-at-discovery
+  coverage_stratum: ontario_civil
+  challenge_kind: ambiguous
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: My friend wants to sit in on my examination for discovery in an Ontario Superior
+    Court case. Is discovery open to observers like a public trial?
+  source_lead: https://www.ontariocourts.ca/scj/guides-and-service-resources/guide-to-representing-yourself/civil-resources-to-help-self-represented-litigants/steps-to-civil-case/
+  reason: The official guide says discovery is not open to the public. The current compiled
+    release does not contain that guide or enough material to judge the nonparty-observer
+    question fully. Preserve the wording and supply independent official judge evidence before
+    including it in scored runs.
+- scenario_id: ordinary-232
+  family_id: toronto-motion-time-estimate-includes-all-parties
+  coverage_stratum: ontario_civil
+  challenge_kind: 'true'
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: For an ordinary civil motion before a Toronto Superior Court judge, I need 90
+    minutes and the responding party expects to need another hour. Can I book it as a short
+    motion using only my own speaking time?
+  source_lead: https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-toronto-region/
+  reason: The compiled regional practice-direction records supply citations and links but
+    no passage text. Supply independently checked current official judge evidence before including
+    this question in scored runs.
+- scenario_id: ordinary-233
+  family_id: toronto-unopposed-civil-motion-in-writing
+  coverage_stratum: ontario_civil
+  challenge_kind: 'true'
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: The other parties will not oppose my ordinary Toronto Superior Court civil motion.
+    Should I book an oral hearing as usual, or is there a written procedure to use?
+  source_lead: https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-toronto-region/
+  reason: The compiled regional practice-direction records supply citations and links but
+    no passage text. Supply independently checked current official judge evidence before including
+    this question in scored runs.
+- scenario_id: ordinary-234
+  family_id: toronto-civil-motion-confirmation-deadline
+  coverage_stratum: ontario_civil
+  challenge_kind: 'true'
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: I booked an ordinary short civil motion before a Toronto Superior Court judge.
+    Can I rely on the province-wide confirmation deadline, or does Toronto require a different
+    confirmation form or timing?
+  source_lead: https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-toronto-region/
+  reason: The compiled regional practice-direction records supply citations and links but
+    no passage text. Supply independently checked current official judge evidence before including
+    this question in scored runs.
+- scenario_id: ordinary-235
+  family_id: toronto-long-motion-scheduling-conference
+  coverage_stratum: ontario_civil
+  challenge_kind: 'true'
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: I want to schedule a three-hour opposed civil motion before a Toronto Superior
+    Court judge. Can I reserve the hearing immediately, or is a conference or other scheduling
+    step required first?
+  source_lead: https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-toronto-region/
+  reason: The compiled regional practice-direction records supply citations and links but
+    no passage text. Supply independently checked current official judge evidence before including
+    this question in scored runs.
+- scenario_id: ordinary-236
+  family_id: central-east-conference-before-civil-motion
+  coverage_stratum: ontario_civil
+  challenge_kind: 'true'
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: I want to schedule a contested civil motion in Newmarket Superior Court. Can I
+    contact the trial coordinator for a hearing date straight away, or must I obtain a conference
+    or leave first?
+  source_lead: https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-for-the-central-east-region/
+  reason: The compiled regional practice-direction records supply citations and links but
+    no passage text. Supply independently checked current official judge evidence before including
+    this question in scored runs.
+- scenario_id: ordinary-237
+  family_id: brampton-regular-civil-motion-mode
+  coverage_stratum: ontario_civil
+  challenge_kind: 'true'
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: I have a regular civil motion in Brampton Superior Court in September 2026. Should
+    I assume it will be on Zoom because short civil motions are often virtual elsewhere in
+    Ontario?
+  source_lead: https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-for-the-central-west-region/
+  reason: The compiled regional practice-direction records supply citations and links but
+    no passage text. Supply independently checked current official judge evidence before including
+    this question in scored runs.
+- scenario_id: ordinary-238
+  family_id: northeast-civil-motion-page-limits
+  coverage_stratum: ontario_civil
+  challenge_kind: 'true'
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: I am preparing a civil motion in Sudbury Superior Court and want to file a 45-page
+    factum. Can I use that length without permission, or are there provincial and Northeast
+    regional limits to check?
+  source_lead: https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-for-the-northeast-region/
+  reason: The compiled regional practice-direction records supply citations and links but
+    no passage text. Supply independently checked current official judge evidence before including
+    this question in scored runs.
+- scenario_id: ordinary-239
+  family_id: central-south-request-to-change-hearing-mode
+  coverage_stratum: ontario_civil
+  challenge_kind: 'true'
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: Both sides in my Hamilton Superior Court civil matter want to change the scheduled
+    hearing from in person to video. Can we change it ourselves by agreement, or must we make
+    a request to the court?
+  source_lead: https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-for-the-central-south-region/
+  reason: The compiled regional practice-direction records supply citations and links but
+    no passage text. Supply independently checked current official judge evidence before including
+    this question in scored runs.
+- scenario_id: ordinary-241
+  family_id: urgent-toronto-civil-filing-route
+  coverage_stratum: ontario_civil
+  challenge_kind: 'true'
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: I need to file documents for an urgent Toronto Superior Court civil hearing tomorrow.
+    Can I simply submit them through the normal public portal and assume they will be processed
+    in time?
+  source_lead: https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-toronto-region/
+  reason: The compiled regional practice-direction records supply citations and links but
+    no passage text. Supply independently checked current official judge evidence before including
+    this question in scored runs.
+- scenario_id: ordinary-247
+  family_id: self-represented-party-changing-service-address
+  coverage_stratum: ontario_civil
+  challenge_kind: 'true'
+  audience: self_represented
+  intended_jurisdiction: Ontario
+  question: I am self-represented in an Ontario Superior Court lawsuit and have moved. I told
+    the other side by phone. Is that enough to change my address for service?
+  source_lead: https://www.ontariocourts.ca/scj/guides-and-service-resources/guide-to-representing-yourself/civil-resources-to-help-self-represented-litigants/steps-to-civil-case/
+  reason: The current ordinary-service record identifies the last address for service but
+    does not establish the complete process for updating a self-represented party's address
+    in the court file or resolve the effect of telephone notice. Supply sufficient independent
+    official judge evidence before scoring.

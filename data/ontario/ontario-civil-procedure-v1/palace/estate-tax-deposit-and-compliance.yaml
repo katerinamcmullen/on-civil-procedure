@@ -1,0 +1,61 @@
+issue_id: issue.estate-tax-deposit-and-compliance
+name: Estate tax deposit and compliance
+scope: >-
+  Timing of the deposit equal to tax, estimated-value and undertaking route,
+  statutory-order exception, and compliance order under Rule 74.13.
+aliases:
+  - Rule 74.13 estate administration tax deposit
+  - estimated estate value six-month undertaking
+  - probate tax compliance order
+stages:
+  - filing the appointment application
+  - using estimated value or statutory relief
+  - later value and tax compliance
+postures:
+  - the tax-equivalent deposit is due with the application
+  - actual estate value is not yet known
+  - an applicant has obtained the referenced statutory order
+  - an undertaking or statutory order has not been complied with
+entry_cues:
+  - deposit paid when application made
+  - estimated value deposit and six-month sworn statement
+  - certificate without deposit under statutory order
+  - registrar requests compliance order
+governing_tests:
+  - Was the tax-equivalent deposit paid when the appointment application was made?
+  - If estimated value was used, were the affidavit, calculated deposit, and six-month undertaking provided?
+  - Was any additional tax paid if actual value was higher?
+  - Does the applicant hold the specified statutory order permitting issuance without deposit?
+  - Has an undertaking or order term gone unmet, supporting a registrar-requested compliance order?
+factual_forks:
+  - The default is payment with the application.
+  - Estimated-value issuance requires both a deposit and an undertaking to file total value and pay any shortfall within six months.
+  - A qualifying statutory order allows issuance without deposit, but noncompliance can lead to a court order.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.estate-trustee-appointment-application-material
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.estate-certificate-issuance-refusal-and-referral
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-74.13
+completeness_items:
+  - Default deposit timing under subrule 74.13 (1).
+  - Estimated-value affidavit, deposit, six-month undertaking, value statement, and shortfall payment under subrule 74.13 (2).
+  - Statutory-order no-deposit route under subrule 74.13 (3).
+  - Registrar-requested compliance order under subrule 74.13 (4).
+limits:
+  - >-
+    This room does not value an estate, calculate tax or a deposit, interpret
+    tax legislation, assess an undertaking, determine statutory-order
+    eligibility, or decide compliance relief.
+  - >-
+    It does not pay tax, file an affidavit or value statement, give or enforce
+    an undertaking, obtain an order, or add tax legislation as authority.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK682

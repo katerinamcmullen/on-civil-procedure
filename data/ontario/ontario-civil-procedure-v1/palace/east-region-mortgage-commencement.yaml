@@ -1,0 +1,48 @@
+issue_id: issue.east-region-mortgage-commencement
+name: East Region mortgage commencement
+scope: >-
+  The ten designated East Region mortgage-commencement locations and the rule
+  routing a mortgage action to the court serving the county where the land lies.
+stages:
+  - selecting the East Region court location for a mortgage proceeding
+postures:
+  - an originating process includes a mortgage-related claim concerning East Region land
+factual_forks:
+  - The source designates ten East Region court locations.
+  - The geographic county containing the land selects among them.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: affects
+    target_kind: issue
+    target_id: issue.place-of-commencement-and-mortgage-county
+  - relation: affects
+    target_kind: issue
+    target_id: issue.mortgage-action-scope-and-default-reference
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-east-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-east-pd-19-to-20-civil-part-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-east-pd-41-mortgage-commencement
+completeness_items:
+  - Every designated East Region court location.
+  - Rule 13.1.01 (3) basis.
+  - Land-location and geographic-county routing.
+limits:
+  - >-
+    This room does not classify a mortgage claim, locate land, identify a
+    geographic county, or select a court location on particular facts.
+  - >-
+    It does not prepare, issue, file, commence, transfer, or adjudicate a
+    mortgage proceeding.
+coverage: reviewed
+as_of_date: 2025-06-30
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/practice-direction-for-the-east-region/#H_Designated_Counties_for_the_Commencement_of_Mortgage_Proceedings_under_Rule_131013

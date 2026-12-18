@@ -1,0 +1,59 @@
+issue_id: issue.trial-or-appeal-property-view
+name: Trial or appeal property view
+scope: >-
+  Rule 52.05's power to inspect relevant property or the place where the cause
+  of action arose during a trial or appeal, with parties or lawyers present.
+aliases:
+  - Rule 52.05 view by judge or jury
+  - trial inspect property in dispute
+  - visit place where cause of action arose
+  - appellate court property view parties lawyers present
+stages:
+  - trial
+  - appeal hearing
+postures:
+  - a property question arises in the action
+  - inspection of the place where the cause of action arose is considered
+  - the action is tried by judge alone or judge and jury
+  - the court is hearing an appeal
+entry_cues:
+  - property concerning a question in the action
+  - place where cause of action arose
+  - judge or judge and jury
+  - court hearing appeal
+  - parties or lawyers present
+governing_tests:
+  - Is the proceeding at trial or an appeal hearing?
+  - Is a judge alone or a judge and jury trying the action?
+  - What property question arises in the action?
+  - Is inspection proposed for that property or the place where the cause arose?
+  - Will the parties or their lawyers be present?
+factual_forks:
+  - The trial power applies to both judge-alone and jury actions.
+  - The appellate court has the same inspection route during an appeal hearing.
+  - The object may be relevant property or the place where the cause arose.
+  - The inspection occurs in the presence of the parties or their lawyers.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.trial-and-evidence
+  - relation: affects
+    target_kind: issue
+    target_id: issue.property-inspection-order
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-52.05
+completeness_items:
+  - Trial, appeal, judge-alone, jury, property, cause-location, and presence elements.
+limits:
+  - >-
+    This room does not determine whether a question arises concerning property,
+    where a cause arose, whether inspection should occur, or evidentiary effect.
+  - >-
+    It does not arrange or conduct a view, determine access, make findings from
+    an inspection, or apply separate discovery-inspection standards.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK502

@@ -1,0 +1,43 @@
+issue_id: issue.prescribed-form-use-and-reference
+name: Prescribed form use and reference
+scope: >-
+  Required use, permissible variation, and numbered Table of Forms references
+  under Rule 1.06, without supplying form content.
+aliases:
+  - prescribed Rules form applicable variations circumstances require
+  - numbered form Table of Forms Ontario court forms website
+  - Rule 1.06 forms
+stages:
+  - identifying the applicable prescribed form
+postures:
+  - a Rules provision calls for a numbered form
+  - circumstances may require a variation
+entry_cues:
+  - prescribed form must be used
+  - form reference by number
+  - Table of Forms
+governing_tests:
+  - Is a prescribed form applicable?
+  - What variation do the circumstances require?
+  - Which Table of Forms entry corresponds to the cited number?
+factual_forks:
+  - Applicability requires use of the prescribed form, with circumstance-driven variation permitted.
+  - A numbered reference points to the corresponding Table of Forms entry.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.forms-and-filing
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-1.06
+completeness_items:
+  - Applicable use, variation, and numbered-reference rules in Rule 1.06.
+limits:
+  - >-
+    This room does not identify or reproduce a form, decide applicability or
+    variation, populate content, or confirm filing acceptance.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK7

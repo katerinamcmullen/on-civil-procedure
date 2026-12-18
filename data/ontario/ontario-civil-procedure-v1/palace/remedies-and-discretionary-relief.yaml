@@ -1,0 +1,65 @@
+issue_id: issue.remedies-and-discretionary-relief
+name: Remedies and discretionary relief
+scope: >-
+  Questions about requesting procedural or discretionary relief in an Ontario
+  Superior Court civil proceeding, including relief connected with default,
+  non-compliance, preservation, an existing order, a stay, or enforcement.
+aliases:
+  - relief from default or non-compliance
+  - set aside vary or stay
+  - injunction or preservation order
+  - discretionary court relief
+stages:
+  - throughout the proceeding
+  - post-decision
+  - enforcement
+postures:
+  - a motion or application for relief is being considered
+  - default or procedural non-compliance has occurred
+  - temporary or preservative relief is contemplated
+  - relief concerning an existing order or enforcement step is sought
+entry_cues:
+  - what event, default, non-compliance, or order the requested relief concerns
+  - whether the request would be made by motion or application
+  - whether relief from a default step is being considered
+  - whether temporary, preservative, corrective, or final relief is described
+  - whether a stay, compliance, contempt, or enforcement concern is involved
+rule_groups:
+  - "2"
+  - "2.1"
+  - "2.2"
+  - "20"
+  - "21"
+  - "22"
+  - "23"
+  - "24"
+  - "40"
+  - "41"
+  - "42"
+  - "43"
+  - "44"
+  - "45"
+edges:
+  - relation: affects
+    target_kind: issue
+    target_id: issue.motions-and-applications
+  - relation: affects
+    target_kind: issue
+    target_id: issue.pleadings-and-default
+  - relation: affects
+    target_kind: issue
+    target_id: issue.enforcement
+limits:
+  - >-
+    This room does not decide whether relief is available, which procedural
+    vehicle or decision-maker is proper, what legal test applies, or whether
+    urgency, notice, evidence, terms, or an undertaking is sufficient.
+  - >-
+    It does not recommend a remedy, assess discretion or merits, predict an
+    outcome, draft requested relief, or determine the effect of an existing
+    order, stay, default, or enforcement step.
+coverage: skeleton
+as_of_date: 2026-07-30
+verified_on: 2026-08-04
+verification_status: needs_review
+official_source: https://www.ontario.ca/laws/regulation/900194

@@ -1,0 +1,53 @@
+issue_id: issue.summary-judgment-trial-order-facts-and-expedited-route
+name: Summary-judgment trial order, facts, and expedited route
+scope: >-
+  Trial framing after refused or partial summary judgment and the trial effect
+  of facts specified as undisputed under Rule 20.05 (1) and (3).
+aliases:
+  - summary judgment refused partial proceed trial expeditiously
+  - specify undisputed material facts define trial issues
+  - specified facts deemed established prevent injustice
+stages:
+  - moving from summary judgment to trial
+  - applying the summary-judgment order at trial
+postures:
+  - summary judgment was refused or granted only in part
+  - undisputed facts or trial issues can be framed
+  - the trial judge considers departing from specified facts
+entry_cues:
+  - expedited trial order
+  - material facts not in dispute
+  - issues defined for trial
+  - deemed established unless injustice
+governing_tests:
+  - Was summary judgment refused or only partly granted?
+  - Which material facts and trial issues did the court specify?
+  - Would treating a specified fact as established cause injustice at trial?
+factual_forks:
+  - The court may frame both undisputed facts and disputed trial issues.
+  - Specified facts bind at trial unless the trial judge prevents injustice.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.summary-judgment-genuine-issue-and-agreed-determination
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.summary-judgment-trial-discovery-and-motion-directions
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-20.05
+completeness_items:
+  - Refusal, partial judgment, fact specification, issue definition, and expedition.
+  - Deemed establishment at trial and the injustice exception.
+limits:
+  - >-
+    This room does not decide the summary-judgment motion, identify undisputed
+    facts, define trial issues, assess expedition, or determine injustice.
+  - >-
+    It does not schedule or conduct a trial, find facts, grant judgment, alter
+    a prior order, or make an order.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK176

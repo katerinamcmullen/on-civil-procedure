@@ -1,0 +1,54 @@
+issue_id: issue.person-sought-vexatious-litigant-order
+name: Person-sought vexatious litigant order
+scope: >-
+  Motion or application route, notice contents, service, and displaced ordinary
+  motion and application rules under Rule 2.2.03.
+aliases:
+  - seek vexatious litigant order by motion or application
+  - ongoing proceeding party route versus new Superior Court application
+  - best efforts Ontario proceedings decisions service
+stages:
+  - commencing a person-sought Rule 2.2 matter
+postures:
+  - one party seeks an order against another in an ongoing proceeding
+  - the order is sought in another circumstance by application
+entry_cues:
+  - notice grounds and known proceeding history
+  - serve potential subject and parties to listed ongoing proceedings
+  - service on subject cannot be dispensed with
+  - Rules 37 38 and 39 ordinarily displaced
+governing_tests:
+  - Does the ongoing-party motion route or other-case application route apply?
+  - Does the notice state grounds and best-efforts proceeding and decision information?
+  - Was every required person served and proof filed?
+  - Is an attempted service dispensation directed at the potential subject?
+  - Has Rule 2.2 or a court order restored an otherwise displaced ordinary rule?
+factual_forks:
+  - Party-versus-party relief in an ongoing proceeding uses a motion; other cases use a Superior Court application.
+  - Service on the potential subject cannot be dispensed with.
+  - Rules 37, 38, and 39 do not apply unless Rule 2.2 or an order says otherwise.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.vexatious-litigant-order-terms-and-initiation
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.vexatious-litigant-response-and-reply
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-2.2.03
+completeness_items:
+  - Motion and application commencement under subrules 2.2.03 (1) to (3).
+  - Notice information and recipients under subrules 2.2.03 (4) and (5).
+  - Protected service and displaced rules under subrules 2.2.03 (6) and (7).
+limits:
+  - >-
+    This room does not choose a route, assess grounds or best efforts, search
+    proceeding history, validate service, or interpret an external statute.
+  - >-
+    It does not issue, serve, file, or adjudicate a notice.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK21

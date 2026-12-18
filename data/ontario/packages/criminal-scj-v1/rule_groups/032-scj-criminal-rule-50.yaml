@@ -1,0 +1,1363 @@
+rule_group_id: rule-group.scj-criminal-rules-50
+authority_id: authority.scj-criminal-rules
+number: '50'
+title: Application for Reduction of Parole Ineligibility
+order: 32
+status: in_force
+official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+provisions:
+- number: '50.01'
+  title: Interpretation
+  order: 188
+  status: in_force
+  text: |-
+    50.01 In this rule, unless context requires otherwise,
+    applicant means a person who makes an application and includes counsel acting for that person; (requérant)
+    application means an application for the reduction in the number of years of imprisonment without eligibility for parole made under subsection 745.6(1) of the Criminal Code; (demande)
+    Attorney General means the Attorney General of Ontario and includes counsel acting for the Attorney General; (procureur général)
+    case management hearing means a hearing held before the jury is empanelled to hear the application; (audience sur la gestion de l’instance)
+    Chief Justice means the Chief Justice of the Superior Court of Justice (Ontario); (juge en chef)
+    clerk of the court means clerk of the Superior Court of Justice and includes the Registrar and local registrars of the Superior Court of Justice; (greffier)
+    Commissioner means the Commissioner of Corrections appointed pursuant to subsection 6(1) of the Corrections and Conditional Release Act; (commissaire)
+    institutional head in relation to a penitentiary, means the person who is normally in charge of the penitentiary. (Version anglaise seulement)
+    judge means a judge of the Superior Court of Justice (Ontario); (juge)
+    presiding judge means the judge who is designated by the Chief Justice under subsection 745.61(5) of the Code to empanel a jury. (juge qui préside)
+  text_sha256: 47ec04262020e7b8cef8d355340047e5b84cce3f25a0cad135839de4a3e31229
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+  root_source_lines:
+  - 1
+  passages:
+  - key: definition-applicant
+    kind: definition
+    label: applicant
+    pinpoint: rule 50.01, definition “applicant”
+    text: applicant means a person who makes an application and includes counsel acting for that person;
+      (requérant)
+    text_sha256: 1536ae21427aa0953e1bbc1d3d688666e2ad7c04234bcfe432db8acce13afa72
+    source_lines:
+    - 2
+  - key: definition-application
+    kind: definition
+    label: application
+    pinpoint: rule 50.01, definition “application”
+    text: application means an application for the reduction in the number of years of imprisonment without
+      eligibility for parole made under subsection 745.6(1) of the Criminal Code; (demande)
+    text_sha256: 7014fc8d18af73df430e691ce80e6956b1b1c814c0908f4f5b922f125ea008ed
+    source_lines:
+    - 3
+  - key: definition-attorney-general
+    kind: definition
+    label: Attorney General
+    pinpoint: rule 50.01, definition “Attorney General”
+    text: Attorney General means the Attorney General of Ontario and includes counsel acting for the Attorney
+      General; (procureur général)
+    text_sha256: 09a7daee08926eb9b17deeb0fa8536003e49b46cb4de4b33a0bd2fa3c8e2d7fe
+    source_lines:
+    - 4
+  - key: definition-case-management-hearing
+    kind: definition
+    label: case management hearing
+    pinpoint: rule 50.01, definition “case management hearing”
+    text: case management hearing means a hearing held before the jury is empanelled to hear the application;
+      (audience sur la gestion de l’instance)
+    text_sha256: e30e56e01f80fa477dbd1a3e029d95bd2dbc4f9c31986e2880c3b10bd0037972
+    source_lines:
+    - 5
+  - key: definition-chief-justice
+    kind: definition
+    label: Chief Justice
+    pinpoint: rule 50.01, definition “Chief Justice”
+    text: Chief Justice means the Chief Justice of the Superior Court of Justice (Ontario); (juge en chef)
+    text_sha256: 241c9336cf042f4c4d238373881b321e34f98107d2c1da811feaf149e6d49ba6
+    source_lines:
+    - 6
+  - key: definition-clerk-of-the-court
+    kind: definition
+    label: clerk of the court
+    pinpoint: rule 50.01, definition “clerk of the court”
+    text: clerk of the court means clerk of the Superior Court of Justice and includes the Registrar and
+      local registrars of the Superior Court of Justice; (greffier)
+    text_sha256: 193f03f4108d82cf007227d343ee9cd0a6ecbb020fc0baf82137a491d54e07bf
+    source_lines:
+    - 7
+  - key: definition-commissioner
+    kind: definition
+    label: Commissioner
+    pinpoint: rule 50.01, definition “Commissioner”
+    text: |-
+      Commissioner means the Commissioner of Corrections appointed pursuant to subsection 6(1) of the Corrections and Conditional Release Act; (commissaire)
+      institutional head in relation to a penitentiary, means the person who is normally in charge of the penitentiary. (Version anglaise seulement)
+    text_sha256: f2e5ecd3c704e30b74118e4b309fa28f13140dbf3104da3e237dcff373f8b3a6
+    source_lines:
+    - 8
+    - 9
+  - key: definition-judge
+    kind: definition
+    label: judge
+    pinpoint: rule 50.01, definition “judge”
+    text: judge means a judge of the Superior Court of Justice (Ontario); (juge)
+    text_sha256: 638f17843c4d2bc8127dc5b92b48818a79fb4f56d9c4345bcef7c5970799f8fb
+    source_lines:
+    - 10
+  - key: definition-presiding-judge
+    kind: definition
+    label: presiding judge
+    pinpoint: rule 50.01, definition “presiding judge”
+    text: presiding judge means the judge who is designated by the Chief Justice under subsection 745.61(5)
+      of the Code to empanel a jury. (juge qui préside)
+    text_sha256: 73287ea4799ef7ce12a66bd06625734f4522b8f150bc7e0f9bab3e937963d578
+    source_lines:
+    - 11
+- number: '50.02'
+  title: Application of the Rule
+  order: 189
+  status: in_force
+  text: |-
+    Filing and Contents of Application
+    50.02 (1) The application shall be in Form 20 of the schedule and shall include the following information:
+    (a) the applicant’s full name and date of birth;
+    (b) the name and address of the institution where the applicant is currently detained;
+    (c) the offence for which the applicant was convicted, the date of the offence, the date that the applicant was convicted of the offence, the place of trial where the applicant was convicted of the offence, the sentence and the date of sentencing;
+    (d) if the applicant was convicted of more than one murder, the reasons why subsection 745.6(2) of the Code does not apply to the application;
+    (e) the number of years of imprisonment without eligibility for parole imposed upon the applicant;
+    (f) the number of years of imprisonment served by the applicant on the date of the application;
+    (g) all relevant information, including judicial orders and reasons, pertaining to any previous application made by the applicant;
+    (h) a statement specifying how the applicant complies with the time limits set out in subsections 745.6(2.1) to (2.7) of the Code as well as any reasons for any extension of the time limits being sought;
+    (i) the name and address of each institution in which the applicant has been detained since the day of the arrest for the offence for which the applicant was convicted, as well as the date of entry and transfer into each institution;
+    (j) the applicant’s criminal record;
+    (k) if they are reported, the reasons for trial judgment, sentence and any appeal, or the citations for the trial judgment, sentence and any appeal. If reasons are not reported, a summary of the offence for which the applicant was convicted;
+    (l) all grounds relied upon in support of the application and an outline of the evidence the applicant intends to seek to introduce at the hearing before the jury, stated precisely and concisely; and,
+    (m) the name and address of counsel for the applicant, if represented, and the applicant’s address and email address for service.
+    Affidavit
+    (2) The application shall be accompanied by an affidavit of the applicant in Form 21 of the schedule.
+    Other Written Evidence
+    (3) The application shall include any other written evidence, including any report made available to the applicant by Correctional Service Canada or other correctional authorities.
+  text_sha256: 8fb536c55fc86264211a027990d0774399c68d826596dbfeb873c7bfd92d12ff
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 50.02 (1)
+    heading: Filing and Contents of Application
+    heading_source_line: 1
+    text: '50.02 (1) The application shall be in Form 20 of the schedule and shall include the following
+      information:'
+    text_sha256: b1be4f1fcb2ef1266b335a0b49760722a328a98612867967630faa77b5f24ab2
+    source_lines:
+    - 2
+  - key: subrule-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1
+    pinpoint: rule 50.02 (1) (a)
+    text: (a) the applicant’s full name and date of birth;
+    text_sha256: b26f68132e2ea8496398debce087e372c269e78daeb422e0ccfee6f440514912
+    source_lines:
+    - 3
+  - key: subrule-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1
+    pinpoint: rule 50.02 (1) (b)
+    text: (b) the name and address of the institution where the applicant is currently detained;
+    text_sha256: 1030d0ed73dc7ed2eb88760b1fae2c079494e953b478110d95ad1d62d0adf4b4
+    source_lines:
+    - 4
+  - key: subrule-1.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-1
+    pinpoint: rule 50.02 (1) (c)
+    text: (c) the offence for which the applicant was convicted, the date of the offence, the date that
+      the applicant was convicted of the offence, the place of trial where the applicant was convicted
+      of the offence, the sentence and the date of sentencing;
+    text_sha256: 0a9e6096a64201c6a126049f1d81ebddb1b7d5d6f2dffe1ed7bb127fe89fe983
+    source_lines:
+    - 5
+  - key: subrule-1.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-1
+    pinpoint: rule 50.02 (1) (d)
+    text: (d) if the applicant was convicted of more than one murder, the reasons why subsection 745.6(2)
+      of the Code does not apply to the application;
+    text_sha256: 87e740a17aae2b910e0571771776ff44dfb8359a54f201e35233c833dde43844
+    source_lines:
+    - 6
+  - key: subrule-1.clause-e
+    kind: clause
+    label: (e)
+    parent_key: subrule-1
+    pinpoint: rule 50.02 (1) (e)
+    text: (e) the number of years of imprisonment without eligibility for parole imposed upon the applicant;
+    text_sha256: c563a5ce7540e09b74f740e39b96eee1f25f4d97f632f16ee12eca47d0158a63
+    source_lines:
+    - 7
+  - key: subrule-1.clause-f
+    kind: clause
+    label: (f)
+    parent_key: subrule-1
+    pinpoint: rule 50.02 (1) (f)
+    text: (f) the number of years of imprisonment served by the applicant on the date of the application;
+    text_sha256: 5757e1c0e5e1379b0787edee840fa6a537496477078fe88ace75468746792c0f
+    source_lines:
+    - 8
+  - key: subrule-1.clause-g
+    kind: clause
+    label: (g)
+    parent_key: subrule-1
+    pinpoint: rule 50.02 (1) (g)
+    text: (g) all relevant information, including judicial orders and reasons, pertaining to any previous
+      application made by the applicant;
+    text_sha256: 2bf6a7046909993b9f61c0149b80824f75bf2b9b84c8f23fe6fba8ea8665a0f7
+    source_lines:
+    - 9
+  - key: subrule-1.clause-h
+    kind: clause
+    label: (h)
+    parent_key: subrule-1
+    pinpoint: rule 50.02 (1) (h)
+    text: (h) a statement specifying how the applicant complies with the time limits set out in subsections
+      745.6(2.1) to (2.7) of the Code as well as any reasons for any extension of the time limits being
+      sought;
+    text_sha256: 0bb296956843c1dcff4adf259893a7612cec6d11483baafdf113f2f47d1bb1fc
+    source_lines:
+    - 10
+  - key: subrule-1.clause-i
+    kind: clause
+    label: (i)
+    parent_key: subrule-1
+    pinpoint: rule 50.02 (1) (i)
+    text: (i) the name and address of each institution in which the applicant has been detained since
+      the day of the arrest for the offence for which the applicant was convicted, as well as the date
+      of entry and transfer into each institution;
+    text_sha256: 829d5e38b61c0ac221641a410b6ea5095de3c08688019570f28d1ce33547ffdd
+    source_lines:
+    - 11
+  - key: subrule-1.clause-j
+    kind: clause
+    label: (j)
+    parent_key: subrule-1
+    pinpoint: rule 50.02 (1) (j)
+    text: (j) the applicant’s criminal record;
+    text_sha256: be071a3f491b9459915e5b3310e551eafb07af73e1114627cbb35d4c30419a1d
+    source_lines:
+    - 12
+  - key: subrule-1.clause-k
+    kind: clause
+    label: (k)
+    parent_key: subrule-1
+    pinpoint: rule 50.02 (1) (k)
+    text: (k) if they are reported, the reasons for trial judgment, sentence and any appeal, or the citations
+      for the trial judgment, sentence and any appeal. If reasons are not reported, a summary of the offence
+      for which the applicant was convicted;
+    text_sha256: e29e2d9e0b0812f5a23c09c6538a2d5410fc7796581858bf1d3b698def2b5b0c
+    source_lines:
+    - 13
+  - key: subrule-1.clause-l
+    kind: clause
+    label: (l)
+    parent_key: subrule-1
+    pinpoint: rule 50.02 (1) (l)
+    text: (l) all grounds relied upon in support of the application and an outline of the evidence the
+      applicant intends to seek to introduce at the hearing before the jury, stated precisely and concisely;
+      and,
+    text_sha256: b08fb9f91773e3fa810a7a388551033a9829eb57f92f0137468492a9739e5682
+    source_lines:
+    - 14
+  - key: subrule-1.clause-m
+    kind: clause
+    label: (m)
+    parent_key: subrule-1
+    pinpoint: rule 50.02 (1) (m)
+    text: (m) the name and address of counsel for the applicant, if represented, and the applicant’s address
+      and email address for service.
+    text_sha256: 83af64d400323e02759ee4c1bb496092ec0a465dbe39282331c56e98f60708c4
+    source_lines:
+    - 15
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 50.02 (2)
+    heading: Affidavit
+    heading_source_line: 16
+    text: (2) The application shall be accompanied by an affidavit of the applicant in Form 21 of the
+      schedule.
+    text_sha256: b0972026780c3a2470ac04625c23628e25acb784e7deeeed473844f8717f0ffc
+    source_lines:
+    - 17
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 50.02 (3)
+    heading: Other Written Evidence
+    heading_source_line: 18
+    text: (3) The application shall include any other written evidence, including any report made available
+      to the applicant by Correctional Service Canada or other correctional authorities.
+    text_sha256: 7e49d31b21a8bc71ce4ea4d629fb1ef84b7e8a2afd9ada65411ab5275e5e6230
+    source_lines:
+    - 19
+- number: '50.03'
+  title: Service And Filing of Notice
+  order: 190
+  status: in_force
+  text: |-
+    Service to Chief Justice
+    50.03 (1) The applicant shall serve an application on the Chief Justice by email to SCJOfficeoftheChiefJustice.Mail@ontario.ca.
+    (2) Where an applicant does not have legal counsel and does not have access to email, the applicant may serve an application on the Chief Justice at Osgoode Hall, 130 Queen Street West, Toronto, Ontario, M5H 2N5 by registered mail.
+    Service on Other Parties
+    (3) The applicant shall also serve a copy of the application on
+    (a) the Crown Attorney in the location where the applicant’s trial took place, who shall receive it on behalf of the Attorney General;
+    (b) the Commissioner, at Correctional Service of Canada, 340 Laurier Avenue West, 9B-18, Ottawa, Ontario K1A 0P9; and,
+    (c) the institutional head of the penitentiary where the applicant is detained.
+    (4) The application shall be served on each party by registered mail, unless a party or the parties consent to receiving the application by email or any other electronic means agreed to.
+    Date of effective service
+    (5) Where the application is served by registered mail, it is deemed to be effective on the fifth day after the day on which it is mailed.
+    (6) Where the application is served electronically, it is deemed to be effective on the day it is sent, except where it is sent after 4 p.m. or at any time on a holiday, in which case it is deemed to have been made on the next day that is not a holiday.
+    Proof of service
+    (7) Proof of service of an application shall be established by the person who effected the service by emailing a copy of Form 7 (Affidavit of Service) in the schedule to the Criminal Proceedings Rules for the Superior Court of Justice (Ontario) to the Chief Justice, unless the applicant does not have legal counsel and does not have access to email, in which case proof of service may be established by mailing a copy of Form 7 (Affidavit of Service) to the Chief Justice.
+  text_sha256: f2b3c3738b6686bad7aaaf0198a38c3a20fbca273b718457131ae2a18aaaab08
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 50.03 (1)
+    heading: Service to Chief Justice
+    heading_source_line: 1
+    text: 50.03 (1) The applicant shall serve an application on the Chief Justice by email to SCJOfficeoftheChiefJustice.Mail@ontario.ca.
+    text_sha256: eea915f840f5f48a835c64ecb6f8d5c1f396a6b0c71994b1a65f46f46345809a
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 50.03 (2)
+    text: (2) Where an applicant does not have legal counsel and does not have access to email, the applicant
+      may serve an application on the Chief Justice at Osgoode Hall, 130 Queen Street West, Toronto, Ontario,
+      M5H 2N5 by registered mail.
+    text_sha256: 0e3d591c29674d8657ba91b85bd86ad75a141423bb4f7e18fbed9cb49cb4b7f0
+    source_lines:
+    - 3
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 50.03 (3)
+    heading: Service on Other Parties
+    heading_source_line: 4
+    text: (3) The applicant shall also serve a copy of the application on
+    text_sha256: de3f44f0b16058a8a3ce67938cfdbbd5019f1c562f8458f6699b143b07f6a1c0
+    source_lines:
+    - 5
+  - key: subrule-3.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-3
+    pinpoint: rule 50.03 (3) (a)
+    text: (a) the Crown Attorney in the location where the applicant’s trial took place, who shall receive
+      it on behalf of the Attorney General;
+    text_sha256: 1c44741509b146b1aec0a9c7821ab402ed236ea27db00cd1c1785654b08bb06f
+    source_lines:
+    - 6
+  - key: subrule-3.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-3
+    pinpoint: rule 50.03 (3) (b)
+    text: (b) the Commissioner, at Correctional Service of Canada, 340 Laurier Avenue West, 9B-18, Ottawa,
+      Ontario K1A 0P9; and,
+    text_sha256: a53624fa8d59c115cd64c8fcd3a8ee83f2ce9a28661e1050b1d227a52e123762
+    source_lines:
+    - 7
+  - key: subrule-3.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-3
+    pinpoint: rule 50.03 (3) (c)
+    text: (c) the institutional head of the penitentiary where the applicant is detained.
+    text_sha256: bee82750abf3198b7db24066dc6cfd9b36928e33400280e08c3c5f04ebc0d7e1
+    source_lines:
+    - 8
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 50.03 (4)
+    text: (4) The application shall be served on each party by registered mail, unless a party or the
+      parties consent to receiving the application by email or any other electronic means agreed to.
+    text_sha256: bb255e8468ee619f2947e772b15650b596376db5a2399d5227259ff6fc693991
+    source_lines:
+    - 9
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 50.03 (5)
+    heading: Date of effective service
+    heading_source_line: 10
+    text: (5) Where the application is served by registered mail, it is deemed to be effective on the
+      fifth day after the day on which it is mailed.
+    text_sha256: b5df6d56f7825c0c4ab3420f2c4b0353adcb54adc47ed886d67997df4668a58c
+    source_lines:
+    - 11
+  - key: subrule-6
+    kind: subrule
+    label: (6)
+    pinpoint: rule 50.03 (6)
+    text: (6) Where the application is served electronically, it is deemed to be effective on the day
+      it is sent, except where it is sent after 4 p.m. or at any time on a holiday, in which case it is
+      deemed to have been made on the next day that is not a holiday.
+    text_sha256: 37a6f46ea190fe232015e6478d951c52e8f387137c2bedd8dcb2f56d81dd0165
+    source_lines:
+    - 12
+  - key: subrule-7
+    kind: subrule
+    label: (7)
+    pinpoint: rule 50.03 (7)
+    heading: Proof of service
+    heading_source_line: 13
+    text: (7) Proof of service of an application shall be established by the person who effected the service
+      by emailing a copy of Form 7 (Affidavit of Service) in the schedule to the Criminal Proceedings
+      Rules for the Superior Court of Justice (Ontario) to the Chief Justice, unless the applicant does
+      not have legal counsel and does not have access to email, in which case proof of service may be
+      established by mailing a copy of Form 7 (Affidavit of Service) to the Chief Justice.
+    text_sha256: f7ef72f45aeaa1511108b8588e5b84f06bcaa175c5ce48f4ea7731720b8d31fb
+    source_lines:
+    - 14
+- number: '50.04'
+  title: Judicial Screening Under Section 745.61 of the Criminal Code
+  order: 191
+  status: in_force
+  text: |-
+    Designation of judge
+    50.04 (1) On receipt of an application, the Chief Justice shall notify the following persons of their determination as to whether they will conduct a judicial screening under subsection 745.61(1) of the Criminal Code or designate a judge in writing to do so:
+    (a) the applicant;
+    (b) the Crown Attorney in the location where the applicant’s trial took place, who shall receive notice on behalf of the Attorney General;
+    (c) the Commissioner at Correctional Service of Canada, 340 Laurier Avenue West, 9B-18, Ottawa, Ontario K1A 0P9; and
+    (d) the institutional head of the penitentiary where the applicant is detained.
+    Eligibility
+    (2) The Chief Justice or the judge conducting the judicial screening shall determine whether the applicant is eligible to apply for judicial review, in accordance with the criteria set out in section 745.6 of the Criminal Code.
+    Submission of Written Evidence by Attorney General
+    (3) The Attorney General may, within 120 days after the day on which the notification referred to in subrule 50.04(1) is received, submit any written evidence under paragraph 745.61(1)(c) of the Criminal Code to be considered at the judicial screening.
+    Report
+    (4) The material of the Attorney General may include any report made available to the Attorney General by Correctional Service of Canada or any other correctional authorities.
+    Service of Evidence
+    (5) The material referred to in subrules 50.04(3) and 50.04(4) shall be served on the following persons, in accordance with rule 50.03:
+    (a) the Chief Justice or the judge;
+    (b) the applicant;
+    (c) the Commissioner at Correctional Service of Canada, 340 Laurier Avenue West, 9B-18, Ottawa, Ontario, K1A 0P9; and,
+    (d) the institutional head of the penitentiary where the applicant is in custody.
+    Deadline for Report
+    (6) Correctional Service of Canada or other correctional authorities may, within 120 days after the day on which the notification referred to in subrule 50.04(1) is received, submit any report under paragraph 745.61(1)(b) of the Criminal Code to be considered at the judicial screening.
+    Service of Report
+    (7) The report referred to in subrule 50.04(6) shall be served, in accordance with rule 50.03, on the following persons:
+    (a) the Chief Justice or the judge;
+    (b) the applicant; and
+    (c) the Crown Attorney in the location where the applicant’s trial took place, who shall receive it on behalf of the Attorney General.
+    Judicial Screening to be on the Basis of Written Material Unless Otherwise Ordered
+    (8) Unless otherwise ordered by the Chief Justice or the judge conducting the judicial screening, the decision on the judicial screening of the application will be based entirely on the written material submitted by the applicant, the Attorney General and Correctional Service Canada or other correctional authorities.
+    Granting Judicial Screening Application
+    (9) If the Chief Justice or the judge determines that the applicant has established their eligibility to apply for judicial review and that there is sufficient merit to warrant empanelling a jury in accordance with the Criminal Code, the Chief Justice or the judge conducting the judicial screening shall grant the application for judicial screening and may issue reasons for their decision.
+    Dismissal of Application
+    (10) If the Chief Justice or the judge determines that the applicant has not established their eligibility to apply for judicial review or there is not sufficient merit to warrant empanelling a jury in accordance with the Criminal Code, the Chief Justice or the judge conducting the judicial screening shall dismiss the application with reasons and may render a decision under subsection 745.61(3) of the Criminal Code.
+    Notification of Decision
+    (11) The Chief Justice or the judge shall notify the following persons of their decision to grant or dismiss the application:
+    (a) the applicant;
+    (b) the Crown Attorney in the location where the applicant’s trial took place, who shall receive it on behalf of the Attorney General;
+    (c) the Commissioner at Correctional Service of Canada, 340 Laurier Avenue West, 9B-18, Ottawa, Ontario K1A 0P9; and
+    (d) the institutional head of the penitentiary where the applicant is in custody.
+    Notification to Chief Justice
+    (12) If the decision has been made by a judge conducting the judicial screening, the judge shall notify the Chief Justice of their decision.
+    (13) If the Chief Justice or the judge grants the application for judicial screening, they shall make an order that a parole eligibility report be prepared in respect of the applicant, containing the information set out in subrule 50.07(2) and having regard to the criteria referred to in subsection 745.63(1) of the Criminal Code.
+  text_sha256: e5dead07c33c6451370f5a620a9933159687ba71fae85014ed140dcc48853e59
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 50.04 (1)
+    heading: Designation of judge
+    heading_source_line: 1
+    text: '50.04 (1) On receipt of an application, the Chief Justice shall notify the following persons
+      of their determination as to whether they will conduct a judicial screening under subsection 745.61(1)
+      of the Criminal Code or designate a judge in writing to do so:'
+    text_sha256: 945ecf5ea4557cf9f0c92c1c5a8655760709a8efdfad729a2153fa47325b07b5
+    source_lines:
+    - 2
+  - key: subrule-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1
+    pinpoint: rule 50.04 (1) (a)
+    text: (a) the applicant;
+    text_sha256: 04f8fab092285e7225fbb563f767ba89d792af9b3c6ed38f256a3910d5b6b92e
+    source_lines:
+    - 3
+  - key: subrule-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1
+    pinpoint: rule 50.04 (1) (b)
+    text: (b) the Crown Attorney in the location where the applicant’s trial took place, who shall receive
+      notice on behalf of the Attorney General;
+    text_sha256: cb604018bb0b3e2f8b9aae4c0eab1ffaa2046e2d870a4f26933aa75d7e7bb0cd
+    source_lines:
+    - 4
+  - key: subrule-1.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-1
+    pinpoint: rule 50.04 (1) (c)
+    text: (c) the Commissioner at Correctional Service of Canada, 340 Laurier Avenue West, 9B-18, Ottawa,
+      Ontario K1A 0P9; and
+    text_sha256: 450b6004ab807730d6574f0f311821023361883808fb5615b36f8f6c4ce82602
+    source_lines:
+    - 5
+  - key: subrule-1.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-1
+    pinpoint: rule 50.04 (1) (d)
+    text: (d) the institutional head of the penitentiary where the applicant is detained.
+    text_sha256: 34a9669f013b0873a13ee118e236a87b2ec24e4ca9cc5992e730c87a662e53f4
+    source_lines:
+    - 6
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 50.04 (2)
+    heading: Eligibility
+    heading_source_line: 7
+    text: (2) The Chief Justice or the judge conducting the judicial screening shall determine whether
+      the applicant is eligible to apply for judicial review, in accordance with the criteria set out
+      in section 745.6 of the Criminal Code.
+    text_sha256: f033da7b4d93a70d8a8927becfb494f5bf10169b3a184d2af1afd19fcc199b0c
+    source_lines:
+    - 8
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 50.04 (3)
+    heading: Submission of Written Evidence by Attorney General
+    heading_source_line: 9
+    text: (3) The Attorney General may, within 120 days after the day on which the notification referred
+      to in subrule 50.04(1) is received, submit any written evidence under paragraph 745.61(1)(c) of
+      the Criminal Code to be considered at the judicial screening.
+    text_sha256: 3c27cf7dd74d561a719a0fca5d62d38cff079207ffb020c09d02936099726f50
+    source_lines:
+    - 10
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 50.04 (4)
+    heading: Report
+    heading_source_line: 11
+    text: (4) The material of the Attorney General may include any report made available to the Attorney
+      General by Correctional Service of Canada or any other correctional authorities.
+    text_sha256: 52b71213f7f425d7c0aa64e42ddc10de019695bae748c7f66459b2043abb4132
+    source_lines:
+    - 12
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 50.04 (5)
+    heading: Service of Evidence
+    heading_source_line: 13
+    text: '(5) The material referred to in subrules 50.04(3) and 50.04(4) shall be served on the following
+      persons, in accordance with rule 50.03:'
+    text_sha256: 6d06c5779aae60b32927433eb0c8a7a006cfdc4502a4ad02a387f9d34ccb7f3f
+    source_lines:
+    - 14
+  - key: subrule-5.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-5
+    pinpoint: rule 50.04 (5) (a)
+    text: (a) the Chief Justice or the judge;
+    text_sha256: e8ac3ae5fd70a96ca9be30984311e3d8313a8f1f808d726c40f150a1a019a0ea
+    source_lines:
+    - 15
+  - key: subrule-5.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-5
+    pinpoint: rule 50.04 (5) (b)
+    text: (b) the applicant;
+    text_sha256: c4f92509424b55ddf7018b105e3dc1c0c392e46d1443980ebb71140c9ca38276
+    source_lines:
+    - 16
+  - key: subrule-5.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-5
+    pinpoint: rule 50.04 (5) (c)
+    text: (c) the Commissioner at Correctional Service of Canada, 340 Laurier Avenue West, 9B-18, Ottawa,
+      Ontario, K1A 0P9; and,
+    text_sha256: 305eb2db7bff101c4843e1924b48b477c976717bfceb2a5cc27f592db7c53bca
+    source_lines:
+    - 17
+  - key: subrule-5.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-5
+    pinpoint: rule 50.04 (5) (d)
+    text: (d) the institutional head of the penitentiary where the applicant is in custody.
+    text_sha256: 9eaa7f2bb341e736699aa52358310a97887b1db9d95421388dbbac037c628bb6
+    source_lines:
+    - 18
+  - key: subrule-6
+    kind: subrule
+    label: (6)
+    pinpoint: rule 50.04 (6)
+    heading: Deadline for Report
+    heading_source_line: 19
+    text: (6) Correctional Service of Canada or other correctional authorities may, within 120 days after
+      the day on which the notification referred to in subrule 50.04(1) is received, submit any report
+      under paragraph 745.61(1)(b) of the Criminal Code to be considered at the judicial screening.
+    text_sha256: c73b2e91c6c123cce431b3faf4f3e8ce94729e4721ec5babbc8fb56ca3334a88
+    source_lines:
+    - 20
+  - key: subrule-7
+    kind: subrule
+    label: (7)
+    pinpoint: rule 50.04 (7)
+    heading: Service of Report
+    heading_source_line: 21
+    text: '(7) The report referred to in subrule 50.04(6) shall be served, in accordance with rule 50.03,
+      on the following persons:'
+    text_sha256: 11fd572d092331b92a19279f18327e7ee50a14238e900383450a277ce68cf28d
+    source_lines:
+    - 22
+  - key: subrule-7.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-7
+    pinpoint: rule 50.04 (7) (a)
+    text: (a) the Chief Justice or the judge;
+    text_sha256: e8ac3ae5fd70a96ca9be30984311e3d8313a8f1f808d726c40f150a1a019a0ea
+    source_lines:
+    - 23
+  - key: subrule-7.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-7
+    pinpoint: rule 50.04 (7) (b)
+    text: (b) the applicant; and
+    text_sha256: 11162df7aa1363d0deda457283ce1f05f984a7fbce8f62ce42ab35386e575d7d
+    source_lines:
+    - 24
+  - key: subrule-7.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-7
+    pinpoint: rule 50.04 (7) (c)
+    text: (c) the Crown Attorney in the location where the applicant’s trial took place, who shall receive
+      it on behalf of the Attorney General.
+    text_sha256: 64f55b75644c1d6e5182f621ec4a2940f16e224aafe02e6e55e3ead1113584ae
+    source_lines:
+    - 25
+  - key: subrule-8
+    kind: subrule
+    label: (8)
+    pinpoint: rule 50.04 (8)
+    heading: Judicial Screening to be on the Basis of Written Material Unless Otherwise Ordered
+    heading_source_line: 26
+    text: (8) Unless otherwise ordered by the Chief Justice or the judge conducting the judicial screening,
+      the decision on the judicial screening of the application will be based entirely on the written
+      material submitted by the applicant, the Attorney General and Correctional Service Canada or other
+      correctional authorities.
+    text_sha256: c96ce5a52fa264bc85c7e3e45e5ee4c12f4425dea73cc56adb7b6b7345136752
+    source_lines:
+    - 27
+  - key: subrule-9
+    kind: subrule
+    label: (9)
+    pinpoint: rule 50.04 (9)
+    heading: Granting Judicial Screening Application
+    heading_source_line: 28
+    text: (9) If the Chief Justice or the judge determines that the applicant has established their eligibility
+      to apply for judicial review and that there is sufficient merit to warrant empanelling a jury in
+      accordance with the Criminal Code, the Chief Justice or the judge conducting the judicial screening
+      shall grant the application for judicial screening and may issue reasons for their decision.
+    text_sha256: cc2d7fda03d4f3dd22823cbc97f7c41d4ed945e7e778044026ef47d40a63f8ea
+    source_lines:
+    - 29
+  - key: subrule-10
+    kind: subrule
+    label: (10)
+    pinpoint: rule 50.04 (10)
+    heading: Dismissal of Application
+    heading_source_line: 30
+    text: (10) If the Chief Justice or the judge determines that the applicant has not established their
+      eligibility to apply for judicial review or there is not sufficient merit to warrant empanelling
+      a jury in accordance with the Criminal Code, the Chief Justice or the judge conducting the judicial
+      screening shall dismiss the application with reasons and may render a decision under subsection
+      745.61(3) of the Criminal Code.
+    text_sha256: e9d004b1f16beb9ca5d2f06093d521ed2ee9c3b6ff439639015d4fbc83748861
+    source_lines:
+    - 31
+  - key: subrule-11
+    kind: subrule
+    label: (11)
+    pinpoint: rule 50.04 (11)
+    heading: Notification of Decision
+    heading_source_line: 32
+    text: '(11) The Chief Justice or the judge shall notify the following persons of their decision to
+      grant or dismiss the application:'
+    text_sha256: 4d179f542a327d7a08c89fd32dba5702452b550c92b05a0ec069da2e05697fb0
+    source_lines:
+    - 33
+  - key: subrule-11.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-11
+    pinpoint: rule 50.04 (11) (a)
+    text: (a) the applicant;
+    text_sha256: 04f8fab092285e7225fbb563f767ba89d792af9b3c6ed38f256a3910d5b6b92e
+    source_lines:
+    - 34
+  - key: subrule-11.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-11
+    pinpoint: rule 50.04 (11) (b)
+    text: (b) the Crown Attorney in the location where the applicant’s trial took place, who shall receive
+      it on behalf of the Attorney General;
+    text_sha256: db70d4057ed6235c86e5605071db77711a4d54c020875281f0da5ac582de38b2
+    source_lines:
+    - 35
+  - key: subrule-11.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-11
+    pinpoint: rule 50.04 (11) (c)
+    text: (c) the Commissioner at Correctional Service of Canada, 340 Laurier Avenue West, 9B-18, Ottawa,
+      Ontario K1A 0P9; and
+    text_sha256: 450b6004ab807730d6574f0f311821023361883808fb5615b36f8f6c4ce82602
+    source_lines:
+    - 36
+  - key: subrule-11.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-11
+    pinpoint: rule 50.04 (11) (d)
+    text: (d) the institutional head of the penitentiary where the applicant is in custody.
+    text_sha256: 9eaa7f2bb341e736699aa52358310a97887b1db9d95421388dbbac037c628bb6
+    source_lines:
+    - 37
+  - key: subrule-12
+    kind: subrule
+    label: (12)
+    pinpoint: rule 50.04 (12)
+    heading: Notification to Chief Justice
+    heading_source_line: 38
+    text: (12) If the decision has been made by a judge conducting the judicial screening, the judge shall
+      notify the Chief Justice of their decision.
+    text_sha256: 7981d341c941f4a0368312d21160793478572fd425966242a186d491f5d8ed58
+    source_lines:
+    - 39
+  - key: subrule-13
+    kind: subrule
+    label: (13)
+    pinpoint: rule 50.04 (13)
+    text: (13) If the Chief Justice or the judge grants the application for judicial screening, they shall
+      make an order that a parole eligibility report be prepared in respect of the applicant, containing
+      the information set out in subrule 50.07(2) and having regard to the criteria referred to in subsection
+      745.63(1) of the Criminal Code.
+    text_sha256: b505affe3021bbe0c831d9b6fe05f2dec5291b476db4109cf5a55cdf9aa53e67
+    source_lines:
+    - 40
+- number: '50.05'
+  title: Designation of Presiding Judge
+  order: 192
+  status: in_force
+  text: |-
+    50.05 (1) If the Chief Justice grants the application for judicial screening in accordance with subrule 50.04(9), the Chief Justice shall designate, in writing, a presiding judge who will empanel a jury to hear the application under subsection 745.61(5) of the Criminal Code.
+    Presiding Judge
+    (2) If the judge grants the application for judicial screening in accordance with subrule 50.04(9), the judge shall be designated by the Chief Justice as the presiding judge who will empanel a jury to hear the application under subsection 745.61(5) of the Criminal Code.
+    Assignment of Another Judge
+    (3) The Chief Justice may decide to assign another presiding judge to empanel a jury under subsection 745.61(5) of the Criminal Code to hear the application. The Chief Justice shall provide notice in writing of the assignment to the applicant and the Attorney General.
+    Place of Hearing
+    (4) The hearing of the application shall be held in the jurisdiction in which the applicant’s trial was held, unless the Chief Justice or the presiding judge orders otherwise.
+  text_sha256: bedabbc68bbcdfc877b70231c05b034aeba71b825803722f2de7fee56c7fee6b
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 50.05 (1)
+    text: 50.05 (1) If the Chief Justice grants the application for judicial screening in accordance with
+      subrule 50.04(9), the Chief Justice shall designate, in writing, a presiding judge who will empanel
+      a jury to hear the application under subsection 745.61(5) of the Criminal Code.
+    text_sha256: 8b7de29d85054674de0b6ed837c5b43d06d2994c9352b1790160eb92deb0828a
+    source_lines:
+    - 1
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 50.05 (2)
+    heading: Presiding Judge
+    heading_source_line: 2
+    text: (2) If the judge grants the application for judicial screening in accordance with subrule 50.04(9),
+      the judge shall be designated by the Chief Justice as the presiding judge who will empanel a jury
+      to hear the application under subsection 745.61(5) of the Criminal Code.
+    text_sha256: c31c2c6872226eaa5b8987cfa04f55782f9334ffe52f35aef64df16116f7f397
+    source_lines:
+    - 3
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 50.05 (3)
+    heading: Assignment of Another Judge
+    heading_source_line: 4
+    text: (3) The Chief Justice may decide to assign another presiding judge to empanel a jury under subsection
+      745.61(5) of the Criminal Code to hear the application. The Chief Justice shall provide notice in
+      writing of the assignment to the applicant and the Attorney General.
+    text_sha256: fd65502ef2a7ecb0dfdd2a592dbf5d211a415e6e487b80754a68073c94cb9266
+    source_lines:
+    - 5
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 50.05 (4)
+    heading: Place of Hearing
+    heading_source_line: 6
+    text: (4) The hearing of the application shall be held in the jurisdiction in which the applicant’s
+      trial was held, unless the Chief Justice or the presiding judge orders otherwise.
+    text_sha256: e441368efe3ca1e82be5414511c20236a12bf61f9ed01c7268e805c6684fec2a
+    source_lines:
+    - 7
+- number: '50.06'
+  title: Case Management Hearings
+  order: 193
+  status: in_force
+  text: |-
+    50.06 (1) The presiding judge shall hold a case management hearing or hearings in connection with the application, and the local clerk of the court shall give written notice of the date and time of the hearing to the applicant and the Attorney General.
+    Place of Hearing
+    (2) A case management hearing shall be held in the jurisdiction in which the jury will be empanelled, unless the presiding judge orders otherwise.
+    Applicant’s Obligation to Attend
+    (3) If evidentiary or other rulings will be made at a case management hearing, the applicant shall attend the hearing either in person or, if the necessary facilities are available and the applicant is able to communicate privately with their counsel during the case management hearing, by video conference.
+    Optional Attendance
+    (4) If evidentiary or other rulings will not be made at a case management hearing, the applicant is not required to attend the hearing but may, at the discretion of the presiding judge, attend the hearing in person or by video conference in accordance with subrule 50.06(3).
+    Information to be Provided
+    (5) At a case management hearing, the applicant and the Attorney General shall inform the presiding judge of
+    (a) any evidence that they intend to present at the hearing of the application and the manner in which they intend to present it; and
+    (b) the names of witnesses, if any, to be called by the parties.
+    Powers of Presiding Judge
+    (6) At a case management hearing, the presiding judge may
+    (a) determine the date and place for the hearing of the application;
+    (b) permit the proof of facts by affidavit;
+    (c) make rulings regarding the admissibility of any evidence, including on any information that a victim may wish to provide at the hearing, having regard to paragraph 745.63(1)(d) and subsection 745.63(1.1) of the Criminal Code;
+    (d) determine any matter or give any directions necessary that may promote a fair and expeditious hearing of the application; and
+    (e) adjourn the hearing, if the presiding judge considers it appropriate, and resume the hearing at a time and place determined by the presiding judge.
+    Deponents’ Attendance at Hearing
+    (7) If the presiding judge makes an order under subrule 50.06(6)(b), the judge may require the attendance of the deponent at a case management hearing or at the hearing of the application, for the purpose of cross-examination on the affidavit.
+  text_sha256: d09bc5fe50500c01fc57ead20a048535c0858d5886f26eaca9cfe47b651c5ff5
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 50.06 (1)
+    text: 50.06 (1) The presiding judge shall hold a case management hearing or hearings in connection
+      with the application, and the local clerk of the court shall give written notice of the date and
+      time of the hearing to the applicant and the Attorney General.
+    text_sha256: 92235a089496f37837d31337b91e3453eb7d9dc4db776362536a371b5108858f
+    source_lines:
+    - 1
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 50.06 (2)
+    heading: Place of Hearing
+    heading_source_line: 2
+    text: (2) A case management hearing shall be held in the jurisdiction in which the jury will be empanelled,
+      unless the presiding judge orders otherwise.
+    text_sha256: 1e6e9a9c52fd3b8d7ef30b693e1aba6ab82f2c48c262b2ea7638ab98bba6e46b
+    source_lines:
+    - 3
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 50.06 (3)
+    heading: Applicant’s Obligation to Attend
+    heading_source_line: 4
+    text: (3) If evidentiary or other rulings will be made at a case management hearing, the applicant
+      shall attend the hearing either in person or, if the necessary facilities are available and the
+      applicant is able to communicate privately with their counsel during the case management hearing,
+      by video conference.
+    text_sha256: a0f09f730eebe70b191ae3cfd5652dc9820a4a764c4ebac3ba35a64dd84a5687
+    source_lines:
+    - 5
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 50.06 (4)
+    heading: Optional Attendance
+    heading_source_line: 6
+    text: (4) If evidentiary or other rulings will not be made at a case management hearing, the applicant
+      is not required to attend the hearing but may, at the discretion of the presiding judge, attend
+      the hearing in person or by video conference in accordance with subrule 50.06(3).
+    text_sha256: 402fe164045e3602564c0623549b171ec9ffc08779c32bf839548b585551f72a
+    source_lines:
+    - 7
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 50.06 (5)
+    heading: Information to be Provided
+    heading_source_line: 8
+    text: (5) At a case management hearing, the applicant and the Attorney General shall inform the presiding
+      judge of
+    text_sha256: dcfe3125630f2b828ba98913261a412c2b76d08c0114c68720b121e4429b9d70
+    source_lines:
+    - 9
+  - key: subrule-5.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-5
+    pinpoint: rule 50.06 (5) (a)
+    text: (a) any evidence that they intend to present at the hearing of the application and the manner
+      in which they intend to present it; and
+    text_sha256: 3dcd2391c906a7cfcb346a3f4e924f417a60a2c0cbca641aff7380205bb7d11c
+    source_lines:
+    - 10
+  - key: subrule-5.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-5
+    pinpoint: rule 50.06 (5) (b)
+    text: (b) the names of witnesses, if any, to be called by the parties.
+    text_sha256: 3c3c8e50175fa6258fba712c0246473b5102291ed5789625f3d8ac4e45c4215a
+    source_lines:
+    - 11
+  - key: subrule-6
+    kind: subrule
+    label: (6)
+    pinpoint: rule 50.06 (6)
+    heading: Powers of Presiding Judge
+    heading_source_line: 12
+    text: (6) At a case management hearing, the presiding judge may
+    text_sha256: 51570750fc8e53c40b75aacd7dc78fd79a13e2e54fba86648826ff9bb77567d9
+    source_lines:
+    - 13
+  - key: subrule-6.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-6
+    pinpoint: rule 50.06 (6) (a)
+    text: (a) determine the date and place for the hearing of the application;
+    text_sha256: e8c023b3a330aaa1137a78ab9e5165ae32b4506aae4c975957ae5874afbeefa9
+    source_lines:
+    - 14
+  - key: subrule-6.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-6
+    pinpoint: rule 50.06 (6) (b)
+    text: (b) permit the proof of facts by affidavit;
+    text_sha256: 83e1cbb5a3ba5eebc499481c1d47bcad7dd41473412e6631f1cb4f0c21681b03
+    source_lines:
+    - 15
+  - key: subrule-6.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-6
+    pinpoint: rule 50.06 (6) (c)
+    text: (c) make rulings regarding the admissibility of any evidence, including on any information that
+      a victim may wish to provide at the hearing, having regard to paragraph 745.63(1)(d) and subsection
+      745.63(1.1) of the Criminal Code;
+    text_sha256: 62c1c0e48baeca6876279c0582ffcebbccbe010c9389f5f2f5d2576291153a99
+    source_lines:
+    - 16
+  - key: subrule-6.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-6
+    pinpoint: rule 50.06 (6) (d)
+    text: (d) determine any matter or give any directions necessary that may promote a fair and expeditious
+      hearing of the application; and
+    text_sha256: 11d2d819d4d3c7e8a5a4e87e66d4dd983b05aa3dedd78d62445041aab00f30b8
+    source_lines:
+    - 17
+  - key: subrule-6.clause-e
+    kind: clause
+    label: (e)
+    parent_key: subrule-6
+    pinpoint: rule 50.06 (6) (e)
+    text: (e) adjourn the hearing, if the presiding judge considers it appropriate, and resume the hearing
+      at a time and place determined by the presiding judge.
+    text_sha256: 113835e6064251261d512de29000fc925af0787e03501bf513b2e2422335cc69
+    source_lines:
+    - 18
+  - key: subrule-7
+    kind: subrule
+    label: (7)
+    pinpoint: rule 50.06 (7)
+    heading: Deponents’ Attendance at Hearing
+    heading_source_line: 19
+    text: (7) If the presiding judge makes an order under subrule 50.06(6)(b), the judge may require the
+      attendance of the deponent at a case management hearing or at the hearing of the application, for
+      the purpose of cross-examination on the affidavit.
+    text_sha256: b09ddc78fc94531a26e49a48f5dbdb01e34d30974286d6144e80f45fc14ea797
+    source_lines:
+    - 20
+- number: '50.07'
+  title: Parole Eligibility Report
+  order: 194
+  status: in_force
+  text: |-
+    Adjournment
+    50.07 (1) The presiding judge may adjourn a case management hearing until the parole eligibility report ordered by the Chief Justice or by the judge conducting the judicial screening under subrule 50.04(13) is received by the judge.
+    Author and Contents of Parole Eligibility Report
+    (2) The parole eligibility report shall be prepared by a person designated by the institutional head of the penitentiary where the applicant is detained and shall contain
+    (a) a summary of the applicant’s social and family background;
+    (b) a summary of the applicant’s classification and discipline evaluations;
+    (c) a summary of the regular reports on the applicant’s conduct;
+    (d) a summary of any psychological and psychiatric assessments that have been made of the applicant;
+    (e) any other information relevant to a complete description of the applicant’s character and conduct; and,
+    (f) any other information relevant to the issue of the applicant’s parole eligibility.
+    Filing and Delivery of Parole Eligibility Report
+    (3) Upon completion, the parole eligibility report shall be filed without delay with the local clerk of the court at the place where the management hearing is held, and uploaded, and the local clerk of the court shall deliver a copy of the report to the presiding judge, the applicant and the Attorney General.
+    Resumption of Case Management Hearing
+    (4) On receipt of the parole eligibility report, the presiding judge may set a date for the resumption of the case management hearing which shall be at least 30 days after the day on which the parole eligibility report is received and direct the local clerk of the court to notify the applicant and the Attorney General of the date set.
+    Dispute of Parole Eligibility Report
+    (5) If the applicant or the Attorney General disputes any part of the parole eligibility report, they may require that the author of the report attend at a case management hearing for the purpose of cross-examination.
+    Determination by Presiding Judge
+    (6) The presiding judge may determine the admissibility of any part of the parole eligibility report.
+  text_sha256: 65ffa368ee55b41ff1d5a9ca906a61aa28759a076f5a2978004e0435e631790c
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 50.07 (1)
+    heading: Adjournment
+    heading_source_line: 1
+    text: 50.07 (1) The presiding judge may adjourn a case management hearing until the parole eligibility
+      report ordered by the Chief Justice or by the judge conducting the judicial screening under subrule
+      50.04(13) is received by the judge.
+    text_sha256: 76175577b9a80fbc33d9ee245f15797076654c6457dc595d847b32d176dc4a33
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 50.07 (2)
+    heading: Author and Contents of Parole Eligibility Report
+    heading_source_line: 3
+    text: (2) The parole eligibility report shall be prepared by a person designated by the institutional
+      head of the penitentiary where the applicant is detained and shall contain
+    text_sha256: f76dde3c730fad67182477d6fc1b7f8ef1374f796a7662c46bc6f1679e53a150
+    source_lines:
+    - 4
+  - key: subrule-2.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-2
+    pinpoint: rule 50.07 (2) (a)
+    text: (a) a summary of the applicant’s social and family background;
+    text_sha256: ccba21087214c258a7b76405e1e7d9249106c5cc0153f50e6ab3998bfc406f10
+    source_lines:
+    - 5
+  - key: subrule-2.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-2
+    pinpoint: rule 50.07 (2) (b)
+    text: (b) a summary of the applicant’s classification and discipline evaluations;
+    text_sha256: fbcf516827a3717365922d1a61b4fd1e8b71412133e57b4993255ee302645881
+    source_lines:
+    - 6
+  - key: subrule-2.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-2
+    pinpoint: rule 50.07 (2) (c)
+    text: (c) a summary of the regular reports on the applicant’s conduct;
+    text_sha256: 411bf86d8be90a0bec21ed3671e256ded3b954a9b2ac248d4caf15a99a77a659
+    source_lines:
+    - 7
+  - key: subrule-2.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-2
+    pinpoint: rule 50.07 (2) (d)
+    text: (d) a summary of any psychological and psychiatric assessments that have been made of the applicant;
+    text_sha256: 2dbdfac923f6ac69fd59fff1eea774cc26f30cc1506018b98e888d5a0e9fbd95
+    source_lines:
+    - 8
+  - key: subrule-2.clause-e
+    kind: clause
+    label: (e)
+    parent_key: subrule-2
+    pinpoint: rule 50.07 (2) (e)
+    text: (e) any other information relevant to a complete description of the applicant’s character and
+      conduct; and,
+    text_sha256: 215437c6c2c2e5441dfec0229c3d331900b03059a37f066d42f56a87cdc22b9e
+    source_lines:
+    - 9
+  - key: subrule-2.clause-f
+    kind: clause
+    label: (f)
+    parent_key: subrule-2
+    pinpoint: rule 50.07 (2) (f)
+    text: (f) any other information relevant to the issue of the applicant’s parole eligibility.
+    text_sha256: 193c19ac5278ab4a00ecd46285985bf3d4dbe12eea6e239b564b362c7290df5a
+    source_lines:
+    - 10
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 50.07 (3)
+    heading: Filing and Delivery of Parole Eligibility Report
+    heading_source_line: 11
+    text: (3) Upon completion, the parole eligibility report shall be filed without delay with the local
+      clerk of the court at the place where the management hearing is held, and uploaded, and the local
+      clerk of the court shall deliver a copy of the report to the presiding judge, the applicant and
+      the Attorney General.
+    text_sha256: b060be5deffcb3269cd255ddb9d5f39b891cb16236caf9b7704c450fe0d11850
+    source_lines:
+    - 12
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 50.07 (4)
+    heading: Resumption of Case Management Hearing
+    heading_source_line: 13
+    text: (4) On receipt of the parole eligibility report, the presiding judge may set a date for the
+      resumption of the case management hearing which shall be at least 30 days after the day on which
+      the parole eligibility report is received and direct the local clerk of the court to notify the
+      applicant and the Attorney General of the date set.
+    text_sha256: 92957c27aa7b3f222c2584948a9555c01acd50cf0a486703b59bd46e10790893
+    source_lines:
+    - 14
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 50.07 (5)
+    heading: Dispute of Parole Eligibility Report
+    heading_source_line: 15
+    text: (5) If the applicant or the Attorney General disputes any part of the parole eligibility report,
+      they may require that the author of the report attend at a case management hearing for the purpose
+      of cross-examination.
+    text_sha256: e3706ad893b5a97261184443e407b398fc8209583ffb511ac77bfc9c1f210c0d
+    source_lines:
+    - 16
+  - key: subrule-6
+    kind: subrule
+    label: (6)
+    pinpoint: rule 50.07 (6)
+    heading: Determination by Presiding Judge
+    heading_source_line: 17
+    text: (6) The presiding judge may determine the admissibility of any part of the parole eligibility
+      report.
+    text_sha256: 615c224dbaa06edcbdc6ac5d60f81654550ec88c83088eb174605bbe52339e49
+    source_lines:
+    - 18
+- number: '50.08'
+  title: Hearing of Applications
+  order: 195
+  status: in_force
+  text: |-
+    Disclosure
+    50.08 (1) The applicant and the Attorney General shall ensure that full disclosure of all documents has been made to the other party in accordance with any instructions given by the presiding judge.
+    Empanelling Jury
+    (2) A jury referred to in subsection 745.61(5) of the Criminal Code shall be empanelled in accordance with Part XX of the Criminal Code.
+    Challenges for Cause
+    (3) The provisions of sections 638 and 639 of the Criminal Code with respect to challenges for cause apply to the jury selection with any modifications that the circumstances require.
+    Record of Proceedings
+    (4) The hearing shall be recorded in the same manner as trials in the Superior Court of Justice (Ontario).
+    In-camera Hearings
+    (5) On application by either party or if the presiding judge is of the opinion that it is necessary to do so in the maintenance of order or the proper administration of justice, the presiding judge may, on notice to the media, order that any part of a proceeding in relation to an application be held in camera or order a total or partial publication ban of any evidence presented at any such proceeding.
+    Conduct of Hearing
+    (6) At the hearing of an application or during a case management hearing, the presiding judge may hold a voir dire on the admissibility of any proposed evidence, including the parole eligibility report.
+    Additional Orders
+    (7) The presiding judge may, at any time, make any order or give any direction that the judge considers necessary in the interests of justice, including
+    (a) an order setting time limits on the presentation of evidence, submissions and closing arguments; and
+    (b) an order requiring that the applicant be brought before the Court.
+    Application of Section 527 of the Criminal Code
+    (8) If the presiding judge makes an order under subrule 50.08(7)(b), section 527 of the Criminal Code applies with any modifications that the circumstances require.
+    Evidence of the Applicant
+    (9) Unless the presiding judge orders otherwise, at the hearing of an application, the applicant shall present evidence first and may, if the presiding judge permits, present rebuttal evidence after the evidence of the Attorney General is presented.
+    Evidence of Attorney General
+    (10) In presenting the evidence of the Attorney General, the Crown Attorney shall have regard to paragraph 745.63(1)(d) and subsection 745.63(1.1) of the Criminal Code.
+    Address to Jury
+    (11) Unless the presiding judge orders otherwise, after all of the evidence has been presented, the applicant shall address the jury first.
+    Instructions by Presiding Judge
+    (12) After the address to the jury by the applicant and the Attorney General, the presiding judge shall give instructions to the jury on the applicable law and evidence.
+    Transcripts
+    (13) A duly certified transcript of the proceedings at the trial and the sentencing of the applicant shall be admissible as evidence at the hearing of the application.
+  text_sha256: 6148931193cebc8dfe10049df6ecb5694323bad9b50ffc517a44afd399b6b2a9
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 50.08 (1)
+    heading: Disclosure
+    heading_source_line: 1
+    text: 50.08 (1) The applicant and the Attorney General shall ensure that full disclosure of all documents
+      has been made to the other party in accordance with any instructions given by the presiding judge.
+    text_sha256: c2875445d84c5336911c2d4194d3719f7692c5b2c56a6d0621ad45cde88f5c68
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 50.08 (2)
+    heading: Empanelling Jury
+    heading_source_line: 3
+    text: (2) A jury referred to in subsection 745.61(5) of the Criminal Code shall be empanelled in accordance
+      with Part XX of the Criminal Code.
+    text_sha256: a119a1ce0c209f5641aadde7e7af255e5f9bacc38fde20f8ee6461e382bdd15c
+    source_lines:
+    - 4
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 50.08 (3)
+    heading: Challenges for Cause
+    heading_source_line: 5
+    text: (3) The provisions of sections 638 and 639 of the Criminal Code with respect to challenges for
+      cause apply to the jury selection with any modifications that the circumstances require.
+    text_sha256: 8e097ddc55a0b8851d4a72703b8a6a75b87e61ea38b8f22aa84379c06a5d2a26
+    source_lines:
+    - 6
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 50.08 (4)
+    heading: Record of Proceedings
+    heading_source_line: 7
+    text: (4) The hearing shall be recorded in the same manner as trials in the Superior Court of Justice
+      (Ontario).
+    text_sha256: 8cd3307dfdd936c19e659542c10393c56b79aa495ee56e2c64cef7cb9f4471b4
+    source_lines:
+    - 8
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 50.08 (5)
+    heading: In-camera Hearings
+    heading_source_line: 9
+    text: (5) On application by either party or if the presiding judge is of the opinion that it is necessary
+      to do so in the maintenance of order or the proper administration of justice, the presiding judge
+      may, on notice to the media, order that any part of a proceeding in relation to an application be
+      held in camera or order a total or partial publication ban of any evidence presented at any such
+      proceeding.
+    text_sha256: 0ad30bcaf06aef0a337d0f29c0bcf526a1d12e5499e65031ff42d8cbedfaa5e6
+    source_lines:
+    - 10
+  - key: subrule-6
+    kind: subrule
+    label: (6)
+    pinpoint: rule 50.08 (6)
+    heading: Conduct of Hearing
+    heading_source_line: 11
+    text: (6) At the hearing of an application or during a case management hearing, the presiding judge
+      may hold a voir dire on the admissibility of any proposed evidence, including the parole eligibility
+      report.
+    text_sha256: 80c257e77641fa4b304260e737e0b5b872469cf581f9448f3d5588e5e8d4d0a0
+    source_lines:
+    - 12
+  - key: subrule-7
+    kind: subrule
+    label: (7)
+    pinpoint: rule 50.08 (7)
+    heading: Additional Orders
+    heading_source_line: 13
+    text: (7) The presiding judge may, at any time, make any order or give any direction that the judge
+      considers necessary in the interests of justice, including
+    text_sha256: 4f03005494cf91d97f060bf40c4251c8c02803a326a0e8212160e4447bd0f2d8
+    source_lines:
+    - 14
+  - key: subrule-7.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-7
+    pinpoint: rule 50.08 (7) (a)
+    text: (a) an order setting time limits on the presentation of evidence, submissions and closing arguments;
+      and
+    text_sha256: 635ce038774b9370fb37892ec5b9787749a6130b86c7aae9db4575e9b0442801
+    source_lines:
+    - 15
+  - key: subrule-7.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-7
+    pinpoint: rule 50.08 (7) (b)
+    text: (b) an order requiring that the applicant be brought before the Court.
+    text_sha256: 8ef4cd195cde8887090608c312ea8481b96461894661b749c25dfbba1dc2f48f
+    source_lines:
+    - 16
+  - key: subrule-8
+    kind: subrule
+    label: (8)
+    pinpoint: rule 50.08 (8)
+    heading: Application of Section 527 of the Criminal Code
+    heading_source_line: 17
+    text: (8) If the presiding judge makes an order under subrule 50.08(7)(b), section 527 of the Criminal
+      Code applies with any modifications that the circumstances require.
+    text_sha256: 321b1f550d6dea52a1f6a81fe1080eba5c5da2c6ad08381b4cc54bd52efdbd16
+    source_lines:
+    - 18
+  - key: subrule-9
+    kind: subrule
+    label: (9)
+    pinpoint: rule 50.08 (9)
+    heading: Evidence of the Applicant
+    heading_source_line: 19
+    text: (9) Unless the presiding judge orders otherwise, at the hearing of an application, the applicant
+      shall present evidence first and may, if the presiding judge permits, present rebuttal evidence
+      after the evidence of the Attorney General is presented.
+    text_sha256: 8687e07fb69e52a199bdf9f2cbf16cb8bddd3c028ec5c20ca5c95878779adc8f
+    source_lines:
+    - 20
+  - key: subrule-10
+    kind: subrule
+    label: (10)
+    pinpoint: rule 50.08 (10)
+    heading: Evidence of Attorney General
+    heading_source_line: 21
+    text: (10) In presenting the evidence of the Attorney General, the Crown Attorney shall have regard
+      to paragraph 745.63(1)(d) and subsection 745.63(1.1) of the Criminal Code.
+    text_sha256: 1d804f9f00b1a893d7459245e92ff7d146b06847db20b3ff701c88f57625d93c
+    source_lines:
+    - 22
+  - key: subrule-11
+    kind: subrule
+    label: (11)
+    pinpoint: rule 50.08 (11)
+    heading: Address to Jury
+    heading_source_line: 23
+    text: (11) Unless the presiding judge orders otherwise, after all of the evidence has been presented,
+      the applicant shall address the jury first.
+    text_sha256: a435ee9528a23276371975426f18f2c67ec28c6e29d7e4a59eec4fd12cd69dd3
+    source_lines:
+    - 24
+  - key: subrule-12
+    kind: subrule
+    label: (12)
+    pinpoint: rule 50.08 (12)
+    heading: Instructions by Presiding Judge
+    heading_source_line: 25
+    text: (12) After the address to the jury by the applicant and the Attorney General, the presiding
+      judge shall give instructions to the jury on the applicable law and evidence.
+    text_sha256: 78dd1be9191a0d4b560582a02c0ca345cfea00401e1b20e4d05a719ef79ae214
+    source_lines:
+    - 26
+  - key: subrule-13
+    kind: subrule
+    label: (13)
+    pinpoint: rule 50.08 (13)
+    heading: Transcripts
+    heading_source_line: 27
+    text: (13) A duly certified transcript of the proceedings at the trial and the sentencing of the applicant
+      shall be admissible as evidence at the hearing of the application.
+    text_sha256: c744428e99ef5cf372c5cb0c918833c1f209bda1fa29f6860bc2f110e034497d
+    source_lines:
+    - 28
+as_of_date: &id001 2026-09-01
+verified_on: *id001
+verification_status: verified
+official_source: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf

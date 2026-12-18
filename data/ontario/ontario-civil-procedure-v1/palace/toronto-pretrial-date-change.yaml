@@ -1,0 +1,58 @@
+issue_id: issue.toronto-pretrial-date-change
+name: Toronto pre-trial date change
+scope: >-
+  The Toronto Rule 50.13 case-conference, Calendly, notice, non-consent, and
+  portal route for seeking a different pre-trial date.
+stages:
+  - seeking a different date for a scheduled Toronto pre-trial
+postures:
+  - parties can or cannot agree on a case-conference date
+  - one party completes the scheduling process
+factual_forks:
+  - Parties make best efforts to agree on a date.
+  - One requester completes Calendly and forwards every scheduling message.
+  - A date chosen without consent is identified to the other parties.
+  - The scheduling request is submitted through the portal.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: remedy_for
+    target_kind: issue
+    target_id: issue.action-pretrial-conference-scheduling
+  - relation: affects
+    target_kind: issue
+    target_id: issue.rule-50-case-conference-route-agenda-and-powers
+  - relation: affects
+    target_kind: issue
+    target_id: issue.computation-and-extension-of-time
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-civil-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-civil-56-pretrial-date-change
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-50.13
+completeness_items:
+  - Rule 50.13 case-conference route.
+  - Best efforts to agree and one-requester Calendly process.
+  - Forwarded messages and express non-consent notice.
+  - Portal submission of the scheduling request.
+limits:
+  - >-
+    This room does not decide whether a date should change, determine consent,
+    inspect availability, or assess scheduling communications.
+  - >-
+    It does not request, schedule, notify, submit, reschedule, or conduct a
+    conference, and it does not link an official form.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-toronto-region/#D4_Pre-Trial_Conferences_before_Judges_and_Associate_Judges

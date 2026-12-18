@@ -1,0 +1,60 @@
+issue_id: issue.certified-court-copies-and-rules-notices
+name: Certified court copies and Rules notices
+scope: >-
+  Certified-copy request, electronic validity and printing, plus written or
+  authorized electronic notice under Rules 4.03 and 4.04.
+aliases:
+  - registrar certified copy court file requisition fee
+  - electronic certified copy signature date accurate reproduction
+  - print electronic certified copy for paper requirement
+  - Rules notice written or electronically authorized
+stages:
+  - obtaining a certified court-file document
+  - giving a notice required by the Rules
+postures:
+  - a person entitled to see a court-file document seeks a certified copy
+  - an electronic certified copy may satisfy a paper-copy requirement
+  - a required notice may be electronic
+entry_cues:
+  - entitlement supplied by external access provision
+  - requisition and prescribed fee
+  - registrar signature and certification date
+  - authorized electronic means
+governing_tests:
+  - >-
+    Is the requester entitled under the external access provision, and have
+    requisition and fee requirements been met?
+  - Does the copy bear the registrar's signature and certification date?
+  - Does an electronic copy accurately reproduce the document's information?
+  - Will a printed electronic certified copy satisfy the Rules paper requirement?
+  - Is electronic notice authorized?
+factual_forks:
+  - The Rules permit electronic certified copies and printed use of them.
+  - Electronic notice is available only where electronic means are authorized.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.forms-and-filing
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.registrar-requisition-and-document-transmission
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-4.03
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-4.04
+completeness_items:
+  - Request, format, validity, and printed-use rules in Rule 4.03.
+  - Both permitted notice modes in Rule 4.04.
+limits:
+  - >-
+    This room does not interpret the external access entitlement, calculate a
+    fee, authenticate a certification, or decide electronic authorization.
+  - >-
+    It does not obtain, certify, print, send, or file a document or notice.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK38

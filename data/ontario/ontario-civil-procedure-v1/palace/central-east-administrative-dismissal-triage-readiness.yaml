@@ -1,0 +1,57 @@
+issue_id: issue.central-east-administrative-dismissal-triage-readiness
+name: Central East administrative-dismissal Triage Court readiness
+scope: >-
+  The timetable-email deadline and non-filing rule, virtual weekly list limits,
+  Calendly booking, party notification, and Zoom-link route for administrative
+  dismissal Triage Court.
+stages:
+  - preparing for Central East administrative-dismissal Triage Court
+postures:
+  - the parties have an agreed timetable and draft order
+  - the moving party is booking a contested status motion for triage
+factual_forks:
+  - The timetable and draft order are emailed rather than filed or uploaded.
+  - Triage Court is a bounded weekly virtual list.
+  - Calendly guest handling controls automated notification.
+  - The confirmation email supplies the Zoom link.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.central-east-administrative-dismissal-motion-routing
+  - relation: affects
+    target_kind: issue
+    target_id: issue.central-east-calendly-civil-scheduling
+  - relation: affects
+    target_kind: issue
+    target_id: issue.provincial-civil-practice-direction-filing-boundary
+  - relation: affects
+    target_kind: issue
+    target_id: issue.case-center-scope-uploads-and-deadlines
+  - relation: affects
+    target_kind: issue
+    target_id: issue.computation-and-extension-of-time
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-east-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-east-pd-137-to-138
+completeness_items:
+  - No-filing and no-Case-Center rule for agreed timetables.
+  - Timetable, draft-order, recipient, and five-business-day email requirement.
+  - Weekly day, time, virtual mode, matter cap, and per-matter limit.
+  - Calendly request, guest, forwarding, confirmation, and booking steps.
+  - Zoom-link delivery in the confirmation email.
+limits:
+  - >-
+    This room does not calculate a deadline, determine timetable agreement,
+    identify active parties, or assess booking completeness.
+  - >-
+    It does not prepare, file, upload or email material, open Calendly, add
+    guests, forward messages, join Zoom, schedule, or conduct Triage Court.
+coverage: reviewed
+as_of_date: 2026-07-07
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-for-the-central-east-region/#a_Scheduling_a_Contested_Motion_for_Status_Hearing

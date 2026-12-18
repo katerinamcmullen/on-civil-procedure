@@ -1,0 +1,43 @@
+rule_group_id: rule-group.coa-criminal-appeal-rules-56
+authority_id: authority.coa-criminal-appeal-rules
+number: '56'
+title: APPLICATIONS FOR LEAVE TO APPEAL IN SUMMARY CONVICTION APPEALS
+order: 56
+status: in_force
+official_locator: https://www.ontariocourts.ca/coa/criminal-appeal-rules/#56_APPLICATIONS_FOR_LEAVE_TO_APPEAL_IN_SUMMARY_CONVICTION_APPEALS
+provisions:
+- number: '56'
+  title: APPLICATIONS FOR LEAVE TO APPEAL IN SUMMARY CONVICTION APPEALS
+  order: 56
+  status: in_force
+  text: |-
+    When an application for leave to appeal from the decision of the summary conviction appeal court is brought as an inmate appeal:
+    (a) The appellant shall set out in the place provided therefor in Form 20 the reasons they are seeking leave to appeal; and
+    (b) Unless otherwise directed or ordered by the court or a judge, the application for leave to appeal shall be heard at the same time as the appeal, should leave be granted.
+  text_sha256: fafb2104006579f074c495b4d9fe2bae8fb1304a1f44894ed43679f54cb5e319
+  official_locator: https://www.ontariocourts.ca/coa/criminal-appeal-rules/#56_APPLICATIONS_FOR_LEAVE_TO_APPEAL_IN_SUMMARY_CONVICTION_APPEALS
+  root_source_lines:
+  - 1
+  passages:
+  - key: clause-a
+    kind: clause
+    label: (a)
+    pinpoint: rule 56 (a)
+    text: (a) The appellant shall set out in the place provided therefor in Form 20 the reasons they are
+      seeking leave to appeal; and
+    text_sha256: e184237d0a498546e4620ac3437c539914cf7c6d837e0cc73e2e8ec528ab8403
+    source_lines:
+    - 2
+  - key: clause-b
+    kind: clause
+    label: (b)
+    pinpoint: rule 56 (b)
+    text: (b) Unless otherwise directed or ordered by the court or a judge, the application for leave
+      to appeal shall be heard at the same time as the appeal, should leave be granted.
+    text_sha256: 6ae88285cc6cdb68ae02df1fa3bf7950ac5981509de3b3d874aabedc80adeddf
+    source_lines:
+    - 3
+as_of_date: &id001 2026-09-01
+verified_on: *id001
+verification_status: verified
+official_source: https://www.ontariocourts.ca/coa/criminal-appeal-rules/#56_APPLICATIONS_FOR_LEAVE_TO_APPEAL_IN_SUMMARY_CONVICTION_APPEALS

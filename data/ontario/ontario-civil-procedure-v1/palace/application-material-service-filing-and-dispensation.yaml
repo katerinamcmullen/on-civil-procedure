@@ -1,0 +1,70 @@
+issue_id: issue.application-material-service-filing-and-dispensation
+name: Application-material service, filing, and dispensation
+scope: >-
+  The Rule 38.09 applicant and respondent record and factum service, filing,
+  proof, office, timing, incomplete-record, and judicial-dispensation rules.
+aliases:
+  - Rule 38.09 serve file application record and factum
+  - applicant seven days respondent four days
+  - respondent incomplete application record
+  - judge dispense application record or factum compliance
+stages:
+  - serving and filing application materials
+postures:
+  - the applicant serves respondents who appeared
+  - an applicant record and factum are ready for filing
+  - a respondent serves a factum and may supplement an incomplete record
+  - a judge considers dispensing with material compliance
+entry_cues:
+  - applicant record and compliant factum seven days before hearing
+  - respondent compliant factum four days before hearing
+  - optional respondent record with table and omitted material
+  - filing with proof in hearing court office
+  - dispense in whole or part before or at hearing
+governing_tests:
+  - Which respondents served an appearance notice?
+  - Were the applicant's record and compliant factum served and filed seven days before?
+  - Was the respondent's compliant factum served on every party four days before?
+  - Was an incomplete applicant record supplemented by a timely respondent record?
+  - Were respondent materials filed with proof in the hearing office four days before?
+  - Did a judge dispense with all or part of Rule 38.09 compliance?
+factual_forks:
+  - Applicant service extends only to respondents that served an appearance notice.
+  - The respondent's factum is mandatory while its supplemental record is conditional.
+  - Applicant and respondent materials use seven- and four-day lead periods.
+  - Judicial dispensation may cover the whole Rule or only part before or at hearing.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.motions-and-applications
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.application-confirmation-and-no-hearing-consequence
+  - relation: affects
+    target_kind: issue
+    target_id: issue.computation-and-extension-of-time
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-38.09
+completeness_items:
+  - >-
+    Every applicant recipient, record, factum, service, filing, proof, office,
+    and timing rule in subrule 38.09 (1).
+  - Respondent-factum service and content requirements in subrule 38.09 (3).
+  - >-
+    Incomplete-record trigger, respondent-record contents, service, filing,
+    proof, office, and timing in subrules 38.09 (3.1) and (3.2).
+  - Whole- or partial-dispensation power and timing under subrule 38.09 (4).
+  - Rule 74, 74.1, and 75 application exceptions in subrules 38.09 (7) and (8).
+limits:
+  - >-
+    This room does not determine appearance, completeness, service or filing
+    validity, factum compliance, omitted material, or whether dispensation is proper.
+  - >-
+    It does not calculate time, serve or file material, prepare proof, dispense
+    with a requirement, decide an application, or apply current filing rules.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK393

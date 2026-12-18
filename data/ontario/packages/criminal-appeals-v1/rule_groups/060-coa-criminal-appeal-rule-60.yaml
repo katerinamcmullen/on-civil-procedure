@@ -1,0 +1,93 @@
+rule_group_id: rule-group.coa-criminal-appeal-rules-60
+authority_id: authority.coa-criminal-appeal-rules
+number: '60'
+title: PRESENCE OF APPELLANT
+order: 60
+status: in_force
+official_locator: https://www.ontariocourts.ca/coa/criminal-appeal-rules/#60_PRESENCE_OF_APPELLANT
+provisions:
+- number: '60'
+  title: PRESENCE OF APPELLANT
+  order: 60
+  status: in_force
+  text: |-
+    Monitoring Progress of Appeal
+    (1) A judge or the Registrar may direct that an appellant who is in custody be brought before a judge at the sittings of inmate appeals to monitor the progress of the appeal.
+    (2) Unless otherwise directed by a practice direction, after considering any input from the appellant and the Attorney General, a judge shall direct whether the appellant’s appearance before the court to monitor the progress of the appeal will be in person, by videoconference or by audioconference.
+    Motions
+    (3) Unless a motion is in writing, an appellant who is in custody shall be brought before a judge or the court to argue a motion.
+    (4) Unless otherwise directed by a practice direction, after considering any input from the appellant and the Attorney General, a judge shall direct whether the appellant’s appearance before the court to argue a motion will be in person, by videoconference or by audioconference.
+    Appeals
+    (5) Unless an appeal is in writing, an appellant who is in custody shall be brought before the court to argue an appeal.
+    (6) Unless otherwise directed by a practice direction, after considering any input from the appellant and the Attorney General, a judge shall direct whether the appellant’s appearance before the court to argue the appeal will be in person, by videoconference, so long as the appellant has access to legal advice, or by audioconference, so long as the appellant consents.
+  text_sha256: 4360fe25d5e467a98aa6c612050db7e04cba42a903ab56f6c1653274a87d343a
+  official_locator: https://www.ontariocourts.ca/coa/criminal-appeal-rules/#60_PRESENCE_OF_APPELLANT
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 60 (1)
+    heading: Monitoring Progress of Appeal
+    heading_source_line: 1
+    text: (1) A judge or the Registrar may direct that an appellant who is in custody be brought before
+      a judge at the sittings of inmate appeals to monitor the progress of the appeal.
+    text_sha256: 4205592b9835791d1c7bfaea0c96fd759b108c599d9f547a6e1868467f65e239
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 60 (2)
+    text: (2) Unless otherwise directed by a practice direction, after considering any input from the
+      appellant and the Attorney General, a judge shall direct whether the appellant’s appearance before
+      the court to monitor the progress of the appeal will be in person, by videoconference or by audioconference.
+    text_sha256: 251a076f742ad8a5756c65f77482cb82b45836c2006a2f56f22b0e6008e67030
+    source_lines:
+    - 3
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 60 (3)
+    heading: Motions
+    heading_source_line: 4
+    text: (3) Unless a motion is in writing, an appellant who is in custody shall be brought before a
+      judge or the court to argue a motion.
+    text_sha256: 3304726bd3c3b8f3d9f94b2565c65226a32ee910189d271e5209d67c7f4793c0
+    source_lines:
+    - 5
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 60 (4)
+    text: (4) Unless otherwise directed by a practice direction, after considering any input from the
+      appellant and the Attorney General, a judge shall direct whether the appellant’s appearance before
+      the court to argue a motion will be in person, by videoconference or by audioconference.
+    text_sha256: e1ad977c145d183fe0ad162d1f6e8454f65c97c9f32054acae97da995f12c3b3
+    source_lines:
+    - 6
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 60 (5)
+    heading: Appeals
+    heading_source_line: 7
+    text: (5) Unless an appeal is in writing, an appellant who is in custody shall be brought before the
+      court to argue an appeal.
+    text_sha256: e061a8f3f30f722a262be0f364b75307a51db90c9b2b48911860ab6a979459de
+    source_lines:
+    - 8
+  - key: subrule-6
+    kind: subrule
+    label: (6)
+    pinpoint: rule 60 (6)
+    text: (6) Unless otherwise directed by a practice direction, after considering any input from the
+      appellant and the Attorney General, a judge shall direct whether the appellant’s appearance before
+      the court to argue the appeal will be in person, by videoconference, so long as the appellant has
+      access to legal advice, or by audioconference, so long as the appellant consents.
+    text_sha256: 8de17315b6966134330cd0483f1d272b73bc4fb94b10cfb91329cbdf21ca4ac1
+    source_lines:
+    - 9
+as_of_date: &id001 2026-09-01
+verified_on: *id001
+verification_status: verified
+official_source: https://www.ontariocourts.ca/coa/criminal-appeal-rules/#60_PRESENCE_OF_APPELLANT

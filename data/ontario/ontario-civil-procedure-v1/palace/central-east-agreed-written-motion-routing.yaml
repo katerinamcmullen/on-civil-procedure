@@ -1,0 +1,56 @@
+issue_id: issue.central-east-agreed-written-motion-routing
+name: Central East agreed written-motion routing
+scope: >-
+  The Central East agreement, timetable, filing, no-Case-Center, and judicial
+  disposition route for a Rule 37.12.1 motion decided without attendance.
+stages:
+  - preparing and submitting an agreed motion in writing
+postures:
+  - every interested party agrees to written disposition without attendance
+  - the parties need a timetable for completing court documents
+  - all documents are ready for filing
+factual_forks:
+  - Every interested party must agree to this regional written route.
+  - The parties agree on a timetable and file all documents when ready.
+  - Case Center upload is not required.
+  - The filing goes to a presiding judge for expeditious disposition.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: affects
+    target_kind: issue
+    target_id: issue.written-motion-routes-and-response
+  - relation: affects
+    target_kind: issue
+    target_id: issue.provincial-motion-and-application-hearing-modes
+  - relation: affects
+    target_kind: issue
+    target_id: issue.provincial-civil-practice-direction-filing-boundary
+  - relation: affects
+    target_kind: issue
+    target_id: issue.case-center-scope-uploads-and-deadlines
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-east-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-east-pd-29-to-31
+completeness_items:
+  - All-interested-party agreement and no-attendance posture.
+  - Agreed timetable and filing of every court document when ready.
+  - No-Case-Center direction and presiding-judge disposition route.
+  - Shared Rule 37.12.1 written-motion branches and filing boundary.
+limits:
+  - >-
+    This room does not determine whether every party is interested, whether
+    agreement exists, whether documents are complete, or when disposition occurs.
+  - >-
+    It does not negotiate a timetable, prepare or file materials, upload,
+    assign a judge, decide a motion, or calculate time.
+coverage: reviewed
+as_of_date: 2026-07-07
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-for-the-central-east-region/#2_Motions_in_Writing

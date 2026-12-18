@@ -1,0 +1,56 @@
+issue_id: issue.sheriff-property-claim-interpleader-route
+name: Sheriff property-claim interpleader route
+scope: >-
+  The creditor-facing and claimant-facing notices that route an unresolved
+  sheriff property claim to Rule 43 interpleader proceedings under subrules
+  60.13 (4) and (5).
+aliases:
+  - Rule 60.13 interpleader route
+  - sheriff property claim sixty-day notice
+  - disputed ownership claim abandonment
+stages:
+  - after creditor responses or non-responses to a property claim
+  - before release or treatment of the claim as abandoned
+postures:
+  - the sheriff has not received the specified creditor dispute
+  - the sheriff has received a creditor dispute
+  - a creditor or claimant considers seeking a Rule 43 interpleader order
+entry_cues:
+  - creditor warning before release
+  - claimant warning after a creditor dispute
+  - sixty days from the sheriff's notice
+  - release of property or treatment of the claim as abandoned
+governing_tests:
+  - Which creditor response pattern occurred after the claim notice?
+  - Does the sheriff's next notice go to every filed creditor or to the claimant?
+  - Was a Rule 43 interpleader order sought within sixty days of that notice?
+factual_forks:
+  - The specified absence of a creditor dispute routes notice to every filed creditor before release.
+  - Receipt of a dispute routes notice to the claimant before the sheriff treats the claim as abandoned.
+  - Each route uses its own sixty-day period measured from the applicable sheriff notice.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.enforcement
+  - relation: affects
+    target_kind: issue
+    target_id: issue.motions-and-applications
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-60.13
+completeness_items:
+  - Creditor notice and release consequence under subrule 60.13 (4).
+  - Claimant notice and abandonment consequence under subrule 60.13 (5).
+limits:
+  - >-
+    This room does not decide whether the response pattern satisfies either
+    subrule, whether an interpleader order should be sought or granted, or
+    whether a claim has legal merit.
+  - >-
+    It does not send notice, calculate either sixty-day period, seek an
+    interpleader order, release property, or treat a claim as abandoned.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK596

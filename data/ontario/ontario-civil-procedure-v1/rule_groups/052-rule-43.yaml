@@ -1,0 +1,469 @@
+rule_group_id: rule-group.rules-43
+authority_id: authority.rules-of-civil-procedure
+number: '43'
+title: INTERPLEADER
+order: 52
+status: in_force
+official_locator: https://www.ontario.ca/laws/regulation/900194#BK420
+provisions:
+- number: '43.01'
+  title: General
+  order: 370
+  status: in_force
+  text: |-
+    Definition
+    43.01 (1) In rules 43.02 to 43.04,
+    “property” means personal property and includes a debt. O. Reg. 42/05, s. 3.
+    Claimants
+    (2) For the purposes of rules 43.02 to 43.04, the following persons are claimants:
+    1. In the case of an application or motion for an interpleader order under subrule 43.02 (1), each person who makes a claim in respect of the property.
+    2. In the case of an application or motion for an interpleader order under subrule 43.02 (2),
+    i. the judgment debtor against whom the enforcement process has been filed,
+    ii. every creditor who has filed with the sheriff an enforcement process against the judgment debtor, and
+    iii. each person who makes a claim in respect of the property. O. Reg. 42/05, s. 3.
+  text_sha256: 3b8dbf308d0d39b8320c3b07cd82e6e9b6e2276f777fa38cd6cb4455f2259226
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK421
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 43.01 (1)
+    heading: Definition
+    heading_source_line: 1
+    text: 43.01 (1) In rules 43.02 to 43.04,
+    text_sha256: 8f429c372c2fa5b3171dd15faf1a422b4e397e968cfdf4ca743976b386ea3b7f
+    source_lines:
+    - 2
+  - key: subrule-1.definition-property
+    kind: definition
+    label: property
+    parent_key: subrule-1
+    pinpoint: rule 43.01 (1), definition “property”
+    text: “property” means personal property and includes a debt. O. Reg. 42/05, s. 3.
+    text_sha256: e69ae79e18f175c393763493234a97ea7a5138d86ff1fc768591d4a3745b768a
+    source_lines:
+    - 3
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 43.01 (2)
+    heading: Claimants
+    heading_source_line: 4
+    text: '(2) For the purposes of rules 43.02 to 43.04, the following persons are claimants:'
+    text_sha256: d985cd0c75d29025fe1b75bac04603f5583738e4dd5f66c7fe923252dfa53a74
+    source_lines:
+    - 5
+  - key: subrule-2.paragraph-1
+    kind: paragraph
+    label: '1.'
+    parent_key: subrule-2
+    pinpoint: rule 43.01 (2), paragraph 1
+    text: 1. In the case of an application or motion for an interpleader order under subrule 43.02 (1),
+      each person who makes a claim in respect of the property.
+    text_sha256: 9b63eb4faec44300f8def63ed89367f53ca69a6df8cd353f0304fba7cc988030
+    source_lines:
+    - 6
+  - key: subrule-2.paragraph-2
+    kind: paragraph
+    label: '2.'
+    parent_key: subrule-2
+    pinpoint: rule 43.01 (2), paragraph 2
+    text: 2. In the case of an application or motion for an interpleader order under subrule 43.02 (2),
+    text_sha256: 4ff9760f285f9a9b00ea943d2895e54af4b43aeec4aa6227b168ac1ef26a560a
+    source_lines:
+    - 7
+  - key: subrule-2.paragraph-2.paragraph-i
+    kind: paragraph
+    label: i.
+    parent_key: subrule-2.paragraph-2
+    pinpoint: rule 43.01 (2), paragraph 2/i
+    text: i. the judgment debtor against whom the enforcement process has been filed,
+    text_sha256: 4f4da68f3b89f5ecb5b3558f442807690507c5abc0bcc6b99c3ca6ca0578831f
+    source_lines:
+    - 8
+  - key: subrule-2.paragraph-2.paragraph-ii
+    kind: paragraph
+    label: ii.
+    parent_key: subrule-2.paragraph-2
+    pinpoint: rule 43.01 (2), paragraph 2/ii
+    text: ii. every creditor who has filed with the sheriff an enforcement process against the judgment
+      debtor, and
+    text_sha256: 3fd2f2bd39fedd05eeedbe49c384d934a72e06334b66cd871947f8def2c745b0
+    source_lines:
+    - 9
+  - key: subrule-2.paragraph-2.paragraph-iii
+    kind: paragraph
+    label: iii.
+    parent_key: subrule-2.paragraph-2
+    pinpoint: rule 43.01 (2), paragraph 2/iii
+    text: iii. each person who makes a claim in respect of the property. O. Reg. 42/05, s. 3.
+    text_sha256: 99802f61876e3798aaaeb3405dc00c26685340fcea8e13d49c065af985e37e58
+    source_lines:
+    - 10
+- number: '43.02'
+  title: Where Available
+  order: 371
+  status: in_force
+  text: |-
+    Person Claiming No Beneficial Interest
+    43.02 (1) A person may seek an interpleader order (Form 43A) in respect of property if,
+    (a) two or more other persons have made adverse claims in respect of the property; and
+    (b) the first-named person,
+    (i) claims no beneficial interest in the property, other than a lien for costs, fees or expenses, and
+    (ii) is willing to deposit the property with the court or dispose of it as the court directs. O. Reg. 42/05, s. 3.
+    Claims Under Rule 60.13
+    (2) A claimant who is entitled to do so under subrule 60.13 (4) or (5) may seek an interpleader order (Form 43A). O. Reg. 42/05, s. 3.
+  text_sha256: 72ce8a7482d681cb4d58d0198f9dc0b3b4e97b7ddfe4b2338a9984fc1c0bed0b
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK422
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 43.02 (1)
+    heading: Person Claiming No Beneficial Interest
+    heading_source_line: 1
+    text: 43.02 (1) A person may seek an interpleader order (Form 43A) in respect of property if,
+    text_sha256: debdba22f9d1a1248d07befd3d6674fc7e28f13c2903d6d21ca7ee695100b083
+    source_lines:
+    - 2
+  - key: subrule-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1
+    pinpoint: rule 43.02 (1) (a)
+    text: (a) two or more other persons have made adverse claims in respect of the property; and
+    text_sha256: 04a3fdb8b2230003be1a26cb0a7046fbcbe127ad42114166d415a53b4d9f87bf
+    source_lines:
+    - 3
+  - key: subrule-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1
+    pinpoint: rule 43.02 (1) (b)
+    text: (b) the first-named person,
+    text_sha256: 33feb3446f832fba065fb46a75f72d181db74710ffbc419cbbdc479b7f4d9b6a
+    source_lines:
+    - 4
+  - key: subrule-1.clause-b.subclause-i
+    kind: subclause
+    label: (i)
+    parent_key: subrule-1.clause-b
+    pinpoint: rule 43.02 (1) (b) (i)
+    text: (i) claims no beneficial interest in the property, other than a lien for costs, fees or expenses,
+      and
+    text_sha256: 7dd38a2c66bf175a601fc0173bfadfec93170117be8e80ff2e13b0f565fe9288
+    source_lines:
+    - 5
+  - key: subrule-1.clause-b.subclause-ii
+    kind: subclause
+    label: (ii)
+    parent_key: subrule-1.clause-b
+    pinpoint: rule 43.02 (1) (b) (ii)
+    text: (ii) is willing to deposit the property with the court or dispose of it as the court directs.
+      O. Reg. 42/05, s. 3.
+    text_sha256: 661c9f808a60f7453c5032475cd35bed63be9a194bf05a81b4f3f547040dc97a
+    source_lines:
+    - 6
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 43.02 (2)
+    heading: Claims Under Rule 60.13
+    heading_source_line: 7
+    text: (2) A claimant who is entitled to do so under subrule 60.13 (4) or (5) may seek an interpleader
+      order (Form 43A). O. Reg. 42/05, s. 3.
+    text_sha256: 2b3ecd7aa47501d81acea269c9313fb573217aab11aea023cdda594bd4ea959f
+    source_lines:
+    - 8
+- number: '43.03'
+  title: How Obtained
+  order: 372
+  status: in_force
+  text: |-
+    Application or Motion under Subrule 43.02 (1)
+    43.03 (1) The following requirements apply when a person seeks an interpleader order under subrule 43.02 (1):
+    1. If no proceeding has been commenced in respect of the property, the person shall make an application naming the claimants as respondents.
+    2. If a proceeding has been commenced in respect of the property, the person shall make a motion in the proceeding on notice to the claimants.
+    3. The notice of application or notice of motion shall require the claimants to attend the hearing to substantiate their claims.
+    4. The application or motion shall be supported by an affidavit identifying the property, containing the names and addresses of every claimant of whom the deponent has knowledge, and stating that the applicant or moving party,
+    i. claims no beneficial interest in the property, other than a lien for costs, fees or expenses,
+    ii. does not collude with any of the claimants, and
+    iii. is willing to deposit the property with the court or dispose of it as the court directs. O. Reg. 42/05, s. 3.
+    Motion under Subrule 43.02 (2)
+    (2) The following requirements apply when a claimant seeks an interpleader order under subrule 43.02 (2):
+    1. The claimant shall make a motion, on notice to the other claimants, in the proceeding in which the writ of execution was issued against the debtor.
+    2. The notice of motion shall require the other claimants to attend the hearing to substantiate their claims. O. Reg. 42/05, s. 3.
+  text_sha256: a44286d887c5eddce0f479b9c13ced39d784db943e72e6de20a3a8a712aa3deb
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK423
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 43.03 (1)
+    heading: Application or Motion under Subrule 43.02 (1)
+    heading_source_line: 1
+    text: '43.03 (1) The following requirements apply when a person seeks an interpleader order under
+      subrule 43.02 (1):'
+    text_sha256: 29ec1c1040957df3da563f94b03b664ac3323823723cec3df183952132d1e45a
+    source_lines:
+    - 2
+  - key: subrule-1.paragraph-1
+    kind: paragraph
+    label: '1.'
+    parent_key: subrule-1
+    pinpoint: rule 43.03 (1), paragraph 1
+    text: 1. If no proceeding has been commenced in respect of the property, the person shall make an
+      application naming the claimants as respondents.
+    text_sha256: b2f4bb59cc66d1dc702006c74db874956373124b272d92ae4924d029fe9b3e3c
+    source_lines:
+    - 3
+  - key: subrule-1.paragraph-2
+    kind: paragraph
+    label: '2.'
+    parent_key: subrule-1
+    pinpoint: rule 43.03 (1), paragraph 2
+    text: 2. If a proceeding has been commenced in respect of the property, the person shall make a motion
+      in the proceeding on notice to the claimants.
+    text_sha256: a1d516a16115dc62b52128c078f1cf5e59fc29639528638add5549010f8e811b
+    source_lines:
+    - 4
+  - key: subrule-1.paragraph-3
+    kind: paragraph
+    label: '3.'
+    parent_key: subrule-1
+    pinpoint: rule 43.03 (1), paragraph 3
+    text: 3. The notice of application or notice of motion shall require the claimants to attend the hearing
+      to substantiate their claims.
+    text_sha256: 1dabac70664a1e0ecb2772b5f8911a6a26b22f5b70ec929a01935305b0b08be9
+    source_lines:
+    - 5
+  - key: subrule-1.paragraph-4
+    kind: paragraph
+    label: '4.'
+    parent_key: subrule-1
+    pinpoint: rule 43.03 (1), paragraph 4
+    text: 4. The application or motion shall be supported by an affidavit identifying the property, containing
+      the names and addresses of every claimant of whom the deponent has knowledge, and stating that the
+      applicant or moving party,
+    text_sha256: ae9aea3b0b2ce300c1bd97e541bb7fbdc583283cc45ee69cfd5d717ec5fb29fe
+    source_lines:
+    - 6
+  - key: subrule-1.paragraph-4.paragraph-i
+    kind: paragraph
+    label: i.
+    parent_key: subrule-1.paragraph-4
+    pinpoint: rule 43.03 (1), paragraph 4/i
+    text: i. claims no beneficial interest in the property, other than a lien for costs, fees or expenses,
+    text_sha256: 4ba195359fa73d1db62656b75fbb93d2d02a73c57ba0b9b03c90ffde0a72239c
+    source_lines:
+    - 7
+  - key: subrule-1.paragraph-4.paragraph-ii
+    kind: paragraph
+    label: ii.
+    parent_key: subrule-1.paragraph-4
+    pinpoint: rule 43.03 (1), paragraph 4/ii
+    text: ii. does not collude with any of the claimants, and
+    text_sha256: c21407d7aadea6265a3774c2656ba3f1be3f11dbcaff72701d0fc6f6cfc6096b
+    source_lines:
+    - 8
+  - key: subrule-1.paragraph-4.paragraph-iii
+    kind: paragraph
+    label: iii.
+    parent_key: subrule-1.paragraph-4
+    pinpoint: rule 43.03 (1), paragraph 4/iii
+    text: iii. is willing to deposit the property with the court or dispose of it as the court directs.
+      O. Reg. 42/05, s. 3.
+    text_sha256: 6ff7ae9f3a33adc03cc528895480e3584da490b0c54af7877f0d6ff922dd2576
+    source_lines:
+    - 9
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 43.03 (2)
+    heading: Motion under Subrule 43.02 (2)
+    heading_source_line: 10
+    text: '(2) The following requirements apply when a claimant seeks an interpleader order under subrule
+      43.02 (2):'
+    text_sha256: 1a68ed5ba82855dd1a144276dd0c3beaf5e95817433b16bf8da7e7cfa8401bb2
+    source_lines:
+    - 11
+  - key: subrule-2.paragraph-1
+    kind: paragraph
+    label: '1.'
+    parent_key: subrule-2
+    pinpoint: rule 43.03 (2), paragraph 1
+    text: 1. The claimant shall make a motion, on notice to the other claimants, in the proceeding in
+      which the writ of execution was issued against the debtor.
+    text_sha256: 661fc4c8b32b171b3205856d83a962d0e33296cf6fdbced648be1ef6492cdc19
+    source_lines:
+    - 12
+  - key: subrule-2.paragraph-2
+    kind: paragraph
+    label: '2.'
+    parent_key: subrule-2
+    pinpoint: rule 43.03 (2), paragraph 2
+    text: 2. The notice of motion shall require the other claimants to attend the hearing to substantiate
+      their claims. O. Reg. 42/05, s. 3.
+    text_sha256: 1172cf7ce15ea48747fd270807c7015d00c6ef982af4178f7fa4f6e8f58c0bfe
+    source_lines:
+    - 13
+- number: '43.04'
+  title: Disposition
+  order: 373
+  status: in_force
+  text: |-
+    Powers of Court
+    43.04 (1) On the hearing of an application or motion for an interpleader order, the court may,
+    (a) order that the applicant or moving party deposit the property with an officer of the court, sell it as the court directs or, in the case of money, pay it into court to await the outcome of a specified proceeding;
+    (b) declare that, on compliance with an order under clause (a), the liability of the applicant or moving party in respect of the property or its proceeds is extinguished; and
+    (c) order that the costs of the applicant or moving party be paid out of the property or its proceeds. O. Reg. 42/05, s. 3.
+    (2) In an order under subrule (1), the court may,
+    (a) order a claimant to be made a party to a proceeding already commenced in substitution for or in addition to the moving party;
+    (b) order the trial of an issue between the claimants, define the issue to be tried and direct which claimant is to be plaintiff and which defendant;
+    (c) where the question is one of law and the facts are not in dispute, decide the question without directing the trial of an issue;
+    (d) on the request of a claimant, determine the rights of the claimants in a summary manner, if, having regard to the value of the property and the nature of the issues in dispute, it seems desirable to do so;
+    (e) where a claimant fails to attend the hearing, or attends and fails to comply with an order made in the course of the proceeding, make an order declaring that the claimant and all persons claiming under the claimant are forever barred from making a claim against the applicant or moving party and all persons claiming under the applicant or moving party, without affecting the rights of the claimants as between themselves;
+    (f) stay any further step in a proceeding in respect of the property; and
+    (g) make such other order as is just. O. Reg. 42/05, s. 3.
+    Certain Motions to be Heard by Judge
+    (3) A motion for an interpleader order that is made to an associate judge and raises a genuine issue of fact or of law shall be adjourned to be heard by a judge. O. Reg. 42/05, s. 3; O. Reg. 711/20, s. 7; O. Reg. 383/21, s. 15.
+  text_sha256: eabdc00d3abf85727488f8db15ccb6fc284fef1f2d81cf920a1ae638c30fa80d
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK424
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 43.04 (1)
+    heading: Powers of Court
+    heading_source_line: 1
+    text: 43.04 (1) On the hearing of an application or motion for an interpleader order, the court may,
+    text_sha256: c88b7b59eb057a0aab5670a2e67e7d698d46462b1931e497ecedd750a30ad9fe
+    source_lines:
+    - 2
+  - key: subrule-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1
+    pinpoint: rule 43.04 (1) (a)
+    text: (a) order that the applicant or moving party deposit the property with an officer of the court,
+      sell it as the court directs or, in the case of money, pay it into court to await the outcome of
+      a specified proceeding;
+    text_sha256: 7ae5098ccedef46a8686e0e3bf1cb8adc86c1628b12705e4fcecdbecc1c4217a
+    source_lines:
+    - 3
+  - key: subrule-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1
+    pinpoint: rule 43.04 (1) (b)
+    text: (b) declare that, on compliance with an order under clause (a), the liability of the applicant
+      or moving party in respect of the property or its proceeds is extinguished; and
+    text_sha256: eaed4d9d483fac365e532b29bdfdc860a75651b53b612a22217540a7cfd8e7fb
+    source_lines:
+    - 4
+  - key: subrule-1.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-1
+    pinpoint: rule 43.04 (1) (c)
+    text: (c) order that the costs of the applicant or moving party be paid out of the property or its
+      proceeds. O. Reg. 42/05, s. 3.
+    text_sha256: 8f199c4d2ab6c1b1522d52944f87af0c72668e747759b45fd6c1153f46fc4670
+    source_lines:
+    - 5
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 43.04 (2)
+    text: (2) In an order under subrule (1), the court may,
+    text_sha256: 4d70532589209c922909ae297334fbfab68907d9879d364bba641e8e75ab84e8
+    source_lines:
+    - 6
+  - key: subrule-2.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-2
+    pinpoint: rule 43.04 (2) (a)
+    text: (a) order a claimant to be made a party to a proceeding already commenced in substitution for
+      or in addition to the moving party;
+    text_sha256: eafe6b83eb38230c6d19eee4d0a97af1c8c34c63d18903cb086f2a0aeb5e4ba2
+    source_lines:
+    - 7
+  - key: subrule-2.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-2
+    pinpoint: rule 43.04 (2) (b)
+    text: (b) order the trial of an issue between the claimants, define the issue to be tried and direct
+      which claimant is to be plaintiff and which defendant;
+    text_sha256: 9b002c3a35fcbff2b3ce60865d95283c6b2b2ab8e579a6ec8001c05094a1da17
+    source_lines:
+    - 8
+  - key: subrule-2.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-2
+    pinpoint: rule 43.04 (2) (c)
+    text: (c) where the question is one of law and the facts are not in dispute, decide the question without
+      directing the trial of an issue;
+    text_sha256: 8ad8591ec81213a8ff08183af9141f0275c48a2889ae4b4eaed7c771331fc696
+    source_lines:
+    - 9
+  - key: subrule-2.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-2
+    pinpoint: rule 43.04 (2) (d)
+    text: (d) on the request of a claimant, determine the rights of the claimants in a summary manner,
+      if, having regard to the value of the property and the nature of the issues in dispute, it seems
+      desirable to do so;
+    text_sha256: 9a62579bdb487a28642a0640bdc41bf7ef9fd14fe98fce263c9aebf03e389ebf
+    source_lines:
+    - 10
+  - key: subrule-2.clause-e
+    kind: clause
+    label: (e)
+    parent_key: subrule-2
+    pinpoint: rule 43.04 (2) (e)
+    text: (e) where a claimant fails to attend the hearing, or attends and fails to comply with an order
+      made in the course of the proceeding, make an order declaring that the claimant and all persons
+      claiming under the claimant are forever barred from making a claim against the applicant or moving
+      party and all persons claiming under the applicant or moving party, without affecting the rights
+      of the claimants as between themselves;
+    text_sha256: 52a2cbf19422b632c1f1f2f5d967907b89b71ee30d45fae65ea24d3dbcf8c464
+    source_lines:
+    - 11
+  - key: subrule-2.clause-f
+    kind: clause
+    label: (f)
+    parent_key: subrule-2
+    pinpoint: rule 43.04 (2) (f)
+    text: (f) stay any further step in a proceeding in respect of the property; and
+    text_sha256: cd7d9a297dca1699c0983982ec0abe1f70918a3a4589d63e7984971852de55ab
+    source_lines:
+    - 12
+  - key: subrule-2.clause-g
+    kind: clause
+    label: (g)
+    parent_key: subrule-2
+    pinpoint: rule 43.04 (2) (g)
+    text: (g) make such other order as is just. O. Reg. 42/05, s. 3.
+    text_sha256: 8fa9f12a6b16fc9c3fdff0081a9c8fba2e39cc4343c529d2aa958cdd1129a8d1
+    source_lines:
+    - 13
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 43.04 (3)
+    heading: Certain Motions to be Heard by Judge
+    heading_source_line: 14
+    text: (3) A motion for an interpleader order that is made to an associate judge and raises a genuine
+      issue of fact or of law shall be adjourned to be heard by a judge. O. Reg. 42/05, s. 3; O. Reg.
+      711/20, s. 7; O. Reg. 383/21, s. 15.
+    text_sha256: 05b2e78c3552926d1457952ff0da35b9bc26feba62db05c50fb3b7e17215acea
+    source_lines:
+    - 15
+as_of_date: 2026-09-01
+verified_on: 2026-09-03
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK420

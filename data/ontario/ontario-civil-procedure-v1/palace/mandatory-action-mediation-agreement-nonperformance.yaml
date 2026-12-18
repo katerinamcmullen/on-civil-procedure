@@ -1,0 +1,46 @@
+issue_id: issue.mandatory-action-mediation-agreement-nonperformance
+name: Mandatory action-mediation agreement non-performance
+scope: >-
+  The judgment-motion and action-continuation alternatives after a party fails
+  to comply with a signed mediation agreement under Rule 24.1.15 (5).
+aliases:
+  - signed mediation agreement not performed
+  - motion judge judgment agreement terms
+  - continue action as no agreement
+stages:
+  - responding to non-performance of a mediated agreement
+postures:
+  - a party failed to comply with a signed mediation agreement
+entry_cues:
+  - enforcement judgment motion
+  - continuation as though no agreement
+governing_tests:
+  - Is there a signed mediation agreement?
+  - Has a party failed to comply with its terms?
+  - Does another party seek judgment on the agreement's terms?
+  - Does another party instead continue the action as though no agreement existed?
+factual_forks:
+  - One route seeks judgment from a judge on the agreement's terms.
+  - The alternative route continues the action as though no agreement existed.
+edges:
+  - relation: remedy_for
+    target_kind: issue
+    target_id: issue.mandatory-action-mediation-report-agreement-and-settlement-notice
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-24.1.15
+completeness_items:
+  - Party, signed agreement, terms, non-compliance, and other-party standing.
+  - Motion, judge, judgment terms, alternative continuation, action, and legal fiction.
+limits:
+  - >-
+    This room does not interpret the agreement, establish breach, choose a
+    remedy, determine judgment entitlement, or assess substantive rights.
+  - >-
+    It does not demand performance, bring or decide a motion, grant judgment,
+    continue an action, enforce an agreement, or update a proceeding.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK223

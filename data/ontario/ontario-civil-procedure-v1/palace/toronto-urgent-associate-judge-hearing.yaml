@@ -1,0 +1,49 @@
+issue_id: issue.toronto-urgent-associate-judge-hearing
+name: Toronto urgent associate-judge hearing
+scope: >-
+  Toronto's email route and accompanying request for an urgent hearing before
+  an associate judge.
+stages:
+  - requesting an urgent associate-judge hearing
+postures:
+  - an urgent hearing before an associate judge is sought
+factual_forks:
+  - The request uses the listed civil urgent-matters email address.
+  - The email is accompanied by the required urgent-hearing request.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: affects
+    target_kind: issue
+    target_id: issue.motion-county-and-hearing-date
+  - relation: affects
+    target_kind: issue
+    target_id: issue.toronto-time-sensitive-filing-and-urgent-judge-request
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-civil-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-civil-49-associate-judge-urgent-hearings
+completeness_items:
+  - Associate-judge urgent-hearing scope.
+  - Civil urgent-matters email route.
+  - Required accompanying request.
+  - Shared urgent-motion scheduling context.
+limits:
+  - >-
+    This room does not determine urgency, request sufficiency, jurisdiction,
+    availability, priority, or whether a hearing will be granted.
+  - >-
+    It does not prepare, email, file, schedule, hear, or decide a request or
+    motion.
+coverage: reviewed
+as_of_date: 2025-10-14
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-toronto-region/#D3_Civil_Matters_before_an_Associate_Judge

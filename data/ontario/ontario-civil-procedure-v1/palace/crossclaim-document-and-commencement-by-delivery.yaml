@@ -1,0 +1,51 @@
+issue_id: issue.crossclaim-document-and-commencement-by-delivery
+name: Crossclaim document and commencement by delivery
+scope: >-
+  The combined defence-and-crossclaim document and title under Rule 28.02,
+  together with Rule 14.01's delivery-without-issuance commencement route.
+aliases:
+  - Rule 28 statement of defence and crossclaim same document
+  - crossclaim combined pleading title
+  - crossclaim begins by delivery without issuance
+stages:
+  - preparing and commencing a crossclaim
+postures:
+  - a defendant is including a crossclaim with a statement of defence
+  - the crossclaim is between parties already in the main action
+entry_cues:
+  - same document as statement of defence
+  - statement of defence and crossclaim title
+  - delivery commences crossclaim
+  - no issuance for crossclaim
+governing_tests:
+  - Is the crossclaim included in the statement of defence?
+  - Is the combined document entitled a statement of defence and crossclaim?
+  - Is the crossclaim commenced by delivery of the containing pleading?
+factual_forks:
+  - The crossclaim and statement of defence form one titled document.
+  - A crossclaim commences by pleading delivery without issuance.
+edges:
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.crossclaim-delivery-leave-and-protected-service
+  - relation: affects
+    target_kind: issue
+    target_id: issue.originating-process-commencement-exceptions-and-later-facts
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-28.02
+completeness_items:
+  - Crossclaim, statement of defence, one document, and combined title.
+  - Pleading delivery, commencement, and no-issuance consequence.
+limits:
+  - >-
+    This room does not assess the contents or sufficiency of a pleading or
+    title, determine delivery, or decide whether a claim is a crossclaim.
+  - >-
+    It does not draft, issue, deliver, serve, or file a pleading, commence a
+    claim, determine liability, or update a proceeding.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK258

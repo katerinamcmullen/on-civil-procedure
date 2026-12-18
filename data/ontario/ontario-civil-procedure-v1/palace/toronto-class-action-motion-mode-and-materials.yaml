@@ -1,0 +1,60 @@
+issue_id: issue.toronto-class-action-motion-mode-and-materials
+name: Toronto class-action motion mode and materials
+scope: >-
+  Case-management-conference approval, available hearing modes, searchable
+  portal filing, confirmation-email delivery, and editable draft-order
+  delivery for Toronto class-action motions.
+stages:
+  - seeking approval for the mode of a Toronto class-action motion
+  - preparing and delivering the motion material
+postures:
+  - a pre-certification, certification, or post-certification motion is contemplated
+  - the case-management conference has or has not approved a hearing mode
+factual_forks:
+  - Conference approval controls the available motion mode.
+  - The modes are writing, audio conference, video conference, and in person.
+  - Every motion material is filed as a searchable PDF through the Toronto portal.
+  - The confirmation email and editable draft order go to the assigned judicial assistant.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: affects
+    target_kind: issue
+    target_id: issue.method-of-attendance-and-objections
+  - relation: affects
+    target_kind: issue
+    target_id: issue.ontario-courts-public-portal
+  - relation: affects
+    target_kind: issue
+    target_id: issue.motion-record-contents-and-supplemental-materials
+  - relation: affects
+    target_kind: issue
+    target_id: issue.toronto-motion-and-application-hearing-materials
+  - relation: affects
+    target_kind: issue
+    target_id: issue.toronto-specialist-and-managed-associate-judge-motions
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-class-2-to-4-motion-mode-and-materials
+completeness_items:
+  - Pre-certification, certification, and post-certification scope.
+  - Case-management-conference approval and four available modes.
+  - Searchable PDF filing through the Ontario Courts Public Portal.
+  - Confirmation email, Word draft order, and judicial-assistant recipient.
+limits:
+  - >-
+    This room does not determine motion stage, mode, approval, portal
+    acceptance, searchability, confirmation validity, or draft-order content.
+  - >-
+    It does not seek approval, prepare, convert, file, email, schedule, hear,
+    certify, or decide a motion.
+coverage: reviewed
+as_of_date: 2025-10-14
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-toronto-region/#I2_Hearing_of_Motions

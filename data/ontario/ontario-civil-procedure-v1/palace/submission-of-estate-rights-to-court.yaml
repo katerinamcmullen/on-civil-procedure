@@ -1,0 +1,54 @@
+issue_id: issue.submission-of-estate-rights-to-court
+name: Submission of estate rights to court
+scope: >-
+  Non-party status, limited notice, costs position, and consent-settlement
+  protection after submitting rights under Rule 75.07.1.
+aliases:
+  - submit rights to court estate
+  - estate proceeding nonparty trial notice judgment
+  - submitted rights settlement consent
+stages:
+  - declining active participation in a contentious estate matter
+  - receiving trial notice and judgment
+  - settlement after submission of rights
+postures:
+  - a person submits rights after a claim or on directions
+  - the active parties seek consent judgment after settlement
+entry_cues:
+  - not a party after submitting rights
+  - trial time and place notice
+  - no direct costs entitlement or liability
+  - consent or personally served settlement notice
+governing_tests:
+  - Was a statement of submission of rights filed in an authorized procedural setting?
+  - Did the plaintiff give written trial notice and the resulting judgment?
+  - Is a costs consequence direct or only indirect through an estate-paid award?
+  - For consent judgment, did the submitter consent in writing or fail to reject within 10 days after personal service proved by the required affidavit?
+factual_forks:
+  - Submission makes the person a non-party with only trial-notice and judgment service rights.
+  - Direct costs entitlement and liability are removed, but estate-paid costs may affect the person indirectly.
+  - Consent judgment still requires written consent or the specified notice-and-no-rejection substitute.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.contentious-estate-pleadings-and-nonparticipation
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-75.07.1
+completeness_items:
+  - Non-party status and limited service under clause 75.07.1 (a).
+  - Costs treatment under clause 75.07.1 (b).
+  - Consent-judgment protections under clause 75.07.1 (c).
+limits:
+  - >-
+    This room does not decide whether submission is appropriate, prove personal
+    service, calculate a response date from incomplete facts, or approve a
+    settlement.
+  - >-
+    It does not file a submission, give notice, consent, reject, or enter
+    judgment.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK705

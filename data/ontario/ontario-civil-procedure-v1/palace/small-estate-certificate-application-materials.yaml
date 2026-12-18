@@ -1,0 +1,52 @@
+issue_id: issue.small-estate-certificate-application-materials
+name: Small estate certificate application materials
+scope: >-
+  Initiating application, death and will evidence, security, and directed
+  material under Rule 74.1.03 (1).
+aliases:
+  - apply for small estate certificate
+  - small estate will execution evidence
+  - small estate certificate filing material
+stages:
+  - preparing a small-estate certificate application
+postures:
+  - an applicant is assembling the initial certificate material
+  - a will is holograph altered imperfectly attested or lacks available witnesses
+entry_cues:
+  - proof of death and draft certificate
+  - original will and codicils
+  - affidavit or other proof of execution
+  - security and court-directed material
+governing_tests:
+  - Are the application, filing request, proof of death, and draft certificate assembled?
+  - If there is a will, are the original will, codicils, and applicable execution evidence included?
+  - Is any required security or other court-directed material included?
+factual_forks:
+  - The will-evidence route depends on whether the instrument is holograph and whether ordinary execution proof is available.
+  - Unattested changes or unavailable witnesses require the specified additional evidence route.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.small-estate-definition-and-rule-choice
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.small-estate-beneficiary-notification
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-74.1.03
+completeness_items:
+  - Core application, filing request, death proof, and draft certificate under clauses 74.1.03 (1) (a) to (c.1).
+  - Original will, codicils, and execution-evidence routes under clause 74.1.03 (1) (d).
+  - Required security and directed material under clauses 74.1.03 (1) (e) and (f).
+limits:
+  - >-
+    This room does not determine due execution, authenticate a will, assess
+    security, or decide what additional material the court requires.
+  - >-
+    It does not prepare or file documents and creates no prescribed form
+    records.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK693

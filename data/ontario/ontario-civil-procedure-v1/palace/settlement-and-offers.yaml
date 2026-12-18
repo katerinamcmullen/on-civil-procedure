@@ -1,0 +1,47 @@
+issue_id: issue.settlement-and-offers
+name: Settlement and offers
+scope: >-
+  Questions about attempting or recording a negotiated resolution of an
+  Ontario Superior Court civil proceeding, including mediation, offers to
+  settle, partial settlements, and procedural steps following an agreement.
+aliases:
+  - offer to settle
+  - mediation or settlement conference
+  - settlement agreement
+  - resolving some or all claims
+stages:
+  - throughout the proceeding
+  - pre-trial
+  - disposition
+postures:
+  - an offer is being considered or remains outstanding
+  - negotiation or mediation is being prepared or conducted
+  - some or all claims may have settled
+  - procedural closeout following settlement is being considered
+entry_cues:
+  - whether a formal offer or other negotiation is involved
+  - whether mediation or a settlement conference is being considered
+  - whether an agreement concerns all parties and claims or only some of them
+  - how a proposed resolution would be documented procedurally
+  - what court step may follow an agreement
+rule_groups:
+  - "24.1"
+  - "49"
+  - "50"
+  - "51"
+  - "75.1"
+  - "75.2"
+limits:
+  - >-
+    This room does not assess an offer, settlement authority, acceptance,
+    enforceability, confidentiality, disclosure, approval, or possible costs
+    consequences.
+  - >-
+    It does not recommend negotiation strategy, draft terms, calculate a
+    deadline, or decide whether a discontinuance, dismissal, consent order, or
+    other procedural step is available or sufficient.
+coverage: skeleton
+as_of_date: 2026-07-30
+verified_on: 2026-08-04
+verification_status: needs_review
+official_source: https://www.ontario.ca/laws/regulation/900194

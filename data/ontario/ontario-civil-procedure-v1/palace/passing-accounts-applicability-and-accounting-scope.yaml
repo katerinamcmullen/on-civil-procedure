@@ -1,0 +1,49 @@
+issue_id: issue.passing-accounts-applicability-and-accounting-scope
+name: Passing accounts applicability and accounting scope
+scope: >-
+  Fiduciaries and court-directed asset managers whose accounts use Rules 74.17
+  and 74.18 under Rule 74.16.
+aliases:
+  - Rule 74.16 passing estate accounts
+  - trustee guardian attorney accounts
+  - court-directed management accounts
+stages:
+  - determining whether the estate accounting rules apply
+  - preparing fiduciary accounts
+postures:
+  - an estate trustee is preparing or passing accounts
+  - another trustee attorney guardian or similar person is directed to account
+entry_cues:
+  - accounts of estate trustees
+  - trustee other than estate trustee
+  - power of attorney or guardian of property
+  - similar asset or money management duties
+governing_tests:
+  - Is the accounting person an estate trustee?
+  - If not, is the person one of the listed fiduciaries or a person with similar duties?
+  - Has the court directed that person to prepare accounts concerning managed assets or money?
+factual_forks:
+  - Rules 74.17 and 74.18 apply directly to estate-trustee accounts.
+  - They apply with necessary modifications to the listed non-estate fiduciaries and comparable court-directed managers.
+edges:
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.estate-account-records-and-format
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-74.16
+completeness_items:
+  - Direct application to estate-trustee accounts under Rule 74.16.
+  - Modified application to listed fiduciaries and comparable court-directed managers under Rule 74.16.
+limits:
+  - >-
+    This room does not decide whether a person has fiduciary or similar duties,
+    supply the necessary modifications, or determine whether a court should
+    direct accounts.
+  - >-
+    It does not prepare, audit, approve, or pass any account.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK687

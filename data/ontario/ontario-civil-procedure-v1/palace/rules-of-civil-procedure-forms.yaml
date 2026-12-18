@@ -1,0 +1,36 @@
+issue_id: issue.rules-of-civil-procedure-forms
+name: Rules of Civil Procedure forms
+scope: >-
+  Navigation to the current official forms listed under Ontario's Rules of
+  Civil Procedure, including form text, version dates, effective dates, and
+  official downloads.
+aliases:
+  - Rules of Civil Procedure form
+  - RCP court form
+  - Superior Court civil form
+stages:
+  - form identification and source retrieval
+postures:
+  - an official civil-procedure form or its contents must be located
+entry_cues:
+  - form number or title
+  - document required by a Rule of Civil Procedure
+  - current or future-effective official form version
+edges:
+  - relation: governed_by
+    target_kind: authority
+    target_id: authority.rules-of-civil-procedure
+completeness_items:
+  - Every version row on the official Rules of Civil Procedure forms catalogue.
+  - Official download, version, effective-date note, and source-hashed extracted text for each row.
+limits:
+  - >-
+    This room identifies and retrieves official source material; it does not
+    choose a form, determine whether a form is required, or give filing advice.
+  - >-
+    It does not complete, serve, file, or assess the legal sufficiency of a form.
+coverage: reviewed
+as_of_date: 2026-09-03
+verified_on: 2026-09-03
+verification_status: verified
+official_source: https://ontariocourtforms.on.ca/en/rules-of-civil-procedure-forms/

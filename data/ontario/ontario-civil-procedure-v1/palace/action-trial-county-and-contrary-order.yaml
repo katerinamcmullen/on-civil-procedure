@@ -1,0 +1,57 @@
+issue_id: issue.action-trial-county-and-contrary-order
+name: Action trial county and contrary order
+scope: >-
+  Rule 46.01's default county for the trial of an action after commencement or
+  a Rule 13.1.02 transfer, together with the court-order exception.
+aliases:
+  - Rule 46.01 place of trial
+  - action tried in commencement county
+  - action tried in transferred county
+  - court orders trial in another county
+stages:
+  - determining the place of trial
+postures:
+  - an action is approaching trial
+  - the proceeding was commenced in one county
+  - the proceeding was transferred under Rule 13.1.02
+  - a party seeks a different trial county by court order
+entry_cues:
+  - county where the proceeding was commenced
+  - county to which the proceeding was transferred
+  - court order displacing the default trial county
+governing_tests:
+  - In which county was the proceeding commenced?
+  - Was the proceeding transferred under Rule 13.1.02 and, if so, to which county?
+  - Has the court ordered that the trial be held elsewhere?
+factual_forks:
+  - Commencement county controls if there was no Rule 13.1.02 transfer.
+  - A Rule 13.1.02 transfer changes the default trial county.
+  - A contrary court order displaces either default.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.trial-and-evidence
+  - relation: affects
+    target_kind: issue
+    target_id: issue.place-of-commencement-and-mortgage-county
+  - relation: affects
+    target_kind: issue
+    target_id: issue.transferred-court-file-and-future-filings
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-46.01
+completeness_items:
+  - Commencement-county and Rule 13.1.02 transfer-county defaults.
+  - The contrary-court-order exception.
+limits:
+  - >-
+    This room does not identify the correct county, interpret a transfer or
+    contrary order, or decide whether another trial place should be ordered.
+  - >-
+    It does not commence or transfer a proceeding, select a court office,
+    schedule a trial, seek an order, or apply regional practice directions.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK440

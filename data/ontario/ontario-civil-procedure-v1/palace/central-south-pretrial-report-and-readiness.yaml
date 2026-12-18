@@ -1,0 +1,68 @@
+issue_id: issue.central-south-pretrial-report-and-readiness
+name: Central South pre-trial report and readiness
+scope: >-
+  Consultation, report, Case Center, scheduling, certificate, and expert-report
+  readiness requirements for a Central South civil pre-trial.
+stages:
+  - consulting, reporting, and completing pre-trial readiness steps
+postures:
+  - a regular or simplified-procedure pre-trial report is being completed
+  - parties have agreed on part of the report or process
+  - expert reports or the readiness certificate remain outstanding
+factual_forks:
+  - Regular and simplified proceedings use different reports.
+  - Party agreement does not bind the pre-trial judge on process or completion.
+  - Report and document uploads share a five-day minimum.
+  - Late expert reports may produce costs, directions, terms, or exclusion.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: affects
+    target_kind: issue
+    target_id: issue.pretrial-report-certification-and-lawyer-undertaking
+  - relation: affects
+    target_kind: issue
+    target_id: issue.simplified-pretrial-materials-and-trial-planning
+  - relation: affects
+    target_kind: issue
+    target_id: issue.action-pretrial-conference-scheduling
+  - relation: affects
+    target_kind: issue
+    target_id: issue.pretrial-readiness-certificate-and-brief
+  - relation: affects
+    target_kind: issue
+    target_id: issue.expert-reports-and-testimony
+  - relation: affects
+    target_kind: issue
+    target_id: issue.case-center-scope-uploads-and-deadlines
+  - relation: affects
+    target_kind: issue
+    target_id: issue.computation-and-extension-of-time
+  - relation: affects
+    target_kind: issue
+    target_id: issue.costs-discretion-and-factors
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-south-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-south-pd-159-to-164
+completeness_items:
+  - Seven-day consultation, both report routes, and agreed content.
+  - Five-day report and all-document filing and upload rules.
+  - Judicial independence from party agreement.
+  - 120-day scheduling aim, certificate, 90-day expert rule, and consequences.
+limits:
+  - >-
+    This room does not calculate a deadline, choose a report, assess agreement,
+    schedule proximity, expert compliance, or an appropriate consequence.
+  - >-
+    It does not consult, complete, file or upload a report or document, schedule
+    a pre-trial, give directions, exclude evidence, or award costs.
+coverage: reviewed
+as_of_date: 2025-12-02
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-for-the-central-south-region/#Pre-Trial_Conference_Report_Forms

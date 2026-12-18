@@ -1,0 +1,60 @@
+issue_id: issue.administration-proceeding-availability-and-accounts
+name: Administration proceeding availability and accounts
+scope: >-
+  Who may commence an estate-administration or trust-execution application,
+  the threshold for administration judgment, and the accounts-first
+  alternative under Rule 65.01.
+aliases:
+  - Rule 65.01 administration proceeding
+  - estate administration application
+  - trust execution application and accounts
+stages:
+  - commencing the application
+  - deciding whether administration judgment is needed
+  - obtaining accounts before judgment
+postures:
+  - an estate creditor or beneficiary seeks administration
+  - an executor, administrator, or trustee seeks administration or trust execution
+  - the questions may be determined without administration judgment
+  - no accounts or insufficient accounts have been rendered
+entry_cues:
+  - creditor beneficiary executor administrator or trustee
+  - notice of application for administration or trust execution
+  - questions cannot otherwise be properly determined
+  - statement of accounts and stay of application
+governing_tests:
+  - Does the applicant fall within a listed creditor, beneficiary, personal-representative, or trustee category?
+  - Is the proceeding for estate administration or execution of a trust?
+  - Is the judge satisfied that the questions cannot otherwise be properly determined?
+  - Would an accounts order and interim stay address missing or insufficient accounts instead?
+factual_forks:
+  - Standing differs according to whether the claimant is a creditor, beneficiary, personal representative, or trustee.
+  - Administration judgment is conditional, not automatic on a qualifying application.
+  - Missing or insufficient accounts permit an accounts-first order and stay instead of judgment.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.motions-and-applications
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.administration-reference-winding-up-and-funds
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-65.01
+completeness_items:
+  - The four applicant capacities covered by subrule 65.01 (1).
+  - The necessity threshold for administration or trust-execution judgment under subrule 65.01 (2).
+  - The accounts-first order and interim stay under subrule 65.01 (3).
+limits:
+  - >-
+    This room does not decide creditor or beneficiary status, construe a will
+    or trust instrument, determine whether another process is adequate, or
+    assess the sufficiency of accounts.
+  - >-
+    It does not commence or stay an application, compel accounts, or grant
+    administration or trust-execution judgment.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK641

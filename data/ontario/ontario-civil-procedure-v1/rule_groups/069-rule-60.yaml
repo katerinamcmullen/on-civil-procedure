@@ -1,0 +1,3117 @@
+rule_group_id: rule-group.rules-60
+authority_id: authority.rules-of-civil-procedure
+number: '60'
+title: ENFORCEMENT OF ORDERS
+order: 69
+status: in_force
+official_locator: https://www.ontario.ca/laws/regulation/900194#BK582
+provisions:
+- number: '60.01'
+  title: Definitions
+  order: 512
+  status: in_force
+  text: |-
+    60.01 In rules 60.02 to 60.19,
+    “creditor” means a person who is entitled to enforce an order for the payment or recovery of money; (“créancier”)
+    “debtor” means a person against whom an order for the payment or recovery of money may be enforced. (“débiteur”) R.R.O. 1990, Reg. 194, r. 60.01.
+  text_sha256: fbb01aed30d78bb98905e2e233dc1c29c5b43fd760d32f707e8c600a60394be5
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK583
+  root_source_lines:
+  - 1
+  passages:
+  - key: definition-creditor
+    kind: definition
+    label: creditor
+    pinpoint: rule 60.01, definition “creditor”
+    text: “creditor” means a person who is entitled to enforce an order for the payment or recovery of
+      money; (“créancier”)
+    text_sha256: ffe40a0ed225c6fbbee5e1b009827e24f3279040180372a83c783a215c6a80aa
+    source_lines:
+    - 2
+  - key: definition-debtor
+    kind: definition
+    label: debtor
+    pinpoint: rule 60.01, definition “debtor”
+    text: “debtor” means a person against whom an order for the payment or recovery of money may be enforced.
+      (“débiteur”) R.R.O. 1990, Reg. 194, r. 60.01.
+    text_sha256: 176770ac6ebedc091e73f2592fdf0dcedde2e06ab75ff1f1a68370922bc0ffea
+    source_lines:
+    - 3
+- number: '60.02'
+  title: Enforcement of Order for Payment or Recovery of Money
+  order: 513
+  status: in_force
+  text: |-
+    General
+    60.02 (1) In addition to any other method of enforcement provided by law, an order for the payment or recovery of money may be enforced by,
+    (a) a writ of seizure and sale (Form 60A) under rule 60.07;
+    (b) garnishment under rule 60.08;
+    (c) a writ of sequestration (Form 60B) under rule 60.09; and
+    (d) the appointment of a receiver. R.R.O. 1990, Reg. 194, r. 60.02 (1).
+    Recovery of Costs without Order Awarding Costs
+    (2) Where under these rules a party is entitled to costs on the basis of a certificate of assessment of costs without an order awarding costs, and the costs are not paid within seven days after the certificate of assessment of costs is signed, the party may enforce payment of the costs by the means set out in subrule (1) on filing with the registrar an affidavit setting out the basis of entitlement to costs and attaching a copy of the certificate of assessment. R.R.O. 1990, Reg. 194, r. 60.02 (2).
+    Electronic Declaration
+    (3) Where a party may enforce payment of costs, payment may be enforced by a writ of seizure and sale (Form 60A) issued under rule 60.07 by the making of a declaration by an authorized Teranet user through the Teranet software, as those terms are defined in that rule, setting out the basis of the entitlement to costs. O. Reg. 221/25, s. 4.
+  text_sha256: 814f2f3207bf3b84d37cd41f467ab86af938b6e3627498f80896f19c24991f8a
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK584
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 60.02 (1)
+    heading: General
+    heading_source_line: 1
+    text: 60.02 (1) In addition to any other method of enforcement provided by law, an order for the payment
+      or recovery of money may be enforced by,
+    text_sha256: 42a8e4d45bb87bbcc13acf5269422e6e99579cdcbd7d1171da4a66071a05a182
+    source_lines:
+    - 2
+  - key: subrule-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1
+    pinpoint: rule 60.02 (1) (a)
+    text: (a) a writ of seizure and sale (Form 60A) under rule 60.07;
+    text_sha256: ead10d71602a290c5fd74868d32b919442fb8856b1db62b383afe53800bfc328
+    source_lines:
+    - 3
+  - key: subrule-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1
+    pinpoint: rule 60.02 (1) (b)
+    text: (b) garnishment under rule 60.08;
+    text_sha256: ab620153340e23d05eb04bb9f2101ce4b1dad5094b222a03a5c0c56bae96ecb8
+    source_lines:
+    - 4
+  - key: subrule-1.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-1
+    pinpoint: rule 60.02 (1) (c)
+    text: (c) a writ of sequestration (Form 60B) under rule 60.09; and
+    text_sha256: b2acc750d70a4e4491e6e4e21d5bfab737ba0ac78c57a35e785ec1f70259a8e9
+    source_lines:
+    - 5
+  - key: subrule-1.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-1
+    pinpoint: rule 60.02 (1) (d)
+    text: (d) the appointment of a receiver. R.R.O. 1990, Reg. 194, r. 60.02 (1).
+    text_sha256: 1b55f0bdd2c8d912b38fb8651615d7171ce0e28d54b08bd58aaaae4b9b445348
+    source_lines:
+    - 6
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 60.02 (2)
+    heading: Recovery of Costs without Order Awarding Costs
+    heading_source_line: 7
+    text: (2) Where under these rules a party is entitled to costs on the basis of a certificate of assessment
+      of costs without an order awarding costs, and the costs are not paid within seven days after the
+      certificate of assessment of costs is signed, the party may enforce payment of the costs by the
+      means set out in subrule (1) on filing with the registrar an affidavit setting out the basis of
+      entitlement to costs and attaching a copy of the certificate of assessment. R.R.O. 1990, Reg. 194,
+      r. 60.02 (2).
+    text_sha256: 93e479522c24e2845df7ecdf5af45ac768d47b0cb3e25f53f3bbfea0280832a4
+    source_lines:
+    - 8
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 60.02 (3)
+    heading: Electronic Declaration
+    heading_source_line: 9
+    text: (3) Where a party may enforce payment of costs, payment may be enforced by a writ of seizure
+      and sale (Form 60A) issued under rule 60.07 by the making of a declaration by an authorized Teranet
+      user through the Teranet software, as those terms are defined in that rule, setting out the basis
+      of the entitlement to costs. O. Reg. 221/25, s. 4.
+    text_sha256: 83e06a48edbc352c1971c1ca0c015c60b18f0b86dedc73be129c45e672916b7d
+    source_lines:
+    - 10
+- number: '60.03'
+  title: Enforcement of Order for Possession of Land
+  order: 514
+  status: in_force
+  text: 60.03 An order for the recovery or delivery of the possession of land may be enforced by a writ
+    of possession (Form 60C) under rule 60.10. R.R.O. 1990, Reg. 194, r. 60.03.
+  text_sha256: f69896d6c97e8d025ae69a5204504da6b2a23b5c94605fe32faa419c9b8e8d09
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK585
+- number: '60.04'
+  title: Enforcement of Order for Recovery of Personal Property
+  order: 515
+  status: in_force
+  text: |-
+    60.04 (1) An order for the recovery of possession of personal property other than money may be enforced by a writ of delivery (Form 60D), which may be obtained on filing with the registrar where the proceeding was commenced a requisition together with a copy of the order as entered. R.R.O. 1990, Reg. 194, r. 60.04 (1); O. Reg. 396/91, s. 11.
+    (2) Where the property is not delivered up under a writ of delivery, the order may be enforced by a writ of sequestration (Form 60B) under rule 60.09. R.R.O. 1990, Reg. 194, r. 60.04 (2).
+  text_sha256: 80308dccc024c56f49613dd74a71367c5f7d0e8e8fc8028122a79b26725fe00e
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK586
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 60.04 (1)
+    text: 60.04 (1) An order for the recovery of possession of personal property other than money may
+      be enforced by a writ of delivery (Form 60D), which may be obtained on filing with the registrar
+      where the proceeding was commenced a requisition together with a copy of the order as entered. R.R.O.
+      1990, Reg. 194, r. 60.04 (1); O. Reg. 396/91, s. 11.
+    text_sha256: d97236e9b2abbdc09474035a2d56b6592fcdaeffb57521e748abdf32b2fcdaed
+    source_lines:
+    - 1
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 60.04 (2)
+    text: (2) Where the property is not delivered up under a writ of delivery, the order may be enforced
+      by a writ of sequestration (Form 60B) under rule 60.09. R.R.O. 1990, Reg. 194, r. 60.04 (2).
+    text_sha256: 58126f07035c6d131f330b60cac23d0e3b8535c7e9231a96944940425be95850
+    source_lines:
+    - 2
+- number: '60.05'
+  title: Enforcement of Order to Do or Abstain from Doing any Act
+  order: 516
+  status: in_force
+  text: 60.05 An order requiring a person to do an act, other than the payment of money, or to abstain
+    from doing an act, may be enforced against the person refusing or neglecting to obey the order by
+    a contempt order under rule 60.11. R.R.O. 1990, Reg. 194, r. 60.05.
+  text_sha256: 43a10ce3eea3b8bde0e3e3ad2f7fa79be44a4c573b783c3ede6589e81fd977dc
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK587
+- number: '60.06'
+  title: Enforcement by or against a Person not a Party
+  order: 517
+  status: in_force
+  text: |-
+    60.06 (1) An order that is made for the benefit of a person who is not a party may be enforced by that person in the same manner as if the person were a party. R.R.O. 1990, Reg. 194, r. 60.06 (1).
+    (2) An order that may be enforced against a person who is not a party may be enforced against that person in the same manner as if the person were a party. R.R.O. 1990, Reg. 194, r. 60.06 (2).
+  text_sha256: d5fd0a923272a147b3a3984bc281e238b3f8e210a66a86bcbb917cb9e62c9ff6
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK588
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 60.06 (1)
+    text: 60.06 (1) An order that is made for the benefit of a person who is not a party may be enforced
+      by that person in the same manner as if the person were a party. R.R.O. 1990, Reg. 194, r. 60.06
+      (1).
+    text_sha256: 7e5d966c082354a54d7043ffd639a47b8a1698cf26cd8469e193382d675ec2be
+    source_lines:
+    - 1
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 60.06 (2)
+    text: (2) An order that may be enforced against a person who is not a party may be enforced against
+      that person in the same manner as if the person were a party. R.R.O. 1990, Reg. 194, r. 60.06 (2).
+    text_sha256: e9e33ee71099a776ff4c04501fa49a876ef9779b5fb68b9654fd12cc4f55e0d2
+    source_lines:
+    - 2
+- number: '60.07'
+  title: Writ of Seizure and Sale
+  order: 518
+  status: in_force
+  text: |-
+    Definitions
+    60.07 (0.1) In this rule,
+    “authorized Teranet user” means,
+    (a) a lawyer or a person licensed under the Law Society Act to provide legal services in Ontario, or
+    (b) a Minister or body acting under the authority of an Act of Canada or Ontario; (“utilisateur autorisé de Teranet”)
+    “Teranet software” means the software developed by Teranet Inc. that is authorized by the Ministry of the Attorney General for the purposes of this rule. (“logiciel de Teranet”) O. Reg. 221/25, s. 5 (1).
+    Where Available Without Leave
+    (1) Where an order may be enforced by a writ of seizure and sale, the creditor is entitled to the issue of one or more writs of seizure and sale (Form 60A), on filing with the registrar where the proceeding was commenced a requisition setting out,
+    (a) the date and amount of any payment received since the order was made; and
+    (b) the amount owing and the rate of postjudgment interest,
+    together with a copy of the order as entered and any other evidence necessary to establish the amount awarded and the creditor’s entitlement. R.R.O. 1990, Reg. 194, r. 60.07 (1); O. Reg. 396/91, s. 12.
+    Issuance Through Teranet Software
+    (1.1) An authorized Teranet user may request the issue of one or more writs of seizure and sale through the Teranet software instead of filing the documents referred to in subrule (1) with the registrar. O. Reg. 221/25, s. 5 (2).
+    (1.2) If a Minister or body is entitled under an Act of Canada or Ontario to file a document in the Superior Court of Justice and have it entered and enforced as if it were an order of the court, the document may be enforced by one or more writs of seizure and sale without being filed with the court by requesting the issue of the writ or writs through the Teranet software. O. Reg. 221/25, s. 5 (2).
+    (1.3) On the making of a request under subrule (1.2), the document is deemed to have been entered as an order of the Superior Court of Justice. O. Reg. 221/25, s. 5 (2).
+    (1.4) A writ of seizure and sale that is requested through the Teranet software under subrule (1.1) or (1.2) shall be issued through that software. O. Reg. 221/25, s. 5 (2).
+    Where Leave is Required
+    (2) If six years or more have elapsed since the date of the order, or if its enforcement is subject to a condition, a writ of seizure and sale shall not be issued unless leave of the court is first obtained. O. Reg. 770/92, s. 14.
+    (3) An order granting leave to issue a writ of seizure and sale ceases to have effect if the writ is not issued within one year after the date of the order granting leave, but the court may grant leave again on a subsequent motion. O. Reg. 770/92, s. 14.
+    Order for Payment into Court
+    (4) Where an order is for the payment of money into court, the writ of seizure and sale shall contain a notice that all money realized by the sheriff under the writ is to be paid into court. R.R.O. 1990, Reg. 194, r. 60.07 (4).
+    Order for Payment at Future Time
+    (5) Where an order is for payment at or after a specified future time, the writ of seizure and sale shall not be issued until after the expiration of that time. R.R.O. 1990, Reg. 194, r. 60.07 (5).
+    Filing of Writ with Sheriff
+    (5.1) A writ of seizure and sale may be filed with a sheriff. O. Reg. 43/14, s. 14 (2).
+    (5.2) A writ of seizure and sale that is being filed with the sheriff,
+    (a) may be filed electronically by an authorized Teranet user using the Teranet software; or
+    (b) if the writ was issued through the Teranet software, must be filed electronically by an authorized Teranet user using the Teranet software. O. Reg. 221/25, s. 5 (3).
+    Error in Writ Issued Through Teranet Software
+    (5.3) A creditor who discovers that a writ of seizure and sale that was issued using the Teranet software contains an error may, no later than two business days after the writ was filed with the sheriff, use that software to correct the error. O. Reg. 221/25, s. 5 (3).
+    Duration
+    (6) A writ of seizure and sale expires on the sixth anniversary of the date of its issue or, if it is renewed under subrule (8) or (9), on the sixth anniversary of the date on which it would have expired had it not been renewed. O. Reg. 221/25, s. 5 (4).
+    (7) Revoked: O. Reg. 452/98, s. 5 (2).
+    Renewal
+    (8) A writ of seizure and sale that is filed with a sheriff may be renewed before its expiration by filing a request to renew (Form 60E) with the sheriff, who shall record the date of the renewal and the new expiration date. O. Reg. 221/25, s. 5 (5).
+    (8.1) A request to renew may be filed electronically by an authorized Teranet user using the Teranet software. O. Reg. 221/25, s. 5 (6).
+    (9) A writ of seizure and sale that is not filed with a sheriff may be renewed before its expiration by filing with the registrar who issued it a requisition to renew the writ, and the registrar shall renew the writ and record the date of renewal. O. Reg. 452/98, s. 5 (3).
+    (9.1) A request to renew under subrule (8) or requisition to renew under subrule (9) may only be filed during the six year period preceding the expiry to which the request or requisition relates. O. Reg. 221/25, s. 5 (7).
+    Change or Variation of Debtor’s Name
+    (10) Where a debtor named in a writ of seizure and sale,
+    (a) changes his, her or its name after the writ is issued;
+    (b) uses an alias; or
+    (c) uses a variation of spelling of the name,
+    the creditor may on motion made without notice seek a change or variation to the writ. R.R.O. 1990, Reg. 194, r. 60.07 (10).
+    (11) On a motion referred to in subrule (10), the court may order the sheriff to,
+    (a) amend the writ by adding the words “now or also known as”, followed by the new name of the debtor, the alias or the spelling variation; and
+    (b) amend the index of writs to show the new name, the alias or the spelling variation.
+    (c) Revoked: O. Reg. 221/25, s. 5 (8).
+    R.R.O. 1990, Reg. 194, r. 60.07 (11); O. Reg. 221/25, s. 5 (8).
+    (11.1) Amendments to a writ made under subrule (11) may be filed with the sheriff electronically by an authorized Teranet user using the Teranet software. O. Reg. 221/25, s. 5 (9).
+    Writ to Bear Creditor’s Address
+    (12) Every writ of seizure and sale shall bear the name, address, telephone number and email address (if any) of the creditor and the creditor’s lawyer, if any. R.R.O. 1990, Reg. 194, r. 60.07 (12); O. Reg. 575/07, s. 1; O. Reg. 221/25, s. 5 (10).
+    Change in Contact Information
+    (12.1) If, after the writ has been filed with the sheriff, the address, telephone number or email address of the creditor or the creditor’s lawyer changes, the creditor shall file with the sheriff a requisition containing the new information and a request to change the information for the writ. O. Reg. 221/25, s. 5 (11).
+    Assignment of Writ
+    (12.2) If a writ of seizure and sale is assigned to another creditor after the writ has been filed with the sheriff, the new creditor shall file with the sheriff a requisition containing the name, address, telephone number and email address (if any) of the new creditor and that of his or her lawyer, if any, and a request to change the creditor’s information for the writ due to an assignment. O. Reg. 43/14, s. 14 (5); O. Reg. 221/25, s. 5 (12).
+    Electronic Filing
+    (12.3) A requisition under subrule (12.1) or (12.2) may be filed electronically by an authorized Teranet user using the Teranet software. O. Reg. 221/25, s. 5 (13).
+    Confirmation of Assignment
+    (12.4) In order to confirm whether a request under subrule (12.2) is properly made, the sheriff may require the new creditor to provide to the sheriff, in the manner and within the time the sheriff specifies, a copy of the document providing for the assignment of the writ. O. Reg. 43/14, s. 14 (5).
+    (12.5) If the creditor fails to comply with subrule (12.4), the sheriff may refuse the request to change the creditor’s information for the writ or may reverse the change, as the case may be. O. Reg. 43/14, s. 14 (5).
+    Direction to Enforce
+    (13) Where an order may be enforced by a writ of seizure and sale, a creditor who has filed a writ of seizure and sale with a sheriff may file with the sheriff a copy of the order as entered, together with a direction to enforce (Form 60F) setting out,
+    (a) the date of the order and the amount awarded;
+    (b) the rate of postjudgment interest payable;
+    (c) the costs of enforcement to which the creditor is entitled under rule 60.19;
+    (d) the date and amount of any payment received since the order was made; and
+    (e) the amount owing, including postjudgment interest,
+    and directing the sheriff to enforce the writ for the amount owing, subsequent interest and the sheriff’s fees and expenses. R.R.O. 1990, Reg. 194, r. 60.07 (13); O. Reg. 452/98, s. 5 (5).
+    (13.0.1) Revoked: O. Reg. 221/25, s. 5 (14).
+    Sheriff may Decline to Enforce
+    (13.1) The sheriff may decline to enforce the writ of seizure and sale, and the creditor may make a motion to the court for directions, where the sheriff is uncertain whether the writ of seizure and sale has been properly issued or filed. O. Reg. 288/99, s. 19 (2).
+    Confirmation of Writ Filed Electronically
+    (13.2) In order to confirm whether a writ of seizure and sale filed with a sheriff electronically has been properly issued or filed, the sheriff may require the creditor to provide to the sheriff, in the manner and within the time the sheriff specifies, a copy of the order being enforced by the writ. O. Reg. 43/14, s. 14 (6).
+    (13.3) The sheriff may withdraw an electronically filed writ of seizure and sale if,
+    (a) the sheriff determines that the writ was improperly issued or filed; or
+    (b) the creditor fails to comply with subrule (13.2). O. Reg. 43/14, s. 14 (6).
+    (13.4) A writ may be withdrawn under subrule (13.3) at any time during its enforcement. O. Reg. 43/14, s. 14 (6).
+    (13.5) If the sheriff makes a determination that a writ of seizure and sale filed with the sheriff electronically was properly issued or filed but contains an error or otherwise differs from the order to which the writ relates, the sheriff may correct the writ to make it consistent with the order. O. Reg. 43/14, s. 14 (6).
+    (13.6) The sheriff shall give notice of a withdrawal under subrule (13.3) or a correction under subrule (13.5) to the creditor or the creditor’s lawyer, by mail or email to the address shown on the writ. O. Reg. 43/14, s. 14 (6); O. Reg. 221/25, s. 5 (15).
+    Property in Hands of Receiver
+    (14) A writ of seizure and sale shall not be enforced against property in the hands of a receiver appointed by a court. R.R.O. 1990, Reg. 194, r. 60.07 (14).
+    Seizure of Personal Property
+    (15) Where personal property is seized under a writ of seizure and sale, the sheriff shall, on request, deliver an inventory of the property seized to the debtor or the debtor’s agent or employee before or, where this is not practicable, within a reasonable time after the property is removed from the premises on which it was seized. R.R.O. 1990, Reg. 194, r. 60.07 (15).
+    Sale of Personal Property
+    (16) Personal property seized under a writ of seizure and sale shall not be sold by the sheriff unless notice of the time and place of the sale has been,
+    (a) mailed or emailed to the creditor or the creditor’s lawyer and to the debtor, to the addresses shown on the writ for each, at least 10 days before the sale; and
+    (b) advertised in a manner that, in the sheriff’s opinion, is likely to bring it to the public’s attention and realize the best price that can be obtained under the circumstances. R.R.O. 1990, Reg. 194, r. 60.07 (16); O. Reg. 575/07, s. 1; O. Reg. 221/25, s. 5 (16).
+    Sale of Land
+    (17) A creditor may not take any step to sell land under a writ of seizure and sale until four months after the writ was filed with the sheriff or, where the writ has been withdrawn, four months after the writ was re-filed. R.R.O. 1990, Reg. 194, r. 60.07 (17).
+    (18) No sale of land under a writ of seizure and sale may be held until six months after the writ was filed with the sheriff or, where the writ has been withdrawn, six months after the writ was re-filed. R.R.O. 1990, Reg. 194, r. 60.07 (18).
+    (19) A sale of land shall not be held under a writ of seizure and sale unless notice of the time and place of sale has been,
+    (a) mailed or emailed to the creditor or the creditor’s lawyer and to the debtor, to the addresses shown on the writ for each, at least 30 days before the sale;
+    (b) published in The Ontario Gazette once at least 30 days before the sale and advertised in a manner that, in the sheriff’s opinion, is likely to bring it to the public’s attention and realize the best price that can be obtained under the circumstances; and
+    (c) posted in a conspicuous place in the sheriff’s office for at least 30 days before the sale. R.R.O. 1990, Reg. 194, r. 60.07 (19); O. Reg. 575/07, s. 1; O. Reg. 221/25, s. 5 (17).
+    (20) The notice shall set out,
+    (a) a short description of the property to be sold;
+    (b) the short title of the proceeding;
+    (c) the time and place of the intended sale; and
+    (d) the name of the debtor whose interest is to be sold. R.R.O. 1990, Reg. 194, r. 60.07 (20).
+    (21) The sheriff may adjourn a sale to a later date where the sheriff considers it necessary in order to realize the best price that can be obtained under the circumstances, and where the sale is adjourned, it may be conducted on the later date with such further notice, if any, as the sheriff considers advisable. R.R.O. 1990, Reg. 194, r. 60.07 (21); O. Reg. 221/25, s. 5 (18).
+    (22) Where notice of a sale of land under a writ of seizure and sale is published in The Ontario Gazette before the writ expires, the sale may be completed by a sale and transfer of the land after the writ expires. R.R.O. 1990, Reg. 194, r. 60.07 (22).
+    Abortive Sale
+    (23) Where personal property or land seized under a writ of seizure and sale remains unsold for want of buyers, the sheriff shall notify the creditor of the date and place of the attempted sale and of any other relevant circumstances. R.R.O. 1990, Reg. 194, r. 60.07 (23).
+    (24) On receipt of a notice under subrule (23), the creditor may instruct the sheriff in writing to sell the personal property or land in such manner as the sheriff considers will realize the best price that can be obtained under the circumstances. R.R.O. 1990, Reg. 194, r. 60.07 (24); O. Reg. 221/25, s. 5 (19).
+    (25) Revoked: O. Reg. 221/25, s. 5 (20).
+  text_sha256: 68aa27ce6984c4bcae22f2c710783a168594345acc78fb80d300c77a42a01d49
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK589
+  passages:
+  - key: subrule-0-1
+    kind: subrule
+    label: (0.1)
+    pinpoint: rule 60.07 (0.1)
+    heading: Definitions
+    heading_source_line: 1
+    text: 60.07 (0.1) In this rule,
+    text_sha256: f0b330829fa782b05a128ca07bdf6e1daeb61936b2717a5531237b05a199673a
+    source_lines:
+    - 2
+  - key: subrule-0-1.definition-authorized-teranet-user
+    kind: definition
+    label: authorized Teranet user
+    parent_key: subrule-0-1
+    pinpoint: rule 60.07 (0.1), definition “authorized Teranet user”
+    text: “authorized Teranet user” means,
+    text_sha256: 3aa4926813bb9866c8efb6e34f86883c9a45202cd9b09dd2ae79ac3f0abad3d1
+    source_lines:
+    - 3
+  - key: subrule-0-1.definition-authorized-teranet-user.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-0-1.definition-authorized-teranet-user
+    pinpoint: rule 60.07 (0.1), definition “authorized Teranet user” (a)
+    text: (a) a lawyer or a person licensed under the Law Society Act to provide legal services in Ontario,
+      or
+    text_sha256: d2e72548619ff1c319adcca29f7b95e8395fe9ce510fd6bb0ea1681c42a71269
+    source_lines:
+    - 4
+  - key: subrule-0-1.definition-authorized-teranet-user.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-0-1.definition-authorized-teranet-user
+    pinpoint: rule 60.07 (0.1), definition “authorized Teranet user” (b)
+    text: (b) a Minister or body acting under the authority of an Act of Canada or Ontario; (“utilisateur
+      autorisé de Teranet”)
+    text_sha256: dd1766cda7e11b96ebf446db71126b2e205753fab1c5692d7fff640efebc7933
+    source_lines:
+    - 5
+  - key: subrule-0-1.definition-teranet-software
+    kind: definition
+    label: Teranet software
+    parent_key: subrule-0-1
+    pinpoint: rule 60.07 (0.1), definition “Teranet software”
+    text: “Teranet software” means the software developed by Teranet Inc. that is authorized by the Ministry
+      of the Attorney General for the purposes of this rule. (“logiciel de Teranet”) O. Reg. 221/25, s.
+      5 (1).
+    text_sha256: c977d99d0f127c528a9405d2250716cde3d0230559f9a1487da8494530afeeac
+    source_lines:
+    - 6
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 60.07 (1)
+    heading: Where Available Without Leave
+    heading_source_line: 7
+    text: |-
+      (1) Where an order may be enforced by a writ of seizure and sale, the creditor is entitled to the issue of one or more writs of seizure and sale (Form 60A), on filing with the registrar where the proceeding was commenced a requisition setting out,
+      together with a copy of the order as entered and any other evidence necessary to establish the amount awarded and the creditor’s entitlement. R.R.O. 1990, Reg. 194, r. 60.07 (1); O. Reg. 396/91, s. 12.
+    text_sha256: 199601a1a14595fcf214d00d017557cfe5d597898b29b1cb53f2048de1c64e87
+    source_lines:
+    - 8
+    - 11
+  - key: subrule-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1
+    pinpoint: rule 60.07 (1) (a)
+    text: (a) the date and amount of any payment received since the order was made; and
+    text_sha256: 2a6b95782c3086cf221f0dfc240b021eac5fbdc4a92ae902f9163154480b6668
+    source_lines:
+    - 9
+  - key: subrule-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1
+    pinpoint: rule 60.07 (1) (b)
+    text: (b) the amount owing and the rate of postjudgment interest,
+    text_sha256: 79a47a46e0bd5ecbf92ac4e3f3b8228a59edf2014867906f0ff5248453ed0e78
+    source_lines:
+    - 10
+  - key: subrule-1-1
+    kind: subrule
+    label: (1.1)
+    pinpoint: rule 60.07 (1.1)
+    heading: Issuance Through Teranet Software
+    heading_source_line: 12
+    text: (1.1) An authorized Teranet user may request the issue of one or more writs of seizure and sale
+      through the Teranet software instead of filing the documents referred to in subrule (1) with the
+      registrar. O. Reg. 221/25, s. 5 (2).
+    text_sha256: eb47c2f992b039d7e678cfb257112c6aa46a694b3b017cd10bb08e5bea366087
+    source_lines:
+    - 13
+  - key: subrule-1-2
+    kind: subrule
+    label: (1.2)
+    pinpoint: rule 60.07 (1.2)
+    text: (1.2) If a Minister or body is entitled under an Act of Canada or Ontario to file a document
+      in the Superior Court of Justice and have it entered and enforced as if it were an order of the
+      court, the document may be enforced by one or more writs of seizure and sale without being filed
+      with the court by requesting the issue of the writ or writs through the Teranet software. O. Reg.
+      221/25, s. 5 (2).
+    text_sha256: 45482889bc86d9b71a01a33a2eb9d8d94a0c08f78e522014756c9ab3062d1d02
+    source_lines:
+    - 14
+  - key: subrule-1-3
+    kind: subrule
+    label: (1.3)
+    pinpoint: rule 60.07 (1.3)
+    text: (1.3) On the making of a request under subrule (1.2), the document is deemed to have been entered
+      as an order of the Superior Court of Justice. O. Reg. 221/25, s. 5 (2).
+    text_sha256: b93ee233efaec4c253cbdd0ed393ab5fa099650e8efaee385ea8b585bba8ff83
+    source_lines:
+    - 15
+  - key: subrule-1-4
+    kind: subrule
+    label: (1.4)
+    pinpoint: rule 60.07 (1.4)
+    text: (1.4) A writ of seizure and sale that is requested through the Teranet software under subrule
+      (1.1) or (1.2) shall be issued through that software. O. Reg. 221/25, s. 5 (2).
+    text_sha256: 1e82a5634c5188291234c316de193376563c9ae5d0ca0b7a38bc8edd74ef6959
+    source_lines:
+    - 16
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 60.07 (2)
+    heading: Where Leave is Required
+    heading_source_line: 17
+    text: (2) If six years or more have elapsed since the date of the order, or if its enforcement is
+      subject to a condition, a writ of seizure and sale shall not be issued unless leave of the court
+      is first obtained. O. Reg. 770/92, s. 14.
+    text_sha256: 72afb7e538290bdb59d974d2c8217fa28dc96c22cb494b497944289a85586db2
+    source_lines:
+    - 18
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 60.07 (3)
+    text: (3) An order granting leave to issue a writ of seizure and sale ceases to have effect if the
+      writ is not issued within one year after the date of the order granting leave, but the court may
+      grant leave again on a subsequent motion. O. Reg. 770/92, s. 14.
+    text_sha256: b7351b66a71522ff747a73f523c5b9a68499dcb6bb96364da9dc28b8e2ab5d74
+    source_lines:
+    - 19
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 60.07 (4)
+    heading: Order for Payment into Court
+    heading_source_line: 20
+    text: (4) Where an order is for the payment of money into court, the writ of seizure and sale shall
+      contain a notice that all money realized by the sheriff under the writ is to be paid into court.
+      R.R.O. 1990, Reg. 194, r. 60.07 (4).
+    text_sha256: 3b2e9ea6311f876e7a1aa1f808c8fdfdb77c662fb842c44918d0093c0b118cba
+    source_lines:
+    - 21
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 60.07 (5)
+    heading: Order for Payment at Future Time
+    heading_source_line: 22
+    text: (5) Where an order is for payment at or after a specified future time, the writ of seizure and
+      sale shall not be issued until after the expiration of that time. R.R.O. 1990, Reg. 194, r. 60.07
+      (5).
+    text_sha256: f1ccdd27cbc70e1ff7810a2a1e9b3c558cff6d6067b7ebd2ffceef28036b96b7
+    source_lines:
+    - 23
+  - key: subrule-5-1
+    kind: subrule
+    label: (5.1)
+    pinpoint: rule 60.07 (5.1)
+    heading: Filing of Writ with Sheriff
+    heading_source_line: 24
+    text: (5.1) A writ of seizure and sale may be filed with a sheriff. O. Reg. 43/14, s. 14 (2).
+    text_sha256: 030edb4c943f243c198b484c1406963ec44bc3bcdc5116685c48a52f3720700b
+    source_lines:
+    - 25
+  - key: subrule-5-2
+    kind: subrule
+    label: (5.2)
+    pinpoint: rule 60.07 (5.2)
+    text: (5.2) A writ of seizure and sale that is being filed with the sheriff,
+    text_sha256: 138310060e8d298146d87bcadc8d2b70d11c6e9744fdf7f29ea4d8e7d5bff25c
+    source_lines:
+    - 26
+  - key: subrule-5-2.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-5-2
+    pinpoint: rule 60.07 (5.2) (a)
+    text: (a) may be filed electronically by an authorized Teranet user using the Teranet software; or
+    text_sha256: 6b2dc4bb66730bb3586a912ce6e8b04cdfdc6ec9515abdcd4cf215297ebb0725
+    source_lines:
+    - 27
+  - key: subrule-5-2.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-5-2
+    pinpoint: rule 60.07 (5.2) (b)
+    text: (b) if the writ was issued through the Teranet software, must be filed electronically by an
+      authorized Teranet user using the Teranet software. O. Reg. 221/25, s. 5 (3).
+    text_sha256: c369c91c0b62d9d17bef276c702557588a248940791ebf8a286a723579e22bd8
+    source_lines:
+    - 28
+  - key: subrule-5-3
+    kind: subrule
+    label: (5.3)
+    pinpoint: rule 60.07 (5.3)
+    heading: Error in Writ Issued Through Teranet Software
+    heading_source_line: 29
+    text: (5.3) A creditor who discovers that a writ of seizure and sale that was issued using the Teranet
+      software contains an error may, no later than two business days after the writ was filed with the
+      sheriff, use that software to correct the error. O. Reg. 221/25, s. 5 (3).
+    text_sha256: 1577caf3c711d93a9fcf52d23bf711053dc1b1a91832edd6d801a93b9aa10900
+    source_lines:
+    - 30
+  - key: subrule-6
+    kind: subrule
+    label: (6)
+    pinpoint: rule 60.07 (6)
+    heading: Duration
+    heading_source_line: 31
+    text: (6) A writ of seizure and sale expires on the sixth anniversary of the date of its issue or,
+      if it is renewed under subrule (8) or (9), on the sixth anniversary of the date on which it would
+      have expired had it not been renewed. O. Reg. 221/25, s. 5 (4).
+    text_sha256: 0c56e3be75cf8d86b3e3be09f9455c5e3ba30ec0f8f712c68f4e0505ab275bab
+    source_lines:
+    - 32
+  - key: subrule-7
+    kind: subrule
+    label: (7)
+    pinpoint: rule 60.07 (7)
+    text: '(7) Revoked: O. Reg. 452/98, s. 5 (2).'
+    text_sha256: b6356ccf4fc278022d9797a6e28a34d5ac958f24a58675f515a63b2fef72c450
+    source_lines:
+    - 33
+  - key: subrule-8
+    kind: subrule
+    label: (8)
+    pinpoint: rule 60.07 (8)
+    heading: Renewal
+    heading_source_line: 34
+    text: (8) A writ of seizure and sale that is filed with a sheriff may be renewed before its expiration
+      by filing a request to renew (Form 60E) with the sheriff, who shall record the date of the renewal
+      and the new expiration date. O. Reg. 221/25, s. 5 (5).
+    text_sha256: e5f9ae0acbb6cdafff60fc71ee07d69ce06f6820db0ba54c717fa40b348318fc
+    source_lines:
+    - 35
+  - key: subrule-8-1
+    kind: subrule
+    label: (8.1)
+    pinpoint: rule 60.07 (8.1)
+    text: (8.1) A request to renew may be filed electronically by an authorized Teranet user using the
+      Teranet software. O. Reg. 221/25, s. 5 (6).
+    text_sha256: 8e9255a3c556dd81b63ae07b1924fe09a937efdd69e32202d42ff6b27c726673
+    source_lines:
+    - 36
+  - key: subrule-9
+    kind: subrule
+    label: (9)
+    pinpoint: rule 60.07 (9)
+    text: (9) A writ of seizure and sale that is not filed with a sheriff may be renewed before its expiration
+      by filing with the registrar who issued it a requisition to renew the writ, and the registrar shall
+      renew the writ and record the date of renewal. O. Reg. 452/98, s. 5 (3).
+    text_sha256: ce344b58f00b526b7dd116601f59589ee3da3d262502b104768ceb84d9962afd
+    source_lines:
+    - 37
+  - key: subrule-9-1
+    kind: subrule
+    label: (9.1)
+    pinpoint: rule 60.07 (9.1)
+    text: (9.1) A request to renew under subrule (8) or requisition to renew under subrule (9) may only
+      be filed during the six year period preceding the expiry to which the request or requisition relates.
+      O. Reg. 221/25, s. 5 (7).
+    text_sha256: bdc2442f19e9cacd16b2e66793eaaf7da597248db5591f9bb87ed5368ead83c3
+    source_lines:
+    - 38
+  - key: subrule-10
+    kind: subrule
+    label: (10)
+    pinpoint: rule 60.07 (10)
+    heading: Change or Variation of Debtor’s Name
+    heading_source_line: 39
+    text: |-
+      (10) Where a debtor named in a writ of seizure and sale,
+      the creditor may on motion made without notice seek a change or variation to the writ. R.R.O. 1990, Reg. 194, r. 60.07 (10).
+    text_sha256: f880ba09fbf809e68e9e9a8610f05c627eb05d41abcb0b7f7816427b5176d519
+    source_lines:
+    - 40
+    - 44
+  - key: subrule-10.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-10
+    pinpoint: rule 60.07 (10) (a)
+    text: (a) changes his, her or its name after the writ is issued;
+    text_sha256: 85879b352c16214f63a94e226588b1968141f0701cb7f9f9b654b619b04d3e96
+    source_lines:
+    - 41
+  - key: subrule-10.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-10
+    pinpoint: rule 60.07 (10) (b)
+    text: (b) uses an alias; or
+    text_sha256: c06cfe83474e50358bddf58cdd01e2434be37c22323c55cd359bbdf1e2b5142e
+    source_lines:
+    - 42
+  - key: subrule-10.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-10
+    pinpoint: rule 60.07 (10) (c)
+    text: (c) uses a variation of spelling of the name,
+    text_sha256: 3992605e14f06e4d4996cfb0007b73924bd50a9c4ca7cd0f2a8e1d1c6f9b2802
+    source_lines:
+    - 43
+  - key: subrule-11
+    kind: subrule
+    label: (11)
+    pinpoint: rule 60.07 (11)
+    text: |-
+      (11) On a motion referred to in subrule (10), the court may order the sheriff to,
+      R.R.O. 1990, Reg. 194, r. 60.07 (11); O. Reg. 221/25, s. 5 (8).
+    text_sha256: 8b515572c00631140ecf0154ec7c6b158119eeaed3ab334843cbf5e2b07f038a
+    source_lines:
+    - 45
+    - 49
+  - key: subrule-11.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-11
+    pinpoint: rule 60.07 (11) (a)
+    text: (a) amend the writ by adding the words “now or also known as”, followed by the new name of the
+      debtor, the alias or the spelling variation; and
+    text_sha256: 050c70f3c096074f540fe5e71dd067f0d067bdfcc726b076837a7c3697cca381
+    source_lines:
+    - 46
+  - key: subrule-11.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-11
+    pinpoint: rule 60.07 (11) (b)
+    text: (b) amend the index of writs to show the new name, the alias or the spelling variation.
+    text_sha256: e76440b02b2f094568a86371818e68752f53899756e565c0c7a3823a364ea1da
+    source_lines:
+    - 47
+  - key: subrule-11.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-11
+    pinpoint: rule 60.07 (11) (c)
+    text: '(c) Revoked: O. Reg. 221/25, s. 5 (8).'
+    text_sha256: 5a3a9b36b1dd7488cb07bde41b0266d129810fc74905e617a46f6a0deba9926b
+    source_lines:
+    - 48
+  - key: subrule-11-1
+    kind: subrule
+    label: (11.1)
+    pinpoint: rule 60.07 (11.1)
+    text: (11.1) Amendments to a writ made under subrule (11) may be filed with the sheriff electronically
+      by an authorized Teranet user using the Teranet software. O. Reg. 221/25, s. 5 (9).
+    text_sha256: fac6bf4dd50b392569fc7240f34c2074f7ee48054a754ab5f6dbcad186115175
+    source_lines:
+    - 50
+  - key: subrule-12
+    kind: subrule
+    label: (12)
+    pinpoint: rule 60.07 (12)
+    heading: Writ to Bear Creditor’s Address
+    heading_source_line: 51
+    text: (12) Every writ of seizure and sale shall bear the name, address, telephone number and email
+      address (if any) of the creditor and the creditor’s lawyer, if any. R.R.O. 1990, Reg. 194, r. 60.07
+      (12); O. Reg. 575/07, s. 1; O. Reg. 221/25, s. 5 (10).
+    text_sha256: 80da0831af46a888c3c3e03e1bba8fa0e6c5ae633c2a32d9a530481faa40cf0b
+    source_lines:
+    - 52
+  - key: subrule-12-1
+    kind: subrule
+    label: (12.1)
+    pinpoint: rule 60.07 (12.1)
+    heading: Change in Contact Information
+    heading_source_line: 53
+    text: (12.1) If, after the writ has been filed with the sheriff, the address, telephone number or
+      email address of the creditor or the creditor’s lawyer changes, the creditor shall file with the
+      sheriff a requisition containing the new information and a request to change the information for
+      the writ. O. Reg. 221/25, s. 5 (11).
+    text_sha256: 3e20506a26fc9e6a370501e78d32d0ab1af7c23b35d8d49de72fafd507d2c6e6
+    source_lines:
+    - 54
+  - key: subrule-12-2
+    kind: subrule
+    label: (12.2)
+    pinpoint: rule 60.07 (12.2)
+    heading: Assignment of Writ
+    heading_source_line: 55
+    text: (12.2) If a writ of seizure and sale is assigned to another creditor after the writ has been
+      filed with the sheriff, the new creditor shall file with the sheriff a requisition containing the
+      name, address, telephone number and email address (if any) of the new creditor and that of his or
+      her lawyer, if any, and a request to change the creditor’s information for the writ due to an assignment.
+      O. Reg. 43/14, s. 14 (5); O. Reg. 221/25, s. 5 (12).
+    text_sha256: 09462d0edc7f5f4c06ad419483e9f4701c93acbfd95c6d22c83fa67cafc320bc
+    source_lines:
+    - 56
+  - key: subrule-12-3
+    kind: subrule
+    label: (12.3)
+    pinpoint: rule 60.07 (12.3)
+    heading: Electronic Filing
+    heading_source_line: 57
+    text: (12.3) A requisition under subrule (12.1) or (12.2) may be filed electronically by an authorized
+      Teranet user using the Teranet software. O. Reg. 221/25, s. 5 (13).
+    text_sha256: b4b850b35af89d3881426fc28dc2f7c531254a0b460bcf3e1114d248b6b65300
+    source_lines:
+    - 58
+  - key: subrule-12-4
+    kind: subrule
+    label: (12.4)
+    pinpoint: rule 60.07 (12.4)
+    heading: Confirmation of Assignment
+    heading_source_line: 59
+    text: (12.4) In order to confirm whether a request under subrule (12.2) is properly made, the sheriff
+      may require the new creditor to provide to the sheriff, in the manner and within the time the sheriff
+      specifies, a copy of the document providing for the assignment of the writ. O. Reg. 43/14, s. 14
+      (5).
+    text_sha256: dcea728043ff20dfce84f6899401397c353a5cbc45461739dd37d0d2484f431f
+    source_lines:
+    - 60
+  - key: subrule-12-5
+    kind: subrule
+    label: (12.5)
+    pinpoint: rule 60.07 (12.5)
+    text: (12.5) If the creditor fails to comply with subrule (12.4), the sheriff may refuse the request
+      to change the creditor’s information for the writ or may reverse the change, as the case may be.
+      O. Reg. 43/14, s. 14 (5).
+    text_sha256: c38b2a73282111acb87ecc1ff85d737fc77cf472507d05a4e5cebc9854476589
+    source_lines:
+    - 61
+  - key: subrule-13
+    kind: subrule
+    label: (13)
+    pinpoint: rule 60.07 (13)
+    heading: Direction to Enforce
+    heading_source_line: 62
+    text: |-
+      (13) Where an order may be enforced by a writ of seizure and sale, a creditor who has filed a writ of seizure and sale with a sheriff may file with the sheriff a copy of the order as entered, together with a direction to enforce (Form 60F) setting out,
+      and directing the sheriff to enforce the writ for the amount owing, subsequent interest and the sheriff’s fees and expenses. R.R.O. 1990, Reg. 194, r. 60.07 (13); O. Reg. 452/98, s. 5 (5).
+    text_sha256: 51a35816743bfd6e87864a20cca52bcb4143f5a1c7a0c14defd25612509d9ec8
+    source_lines:
+    - 63
+    - 69
+  - key: subrule-13.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-13
+    pinpoint: rule 60.07 (13) (a)
+    text: (a) the date of the order and the amount awarded;
+    text_sha256: 6f94ab52891e55a6347015095fe224cacb65c792859b84174167ee34d5b640c6
+    source_lines:
+    - 64
+  - key: subrule-13.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-13
+    pinpoint: rule 60.07 (13) (b)
+    text: (b) the rate of postjudgment interest payable;
+    text_sha256: 2eec26e7c7bbea76397c6f182196f73de5311915f481805a97bbbf2b60d62a80
+    source_lines:
+    - 65
+  - key: subrule-13.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-13
+    pinpoint: rule 60.07 (13) (c)
+    text: (c) the costs of enforcement to which the creditor is entitled under rule 60.19;
+    text_sha256: bacfb18f269b44f7ed158e866ae4f121954754c5b75383c8b9ebec33bf86f90d
+    source_lines:
+    - 66
+  - key: subrule-13.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-13
+    pinpoint: rule 60.07 (13) (d)
+    text: (d) the date and amount of any payment received since the order was made; and
+    text_sha256: 6ebea22aa8a814524418c66ec58c2b34dde59292e19e4e1544fb4b1337e26094
+    source_lines:
+    - 67
+  - key: subrule-13.clause-e
+    kind: clause
+    label: (e)
+    parent_key: subrule-13
+    pinpoint: rule 60.07 (13) (e)
+    text: (e) the amount owing, including postjudgment interest,
+    text_sha256: a727b2b5b8b4d6339d68fdf51158ca20ed16609a63068f1d3993868a96a07c79
+    source_lines:
+    - 68
+  - key: subrule-13-0-1
+    kind: subrule
+    label: (13.0.1)
+    pinpoint: rule 60.07 (13.0.1)
+    text: '(13.0.1) Revoked: O. Reg. 221/25, s. 5 (14).'
+    text_sha256: 655911f6654a9a06bc66f49b3c5c58eec30f3430ff46c18ae02ff74903169115
+    source_lines:
+    - 70
+  - key: subrule-13-1
+    kind: subrule
+    label: (13.1)
+    pinpoint: rule 60.07 (13.1)
+    heading: Sheriff may Decline to Enforce
+    heading_source_line: 71
+    text: (13.1) The sheriff may decline to enforce the writ of seizure and sale, and the creditor may
+      make a motion to the court for directions, where the sheriff is uncertain whether the writ of seizure
+      and sale has been properly issued or filed. O. Reg. 288/99, s. 19 (2).
+    text_sha256: 7d65e4a512b85839db70bff0153a7414272d5ef75ac84e3cc320e5a7f53433be
+    source_lines:
+    - 72
+  - key: subrule-13-2
+    kind: subrule
+    label: (13.2)
+    pinpoint: rule 60.07 (13.2)
+    heading: Confirmation of Writ Filed Electronically
+    heading_source_line: 73
+    text: (13.2) In order to confirm whether a writ of seizure and sale filed with a sheriff electronically
+      has been properly issued or filed, the sheriff may require the creditor to provide to the sheriff,
+      in the manner and within the time the sheriff specifies, a copy of the order being enforced by the
+      writ. O. Reg. 43/14, s. 14 (6).
+    text_sha256: 8e0c310a505247307b04b9f348ff5ba86e9f07e60ad0644038524329d55e3834
+    source_lines:
+    - 74
+  - key: subrule-13-3
+    kind: subrule
+    label: (13.3)
+    pinpoint: rule 60.07 (13.3)
+    text: (13.3) The sheriff may withdraw an electronically filed writ of seizure and sale if,
+    text_sha256: 209a9759a1926487e14a9ef9a7b80950f88043e6069ab8af57302609a4da6161
+    source_lines:
+    - 75
+  - key: subrule-13-3.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-13-3
+    pinpoint: rule 60.07 (13.3) (a)
+    text: (a) the sheriff determines that the writ was improperly issued or filed; or
+    text_sha256: 56ab7a263a5172b57683da6dcb542ef7112003502d0329fd1a66b98112aad766
+    source_lines:
+    - 76
+  - key: subrule-13-3.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-13-3
+    pinpoint: rule 60.07 (13.3) (b)
+    text: (b) the creditor fails to comply with subrule (13.2). O. Reg. 43/14, s. 14 (6).
+    text_sha256: 9fe8bd81e80b535ce792ef89c2740cd7d995dd29aa505da166aab7f50ba47b7d
+    source_lines:
+    - 77
+  - key: subrule-13-4
+    kind: subrule
+    label: (13.4)
+    pinpoint: rule 60.07 (13.4)
+    text: (13.4) A writ may be withdrawn under subrule (13.3) at any time during its enforcement. O. Reg.
+      43/14, s. 14 (6).
+    text_sha256: 252db71248cd2da981df2a31f5a473fa68f90c0f6b799f05a1554bd50b89b9c4
+    source_lines:
+    - 78
+  - key: subrule-13-5
+    kind: subrule
+    label: (13.5)
+    pinpoint: rule 60.07 (13.5)
+    text: (13.5) If the sheriff makes a determination that a writ of seizure and sale filed with the sheriff
+      electronically was properly issued or filed but contains an error or otherwise differs from the
+      order to which the writ relates, the sheriff may correct the writ to make it consistent with the
+      order. O. Reg. 43/14, s. 14 (6).
+    text_sha256: bbe29adba98ad27139b54204b9a70da3a96d729db716251c9e8e3895a8db992e
+    source_lines:
+    - 79
+  - key: subrule-13-6
+    kind: subrule
+    label: (13.6)
+    pinpoint: rule 60.07 (13.6)
+    text: (13.6) The sheriff shall give notice of a withdrawal under subrule (13.3) or a correction under
+      subrule (13.5) to the creditor or the creditor’s lawyer, by mail or email to the address shown on
+      the writ. O. Reg. 43/14, s. 14 (6); O. Reg. 221/25, s. 5 (15).
+    text_sha256: 9e3d47b52308f0c2b7538466b1064e2bc92818b165132c182554304738b1e227
+    source_lines:
+    - 80
+  - key: subrule-14
+    kind: subrule
+    label: (14)
+    pinpoint: rule 60.07 (14)
+    heading: Property in Hands of Receiver
+    heading_source_line: 81
+    text: (14) A writ of seizure and sale shall not be enforced against property in the hands of a receiver
+      appointed by a court. R.R.O. 1990, Reg. 194, r. 60.07 (14).
+    text_sha256: 8146c7fd33baee42af31f36cca04cb1a7625ac306758121057bdb1c9fbbcbad0
+    source_lines:
+    - 82
+  - key: subrule-15
+    kind: subrule
+    label: (15)
+    pinpoint: rule 60.07 (15)
+    heading: Seizure of Personal Property
+    heading_source_line: 83
+    text: (15) Where personal property is seized under a writ of seizure and sale, the sheriff shall,
+      on request, deliver an inventory of the property seized to the debtor or the debtor’s agent or employee
+      before or, where this is not practicable, within a reasonable time after the property is removed
+      from the premises on which it was seized. R.R.O. 1990, Reg. 194, r. 60.07 (15).
+    text_sha256: b98dde627c79bd0e04ad429389b7f01a5916044f5c0384e37de9055ff5c364a2
+    source_lines:
+    - 84
+  - key: subrule-16
+    kind: subrule
+    label: (16)
+    pinpoint: rule 60.07 (16)
+    heading: Sale of Personal Property
+    heading_source_line: 85
+    text: (16) Personal property seized under a writ of seizure and sale shall not be sold by the sheriff
+      unless notice of the time and place of the sale has been,
+    text_sha256: 0825c0985b9fae0fe7b3c477ed84201672400e998a3d3acb20aa81f2358fadc7
+    source_lines:
+    - 86
+  - key: subrule-16.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-16
+    pinpoint: rule 60.07 (16) (a)
+    text: (a) mailed or emailed to the creditor or the creditor’s lawyer and to the debtor, to the addresses
+      shown on the writ for each, at least 10 days before the sale; and
+    text_sha256: 42970ba4be671fd6c4df9386d2267da0e26317c44c30e16178a7725091e2daa5
+    source_lines:
+    - 87
+  - key: subrule-16.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-16
+    pinpoint: rule 60.07 (16) (b)
+    text: (b) advertised in a manner that, in the sheriff’s opinion, is likely to bring it to the public’s
+      attention and realize the best price that can be obtained under the circumstances. R.R.O. 1990,
+      Reg. 194, r. 60.07 (16); O. Reg. 575/07, s. 1; O. Reg. 221/25, s. 5 (16).
+    text_sha256: e734a07189468218ad0853a0b4fa99adf2cb85311725582877dd83b1f2646efc
+    source_lines:
+    - 88
+  - key: subrule-17
+    kind: subrule
+    label: (17)
+    pinpoint: rule 60.07 (17)
+    heading: Sale of Land
+    heading_source_line: 89
+    text: (17) A creditor may not take any step to sell land under a writ of seizure and sale until four
+      months after the writ was filed with the sheriff or, where the writ has been withdrawn, four months
+      after the writ was re-filed. R.R.O. 1990, Reg. 194, r. 60.07 (17).
+    text_sha256: 66b50c9e3855dfc24f2be8655227fd2d7a2817f57a4464de8410330b31e3d536
+    source_lines:
+    - 90
+  - key: subrule-18
+    kind: subrule
+    label: (18)
+    pinpoint: rule 60.07 (18)
+    text: (18) No sale of land under a writ of seizure and sale may be held until six months after the
+      writ was filed with the sheriff or, where the writ has been withdrawn, six months after the writ
+      was re-filed. R.R.O. 1990, Reg. 194, r. 60.07 (18).
+    text_sha256: d1e0fed06fe11700c6f73fccdf79584c97f3deb3a034a9cb4ce4016d70e27cc6
+    source_lines:
+    - 91
+  - key: subrule-19
+    kind: subrule
+    label: (19)
+    pinpoint: rule 60.07 (19)
+    text: (19) A sale of land shall not be held under a writ of seizure and sale unless notice of the
+      time and place of sale has been,
+    text_sha256: b5df0981b5212a263a2054877533c04d3e27795495d6d062b3f648ae3a107fc6
+    source_lines:
+    - 92
+  - key: subrule-19.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-19
+    pinpoint: rule 60.07 (19) (a)
+    text: (a) mailed or emailed to the creditor or the creditor’s lawyer and to the debtor, to the addresses
+      shown on the writ for each, at least 30 days before the sale;
+    text_sha256: 80cef9c2afb4f82dff34c3465f1b3d0fc95ebc68006299725a391e8007db73ca
+    source_lines:
+    - 93
+  - key: subrule-19.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-19
+    pinpoint: rule 60.07 (19) (b)
+    text: (b) published in The Ontario Gazette once at least 30 days before the sale and advertised in
+      a manner that, in the sheriff’s opinion, is likely to bring it to the public’s attention and realize
+      the best price that can be obtained under the circumstances; and
+    text_sha256: ffedfe8fc07af2efd749bc08ead8e3694461fc748e8b74ea9f56af4dfb1bfd31
+    source_lines:
+    - 94
+  - key: subrule-19.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-19
+    pinpoint: rule 60.07 (19) (c)
+    text: (c) posted in a conspicuous place in the sheriff’s office for at least 30 days before the sale.
+      R.R.O. 1990, Reg. 194, r. 60.07 (19); O. Reg. 575/07, s. 1; O. Reg. 221/25, s. 5 (17).
+    text_sha256: b38f63db57c2f00ff1ff27aa52648ea8c7f4e2eaf1ee5bb7dfbd08d8ae040629
+    source_lines:
+    - 95
+  - key: subrule-20
+    kind: subrule
+    label: (20)
+    pinpoint: rule 60.07 (20)
+    text: (20) The notice shall set out,
+    text_sha256: 0fcb10e21b35629dc0afbcaab62c55d2cda96d4f705d5ba97940f06956cab92b
+    source_lines:
+    - 96
+  - key: subrule-20.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-20
+    pinpoint: rule 60.07 (20) (a)
+    text: (a) a short description of the property to be sold;
+    text_sha256: d579a07f4ac7a1a953eab91ecdffe6260f95a11f7415614017a0ccd0d0e52188
+    source_lines:
+    - 97
+  - key: subrule-20.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-20
+    pinpoint: rule 60.07 (20) (b)
+    text: (b) the short title of the proceeding;
+    text_sha256: 649a40104d88e8b21c05fa0a7f75016936467c3f95bef6148795fbac33134576
+    source_lines:
+    - 98
+  - key: subrule-20.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-20
+    pinpoint: rule 60.07 (20) (c)
+    text: (c) the time and place of the intended sale; and
+    text_sha256: 4210ba0a42f59e2e2aa2455d058a6f0fbbe815973624b45ebf85f77614ee461f
+    source_lines:
+    - 99
+  - key: subrule-20.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-20
+    pinpoint: rule 60.07 (20) (d)
+    text: (d) the name of the debtor whose interest is to be sold. R.R.O. 1990, Reg. 194, r. 60.07 (20).
+    text_sha256: c3995331a3ea85ed1612ba37f790276defc8c9cba674b059240c5d7ef10a01ca
+    source_lines:
+    - 100
+  - key: subrule-21
+    kind: subrule
+    label: (21)
+    pinpoint: rule 60.07 (21)
+    text: (21) The sheriff may adjourn a sale to a later date where the sheriff considers it necessary
+      in order to realize the best price that can be obtained under the circumstances, and where the sale
+      is adjourned, it may be conducted on the later date with such further notice, if any, as the sheriff
+      considers advisable. R.R.O. 1990, Reg. 194, r. 60.07 (21); O. Reg. 221/25, s. 5 (18).
+    text_sha256: 68a4e8413feec4c5a21984f8951209ff05d7a0f17f78b679d867a92f3790e1cf
+    source_lines:
+    - 101
+  - key: subrule-22
+    kind: subrule
+    label: (22)
+    pinpoint: rule 60.07 (22)
+    text: (22) Where notice of a sale of land under a writ of seizure and sale is published in The Ontario
+      Gazette before the writ expires, the sale may be completed by a sale and transfer of the land after
+      the writ expires. R.R.O. 1990, Reg. 194, r. 60.07 (22).
+    text_sha256: 6a4750e32d5d3004a750de308f172502b7ed7aa8b0d1967be503c3b71bf18db7
+    source_lines:
+    - 102
+  - key: subrule-23
+    kind: subrule
+    label: (23)
+    pinpoint: rule 60.07 (23)
+    heading: Abortive Sale
+    heading_source_line: 103
+    text: (23) Where personal property or land seized under a writ of seizure and sale remains unsold
+      for want of buyers, the sheriff shall notify the creditor of the date and place of the attempted
+      sale and of any other relevant circumstances. R.R.O. 1990, Reg. 194, r. 60.07 (23).
+    text_sha256: 6cf10319257bb48825ec426fa58070abfac76847e13b7ab200637da3e0737ee1
+    source_lines:
+    - 104
+  - key: subrule-24
+    kind: subrule
+    label: (24)
+    pinpoint: rule 60.07 (24)
+    text: (24) On receipt of a notice under subrule (23), the creditor may instruct the sheriff in writing
+      to sell the personal property or land in such manner as the sheriff considers will realize the best
+      price that can be obtained under the circumstances. R.R.O. 1990, Reg. 194, r. 60.07 (24); O. Reg.
+      221/25, s. 5 (19).
+    text_sha256: d16506dcf173f0fd6fe197fed5c6cf2efb8a7c675d9a7b8272948a66bdc304ca
+    source_lines:
+    - 105
+  - key: subrule-25
+    kind: subrule
+    label: (25)
+    pinpoint: rule 60.07 (25)
+    text: '(25) Revoked: O. Reg. 221/25, s. 5 (20).'
+    text_sha256: 1fbdcb214ea8f5ad34f4e3aea751009ded4118938e7d673b1066a63c6e61bcba
+    source_lines:
+    - 106
+- number: 60.07.1
+  title: Documents Directed to Sheriff under an Act
+  order: 519
+  status: in_force
+  text: |-
+    Application of Rules
+    60.07.1 (1) These rules, other than subrule 60.07 (13), apply, with necessary modifications, to a warrant or other document that is issued by a Minister or body under an Act and directed to a sheriff, as if the document were a writ of seizure and sale. O. Reg. 43/14, s. 15.
+    Direction to Enforce
+    (2) If the Minister or body files the document with the sheriff, the Minister or body may have the document enforced by filing with the sheriff a direction to enforce, directing the sheriff to enforce the document for the amount owing, subsequent interest and the sheriff’s fees and expenses, and setting out,
+    (a) the amount owing under the document as issued and the date of issuance;
+    (b) the rate of interest payable;
+    (c) the date and amount of any payment received since the document was issued; and
+    (d) the amount owing under the document, including interest. O. Reg. 43/14, s. 15.
+    (3) Revoked: O. Reg. 221/25, s. 6.
+  text_sha256: 7f75851242037506780675fa29673394370521bf79d7cef9008754046f6faba7
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK590
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 60.07.1 (1)
+    heading: Application of Rules
+    heading_source_line: 1
+    text: 60.07.1 (1) These rules, other than subrule 60.07 (13), apply, with necessary modifications,
+      to a warrant or other document that is issued by a Minister or body under an Act and directed to
+      a sheriff, as if the document were a writ of seizure and sale. O. Reg. 43/14, s. 15.
+    text_sha256: 72463b06b64df2049e405b52f827b9c34272c7f5fca2c6ddd735f5f6d21ee371
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 60.07.1 (2)
+    heading: Direction to Enforce
+    heading_source_line: 3
+    text: (2) If the Minister or body files the document with the sheriff, the Minister or body may have
+      the document enforced by filing with the sheriff a direction to enforce, directing the sheriff to
+      enforce the document for the amount owing, subsequent interest and the sheriff’s fees and expenses,
+      and setting out,
+    text_sha256: 6edd9e3ad14811ad105340d45f873c548e30076a0379ff978e62d058eaab49dd
+    source_lines:
+    - 4
+  - key: subrule-2.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-2
+    pinpoint: rule 60.07.1 (2) (a)
+    text: (a) the amount owing under the document as issued and the date of issuance;
+    text_sha256: fad1d9c1d93b3042dee2a930cbcb03941beddbb9aea6a09b637a0c4c6f228b6a
+    source_lines:
+    - 5
+  - key: subrule-2.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-2
+    pinpoint: rule 60.07.1 (2) (b)
+    text: (b) the rate of interest payable;
+    text_sha256: 6bfce7dfdb0dc5aa89edead71d5d16fd082bf368496c83dec2e6a2e98f9bbe8b
+    source_lines:
+    - 6
+  - key: subrule-2.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-2
+    pinpoint: rule 60.07.1 (2) (c)
+    text: (c) the date and amount of any payment received since the document was issued; and
+    text_sha256: c81861274ac12beb39819933db26f4c33dc741a2e87fa63bc0476d9a538fcc6e
+    source_lines:
+    - 7
+  - key: subrule-2.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-2
+    pinpoint: rule 60.07.1 (2) (d)
+    text: (d) the amount owing under the document, including interest. O. Reg. 43/14, s. 15.
+    text_sha256: 95fc787bdd9c7ef3f17da34860d721a3684ebec73c7a73c0a947861af028107a
+    source_lines:
+    - 8
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 60.07.1 (3)
+    text: '(3) Revoked: O. Reg. 221/25, s. 6.'
+    text_sha256: 98825225762d761733feb8ed8ae9316c0e3c371f5803a070d4c688b56700947a
+    source_lines:
+    - 9
+- number: '60.08'
+  title: Garnishment
+  order: 520
+  status: in_force
+  text: |-
+    Where Available
+    60.08 (1) A creditor under an order for the payment or recovery of money may enforce it by garnishment of debts payable to the debtor by other persons. R.R.O. 1990, Reg. 194, r. 60.08 (1).
+    Joint Debts Garnishable
+    (1.1) Where a debt is payable to the debtor and to one or more co-owners, one-half of the indebtedness or a greater or lesser amount specified in an order made under subrule (16) may be garnished. O. Reg. 171/98, s. 21.
+    Where Leave Required
+    (2) If six years or more have elapsed since the date of the order, or if its enforcement is subject to a condition, a notice of garnishment shall not be issued unless leave of the court is first obtained. R.R.O. 1990, Reg. 194, r. 60.08 (2).
+    (3) An order granting leave to issue a notice of garnishment ceases to have effect if the notice is not issued within one year after the date of the order granting leave, but the court may grant leave again on a subsequent motion. R.R.O. 1990, Reg. 194, r. 60.08 (3).
+    Renewal
+    (3.1) A notice of renewal of garnishment may be issued under subrule (6.4) without leave of the court before the original notice of garnishment or any subsequent notice of renewal of garnishment expires. O. Reg. 14/04, s. 26; O. Reg. 186/10, s. 5.
+    Obtaining Notice of Garnishment
+    (4) A creditor under an order for the payment or recovery of money who seeks to enforce it by garnishment shall file with the registrar where the proceeding was commenced a requisition for garnishment (Form 60G) together with a copy of the order as entered, any other evidence necessary to establish the amount awarded and the creditor’s entitlement, and an affidavit stating,
+    (a) the date and amount of any payment received since the order was made;
+    (b) the amount owing, including postjudgment interest;
+    (c) details of how the amount owing and the postjudgment interest are calculated;
+    (c.1) the address of the debtor;
+    (d) the name and address of each person to whom a notice of garnishment is to be directed;
+    (e) that the creditor believes that those persons are or will become indebted to the debtor and the grounds for the belief;
+    (f) such particulars of the debts as are known to the creditor;
+    (g) where a person to whom a notice of garnishment is to be directed is not in Ontario, that the debtor is entitled to sue that person in Ontario to recover the debt, and the basis of entitlement to sue in Ontario; and
+    (h) where a person to whom a notice of garnishment is to be directed is not then indebted but will become indebted to the debtor, such particulars of the date on and the circumstances under which the debt will arise as are known to the creditor. R.R.O. 1990, Reg. 194, r. 60.08 (4), O. Reg. 535/92, s. 13.
+    (5) The affidavit required by subrule (4) may contain statements of the deponent’s information and belief, if the source of the information and the fact of the belief are specified in the affidavit. R.R.O. 1990, Reg. 194, r. 60.08 (5).
+    (6) On the filing of the requisition and affidavit required by subrule (4), the registrar shall issue notices of garnishment (Form 60H) naming as garnishees the persons named in the affidavit and shall make a copy of each notice of garnishment and of the requisition and affidavit available to the sheriff of the county in which the debtor resides or, if the debtor resides outside Ontario, to the sheriff of the county in which the proceeding was commenced. R.R.O. 1990, Reg. 194, r. 60.08 (6); O. Reg. 221/25, s. 7 (1).
+    (6.1) A notice of garnishment issued under subrule (6) shall name one debtor and one garnishee. O. Reg. 534/95, s. 2.
+    Duration and Renewal
+    (6.2) A notice of garnishment remains in force for six years from the date of its issue and for a further six years from each renewal. O. Reg. 14/04, s. 26.
+    (6.3) A notice of garnishment may be renewed before its expiration by filing with the registrar where the proceeding was commenced a requisition for renewal of garnishment (Form 60G.1) together with the affidavit required by subrule (4). O. Reg. 14/04, s. 26.
+    (6.4) On the filing of the requisition and affidavit required by subrule (6.3), the registrar shall issue notices of renewal of garnishment (Form 60H.1) naming as garnishees the persons named in the affidavit and shall make a copy of each notice of renewal of garnishment and of the requisition and affidavit available to the sheriff of the county in which the debtor resides or, if the debtor resides outside Ontario, to the sheriff of the county in which the proceeding was commenced. O. Reg. 14/04, s. 26; O. Reg. 221/25, s. 7 (2).
+    (6.5) The provisions of these rules that apply with respect to notices of garnishment also apply with respect to notices of renewal of garnishment. O. Reg. 14/04, s. 26.
+    Service of Notice of Garnishment
+    (7) The creditor shall serve the notice of garnishment,
+    (a) on the debtor, together with a copy of the affidavit required by subrule (4); and
+    (b) on the garnishee, with a blank garnishee’s statement (Form 60I) attached. R.R.O. 1990, Reg. 194, r. 60.08 (7).
+    (8) The notice of garnishment shall be served by ordinary mail, or by personal service or an alternative to personal service under rule 16.03. R.R.O. 1990, Reg. 194, r. 60.08 (8).
+    (9) A notice of garnishment may be served outside Ontario if the debtor would be entitled to sue the garnishee in Ontario to recover the debt. R.R.O. 1990, Reg. 194, r. 60.08 (9).
+    (10) If the garnishee is a financial institution, the notice of garnishment and all further notices required to be served under this rule shall be served at the branch at which the debt is payable. O. Reg. 54/03, s. 1 (1); O. Reg. 131/04, s. 16 (1).
+    (10.1) Revoked: O. Reg. 131/04, s. 16 (2).
+    Garnishee Liable from Time of Service
+    (11) The garnishee is liable to pay to the sheriff any debt of the garnishee to the debtor, up to the amount shown in the notice of garnishment or supplementary notice of garnishment, less $10 for the cost of making each payment, within ten days after service on the garnishee or ten days after the debt becomes payable, whichever is later. R.R.O. 1990, Reg. 194, r. 60.08 (11).
+    (12) For the purposes of subrule (11), a debt of the garnishee to the debtor includes,
+    (a) a debt payable at the time the notice of garnishment is served; and
+    (b) a debt payable (whether absolutely or on the fulfilment of a condition) after the notice is served and within six years after it is issued. O. Reg. 394/09, s. 23.
+    (13) For the purposes of subrule (11), a debt of the garnishee to the debtor does not include,
+    (a) if the garnishee is a financial institution, money in an account opened after the notice of garnishment is served;
+    (b) if the garnishee is an employer, a debt arising out of employment that commences after the notice is served; or
+    (c) if the garnishee is an insurer, a debt payable under an insurance policy that is entered into after the notice is served. R.R.O. 1990, Reg. 194, r. 60.08 (13); O. Reg. 54/03, s. 1 (2).
+    Payment by Garnishee to Sheriff
+    (14) A garnishee who admits owing a debt to the debtor shall pay it to the sheriff in the manner prescribed by the notice of garnishment, subject to section 7 of the Wages Act. R.R.O. 1990, Reg. 194, r. 60.08 (14).
+    When Garnishee Must Serve Statement
+    (15) A garnishee who wishes for any reason to dispute the garnishment or who pays to the sheriff less than the amount set out in the notice of garnishment because the debt is owed to the debtor and to one or more co-owners or for any other reason shall, within 10 days after service of the notice of garnishment, serve on the creditor and the debtor and file with the court a garnishee’s statement (Form 60I) setting out the particulars. O. Reg. 536/96, s. 6 (2).
+    Notice to Co-owner of the Debt
+    (15.1) When a creditor is served with a garnishee’s statement that indicates that the debt is owed to the debtor and to one or more co-owners, the creditor shall forthwith serve the co-owners with a notice to co-owner of the debt (Form 60I.1) and a copy of the garnishee’s statement. O. Reg. 536/96, s. 6 (2).
+    (15.2) The notice to co-owner of the debt and the copy of the garnishee’s statement shall be served by personal service or an alternative to personal service under rule 16.03. O. Reg. 536/96, s. 6 (2).
+    Garnishment Hearing
+    (16) On motion by a creditor, debtor, garnishee, co-owner of the debt or any other interested person, the court may,
+    (a) where it is alleged that the debt of the garnishee to the debtor has been assigned or encumbered, order the assignee or encumbrancer to appear and state the nature and particulars of the claim;
+    (b) determine the rights and liabilities of the garnishee, the debtor, any co-owner of the debt and any assignee or encumbrancer;
+    (c) vary or suspend periodic payments under a notice of garnishment; or
+    (d) determine any other matter in relation to a notice of garnishment,
+    and the court may proceed in a summary manner, but where the motion is made to an associate judge and raises a genuine issue of fact or of law, it shall be adjourned to be heard by a judge. R.R.O. 1990, Reg. 194, r. 60.08 (16); O. Reg. 536/96, s. 6 (3); O. Reg. 711/20, s. 7; O. Reg. 383/21, s. 15.
+    (16.1) A copy of a notice of motion for a garnishment hearing shall be served on the sheriff by ordinary mail, or by personal service or an alternative to personal service under rule 16.03. O. Reg. 536/96, s. 6 (4).
+    Suspension of Payments
+    (16.1.1) The sheriff shall, on receiving a copy of a notice of a motion for a garnishment hearing, suspend the making of payments to the creditor under the notice of garnishment until the court determines the motion or the motion is abandoned or deemed to have been abandoned, as the case may be. O. Reg. 221/25, s. 7 (3).
+    Time for Motion
+    (16.2) A person who has been served with a notice to co-owner is not entitled to dispute the enforcement of the creditor’s order for the payment or recovery of money or a payment made in accordance with the Creditors’ Relief Act, 2010 unless the person moves for a garnishment hearing within 30 days after being served with the notice. O. Reg. 536/96, s. 6 (4); O. Reg. 55/12, s. 6.
+    Enforcement against Garnishee
+    (17) Where the garnishee does not pay to the sheriff the amount set out in the notice of garnishment as owing by the garnishee to the debtor and does not serve and file a garnishee’s statement, the creditor is entitled on motion to the court, on notice to the garnishee, to an order against the garnishee for payment of the amount that the court finds is payable to the debtor by the garnishee, or the amount set out in the notice, whichever is less. R.R.O. 1990, Reg. 194, r. 60.08 (17).
+    Payment by Garnishee to Person other than Sheriff
+    (18) Where, after service of a notice of garnishment, the garnishee pays a debt attached by the notice to a person other than the sheriff, the garnishee remains liable to pay the debt in accordance with the notice. R.R.O. 1990, Reg. 194, r. 60.08 (18).
+    Effect of Payment to Sheriff
+    (19) Payment of a debt by a garnishee in accordance with a notice of garnishment is a valid discharge of the debt, as between the garnishee and the debtor, and any co-owner of the debt, to the extent of the payment, including the amount deducted for the cost of making payment under subrule (11). R.R.O. 1990, Reg. 194, r. 60.08 (19); O. Reg. 536/96, s. 6 (5).
+    Creditor to Give Notice when Order Satisfied
+    (20) When the amount owing under an order that is enforced by garnishment has been paid, the creditor shall forthwith serve a notice of termination of garnishment (Form 60J) on the garnishee and on the sheriff. R.R.O. 1990, Reg. 194, r. 60.08 (20).
+    Payment when Debt Jointly Owned
+    (21) Where a payment of a debt owed to the debtor and one or more co-owners has been made to the sheriff, no notice of motion for a garnishment hearing is delivered and the time for doing so has expired, the creditor may file with the sheriff, within 30 days thereafter,
+    (a) proof of service of the notice to co-owner; and
+    (b) an affidavit stating that the creditor believes that no co-owner of the debt is a person under disability and the grounds for the belief. O. Reg. 536/96, s. 6 (6).
+    (22) The affidavit required by subrule (21) may contain statements of the deponent’s information and belief, if the source of the information and the fact of the belief are specified in the affidavit. O. Reg. 536/96, s. 6 (6).
+    (23) Where the creditor does not file the material referred to in subrule (21), the sheriff shall return the money to the garnishee. O. Reg. 536/96, s. 6 (6).
+  text_sha256: 6e2b819009f1015508ca4b5ed739feb07d5c26b34bdff6a5fded6fa0512c6de0
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK591
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 60.08 (1)
+    heading: Where Available
+    heading_source_line: 1
+    text: 60.08 (1) A creditor under an order for the payment or recovery of money may enforce it by garnishment
+      of debts payable to the debtor by other persons. R.R.O. 1990, Reg. 194, r. 60.08 (1).
+    text_sha256: c8d2b8fcb6c6832383627bf3e7cd390727d9dea3ef6207bcb3a5d69753f0d1b4
+    source_lines:
+    - 2
+  - key: subrule-1-1
+    kind: subrule
+    label: (1.1)
+    pinpoint: rule 60.08 (1.1)
+    heading: Joint Debts Garnishable
+    heading_source_line: 3
+    text: (1.1) Where a debt is payable to the debtor and to one or more co-owners, one-half of the indebtedness
+      or a greater or lesser amount specified in an order made under subrule (16) may be garnished. O.
+      Reg. 171/98, s. 21.
+    text_sha256: 9c8d24d5304acf2d483315a859a128daf852978bcd0d6275ae4cdb17082e0ff5
+    source_lines:
+    - 4
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 60.08 (2)
+    heading: Where Leave Required
+    heading_source_line: 5
+    text: (2) If six years or more have elapsed since the date of the order, or if its enforcement is
+      subject to a condition, a notice of garnishment shall not be issued unless leave of the court is
+      first obtained. R.R.O. 1990, Reg. 194, r. 60.08 (2).
+    text_sha256: be0dd4d5c584db7025a19423bb17c854e9111a4be4845619d0e11e9bf6df1c8d
+    source_lines:
+    - 6
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 60.08 (3)
+    text: (3) An order granting leave to issue a notice of garnishment ceases to have effect if the notice
+      is not issued within one year after the date of the order granting leave, but the court may grant
+      leave again on a subsequent motion. R.R.O. 1990, Reg. 194, r. 60.08 (3).
+    text_sha256: 7dd76270936d0308ad5116666f1db31de7cad1cda901f191d71c4f72ab94d599
+    source_lines:
+    - 7
+  - key: subrule-3-1
+    kind: subrule
+    label: (3.1)
+    pinpoint: rule 60.08 (3.1)
+    heading: Renewal
+    heading_source_line: 8
+    text: (3.1) A notice of renewal of garnishment may be issued under subrule (6.4) without leave of
+      the court before the original notice of garnishment or any subsequent notice of renewal of garnishment
+      expires. O. Reg. 14/04, s. 26; O. Reg. 186/10, s. 5.
+    text_sha256: 8131257784cfde752d3c230f54495993c611c154c171c48c946348d2f1109263
+    source_lines:
+    - 9
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 60.08 (4)
+    heading: Obtaining Notice of Garnishment
+    heading_source_line: 10
+    text: (4) A creditor under an order for the payment or recovery of money who seeks to enforce it by
+      garnishment shall file with the registrar where the proceeding was commenced a requisition for garnishment
+      (Form 60G) together with a copy of the order as entered, any other evidence necessary to establish
+      the amount awarded and the creditor’s entitlement, and an affidavit stating,
+    text_sha256: 9c1626e760f873a9048750dbb757e80c90aab82b493d520415958a3ccfb78520
+    source_lines:
+    - 11
+  - key: subrule-4.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-4
+    pinpoint: rule 60.08 (4) (a)
+    text: (a) the date and amount of any payment received since the order was made;
+    text_sha256: 4415e499edc5b369e6b60b5fbddbcb6c191abc6588e6f1a478db0f769f8abdb7
+    source_lines:
+    - 12
+  - key: subrule-4.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-4
+    pinpoint: rule 60.08 (4) (b)
+    text: (b) the amount owing, including postjudgment interest;
+    text_sha256: 420fa1ceff4fb3f66c113948628d5ec001c48f27c5d476d94107a6f1531de721
+    source_lines:
+    - 13
+  - key: subrule-4.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-4
+    pinpoint: rule 60.08 (4) (c)
+    text: (c) details of how the amount owing and the postjudgment interest are calculated;
+    text_sha256: 263b2cedac56e3f6ad83f1c2bc03e519c2875cf28497feaf33ba2090a21da597
+    source_lines:
+    - 14
+  - key: subrule-4.clause-c-1
+    kind: clause
+    label: (c.1)
+    parent_key: subrule-4
+    pinpoint: rule 60.08 (4) (c.1)
+    text: (c.1) the address of the debtor;
+    text_sha256: 439a9590c53fb259e41cddb42b158052fe60cd0fa86a5c859942facbb80e79e8
+    source_lines:
+    - 15
+  - key: subrule-4.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-4
+    pinpoint: rule 60.08 (4) (d)
+    text: (d) the name and address of each person to whom a notice of garnishment is to be directed;
+    text_sha256: 75f3651695c27ff26b795b4f81a2c4a80e442bbe9f0d877fe59ad216c6a9f234
+    source_lines:
+    - 16
+  - key: subrule-4.clause-e
+    kind: clause
+    label: (e)
+    parent_key: subrule-4
+    pinpoint: rule 60.08 (4) (e)
+    text: (e) that the creditor believes that those persons are or will become indebted to the debtor
+      and the grounds for the belief;
+    text_sha256: dfa7c660e2a78ef764aba47e5ae89b53105dd43c686e979d05d1c0366fe0fdc5
+    source_lines:
+    - 17
+  - key: subrule-4.clause-f
+    kind: clause
+    label: (f)
+    parent_key: subrule-4
+    pinpoint: rule 60.08 (4) (f)
+    text: (f) such particulars of the debts as are known to the creditor;
+    text_sha256: 0a18119fe61c93fd24c55edc05f49703ee83d1be114d2172542b9f6bf1186e69
+    source_lines:
+    - 18
+  - key: subrule-4.clause-g
+    kind: clause
+    label: (g)
+    parent_key: subrule-4
+    pinpoint: rule 60.08 (4) (g)
+    text: (g) where a person to whom a notice of garnishment is to be directed is not in Ontario, that
+      the debtor is entitled to sue that person in Ontario to recover the debt, and the basis of entitlement
+      to sue in Ontario; and
+    text_sha256: bc5d09014c44d23a7954ace20c5e1e88f7516f28d382170d9d72513405027948
+    source_lines:
+    - 19
+  - key: subrule-4.clause-h
+    kind: clause
+    label: (h)
+    parent_key: subrule-4
+    pinpoint: rule 60.08 (4) (h)
+    text: (h) where a person to whom a notice of garnishment is to be directed is not then indebted but
+      will become indebted to the debtor, such particulars of the date on and the circumstances under
+      which the debt will arise as are known to the creditor. R.R.O. 1990, Reg. 194, r. 60.08 (4), O.
+      Reg. 535/92, s. 13.
+    text_sha256: b252a5e730008c47ef46aa04f1de8b3f656772b4fcb84d40057fd22c6b74e1d9
+    source_lines:
+    - 20
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 60.08 (5)
+    text: (5) The affidavit required by subrule (4) may contain statements of the deponent’s information
+      and belief, if the source of the information and the fact of the belief are specified in the affidavit.
+      R.R.O. 1990, Reg. 194, r. 60.08 (5).
+    text_sha256: 6885debf352b9c010cf3ca6434642e921573cfba3ae3a8de30e981c3f1c78fc5
+    source_lines:
+    - 21
+  - key: subrule-6
+    kind: subrule
+    label: (6)
+    pinpoint: rule 60.08 (6)
+    text: (6) On the filing of the requisition and affidavit required by subrule (4), the registrar shall
+      issue notices of garnishment (Form 60H) naming as garnishees the persons named in the affidavit
+      and shall make a copy of each notice of garnishment and of the requisition and affidavit available
+      to the sheriff of the county in which the debtor resides or, if the debtor resides outside Ontario,
+      to the sheriff of the county in which the proceeding was commenced. R.R.O. 1990, Reg. 194, r. 60.08
+      (6); O. Reg. 221/25, s. 7 (1).
+    text_sha256: a5a96521a015e17c945ed97c433cb805355b5961aecbad0cf277b186b3f3adc4
+    source_lines:
+    - 22
+  - key: subrule-6-1
+    kind: subrule
+    label: (6.1)
+    pinpoint: rule 60.08 (6.1)
+    text: (6.1) A notice of garnishment issued under subrule (6) shall name one debtor and one garnishee.
+      O. Reg. 534/95, s. 2.
+    text_sha256: aef001ed146dbeb9a9ec0f256f7515134a36c722fd9f54adf29b41a884d8576b
+    source_lines:
+    - 23
+  - key: subrule-6-2
+    kind: subrule
+    label: (6.2)
+    pinpoint: rule 60.08 (6.2)
+    heading: Duration and Renewal
+    heading_source_line: 24
+    text: (6.2) A notice of garnishment remains in force for six years from the date of its issue and
+      for a further six years from each renewal. O. Reg. 14/04, s. 26.
+    text_sha256: 390596b98f3043b84d5c6da31e47a7ae0fc707d3efab85d124dad6695ac8f8a8
+    source_lines:
+    - 25
+  - key: subrule-6-3
+    kind: subrule
+    label: (6.3)
+    pinpoint: rule 60.08 (6.3)
+    text: (6.3) A notice of garnishment may be renewed before its expiration by filing with the registrar
+      where the proceeding was commenced a requisition for renewal of garnishment (Form 60G.1) together
+      with the affidavit required by subrule (4). O. Reg. 14/04, s. 26.
+    text_sha256: e61cabc928441804f7acf0a827364ced3a8ebe0d4e2a1087d1e6fac4bcb071ae
+    source_lines:
+    - 26
+  - key: subrule-6-4
+    kind: subrule
+    label: (6.4)
+    pinpoint: rule 60.08 (6.4)
+    text: (6.4) On the filing of the requisition and affidavit required by subrule (6.3), the registrar
+      shall issue notices of renewal of garnishment (Form 60H.1) naming as garnishees the persons named
+      in the affidavit and shall make a copy of each notice of renewal of garnishment and of the requisition
+      and affidavit available to the sheriff of the county in which the debtor resides or, if the debtor
+      resides outside Ontario, to the sheriff of the county in which the proceeding was commenced. O.
+      Reg. 14/04, s. 26; O. Reg. 221/25, s. 7 (2).
+    text_sha256: 0d769b5dec57196778bd3dadb682edcf92b72c09466fc8e9322049e960ebe805
+    source_lines:
+    - 27
+  - key: subrule-6-5
+    kind: subrule
+    label: (6.5)
+    pinpoint: rule 60.08 (6.5)
+    text: (6.5) The provisions of these rules that apply with respect to notices of garnishment also apply
+      with respect to notices of renewal of garnishment. O. Reg. 14/04, s. 26.
+    text_sha256: c6a5451dbeec142a72e6f8d27a01e8c2180d2f288296dec9c1a28d973ad2a757
+    source_lines:
+    - 28
+  - key: subrule-7
+    kind: subrule
+    label: (7)
+    pinpoint: rule 60.08 (7)
+    heading: Service of Notice of Garnishment
+    heading_source_line: 29
+    text: (7) The creditor shall serve the notice of garnishment,
+    text_sha256: 334984ff739ae743499fe1a7c3e164469427ba134b8877f6d047ffed229e515b
+    source_lines:
+    - 30
+  - key: subrule-7.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-7
+    pinpoint: rule 60.08 (7) (a)
+    text: (a) on the debtor, together with a copy of the affidavit required by subrule (4); and
+    text_sha256: 1170ca7b8c31f023348f3910aa7e5ec10b309ff5be9c2bfd23513aaf36a16d66
+    source_lines:
+    - 31
+  - key: subrule-7.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-7
+    pinpoint: rule 60.08 (7) (b)
+    text: (b) on the garnishee, with a blank garnishee’s statement (Form 60I) attached. R.R.O. 1990, Reg.
+      194, r. 60.08 (7).
+    text_sha256: c160192ad49a57e55e3da9fb5b293418dd90b5a0fe889a49218152fab51b749d
+    source_lines:
+    - 32
+  - key: subrule-8
+    kind: subrule
+    label: (8)
+    pinpoint: rule 60.08 (8)
+    text: (8) The notice of garnishment shall be served by ordinary mail, or by personal service or an
+      alternative to personal service under rule 16.03. R.R.O. 1990, Reg. 194, r. 60.08 (8).
+    text_sha256: a94ec7d9b93d8d2ec84ff2e2cefb8639d3e3cedca4f9b273ab737ad3574544e7
+    source_lines:
+    - 33
+  - key: subrule-9
+    kind: subrule
+    label: (9)
+    pinpoint: rule 60.08 (9)
+    text: (9) A notice of garnishment may be served outside Ontario if the debtor would be entitled to
+      sue the garnishee in Ontario to recover the debt. R.R.O. 1990, Reg. 194, r. 60.08 (9).
+    text_sha256: 1382e7d8dcc58b8ff97cf17431edb8aabacc59c32c61afbd35cd687a44ffb355
+    source_lines:
+    - 34
+  - key: subrule-10
+    kind: subrule
+    label: (10)
+    pinpoint: rule 60.08 (10)
+    text: (10) If the garnishee is a financial institution, the notice of garnishment and all further
+      notices required to be served under this rule shall be served at the branch at which the debt is
+      payable. O. Reg. 54/03, s. 1 (1); O. Reg. 131/04, s. 16 (1).
+    text_sha256: 787d0682fff5684227d88d12559e436745f638d11ab627e6baafe93ea6bbce5f
+    source_lines:
+    - 35
+  - key: subrule-10-1
+    kind: subrule
+    label: (10.1)
+    pinpoint: rule 60.08 (10.1)
+    text: '(10.1) Revoked: O. Reg. 131/04, s. 16 (2).'
+    text_sha256: dcb985ceea3f494ec1f34ffe539487369fe97907f7e3f952f148d89d89f0d0de
+    source_lines:
+    - 36
+  - key: subrule-11
+    kind: subrule
+    label: (11)
+    pinpoint: rule 60.08 (11)
+    heading: Garnishee Liable from Time of Service
+    heading_source_line: 37
+    text: (11) The garnishee is liable to pay to the sheriff any debt of the garnishee to the debtor,
+      up to the amount shown in the notice of garnishment or supplementary notice of garnishment, less
+      $10 for the cost of making each payment, within ten days after service on the garnishee or ten days
+      after the debt becomes payable, whichever is later. R.R.O. 1990, Reg. 194, r. 60.08 (11).
+    text_sha256: b466556160e79753b8713bc69d8b27601d090256af3628543942df969ca23826
+    source_lines:
+    - 38
+  - key: subrule-12
+    kind: subrule
+    label: (12)
+    pinpoint: rule 60.08 (12)
+    text: (12) For the purposes of subrule (11), a debt of the garnishee to the debtor includes,
+    text_sha256: e456ff5a29d86c5b89db6bb99f4783c455625979dd0289a368116816d53b8422
+    source_lines:
+    - 39
+  - key: subrule-12.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-12
+    pinpoint: rule 60.08 (12) (a)
+    text: (a) a debt payable at the time the notice of garnishment is served; and
+    text_sha256: 063a7930c82aa3da1afc01d933b00859dc65cdf3219e6fb3f62028e4547cbfd4
+    source_lines:
+    - 40
+  - key: subrule-12.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-12
+    pinpoint: rule 60.08 (12) (b)
+    text: (b) a debt payable (whether absolutely or on the fulfilment of a condition) after the notice
+      is served and within six years after it is issued. O. Reg. 394/09, s. 23.
+    text_sha256: c12e8c04d16f05fb24039b19909d9725c45f81e34592fab0f501a505167f553d
+    source_lines:
+    - 41
+  - key: subrule-13
+    kind: subrule
+    label: (13)
+    pinpoint: rule 60.08 (13)
+    text: (13) For the purposes of subrule (11), a debt of the garnishee to the debtor does not include,
+    text_sha256: 77e9bbabbe1456f77d5a94715f9baf66ee24c8b572da576a1ed085d7a1b4d6da
+    source_lines:
+    - 42
+  - key: subrule-13.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-13
+    pinpoint: rule 60.08 (13) (a)
+    text: (a) if the garnishee is a financial institution, money in an account opened after the notice
+      of garnishment is served;
+    text_sha256: 8ef0001b622dcaeea2684aa6b5b9bafcfb98883cee938a4953f7750caed2041b
+    source_lines:
+    - 43
+  - key: subrule-13.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-13
+    pinpoint: rule 60.08 (13) (b)
+    text: (b) if the garnishee is an employer, a debt arising out of employment that commences after the
+      notice is served; or
+    text_sha256: f9164769c72983da4a16220bcbc205efb8858ba38a28460533956e0da1a59fc4
+    source_lines:
+    - 44
+  - key: subrule-13.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-13
+    pinpoint: rule 60.08 (13) (c)
+    text: (c) if the garnishee is an insurer, a debt payable under an insurance policy that is entered
+      into after the notice is served. R.R.O. 1990, Reg. 194, r. 60.08 (13); O. Reg. 54/03, s. 1 (2).
+    text_sha256: db4fbd91a64d7ebd699908f9e71f357eb6da392c1bd192ffafce4de522acc38d
+    source_lines:
+    - 45
+  - key: subrule-14
+    kind: subrule
+    label: (14)
+    pinpoint: rule 60.08 (14)
+    heading: Payment by Garnishee to Sheriff
+    heading_source_line: 46
+    text: (14) A garnishee who admits owing a debt to the debtor shall pay it to the sheriff in the manner
+      prescribed by the notice of garnishment, subject to section 7 of the Wages Act. R.R.O. 1990, Reg.
+      194, r. 60.08 (14).
+    text_sha256: a359cb5ca2921df0ab4bd1f37c3cdf1828379f398fcf9dbc2d4351ffc5220157
+    source_lines:
+    - 47
+  - key: subrule-15
+    kind: subrule
+    label: (15)
+    pinpoint: rule 60.08 (15)
+    heading: When Garnishee Must Serve Statement
+    heading_source_line: 48
+    text: (15) A garnishee who wishes for any reason to dispute the garnishment or who pays to the sheriff
+      less than the amount set out in the notice of garnishment because the debt is owed to the debtor
+      and to one or more co-owners or for any other reason shall, within 10 days after service of the
+      notice of garnishment, serve on the creditor and the debtor and file with the court a garnishee’s
+      statement (Form 60I) setting out the particulars. O. Reg. 536/96, s. 6 (2).
+    text_sha256: 11b7f83f3fec371992dfe64b35a60b86fd6e37eadeb8d01f71b1fe506ad409ae
+    source_lines:
+    - 49
+  - key: subrule-15-1
+    kind: subrule
+    label: (15.1)
+    pinpoint: rule 60.08 (15.1)
+    heading: Notice to Co-owner of the Debt
+    heading_source_line: 50
+    text: (15.1) When a creditor is served with a garnishee’s statement that indicates that the debt is
+      owed to the debtor and to one or more co-owners, the creditor shall forthwith serve the co-owners
+      with a notice to co-owner of the debt (Form 60I.1) and a copy of the garnishee’s statement. O. Reg.
+      536/96, s. 6 (2).
+    text_sha256: 13eba385c85195ad9fe4af89e927cc919ba07c51118620bb716ef2f2390fd6ab
+    source_lines:
+    - 51
+  - key: subrule-15-2
+    kind: subrule
+    label: (15.2)
+    pinpoint: rule 60.08 (15.2)
+    text: (15.2) The notice to co-owner of the debt and the copy of the garnishee’s statement shall be
+      served by personal service or an alternative to personal service under rule 16.03. O. Reg. 536/96,
+      s. 6 (2).
+    text_sha256: b8a41dd5be721c697863076efa325832f7c52c430e084d23e793dd5e1d8b6416
+    source_lines:
+    - 52
+  - key: subrule-16
+    kind: subrule
+    label: (16)
+    pinpoint: rule 60.08 (16)
+    heading: Garnishment Hearing
+    heading_source_line: 53
+    text: |-
+      (16) On motion by a creditor, debtor, garnishee, co-owner of the debt or any other interested person, the court may,
+      and the court may proceed in a summary manner, but where the motion is made to an associate judge and raises a genuine issue of fact or of law, it shall be adjourned to be heard by a judge. R.R.O. 1990, Reg. 194, r. 60.08 (16); O. Reg. 536/96, s. 6 (3); O. Reg. 711/20, s. 7; O. Reg. 383/21, s. 15.
+    text_sha256: 89f306a453f9342b308a5db119b060c3d1f983d616edb9a3ea8b6e6283404ff8
+    source_lines:
+    - 54
+    - 59
+  - key: subrule-16.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-16
+    pinpoint: rule 60.08 (16) (a)
+    text: (a) where it is alleged that the debt of the garnishee to the debtor has been assigned or encumbered,
+      order the assignee or encumbrancer to appear and state the nature and particulars of the claim;
+    text_sha256: b5848644897156b4ab3d18b57e6973e2e3f00d37231a22ea00229cc248e875d8
+    source_lines:
+    - 55
+  - key: subrule-16.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-16
+    pinpoint: rule 60.08 (16) (b)
+    text: (b) determine the rights and liabilities of the garnishee, the debtor, any co-owner of the debt
+      and any assignee or encumbrancer;
+    text_sha256: 0afd0c5d1882a97506a6d80bcd9f911d8cc34e1547851e0933c16443acc6df82
+    source_lines:
+    - 56
+  - key: subrule-16.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-16
+    pinpoint: rule 60.08 (16) (c)
+    text: (c) vary or suspend periodic payments under a notice of garnishment; or
+    text_sha256: 4d4edaa5d9250725264d1a93ea438d40ddfd0584324f513fe31e7ae671045901
+    source_lines:
+    - 57
+  - key: subrule-16.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-16
+    pinpoint: rule 60.08 (16) (d)
+    text: (d) determine any other matter in relation to a notice of garnishment,
+    text_sha256: e4fcd2156159c06c5b969bed52dca9e8fa57a85978a9468286ff6d9c0f83c6b4
+    source_lines:
+    - 58
+  - key: subrule-16-1
+    kind: subrule
+    label: (16.1)
+    pinpoint: rule 60.08 (16.1)
+    text: (16.1) A copy of a notice of motion for a garnishment hearing shall be served on the sheriff
+      by ordinary mail, or by personal service or an alternative to personal service under rule 16.03.
+      O. Reg. 536/96, s. 6 (4).
+    text_sha256: 80fde6eedd10b50da0c8d4a8b0c786747438e7d4ee21bfdba717a1484bda7255
+    source_lines:
+    - 60
+  - key: subrule-16-1-1
+    kind: subrule
+    label: (16.1.1)
+    pinpoint: rule 60.08 (16.1.1)
+    heading: Suspension of Payments
+    heading_source_line: 61
+    text: (16.1.1) The sheriff shall, on receiving a copy of a notice of a motion for a garnishment hearing,
+      suspend the making of payments to the creditor under the notice of garnishment until the court determines
+      the motion or the motion is abandoned or deemed to have been abandoned, as the case may be. O. Reg.
+      221/25, s. 7 (3).
+    text_sha256: 9517ac996b728c17f7d5f2e68701918fd12fffd8df339fa40ab722bff3ed0db7
+    source_lines:
+    - 62
+  - key: subrule-16-2
+    kind: subrule
+    label: (16.2)
+    pinpoint: rule 60.08 (16.2)
+    heading: Time for Motion
+    heading_source_line: 63
+    text: (16.2) A person who has been served with a notice to co-owner is not entitled to dispute the
+      enforcement of the creditor’s order for the payment or recovery of money or a payment made in accordance
+      with the Creditors’ Relief Act, 2010 unless the person moves for a garnishment hearing within 30
+      days after being served with the notice. O. Reg. 536/96, s. 6 (4); O. Reg. 55/12, s. 6.
+    text_sha256: 4e7489f5b9b6e4b5a972c7d16cec9f88fb03c8b48870d8b38e2a491bcba8db59
+    source_lines:
+    - 64
+  - key: subrule-17
+    kind: subrule
+    label: (17)
+    pinpoint: rule 60.08 (17)
+    heading: Enforcement against Garnishee
+    heading_source_line: 65
+    text: (17) Where the garnishee does not pay to the sheriff the amount set out in the notice of garnishment
+      as owing by the garnishee to the debtor and does not serve and file a garnishee’s statement, the
+      creditor is entitled on motion to the court, on notice to the garnishee, to an order against the
+      garnishee for payment of the amount that the court finds is payable to the debtor by the garnishee,
+      or the amount set out in the notice, whichever is less. R.R.O. 1990, Reg. 194, r. 60.08 (17).
+    text_sha256: 5f93c4e0944ce58117f88c2ee523f9206c75d462596554c4a97c0c743ebf5c89
+    source_lines:
+    - 66
+  - key: subrule-18
+    kind: subrule
+    label: (18)
+    pinpoint: rule 60.08 (18)
+    heading: Payment by Garnishee to Person other than Sheriff
+    heading_source_line: 67
+    text: (18) Where, after service of a notice of garnishment, the garnishee pays a debt attached by
+      the notice to a person other than the sheriff, the garnishee remains liable to pay the debt in accordance
+      with the notice. R.R.O. 1990, Reg. 194, r. 60.08 (18).
+    text_sha256: 3966e4726c6b83f5d8181b0115b194b41229da889fe22218af07758d488dae4a
+    source_lines:
+    - 68
+  - key: subrule-19
+    kind: subrule
+    label: (19)
+    pinpoint: rule 60.08 (19)
+    heading: Effect of Payment to Sheriff
+    heading_source_line: 69
+    text: (19) Payment of a debt by a garnishee in accordance with a notice of garnishment is a valid
+      discharge of the debt, as between the garnishee and the debtor, and any co-owner of the debt, to
+      the extent of the payment, including the amount deducted for the cost of making payment under subrule
+      (11). R.R.O. 1990, Reg. 194, r. 60.08 (19); O. Reg. 536/96, s. 6 (5).
+    text_sha256: 7eef150d60c3c66d17911b77c9fd1a2785a0ce3586b927f031c3204c5c8a1f36
+    source_lines:
+    - 70
+  - key: subrule-20
+    kind: subrule
+    label: (20)
+    pinpoint: rule 60.08 (20)
+    heading: Creditor to Give Notice when Order Satisfied
+    heading_source_line: 71
+    text: (20) When the amount owing under an order that is enforced by garnishment has been paid, the
+      creditor shall forthwith serve a notice of termination of garnishment (Form 60J) on the garnishee
+      and on the sheriff. R.R.O. 1990, Reg. 194, r. 60.08 (20).
+    text_sha256: de71a21401f1ff040cc947296b4fea5029c91e2eb102d44ef5244ee4fe0e7d11
+    source_lines:
+    - 72
+  - key: subrule-21
+    kind: subrule
+    label: (21)
+    pinpoint: rule 60.08 (21)
+    heading: Payment when Debt Jointly Owned
+    heading_source_line: 73
+    text: (21) Where a payment of a debt owed to the debtor and one or more co-owners has been made to
+      the sheriff, no notice of motion for a garnishment hearing is delivered and the time for doing so
+      has expired, the creditor may file with the sheriff, within 30 days thereafter,
+    text_sha256: d2f599a018b3c3976caafff0edc16d8323cba5aac31f761972f556c63bf51025
+    source_lines:
+    - 74
+  - key: subrule-21.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-21
+    pinpoint: rule 60.08 (21) (a)
+    text: (a) proof of service of the notice to co-owner; and
+    text_sha256: 4f209b1949b757af74e12231f09e5d026213917b4e409ec5bcf10f5471233d02
+    source_lines:
+    - 75
+  - key: subrule-21.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-21
+    pinpoint: rule 60.08 (21) (b)
+    text: (b) an affidavit stating that the creditor believes that no co-owner of the debt is a person
+      under disability and the grounds for the belief. O. Reg. 536/96, s. 6 (6).
+    text_sha256: 9fc391d9e613c48a3aba0445882084729d095a7dba1dc41a67701ed2ce367194
+    source_lines:
+    - 76
+  - key: subrule-22
+    kind: subrule
+    label: (22)
+    pinpoint: rule 60.08 (22)
+    text: (22) The affidavit required by subrule (21) may contain statements of the deponent’s information
+      and belief, if the source of the information and the fact of the belief are specified in the affidavit.
+      O. Reg. 536/96, s. 6 (6).
+    text_sha256: cad989de96225efb815b0916b407bd42a8090fb0b69d8728b3fd9a659c9d3777
+    source_lines:
+    - 77
+  - key: subrule-23
+    kind: subrule
+    label: (23)
+    pinpoint: rule 60.08 (23)
+    text: (23) Where the creditor does not file the material referred to in subrule (21), the sheriff
+      shall return the money to the garnishee. O. Reg. 536/96, s. 6 (6).
+    text_sha256: 808e48359de86cd8d6cc2df4e6c7da4fa7b6dcac3400c58533ba6401788e4750
+    source_lines:
+    - 78
+- number: '60.09'
+  title: Writ of Sequestration
+  order: 521
+  status: in_force
+  text: |-
+    Leave Required
+    60.09 (1) A writ of sequestration (Form 60B), directing a sheriff to take possession of and hold the property of a person against whom an order has been made and to collect and hold any income from the property until the person complies with the order, may be issued only with leave of the court, obtained on motion. R.R.O. 1990, Reg. 194, r. 60.09 (1).
+    (2) The court may grant leave to issue a writ of sequestration only where it is satisfied that other enforcement measures are or are likely to be ineffective. R.R.O. 1990, Reg. 194, r. 60.09 (2).
+    (3) In granting leave to issue a writ of sequestration, the court may order that the writ be enforced against all or part of the person’s real and personal property. R.R.O. 1990, Reg. 194, r. 60.09 (3).
+    Variation or Discharge
+    (4) The court on motion may discharge or vary a writ of sequestration on such terms as are just. R.R.O. 1990, Reg. 194, r. 60.09 (4).
+  text_sha256: 21cda1f944fd37a965f2da5506b840e334794a32d52431f2d00984776486794f
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK592
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 60.09 (1)
+    heading: Leave Required
+    heading_source_line: 1
+    text: 60.09 (1) A writ of sequestration (Form 60B), directing a sheriff to take possession of and
+      hold the property of a person against whom an order has been made and to collect and hold any income
+      from the property until the person complies with the order, may be issued only with leave of the
+      court, obtained on motion. R.R.O. 1990, Reg. 194, r. 60.09 (1).
+    text_sha256: 3535c05658b5bb1a5c93faf226d451dfce383c013ab9eec329d0a0ee9c06441e
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 60.09 (2)
+    text: (2) The court may grant leave to issue a writ of sequestration only where it is satisfied that
+      other enforcement measures are or are likely to be ineffective. R.R.O. 1990, Reg. 194, r. 60.09
+      (2).
+    text_sha256: cffb554a0e32a4d7981ec6daa2f10dfb6e5e248e76d847bb5307496b9f368a4b
+    source_lines:
+    - 3
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 60.09 (3)
+    text: (3) In granting leave to issue a writ of sequestration, the court may order that the writ be
+      enforced against all or part of the person’s real and personal property. R.R.O. 1990, Reg. 194,
+      r. 60.09 (3).
+    text_sha256: 7661292adc7e963aacf7db3a7350e10f0cf7baa573f21714c5d253791e47b5dc
+    source_lines:
+    - 4
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 60.09 (4)
+    heading: Variation or Discharge
+    heading_source_line: 5
+    text: (4) The court on motion may discharge or vary a writ of sequestration on such terms as are just.
+      R.R.O. 1990, Reg. 194, r. 60.09 (4).
+    text_sha256: 1da68db6fb9d14882e166f6e1bf092892751b849d697057c2020d6a58c807a30
+    source_lines:
+    - 6
+- number: '60.10'
+  title: Writ of Possession
+  order: 522
+  status: in_force
+  text: |-
+    Leave Required
+    60.10 (1) A writ of possession (Form 60C) may be issued only with leave of the court, obtained on motion without notice or at the time an order entitling a party to possession is made. R.R.O. 1990, Reg. 194, r. 60.10 (1).
+    (2) The court may grant leave to issue a writ of possession only where it is satisfied that all persons in actual possession of any part of the land have received sufficient notice of the proceeding in which the order was obtained to have enabled them to apply to the court for relief. R.R.O. 1990, Reg. 194, r. 60.10 (2).
+    Duration
+    (3) A writ of possession remains in force for one year from the date of the order authorizing its issue, and may, before its expiry, be renewed by order for a period of one year from each renewal. R.R.O. 1990, Reg. 194, r. 60.10 (3).
+    Eviction Orders under Residential Tenancies Act, 2006
+    (4) For the purposes of subrule (3) and section 85 of the Residential Tenancies Act, 2006, an eviction order under that Act that is filed with the sheriff remains in force for one year from the date on which the order takes effect and may, before its expiry, be renewed by order for a period of one year from each renewal. O. Reg. 221/25, s. 8.
+  text_sha256: 56e7316483b38ffc5f0865b987a0f6608782b4fbaf466b3f6a09f722f6f4e626
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK593
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 60.10 (1)
+    heading: Leave Required
+    heading_source_line: 1
+    text: 60.10 (1) A writ of possession (Form 60C) may be issued only with leave of the court, obtained
+      on motion without notice or at the time an order entitling a party to possession is made. R.R.O.
+      1990, Reg. 194, r. 60.10 (1).
+    text_sha256: 6286c868ec2b441ad01821419916f8992590bd9dce4db45974878bca2aa3df86
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 60.10 (2)
+    text: (2) The court may grant leave to issue a writ of possession only where it is satisfied that
+      all persons in actual possession of any part of the land have received sufficient notice of the
+      proceeding in which the order was obtained to have enabled them to apply to the court for relief.
+      R.R.O. 1990, Reg. 194, r. 60.10 (2).
+    text_sha256: da9a7c6b1d36840ca4744d59c0e99c1300133b3a32de8c812ede72639486e289
+    source_lines:
+    - 3
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 60.10 (3)
+    heading: Duration
+    heading_source_line: 4
+    text: (3) A writ of possession remains in force for one year from the date of the order authorizing
+      its issue, and may, before its expiry, be renewed by order for a period of one year from each renewal.
+      R.R.O. 1990, Reg. 194, r. 60.10 (3).
+    text_sha256: b56be696d6e13ed09e86a5f76c3d7962ac12fe329ba4ae61360d64ba2ab080fc
+    source_lines:
+    - 5
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 60.10 (4)
+    heading: Eviction Orders under Residential Tenancies Act, 2006
+    heading_source_line: 6
+    text: (4) For the purposes of subrule (3) and section 85 of the Residential Tenancies Act, 2006, an
+      eviction order under that Act that is filed with the sheriff remains in force for one year from
+      the date on which the order takes effect and may, before its expiry, be renewed by order for a period
+      of one year from each renewal. O. Reg. 221/25, s. 8.
+    text_sha256: ed9f459ac03fb87b40c6c8e19a776e4305145159798caac0dac304e2d760d443
+    source_lines:
+    - 7
+- number: '60.11'
+  title: Contempt Order
+  order: 523
+  status: in_force
+  text: |-
+    Motion for Contempt Order
+    60.11 (1) A contempt order to enforce an order requiring a person to do an act, other than the payment of money, or to abstain from doing an act, may be obtained only on motion to a judge in the proceeding in which the order to be enforced was made. R.R.O. 1990, Reg. 194, r. 60.11 (1).
+    (2) The notice of motion shall be served personally on the person against whom a contempt order is sought, and not by an alternative to personal service, unless the court orders otherwise. R.R.O. 1990, Reg. 194, r. 60.11 (2).
+    (3) An affidavit in support of a motion for a contempt order may contain statements of the deponent’s information and belief only with respect to facts that are not contentious, and the source of the information and the fact of the belief shall be specified in the affidavit. R.R.O. 1990, Reg. 194, r. 60.11 (3).
+    Warrant for Arrest
+    (4) A judge may issue a warrant (Form 60K) for the arrest of the person against whom a contempt order is sought where the judge is of the opinion that the person’s attendance at the hearing is necessary in the interest of justice and it appears that the person is not likely to attend voluntarily. R.R.O. 1990, Reg. 194, r. 60.11 (4).
+    Content of Order
+    (5) In disposing of a motion under subrule (1), the judge may make such order as is just, and where a finding of contempt is made, the judge may order that the person in contempt,
+    (a) be imprisoned for such period and on such terms as are just;
+    (b) be imprisoned if the person fails to comply with a term of the order;
+    (c) pay a fine;
+    (d) do or refrain from doing an act;
+    (e) pay such costs as are just; and
+    (f) comply with any other order that the judge considers necessary,
+    and may grant leave to issue a writ of sequestration under rule 60.09 against the person’s property. R.R.O. 1990, Reg. 194, r. 60.11 (5).
+    Where Corporation is in Contempt
+    (6) Where a corporation is in contempt, the judge may also make an order under subrule (5) against any officer or director of the corporation and may grant leave to issue a writ of sequestration under rule 60.09 against his or her property. R.R.O. 1990, Reg. 194, r. 60.11 (6).
+    Warrant of Committal
+    (7) An order under subrule (5) for imprisonment may be enforced by the issue of a warrant of committal (Form 60L). R.R.O. 1990, Reg. 194, r. 60.11 (7).
+    Discharging or Setting Aside Contempt Order
+    (8) On motion, a judge may discharge, set aside, vary or give directions in respect of an order under subrule (5) or (6) and may grant such other relief and make such other order as is just. R.R.O. 1990, Reg. 194, r. 60.11 (8).
+    Order that Act be done by Another Person
+    (9) Where a person fails to comply with an order requiring the doing of an act, other than the payment of money, a judge on motion may, instead of or in addition to making a contempt order, order the act to be done, at the expense of the disobedient person, by the party enforcing the order or any other person appointed by the judge. R.R.O. 1990, Reg. 194, r. 60.11 (9).
+    (10) The party enforcing the order and any person appointed by the judge are entitled to the costs of the motion under subrule (9) and the expenses incurred in doing the act ordered to be done, fixed by the judge or assessed by an assessment officer in accordance with Rule 58. R.R.O. 1990, Reg. 194, r. 60.11 (10).
+  text_sha256: 9c8dc9d0e50ed0ec61b79e0ae5cdf2ddbdaf07925b838f3dd0b49436e074e4f1
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK594
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 60.11 (1)
+    heading: Motion for Contempt Order
+    heading_source_line: 1
+    text: 60.11 (1) A contempt order to enforce an order requiring a person to do an act, other than the
+      payment of money, or to abstain from doing an act, may be obtained only on motion to a judge in
+      the proceeding in which the order to be enforced was made. R.R.O. 1990, Reg. 194, r. 60.11 (1).
+    text_sha256: 51720cc688cf11d5f651d3b619bbadcfba30687d9c341a8210d61b217eac3544
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 60.11 (2)
+    text: (2) The notice of motion shall be served personally on the person against whom a contempt order
+      is sought, and not by an alternative to personal service, unless the court orders otherwise. R.R.O.
+      1990, Reg. 194, r. 60.11 (2).
+    text_sha256: 0c80bdd450e89eef7f2e620717d67dfa3c3b93907bb0f2ac1aebed1b00c96808
+    source_lines:
+    - 3
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 60.11 (3)
+    text: (3) An affidavit in support of a motion for a contempt order may contain statements of the deponent’s
+      information and belief only with respect to facts that are not contentious, and the source of the
+      information and the fact of the belief shall be specified in the affidavit. R.R.O. 1990, Reg. 194,
+      r. 60.11 (3).
+    text_sha256: 96e8b35fe592b10d79feeaea64ed413724e5368591749fc7949054f815765b8f
+    source_lines:
+    - 4
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 60.11 (4)
+    heading: Warrant for Arrest
+    heading_source_line: 5
+    text: (4) A judge may issue a warrant (Form 60K) for the arrest of the person against whom a contempt
+      order is sought where the judge is of the opinion that the person’s attendance at the hearing is
+      necessary in the interest of justice and it appears that the person is not likely to attend voluntarily.
+      R.R.O. 1990, Reg. 194, r. 60.11 (4).
+    text_sha256: f8115cf1697a2a1e338334d9cd3a65b163ca229193be2e6f34bef9c90eda45dd
+    source_lines:
+    - 6
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 60.11 (5)
+    heading: Content of Order
+    heading_source_line: 7
+    text: |-
+      (5) In disposing of a motion under subrule (1), the judge may make such order as is just, and where a finding of contempt is made, the judge may order that the person in contempt,
+      and may grant leave to issue a writ of sequestration under rule 60.09 against the person’s property. R.R.O. 1990, Reg. 194, r. 60.11 (5).
+    text_sha256: fc00dc236f16a88c10f5d6745cddbe463b9025dc76dc35d0d256b81ae85d1a89
+    source_lines:
+    - 8
+    - 15
+  - key: subrule-5.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-5
+    pinpoint: rule 60.11 (5) (a)
+    text: (a) be imprisoned for such period and on such terms as are just;
+    text_sha256: 2e1850c0ee1542c9bbb15c3d8dce4f2fa668a489f9c04adc557360c640a43d46
+    source_lines:
+    - 9
+  - key: subrule-5.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-5
+    pinpoint: rule 60.11 (5) (b)
+    text: (b) be imprisoned if the person fails to comply with a term of the order;
+    text_sha256: 62bf792d6e82f0ee3285cf295a84957ba76d4d0062a3689a65411777a166363a
+    source_lines:
+    - 10
+  - key: subrule-5.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-5
+    pinpoint: rule 60.11 (5) (c)
+    text: (c) pay a fine;
+    text_sha256: b030c1b06c10d6eb97a4c85ab6f24495275e8705d4b3b925c75a558450cf840e
+    source_lines:
+    - 11
+  - key: subrule-5.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-5
+    pinpoint: rule 60.11 (5) (d)
+    text: (d) do or refrain from doing an act;
+    text_sha256: 40c8c199315a323e886c5985190189d7faa4a211e3c4d37a4331972c3d91be50
+    source_lines:
+    - 12
+  - key: subrule-5.clause-e
+    kind: clause
+    label: (e)
+    parent_key: subrule-5
+    pinpoint: rule 60.11 (5) (e)
+    text: (e) pay such costs as are just; and
+    text_sha256: 8e1cf2113ab45497dd4ff0608b4ce86fd67bba1a331a21c958b531b67f32465c
+    source_lines:
+    - 13
+  - key: subrule-5.clause-f
+    kind: clause
+    label: (f)
+    parent_key: subrule-5
+    pinpoint: rule 60.11 (5) (f)
+    text: (f) comply with any other order that the judge considers necessary,
+    text_sha256: 13f93aa1745e491c536d6abb9e091dafb0a12200197cb280843c78fa11c77359
+    source_lines:
+    - 14
+  - key: subrule-6
+    kind: subrule
+    label: (6)
+    pinpoint: rule 60.11 (6)
+    heading: Where Corporation is in Contempt
+    heading_source_line: 16
+    text: (6) Where a corporation is in contempt, the judge may also make an order under subrule (5) against
+      any officer or director of the corporation and may grant leave to issue a writ of sequestration
+      under rule 60.09 against his or her property. R.R.O. 1990, Reg. 194, r. 60.11 (6).
+    text_sha256: eb7bdefa4428aaed03686893ad50a49a607a968e2bcdff520625189f3e2e3ba6
+    source_lines:
+    - 17
+  - key: subrule-7
+    kind: subrule
+    label: (7)
+    pinpoint: rule 60.11 (7)
+    heading: Warrant of Committal
+    heading_source_line: 18
+    text: (7) An order under subrule (5) for imprisonment may be enforced by the issue of a warrant of
+      committal (Form 60L). R.R.O. 1990, Reg. 194, r. 60.11 (7).
+    text_sha256: a987c3d6879f980e28ebd272cb79b6b7d853299c4847a1782b579dc507fe98d5
+    source_lines:
+    - 19
+  - key: subrule-8
+    kind: subrule
+    label: (8)
+    pinpoint: rule 60.11 (8)
+    heading: Discharging or Setting Aside Contempt Order
+    heading_source_line: 20
+    text: (8) On motion, a judge may discharge, set aside, vary or give directions in respect of an order
+      under subrule (5) or (6) and may grant such other relief and make such other order as is just. R.R.O.
+      1990, Reg. 194, r. 60.11 (8).
+    text_sha256: d8a2e0750c821699c1aefa33d6ecf70a42d113f8c8d090ab49da2b9a78031f32
+    source_lines:
+    - 21
+  - key: subrule-9
+    kind: subrule
+    label: (9)
+    pinpoint: rule 60.11 (9)
+    heading: Order that Act be done by Another Person
+    heading_source_line: 22
+    text: (9) Where a person fails to comply with an order requiring the doing of an act, other than the
+      payment of money, a judge on motion may, instead of or in addition to making a contempt order, order
+      the act to be done, at the expense of the disobedient person, by the party enforcing the order or
+      any other person appointed by the judge. R.R.O. 1990, Reg. 194, r. 60.11 (9).
+    text_sha256: 88e654708569297cbf1160c28ef814c51458ae1cb488040de703e785e3c63e8d
+    source_lines:
+    - 23
+  - key: subrule-10
+    kind: subrule
+    label: (10)
+    pinpoint: rule 60.11 (10)
+    text: (10) The party enforcing the order and any person appointed by the judge are entitled to the
+      costs of the motion under subrule (9) and the expenses incurred in doing the act ordered to be done,
+      fixed by the judge or assessed by an assessment officer in accordance with Rule 58. R.R.O. 1990,
+      Reg. 194, r. 60.11 (10).
+    text_sha256: f3ec6f2918ce1eddd96bd2414d8e4ff311aca185feff9cf6b70e07fc8e3d0b68
+    source_lines:
+    - 24
+- number: '60.12'
+  title: Failure to Comply with Interlocutory Order
+  order: 524
+  status: in_force
+  text: |-
+    60.12 Where a party fails to comply with an interlocutory order, the court may, in addition to any other sanction provided by these rules,
+    (a) stay the party’s proceeding;
+    (b) dismiss the party’s proceeding or strike out the party’s defence; or
+    (c) make such other order as is just. R.R.O. 1990, Reg. 194, r. 60.12.
+  text_sha256: 8103779d580d8bb526c5ef3686dab5b4d069e8f29afc2fecb6bec44be162bc8d
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK595
+  root_source_lines:
+  - 1
+  passages:
+  - key: clause-a
+    kind: clause
+    label: (a)
+    pinpoint: rule 60.12 (a)
+    text: (a) stay the party’s proceeding;
+    text_sha256: 5553d7c1fc97d7cc235a64f8fab6335303885493b39ccc414ce25e39fe5bc73f
+    source_lines:
+    - 2
+  - key: clause-b
+    kind: clause
+    label: (b)
+    pinpoint: rule 60.12 (b)
+    text: (b) dismiss the party’s proceeding or strike out the party’s defence; or
+    text_sha256: 3130d77ba12be9616d0ed06a90e1fea1802ace3ef6714f4eb2e526388c897383
+    source_lines:
+    - 3
+  - key: clause-c
+    kind: clause
+    label: (c)
+    pinpoint: rule 60.12 (c)
+    text: (c) make such other order as is just. R.R.O. 1990, Reg. 194, r. 60.12.
+    text_sha256: 2bdb032b4ab22a5091d71a1a26425dcb6b87d7c0d76cdf7ff1f6672081bcf6c7
+    source_lines:
+    - 4
+- number: '60.13'
+  title: Dispute of Ownership of Property Seized by Sheriff
+  order: 525
+  status: in_force
+  text: |-
+    60.13 (1) A person who makes a claim in respect of property or the proceeds of property taken or intended to be taken by a sheriff in the execution of any enforcement process against another person shall give notice to the sheriff of the claim and the address for service of the person making the claim. R.R.O. 1990, Reg. 194, r. 60.13 (1); O. Reg. 248/21, s. 13.
+    (2) On receiving a claim, the sheriff shall forthwith give notice of claim (Form 60M) to every creditor of the debtor who has filed an enforcement process with the sheriff, by mail or email to the creditor at the address shown on the enforcement process, and the creditor shall within seven days after receiving the notice give the sheriff notice in writing stating whether the creditor admits or disputes the claim. R.R.O. 1990, Reg. 194, r. 60.13 (2); O. Reg. 221/25, s. 9.
+    (3) Where the sheriff,
+    (a) receives a notice admitting the claim from every creditor; or
+    (b) receives a notice admitting the claim from the creditor at whose direction the sheriff took or intended to take the property and does not receive a notice disputing the claim from any other creditor,
+    he or she shall release the property in respect of which the claim is admitted. R.R.O. 1990, Reg. 194, r. 60.13 (3).
+    Interpleader Proceedings
+    (4) Where the sheriff,
+    (a) does not receive a notice disputing the claim; or
+    (b) does not receive a notice disputing the claim from the creditor at whose direction the sheriff took or intended to take the property and receives a notice admitting the claim from every other creditor,
+    the sheriff shall give notice to every creditor who has filed an enforcement process with the sheriff, by mail or email to the creditor at the address shown on the enforcement process that, unless the creditor seeks an interpleader order under Rule 43 within 60 days of the date of the notice, the sheriff will release the property. O. Reg. 348/97, s. 5; O. Reg. 221/25, s. 9.
+    (5) Where the sheriff receives a notice disputing the claim, the sheriff shall give notice to the person making the claim by mail or email to the person’s address for service that, unless the person seeks an interpleader order under Rule 43 within 60 days of the date of the notice, the sheriff shall proceed as if the claim had been abandoned. O. Reg. 348/97, s. 5; O. Reg. 248/21, s. 9; O. Reg. 221/25, s. 9.
+  text_sha256: 4756660a6d71a5c07dc0a2a8eb82559670fb0b068ef654be7deb25183b34432a
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK596
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 60.13 (1)
+    text: 60.13 (1) A person who makes a claim in respect of property or the proceeds of property taken
+      or intended to be taken by a sheriff in the execution of any enforcement process against another
+      person shall give notice to the sheriff of the claim and the address for service of the person making
+      the claim. R.R.O. 1990, Reg. 194, r. 60.13 (1); O. Reg. 248/21, s. 13.
+    text_sha256: f08b92aaca167dd29f9f4def651d8b7bbe0f95a169e37e0b91fe749a6a1f7d06
+    source_lines:
+    - 1
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 60.13 (2)
+    text: (2) On receiving a claim, the sheriff shall forthwith give notice of claim (Form 60M) to every
+      creditor of the debtor who has filed an enforcement process with the sheriff, by mail or email to
+      the creditor at the address shown on the enforcement process, and the creditor shall within seven
+      days after receiving the notice give the sheriff notice in writing stating whether the creditor
+      admits or disputes the claim. R.R.O. 1990, Reg. 194, r. 60.13 (2); O. Reg. 221/25, s. 9.
+    text_sha256: 3b9e3906ef07e8060407114a1e65e9509fb1d7997843e4ea5b36def5c8ce7e6e
+    source_lines:
+    - 2
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 60.13 (3)
+    text: |-
+      (3) Where the sheriff,
+      he or she shall release the property in respect of which the claim is admitted. R.R.O. 1990, Reg. 194, r. 60.13 (3).
+    text_sha256: 5c1fe7f37645747aed7d6d6ae1be0882ecccb475b9155ef74221043b5122dcc9
+    source_lines:
+    - 3
+    - 6
+  - key: subrule-3.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-3
+    pinpoint: rule 60.13 (3) (a)
+    text: (a) receives a notice admitting the claim from every creditor; or
+    text_sha256: d15b61111f4bb3041e585c4c8e635523314dffb657f9552fe538fba21a577308
+    source_lines:
+    - 4
+  - key: subrule-3.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-3
+    pinpoint: rule 60.13 (3) (b)
+    text: (b) receives a notice admitting the claim from the creditor at whose direction the sheriff took
+      or intended to take the property and does not receive a notice disputing the claim from any other
+      creditor,
+    text_sha256: 244bf36899d02a777b88ba5a31163d3bc3b2dad997230b0bb66e9d760fd2cdd2
+    source_lines:
+    - 5
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 60.13 (4)
+    heading: Interpleader Proceedings
+    heading_source_line: 7
+    text: |-
+      (4) Where the sheriff,
+      the sheriff shall give notice to every creditor who has filed an enforcement process with the sheriff, by mail or email to the creditor at the address shown on the enforcement process that, unless the creditor seeks an interpleader order under Rule 43 within 60 days of the date of the notice, the sheriff will release the property. O. Reg. 348/97, s. 5; O. Reg. 221/25, s. 9.
+    text_sha256: b2682935ed574e58abc943e39efa1e60d7ff66a7a775bd74d77570fd003f39b2
+    source_lines:
+    - 8
+    - 11
+  - key: subrule-4.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-4
+    pinpoint: rule 60.13 (4) (a)
+    text: (a) does not receive a notice disputing the claim; or
+    text_sha256: 806aad5228769bbed2bbe9d1e18b6084578dabcb24cd61a536f67870a20c356b
+    source_lines:
+    - 9
+  - key: subrule-4.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-4
+    pinpoint: rule 60.13 (4) (b)
+    text: (b) does not receive a notice disputing the claim from the creditor at whose direction the sheriff
+      took or intended to take the property and receives a notice admitting the claim from every other
+      creditor,
+    text_sha256: e6a628f6179f5dae1a80b90a95f828691a00ddc07bea3103bd6b8794c0a0b45a
+    source_lines:
+    - 10
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 60.13 (5)
+    text: (5) Where the sheriff receives a notice disputing the claim, the sheriff shall give notice to
+      the person making the claim by mail or email to the person’s address for service that, unless the
+      person seeks an interpleader order under Rule 43 within 60 days of the date of the notice, the sheriff
+      shall proceed as if the claim had been abandoned. O. Reg. 348/97, s. 5; O. Reg. 248/21, s. 9; O.
+      Reg. 221/25, s. 9.
+    text_sha256: bce149601c03dbed2902a8ac919d28e87baf333af69d14d900efdf1adea6054d
+    source_lines:
+    - 12
+- number: '60.14'
+  title: Sheriff’s Report on Execution of Writ
+  order: 526
+  status: in_force
+  text: |-
+    60.14 (1) A party or lawyer who has filed a writ with a sheriff may in writing require the sheriff to report the manner in which he or she has executed the writ and the sheriff shall do so forthwith by mailing or emailing to the party or lawyer a sheriff’s report (Form 60N) to the address shown on the writ. R.R.O. 1990, Reg. 194, r. 60.14 (1); O. Reg. 575/07, s. 1; O. Reg. 221/25, s. 10.
+    (2) Where the sheriff fails to comply with a request made under subrule (1) within a reasonable time, the party serving the request may move before a judge for an order directing the sheriff to comply with the request. R.R.O. 1990, Reg. 194, r. 60.14 (2).
+  text_sha256: 70a6f032fa907dfe71dee75a9265bd820a3ff7d1c9a062efffbbb31c572504fa
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK597
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 60.14 (1)
+    text: 60.14 (1) A party or lawyer who has filed a writ with a sheriff may in writing require the sheriff
+      to report the manner in which he or she has executed the writ and the sheriff shall do so forthwith
+      by mailing or emailing to the party or lawyer a sheriff’s report (Form 60N) to the address shown
+      on the writ. R.R.O. 1990, Reg. 194, r. 60.14 (1); O. Reg. 575/07, s. 1; O. Reg. 221/25, s. 10.
+    text_sha256: 0950c4c95e332bcade46317a1df08217fa41e5b5be7ea9a2b58806c661897e13
+    source_lines:
+    - 1
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 60.14 (2)
+    text: (2) Where the sheriff fails to comply with a request made under subrule (1) within a reasonable
+      time, the party serving the request may move before a judge for an order directing the sheriff to
+      comply with the request. R.R.O. 1990, Reg. 194, r. 60.14 (2).
+    text_sha256: 60382deea80ab272e9904d160e1e564ac41253d44fe778fe007a49f25127edcd
+    source_lines:
+    - 2
+- number: '60.15'
+  title: Removal or Withdrawal of Writ from Sheriff’s File
+  order: 527
+  status: in_force
+  text: |-
+    Sheriff’s Procedure — Executed and Expired Writs
+    60.15 (1) When a writ has been fully executed or has expired, the sheriff shall so indicate in his or her file, and the writ shall be removed from the active file and transferred to a separate file of executed, expired and withdrawn writs. O. Reg. 14/04, s. 27; O. Reg. 221/25, s. 11 (1).
+    Sheriff’s Procedure — Withdrawn Writs
+    (2) When a writ is withdrawn, the sheriff shall record the date and time of the withdrawal, and if the writ is withdrawn as against all the debtors named in it, it shall be removed from the active file and transferred to a separate file of executed, expired and withdrawn writs. O. Reg. 14/04, s. 27; O. Reg. 221/25, s. 11 (2).
+    Withdrawal of Writ by Person who Filed It
+    (3) A person who has filed a writ with a sheriff may withdraw it as against one or more of the debtors named in it by giving the sheriff written instructions to that effect. O. Reg. 221/25, s. 11 (3).
+    (4) A withdrawal of writ may be filed electronically by an authorized Teranet user using the Teranet software, as those terms are defined in rule 60.07. O. Reg. 221/25, s. 11 (3).
+    Withdrawal of Writ on Debtor’s Request
+    (5) When a judgment debt has been released by an order of discharge or by a certificate of full performance under the Bankruptcy and Insolvency Act (Canada), the debtor may request that the writ be withdrawn by giving the sheriff,
+    (a) a written request to withdraw the writ (Form 60O); and
+    (b) a certified copy of the order of discharge or a copy of the certificate of full performance. O. Reg. 260/05, s. 12.
+    (6) On receiving the documents described in subrule (5), the sheriff shall forthwith send the creditor, by mail or email to the creditor at the address shown on the writ, a copy of the documents and a notice that the writ will be withdrawn unless the creditor,
+    (a) makes a motion for an order under the Bankruptcy and Insolvency Act (Canada) that the judgment debt is not released by the order of discharge or certificate of full performance; and
+    (b) within 30 days after the date of the sheriff’s notice, serves the sheriff with a copy of the notice of motion and a copy of all affidavits and other material served for use on the motion. O. Reg. 260/05, s. 12; O. Reg. 221/25, s. 11 (4).
+    (7) The sheriff shall withdraw the writ after the day that is 30 days after the date of the notice to the creditor, unless the creditor has taken the steps described in clause (6) (b). O. Reg. 14/04, s. 27.
+    (8) If the creditor takes the steps described in clause (6) (b), the sheriff shall not withdraw the writ at the debtor’s request unless the court orders otherwise. O. Reg. 14/04, s. 27.
+  text_sha256: 8274eb143c89e7ff796398a35cfc8f316b4a07fe20fe978768d4c70bb005aedb
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK598
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 60.15 (1)
+    heading: Sheriff’s Procedure — Executed and Expired Writs
+    heading_source_line: 1
+    text: 60.15 (1) When a writ has been fully executed or has expired, the sheriff shall so indicate
+      in his or her file, and the writ shall be removed from the active file and transferred to a separate
+      file of executed, expired and withdrawn writs. O. Reg. 14/04, s. 27; O. Reg. 221/25, s. 11 (1).
+    text_sha256: 3afaedd99d0e592b203437e8ec58b73f1baafb461e87c5d8f4a063e7bee81781
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 60.15 (2)
+    heading: Sheriff’s Procedure — Withdrawn Writs
+    heading_source_line: 3
+    text: (2) When a writ is withdrawn, the sheriff shall record the date and time of the withdrawal,
+      and if the writ is withdrawn as against all the debtors named in it, it shall be removed from the
+      active file and transferred to a separate file of executed, expired and withdrawn writs. O. Reg.
+      14/04, s. 27; O. Reg. 221/25, s. 11 (2).
+    text_sha256: fd53f982a40f0a73b2cec0d85cf2ef23e8edb6a63a800dd046ea6c3f8e44af5f
+    source_lines:
+    - 4
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 60.15 (3)
+    heading: Withdrawal of Writ by Person who Filed It
+    heading_source_line: 5
+    text: (3) A person who has filed a writ with a sheriff may withdraw it as against one or more of the
+      debtors named in it by giving the sheriff written instructions to that effect. O. Reg. 221/25, s.
+      11 (3).
+    text_sha256: 06e92f17ab60ebdfe9a18eb1054712cc2604e704dbb84d14345c74213760b87d
+    source_lines:
+    - 6
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 60.15 (4)
+    text: (4) A withdrawal of writ may be filed electronically by an authorized Teranet user using the
+      Teranet software, as those terms are defined in rule 60.07. O. Reg. 221/25, s. 11 (3).
+    text_sha256: e92c9b025b024086eb759f58b4283dbc9ceb704d4400353da9d3beefda77b3de
+    source_lines:
+    - 7
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 60.15 (5)
+    heading: Withdrawal of Writ on Debtor’s Request
+    heading_source_line: 8
+    text: (5) When a judgment debt has been released by an order of discharge or by a certificate of full
+      performance under the Bankruptcy and Insolvency Act (Canada), the debtor may request that the writ
+      be withdrawn by giving the sheriff,
+    text_sha256: cb03d1e6bc826211dcb1b7c534f622dc14288ddfdce7d6b2ce38fc4e4afc8a6a
+    source_lines:
+    - 9
+  - key: subrule-5.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-5
+    pinpoint: rule 60.15 (5) (a)
+    text: (a) a written request to withdraw the writ (Form 60O); and
+    text_sha256: b863ea3640129c6bd5b2c4d55d0e7dfbb000e909a087875f6db9657f3b9c281b
+    source_lines:
+    - 10
+  - key: subrule-5.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-5
+    pinpoint: rule 60.15 (5) (b)
+    text: (b) a certified copy of the order of discharge or a copy of the certificate of full performance.
+      O. Reg. 260/05, s. 12.
+    text_sha256: 4f7966b5e0b8726fd641cda7299f3afb8fe2716ba2ba8d9a26a09cc1a4b68ee5
+    source_lines:
+    - 11
+  - key: subrule-6
+    kind: subrule
+    label: (6)
+    pinpoint: rule 60.15 (6)
+    text: (6) On receiving the documents described in subrule (5), the sheriff shall forthwith send the
+      creditor, by mail or email to the creditor at the address shown on the writ, a copy of the documents
+      and a notice that the writ will be withdrawn unless the creditor,
+    text_sha256: 16a53d1f59464c2f8e7dae1920235633193663d60706649e0c4d08e724f03b61
+    source_lines:
+    - 12
+  - key: subrule-6.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-6
+    pinpoint: rule 60.15 (6) (a)
+    text: (a) makes a motion for an order under the Bankruptcy and Insolvency Act (Canada) that the judgment
+      debt is not released by the order of discharge or certificate of full performance; and
+    text_sha256: e144324523f4ea2a19a29662a97cd42ce70eff5c1f2e04c064e02f015a55ac8e
+    source_lines:
+    - 13
+  - key: subrule-6.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-6
+    pinpoint: rule 60.15 (6) (b)
+    text: (b) within 30 days after the date of the sheriff’s notice, serves the sheriff with a copy of
+      the notice of motion and a copy of all affidavits and other material served for use on the motion.
+      O. Reg. 260/05, s. 12; O. Reg. 221/25, s. 11 (4).
+    text_sha256: 6493080be0f6c10890b94b0911e5451b8f7cf621d12cc072ce766d76a5476040
+    source_lines:
+    - 14
+  - key: subrule-7
+    kind: subrule
+    label: (7)
+    pinpoint: rule 60.15 (7)
+    text: (7) The sheriff shall withdraw the writ after the day that is 30 days after the date of the
+      notice to the creditor, unless the creditor has taken the steps described in clause (6) (b). O.
+      Reg. 14/04, s. 27.
+    text_sha256: 2bcd12fa96db0376ee1989b92124353d01c746ab130dda885854f26dc477c068
+    source_lines:
+    - 15
+  - key: subrule-8
+    kind: subrule
+    label: (8)
+    pinpoint: rule 60.15 (8)
+    text: (8) If the creditor takes the steps described in clause (6) (b), the sheriff shall not withdraw
+      the writ at the debtor’s request unless the court orders otherwise. O. Reg. 14/04, s. 27.
+    text_sha256: 272262693df4ee7ce74f047173136cb5ec0ccdf145d33b5af3fc2a07b55c2d86
+    source_lines:
+    - 16
+- number: '60.16'
+  title: Duty of Person Filing Writ with Sheriff
+  order: 528
+  status: in_force
+  text: |-
+    60.16 (1) Where a writ of seizure and sale has been filed with a sheriff and any payment has been received by or on behalf of the creditor, the creditor shall forthwith give the sheriff notice of the payment. R.R.O. 1990, Reg. 194, r. 60.16 (1); O. Reg. 259/14, s. 10.
+    (1.1) Notice under subrule (1) may be filed with the sheriff electronically by an authorized Teranet user using the Teranet software, as those terms are defined in rule 60.07. O. Reg. 221/25, s. 12 (1).
+    (2) Where an order has been satisfied in full, the creditor shall, in accordance with subrule 60.15 (3) or, if applicable, (4), withdraw all writs of execution relating to the order from the office of any sheriff with whom they have been filed. R.R.O. 1990, Reg. 194, r. 60.16 (2); O. Reg. 221/25, s. 12 (2).
+    (3) Where the creditor fails to withdraw a writ as required by subrule (2), the court on motion by the debtor may order that the writ be withdrawn. R.R.O. 1990, Reg. 194, r. 60.16 (3).
+    Statement of Amounts Paid, Owing
+    (4) A creditor shall, no later than 10 days after receiving a request from the sheriff to do so, file with the sheriff a statement setting out the following information, as of the date specified by the sheriff, respecting a writ of seizure and sale:
+    1. The payments made under the writ.
+    2. The amount owing, including postjudgment interest.
+    3. Details respecting how the postjudgment interest was calculated. O. Reg. 221/25, s. 12 (3).
+    (5) A creditor may, at any time, file with the sheriff a statement setting out the information listed in subrule (4) respecting a writ of seizure and sale, as of the date specified by the creditor in the statement. O. Reg. 221/25, s. 12 (3).
+    (6) A statement under subrule (4) or (5) may be filed electronically by an authorized Teranet user using the Teranet software, as those terms are defined in rule 60.07. O. Reg. 221/25, s. 12 (3).
+  text_sha256: 0de3dad6c7bda01e9223dfb7f5cffe10a34a34829680766ff857001a1e6f9a2e
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK599
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 60.16 (1)
+    text: 60.16 (1) Where a writ of seizure and sale has been filed with a sheriff and any payment has
+      been received by or on behalf of the creditor, the creditor shall forthwith give the sheriff notice
+      of the payment. R.R.O. 1990, Reg. 194, r. 60.16 (1); O. Reg. 259/14, s. 10.
+    text_sha256: 5ee4da8cb97f58cf01bbc9d444b800684efab41bf0edb81eb6d71a7fd36ed3ab
+    source_lines:
+    - 1
+  - key: subrule-1-1
+    kind: subrule
+    label: (1.1)
+    pinpoint: rule 60.16 (1.1)
+    text: (1.1) Notice under subrule (1) may be filed with the sheriff electronically by an authorized
+      Teranet user using the Teranet software, as those terms are defined in rule 60.07. O. Reg. 221/25,
+      s. 12 (1).
+    text_sha256: 5479eb31cb9f879d7db310b2465e166cc932f3fba9d8c15a86dcde6a5a039a0f
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 60.16 (2)
+    text: (2) Where an order has been satisfied in full, the creditor shall, in accordance with subrule
+      60.15 (3) or, if applicable, (4), withdraw all writs of execution relating to the order from the
+      office of any sheriff with whom they have been filed. R.R.O. 1990, Reg. 194, r. 60.16 (2); O. Reg.
+      221/25, s. 12 (2).
+    text_sha256: 2ac6b293c98aadb2bfbf95947bc0df1dc48b6b642836f3f6022a2937b7d333df
+    source_lines:
+    - 3
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 60.16 (3)
+    text: (3) Where the creditor fails to withdraw a writ as required by subrule (2), the court on motion
+      by the debtor may order that the writ be withdrawn. R.R.O. 1990, Reg. 194, r. 60.16 (3).
+    text_sha256: a8adf62fbb5d7509d7032a40db32c25e4ec02cf94ef8aa49cc90532b510f0aa5
+    source_lines:
+    - 4
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 60.16 (4)
+    heading: Statement of Amounts Paid, Owing
+    heading_source_line: 5
+    text: '(4) A creditor shall, no later than 10 days after receiving a request from the sheriff to do
+      so, file with the sheriff a statement setting out the following information, as of the date specified
+      by the sheriff, respecting a writ of seizure and sale:'
+    text_sha256: 4fd82ec5907863afc256eb9df171391b4c19519def59e952a46425aa550ffbcb
+    source_lines:
+    - 6
+  - key: subrule-4.paragraph-1
+    kind: paragraph
+    label: '1.'
+    parent_key: subrule-4
+    pinpoint: rule 60.16 (4), paragraph 1
+    text: 1. The payments made under the writ.
+    text_sha256: 9f0b87b2c86dfab319dc5a38b5b4d7a03ec2b6174ad7b94664c819f2d1bbdfed
+    source_lines:
+    - 7
+  - key: subrule-4.paragraph-2
+    kind: paragraph
+    label: '2.'
+    parent_key: subrule-4
+    pinpoint: rule 60.16 (4), paragraph 2
+    text: 2. The amount owing, including postjudgment interest.
+    text_sha256: 14cd50e68e3d739c060042ef5fad8adbf40600a55de1b7a55f658303a2a43660
+    source_lines:
+    - 8
+  - key: subrule-4.paragraph-3
+    kind: paragraph
+    label: '3.'
+    parent_key: subrule-4
+    pinpoint: rule 60.16 (4), paragraph 3
+    text: 3. Details respecting how the postjudgment interest was calculated. O. Reg. 221/25, s. 12 (3).
+    text_sha256: 537686ea10ca6c38ada97b20439695e1e0502fb3ce9ba38385510fb99473b6eb
+    source_lines:
+    - 9
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 60.16 (5)
+    text: (5) A creditor may, at any time, file with the sheriff a statement setting out the information
+      listed in subrule (4) respecting a writ of seizure and sale, as of the date specified by the creditor
+      in the statement. O. Reg. 221/25, s. 12 (3).
+    text_sha256: 9a78a952d8e9c4a275dc7af86272e3743313e16a364ec305ca02f2bf774d1a08
+    source_lines:
+    - 10
+  - key: subrule-6
+    kind: subrule
+    label: (6)
+    pinpoint: rule 60.16 (6)
+    text: (6) A statement under subrule (4) or (5) may be filed electronically by an authorized Teranet
+      user using the Teranet software, as those terms are defined in rule 60.07. O. Reg. 221/25, s. 12
+      (3).
+    text_sha256: 8798eb76d8a9a9e588a9a39419efdfc093e8adf6a011e962401b187e30810c76
+    source_lines:
+    - 11
+- number: '60.17'
+  title: Motion for Directions
+  order: 529
+  status: in_force
+  text: |-
+    60.17 Where a question arises in relation to the measures to be taken by a sheriff in carrying out an order, writ of execution or notice of garnishment, the sheriff or any interested person may make a motion for directions,
+    (a) to the judge or officer who made the original order, at any place;
+    (b) to a judge or officer who had jurisdiction to make the original order, in the sheriff’s county, despite rule 37.03 (where motions to be brought); or
+    (c) where an appeal has been taken from the original order, to a judge of the court to which the appeal has been taken, at any place. R.R.O. 1990, Reg. 194, r. 60.17; O. Reg. 689/20, s. 42.
+  text_sha256: 2c5bf7e4dbaecd662a6998b6f78affbecae0ac57b728f646b62cdb29afc24ad4
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK600
+  root_source_lines:
+  - 1
+  passages:
+  - key: clause-a
+    kind: clause
+    label: (a)
+    pinpoint: rule 60.17 (a)
+    text: (a) to the judge or officer who made the original order, at any place;
+    text_sha256: f7fb91d884353ad5e930164a48a7fb1a9d0acf7433c26ec28fe5736478aa57cb
+    source_lines:
+    - 2
+  - key: clause-b
+    kind: clause
+    label: (b)
+    pinpoint: rule 60.17 (b)
+    text: (b) to a judge or officer who had jurisdiction to make the original order, in the sheriff’s
+      county, despite rule 37.03 (where motions to be brought); or
+    text_sha256: 1c1577597d222c0fe8d6a176bb0754787291c6f1bfe5e527e070839a814033cc
+    source_lines:
+    - 3
+  - key: clause-c
+    kind: clause
+    label: (c)
+    pinpoint: rule 60.17 (c)
+    text: (c) where an appeal has been taken from the original order, to a judge of the court to which
+      the appeal has been taken, at any place. R.R.O. 1990, Reg. 194, r. 60.17; O. Reg. 689/20, s. 42.
+    text_sha256: e0be0efe32c5600e05725e89581ab75dd74dd4cdaaef084937c82cff73ca43a3
+    source_lines:
+    - 4
+- number: '60.18'
+  title: Examination in Aid of Execution
+  order: 530
+  status: in_force
+  text: |-
+    Definitions
+    60.18 (1) In subrules (2) to (6),
+    “creditor” includes a person entitled to obtain or enforce a writ of possession, delivery or sequestration; (“créancier”)
+    “debtor” includes a person against whom a writ of possession, delivery or sequestration may be or has been issued. (“débiteur”) R.R.O. 1990, Reg. 194, r. 60.18 (1).
+    Examination of Debtor
+    (2) A creditor may examine the debtor in relation to,
+    (a) the reason for nonpayment or nonperformance of the order;
+    (b) the debtor’s income and property;
+    (c) the debts owed to and by the debtor;
+    (d) the disposal the debtor has made of any property either before or after the making of the order;
+    (e) the debtor’s present, past and future means to satisfy the order;
+    (f) whether the debtor intends to obey the order or has any reason for not doing so; and
+    (g) any other matter pertinent to the enforcement of the order. R.R.O. 1990, Reg. 194, r. 60.18 (2).
+    (3) An officer or director of a corporate debtor, or, in the case of a debtor that is a partnership or sole proprietorship, a partner or sole proprietor against whom the order may be enforced, may be examined on behalf of the debtor in relation to the matters set out in subrule (2). R.R.O. 1990, Reg. 194, r. 60.18 (3).
+    (4) Only one examination under subrule (2) or (3) may be held in a twelve month period in respect of a debtor in the same proceeding, unless the court orders otherwise. R.R.O. 1990, Reg. 194, r. 60.18 (4).
+    (5) Where it appears from an examination under subrules (2) to (4) that a debtor has concealed or made away with property to defeat or defraud creditors, a judge may make a contempt order against the debtor. R.R.O. 1990, Reg. 194, r. 60.18 (5).
+    Examination of Person other than Debtor
+    (6) Where any difficulty arises concerning the enforcement of an order, the court may,
+    (a) make an order for the examination of any person who the court is satisfied may have knowledge of the matters set out in subrule (2); and
+    (b) make such order for the examination of any other person as is just. R.R.O. 1990, Reg. 194, r. 60.18 (6).
+    Service on Debtor
+    (7) Despite clause 34.04 (1) (a) (service on lawyer), a party who is to be examined in aid of execution shall be served with a notice of examination personally or by an alternative to personal service. O. Reg. 377/95, s. 5; O. Reg. 575/07, s. 1.
+  text_sha256: 512fad4015d995f67abbab0482576e54c1750da3fcd9c635092c0f2128012565
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK601
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 60.18 (1)
+    heading: Definitions
+    heading_source_line: 1
+    text: 60.18 (1) In subrules (2) to (6),
+    text_sha256: 3c8446d7ec05d4501081f5cc912c1d713083292723542bdaaaaeb981755cec67
+    source_lines:
+    - 2
+  - key: subrule-1.definition-creditor
+    kind: definition
+    label: creditor
+    parent_key: subrule-1
+    pinpoint: rule 60.18 (1), definition “creditor”
+    text: “creditor” includes a person entitled to obtain or enforce a writ of possession, delivery or
+      sequestration; (“créancier”)
+    text_sha256: 671eb2272a8f117d2d4b5c57b26ee5f3d9b4c486eb262d50ac5570e80d0d7840
+    source_lines:
+    - 3
+  - key: subrule-1.definition-debtor
+    kind: definition
+    label: debtor
+    parent_key: subrule-1
+    pinpoint: rule 60.18 (1), definition “debtor”
+    text: “debtor” includes a person against whom a writ of possession, delivery or sequestration may
+      be or has been issued. (“débiteur”) R.R.O. 1990, Reg. 194, r. 60.18 (1).
+    text_sha256: 3d57f4ba59e242ab6df75771ec1089fd18668e8449137413c59a8a704baa1a23
+    source_lines:
+    - 4
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 60.18 (2)
+    heading: Examination of Debtor
+    heading_source_line: 5
+    text: (2) A creditor may examine the debtor in relation to,
+    text_sha256: cb02df073ff654618bd4dc2ccde195cf1606c18161183391b611c83027e0b87d
+    source_lines:
+    - 6
+  - key: subrule-2.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-2
+    pinpoint: rule 60.18 (2) (a)
+    text: (a) the reason for nonpayment or nonperformance of the order;
+    text_sha256: 115d0890e2263d8627636a56513ddaded82ede6eda7f074201381147079db31d
+    source_lines:
+    - 7
+  - key: subrule-2.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-2
+    pinpoint: rule 60.18 (2) (b)
+    text: (b) the debtor’s income and property;
+    text_sha256: 71db16707c274ee4974760b317c1f7e6cfabcc623f7b780a2327db5a5ac43a53
+    source_lines:
+    - 8
+  - key: subrule-2.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-2
+    pinpoint: rule 60.18 (2) (c)
+    text: (c) the debts owed to and by the debtor;
+    text_sha256: 9a70eac91f4f2f7944ef482867b8fe59116944390214a11e78101b62fce255e2
+    source_lines:
+    - 9
+  - key: subrule-2.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-2
+    pinpoint: rule 60.18 (2) (d)
+    text: (d) the disposal the debtor has made of any property either before or after the making of the
+      order;
+    text_sha256: 595cc813ab2fb1c19e2442b21f0dcb9254f825a41b585d347ab118505197be37
+    source_lines:
+    - 10
+  - key: subrule-2.clause-e
+    kind: clause
+    label: (e)
+    parent_key: subrule-2
+    pinpoint: rule 60.18 (2) (e)
+    text: (e) the debtor’s present, past and future means to satisfy the order;
+    text_sha256: 609ea737b223ac077f5d2ae70df0a5d205665499d296c8819ca6ec72b07f871a
+    source_lines:
+    - 11
+  - key: subrule-2.clause-f
+    kind: clause
+    label: (f)
+    parent_key: subrule-2
+    pinpoint: rule 60.18 (2) (f)
+    text: (f) whether the debtor intends to obey the order or has any reason for not doing so; and
+    text_sha256: baaf79759fd0d48253d1494c2e67d3bdf7382339d4269028bed704820a5bac36
+    source_lines:
+    - 12
+  - key: subrule-2.clause-g
+    kind: clause
+    label: (g)
+    parent_key: subrule-2
+    pinpoint: rule 60.18 (2) (g)
+    text: (g) any other matter pertinent to the enforcement of the order. R.R.O. 1990, Reg. 194, r. 60.18
+      (2).
+    text_sha256: 060cc595de38c28a16ed8a1efa5300623ff4de3ba1a7dcb29f3b9a53221679e7
+    source_lines:
+    - 13
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 60.18 (3)
+    text: (3) An officer or director of a corporate debtor, or, in the case of a debtor that is a partnership
+      or sole proprietorship, a partner or sole proprietor against whom the order may be enforced, may
+      be examined on behalf of the debtor in relation to the matters set out in subrule (2). R.R.O. 1990,
+      Reg. 194, r. 60.18 (3).
+    text_sha256: c1ef21da1a1b2c4c4f02547b6a24bfba88482618f9077cd8b6348bba4df319c3
+    source_lines:
+    - 14
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 60.18 (4)
+    text: (4) Only one examination under subrule (2) or (3) may be held in a twelve month period in respect
+      of a debtor in the same proceeding, unless the court orders otherwise. R.R.O. 1990, Reg. 194, r.
+      60.18 (4).
+    text_sha256: c435a209bc81dad5184e05d5474bc1a8f86e14debc9087be9a4a426cf02edf38
+    source_lines:
+    - 15
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 60.18 (5)
+    text: (5) Where it appears from an examination under subrules (2) to (4) that a debtor has concealed
+      or made away with property to defeat or defraud creditors, a judge may make a contempt order against
+      the debtor. R.R.O. 1990, Reg. 194, r. 60.18 (5).
+    text_sha256: 9e79a5a972935e6ae3fa94add9529c480c6ea58475f2abf2660330141b8b37c9
+    source_lines:
+    - 16
+  - key: subrule-6
+    kind: subrule
+    label: (6)
+    pinpoint: rule 60.18 (6)
+    heading: Examination of Person other than Debtor
+    heading_source_line: 17
+    text: (6) Where any difficulty arises concerning the enforcement of an order, the court may,
+    text_sha256: 61d95448d8ab23de0cd08c7a0ba81a30dabdee78d2602d1c7cac3c51defebb95
+    source_lines:
+    - 18
+  - key: subrule-6.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-6
+    pinpoint: rule 60.18 (6) (a)
+    text: (a) make an order for the examination of any person who the court is satisfied may have knowledge
+      of the matters set out in subrule (2); and
+    text_sha256: f57559546c1452d7ce4dde83c23b6f84312f682ef3af459a23433ffbc6812eab
+    source_lines:
+    - 19
+  - key: subrule-6.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-6
+    pinpoint: rule 60.18 (6) (b)
+    text: (b) make such order for the examination of any other person as is just. R.R.O. 1990, Reg. 194,
+      r. 60.18 (6).
+    text_sha256: 59a38946cff40ac851bbf3396db37a6af5182fd012d0a31f0b7bf66d8ef47539
+    source_lines:
+    - 20
+  - key: subrule-7
+    kind: subrule
+    label: (7)
+    pinpoint: rule 60.18 (7)
+    heading: Service on Debtor
+    heading_source_line: 21
+    text: (7) Despite clause 34.04 (1) (a) (service on lawyer), a party who is to be examined in aid of
+      execution shall be served with a notice of examination personally or by an alternative to personal
+      service. O. Reg. 377/95, s. 5; O. Reg. 575/07, s. 1.
+    text_sha256: ac759f15f8d3639cec0c11c79f0e35bc612413e898420899c6ae3872cd906c16
+    source_lines:
+    - 22
+- number: '60.19'
+  title: Costs of Enforcement
+  order: 531
+  status: in_force
+  text: |-
+    60.19 (1) A party who is entitled to enforce an order is entitled to the costs of the following steps on a partial indemnity scale, unless the court on motion orders otherwise:
+    1. An examination in aid of execution.
+    2. The issuing, service, filing, enforcement and renewal of a writ of execution and notice of garnishment.
+    3. Any other procedure authorized by these rules for enforcing the order. O. Reg. 206/02, s. 12 (1).
+    (1.1) For greater certainty, subrule (1) includes costs associated with the electronic filing or issuance under these rules of a writ of seizure and sale or any documents relating to the issuance or enforcement of a writ of seizure and sale. O. Reg. 43/14, s. 18.
+    (2) A party entitled to costs under subrule (1) may include in or collect under a writ of execution or notice of garnishment,
+    (a) $50 for the preparation of documents in connection with issuing, renewing and filing with the sheriff the writ of execution or notice of garnishment;
+    (b) disbursements paid to a sheriff, registrar, official examiner, authorized court transcriptionist or other public officer and to which the party is entitled under subrule (1), on filing with the sheriff or registrar a copy of a receipt for each disbursement;
+    (c) an amount determined in accordance with Tariff A for conducting an examination in aid of execution, on filing with the sheriff or registrar an affidavit stating that the examination was conducted; and
+    (d) any other costs to which the party is entitled under subrule (1), on filing with the sheriff or registrar a certificate of assessment of the costs. R.R.O. 1990, Reg. 194, r. 60.19 (2); O. Reg. 206/02, s. 12 (2, 3); O. Reg. 168/05, s. 2 (1); O. Reg. 260/05, s. 13; O. Reg. 170/14, s. 19.
+    (3) A sheriff or registrar may fix costs under clause (2) (c),
+    (a) if all the parties consent; or
+    (b) if the lawyer’s fee does not exceed $2,000, exclusive of harmonized sales tax (HST). O. Reg. 168/05, s. 2 (2); O. Reg. 55/12, s. 7.
+    (4) Under clause (3) (b), the sheriff or registrar shall fix costs of $750 plus disbursements. O. Reg. 168/05, s. 2 (2).
+    (5) When costs are to be fixed by the sheriff or registrar under subrule (3), the party who is entitled to costs shall file a bill of costs with the sheriff or registrar. O. Reg. 168/05, s. 2 (2).
+  text_sha256: bc738ae385d871cc57a1898c734b5e9f10d48a30cdb860e3d44c43627cb1ae54
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK602
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 60.19 (1)
+    text: '60.19 (1) A party who is entitled to enforce an order is entitled to the costs of the following
+      steps on a partial indemnity scale, unless the court on motion orders otherwise:'
+    text_sha256: cf148a14232d7a13d088e364474706305d333ac9b5d3ababa773f139e506296a
+    source_lines:
+    - 1
+  - key: subrule-1.paragraph-1
+    kind: paragraph
+    label: '1.'
+    parent_key: subrule-1
+    pinpoint: rule 60.19 (1), paragraph 1
+    text: 1. An examination in aid of execution.
+    text_sha256: f47dd3f8ce42a5fc6c3a39c60e9631f4c749aa5e80914f9e6bc753e8bef4f416
+    source_lines:
+    - 2
+  - key: subrule-1.paragraph-2
+    kind: paragraph
+    label: '2.'
+    parent_key: subrule-1
+    pinpoint: rule 60.19 (1), paragraph 2
+    text: 2. The issuing, service, filing, enforcement and renewal of a writ of execution and notice of
+      garnishment.
+    text_sha256: acc4d062dcd81f515c84022e02ef0dceaa0ed2c475dd528f815f7780d58789ca
+    source_lines:
+    - 3
+  - key: subrule-1.paragraph-3
+    kind: paragraph
+    label: '3.'
+    parent_key: subrule-1
+    pinpoint: rule 60.19 (1), paragraph 3
+    text: 3. Any other procedure authorized by these rules for enforcing the order. O. Reg. 206/02, s.
+      12 (1).
+    text_sha256: b032da3de4e2ea794a3ecb83c5e3b6874ff38ec947a9c3ddd89b0c981459435f
+    source_lines:
+    - 4
+  - key: subrule-1-1
+    kind: subrule
+    label: (1.1)
+    pinpoint: rule 60.19 (1.1)
+    text: (1.1) For greater certainty, subrule (1) includes costs associated with the electronic filing
+      or issuance under these rules of a writ of seizure and sale or any documents relating to the issuance
+      or enforcement of a writ of seizure and sale. O. Reg. 43/14, s. 18.
+    text_sha256: 964d161ebb069e08b9f65e2220440d3fc16b3d998ed684d65cd4e49edf2b0b68
+    source_lines:
+    - 5
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 60.19 (2)
+    text: (2) A party entitled to costs under subrule (1) may include in or collect under a writ of execution
+      or notice of garnishment,
+    text_sha256: 7e36dd0dca3b80ddd47c8fb935316d62f08bdd745036ed5007a3ef6428dc7fa7
+    source_lines:
+    - 6
+  - key: subrule-2.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-2
+    pinpoint: rule 60.19 (2) (a)
+    text: (a) $50 for the preparation of documents in connection with issuing, renewing and filing with
+      the sheriff the writ of execution or notice of garnishment;
+    text_sha256: 8ca5a2f67b92d56f41128d18d96bf882cb2228d3ef9e2a53474871e67b3c4188
+    source_lines:
+    - 7
+  - key: subrule-2.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-2
+    pinpoint: rule 60.19 (2) (b)
+    text: (b) disbursements paid to a sheriff, registrar, official examiner, authorized court transcriptionist
+      or other public officer and to which the party is entitled under subrule (1), on filing with the
+      sheriff or registrar a copy of a receipt for each disbursement;
+    text_sha256: 0f05ff008d9e958d07d84c2e2360d5fe115fa1eaacd33db712404300dbb80508
+    source_lines:
+    - 8
+  - key: subrule-2.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-2
+    pinpoint: rule 60.19 (2) (c)
+    text: (c) an amount determined in accordance with Tariff A for conducting an examination in aid of
+      execution, on filing with the sheriff or registrar an affidavit stating that the examination was
+      conducted; and
+    text_sha256: bf44c6e5bcc232db4bae04e1a2dc07d542616477d77c8adc3f568c0477332fbc
+    source_lines:
+    - 9
+  - key: subrule-2.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-2
+    pinpoint: rule 60.19 (2) (d)
+    text: (d) any other costs to which the party is entitled under subrule (1), on filing with the sheriff
+      or registrar a certificate of assessment of the costs. R.R.O. 1990, Reg. 194, r. 60.19 (2); O. Reg.
+      206/02, s. 12 (2, 3); O. Reg. 168/05, s. 2 (1); O. Reg. 260/05, s. 13; O. Reg. 170/14, s. 19.
+    text_sha256: 5a3d1733b0ae918a65db970bf51e9ab00a82bfc8060bbb99ecadab50e1ddb7df
+    source_lines:
+    - 10
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 60.19 (3)
+    text: (3) A sheriff or registrar may fix costs under clause (2) (c),
+    text_sha256: b64c398b97079665967f737b2fe63e8226312685b937fef8881ba1f563b77517
+    source_lines:
+    - 11
+  - key: subrule-3.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-3
+    pinpoint: rule 60.19 (3) (a)
+    text: (a) if all the parties consent; or
+    text_sha256: cc7ef9b495d13070b3f291ac7850e27de8d7eebb38d2a0977a8c6ce8cae232fb
+    source_lines:
+    - 12
+  - key: subrule-3.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-3
+    pinpoint: rule 60.19 (3) (b)
+    text: (b) if the lawyer’s fee does not exceed $2,000, exclusive of harmonized sales tax (HST). O.
+      Reg. 168/05, s. 2 (2); O. Reg. 55/12, s. 7.
+    text_sha256: 9f50b6b2cd52280d0ea5c697cd2bdcfefe1a9d72b49169575486eaa9f5ee0b32
+    source_lines:
+    - 13
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 60.19 (4)
+    text: (4) Under clause (3) (b), the sheriff or registrar shall fix costs of $750 plus disbursements.
+      O. Reg. 168/05, s. 2 (2).
+    text_sha256: 9ca16ed0bc9a8fef9a9513ea203050e0b2f2d077c112128e6cf73b23a9a6af37
+    source_lines:
+    - 14
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 60.19 (5)
+    text: (5) When costs are to be fixed by the sheriff or registrar under subrule (3), the party who
+      is entitled to costs shall file a bill of costs with the sheriff or registrar. O. Reg. 168/05, s.
+      2 (2).
+    text_sha256: 5af7ea68c8f513a98765dcad664a817e7e1d5fd5ff30e0304f20a6ef3a544afc
+    source_lines:
+    - 15
+- number: '60.20'
+  title: Revoked
+  order: 532
+  status: revoked
+  text: '60.20 Revoked: O. Reg. 221/25, s. 13.'
+  text_sha256: 091abbb9538ada2690c5b686c6182dcccd083d659fae65b3d9a46b03c540962f
+  official_locator: https://www.ontario.ca/laws/regulation/900194
+as_of_date: 2026-09-01
+verified_on: 2026-09-03
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK582

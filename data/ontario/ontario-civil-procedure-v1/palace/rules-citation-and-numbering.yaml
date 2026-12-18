@@ -1,0 +1,39 @@
+issue_id: issue.rules-citation-and-numbering
+name: Rules citation and numbering
+scope: >-
+  Citation of the Rules of Civil Procedure and the hierarchy and shorthand for
+  Rules, rules, subrules, clauses, subclauses, paragraphs, and definitions under
+  Rule 1.01.
+aliases:
+  - cite Ontario Rules of Civil Procedure
+  - Rule rule subrule clause paragraph numbering
+  - how to refer to a Rules provision in court
+stages:
+  - identifying or citing a Rules provision
+postures:
+  - a Rules subdivision must be described or cited
+entry_cues:
+  - number left of decimal
+  - decimal rule number
+  - shorthand rule followed by provision number
+governing_tests:
+  - Which level of the Rules hierarchy is being cited?
+  - Does the shorthand identify the rule or subdivision by number?
+factual_forks:
+  - A capitalized Rule groups provisions sharing the number left of the decimal point.
+  - A lowercase rule has a decimal number and may contain smaller subdivisions.
+edges:
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-1.01
+completeness_items:
+  - Citation name, subdivision hierarchy, and permitted shorthand in Rule 1.01.
+limits:
+  - >-
+    This room does not interpret the substance of a cited provision or decide
+    whether a citation is sufficient in another context.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK2

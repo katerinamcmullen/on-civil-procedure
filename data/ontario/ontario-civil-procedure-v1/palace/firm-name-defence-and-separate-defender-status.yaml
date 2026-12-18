@@ -1,0 +1,61 @@
+issue_id: issue.firm-name-defence-and-separate-defender-status
+name: Firm-name defence and separate defender status
+scope: >-
+  Delivery of a partnership defence in the firm name and the party-and-title
+  consequences when an alleged or admitted partner defends separately under
+  Rules 8.02 and 8.04.
+aliases:
+  - partnership defence delivered in firm name
+  - admitted partner separate defence court leave
+  - alleged partner separately denies partner status
+  - separate defender becomes party amend proceeding title
+stages:
+  - defending a proceeding against a partnership
+postures:
+  - the proceeding was commenced against a partnership in its firm name
+  - a person admits being a partner at a material time
+  - a person separately denies being a partner at the material time
+  - the court grants leave for a separate defence
+entry_cues:
+  - deliver the partnership defence in the firm name
+  - leave to defend separately
+  - denial of alleged partner status
+  - add separate defender as party and amend title
+governing_tests:
+  - Was the proceeding commenced against the partnership using its firm name?
+  - Was the defence delivered in the firm name?
+  - Does a person admit having been a partner at a material time?
+  - Does the person have leave to defend separately?
+  - Is the separate defence a denial of partnership at the material time?
+  - Was the separate defender added as a party and the title amended?
+factual_forks:
+  - An admitted partner requires court leave to defend separately.
+  - A person denying partnership at the material time may defend separately.
+  - Either authorized separate-defence route makes the person a party and changes the title.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.partnership-and-sole-proprietorship-business-name-proceedings
+  - relation: affects
+    target_kind: issue
+    target_id: issue.pleadings-and-default
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-8.02
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-8.04
+completeness_items:
+  - Firm-name defence and separate-defence restriction under Rule 8.02.
+  - Party status and title amendment for both separate-defence routes under Rule 8.04.
+limits:
+  - >-
+    This room does not determine partner status, admission, material time,
+    entitlement to leave, pleading sufficiency, party status, or title wording.
+  - >-
+    It does not deliver a defence, seek or grant leave, add a party, or amend a title.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK81

@@ -1,0 +1,60 @@
+issue_id: issue.mandatory-estate-mediation-scope-and-definitions
+name: Mandatory estate mediation scope and definitions
+scope: >-
+  Geographic and proceeding scope, estate-party exclusion, and defined roles
+  for mandatory mediation under Rules 75.1.02 and 75.1.03.
+aliases:
+  - Rule 75.1 mandatory estate mediation scope
+  - Toronto Ottawa Essex estate mediation
+  - designated party mediation coordinator county list
+  - contested passing accounts formal proof objection return estate claim
+  - Succession Law Reform Act Part V Substitute Decisions Act mediation
+  - Absentees Act Charities Accounting Act Estates Act Trustee Act
+  - Variation of Trusts Act estate mediation
+  - estate trust Rule 14.05 Family Law Act subsection 5 (2)
+stages:
+  - determining whether mandatory mediation applies
+postures:
+  - an estate trust or substitute-decision proceeding began in a listed place
+  - an estate or trust is merely a party to another proceeding
+entry_cues:
+  - Toronto Ottawa or Essex commencement
+  - contested passing accounts or contentious estate proceeding
+  - estate trust substitute decision or listed statute
+  - designated party county list mediation coordinator
+governing_tests:
+  - Was the proceeding commenced in a listed location on or after its operative date?
+  - Does the proceeding fall within one of the listed procedural or subject-matter categories?
+  - Is the only connection that an estate or trust became a party, which is insufficient by itself?
+  - Which parties are designated and which county list and coordinator apply?
+factual_forks:
+  - Both a listed place and a listed proceeding category are required.
+  - An estate or trust’s party status alone does not engage Rule 75.1.
+  - Directions orders identify designated parties, while county administration supplies the list and coordinator.
+edges:
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.mandatory-estate-mediation-directions
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-75.1.02
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-75.1.03
+completeness_items:
+  - Listed places, operative dates, and proceeding categories under subrule 75.1.02 (1).
+  - Estate-or-trust party-status exclusion under subrule 75.1.02 (2).
+  - Designated-party, county-list, and coordinator definitions under Rule 75.1.03.
+limits:
+  - >-
+    This room does not classify a claim under another statute, decide where or
+    when a proceeding commenced, or identify designated parties without a
+    directions order.
+  - >-
+    It adds no separate statutory authority and does not order or conduct
+    mediation.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK709

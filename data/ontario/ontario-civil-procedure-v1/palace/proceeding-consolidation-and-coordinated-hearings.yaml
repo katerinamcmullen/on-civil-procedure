@@ -1,0 +1,61 @@
+issue_id: issue.proceeding-consolidation-and-coordinated-hearings
+name: Proceeding consolidation and coordinated hearings
+scope: >-
+  Grounds and orders for consolidating, coordinating, staying, or converting
+  multiple pending proceedings, cost-and-delay directions, and the presiding
+  judge's residual discretion under Rules 6.01 and 6.02.
+aliases:
+  - consolidate proceedings common question law fact
+  - hear proceedings together or immediately after
+  - stay proceeding pending another counterclaim
+  - presiding judge order otherwise coordinated hearings
+stages:
+  - coordinating two or more pending proceedings
+  - conducting hearings previously ordered together or consecutively
+postures:
+  - multiple proceedings are pending in the court
+  - the proceedings share a question or related source of relief
+  - one proceeding may await or become a counterclaim in another
+  - the presiding judge reconsiders prior hearing coordination
+entry_cues:
+  - common question of law or fact
+  - same transaction occurrence or series
+  - consolidation simultaneous or consecutive hearing
+  - stay until determination or counterclaim
+  - directions avoiding unnecessary costs or delay
+governing_tests:
+  - Are two or more proceedings pending in the court?
+  - Does a common question, related source of relief, or another reason support an order?
+  - Should the proceedings be consolidated, coordinated, stayed, or converted to a counterclaim?
+  - What just directions would avoid unnecessary cost or delay?
+  - Should trial-list notice be dispensed with or listing time abridged?
+  - Should the presiding judge depart from an earlier same-time or consecutive-hearing order?
+factual_forks:
+  - Any one of the stated grounds may support a Rule 6.01 order.
+  - Available orders range from integration to sequencing, stay, or counterclaim treatment.
+  - A presiding judge retains discretion despite a prior coordination order.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.parties-and-joinder
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-6.01
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-6.02
+completeness_items:
+  - Every threshold and available proceeding order under subrule 6.01 (1).
+  - Just directions, notice dispensation, and trial-list abridgment under subrule 6.01 (2).
+  - Presiding judge's continuing discretion under Rule 6.02.
+limits:
+  - >-
+    This room does not establish commonality, trace the source of relief,
+    determine efficiency, choose an order, assess just directions, or decide timing.
+  - >-
+    It does not consolidate, coordinate, stay, convert, list, or hear a proceeding.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK63

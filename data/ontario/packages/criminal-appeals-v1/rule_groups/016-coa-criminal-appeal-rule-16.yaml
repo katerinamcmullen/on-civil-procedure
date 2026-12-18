@@ -1,0 +1,91 @@
+rule_group_id: rule-group.coa-criminal-appeal-rules-16
+authority_id: authority.coa-criminal-appeal-rules
+number: '16'
+title: STATUS COURT AND PURGE COURT
+order: 16
+status: in_force
+official_locator: https://www.ontariocourts.ca/coa/criminal-appeal-rules/#16_STATUS_COURT_AND_PURGE_COURT
+provisions:
+- number: '16'
+  title: STATUS COURT AND PURGE COURT
+  order: 16
+  status: in_force
+  text: |-
+    (1) The court may schedule a status court and/or a purge court to ensure the timely perfection of appeals.
+    (2) If a status court or a purge court has been scheduled, the court may cancel it either temporarily or permanently.
+    Status Court
+    (3) If a status court has been scheduled, a judge may direct and a party to an appeal may request, with notice to the parties, that an appeal be placed before a single judge presiding in status court so that the judge may inquire into the status of the appeal and, if appropriate, provide direction on how the appeal is to proceed.
+    (4) If a status court has not been scheduled or has been cancelled temporarily or permanently, then references to a judge presiding in status court in these rules shall be read as references to a single judge presiding in motions court or an appeal management judge.
+    Purge Court
+    (5) If a purge court has been scheduled, a judge may direct and a party to an appeal may request, with notice to the parties, that the appeal be placed before a panel of this court presiding in purge court, where the appeal may be dismissed, if appropriate.
+    (6) If a purge court has not been scheduled or has been cancelled temporarily or permanently, then references to a panel of this court presiding in purge court shall be read as references to a panel of this court presiding in any court.
+  text_sha256: 4fdd81c093874df5aeccfe3292c9a17c83f3530f9c5f842ebeda7d8bab4829bb
+  official_locator: https://www.ontariocourts.ca/coa/criminal-appeal-rules/#16_STATUS_COURT_AND_PURGE_COURT
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 16 (1)
+    text: (1) The court may schedule a status court and/or a purge court to ensure the timely perfection
+      of appeals.
+    text_sha256: 1ba9d8216f12b967512b837aa6f8949674faa70ce94aa80668019976ed2783f3
+    source_lines:
+    - 1
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 16 (2)
+    text: (2) If a status court or a purge court has been scheduled, the court may cancel it either temporarily
+      or permanently.
+    text_sha256: 0d37349b635ad52dd50dd79a1d58c72dd1ec81dbcc65ad07789750642dd7875c
+    source_lines:
+    - 2
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 16 (3)
+    heading: Status Court
+    heading_source_line: 3
+    text: (3) If a status court has been scheduled, a judge may direct and a party to an appeal may request,
+      with notice to the parties, that an appeal be placed before a single judge presiding in status court
+      so that the judge may inquire into the status of the appeal and, if appropriate, provide direction
+      on how the appeal is to proceed.
+    text_sha256: 31f940a5e8322fef40e961a47b5cf0cf4dbba57be3b1115abb03eb55fde33108
+    source_lines:
+    - 4
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 16 (4)
+    text: (4) If a status court has not been scheduled or has been cancelled temporarily or permanently,
+      then references to a judge presiding in status court in these rules shall be read as references
+      to a single judge presiding in motions court or an appeal management judge.
+    text_sha256: ae5c6a252390e9bac59b6002fc5637fafad8d64fdcc4078d0e4151add0cee59c
+    source_lines:
+    - 5
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 16 (5)
+    heading: Purge Court
+    heading_source_line: 6
+    text: (5) If a purge court has been scheduled, a judge may direct and a party to an appeal may request,
+      with notice to the parties, that the appeal be placed before a panel of this court presiding in
+      purge court, where the appeal may be dismissed, if appropriate.
+    text_sha256: fe2c9daaf1ebfb6efd54e720ae0cf7dda6cd558b7693adc38da12086d205f713
+    source_lines:
+    - 7
+  - key: subrule-6
+    kind: subrule
+    label: (6)
+    pinpoint: rule 16 (6)
+    text: (6) If a purge court has not been scheduled or has been cancelled temporarily or permanently,
+      then references to a panel of this court presiding in purge court shall be read as references to
+      a panel of this court presiding in any court.
+    text_sha256: 2f5624fef1f220fdc89b11bdb8892a53df18e76c4879a4d38bcf398b44f79c8f
+    source_lines:
+    - 8
+as_of_date: &id001 2026-09-01
+verified_on: *id001
+verification_status: verified
+official_source: https://www.ontariocourts.ca/coa/criminal-appeal-rules/#16_STATUS_COURT_AND_PURGE_COURT

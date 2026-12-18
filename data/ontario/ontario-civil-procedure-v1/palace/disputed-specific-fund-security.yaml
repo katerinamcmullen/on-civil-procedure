@@ -1,0 +1,52 @@
+issue_id: issue.disputed-specific-fund-security
+name: Disputed specific-fund security
+scope: >-
+  Rule 45.02 power to order a specific fund paid into court or otherwise
+  secured on just terms when a party's right to that fund is in question.
+aliases:
+  - Rule 45.02 specific fund
+  - disputed right to fund
+  - pay specific fund into court
+  - otherwise secure fund on just terms
+stages:
+  - preserving a disputed fund during a proceeding
+postures:
+  - a party's right to a particular fund is questioned
+  - payment into court or other security is considered
+entry_cues:
+  - right to specific fund in question
+  - fund paid into court
+  - fund otherwise secured
+  - just security terms
+governing_tests:
+  - Is a party's right to a specific fund in question?
+  - Should the fund be paid into court or otherwise secured?
+  - What terms are just?
+factual_forks:
+  - The court may choose payment into court or another form of security.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.remedies-and-discretionary-relief
+  - relation: affects
+    target_kind: issue
+    target_id: issue.payment-into-court-documents-direction-and-receipt
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-45.02
+completeness_items:
+  - >-
+    The party, specific fund, disputed right, payment, other security, and
+    just-terms branches in Rule 45.02.
+limits:
+  - >-
+    This room does not determine fund identity, a party's right, whether
+    security is needed, the proper form or amount, or what terms are just.
+  - >-
+    It does not hold or pay money, provide security, decide rights, make an
+    order, apply external law, or predict an outcome.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK436

@@ -1,0 +1,60 @@
+issue_id: issue.northwest-case-center-document-navigation
+name: Northwest Case Center document navigation
+scope: >-
+  Regional separation, numbering, description, hyperlinking, service-proof,
+  authority-compendium, and proposed-order requirements for civil uploads.
+stages:
+  - organizing a Northwest civil Case Center bundle
+postures:
+  - motion or pre-trial material is ready for upload
+  - service is or is not disputed
+  - a factum is or is not being filed
+factual_forks:
+  - Notices, briefs, affidavits, exhibits, relied-on documents, and proposed orders are separate.
+  - Exhibits and other documents are individually described.
+  - Service affidavits need not be uploaded unless service is disputed.
+  - Factums link authorities and evidentiary sources.
+  - Authority compendia use hyperlinked indexes and pinpoint links when no factum is filed.
+  - Noncompliance may stop the hearing or attract terms or sanctions.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.northwest-short-motion-upload-and-auto-adjournment
+  - relation: affects
+    target_kind: issue
+    target_id: issue.case-center-scope-uploads-and-deadlines
+  - relation: affects
+    target_kind: issue
+    target_id: issue.case-center-format-compendium-and-file-distinction
+  - relation: affects
+    target_kind: issue
+    target_id: issue.factum-argument-citations-and-electronic-format
+  - relation: affects
+    target_kind: issue
+    target_id: issue.provincial-authority-book-source-and-content
+  - relation: affects
+    target_kind: issue
+    target_id: issue.draft-order-preparation-and-content
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-northwest-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-northwest-pd-9-to-11-civil-case-center
+completeness_items:
+  - Separate upload categories, numbering, and descriptions.
+  - Service-dispute and factum/no-factum branches.
+  - Factum, source, authority-index, and pinpoint hyperlink requirements.
+  - Proposed order and noncompliance consequences.
+limits:
+  - This room does not determine reliance, service dispute, format compliance, or sanctions.
+  - It does not file, upload, describe, hyperlink, accept, sanction, or conduct a hearing.
+coverage: reviewed
+as_of_date: 2025-09-29
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-for-the-northwest-region/#C_Uploading_Materials_to_Case_Center

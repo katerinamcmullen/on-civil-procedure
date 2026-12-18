@@ -1,0 +1,60 @@
+issue_id: issue.disability-settlement-approval-materials-and-confidentiality
+name: Disability settlement approval materials and confidentiality
+scope: >-
+  Required approval-record contents, affidavit routes, and protection of
+  privileged or prejudicial information under Rule 7.08 (4) to (4.3).
+aliases:
+  - disability settlement approval record affidavits proposed minutes
+  - minor over sixteen written consent settlement
+  - redact privileged prejudicial settlement approval filing
+  - complete unredacted materials judge not court file
+stages:
+  - preparing disability-settlement approval materials
+postures:
+  - a party or person seeks approval of a settlement
+  - the person under disability is a minor over sixteen
+  - there is no litigation guardian for the stated external matter
+  - filed material contains privileged or potentially prejudicial information
+entry_cues:
+  - motion or application record with descriptive table of contents
+  - guardian and lawyer affidavits and proposed minutes
+  - written consent from a minor over sixteen
+  - redact before filing and give unredacted versions only to the judge
+governing_tests:
+  - Does the record contain every required document and exhibit description?
+  - Do the guardian and lawyer affidavits address their required subjects?
+  - Is written consent required from a minor over sixteen, or did the judge order otherwise?
+  - Does the stated no-litigation-guardian affidavit route apply?
+  - Must privileged or prejudicial information be redacted or omitted before filing?
+  - Were complete unredacted versions given to the judge and excluded from the court file?
+factual_forks:
+  - A minor over sixteen ordinarily supplies written consent.
+  - The stated external matter without a guardian changes who supplies the affidavits.
+  - Filed versions and judge-only unredacted versions follow different confidentiality routes.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.settlement-approval-for-party-under-disability
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.disability-settlement-written-hearing-and-public-office-report
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-7.08
+completeness_items:
+  - Every required approval-record component under subrule 7.08 (4).
+  - Alternate affidavit providers under subrule 7.08 (4.1).
+  - Filing redactions and omissions under subrule 7.08 (4.2).
+  - Judge-only complete versions under subrule 7.08 (4.3).
+limits:
+  - >-
+    This room does not assess evidentiary sufficiency, privilege, prejudice,
+    consent capacity, settlement merits, affidavit truth, or exception applicability.
+  - >-
+    It does not interpret the external statute, prepare evidence, redact, file,
+    provide material to a judge, or approve a settlement.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK77

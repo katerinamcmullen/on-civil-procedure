@@ -1,0 +1,49 @@
+issue_id: issue.transferred-court-file-and-future-filings
+name: Transferred court file and future filings
+scope: >-
+  Transfer of the court file and destination for all later required filings
+  after a Rule 13.1.02 (1), (2), or (4) transfer order.
+aliases:
+  - transfer court file new county office
+  - future documents filed destination county
+  - effect county transfer order
+  - post transfer filing location
+stages:
+  - implementing a county-transfer order
+postures:
+  - an order has been made under subrule 13.1.02 (1), (2), or (4)
+  - the court file remains at the original office
+  - later documents must be filed
+entry_cues:
+  - court file moves to destination office
+  - all further documents filed there
+  - effect of party-requested or court-initiated transfer
+governing_tests:
+  - Was the transfer order made under subrule 13.1.02 (1), (2), or (4)?
+  - Was the court file transferred to the destination county's court office?
+  - Are all later required documents filed at that office?
+factual_forks:
+  - The effect applies to all three listed transfer-order routes.
+  - Both the existing file and future required filings move to the destination office.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.party-motion-to-transfer-county
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-13.1.02
+completeness_items:
+  - Every triggering transfer-order route under subrule 13.1.02 (8).
+  - Court-file destination and later-filing destination under clauses (8) (a) and (b).
+limits:
+  - >-
+    This room does not interpret an order, determine whether transfer is complete,
+    identify required documents, assess filing acceptance, or resolve records issues.
+  - >-
+    It does not transfer a file, move records, file a document, operate a court
+    office, or make an order.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK115

@@ -1,0 +1,59 @@
+issue_id: issue.pretrial-confidentiality-and-presiding-judge-separation
+name: Pre-trial confidentiality and presiding-judge separation
+scope: >-
+  Rules 50.09 and 50.10 on protected conference statements, permitted order and
+  report disclosure, judge separation, written consent, and hearing-judge conferences.
+aliases:
+  - Rules 50.09 and 50.10 pre-trial confidentiality
+  - no communication of conference statements to hearing judge
+  - order or report disclosure exception
+  - pre-trial judge cannot preside without written all-party consent
+  - hearing judge conference without disqualification
+stages:
+  - after a pre-trial conference
+  - trial, application hearing, motion, or reference
+postures:
+  - someone considers communicating a conference statement to a presider
+  - the conference judge may later preside at the merits hearing
+  - the assigned hearing judge holds a conference before or during hearing
+entry_cues:
+  - statement protected from hearing motion or reference presider
+  - Rule 50.07 order and Rule 50.08 report exceptions
+  - written consent of all parties
+  - hearing judge may confer without self-disqualification
+governing_tests:
+  - Is the proposed communication about a statement made at the pre-trial conference?
+  - Is the information disclosed in a Rule 50.07 order or Rule 50.08 report?
+  - Did the judge conduct the pre-trial, and did all parties give written consent?
+  - Was the proceeding already called before a hearing judge who then held a conference?
+factual_forks:
+  - Conference statements remain protected except as recorded in an order or report.
+  - The conference judge needs every party's written consent to preside at the merits hearing.
+  - A hearing judge may hold an efficient-disposition conference without disqualification.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.trial-and-evidence
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-50.09
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-50.10
+completeness_items:
+  - Every communication, statement, recipient, proceeding, order, and report branch.
+  - >-
+    Judge roles, action and application hearings, written consent, timing,
+    purpose, and disqualification.
+limits:
+  - >-
+    This room does not determine whether information is a conference statement,
+    interpret an order or report, establish consent, or decide disqualification.
+  - >-
+    It does not communicate, disclose, obtain consent, assign or recuse a judge,
+    hold a conference, or conduct a hearing.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK484

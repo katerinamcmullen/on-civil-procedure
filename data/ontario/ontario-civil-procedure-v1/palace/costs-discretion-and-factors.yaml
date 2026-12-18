@@ -1,0 +1,72 @@
+issue_id: issue.costs-discretion-and-factors
+name: Costs discretion and factors
+scope: >-
+  The factors considered when awarding costs, costs against a successful party,
+  ordinary fixing and exceptional assessment, and preserved categories of
+  costs orders under subrules 57.01 (1) to (4).
+aliases:
+  - Rule 57.01 costs factors
+  - costs discretion and indemnity
+  - fixing or assessing costs
+stages:
+  - disposition of a step or proceeding
+  - costs submissions
+  - fixing costs
+postures:
+  - the court is deciding whether or how to award costs
+  - a successful party may nevertheless face a costs award
+  - costs may be fixed under the Tariffs or exceptionally assessed
+  - the basis, scope, stage, or recipient of a costs award is in issue
+entry_cues:
+  - subrule 57.01 (1) result, offers, indemnity, expectations, and proceeding factors
+  - subrule 57.01 (2) costs against a successful party
+  - subrules 57.01 (3) and (3.1) fixing or exceptional assessment
+  - subrule 57.01 (4) preserved costs authority
+governing_tests:
+  - What result and written settlement or contribution offers bear on costs?
+  - Which indemnity, expectation, amount, liability, complexity, and importance factors apply?
+  - Did conduct, unnecessary steps, non-admissions, duplicated proceedings, representation, or remote-hearing objections affect costs?
+  - Is the case exceptional such that assessment under Rule 58 is available?
+  - Is a particular issue, stage, indemnity basis, or self-represented party implicated?
+factual_forks:
+  - Success does not prevent costs against the successful party in a proper case.
+  - Costs are ordinarily fixed by the court; assessment under Rule 58 is exceptional.
+  - The enumerated factors do not displace the preserved categories of costs orders.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.judgment-orders-and-costs
+  - relation: affects
+    target_kind: issue
+    target_id: issue.settlement-and-offers
+  - relation: affects
+    target_kind: issue
+    target_id: issue.motions-and-applications
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.costs-materials-and-assessment-directions
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.costs-assessment-initiation
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-57.01
+completeness_items:
+  - Result, written offers, indemnity, expectation, amount, liability, complexity, and importance factors.
+  - Conduct, unnecessary-step, admission, procedural-duplication, representation, remote-objection, and other relevant factors.
+  - Costs against a successful party and ordinary fixing versus exceptional assessment.
+  - Issue, stage, indemnity-basis, full-indemnity, and self-represented-party awards preserved by subrule 57.01 (4).
+limits:
+  - >-
+    This room does not predict or decide whether costs will be awarded, how a
+    factor should be weighed, what an unsuccessful party reasonably expected,
+    or whether conduct or a step falls within a listed description.
+  - >-
+    It does not calculate or fix costs, select an indemnity basis, determine
+    whether a case is exceptional, interpret the Tariffs, or conduct an
+    assessment under Rule 58.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK551

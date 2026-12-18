@@ -1,0 +1,62 @@
+issue_id: issue.toronto-trial-scheduling-and-timetable
+name: Toronto trial scheduling and timetable
+scope: >-
+  Toronto's trial-length scheduling branches, filed-trial-record prerequisite,
+  shared scheduling communications, and court-approved trial timetable.
+stages:
+  - after the trial record is filed
+  - obtaining and preparing for Trial Scheduling Court
+postures:
+  - an anticipated trial requires 10 days or fewer
+  - an anticipated trial requires more than 10 days
+  - parties cannot agree on a scheduling appearance date
+  - an approved trial timetable would be varied
+factual_forks:
+  - The 10-day estimate selects To Be Spoken To Court or Long Trial Scheduling Court.
+  - A trial record must be filed before requesting the scheduling appearance.
+  - One requester forwards scheduling communications to every party.
+  - A non-consent appearance date is disclosed as non-consent.
+  - An approved timetable changes only by court order.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: affects
+    target_kind: issue
+    target_id: issue.trial-set-down-eligibility
+  - relation: affects
+    target_kind: issue
+    target_id: issue.trial-record-service-filing-and-transfer
+  - relation: affects
+    target_kind: issue
+    target_id: issue.trial-record-content-certificate-and-updates
+  - relation: affects
+    target_kind: issue
+    target_id: issue.timetable-amendment-and-noncompliance
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-civil-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-civil-22-to-23-trial-scheduling
+completeness_items:
+  - Trial Scheduling Court branch, sitting day, time, and remote mode.
+  - Calendly request, consent effort, single-requester, notice, and non-consent route.
+  - Filed trial-record prerequisite.
+  - Proposed, approved, and varied trial timetable.
+limits:
+  - >-
+    This room does not estimate trial length, assess the trial record, select a
+    date, resolve consent, approve a timetable, or decide whether to vary it.
+  - >-
+    It does not file, schedule, notify, attend, approve, vary, or order a trial
+    date or timetable.
+coverage: reviewed
+as_of_date: 2025-10-14
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-toronto-region/#D2_Civil_Matters_before_a_Judge

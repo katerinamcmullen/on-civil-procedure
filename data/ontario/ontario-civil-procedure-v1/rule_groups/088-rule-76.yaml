@@ -1,0 +1,1907 @@
+rule_group_id: rule-group.rules-76
+authority_id: authority.rules-of-civil-procedure
+number: '76'
+title: SIMPLIFIED PROCEDURE
+order: 88
+status: in_force
+official_locator: https://www.ontario.ca/laws/regulation/900194#BK732
+provisions:
+- number: '76.01'
+  title: Application of Rule
+  order: 653
+  status: in_force
+  text: |-
+    76.01 (1) The simplified procedure set out in this Rule does not apply to,
+    (a) actions under the Class Proceedings Act, 1992;
+    (b) actions under the Construction Act, except trust claims;
+    (c) actions commenced or continued under the simplified procedure set out in this Rule that are subsequently assigned for case management under rule 77.05;
+    (d) actions in respect of which a jury notice is delivered in accordance with subrule 76.02.1 (2). O. Reg. 19/03, s. 20; O. Reg. 131/04, s. 18; O. Reg. 537/18, s. 11; O. Reg. 344/19, s. 2.
+    Application of Other Rules
+    (2) The rules that apply to an action apply to an action that is proceeding under this Rule, unless this Rule provides otherwise. O. Reg. 284/01, s. 25.
+  text_sha256: abe299a753adecf73cf99db7106db20152696f970fc294f73bc4fbc5d528e9f8
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK733
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 76.01 (1)
+    text: 76.01 (1) The simplified procedure set out in this Rule does not apply to,
+    text_sha256: 2eda4b7b26949e82c3b7dca317ac2e681dd8267c1cb1daba76fd119a1a9ea3da
+    source_lines:
+    - 1
+  - key: subrule-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1
+    pinpoint: rule 76.01 (1) (a)
+    text: (a) actions under the Class Proceedings Act, 1992;
+    text_sha256: 10f81ed9e6469b6bfa0b3fa695e9cb9a2f49952dcd992348a6aa71d6958f69f0
+    source_lines:
+    - 2
+  - key: subrule-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1
+    pinpoint: rule 76.01 (1) (b)
+    text: (b) actions under the Construction Act, except trust claims;
+    text_sha256: d1fe35dbbfa3bda4ddde2951edadafe972ba2ab8de2915c928a54ea546d6d31c
+    source_lines:
+    - 3
+  - key: subrule-1.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-1
+    pinpoint: rule 76.01 (1) (c)
+    text: (c) actions commenced or continued under the simplified procedure set out in this Rule that
+      are subsequently assigned for case management under rule 77.05;
+    text_sha256: 1be9365c9ac749d50b70c64a3d73ea4841f784fdeb652b33c81d038df9ee7f03
+    source_lines:
+    - 4
+  - key: subrule-1.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-1
+    pinpoint: rule 76.01 (1) (d)
+    text: (d) actions in respect of which a jury notice is delivered in accordance with subrule 76.02.1
+      (2). O. Reg. 19/03, s. 20; O. Reg. 131/04, s. 18; O. Reg. 537/18, s. 11; O. Reg. 344/19, s. 2.
+    text_sha256: 2df13fc2239e89858b58ee47f41ca7319b36feb98383e5cb1f5d49524146f1a0
+    source_lines:
+    - 5
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 76.01 (2)
+    heading: Application of Other Rules
+    heading_source_line: 6
+    text: (2) The rules that apply to an action apply to an action that is proceeding under this Rule,
+      unless this Rule provides otherwise. O. Reg. 284/01, s. 25.
+    text_sha256: 7ca5324e542472d0bfa62a3b096cdcbf8d386b7d9e9d85c6bc3342c9210457b5
+    source_lines:
+    - 7
+- number: '76.02'
+  title: Availability of Simplified Procedure
+  order: 654
+  status: in_force
+  text: |-
+    When Mandatory
+    76.02 (1) The procedure set out in this Rule shall be used in an action if the following conditions are satisfied:
+    1. The plaintiff’s claim is exclusively for one or more of the following:
+    i. Money.
+    ii. Real property.
+    iii. Personal property.
+    2. The total of the following amounts is $200,000 or less exclusive of interest and costs:
+    i. The amount of money claimed, if any.
+    ii. The fair market value of any real property and of any personal property, as at the date the action is commenced. O. Reg. 284/01, s. 25; O. Reg. 438/08, s. 51 (1); O. Reg. 344/19, s. 3 (1).
+    (2) If there are two or more plaintiffs, the procedure set out in this Rule shall be used if each plaintiff’s claim, considered separately, meets the requirements of subrule (1). O. Reg. 284/01, s. 25.
+    (2.1) If there are two or more defendants, the procedure set out in this Rule shall be used if the plaintiff’s claim against each defendant, considered separately, meets the requirements of subrule (1). O. Reg. 132/04, s. 18 (1).
+    When Optional
+    (3) The procedure set out in this Rule may be used in any other action at the option of the plaintiff, subject to subrules (4) to (9). O. Reg. 284/01, s. 25.
+    Originating Process
+    (4) The statement of claim (Form 14A, 14B or 14D) or notice of action (Form 14C) shall indicate that the action is being brought under this Rule. O. Reg. 284/01, s. 25.
+    Action Continues to Proceed Under Rule
+    (5) An action commenced under this Rule continues to proceed under this Rule unless,
+    (a) the defendant objects in the statement of defence to the action proceeding under this Rule because the plaintiff’s claim does not comply with subrule (1), and the plaintiff does not abandon in the reply the claims or parts of claims that do not comply;
+    (b) a defendant by counterclaim, crossclaim or third party claim objects in the statement of defence to the counterclaim, crossclaim or third party claim proceeding under this Rule because the counterclaim, crossclaim or third party claim does not comply with subrule (1), and the defendant does not abandon in the reply to the counterclaim, crossclaim or third party claim the claims or parts of claims that do not comply;
+    (c) the defendant makes a counterclaim, crossclaim or third party claim that does not comply with subrule (1) and states in the defendant’s pleading that the counterclaim, crossclaim or third party claim is to proceed under the ordinary procedure;
+    (d) the action is assigned for case management under rule 77.05; or
+    (e) any party to the action delivers a jury notice in accordance with subrule 76.02.1 (2). O. Reg. 284/01, s. 25; O. Reg. 14/04, s. 39 (1); O. Reg. 344/19, s. 3 (2).
+    Continuance Under Ordinary Procedure — Where Notice Required
+    (6) If an action commenced under this Rule may no longer proceed under this Rule because of an amendment to the pleadings under Rule 26 or as a result of the operation of subrule (5),
+    (a) the action is continued under the ordinary procedure; and
+    (b) the plaintiff shall deliver, after all the pleadings have been delivered or at the time of amending the pleadings, as the case may be, a notice (Form 76A) stating that the action and any related proceedings are continued as an ordinary action. O. Reg. 284/01, s. 25; O. Reg. 14/04, s. 39 (2); O. Reg. 438/08, s. 51 (2).
+    Continuance Under Simplified Procedure — Where Notice Required
+    (7) An action that was not commenced under this Rule, or that was commenced under this Rule but continued under the ordinary procedure, is continued under this Rule if,
+    (a) the consent of all the parties is filed;
+    (b) no consent is filed but,
+    (i) the plaintiff’s pleading is amended under Rule 26 to comply with subrule (1), and
+    (ii) all other claims, counterclaims, crossclaims and third party claims comply with this Rule; or
+    (c) a jury notice delivered in accordance with subrule 76.02.1 (2) is struck out. O. Reg. 263/03, s. 9; O. Reg. 14/04, s. 39 (3); O. Reg. 132/04, s. 18 (2); O. Reg. 344/19, s. 3 (3).
+    (8) The plaintiff shall deliver a notice (Form 76A) stating that the action and any related proceedings are continued under this Rule. O. Reg. 284/01, s. 25.
+    Effect of Abandonment
+    (9) A party who abandons a claim or part of a claim or amends a pleading so that the claim, counterclaim, crossclaim or third party claim complies with subrule (1) may not bring the claim or part in any other proceeding. O. Reg. 284/01, s. 25.
+  text_sha256: 65350eab14a55808d8bbebafa596a63b833bda54d1c5e1e4a8419c493f57ae81
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK734
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 76.02 (1)
+    heading: When Mandatory
+    heading_source_line: 1
+    text: '76.02 (1) The procedure set out in this Rule shall be used in an action if the following conditions
+      are satisfied:'
+    text_sha256: a9185dbc35405ad3f174ce60ffe597a69da92966091874ef865b3f3e7ae65f80
+    source_lines:
+    - 2
+  - key: subrule-1.paragraph-1
+    kind: paragraph
+    label: '1.'
+    parent_key: subrule-1
+    pinpoint: rule 76.02 (1), paragraph 1
+    text: '1. The plaintiff’s claim is exclusively for one or more of the following:'
+    text_sha256: 40491274a5af0191ad4557a0a8409ba94d9753cd496afea51a640bb440033b28
+    source_lines:
+    - 3
+  - key: subrule-1.paragraph-1.paragraph-i
+    kind: paragraph
+    label: i.
+    parent_key: subrule-1.paragraph-1
+    pinpoint: rule 76.02 (1), paragraph 1/i
+    text: i. Money.
+    text_sha256: 86a4ab1581e39fe6f28d8fb825067a83ea84a137d041913158e6b6e1f4b1bfb9
+    source_lines:
+    - 4
+  - key: subrule-1.paragraph-1.paragraph-ii
+    kind: paragraph
+    label: ii.
+    parent_key: subrule-1.paragraph-1
+    pinpoint: rule 76.02 (1), paragraph 1/ii
+    text: ii. Real property.
+    text_sha256: 0bb6cacff7ab0c0de4ab89e13de4603c0c519db9662820b5d28d5c3d0db08432
+    source_lines:
+    - 5
+  - key: subrule-1.paragraph-1.paragraph-iii
+    kind: paragraph
+    label: iii.
+    parent_key: subrule-1.paragraph-1
+    pinpoint: rule 76.02 (1), paragraph 1/iii
+    text: iii. Personal property.
+    text_sha256: 66542aa345f9e04ce8bdc77648f2837fc900dddc4bf94bf403adb9b9dcffe14a
+    source_lines:
+    - 6
+  - key: subrule-1.paragraph-2
+    kind: paragraph
+    label: '2.'
+    parent_key: subrule-1
+    pinpoint: rule 76.02 (1), paragraph 2
+    text: '2. The total of the following amounts is $200,000 or less exclusive of interest and costs:'
+    text_sha256: 983c297b0b72f45190138b641e1c94dcdd0e9f26d366556a411d3dff1fbeb3df
+    source_lines:
+    - 7
+  - key: subrule-1.paragraph-2.paragraph-i
+    kind: paragraph
+    label: i.
+    parent_key: subrule-1.paragraph-2
+    pinpoint: rule 76.02 (1), paragraph 2/i
+    text: i. The amount of money claimed, if any.
+    text_sha256: 22574f6c48f12a72080272ade60acaa0c8c14d1946a513fa9cb2565b50cfd289
+    source_lines:
+    - 8
+  - key: subrule-1.paragraph-2.paragraph-ii
+    kind: paragraph
+    label: ii.
+    parent_key: subrule-1.paragraph-2
+    pinpoint: rule 76.02 (1), paragraph 2/ii
+    text: ii. The fair market value of any real property and of any personal property, as at the date
+      the action is commenced. O. Reg. 284/01, s. 25; O. Reg. 438/08, s. 51 (1); O. Reg. 344/19, s. 3
+      (1).
+    text_sha256: ef1c838fb67d61fc75367ada7a6b4b97253f9c8d23b8b04d6b0bd43fdc67a32f
+    source_lines:
+    - 9
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 76.02 (2)
+    text: (2) If there are two or more plaintiffs, the procedure set out in this Rule shall be used if
+      each plaintiff’s claim, considered separately, meets the requirements of subrule (1). O. Reg. 284/01,
+      s. 25.
+    text_sha256: 832bf720bd6c8a3597b36d4cb5fb1f352b7fdb70db4139f058a673919de01b6c
+    source_lines:
+    - 10
+  - key: subrule-2-1
+    kind: subrule
+    label: (2.1)
+    pinpoint: rule 76.02 (2.1)
+    text: (2.1) If there are two or more defendants, the procedure set out in this Rule shall be used
+      if the plaintiff’s claim against each defendant, considered separately, meets the requirements of
+      subrule (1). O. Reg. 132/04, s. 18 (1).
+    text_sha256: 8792d6d445ed3446c4bca7ae75ecd6d2ef556d60c382f2c383285118ddc7c98d
+    source_lines:
+    - 11
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 76.02 (3)
+    heading: When Optional
+    heading_source_line: 12
+    text: (3) The procedure set out in this Rule may be used in any other action at the option of the
+      plaintiff, subject to subrules (4) to (9). O. Reg. 284/01, s. 25.
+    text_sha256: 1f7c9e38ca73f41751a074a96ddcfed420016ca9bcb87251649e7031e6c0f410
+    source_lines:
+    - 13
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 76.02 (4)
+    heading: Originating Process
+    heading_source_line: 14
+    text: (4) The statement of claim (Form 14A, 14B or 14D) or notice of action (Form 14C) shall indicate
+      that the action is being brought under this Rule. O. Reg. 284/01, s. 25.
+    text_sha256: 3f4e0311fc7dcff8dab4ce26f89d58b28785683898ad2a6c7b967f3d18814139
+    source_lines:
+    - 15
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 76.02 (5)
+    heading: Action Continues to Proceed Under Rule
+    heading_source_line: 16
+    text: (5) An action commenced under this Rule continues to proceed under this Rule unless,
+    text_sha256: 86a6b566383f7ff7fa34895cf37512a37674fbb3aa27c9c363c0684efc36cdba
+    source_lines:
+    - 17
+  - key: subrule-5.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-5
+    pinpoint: rule 76.02 (5) (a)
+    text: (a) the defendant objects in the statement of defence to the action proceeding under this Rule
+      because the plaintiff’s claim does not comply with subrule (1), and the plaintiff does not abandon
+      in the reply the claims or parts of claims that do not comply;
+    text_sha256: a436252f9d569fd3e7336b1f74e5027f778ab60f7d98bddcae484b7e661815a6
+    source_lines:
+    - 18
+  - key: subrule-5.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-5
+    pinpoint: rule 76.02 (5) (b)
+    text: (b) a defendant by counterclaim, crossclaim or third party claim objects in the statement of
+      defence to the counterclaim, crossclaim or third party claim proceeding under this Rule because
+      the counterclaim, crossclaim or third party claim does not comply with subrule (1), and the defendant
+      does not abandon in the reply to the counterclaim, crossclaim or third party claim the claims or
+      parts of claims that do not comply;
+    text_sha256: 758e5136350cd92aebe07b4696cafdc434b78502a18439bd3a49013624104353
+    source_lines:
+    - 19
+  - key: subrule-5.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-5
+    pinpoint: rule 76.02 (5) (c)
+    text: (c) the defendant makes a counterclaim, crossclaim or third party claim that does not comply
+      with subrule (1) and states in the defendant’s pleading that the counterclaim, crossclaim or third
+      party claim is to proceed under the ordinary procedure;
+    text_sha256: 94fd6510325104f6f19d89bb1b4527f3c8d83b48c3e20d42bd078556b387b03b
+    source_lines:
+    - 20
+  - key: subrule-5.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-5
+    pinpoint: rule 76.02 (5) (d)
+    text: (d) the action is assigned for case management under rule 77.05; or
+    text_sha256: c28428580ce15cc560e58a4f745ac7f87e56da07dc79eb3bd5984821cd484f06
+    source_lines:
+    - 21
+  - key: subrule-5.clause-e
+    kind: clause
+    label: (e)
+    parent_key: subrule-5
+    pinpoint: rule 76.02 (5) (e)
+    text: (e) any party to the action delivers a jury notice in accordance with subrule 76.02.1 (2). O.
+      Reg. 284/01, s. 25; O. Reg. 14/04, s. 39 (1); O. Reg. 344/19, s. 3 (2).
+    text_sha256: d69721c5d206389ede6cf2869c1910cef56df4ff5e64e22f7302d3c8f73b812a
+    source_lines:
+    - 22
+  - key: subrule-6
+    kind: subrule
+    label: (6)
+    pinpoint: rule 76.02 (6)
+    heading: Continuance Under Ordinary Procedure — Where Notice Required
+    heading_source_line: 23
+    text: (6) If an action commenced under this Rule may no longer proceed under this Rule because of
+      an amendment to the pleadings under Rule 26 or as a result of the operation of subrule (5),
+    text_sha256: 5bc09c48b55580e649dc180a95fd2fd8d1bc422b89be2524a9ae43a1a03b6574
+    source_lines:
+    - 24
+  - key: subrule-6.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-6
+    pinpoint: rule 76.02 (6) (a)
+    text: (a) the action is continued under the ordinary procedure; and
+    text_sha256: 1605bdf727cb931c91775cbb9285ee4c852e3274151046a5896401c4d82a3671
+    source_lines:
+    - 25
+  - key: subrule-6.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-6
+    pinpoint: rule 76.02 (6) (b)
+    text: (b) the plaintiff shall deliver, after all the pleadings have been delivered or at the time
+      of amending the pleadings, as the case may be, a notice (Form 76A) stating that the action and any
+      related proceedings are continued as an ordinary action. O. Reg. 284/01, s. 25; O. Reg. 14/04, s.
+      39 (2); O. Reg. 438/08, s. 51 (2).
+    text_sha256: 7fad77dba5c9b3566370e5a91e7eaaed3ac501a76b3931f4740c57eec4195a9a
+    source_lines:
+    - 26
+  - key: subrule-7
+    kind: subrule
+    label: (7)
+    pinpoint: rule 76.02 (7)
+    heading: Continuance Under Simplified Procedure — Where Notice Required
+    heading_source_line: 27
+    text: (7) An action that was not commenced under this Rule, or that was commenced under this Rule
+      but continued under the ordinary procedure, is continued under this Rule if,
+    text_sha256: c0d676b1dea92d1f7c1b9dce49041b0711a2d668bd3eaeb8e2245bff6d5da152
+    source_lines:
+    - 28
+  - key: subrule-7.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-7
+    pinpoint: rule 76.02 (7) (a)
+    text: (a) the consent of all the parties is filed;
+    text_sha256: ccc60afb8e2370f26853cf8189a29619c5501708e36de1b03d5d4caab42cf5e9
+    source_lines:
+    - 29
+  - key: subrule-7.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-7
+    pinpoint: rule 76.02 (7) (b)
+    text: (b) no consent is filed but,
+    text_sha256: b39e0924369a443ae2be2aa555be55693c4bc728f49bb616f461def6a74af42b
+    source_lines:
+    - 30
+  - key: subrule-7.clause-b.subclause-i
+    kind: subclause
+    label: (i)
+    parent_key: subrule-7.clause-b
+    pinpoint: rule 76.02 (7) (b) (i)
+    text: (i) the plaintiff’s pleading is amended under Rule 26 to comply with subrule (1), and
+    text_sha256: 714200867e8a6f3830830e8f79fb7c72385978d5b6c700dd75481573c4228ef8
+    source_lines:
+    - 31
+  - key: subrule-7.clause-b.subclause-ii
+    kind: subclause
+    label: (ii)
+    parent_key: subrule-7.clause-b
+    pinpoint: rule 76.02 (7) (b) (ii)
+    text: (ii) all other claims, counterclaims, crossclaims and third party claims comply with this Rule;
+      or
+    text_sha256: 13fe409acaea9eecd83e72da010676c4f23bd8726437ed33f1e3f472ff9c2c52
+    source_lines:
+    - 32
+  - key: subrule-7.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-7
+    pinpoint: rule 76.02 (7) (c)
+    text: (c) a jury notice delivered in accordance with subrule 76.02.1 (2) is struck out. O. Reg. 263/03,
+      s. 9; O. Reg. 14/04, s. 39 (3); O. Reg. 132/04, s. 18 (2); O. Reg. 344/19, s. 3 (3).
+    text_sha256: 9d8ed6ef1af2a8ea153e7eeb9f984cbba89def96e287ebf05db03ae9a624cb57
+    source_lines:
+    - 33
+  - key: subrule-8
+    kind: subrule
+    label: (8)
+    pinpoint: rule 76.02 (8)
+    text: (8) The plaintiff shall deliver a notice (Form 76A) stating that the action and any related
+      proceedings are continued under this Rule. O. Reg. 284/01, s. 25.
+    text_sha256: 386aef0bdb1ec3191b9528b69ab3fe221ac05d06ab152d84cfb49b82c3eacc1d
+    source_lines:
+    - 34
+  - key: subrule-9
+    kind: subrule
+    label: (9)
+    pinpoint: rule 76.02 (9)
+    heading: Effect of Abandonment
+    heading_source_line: 35
+    text: (9) A party who abandons a claim or part of a claim or amends a pleading so that the claim,
+      counterclaim, crossclaim or third party claim complies with subrule (1) may not bring the claim
+      or part in any other proceeding. O. Reg. 284/01, s. 25.
+    text_sha256: 75dab6f1e5b2c71cc492daf7c5f167cdd2345b6f2751ec15a6e3beb25c03004e
+    source_lines:
+    - 36
+- number: 76.02.1
+  title: Jury Trial not Available
+  order: 655
+  status: in_force
+  text: |-
+    76.02.1 (1) An action that is proceeding under this Rule shall not be tried with a jury and, subject to subrule (2), no party to the action may deliver a jury notice under rule 47.01. O. Reg. 344/19, s. 4.
+    (2) A party to an action that is proceeding under this Rule may deliver a jury notice under rule 47.01 if the action involves a claim for relief arising from one of the following:
+    1. Slander.
+    2. Libel.
+    3. Malicious arrest.
+    4. Malicious prosecution.
+    5. False imprisonment. O. Reg. 344/19, s. 4.
+    (3) If a jury notice is delivered in accordance with subrule (2), the action may no longer proceed under this Rule and the party delivering the jury notice shall deliver a notice (Form 76A) stating that the action and any related proceedings are continued as an ordinary action. O. Reg. 344/19, s. 4.
+  text_sha256: 64a115e6c16e33877b5272500d25d81a6ecb2900028ca961e87be7765ec22e2c
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK735
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 76.02.1 (1)
+    text: 76.02.1 (1) An action that is proceeding under this Rule shall not be tried with a jury and,
+      subject to subrule (2), no party to the action may deliver a jury notice under rule 47.01. O. Reg.
+      344/19, s. 4.
+    text_sha256: 75953e3ddb3893b410389718bba8d243e11d4b3e4a46f7af978ba5000f30b83f
+    source_lines:
+    - 1
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 76.02.1 (2)
+    text: '(2) A party to an action that is proceeding under this Rule may deliver a jury notice under
+      rule 47.01 if the action involves a claim for relief arising from one of the following:'
+    text_sha256: c15c84c31da6e7f4b6440919a111d5988026fffaff28377d942639e6bf653314
+    source_lines:
+    - 2
+  - key: subrule-2.paragraph-1
+    kind: paragraph
+    label: '1.'
+    parent_key: subrule-2
+    pinpoint: rule 76.02.1 (2), paragraph 1
+    text: 1. Slander.
+    text_sha256: 497f6414cab69dfabcbe9f0b0a420782f0cfde705f02b21fc79cb7c63cf50663
+    source_lines:
+    - 3
+  - key: subrule-2.paragraph-2
+    kind: paragraph
+    label: '2.'
+    parent_key: subrule-2
+    pinpoint: rule 76.02.1 (2), paragraph 2
+    text: 2. Libel.
+    text_sha256: 220a243fc623f51daa032eec15db506e53046772d2ba52c95545696e4320ea7f
+    source_lines:
+    - 4
+  - key: subrule-2.paragraph-3
+    kind: paragraph
+    label: '3.'
+    parent_key: subrule-2
+    pinpoint: rule 76.02.1 (2), paragraph 3
+    text: 3. Malicious arrest.
+    text_sha256: 4de2aad5f04332b706fdfa08b2b142d23c5b5b48c8e741a451071ea05c66dde7
+    source_lines:
+    - 5
+  - key: subrule-2.paragraph-4
+    kind: paragraph
+    label: '4.'
+    parent_key: subrule-2
+    pinpoint: rule 76.02.1 (2), paragraph 4
+    text: 4. Malicious prosecution.
+    text_sha256: b94fa0c3d7912d10135ef4b96d9a1847768c03d83e7f2baeeaa2e9c5058d7e6b
+    source_lines:
+    - 6
+  - key: subrule-2.paragraph-5
+    kind: paragraph
+    label: '5.'
+    parent_key: subrule-2
+    pinpoint: rule 76.02.1 (2), paragraph 5
+    text: 5. False imprisonment. O. Reg. 344/19, s. 4.
+    text_sha256: 677de54705660513d58b2ef87ff40b4f69f8ad0e5322fe0e093eac3756fe82d1
+    source_lines:
+    - 7
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 76.02.1 (3)
+    text: (3) If a jury notice is delivered in accordance with subrule (2), the action may no longer proceed
+      under this Rule and the party delivering the jury notice shall deliver a notice (Form 76A) stating
+      that the action and any related proceedings are continued as an ordinary action. O. Reg. 344/19,
+      s. 4.
+    text_sha256: 7a2a31b512aa3b4961f7fd7c566637046f671372849433ca81cdec11bb703e4e
+    source_lines:
+    - 8
+- number: '76.03'
+  title: Affidavit of Documents
+  order: 656
+  status: in_force
+  text: |-
+    Copies of Documents
+    76.03 (1) A party to an action under this Rule shall, within 10 days after the close of pleadings and at the party’s own expense, serve on every other party,
+    (a) an affidavit of documents (Form 30A or 30B) disclosing to the full extent of the party’s knowledge, information and belief all documents relevant to any matter in issue in the action that are or have been in the party’s possession, control or power; and
+    (b) copies of the documents referred to in Schedule A of the affidavit of documents. O. Reg. 284/01, s. 25; O. Reg. 206/02, s. 19; O. Reg. 438/08, s. 52.
+    List of Potential Witnesses
+    (2) The affidavit of documents shall include a list of the names and addresses of persons who might reasonably be expected to have knowledge of matters in issue in the action, unless the court orders otherwise. O. Reg. 284/01, s. 25.
+    Effect of Failure to Disclose
+    (3) At the trial of the action, a party may not call as a witness a person whose name has not been disclosed in the party’s affidavit of documents or any supplementary affidavit of documents, unless the court orders otherwise. O. Reg. 284/01, s. 25.
+    Lawyer’s Certificate
+    (4) The lawyer’s certificate under subrule 30.03 (4) (full disclosure in affidavit) shall include a statement that the lawyer has explained to the deponent the necessity of complying with subrules (1) and (2). O. Reg. 284/01, s. 25.
+  text_sha256: 8af2b643c5f607d8c9b453708e1a707aab9508f34786af7d1ac4739e8083a8e0
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK736
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 76.03 (1)
+    heading: Copies of Documents
+    heading_source_line: 1
+    text: 76.03 (1) A party to an action under this Rule shall, within 10 days after the close of pleadings
+      and at the party’s own expense, serve on every other party,
+    text_sha256: e5ca1fcda7b29b6faf7f6168f62068aab716ed70341c61eda297fd67f0ccd345
+    source_lines:
+    - 2
+  - key: subrule-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1
+    pinpoint: rule 76.03 (1) (a)
+    text: (a) an affidavit of documents (Form 30A or 30B) disclosing to the full extent of the party’s
+      knowledge, information and belief all documents relevant to any matter in issue in the action that
+      are or have been in the party’s possession, control or power; and
+    text_sha256: 322e6de91aa2f3986d882ff2ad5efa58414851e1b06af5fe8b1f781a8f91c0f3
+    source_lines:
+    - 3
+  - key: subrule-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1
+    pinpoint: rule 76.03 (1) (b)
+    text: (b) copies of the documents referred to in Schedule A of the affidavit of documents. O. Reg.
+      284/01, s. 25; O. Reg. 206/02, s. 19; O. Reg. 438/08, s. 52.
+    text_sha256: 3035a2a9b76d45137151670f34b63993451ca2cb8a6c778b12a21c10266c79c0
+    source_lines:
+    - 4
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 76.03 (2)
+    heading: List of Potential Witnesses
+    heading_source_line: 5
+    text: (2) The affidavit of documents shall include a list of the names and addresses of persons who
+      might reasonably be expected to have knowledge of matters in issue in the action, unless the court
+      orders otherwise. O. Reg. 284/01, s. 25.
+    text_sha256: 525bdd61c6507f4ab7a59e1ee4a16421ad245be145cc8859d919f748615a2230
+    source_lines:
+    - 6
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 76.03 (3)
+    heading: Effect of Failure to Disclose
+    heading_source_line: 7
+    text: (3) At the trial of the action, a party may not call as a witness a person whose name has not
+      been disclosed in the party’s affidavit of documents or any supplementary affidavit of documents,
+      unless the court orders otherwise. O. Reg. 284/01, s. 25.
+    text_sha256: 0104b4c1dfa36f60c68e94c69189c6b28e8733a10de272b18e5ea2153e3eddc3
+    source_lines:
+    - 8
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 76.03 (4)
+    heading: Lawyer’s Certificate
+    heading_source_line: 9
+    text: (4) The lawyer’s certificate under subrule 30.03 (4) (full disclosure in affidavit) shall include
+      a statement that the lawyer has explained to the deponent the necessity of complying with subrules
+      (1) and (2). O. Reg. 284/01, s. 25.
+    text_sha256: f3eabaea90fb12943ee96a18ae2e32e4432acd82282f8e496b0b098a484835e8
+    source_lines:
+    - 10
+- number: '76.04'
+  title: No Written Discovery, Cross-Examination on an Affidavit or Examination of a Witness
+  order: 657
+  status: in_force
+  text: |-
+    76.04 (1) The following are not permitted in an action under this Rule:
+    1. Examination for discovery by written questions and answers under Rule 35.
+    2. Cross-examination of a deponent on an affidavit under rule 39.02.
+    3. Examination of a witness on a motion under rule 39.03. O. Reg. 438/08, s. 53.
+    Limitation on Oral Discovery
+    (2) Despite rule 31.05.1 (time limit on discovery), no party shall, in conducting oral examinations for discovery in relation to an action proceeding under this Rule, exceed a total of three hours of examination, regardless of the number of parties or other persons to be examined. O. Reg. 438/08, s. 53; O. Reg. 344/19, s. 5.
+  text_sha256: 868eee02ebc573ed55d3f1ce0d73f362622cd569bf9a622ebea845bd80ae59c7
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK737
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 76.04 (1)
+    text: '76.04 (1) The following are not permitted in an action under this Rule:'
+    text_sha256: 3c71f012434e9eaf7c5eb54c9d7ba1a6c2e11f915009891710e13735b28a8616
+    source_lines:
+    - 1
+  - key: subrule-1.paragraph-1
+    kind: paragraph
+    label: '1.'
+    parent_key: subrule-1
+    pinpoint: rule 76.04 (1), paragraph 1
+    text: 1. Examination for discovery by written questions and answers under Rule 35.
+    text_sha256: 84831508832fab99e39f3c81ba5424e59652b93cae6f257e31776c77cf9547ab
+    source_lines:
+    - 2
+  - key: subrule-1.paragraph-2
+    kind: paragraph
+    label: '2.'
+    parent_key: subrule-1
+    pinpoint: rule 76.04 (1), paragraph 2
+    text: 2. Cross-examination of a deponent on an affidavit under rule 39.02.
+    text_sha256: c7f79bc419eff79c5ac66869706321251327be9f870b9fb3426a981896b571c6
+    source_lines:
+    - 3
+  - key: subrule-1.paragraph-3
+    kind: paragraph
+    label: '3.'
+    parent_key: subrule-1
+    pinpoint: rule 76.04 (1), paragraph 3
+    text: 3. Examination of a witness on a motion under rule 39.03. O. Reg. 438/08, s. 53.
+    text_sha256: 906c9f9950dca3400cdb9995167e020286b3ec28c5f07d775c078ce1898dc636
+    source_lines:
+    - 4
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 76.04 (2)
+    heading: Limitation on Oral Discovery
+    heading_source_line: 5
+    text: (2) Despite rule 31.05.1 (time limit on discovery), no party shall, in conducting oral examinations
+      for discovery in relation to an action proceeding under this Rule, exceed a total of three hours
+      of examination, regardless of the number of parties or other persons to be examined. O. Reg. 438/08,
+      s. 53; O. Reg. 344/19, s. 5.
+    text_sha256: b2f60c13d678e5aff8a39310457ead145d7938be98ac9704bf08e9f80daa9642
+    source_lines:
+    - 6
+- number: '76.05'
+  title: Motions
+  order: 658
+  status: in_force
+  text: |-
+    Motion Form
+    76.05 (1) The moving party shall serve a motion form (Form 76B) in accordance with rule 37.07 and shall submit it to the court before the motion is brought and heard. O. Reg. 284/01, s. 25; O. Reg. 438/08, s. 54.
+    Place of In-Person Hearings
+    (2) If the motion is to be heard in person, it shall be heard in the county where the proceeding was commenced or to which it has been transferred under rule 13.1.02, unless the parties agree otherwise or the court orders otherwise. O. Reg. 689/20, s. 48.
+    Materials
+    (3) Depending on the practical requirements of the situation, the motion may be made with or without supporting material or a motion record. O. Reg. 689/20, s. 48.
+    Motions Dealt with by Registrar
+    (4) When a motion described in subrule (5) meets one of the following conditions, the registrar shall make an order granting the relief sought:
+    1. The motion is for an order on consent, the consent of all parties is filed and the consent states that no party affected by the order is under disability.
+    2. No responding material is filed and the notice of motion or the motion form states that no party affected by the order is under disability. O. Reg. 284/01, s. 25.
+    (5) Subrule (4) applies to a motion for,
+    (a) amendment of a pleading or notice of motion;
+    (b) addition, deletion or substitution of a party whose consent is filed;
+    (c) removal of a lawyer as lawyer of record;
+    (d) setting aside the noting of a party in default;
+    (e) setting aside a default judgment;
+    (f) discharge of a certificate of pending litigation;
+    (g) security for costs in a specified amount; or
+    (h) dismissal of a proceeding with or without costs. O. Reg. 284/01, s. 25; O. Reg. 575/07, s. 34.
+    Disposition
+    (6) The court or registrar shall record the disposition of the motion on the motion form. O. Reg. 284/01, s. 25.
+    (7) No formal order is required unless,
+    (a) the court or registrar orders otherwise;
+    (b) an appeal is made to a judge; or
+    (c) an appeal or motion for leave to appeal is made to an appellate court. O. Reg. 284/01, s. 25.
+  text_sha256: e92be3e244c19b4d1033ca7876c369c0acc8e4c97941e1411385b9a9a9a2cd82
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK738
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 76.05 (1)
+    heading: Motion Form
+    heading_source_line: 1
+    text: 76.05 (1) The moving party shall serve a motion form (Form 76B) in accordance with rule 37.07
+      and shall submit it to the court before the motion is brought and heard. O. Reg. 284/01, s. 25;
+      O. Reg. 438/08, s. 54.
+    text_sha256: 11354aa4a143a5d760d3e527cfdec4e11babf4b24b465266137f146df3531f79
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 76.05 (2)
+    heading: Place of In-Person Hearings
+    heading_source_line: 3
+    text: (2) If the motion is to be heard in person, it shall be heard in the county where the proceeding
+      was commenced or to which it has been transferred under rule 13.1.02, unless the parties agree otherwise
+      or the court orders otherwise. O. Reg. 689/20, s. 48.
+    text_sha256: 88f8dd858e19b3fb94b0a8b6e31444b196073b19afb1aa1a065b29e5630bb26c
+    source_lines:
+    - 4
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 76.05 (3)
+    heading: Materials
+    heading_source_line: 5
+    text: (3) Depending on the practical requirements of the situation, the motion may be made with or
+      without supporting material or a motion record. O. Reg. 689/20, s. 48.
+    text_sha256: aba46ab1761829cbe327db4176c2571b7d9c2c7cfdad2aae676f3b1963f5f17a
+    source_lines:
+    - 6
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 76.05 (4)
+    heading: Motions Dealt with by Registrar
+    heading_source_line: 7
+    text: '(4) When a motion described in subrule (5) meets one of the following conditions, the registrar
+      shall make an order granting the relief sought:'
+    text_sha256: d97bad9fe747dbfea3905ccbb55e601035d053cbc4df7f62bcb34b75e03044fc
+    source_lines:
+    - 8
+  - key: subrule-4.paragraph-1
+    kind: paragraph
+    label: '1.'
+    parent_key: subrule-4
+    pinpoint: rule 76.05 (4), paragraph 1
+    text: 1. The motion is for an order on consent, the consent of all parties is filed and the consent
+      states that no party affected by the order is under disability.
+    text_sha256: 32be66b6668fda867d61bf85f5a8775d30ed8844360ab8b90b61a3524c36b616
+    source_lines:
+    - 9
+  - key: subrule-4.paragraph-2
+    kind: paragraph
+    label: '2.'
+    parent_key: subrule-4
+    pinpoint: rule 76.05 (4), paragraph 2
+    text: 2. No responding material is filed and the notice of motion or the motion form states that no
+      party affected by the order is under disability. O. Reg. 284/01, s. 25.
+    text_sha256: c8d9a03be1ea058ba720a52c8f23689c6a634a80f2967ba9de77710946681776
+    source_lines:
+    - 10
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 76.05 (5)
+    text: (5) Subrule (4) applies to a motion for,
+    text_sha256: 1e9188ac4b0f64d35444c50f1981f7ec0b2c6bf908892349ad7759f0ecf42e5a
+    source_lines:
+    - 11
+  - key: subrule-5.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-5
+    pinpoint: rule 76.05 (5) (a)
+    text: (a) amendment of a pleading or notice of motion;
+    text_sha256: 1d12ac953f06ed8a6fb8faacbd147e3805b223bb81996558f1e750a9861c47ce
+    source_lines:
+    - 12
+  - key: subrule-5.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-5
+    pinpoint: rule 76.05 (5) (b)
+    text: (b) addition, deletion or substitution of a party whose consent is filed;
+    text_sha256: 9704945fed18e6b1ee484d911003b12a581a4e7cc99bad0547ce4d493cb85d07
+    source_lines:
+    - 13
+  - key: subrule-5.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-5
+    pinpoint: rule 76.05 (5) (c)
+    text: (c) removal of a lawyer as lawyer of record;
+    text_sha256: fdf7941238ef6f549ee774a35cec76c22260f10ec46fbee31fbe18c41ef35955
+    source_lines:
+    - 14
+  - key: subrule-5.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-5
+    pinpoint: rule 76.05 (5) (d)
+    text: (d) setting aside the noting of a party in default;
+    text_sha256: 11ecce57e4382c98c6ea77ce538778f1b232f13cafdb54c4c564baf071a062df
+    source_lines:
+    - 15
+  - key: subrule-5.clause-e
+    kind: clause
+    label: (e)
+    parent_key: subrule-5
+    pinpoint: rule 76.05 (5) (e)
+    text: (e) setting aside a default judgment;
+    text_sha256: 78c6b5abea3fbbaf98a3add59b16e81e727c43a90d7ceee188a1d23a1ba906ba
+    source_lines:
+    - 16
+  - key: subrule-5.clause-f
+    kind: clause
+    label: (f)
+    parent_key: subrule-5
+    pinpoint: rule 76.05 (5) (f)
+    text: (f) discharge of a certificate of pending litigation;
+    text_sha256: c1103bf85354a1f0cad6eb2546fc01f667d581867a86eece0bf0b2cddfa27efb
+    source_lines:
+    - 17
+  - key: subrule-5.clause-g
+    kind: clause
+    label: (g)
+    parent_key: subrule-5
+    pinpoint: rule 76.05 (5) (g)
+    text: (g) security for costs in a specified amount; or
+    text_sha256: 155ece44603463f0aa577675c70e95deedd8f7499693ef299df81b1cf72873e2
+    source_lines:
+    - 18
+  - key: subrule-5.clause-h
+    kind: clause
+    label: (h)
+    parent_key: subrule-5
+    pinpoint: rule 76.05 (5) (h)
+    text: (h) dismissal of a proceeding with or without costs. O. Reg. 284/01, s. 25; O. Reg. 575/07,
+      s. 34.
+    text_sha256: e1e36c8de6421f2eed084cd9b71c9566813120e8064d68e5e50e7749de70eeb0
+    source_lines:
+    - 19
+  - key: subrule-6
+    kind: subrule
+    label: (6)
+    pinpoint: rule 76.05 (6)
+    heading: Disposition
+    heading_source_line: 20
+    text: (6) The court or registrar shall record the disposition of the motion on the motion form. O.
+      Reg. 284/01, s. 25.
+    text_sha256: 0d03d5e76ba881f7db522a810872eaabaefb31da4633d32d196a9204637de6c5
+    source_lines:
+    - 21
+  - key: subrule-7
+    kind: subrule
+    label: (7)
+    pinpoint: rule 76.05 (7)
+    text: (7) No formal order is required unless,
+    text_sha256: 50c0000e67aea90dfe3f539c50b4750707cc2e6d13a9c4edcfcdc15e038aeee2
+    source_lines:
+    - 22
+  - key: subrule-7.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-7
+    pinpoint: rule 76.05 (7) (a)
+    text: (a) the court or registrar orders otherwise;
+    text_sha256: ae88dbe0fc55bb59da5ff6d822392db1ff4a56c4ebf225164ea8aa927ed48892
+    source_lines:
+    - 23
+  - key: subrule-7.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-7
+    pinpoint: rule 76.05 (7) (b)
+    text: (b) an appeal is made to a judge; or
+    text_sha256: d6c0c9a83f282d615866d049031fc6b736fa112b6a2062309cca2ae355b11532
+    source_lines:
+    - 24
+  - key: subrule-7.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-7
+    pinpoint: rule 76.05 (7) (c)
+    text: (c) an appeal or motion for leave to appeal is made to an appellate court. O. Reg. 284/01, s.
+      25.
+    text_sha256: b61b5bce24b626dc828df8fefd33a82fd53b7a954ff258c00b8f64347b8cdbdd
+    source_lines:
+    - 25
+- number: '76.06'
+  title: Revoked
+  order: 659
+  status: revoked
+  text: '76.06, 76.07 Revoked: O. Reg. 438/08, s. 55.'
+  text_sha256: 0c00a4b607195835045c02e9acec61971edf0ec4d059fd71a2e5b47b59b0d080
+  official_locator: https://www.ontario.ca/laws/regulation/900194
+- number: '76.07'
+  title: Revoked
+  order: 660
+  status: revoked
+  text: '76.06, 76.07 Revoked: O. Reg. 438/08, s. 55.'
+  text_sha256: 0c00a4b607195835045c02e9acec61971edf0ec4d059fd71a2e5b47b59b0d080
+  official_locator: https://www.ontario.ca/laws/regulation/900194
+- number: '76.08'
+  title: Settlement Discussion and Documentary Disclosure
+  order: 661
+  status: in_force
+  text: |-
+    76.08 Within 60 days after the filing of the first statement of defence or notice of intent to defend, the parties shall, in a meeting or telephone call, consider whether,
+    (a) all documents relevant to any matter in issue have been disclosed; and
+    (b) settlement of any or all issues is possible. O. Reg. 284/01, s. 25; O. Reg. 438/08, s. 56.
+  text_sha256: a6a81fc12212aa5baca2ee88ced84e5f839046a55b26d0800e08bd4ef3479f98
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK739
+  root_source_lines:
+  - 1
+  passages:
+  - key: clause-a
+    kind: clause
+    label: (a)
+    pinpoint: rule 76.08 (a)
+    text: (a) all documents relevant to any matter in issue have been disclosed; and
+    text_sha256: 347b138ee95110bb6b34e2bd0e71fc423880769646ea2b69417fe99d8c20c27c
+    source_lines:
+    - 2
+  - key: clause-b
+    kind: clause
+    label: (b)
+    pinpoint: rule 76.08 (b)
+    text: (b) settlement of any or all issues is possible. O. Reg. 284/01, s. 25; O. Reg. 438/08, s. 56.
+    text_sha256: df612ea899bb6f2546c1100818153732f28e2f8e9caaea853fa6fa94e464c8af
+    source_lines:
+    - 3
+- number: '76.09'
+  title: How Defended Action is Set Down for Trial or Summary Trial
+  order: 662
+  status: in_force
+  text: |-
+    Notice of Readiness for Pre-Trial Conference
+    76.09 (1) Despite rule 48.02 (how action set down for trial), the plaintiff shall, within 180 days after the first statement of defence or notice of intent to defend is filed, set the action down for trial by serving a notice of readiness for pre-trial conference (Form 76C) on every party to the action and any counterclaim, crossclaim or third party claim and forthwith filing the notice with proof of service. O. Reg. 284/01, s. 25; O. Reg. 438/08, s. 57.
+    (2) If the plaintiff does not act under subrule (1), any other party may do so. O. Reg. 284/01, s. 25.
+    Certificate
+    (3) The party who sets the action down for trial shall certify in the notice of readiness for pre-trial conference that there was a settlement discussion. O. Reg. 284/01, s. 25.
+  text_sha256: d981d278cad74a54b02374386c6afc38b0f470b9921fe23218d76e6eaffa9a67
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK740
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 76.09 (1)
+    heading: Notice of Readiness for Pre-Trial Conference
+    heading_source_line: 1
+    text: 76.09 (1) Despite rule 48.02 (how action set down for trial), the plaintiff shall, within 180
+      days after the first statement of defence or notice of intent to defend is filed, set the action
+      down for trial by serving a notice of readiness for pre-trial conference (Form 76C) on every party
+      to the action and any counterclaim, crossclaim or third party claim and forthwith filing the notice
+      with proof of service. O. Reg. 284/01, s. 25; O. Reg. 438/08, s. 57.
+    text_sha256: b0ffdde7ad0155c8b52ba9aac4cb67daf961696affcf3066528df4c7aff2cc90
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 76.09 (2)
+    text: (2) If the plaintiff does not act under subrule (1), any other party may do so. O. Reg. 284/01,
+      s. 25.
+    text_sha256: 1bf8bf9a536a46dda8d508c9bd4fc93f009decdacbf8b6b9bb472289c7f2b994
+    source_lines:
+    - 3
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 76.09 (3)
+    heading: Certificate
+    heading_source_line: 4
+    text: (3) The party who sets the action down for trial shall certify in the notice of readiness for
+      pre-trial conference that there was a settlement discussion. O. Reg. 284/01, s. 25.
+    text_sha256: 8111e56cf5637b937d47afb7538ebd2a669279ddac418ad4510ec2a4a8b85858
+    source_lines:
+    - 5
+- number: 76.09.1
+  title: Expert Affidavits
+  order: 663
+  status: in_force
+  text: |-
+    76.09.1 (1) A party who intends to call expert evidence at the trial of the action shall comply with rule 53.03. O. Reg. 344/19, s. 6; O. Reg. 18/22, s. 11 (1).
+    (2) An expert’s report served under rule 53.03 shall be appended to an affidavit of the expert in which the expert adopts the report for the purpose of giving it as evidence in the action. O. Reg. 344/19, s. 6; O. Reg. 18/22, s. 11 (2).
+  text_sha256: 939ebc68839ee2e25c75a0058df08710e71f3e08e04d67a8c5bc9b0e663f7a62
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK741
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 76.09.1 (1)
+    text: 76.09.1 (1) A party who intends to call expert evidence at the trial of the action shall comply
+      with rule 53.03. O. Reg. 344/19, s. 6; O. Reg. 18/22, s. 11 (1).
+    text_sha256: 5ccf03170f84f8e4e564a05967d30e464d894753e88cdb7455403dd88f6e5edd
+    source_lines:
+    - 1
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 76.09.1 (2)
+    text: (2) An expert’s report served under rule 53.03 shall be appended to an affidavit of the expert
+      in which the expert adopts the report for the purpose of giving it as evidence in the action. O.
+      Reg. 344/19, s. 6; O. Reg. 18/22, s. 11 (2).
+    text_sha256: a4df54f9143a88e0f14f9faf84679dde45267a145449df2f9ea5c3f9c7b7dbd1
+    source_lines:
+    - 2
+- number: '76.10'
+  title: Pre-Trial Conference
+  order: 664
+  status: in_force
+  text: |-
+    Notice
+    76.10 (1) A pre-trial conference shall be scheduled in accordance with rule 50.02. O. Reg. 344/19, s. 7 (1).
+    Parties’ Proposed Trial Management Plan
+    (2) At least 30 days before the pre-trial conference, the parties shall agree to a proposed trial management plan that contains the following:
+    1. A list of every witness, including every expert witness, whose evidence a party intends to adduce at trial.
+    2. A division of time between the parties, the total of which shall not exceed five days, that sets out the allotted times for each party for,
+    i. opening statement,
+    ii. the presentation of evidence in chief by affidavit and under rule 31.11,
+    iii. cross-examination of deponents,
+    iv. re-examination of any deponents who are cross-examined, and
+    v. oral argument. O. Reg. 344/19, s. 7 (2).
+    (3) Revoked: O. Reg. 438/08, s. 58 (1).
+    Documents
+    (4) Despite rule 50.04 (pre-trial conference brief), at least five days before the pre-trial conference, each party shall,
+    (a) file,
+    (0.i) a copy of the parties’ proposed trial management plan,
+    (i) a copy of the party’s affidavit of documents and copies of the documents relied on for the party’s claim or defence,
+    (ii) a copy of any expert affidavit, other than a supplementary expert affidavit, and
+    (iii) any other material necessary for the conference; and
+    (b) deliver,
+    (i) a statement, not exceeding three pages, setting out the issues and the party’s position with respect to them,
+    (ii) a trial management checklist (Form 76D), and
+    (iii) if any of the parties intends to seek an order granting separate hearings under rule 6.1.01, the filing party’s position on proceeding by way of separate hearings. O. Reg. 284/01, s. 25; O. Reg. 438/08, s. 58 (2); O. Reg. 344/19, s. 7 (3-5); O. Reg. 18/22, s. 12 (1); O. Reg. 175/24, s. 5.
+    Trial Planning
+    (5) The pre-trial conference judge or associate judge shall,
+    (a) fix the number of witnesses, other than expert witnesses, whose evidence each party may adduce at trial;
+    (b) fix dates for the delivery of any witness affidavits, including any outstanding expert affidavits;
+    (c) Revoked: O. Reg. 18/22, s. 12 (2).
+    (d) approve the parties’ proposed trial management plan, with any changes to the order or time of presentation, or any other changes, that the pre-trial conference judge or associate judge may specify, subject to the requirement that the duration of the trial not exceed five days; and
+    (e) make such other order as the judge or associate judge considers necessary or advisable with respect to the conduct of the proceeding. O. Reg. 344/19, s. 7 (6); O. Reg. 383/21, s. 14, 15; O. Reg. 18/22, s. 12 (2).
+    (6), (7) Revoked: O. Reg. 344/19, s. 7 (7).
+  text_sha256: 5e87a4c720a1a004b9e603d011d5e0e1837dc996edf6d9c7938a9bf662c0f0e8
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK742
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 76.10 (1)
+    heading: Notice
+    heading_source_line: 1
+    text: 76.10 (1) A pre-trial conference shall be scheduled in accordance with rule 50.02. O. Reg. 344/19,
+      s. 7 (1).
+    text_sha256: 96f6ca444631cf1d5757916154f977728da5a5aac954d07aa741bf985d6ed3b7
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 76.10 (2)
+    heading: Parties’ Proposed Trial Management Plan
+    heading_source_line: 3
+    text: '(2) At least 30 days before the pre-trial conference, the parties shall agree to a proposed
+      trial management plan that contains the following:'
+    text_sha256: f3f6bd82e0028c1e0edc30ba7956805de6c2c1867bbe8fb20179734ad610224d
+    source_lines:
+    - 4
+  - key: subrule-2.paragraph-1
+    kind: paragraph
+    label: '1.'
+    parent_key: subrule-2
+    pinpoint: rule 76.10 (2), paragraph 1
+    text: 1. A list of every witness, including every expert witness, whose evidence a party intends to
+      adduce at trial.
+    text_sha256: eb9f81c57dd4c7e0b78ee31d2d69c49269ac53e64e03c70ec19bd6250777b173
+    source_lines:
+    - 5
+  - key: subrule-2.paragraph-2
+    kind: paragraph
+    label: '2.'
+    parent_key: subrule-2
+    pinpoint: rule 76.10 (2), paragraph 2
+    text: 2. A division of time between the parties, the total of which shall not exceed five days, that
+      sets out the allotted times for each party for,
+    text_sha256: 7ced1ff46223176b5985fcbaeafedbf5a347ac06f85768f753f23e7f54327a18
+    source_lines:
+    - 6
+  - key: subrule-2.paragraph-2.paragraph-i
+    kind: paragraph
+    label: i.
+    parent_key: subrule-2.paragraph-2
+    pinpoint: rule 76.10 (2), paragraph 2/i
+    text: i. opening statement,
+    text_sha256: b6c3cf28fd9af6a676e7162b9d6030b6a8096e5e511af8774de5e941eba0bfeb
+    source_lines:
+    - 7
+  - key: subrule-2.paragraph-2.paragraph-ii
+    kind: paragraph
+    label: ii.
+    parent_key: subrule-2.paragraph-2
+    pinpoint: rule 76.10 (2), paragraph 2/ii
+    text: ii. the presentation of evidence in chief by affidavit and under rule 31.11,
+    text_sha256: bf85068cccb0b8de493baada5559d922c666a5eb04ebd4ae041dedffa6188b70
+    source_lines:
+    - 8
+  - key: subrule-2.paragraph-2.paragraph-iii
+    kind: paragraph
+    label: iii.
+    parent_key: subrule-2.paragraph-2
+    pinpoint: rule 76.10 (2), paragraph 2/iii
+    text: iii. cross-examination of deponents,
+    text_sha256: 407fd03a698bfac79ed0eb750b156261a071f93ce15672177a5dd604d7ba630f
+    source_lines:
+    - 9
+  - key: subrule-2.paragraph-2.paragraph-iv
+    kind: paragraph
+    label: iv.
+    parent_key: subrule-2.paragraph-2
+    pinpoint: rule 76.10 (2), paragraph 2/iv
+    text: iv. re-examination of any deponents who are cross-examined, and
+    text_sha256: 5495d46eceb7640ca54d72d699c8b1370b64935a63bd0271c679e31ca6925e30
+    source_lines:
+    - 10
+  - key: subrule-2.paragraph-2.paragraph-v
+    kind: paragraph
+    label: v.
+    parent_key: subrule-2.paragraph-2
+    pinpoint: rule 76.10 (2), paragraph 2/v
+    text: v. oral argument. O. Reg. 344/19, s. 7 (2).
+    text_sha256: 6ab1a9ac3d43d43226b23e0151511fa285976d18838501a0afac7321c5619d36
+    source_lines:
+    - 11
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 76.10 (3)
+    text: '(3) Revoked: O. Reg. 438/08, s. 58 (1).'
+    text_sha256: e704b0ba3ca43e82898b8868d51e5e345fc3dce1a5bdf2b29425b846ae549291
+    source_lines:
+    - 12
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 76.10 (4)
+    heading: Documents
+    heading_source_line: 13
+    text: (4) Despite rule 50.04 (pre-trial conference brief), at least five days before the pre-trial
+      conference, each party shall,
+    text_sha256: 1d63a0c25b31b220c7c4a0136d65b4847f1cecb96cef890b7d196bbab11ccaad
+    source_lines:
+    - 14
+  - key: subrule-4.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-4
+    pinpoint: rule 76.10 (4) (a)
+    text: (a) file,
+    text_sha256: 74703f6c53a6749d98fe306c6b044cba7c062b3534d31ed927946cbfc5d7fe38
+    source_lines:
+    - 15
+  - key: subrule-4.clause-a.subclause-0-i
+    kind: subclause
+    label: (0.i)
+    parent_key: subrule-4.clause-a
+    pinpoint: rule 76.10 (4) (a) (0.i)
+    text: (0.i) a copy of the parties’ proposed trial management plan,
+    text_sha256: 414f6d49c571a6d596fdd07f52d34f71399ed73e076d4596732f2b5ace7e4ba5
+    source_lines:
+    - 16
+  - key: subrule-4.clause-a.subclause-i
+    kind: subclause
+    label: (i)
+    parent_key: subrule-4.clause-a
+    pinpoint: rule 76.10 (4) (a) (i)
+    text: (i) a copy of the party’s affidavit of documents and copies of the documents relied on for the
+      party’s claim or defence,
+    text_sha256: 44df531ec8e67ab93a1441d1340d4563dce8171a22fa12de32572b32dcf899a4
+    source_lines:
+    - 17
+  - key: subrule-4.clause-a.subclause-ii
+    kind: subclause
+    label: (ii)
+    parent_key: subrule-4.clause-a
+    pinpoint: rule 76.10 (4) (a) (ii)
+    text: (ii) a copy of any expert affidavit, other than a supplementary expert affidavit, and
+    text_sha256: 41caafc3278d4352402f019474a9a08661910217ac2880e0f9d7b21686ba21e2
+    source_lines:
+    - 18
+  - key: subrule-4.clause-a.subclause-iii
+    kind: subclause
+    label: (iii)
+    parent_key: subrule-4.clause-a
+    pinpoint: rule 76.10 (4) (a) (iii)
+    text: (iii) any other material necessary for the conference; and
+    text_sha256: f2f23b645ccbe5420bd2c7f3f7499ac537bb238b93e2c639749647121d97c353
+    source_lines:
+    - 19
+  - key: subrule-4.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-4
+    pinpoint: rule 76.10 (4) (b)
+    text: (b) deliver,
+    text_sha256: 3dcd9a2d8a84496f57c6955098e57a1223ab90e60806278590385f794fdd0d3e
+    source_lines:
+    - 20
+  - key: subrule-4.clause-b.subclause-i
+    kind: subclause
+    label: (i)
+    parent_key: subrule-4.clause-b
+    pinpoint: rule 76.10 (4) (b) (i)
+    text: (i) a statement, not exceeding three pages, setting out the issues and the party’s position
+      with respect to them,
+    text_sha256: 5932b3ef16cb12ba86011b3f5f742d8b326d52a9be15ac0db8ef699d6531b34c
+    source_lines:
+    - 21
+  - key: subrule-4.clause-b.subclause-ii
+    kind: subclause
+    label: (ii)
+    parent_key: subrule-4.clause-b
+    pinpoint: rule 76.10 (4) (b) (ii)
+    text: (ii) a trial management checklist (Form 76D), and
+    text_sha256: 6efb522223328577220d765496d28469e75a33ae6cc3dd6faeea3a3bde47c245
+    source_lines:
+    - 22
+  - key: subrule-4.clause-b.subclause-iii
+    kind: subclause
+    label: (iii)
+    parent_key: subrule-4.clause-b
+    pinpoint: rule 76.10 (4) (b) (iii)
+    text: (iii) if any of the parties intends to seek an order granting separate hearings under rule 6.1.01,
+      the filing party’s position on proceeding by way of separate hearings. O. Reg. 284/01, s. 25; O.
+      Reg. 438/08, s. 58 (2); O. Reg. 344/19, s. 7 (3-5); O. Reg. 18/22, s. 12 (1); O. Reg. 175/24, s.
+      5.
+    text_sha256: 848d83eccbe26aeb05e808f66fd5dce86137b4f791ec0d8f387f9870d209d5c0
+    source_lines:
+    - 23
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 76.10 (5)
+    heading: Trial Planning
+    heading_source_line: 24
+    text: (5) The pre-trial conference judge or associate judge shall,
+    text_sha256: 97acb5c79d8d88e1760e26e0511881af3268edb1599cadace652b9d5513eb136
+    source_lines:
+    - 25
+  - key: subrule-5.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-5
+    pinpoint: rule 76.10 (5) (a)
+    text: (a) fix the number of witnesses, other than expert witnesses, whose evidence each party may
+      adduce at trial;
+    text_sha256: 628bfe23fb1a1aefd68b2486885f16a1dec1fc66716b4ab596c6203ff323c006
+    source_lines:
+    - 26
+  - key: subrule-5.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-5
+    pinpoint: rule 76.10 (5) (b)
+    text: (b) fix dates for the delivery of any witness affidavits, including any outstanding expert affidavits;
+    text_sha256: 4e2abda76f946e8cb11675a63d7aa4e7009c86fae2bc3ff731215ade43925420
+    source_lines:
+    - 27
+  - key: subrule-5.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-5
+    pinpoint: rule 76.10 (5) (c)
+    text: '(c) Revoked: O. Reg. 18/22, s. 12 (2).'
+    text_sha256: d13a00b3ebdec046683eeb7e2007e97cca40ba98d210d1ce7fdc8b4165ce39e0
+    source_lines:
+    - 28
+  - key: subrule-5.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-5
+    pinpoint: rule 76.10 (5) (d)
+    text: (d) approve the parties’ proposed trial management plan, with any changes to the order or time
+      of presentation, or any other changes, that the pre-trial conference judge or associate judge may
+      specify, subject to the requirement that the duration of the trial not exceed five days; and
+    text_sha256: 8ae128896abd602a9a0ae2b509a30ad6183562968a2edfa90cbde7f1e2d00d15
+    source_lines:
+    - 29
+  - key: subrule-5.clause-e
+    kind: clause
+    label: (e)
+    parent_key: subrule-5
+    pinpoint: rule 76.10 (5) (e)
+    text: (e) make such other order as the judge or associate judge considers necessary or advisable with
+      respect to the conduct of the proceeding. O. Reg. 344/19, s. 7 (6); O. Reg. 383/21, s. 14, 15; O.
+      Reg. 18/22, s. 12 (2).
+    text_sha256: 9a7b9d506bea994735433f750ab8c608dc7e539bb87466b906746c90c207f9d3
+    source_lines:
+    - 30
+  - key: subrule-6-and-7
+    kind: subrule
+    label: (6), (7)
+    pinpoint: rule 76.10 (6), (7)
+    text: '(6), (7) Revoked: O. Reg. 344/19, s. 7 (7).'
+    text_sha256: 33401a4325c3b3e7686d2b5e6fa1633da46ce0c6709df954da0b9e420d620957
+    source_lines:
+    - 31
+- number: '76.11'
+  title: Trial
+  order: 665
+  status: in_force
+  text: |-
+    Trial List
+    76.11 (1) This subrule, as it read on March 30, 2022, continues to apply to an action that was set down for trial before March 31, 2022. O. Reg. 18/22, s. 13.
+    Trial Record
+    (2) At least 10 days before the date fixed for trial, the party who set the action down for trial shall serve a trial record on every party to the action and any counterclaim, crossclaim or third party claim, and file the record with proof of service. O. Reg. 284/01, s. 25.
+    (3) Revoked: O. Reg. 344/19, s. 8 (1).
+    (4) The trial record shall contain, in consecutively numbered pages arranged in the following order,
+    (a) a table of contents describing each document, including each exhibit, by its nature and date and, in the case of an exhibit, by exhibit number or letter;
+    (b) a copy of the pleadings, including those relating to any counterclaim, crossclaim or third party claim;
+    (c) a copy of any demand or order for particulars of a pleading and the particulars delivered in response;
+    (d) a copy of any order respecting the trial, including a copy of the trial management plan approved by the pre-trial conference judge or associate judge;
+    (e) a copy of all the affidavits, including any expert affidavits, served by all the parties for use at trial; and
+    (f) a certificate stating that the trial record contains the documents described in clauses (a) to (e) signed by,
+    (i) the lawyer of the party filing the trial record, or
+    (ii) if the party filing the trial record is acting in person, the party. O. Reg. 284/01, s. 25; O. Reg. 575/07, s. 1; O. Reg. 344/19, s. 8 (2, 3); O. Reg. 383/21, s. 15.
+  text_sha256: 55e8d5b4ab28bc54e754f528785a0f37dd3033a127c55b4bc914fe4de52a1eff
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK743
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 76.11 (1)
+    heading: Trial List
+    heading_source_line: 1
+    text: 76.11 (1) This subrule, as it read on March 30, 2022, continues to apply to an action that was
+      set down for trial before March 31, 2022. O. Reg. 18/22, s. 13.
+    text_sha256: 9523d6a275bd843d4070e6eb3b5f6c9ae21d2629290ddf244355f56ed2a307f7
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 76.11 (2)
+    heading: Trial Record
+    heading_source_line: 3
+    text: (2) At least 10 days before the date fixed for trial, the party who set the action down for
+      trial shall serve a trial record on every party to the action and any counterclaim, crossclaim or
+      third party claim, and file the record with proof of service. O. Reg. 284/01, s. 25.
+    text_sha256: af3e259c9a0700334b7bff58771b465de9eda0aab379480480e1e388ec9d6446
+    source_lines:
+    - 4
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 76.11 (3)
+    text: '(3) Revoked: O. Reg. 344/19, s. 8 (1).'
+    text_sha256: f1ea815923ae67004de34d5f917c6abb76ce18b8c1f70a11bfc1d7e8ad88e309
+    source_lines:
+    - 5
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 76.11 (4)
+    text: (4) The trial record shall contain, in consecutively numbered pages arranged in the following
+      order,
+    text_sha256: f555b327517ad20415454328f164f41f0c58b077569e9f2cac48835da955d02d
+    source_lines:
+    - 6
+  - key: subrule-4.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-4
+    pinpoint: rule 76.11 (4) (a)
+    text: (a) a table of contents describing each document, including each exhibit, by its nature and
+      date and, in the case of an exhibit, by exhibit number or letter;
+    text_sha256: 45f892c1fc377f3dab3869d28167ff5d5264780d32bcc5d26c72106f10240c12
+    source_lines:
+    - 7
+  - key: subrule-4.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-4
+    pinpoint: rule 76.11 (4) (b)
+    text: (b) a copy of the pleadings, including those relating to any counterclaim, crossclaim or third
+      party claim;
+    text_sha256: a98ada9885e5ef77cc10b64216a0e591877ceef1243d49015293edd82dfb1140
+    source_lines:
+    - 8
+  - key: subrule-4.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-4
+    pinpoint: rule 76.11 (4) (c)
+    text: (c) a copy of any demand or order for particulars of a pleading and the particulars delivered
+      in response;
+    text_sha256: 7697049b259c4113a162ed64c14c47df125f1cec6a6892c299f7ef3d926f19b3
+    source_lines:
+    - 9
+  - key: subrule-4.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-4
+    pinpoint: rule 76.11 (4) (d)
+    text: (d) a copy of any order respecting the trial, including a copy of the trial management plan
+      approved by the pre-trial conference judge or associate judge;
+    text_sha256: 1b4df4f722ffc1333ea287aab6b003c333a170638782f5f15798ef4b9840a59c
+    source_lines:
+    - 10
+  - key: subrule-4.clause-e
+    kind: clause
+    label: (e)
+    parent_key: subrule-4
+    pinpoint: rule 76.11 (4) (e)
+    text: (e) a copy of all the affidavits, including any expert affidavits, served by all the parties
+      for use at trial; and
+    text_sha256: d0fcbcbc2eb6b21d31610a80688c6bfc8eec24dc1f1d48461283257d4698ceaf
+    source_lines:
+    - 11
+  - key: subrule-4.clause-f
+    kind: clause
+    label: (f)
+    parent_key: subrule-4
+    pinpoint: rule 76.11 (4) (f)
+    text: (f) a certificate stating that the trial record contains the documents described in clauses
+      (a) to (e) signed by,
+    text_sha256: c4473e7cf238f38a86b92b1b09d6413deb629c92984f567db2ab74ff09bd9a5a
+    source_lines:
+    - 12
+  - key: subrule-4.clause-f.subclause-i
+    kind: subclause
+    label: (i)
+    parent_key: subrule-4.clause-f
+    pinpoint: rule 76.11 (4) (f) (i)
+    text: (i) the lawyer of the party filing the trial record, or
+    text_sha256: 9ae86127f9609bce40d8cb22ded51ff42f20c5f8e644851cfee34cc6ce80b3a1
+    source_lines:
+    - 13
+  - key: subrule-4.clause-f.subclause-ii
+    kind: subclause
+    label: (ii)
+    parent_key: subrule-4.clause-f
+    pinpoint: rule 76.11 (4) (f) (ii)
+    text: (ii) if the party filing the trial record is acting in person, the party. O. Reg. 284/01, s.
+      25; O. Reg. 575/07, s. 1; O. Reg. 344/19, s. 8 (2, 3); O. Reg. 383/21, s. 15.
+    text_sha256: 77aeaf6993924012a067049088113f3d56bc46d9ecad0f24c6c665f50dc47b61
+    source_lines:
+    - 14
+- number: '76.12'
+  title: Summary Trial
+  order: 666
+  status: in_force
+  text: |-
+    Procedure
+    76.12 (1) A trial of an action under this Rule shall proceed as follows, subject to the trial management plan approved under clause 76.10 (5) (d):
+    1. Before the presentation of evidence, each party may make an opening statement.
+    2. The plaintiff may adduce evidence, including any expert evidence, by affidavit and under rule 31.11.
+    3. A party who is adverse in interest may cross-examine the deponent of any affidavit served by the plaintiff.
+    4. The plaintiff may conduct a re-examination of any deponent who is cross-examined under this subrule.
+    5. When any cross-examinations and re-examinations of the plaintiff’s deponents are concluded, the defendant may adduce evidence, including any expert evidence, by affidavit and under rule 31.11.
+    6. A party who is adverse in interest may cross-examine the deponent of any affidavit served by a defendant.
+    7. A defendant may conduct a re-examination of any deponent who is cross-examined under this subrule.
+    8. When any cross-examinations and re-examinations of the defendant’s deponents are concluded, the plaintiff may, with leave of the trial judge, adduce any proper reply evidence.
+    9. After the presentation of evidence, each party may make oral argument. O. Reg. 344/19, s. 9 (1).
+    (2) The trial judge may vary a time set out in the approved trial management plan, subject to the requirement that the duration of the trial not exceed five days. O. Reg. 344/19, s. 9 (1).
+    (3) A party who intends to examine or cross-examine the deponent of an affidavit at the trial shall, at least 10 days before the date fixed for trial, give notice of that intention to the party who filed the affidavit, who shall arrange for the deponent’s attendance at the trial. O. Reg. 284/01, s. 25; O. Reg. 438/08, s. 59 (2); O. Reg. 344/19, s. 9 (2).
+    Judgment after Trial
+    (4) The judge shall grant judgment after the conclusion of the trial. O. Reg. 344/19, s. 9 (3).
+  text_sha256: a23f7011e4f0e84fd12fd8916f81edf3bdecd9c1bcd64197d84b53582b2808bc
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK744
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 76.12 (1)
+    heading: Procedure
+    heading_source_line: 1
+    text: '76.12 (1) A trial of an action under this Rule shall proceed as follows, subject to the trial
+      management plan approved under clause 76.10 (5) (d):'
+    text_sha256: 80e5253b4a3e658f5c4e7e522437f76e7302528d300089125e9396e3d503a419
+    source_lines:
+    - 2
+  - key: subrule-1.paragraph-1
+    kind: paragraph
+    label: '1.'
+    parent_key: subrule-1
+    pinpoint: rule 76.12 (1), paragraph 1
+    text: 1. Before the presentation of evidence, each party may make an opening statement.
+    text_sha256: 72c4a6f7be1f1f9b36ec8646dccd9f1ff20b3a5043dc5e43ff227d7fb3b60537
+    source_lines:
+    - 3
+  - key: subrule-1.paragraph-2
+    kind: paragraph
+    label: '2.'
+    parent_key: subrule-1
+    pinpoint: rule 76.12 (1), paragraph 2
+    text: 2. The plaintiff may adduce evidence, including any expert evidence, by affidavit and under
+      rule 31.11.
+    text_sha256: fd2d2edca9ad9b219decb61192a0dbb43c19a84bb3658db7cc3ae1fed26fdc7c
+    source_lines:
+    - 4
+  - key: subrule-1.paragraph-3
+    kind: paragraph
+    label: '3.'
+    parent_key: subrule-1
+    pinpoint: rule 76.12 (1), paragraph 3
+    text: 3. A party who is adverse in interest may cross-examine the deponent of any affidavit served
+      by the plaintiff.
+    text_sha256: 15305929c6bcd93f3597ddb31380fb769580e1e83c956f9665e01c56f9213661
+    source_lines:
+    - 5
+  - key: subrule-1.paragraph-4
+    kind: paragraph
+    label: '4.'
+    parent_key: subrule-1
+    pinpoint: rule 76.12 (1), paragraph 4
+    text: 4. The plaintiff may conduct a re-examination of any deponent who is cross-examined under this
+      subrule.
+    text_sha256: a91a0dea54e906cbb600dfa03ed68fdefa3a298839abb7d057e1c1bfec0818a8
+    source_lines:
+    - 6
+  - key: subrule-1.paragraph-5
+    kind: paragraph
+    label: '5.'
+    parent_key: subrule-1
+    pinpoint: rule 76.12 (1), paragraph 5
+    text: 5. When any cross-examinations and re-examinations of the plaintiff’s deponents are concluded,
+      the defendant may adduce evidence, including any expert evidence, by affidavit and under rule 31.11.
+    text_sha256: 529688aa4bb316b0a1ae16b48965a9288ce46a6db8c1ffd59af7cba06f173652
+    source_lines:
+    - 7
+  - key: subrule-1.paragraph-6
+    kind: paragraph
+    label: '6.'
+    parent_key: subrule-1
+    pinpoint: rule 76.12 (1), paragraph 6
+    text: 6. A party who is adverse in interest may cross-examine the deponent of any affidavit served
+      by a defendant.
+    text_sha256: 1a8dcbf8354adf34ab0d1c5c17c03d2737d904ab98b7b026966a1565784e9a39
+    source_lines:
+    - 8
+  - key: subrule-1.paragraph-7
+    kind: paragraph
+    label: '7.'
+    parent_key: subrule-1
+    pinpoint: rule 76.12 (1), paragraph 7
+    text: 7. A defendant may conduct a re-examination of any deponent who is cross-examined under this
+      subrule.
+    text_sha256: 47df808e4ce8ff560da4ec6f9969e263d6ab40c60f07a4d9a006ab33412e3ecd
+    source_lines:
+    - 9
+  - key: subrule-1.paragraph-8
+    kind: paragraph
+    label: '8.'
+    parent_key: subrule-1
+    pinpoint: rule 76.12 (1), paragraph 8
+    text: 8. When any cross-examinations and re-examinations of the defendant’s deponents are concluded,
+      the plaintiff may, with leave of the trial judge, adduce any proper reply evidence.
+    text_sha256: 305081ec5134bfd238ae9c1c60542c27be29333c09d0310c39e1967362393d4e
+    source_lines:
+    - 10
+  - key: subrule-1.paragraph-9
+    kind: paragraph
+    label: '9.'
+    parent_key: subrule-1
+    pinpoint: rule 76.12 (1), paragraph 9
+    text: 9. After the presentation of evidence, each party may make oral argument. O. Reg. 344/19, s.
+      9 (1).
+    text_sha256: 8015213a6edc88bdd79052a8b616f71f8ceba7167c6b088560567501aa86f930
+    source_lines:
+    - 11
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 76.12 (2)
+    text: (2) The trial judge may vary a time set out in the approved trial management plan, subject to
+      the requirement that the duration of the trial not exceed five days. O. Reg. 344/19, s. 9 (1).
+    text_sha256: d9f293e07e136efe4d815839ebbb2c315b03fabc78945cf7275a25a01a734ba3
+    source_lines:
+    - 12
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 76.12 (3)
+    text: (3) A party who intends to examine or cross-examine the deponent of an affidavit at the trial
+      shall, at least 10 days before the date fixed for trial, give notice of that intention to the party
+      who filed the affidavit, who shall arrange for the deponent’s attendance at the trial. O. Reg. 284/01,
+      s. 25; O. Reg. 438/08, s. 59 (2); O. Reg. 344/19, s. 9 (2).
+    text_sha256: f487cb6f0329b4e5f3d828db10db1196527c25eb6fce3908e8d271c2fbea9816
+    source_lines:
+    - 13
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 76.12 (4)
+    heading: Judgment after Trial
+    heading_source_line: 14
+    text: (4) The judge shall grant judgment after the conclusion of the trial. O. Reg. 344/19, s. 9 (3).
+    text_sha256: 965296db5dc9ec138ef3414359cf9b6b9c950ff83402edb16ad289f46a8dde10
+    source_lines:
+    - 15
+- number: 76.12.1
+  title: Limits on Costs and Disbursements Awards
+  order: 667
+  status: in_force
+  text: |-
+    Limits
+    76.12.1 (1) Except as provided for under rule 76.13 or an Act, no party to an action under this Rule may recover costs exceeding $50,000 or disbursements exceeding $25,000, exclusive of harmonized sales tax (HST). O. Reg. 344/19, s. 10.
+    Transition
+    (2) Subrule (1) does not apply in the case of an action that was commenced before January 1, 2020. O. Reg. 344/19, s. 10.
+  text_sha256: 1808b7bc9fd984d0b0f1007f2dbbd1f23a46ff74c8ef2a018b8d5f204eddcf97
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK745
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 76.12.1 (1)
+    heading: Limits
+    heading_source_line: 1
+    text: 76.12.1 (1) Except as provided for under rule 76.13 or an Act, no party to an action under this
+      Rule may recover costs exceeding $50,000 or disbursements exceeding $25,000, exclusive of harmonized
+      sales tax (HST). O. Reg. 344/19, s. 10.
+    text_sha256: 5364e2e3e28ce95d0c623517f9aaa305d0c0101ffd12baf3a876620dd73b779a
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 76.12.1 (2)
+    heading: Transition
+    heading_source_line: 3
+    text: (2) Subrule (1) does not apply in the case of an action that was commenced before January 1,
+      2020. O. Reg. 344/19, s. 10.
+    text_sha256: 418a7498b6aa24dd9eda10485b7e2508898905bb749f3c637444ed981503fbfd
+    source_lines:
+    - 4
+- number: '76.13'
+  title: Costs Consequences
+  order: 668
+  status: in_force
+  text: |-
+    Opting In
+    76.13 (1) Regardless of the outcome of the action, if this Rule applies as the result of amendment of the pleadings under subrule 76.02 (7), the party whose pleadings are amended shall pay, on a substantial indemnity basis, the costs incurred by the opposing party up to the date of the amendment that would not have been incurred had the claim originally complied with subrule 76.02 (1), (2) or (2.1), unless the court orders otherwise. O. Reg. 284/01, s. 25; O. Reg. 132/04, s. 19 (1).
+    Plaintiff Denied Costs
+    (2) Subrules (3) to (10) apply to a plaintiff who obtains a judgment that satisfies the following conditions:
+    1. The judgment awards exclusively one or more of the following:
+    i. Money.
+    ii. Real property.
+    iii. Personal property.
+    2. The total of the following amounts is $200,000 or less, exclusive of interest and costs:
+    i. The amount of money awarded, if any.
+    ii. The fair market value of any real property and of any personal property awarded, as at the date the action is commenced. O. Reg. 284/01, s. 25; O. Reg. 438/08, s. 60 (1); O. Reg. 344/19, s. 11 (1).
+    (3) The plaintiff shall not recover any costs unless,
+    (a) the action was proceeding under this Rule at the commencement of the trial; or
+    (b) the court is satisfied that it was reasonable for the plaintiff,
+    (i) to have commenced and continued the action under the ordinary procedure, or
+    (ii) to have allowed the action to be continued under the ordinary procedure by not abandoning claims or parts of claims that do not comply with subrule 76.02 (1), (2) or (2.1). O. Reg. 206/02, s. 20; O. Reg. 132/04, s. 19 (2); O. Reg. 438/08, s. 60 (2).
+    (4) Subrule (3) applies despite subrule 49.10 (1) (plaintiff’s offer to settle). O. Reg. 284/01, s. 25.
+    (5) Subrule (3) does not apply if this Rule was unavailable because of the counterclaim, crossclaim or third party claim of another party. O. Reg. 284/01, s. 25.
+    Plaintiff may be Ordered to Pay Defendant’s Costs
+    (6) The plaintiff may, in the trial judge’s discretion, be ordered to pay all or part of the defendant’s costs, including substantial indemnity costs, in addition to any costs the plaintiff is required to pay under subrule 49.10 (2) (defendant’s offer to settle). O. Reg. 284/01, s. 25.
+    Defendant Objecting to Simplified Procedure
+    (7) In an action that includes a claim for real or personal property, if the defendant objected to proceeding under this Rule on the ground that the property’s fair market value exceeded $200,000 at the date the action was commenced and the court finds the value did not exceed that amount at that date, the defendant shall pay, on a substantial indemnity basis, the costs incurred by the plaintiff that would not have been incurred had the claim originally complied with subrule 76.02 (1), (2) or (2.1), unless the court orders otherwise. O. Reg. 284/01, s. 25; O. Reg. 132/04, s. 19 (3); O. Reg. 438/08, s. 60 (3); O. Reg. 344/19, s. 11 (2).
+    Burden of Proof
+    (8) The burden of proving that the fair market value of the real or personal property at the date of commencement of the action was $200,000 or less is on the plaintiff. O. Reg. 284/01, s. 25; O. Reg. 438/08, s. 60 (4); O. Reg. 344/19, s. 11 (3).
+    Counterclaims, Crossclaims and Third Party Claims
+    (9) Subrules (1) to (8) apply, with necessary modifications, to counterclaims, crossclaims and third party claims. O. Reg. 284/01, s. 25.
+    Transition
+    (10) In the case of an action that was commenced on or after January 1, 2002 and before January 1, 2010, subrules (2), (7) and (8) apply as if “$200,000” read “$50,000”. O. Reg. 344/19, s. 11 (4).
+    (11) In the case of an action that was commenced on or after January 1, 2010 and before January 1, 2020, subrules (2), (7) and (8) apply as if “$200,000” read “$100,000”. O. Reg. 344/19, s. 11 (4).
+  text_sha256: b5f01c2de103a7a6c4a591ed1e9ee3e9712a66a82be21700d0a50ced93f75fec
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK746
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 76.13 (1)
+    heading: Opting In
+    heading_source_line: 1
+    text: 76.13 (1) Regardless of the outcome of the action, if this Rule applies as the result of amendment
+      of the pleadings under subrule 76.02 (7), the party whose pleadings are amended shall pay, on a
+      substantial indemnity basis, the costs incurred by the opposing party up to the date of the amendment
+      that would not have been incurred had the claim originally complied with subrule 76.02 (1), (2)
+      or (2.1), unless the court orders otherwise. O. Reg. 284/01, s. 25; O. Reg. 132/04, s. 19 (1).
+    text_sha256: 4c71232e2f91924a9fdd02eb3abb0f16b7203bb6cfd9405c1eac1341a7354885
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 76.13 (2)
+    heading: Plaintiff Denied Costs
+    heading_source_line: 3
+    text: '(2) Subrules (3) to (10) apply to a plaintiff who obtains a judgment that satisfies the following
+      conditions:'
+    text_sha256: 590aa4b2596946c8ae41925c05329979c9b311bf104e2e4ea4c4b04b0ff3e143
+    source_lines:
+    - 4
+  - key: subrule-2.paragraph-1
+    kind: paragraph
+    label: '1.'
+    parent_key: subrule-2
+    pinpoint: rule 76.13 (2), paragraph 1
+    text: '1. The judgment awards exclusively one or more of the following:'
+    text_sha256: e34f07056a291597617706278fab8d8498e187d3fe758d32f6d55cd69afc751d
+    source_lines:
+    - 5
+  - key: subrule-2.paragraph-1.paragraph-i
+    kind: paragraph
+    label: i.
+    parent_key: subrule-2.paragraph-1
+    pinpoint: rule 76.13 (2), paragraph 1/i
+    text: i. Money.
+    text_sha256: 86a4ab1581e39fe6f28d8fb825067a83ea84a137d041913158e6b6e1f4b1bfb9
+    source_lines:
+    - 6
+  - key: subrule-2.paragraph-1.paragraph-ii
+    kind: paragraph
+    label: ii.
+    parent_key: subrule-2.paragraph-1
+    pinpoint: rule 76.13 (2), paragraph 1/ii
+    text: ii. Real property.
+    text_sha256: 0bb6cacff7ab0c0de4ab89e13de4603c0c519db9662820b5d28d5c3d0db08432
+    source_lines:
+    - 7
+  - key: subrule-2.paragraph-1.paragraph-iii
+    kind: paragraph
+    label: iii.
+    parent_key: subrule-2.paragraph-1
+    pinpoint: rule 76.13 (2), paragraph 1/iii
+    text: iii. Personal property.
+    text_sha256: 66542aa345f9e04ce8bdc77648f2837fc900dddc4bf94bf403adb9b9dcffe14a
+    source_lines:
+    - 8
+  - key: subrule-2.paragraph-2
+    kind: paragraph
+    label: '2.'
+    parent_key: subrule-2
+    pinpoint: rule 76.13 (2), paragraph 2
+    text: '2. The total of the following amounts is $200,000 or less, exclusive of interest and costs:'
+    text_sha256: 30e92481c382584abba55714f7c6082a0a9148ce42f5ffa9d640acc8c9e54c66
+    source_lines:
+    - 9
+  - key: subrule-2.paragraph-2.paragraph-i
+    kind: paragraph
+    label: i.
+    parent_key: subrule-2.paragraph-2
+    pinpoint: rule 76.13 (2), paragraph 2/i
+    text: i. The amount of money awarded, if any.
+    text_sha256: 4089dd27c92b31d8718a8e546051883dc9b6499b65b4c94b2629378bb6706da3
+    source_lines:
+    - 10
+  - key: subrule-2.paragraph-2.paragraph-ii
+    kind: paragraph
+    label: ii.
+    parent_key: subrule-2.paragraph-2
+    pinpoint: rule 76.13 (2), paragraph 2/ii
+    text: ii. The fair market value of any real property and of any personal property awarded, as at the
+      date the action is commenced. O. Reg. 284/01, s. 25; O. Reg. 438/08, s. 60 (1); O. Reg. 344/19,
+      s. 11 (1).
+    text_sha256: 6689f224be054aac2905ecb51bd55c81f1947d2a38cdf5f6ad344401b8731617
+    source_lines:
+    - 11
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 76.13 (3)
+    text: (3) The plaintiff shall not recover any costs unless,
+    text_sha256: 719fbc2221cb7197221f8879804f3d8a2d970ee29248c4da3281113acb5697d2
+    source_lines:
+    - 12
+  - key: subrule-3.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-3
+    pinpoint: rule 76.13 (3) (a)
+    text: (a) the action was proceeding under this Rule at the commencement of the trial; or
+    text_sha256: b9e5f08c24c97fe2b8ee4fb7d0173d93a65d4cb7c1d5283a7335965fa06b9ccb
+    source_lines:
+    - 13
+  - key: subrule-3.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-3
+    pinpoint: rule 76.13 (3) (b)
+    text: (b) the court is satisfied that it was reasonable for the plaintiff,
+    text_sha256: eabdf29b14c3c872e15c7f955514421a959bf72f41a0deeb05f0c81f2fdcbba9
+    source_lines:
+    - 14
+  - key: subrule-3.clause-b.subclause-i
+    kind: subclause
+    label: (i)
+    parent_key: subrule-3.clause-b
+    pinpoint: rule 76.13 (3) (b) (i)
+    text: (i) to have commenced and continued the action under the ordinary procedure, or
+    text_sha256: c46b9201bdc9d5ab1b80be2b4707c1f31cb7a526ba0e73813643ca39d7e0f17b
+    source_lines:
+    - 15
+  - key: subrule-3.clause-b.subclause-ii
+    kind: subclause
+    label: (ii)
+    parent_key: subrule-3.clause-b
+    pinpoint: rule 76.13 (3) (b) (ii)
+    text: (ii) to have allowed the action to be continued under the ordinary procedure by not abandoning
+      claims or parts of claims that do not comply with subrule 76.02 (1), (2) or (2.1). O. Reg. 206/02,
+      s. 20; O. Reg. 132/04, s. 19 (2); O. Reg. 438/08, s. 60 (2).
+    text_sha256: a5ea1030705c0e6be23c5f378251ce703deffeae4eb49a8debbb2d4164f59267
+    source_lines:
+    - 16
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 76.13 (4)
+    text: (4) Subrule (3) applies despite subrule 49.10 (1) (plaintiff’s offer to settle). O. Reg. 284/01,
+      s. 25.
+    text_sha256: 98a7d0a7ba3550c64123d4f0c50e33abc258715bf6b2333cfdd848e2d19af1cf
+    source_lines:
+    - 17
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 76.13 (5)
+    text: (5) Subrule (3) does not apply if this Rule was unavailable because of the counterclaim, crossclaim
+      or third party claim of another party. O. Reg. 284/01, s. 25.
+    text_sha256: 8895d29123339a6d8c13e7e85fa773ca839825063c560fda9321a396e192c671
+    source_lines:
+    - 18
+  - key: subrule-6
+    kind: subrule
+    label: (6)
+    pinpoint: rule 76.13 (6)
+    heading: Plaintiff may be Ordered to Pay Defendant’s Costs
+    heading_source_line: 19
+    text: (6) The plaintiff may, in the trial judge’s discretion, be ordered to pay all or part of the
+      defendant’s costs, including substantial indemnity costs, in addition to any costs the plaintiff
+      is required to pay under subrule 49.10 (2) (defendant’s offer to settle). O. Reg. 284/01, s. 25.
+    text_sha256: a2f679607ca4cff44aa50b33910225e674b0b01454571ba0ad284e39737c7e6d
+    source_lines:
+    - 20
+  - key: subrule-7
+    kind: subrule
+    label: (7)
+    pinpoint: rule 76.13 (7)
+    heading: Defendant Objecting to Simplified Procedure
+    heading_source_line: 21
+    text: (7) In an action that includes a claim for real or personal property, if the defendant objected
+      to proceeding under this Rule on the ground that the property’s fair market value exceeded $200,000
+      at the date the action was commenced and the court finds the value did not exceed that amount at
+      that date, the defendant shall pay, on a substantial indemnity basis, the costs incurred by the
+      plaintiff that would not have been incurred had the claim originally complied with subrule 76.02
+      (1), (2) or (2.1), unless the court orders otherwise. O. Reg. 284/01, s. 25; O. Reg. 132/04, s.
+      19 (3); O. Reg. 438/08, s. 60 (3); O. Reg. 344/19, s. 11 (2).
+    text_sha256: aa6e94bb7d00f123f237769feb63bf63735cb28063f4bfe4527be67542ccd1d1
+    source_lines:
+    - 22
+  - key: subrule-8
+    kind: subrule
+    label: (8)
+    pinpoint: rule 76.13 (8)
+    heading: Burden of Proof
+    heading_source_line: 23
+    text: (8) The burden of proving that the fair market value of the real or personal property at the
+      date of commencement of the action was $200,000 or less is on the plaintiff. O. Reg. 284/01, s.
+      25; O. Reg. 438/08, s. 60 (4); O. Reg. 344/19, s. 11 (3).
+    text_sha256: c807b0b3eac4239d82a591f229dbb2b6220706417cae31bb214c409d7d3e7e52
+    source_lines:
+    - 24
+  - key: subrule-9
+    kind: subrule
+    label: (9)
+    pinpoint: rule 76.13 (9)
+    heading: Counterclaims, Crossclaims and Third Party Claims
+    heading_source_line: 25
+    text: (9) Subrules (1) to (8) apply, with necessary modifications, to counterclaims, crossclaims and
+      third party claims. O. Reg. 284/01, s. 25.
+    text_sha256: 87cff0f1dbccadb54ed658a9653866328edfdda502f08295c369796fdfc34f9a
+    source_lines:
+    - 26
+  - key: subrule-10
+    kind: subrule
+    label: (10)
+    pinpoint: rule 76.13 (10)
+    heading: Transition
+    heading_source_line: 27
+    text: (10) In the case of an action that was commenced on or after January 1, 2002 and before January
+      1, 2010, subrules (2), (7) and (8) apply as if “$200,000” read “$50,000”. O. Reg. 344/19, s. 11
+      (4).
+    text_sha256: d0655aeeb17ced73d3e25b5cd3c61d339ab20b1f9751e488007c65014e7f0a89
+    source_lines:
+    - 28
+  - key: subrule-11
+    kind: subrule
+    label: (11)
+    pinpoint: rule 76.13 (11)
+    text: (11) In the case of an action that was commenced on or after January 1, 2010 and before January
+      1, 2020, subrules (2), (7) and (8) apply as if “$200,000” read “$100,000”. O. Reg. 344/19, s. 11
+      (4).
+    text_sha256: 17958991a9385be9e43093b4e3103ba84bde12d2a58a86925702ec03ed6f8a7f
+    source_lines:
+    - 29
+- number: '76.14'
+  title: Transition — Jury Trials
+  order: 669
+  status: in_force
+  text: 76.14 Clauses 76.01 (1) (d), 76.02 (5) (e) and 76.02 (7) (c) and rule 76.02.1 do not apply to
+    an action in respect of which a jury notice has been delivered before January 1, 2020. O. Reg. 344/19,
+    s. 12.
+  text_sha256: 25eef61d24fb697f1143de6f55ff0d1a7e5c765edcc4e540459fa42845faa865
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK747
+as_of_date: 2026-09-01
+verified_on: 2026-09-03
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK732

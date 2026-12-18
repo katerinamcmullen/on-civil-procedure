@@ -1,0 +1,63 @@
+issue_id: issue.future-damages-and-prejudgment-interest
+name: Future damages and prejudgment interest rates
+scope: >-
+  The discount-rate and gross-up rules for future pecuniary damages and the
+  stated prejudgment interest rate for personal-injury non-pecuniary loss under
+  Rules 53.09 and 53.10.
+aliases:
+  - Rule 53.09 Future Pecuniary Damages
+  - Rule 53.10 Prejudgment Interest
+stages:
+  - trial
+  - damages assessment
+postures:
+  - an award includes future pecuniary damages
+  - the first fifteen years and a later award period must be distinguished
+  - an income-tax gross-up is being calculated
+  - a trial began before January 1, 2014
+  - prejudgment interest is sought for non-pecuniary personal-injury damages
+entry_cues:
+  - Rule 53.09 future pecuniary damages discount rate
+  - Rule 53.09 income-tax gross-up
+  - Rule 53.10 five per cent prejudgment interest
+governing_tests:
+  - Does the award concern future pecuniary damages?
+  - Is the period within the first 15 years after trial starts or later?
+  - Is an amount being included to offset tax on investment income from the award?
+  - Did the trial commence before January 1, 2014?
+  - Are the damages for non-pecuniary loss in a personal-injury action?
+factual_forks:
+  - The future-damages discount rule separates the first 15 years from later years.
+  - The first-period real rate is subject to a zero floor and specified rounding.
+  - The gross-up uses a fixed-income assumption and a nominal/real-rate formula.
+  - A transition preserves the prior Rule 53.09 for trials begun before 2014.
+  - Rule 53.10 states a five per cent annual rate for its defined damages category.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.trial-and-evidence
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-53.09
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-53.10
+completeness_items:
+  - The two discount-rate periods under subrule 53.09 (1).
+  - The fixed-income assumption and gross-up formula under subrule 53.09 (2).
+  - The transition and government-posted-rate provisions in subrules 53.09 (3) and (4).
+  - The prejudgment interest rate stated by Rule 53.10.
+limits:
+  - >-
+    This room does not determine whether damages are pecuniary or
+    non-pecuniary, calculate an award, select financial observations, perform
+    rounding, calculate a gross-up, or calculate prejudgment interest.
+  - >-
+    It does not determine how other legislation or an order affects interest,
+    establish a trial start date, or verify a currently posted rate beyond the
+    Rule 53 source record.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK517

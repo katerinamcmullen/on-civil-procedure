@@ -1,0 +1,280 @@
+rule_group_id: rule-group.rules-24
+authority_id: authority.rules-of-civil-procedure
+number: '24'
+title: DISMISSAL OF ACTION FOR DELAY
+order: 29
+status: in_force
+official_locator: https://www.ontario.ca/laws/regulation/900194#BK199
+provisions:
+- number: '24.01'
+  title: Where Available
+  order: 171
+  status: in_force
+  text: |-
+    24.01 (1) A defendant who is not in default under these rules or an order of the court may move to have an action dismissed for delay where the plaintiff has failed,
+    (a) to serve the statement of claim on all the defendants within the prescribed time;
+    (b) to have noted in default any defendant who has failed to deliver a statement of defence, within thirty days after the default;
+    (c) to set the action down for trial within six months after the close of pleadings; or
+    (d) Revoked: R.R.O. 1990. Reg. 194, r. 24.01 (2).
+    (e) to move for leave to restore to a trial list an action that has been struck off the trial list, within thirty days after the action was struck off. R.R.O. 1990, Reg. 194, r. 24.01; R.R.O. 1990, Reg. 194, r. 24.01 (2); O. Reg. 770/92, s. 7; O. Reg. 533/95, s. 4 (1).
+    (2) The court shall, subject to subrule 24.02 (2), dismiss an action for delay if either of the circumstances described in paragraphs 1 and 2 of subrule 48.14 (1) applies to the action, unless the plaintiff demonstrates that dismissal of the action would be unjust. O. Reg. 259/14, s. 6.
+  text_sha256: dd52288be6385830b84f6ce32ad6debbceacbbe63e975ade1eb7f19dda694740
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK200
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 24.01 (1)
+    text: 24.01 (1) A defendant who is not in default under these rules or an order of the court may move
+      to have an action dismissed for delay where the plaintiff has failed,
+    text_sha256: d30c8f5dee85f5a66f51e1b74f78636a83bff4746b43174f12db76e32609177d
+    source_lines:
+    - 1
+  - key: subrule-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1
+    pinpoint: rule 24.01 (1) (a)
+    text: (a) to serve the statement of claim on all the defendants within the prescribed time;
+    text_sha256: 78c5afa3920d70f979c2ca8b0b757df3939c230a53874dcfc00b7d495f47824e
+    source_lines:
+    - 2
+  - key: subrule-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1
+    pinpoint: rule 24.01 (1) (b)
+    text: (b) to have noted in default any defendant who has failed to deliver a statement of defence,
+      within thirty days after the default;
+    text_sha256: 2fb926d0ba30219f81fc106d99ea2d67987a60056d1331d3cd3db59cc2aa11fa
+    source_lines:
+    - 3
+  - key: subrule-1.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-1
+    pinpoint: rule 24.01 (1) (c)
+    text: (c) to set the action down for trial within six months after the close of pleadings; or
+    text_sha256: 7f7d6a4127225ca9b3c4f93ea46c18d32383e2c29499d87e49bc1ca7b8a3bbb0
+    source_lines:
+    - 4
+  - key: subrule-1.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-1
+    pinpoint: rule 24.01 (1) (d)
+    text: '(d) Revoked: R.R.O. 1990. Reg. 194, r. 24.01 (2).'
+    text_sha256: 3fa4fcf4aa92d373bcd967c2b74bba14c84e2eca9c79290028e4f09d33adc7dd
+    source_lines:
+    - 5
+  - key: subrule-1.clause-e
+    kind: clause
+    label: (e)
+    parent_key: subrule-1
+    pinpoint: rule 24.01 (1) (e)
+    text: (e) to move for leave to restore to a trial list an action that has been struck off the trial
+      list, within thirty days after the action was struck off. R.R.O. 1990, Reg. 194, r. 24.01; R.R.O.
+      1990, Reg. 194, r. 24.01 (2); O. Reg. 770/92, s. 7; O. Reg. 533/95, s. 4 (1).
+    text_sha256: 97cf1969ce218aa8748a1dc92afead6e3905be3c404abd4305fb01d891525689
+    source_lines:
+    - 6
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 24.01 (2)
+    text: (2) The court shall, subject to subrule 24.02 (2), dismiss an action for delay if either of
+      the circumstances described in paragraphs 1 and 2 of subrule 48.14 (1) applies to the action, unless
+      the plaintiff demonstrates that dismissal of the action would be unjust. O. Reg. 259/14, s. 6.
+    text_sha256: 2feeafe05d926c16f56355d0f68cd9e3bbbf3ecac4e409c00886623b656a620b
+    source_lines:
+    - 7
+- number: '24.02'
+  title: Where plaintiff under disability
+  order: 172
+  status: in_force
+  text: |-
+    24.02 (1) Where the plaintiff is under disability, notice of a motion to dismiss an action for delay shall be served on the plaintiff’s litigation guardian and, if the litigation guardian is not the Children’s Lawyer or the Public Guardian and Trustee,
+    (a) on the Children’s Lawyer, if the plaintiff is a minor; or
+    (b) on the Public Guardian and Trustee, in any other case. O. Reg. 259/14, s. 7.
+    No Order Without Confirmation
+    (2) Where the Children’s Lawyer or the Public Guardian and Trustee has been served under subrule (1) but is not the plaintiff’s litigation guardian, the action may be dismissed under this Rule only if the Children’s Lawyer or the Public Guardian and Trustee, as the case may be, confirms to the court that he or she was served and takes no position on the dismissal, unless a judge orders otherwise. O. Reg. 259/14, s. 7.
+  text_sha256: af2904cc85d642717a39d274e308f97e26c8c58bfaa5e8551bc05267cb42d093
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK201
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 24.02 (1)
+    text: 24.02 (1) Where the plaintiff is under disability, notice of a motion to dismiss an action for
+      delay shall be served on the plaintiff’s litigation guardian and, if the litigation guardian is
+      not the Children’s Lawyer or the Public Guardian and Trustee,
+    text_sha256: 74008f9b626aee0e54a396355f6775ee2fd32905647980f3fb4c43aa03644105
+    source_lines:
+    - 1
+  - key: subrule-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1
+    pinpoint: rule 24.02 (1) (a)
+    text: (a) on the Children’s Lawyer, if the plaintiff is a minor; or
+    text_sha256: ffcdbf4dbdbf5b6fb9a68e478fb485128cff574dd7ad6daba13ab20cf2acf373
+    source_lines:
+    - 2
+  - key: subrule-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1
+    pinpoint: rule 24.02 (1) (b)
+    text: (b) on the Public Guardian and Trustee, in any other case. O. Reg. 259/14, s. 7.
+    text_sha256: 04d15faeb4f340a420b585485f1c23d2469a453724c023dc93d3e42e48ab64ad
+    source_lines:
+    - 3
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 24.02 (2)
+    heading: No Order Without Confirmation
+    heading_source_line: 4
+    text: (2) Where the Children’s Lawyer or the Public Guardian and Trustee has been served under subrule
+      (1) but is not the plaintiff’s litigation guardian, the action may be dismissed under this Rule
+      only if the Children’s Lawyer or the Public Guardian and Trustee, as the case may be, confirms to
+      the court that he or she was served and takes no position on the dismissal, unless a judge orders
+      otherwise. O. Reg. 259/14, s. 7.
+    text_sha256: 3c77cc308ae9a6a989e3ec9f54fcbd28045560f9bc344130c9b8c33ef1c95fee
+    source_lines:
+    - 5
+- number: 24.02.1
+  title: Notice of Order
+  order: 173
+  status: in_force
+  text: 24.02.1 If the defendant is successful on the motion to dismiss an action for delay, the defendant
+    shall serve a copy of the order dismissing the action on every defendant to the action who has crossclaimed
+    against him or her. O. Reg. 394/09, s. 9.
+  text_sha256: 6f58f20dfc0b4c88a220b626ab62c1adfbe89e3882334d2a1584a492e55ccf84
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK202
+- number: '24.03'
+  title: Effect of Dismissal on Counterclaim
+  order: 174
+  status: in_force
+  text: 24.03 Where an action against a defendant who has counterclaimed is dismissed for delay, the defendant
+    may within thirty days after the dismissal deliver a notice of election to proceed with the counterclaim
+    (Form 23B), and if the defendant fails to do so, the counterclaim shall be deemed to be discontinued
+    without costs. R.R.O. 1990, Reg. 194, r. 24.03.
+  text_sha256: a4664861cbd8355d441b60bc43ddc0b9bc3403b845279b1ffcf29269e2da16a8
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK203
+- number: '24.04'
+  title: Effect of Dismissal on Crossclaim or Third Party Claim
+  order: 175
+  status: in_force
+  text: |-
+    24.04 (1) Unless the court orders otherwise, where an action against a defendant who has crossclaimed or made a third party claim is dismissed for delay, the crossclaim or third party claim shall be deemed to be dismissed. O. Reg. 394/09, s. 10 (1).
+    (1.1) Where an action against a defendant against whom a crossclaim has been made is dismissed for delay, the crossclaim shall be deemed to be dismissed thirty days after a copy of the order dismissing the action is served on the crossclaiming defendant under rule 24.02.1, unless the court orders otherwise during the thirty-day period. O. Reg. 394/09, s. 10 (1).
+    Effect of deemed dismissal on subsequent action
+    (2) A deemed dismissal under this rule is not a defence to a subsequent action unless the order dismissing the action provides otherwise. O. Reg. 770/92, s. 8; O. Reg. 394/09, s. 10 (2).
+  text_sha256: 62fe6d523321c3e98a3c2f74a3c8046914e2905bcf3f4161818235420b0acdb2
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK204
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 24.04 (1)
+    text: 24.04 (1) Unless the court orders otherwise, where an action against a defendant who has crossclaimed
+      or made a third party claim is dismissed for delay, the crossclaim or third party claim shall be
+      deemed to be dismissed. O. Reg. 394/09, s. 10 (1).
+    text_sha256: 14ce2dc5263551c17589de5f34a3d56ca8f2552d560e0fbfd9faaaa96c6f5fae
+    source_lines:
+    - 1
+  - key: subrule-1-1
+    kind: subrule
+    label: (1.1)
+    pinpoint: rule 24.04 (1.1)
+    text: (1.1) Where an action against a defendant against whom a crossclaim has been made is dismissed
+      for delay, the crossclaim shall be deemed to be dismissed thirty days after a copy of the order
+      dismissing the action is served on the crossclaiming defendant under rule 24.02.1, unless the court
+      orders otherwise during the thirty-day period. O. Reg. 394/09, s. 10 (1).
+    text_sha256: 72615925cc00656515bcaee0a8cc0736dd2a155a3775c09223f0a73a87556ccc
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 24.04 (2)
+    heading: Effect of deemed dismissal on subsequent action
+    heading_source_line: 3
+    text: (2) A deemed dismissal under this rule is not a defence to a subsequent action unless the order
+      dismissing the action provides otherwise. O. Reg. 770/92, s. 8; O. Reg. 394/09, s. 10 (2).
+    text_sha256: 6b8f1cc52b40bfb52b5183b0d64ea171ecaec23743d8c0764af3f88d6db8236f
+    source_lines:
+    - 4
+- number: '24.05'
+  title: Effect on Subsequent Action
+  order: 176
+  status: in_force
+  text: |-
+    24.05 (1) The dismissal of an action for delay is not a defence to a subsequent action unless the order dismissing the action provides otherwise. R.R.O. 1990, Reg. 194, r. 24.05 (1).
+    (2) Where a plaintiff’s action has been dismissed for delay with costs, and another action involving the same subject matter is subsequently brought between the same parties or their representatives or successors in interest before payment of the costs of the dismissed action, the court may order a stay of the subsequent action until the costs of the dismissed action have been paid. R.R.O. 1990, Reg. 194, r. 24.05 (2).
+  text_sha256: 1a1983512649a7abb647df6844e75067d7c60febe0b350b5dbe26064633cbf52
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK205
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 24.05 (1)
+    text: 24.05 (1) The dismissal of an action for delay is not a defence to a subsequent action unless
+      the order dismissing the action provides otherwise. R.R.O. 1990, Reg. 194, r. 24.05 (1).
+    text_sha256: a9a08e1282a6c36457554a8dfdd20a1de87e525bf2e666a5d5e67efd1b55a697
+    source_lines:
+    - 1
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 24.05 (2)
+    text: (2) Where a plaintiff’s action has been dismissed for delay with costs, and another action involving
+      the same subject matter is subsequently brought between the same parties or their representatives
+      or successors in interest before payment of the costs of the dismissed action, the court may order
+      a stay of the subsequent action until the costs of the dismissed action have been paid. R.R.O. 1990,
+      Reg. 194, r. 24.05 (2).
+    text_sha256: 93faeee53e73097b0deb53ec69b865ac5a75832da7ea143637883ea9799dd973
+    source_lines:
+    - 2
+- number: 24.05.1
+  title: Costs of Dismissal, Deemed Dismissal
+  order: 177
+  status: in_force
+  text: |-
+    24.05.1 (1) If an action is dismissed for delay, any party to the action may, within thirty days after the dismissal, make a motion respecting the costs of the action. O. Reg. 394/09, s. 11.
+    (2) If a crossclaim or third party claim is deemed to be dismissed, any party to the crossclaim or third party claim may, within thirty days after the deemed dismissal, make a motion respecting the costs of the crossclaim or third party claim. O. Reg. 394/09, s. 11.
+  text_sha256: 556bf5bed32662fe09e92883967557f8a4e1ac434f17f704c3f1b20d654f2bee
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK206
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 24.05.1 (1)
+    text: 24.05.1 (1) If an action is dismissed for delay, any party to the action may, within thirty
+      days after the dismissal, make a motion respecting the costs of the action. O. Reg. 394/09, s. 11.
+    text_sha256: 2199efe55f3882a42baad4adc00924924e54b9667c43d85418292374094a3f16
+    source_lines:
+    - 1
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 24.05.1 (2)
+    text: (2) If a crossclaim or third party claim is deemed to be dismissed, any party to the crossclaim
+      or third party claim may, within thirty days after the deemed dismissal, make a motion respecting
+      the costs of the crossclaim or third party claim. O. Reg. 394/09, s. 11.
+    text_sha256: f28deda5957660718047c27a839edc3196b4a00a332e3e890ceeacf96507c0c5
+    source_lines:
+    - 2
+- number: '24.06'
+  title: Application to Counterclaims, Crossclaims and Third Party Claims
+  order: 178
+  status: in_force
+  text: 24.06 Rules 24.01 to 24.05.1 apply, with necessary modifications, to counterclaims, crossclaims
+    and third party claims. R.R.O. 1990, Reg. 194, r. 24.06; O. Reg. 394/09, s. 12.
+  text_sha256: dc2411af81155c69cd57db273a4671e2cb0a4ad49af4211938b1fb7f20f33dda
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK207
+as_of_date: 2026-09-01
+verified_on: 2026-09-03
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK199

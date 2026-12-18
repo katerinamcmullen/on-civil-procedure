@@ -1,0 +1,62 @@
+issue_id: issue.central-east-civil-blitz-calendar-priority-and-location
+name: Central East Civil Blitz calendar, priority, and location
+scope: >-
+  The January and September Civil Blitz durations, competing-trial treatment,
+  call order and carryover priority, region-wide trial location, and advance
+  travel-impediment route.
+stages:
+  - awaiting a Central East Civil Blitz trial call
+postures:
+  - counsel has multiple trials on a Civil Blitz list
+  - a prior trial date was adjourned for counsel's other trial commitments
+  - a case was not reached at an earlier sitting
+  - regional travel creates an impediment
+factual_forks:
+  - January and September have three-week and five-week sittings respectively.
+  - A first competing-trial conflict differs from one that caused a prior adjournment.
+  - Age ordinarily controls call order and prior non-reach supplies priority.
+  - Trial may occur at another Central East courthouse.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.central-east-civil-blitz-readiness-adjournment-and-notice
+  - relation: affects
+    target_kind: issue
+    target_id: issue.trial-list-placement-readiness-and-progression
+  - relation: affects
+    target_kind: issue
+    target_id: issue.trial-list-carryover-and-relisting-after-strike
+  - relation: affects
+    target_kind: issue
+    target_id: issue.provincial-trial-and-assessment-hearing-modes
+  - relation: affects
+    target_kind: issue
+    target_id: issue.central-east-triage-court-scope-and-location
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-east-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-east-pd-152-to-157-civil
+completeness_items:
+  - Current January and September Civil Blitz durations.
+  - Multiple-trial protection and repeated-conflict limitation.
+  - Age-based call order and priority for a case not previously reached.
+  - Region-wide courthouse expectation and advance impediment route.
+  - Shared trial-list, carryover, hearing-mode, and Triage Court context.
+limits:
+  - >-
+    This room does not predict call order, date or courthouse, determine an
+    impediment, or decide whether circumstances are exceptional.
+  - >-
+    It does not list, prioritize, call, move, adjourn or try a case, arrange
+    travel, or schedule a pre-trial or Triage Court appearance.
+coverage: reviewed
+as_of_date: 2026-07-07
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-for-the-central-east-region/#H_Regional_MayNovember_Family_Trial_Sittings_and_JanuarySeptember_Civil_Blitz

@@ -1,0 +1,51 @@
+issue_id: issue.simplified-procedure-exit-to-ordinary-procedure
+name: Simplified procedure exit to ordinary procedure
+scope: >-
+  Events ending continued Rule 76 treatment and required continuation notice
+  under Rule 76.02 (5) and (6).
+aliases:
+  - continue simplified action as ordinary procedure
+  - defence objects claim exceeds Rule 76
+  - counterclaim case management jury exits simplified procedure
+stages:
+  - after an action begins under Rule 76
+  - changing to ordinary procedure
+postures:
+  - a defence objects and the non-compliant claim is not abandoned
+  - a counterclaim crossclaim or third party claim changes the route
+  - amendment case management or a permitted jury notice ends Rule 76
+entry_cues:
+  - action continues under Rule 76 unless
+  - ordinary procedure continuation notice
+  - related proceedings change procedure
+governing_tests:
+  - Does a pleading object to a non-compliant claim that was not abandoned in reply?
+  - Does a defendant’s added claim expressly proceed ordinarily or remain non-compliant after objection?
+  - Was the action assigned to case management or did a party deliver a permitted jury notice?
+  - Did a pleading amendment or one of those events require ordinary continuation?
+  - Was the continuation notice delivered after pleadings or with the amendment, as applicable?
+factual_forks:
+  - Rule 76 continues unless a listed pleading, case-management, or jury event displaces it.
+  - Once displaced, the action and related proceedings continue ordinarily and the plaintiff gives notice.
+edges:
+  - relation: affects
+    target_kind: issue
+    target_id: issue.simplified-procedure-entry-reentry-and-abandonment
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-76.02
+completeness_items:
+  - Five route-ending event classes under subrule 76.02 (5).
+  - Ordinary continuation and plaintiff’s notice under subrule 76.02 (6).
+limits:
+  - >-
+    This room does not interpret a pleading, value a claim, determine
+    abandonment, apply case management, or validate a jury notice.
+  - >-
+    It does not amend pleadings, abandon relief, or deliver a continuation
+    notice.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK734

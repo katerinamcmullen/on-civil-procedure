@@ -1,0 +1,46 @@
+issue_id: issue.northwest-running-list-readiness-and-confirmation
+name: Northwest Running List readiness and confirmation
+scope: >-
+  Two-month readiness attendance, possible commencement-date confirmation,
+  final Wednesday trial confirmation, distribution, and coordination contacts.
+stages:
+  - confirming readiness and commencement within a Northwest civil Running List
+postures:
+  - the Running List begins in two months
+  - the Wednesday before the Running List is approaching
+factual_forks:
+  - Every listed matter is spoken to two months before the list begins.
+  - That attendance determines readiness and, where possible, confirms a start date within the list.
+  - Every matter proceeding to trial has a further confirmation on the Wednesday before the list begins.
+  - >-
+    The Thunder Bay Trial Coordinator distributes the annual Running Lists,
+    Speak to Date, Trial Confirmation Date, and Zoom connection details.
+  - >-
+    Trial-coordination contacts are ThunderBay.SCJ@ontario.ca, Kenora.SCJ@ontario.ca,
+    and FortFrances.SCJ@ontario.ca for their respective locations.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: affects
+    target_kind: issue
+    target_id: issue.trial-list-placement-readiness-and-progression
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-northwest-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-northwest-pd-31-to-33-running-list-readiness
+completeness_items:
+  - Two-month readiness and possible start-date confirmation.
+  - Pre-list Wednesday final confirmation.
+  - Distribution responsibility and three location contacts.
+limits:
+  - This room does not calculate dates or determine readiness, start date, or contact correctness.
+  - It does not distribute, contact, speak to, confirm, schedule, or conduct a trial.
+coverage: reviewed
+as_of_date: 2025-09-29
+verified_on: 2026-08-13
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-for-the-northwest-region/#C_Trial_Dates

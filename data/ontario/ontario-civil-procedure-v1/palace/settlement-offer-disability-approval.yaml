@@ -1,0 +1,57 @@
+issue_id: issue.settlement-offer-disability-approval
+name: Settlement-offer disability approval
+scope: >-
+  Rule 49.08's ability of a party under disability to make, withdraw, and accept
+  an offer, and the Rule 7.08 judge-approval condition for binding acceptance.
+aliases:
+  - Rule 49.08 offer party under disability
+  - disability make withdraw accept settlement offer
+  - offer acceptance not binding without judge approval
+  - Rule 7.08 settlement approval exception
+stages:
+  - making, withdrawing, or accepting an offer involving disability
+postures:
+  - the offering party is under disability
+  - the accepting party is under disability
+  - another party accepts an offer made by a party under disability
+entry_cues:
+  - disability does not bar offer activity
+  - acceptance requires judge approval to bind
+  - exception otherwise provided by Rule 7.08
+governing_tests:
+  - Is a party making, withdrawing, or accepting the offer under disability?
+  - Is the accepted offer made by or accepted by that party?
+  - Has a judge approved the acceptance under Rule 7.08?
+  - Does Rule 7.08 itself provide otherwise?
+factual_forks:
+  - A party under disability may participate in every stated offer step.
+  - Acceptance involving that party is ordinarily not binding without judge approval.
+  - Rule 7.08 may provide an exception to the approval requirement.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.settlement-and-offers
+  - relation: exception_to
+    target_kind: issue
+    target_id: issue.settlement-offer-acceptance-payment-and-costs
+  - relation: affects
+    target_kind: issue
+    target_id: issue.settlement-approval-for-party-under-disability
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-49.08
+completeness_items:
+  - Every permitted offer step and both disability-involvement acceptance branches.
+  - Judge approval, Rule 7.08 route, binding effect, and Rule 7.08 exception.
+limits:
+  - >-
+    This room does not determine disability, authority, acceptance, binding
+    effect, approval, or whether Rule 7.08 provides otherwise.
+  - >-
+    It does not make, withdraw, accept, approve, or enforce an offer or seek
+    approval from a judge.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK467

@@ -1,0 +1,72 @@
+issue_id: issue.documentary-disclosure-remedies-and-trial-use
+name: Documentary disclosure remedies and trial use
+scope: >-
+  Court responses under Rules 30.06 and 30.08 to an omitted document, an
+  improper privilege claim, or documentary-disclosure non-compliance, together
+  with the Rule 30.09 limits on later trial use of a document for which
+  privilege was claimed.
+aliases:
+  - Rule 30.06 incomplete affidavit or improper privilege claim
+  - Rule 30.08 failure to disclose or produce documents
+  - Rule 30.09 privileged document trial use
+  - further and better affidavit of documents
+  - documentary discovery non-compliance consequences
+stages:
+  - after service of an affidavit of documents
+  - documentary discovery
+  - trial preparation
+postures:
+  - an omitted document or privilege claim is challenged
+  - a party has not disclosed, served, or produced as required
+  - a party seeks to use an undisclosed document at trial
+  - a party seeks to use at trial a document for which privilege was claimed
+entry_cues:
+  - possible omission from an affidavit of documents
+  - privilege may have been improperly claimed
+  - failure to disclose, serve, or produce a document
+  - consequences for favourable and unfavourable documents
+  - abandoning privilege before trial
+governing_tests:
+  - Is there evidence of a possible omission or improperly claimed privilege under Rule 30.06?
+  - Which branch of Rule 30.08 describes the alleged non-compliance?
+  - Is the undisclosed document favourable to the non-compliant party?
+  - Was a privilege claim abandoned in the manner and time required by Rule 30.09?
+factual_forks:
+  - Rule 30.06 provides four possible court responses to its threshold evidence.
+  - Rule 30.08 separates trial use of an undisclosed document from broader non-compliance.
+  - Broader non-compliance can affect discovery rights, pleadings, or other just orders.
+  - Rule 30.09 preserves impeachment and trial-judge-leave routes without timely abandonment.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.discovery-and-documentary-production
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-30.06
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-30.08-1
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-30.08-2
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-30.09
+completeness_items:
+  - The Rule 30.06 threshold and four enumerated court responses.
+  - The two consequence branches in subrules 30.08 (1) and (2).
+  - The abandonment, impeachment, and leave branches in Rule 30.09.
+limits:
+  - >-
+    This room does not decide whether an affidavit is complete, a document is
+    privileged or relevant, a privilege claim is valid, or non-compliance has
+    occurred.
+  - >-
+    It does not predict whether the court will grant leave, make an order,
+    dismiss an action, strike a defence, or determine a sanction, and it does
+    not calculate the 90-day period or cover official forms.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK300

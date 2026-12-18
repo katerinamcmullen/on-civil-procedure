@@ -1,0 +1,66 @@
+issue_id: issue.civil-submissions-online-portal
+name: Civil Submissions Online Portal
+scope: >-
+  Non-Toronto filing and issuance through the Civil Submissions Online Portal,
+  including exclusions, registrar acceptance, confirmation, dates, terms, and
+  clarification under Rule 4.05.2.
+aliases:
+  - Civil Submissions Online Portal non Toronto
+  - registrar acceptance email confirmation filing date
+  - portal issuance confirmation issued document
+  - document not accepted not filed or issued
+stages:
+  - choosing an electronic filing or issuance channel
+  - awaiting registrar acceptance
+postures:
+  - a non-Toronto document is supported by the Civil Submissions Online Portal
+  - a submitted document awaits acceptance for filing or issuance
+  - a normally excluded document does not require a prescribed fee
+  - the registrar requests written clarification
+entry_cues:
+  - supported document outside Civil Claims and Teranet exclusions
+  - acceptance and email confirmation
+  - date stated in registrar confirmation
+  - terms of use and electronic court delivery
+governing_tests:
+  - Is the proceeding outside Toronto and is the document supported by this portal?
+  - Does a Civil Claims Portal or Teranet exclusion apply?
+  - Did the registrar accept the document and send the required confirmation?
+  - Is a listed Civil Claims Portal document fee-free?
+  - Did the person agree to the portal terms and electronic court delivery?
+factual_forks:
+  - Filing and issuance each require registrar acceptance and email confirmation.
+  - A fee-free document from a Civil Claims Portal list may use this portal.
+  - The portal's confirmation date replaces the general electronic date rules.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.forms-and-filing
+  - relation: alternative_to
+    target_kind: issue
+    target_id: issue.ontario-courts-public-portal
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-4.05.2
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-civil-pd-3
+completeness_items:
+  - Definition, Toronto exclusion, filing scope, and exclusions under subrules 4.05.2 (1) to (2).
+  - Filing acceptance, confirmation, and date under subrules 4.05.2 (3) to (5).
+  - Issuance scope, acceptance, confirmation, and date under subrules 4.05.2 (6) to (9).
+  - >-
+    Fee-free exception, clarification, terms, and displaced general rules under
+    subrules 4.05.2 (10) to (14).
+  - Provincial practice-direction acceptance and date boundary outside Toronto.
+limits:
+  - >-
+    This room does not determine portal support, acceptance, document-list
+    membership, prescribed fees, clarification sufficiency, or the proper channel.
+  - >-
+    It does not submit, issue, file, accept, clarify, confirm, or deliver a document.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK42

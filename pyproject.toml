@@ -1,0 +1,60 @@
+[build-system]
+requires = ["setuptools>=84,<85"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ontario-civil-procedure"
+version = "0.7.1"
+description = "A local-first Ontario court procedure registry and palace"
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE"]
+requires-python = ">=3.12"
+dependencies = [
+  "mcp==2.0.0",
+  "pydantic>=2,<3",
+  "PyYAML>=6,<7",
+]
+
+[project.scripts]
+ontario-court-mcp = "ontario_civil_procedure.mcp_server:main"
+ontario-civil-mcp = "ontario_civil_procedure.mcp_server:main"
+
+[project.optional-dependencies]
+dev = [
+  "build>=1,<2",
+  "mypy>=1.15,<2",
+  "packaging>=25,<27",
+  "pdfminer.six>=20260107,<20270000",
+  "pip-audit>=2.9,<3",
+  "pypdf>=6.16,<7",
+  "pytest>=8,<10",
+  "ruff>=0.12,<1",
+  "setuptools==84.0.0",
+  "types-PyYAML>=6,<7",
+]
+
+[tool.uv]
+build-constraint-dependencies = ["setuptools==84.0.0"]
+required-version = "==0.12.5"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+ontario_civil_procedure = ["py.typed"]
+
+[tool.pytest.ini_options]
+addopts = "-q"
+pythonpath = ["."]
+testpaths = ["checks"]
+
+[tool.mypy]
+python_version = "3.12"
+strict = true
+
+[tool.ruff]
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I", "B", "SIM"]

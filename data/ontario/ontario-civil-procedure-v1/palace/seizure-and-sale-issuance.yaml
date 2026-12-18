@@ -1,0 +1,69 @@
+issue_id: issue.seizure-and-sale-issuance
+name: Seizure-and-sale writ issuance
+scope: >-
+  Ordinary and Teranet issuance, leave requirements, payment timing and
+  destination terms, sheriff filing, and prompt electronic correction under
+  subrules 60.07 (0.1) to (5.3).
+aliases:
+  - Rule 60.07 seizure and sale issuance
+  - Teranet writ request and filing
+  - six-year or conditional-order leave
+stages:
+  - requesting a seizure-and-sale writ
+  - obtaining leave when required
+  - filing the writ with a sheriff
+postures:
+  - a money order may be enforced by seizure and sale
+  - an authorized Teranet user requests or files a writ electronically
+  - the order is at least six years old or subject to a condition
+  - the writ concerns money payable into court or at a future time
+  - the creditor finds an error after electronic filing with the sheriff
+entry_cues:
+  - Rule 60.07 authorized Teranet user and software
+  - requisition, entered order, amount owing, and postjudgment interest
+  - leave after six years or conditional enforcement
+  - electronic filing and two-business-day correction
+governing_tests:
+  - Is ordinary registrar filing or a qualifying Teranet request being used?
+  - Do elapsed time or an enforcement condition require prior leave?
+  - Does the order require payment into court or postpone payment to a future time?
+  - Was a Teranet-issued writ filed electronically and was an error discovered within the correction period?
+factual_forks:
+  - An authorized user may request issuance through Teranet instead of filing the ordinary documents with the registrar.
+  - A qualifying Minister or body has a distinct electronic-document route with deemed entry.
+  - A Teranet-issued writ must also be filed with the sheriff through Teranet.
+  - Leave and delayed-payment terms can bar immediate issuance.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.enforcement
+  - relation: affects
+    target_kind: issue
+    target_id: issue.forms-and-filing
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.seizure-and-sale-duration-renewal-and-name
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.seizure-and-sale-creditor-information-and-direction
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-60.07
+completeness_items:
+  - Teranet definitions under subrule 60.07 (0.1).
+  - Ordinary and electronic issuance routes under subrules 60.07 (1) to (1.4).
+  - Leave, payment-into-court, and future-payment rules under subrules 60.07 (2) to (5).
+  - Sheriff filing and two-business-day Teranet correction under subrules 60.07 (5.1) to (5.3).
+limits:
+  - >-
+    This room does not determine enforceability, calculate the amount owing or
+    interest, decide whether evidence is sufficient, grant leave, or decide
+    whether a condition has been met.
+  - >-
+    It does not prepare or issue a writ, access Teranet, file with a registrar
+    or sheriff, calculate any period, or correct an electronic record.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK589

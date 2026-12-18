@@ -1,0 +1,55 @@
+issue_id: issue.relief-from-complicated-or-prejudicial-joinder
+name: Relief from complicated or prejudicial joinder
+scope: >-
+  Court responses when multiple claims or parties may unduly complicate or delay
+  a hearing or cause undue prejudice under Rule 5.05.
+aliases:
+  - relief against joinder undue complication delay prejudice
+  - separate hearings claims another proceeding
+  - attendance costs no interest hearing
+  - stay against one defendant bound by findings against another
+stages:
+  - managing a joined proceeding before or during hearing
+postures:
+  - multiple claims or parties threaten undue complication or delay
+  - a party may suffer undue prejudice from joinder
+  - a party has no interest in part of the hearing
+  - one opposite party's proceeding may be stayed behind another's hearing
+entry_cues:
+  - separate hearing
+  - claim required in another proceeding
+  - attendance compensation or relief
+  - conditional stay bound by findings
+  - other just order
+governing_tests:
+  - May joinder unduly complicate or delay the hearing or cause undue prejudice?
+  - Should claims receive separate hearings or move to another proceeding?
+  - Should a disinterested party receive attendance costs or be excused?
+  - Should one opposite party receive a stay conditioned on findings from another hearing?
+  - What other order would be just?
+factual_forks:
+  - The threshold may be undue complication, delay, or prejudice.
+  - Relief may restructure claims, attendance, sequencing, costs, or another just term.
+  - The specified stay binds the stayed party to findings from the other hearing.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.parties-and-joinder
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-5.05
+completeness_items:
+  - Every threshold for relief against joinder under Rule 5.05.
+  - Separate hearings, another proceeding, and attendance or costs relief under clauses (a) to (c).
+  - Conditional stay and other just order under clauses (d) and (e).
+limits:
+  - >-
+    This room does not assess complexity, delay, prejudice, interest, costs,
+    suitable sequencing, binding findings, or what order would be just.
+  - >-
+    It does not sever, transfer, excuse attendance, stay a proceeding, or make an order.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK61

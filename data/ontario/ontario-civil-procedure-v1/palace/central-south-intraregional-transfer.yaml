@@ -1,0 +1,48 @@
+issue_id: issue.central-south-intraregional-transfer
+name: Central South intraregional transfer
+scope: >-
+  Origin-court motion, consent and contested adjudicators, and receiving-court
+  accommodation verification for a transfer within Central South.
+stages:
+  - seeking transfer between Central South Superior Court locations
+postures:
+  - the transfer is on consent
+  - the transfer is contested
+factual_forks:
+  - The motion remains in the court where the action began.
+  - Consent goes to the Local Administrative Judge.
+  - A contested motion is returnable at weekly motions court.
+  - Both branches require accommodation verification before signature.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: affects
+    target_kind: issue
+    target_id: issue.party-motion-to-transfer-county
+  - relation: affects
+    target_kind: issue
+    target_id: issue.transfer-motion-location-and-in-person-hearing
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-south-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-south-pd-196-to-198
+completeness_items:
+  - Origin-court filing location.
+  - Consent and contested adjudicator and return routes.
+  - Receiving Local Administrative Judge accommodation check in both branches.
+limits:
+  - >-
+    This room does not determine consent, transfer appropriateness, receiving
+    capacity, return date, or whether an order should be signed.
+  - >-
+    It does not prepare, file or hear a motion, verify accommodation, transfer a
+    case, or sign an order.
+coverage: reviewed
+as_of_date: 2025-12-02
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-for-the-central-south-region/#From_one_Superior_Court_location_to_another_Superior_Court_location_in_the_same_Region

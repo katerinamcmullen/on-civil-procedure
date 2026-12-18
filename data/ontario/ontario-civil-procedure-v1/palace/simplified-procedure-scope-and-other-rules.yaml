@@ -1,0 +1,47 @@
+issue_id: issue.simplified-procedure-scope-and-other-rules
+name: Simplified procedure scope and other Rules
+scope: >-
+  Excluded action classes and continued application of ordinary action rules
+  under Rule 76.01.
+aliases:
+  - Rule 76 simplified procedure scope
+  - actions excluded from simplified procedure
+  - other civil rules still apply simplified action
+stages:
+  - determining whether Rule 76 is available
+postures:
+  - an action may fall within an excluded class
+  - a Rule 76 action needs a rule not specifically displaced
+entry_cues:
+  - class proceeding excluded
+  - construction action except trust claim
+  - assigned case management or jury notice
+  - ordinary action rules apply unless varied
+governing_tests:
+  - Is the action a class proceeding, a non-trust Construction Act action, assigned to case management, or subject to a permitted jury notice?
+  - Does Rule 76 provide a different rule for the procedural question?
+factual_forks:
+  - Any listed exclusion prevents continued simplified procedure.
+  - Outside a Rule 76 variation, the Rules applicable to actions continue to govern.
+edges:
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.simplified-procedure-eligibility-and-election
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-76.01
+completeness_items:
+  - Four exclusions under subrule 76.01 (1).
+  - Continued application of other action rules under subrule 76.01 (2).
+limits:
+  - >-
+    This room does not classify an action under another statute, decide trust
+    status, apply case management, or determine whether a jury notice is valid.
+  - >-
+    It adds no separate statutory authority and does not commence or convert an
+    action.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK733

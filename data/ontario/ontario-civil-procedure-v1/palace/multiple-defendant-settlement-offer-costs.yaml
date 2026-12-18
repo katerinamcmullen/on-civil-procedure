@@ -1,0 +1,53 @@
+issue_id: issue.multiple-defendant-settlement-offer-costs
+name: Multiple-defendant settlement-offer costs
+scope: >-
+  Rule 49.11's ordinary offer availability and special Rule 49.10 conditions
+  where defendants face joint liability and contribution or indemnity rights.
+aliases:
+  - Rule 49.11 multiple defendants settlement offers
+  - plaintiff offer one defendant
+  - joint liability contribution indemnity Rule 49.10 costs
+  - all defendants all claims nonjoining defendant costs
+stages:
+  - structuring or assessing an offer involving multiple defendants
+postures:
+  - a plaintiff wants to offer settlement to one or more defendants
+  - a defendant wants to offer settlement to the plaintiff
+  - joint or joint-and-several liability is alleged
+  - contribution or indemnity rights may exist among defendants
+entry_cues:
+  - ordinary bilateral offers remain available
+  - plaintiff offer to all defendants for all claims
+  - offer to plaintiff covers all defendants and pays nonjoiner costs
+  - all defendants offer joint-and-several whole amount
+governing_tests:
+  - Are there two or more defendants?
+  - Is joint or joint-and-several liability alleged on the claim?
+  - May contribution or indemnity rights exist among defendants?
+  - Does the plaintiff's offer cover all defendants and the whole claim against them?
+  - Does a defence offer satisfy either complete-claim and costs branch?
+factual_forks:
+  - Multiple parties may still exchange individual offers.
+  - Joint-liability contribution risk limits when Rule 49.10 consequences attach.
+  - Plaintiff and defence offers have distinct complete-resolution conditions.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.settlement-and-offers
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-49.11
+completeness_items:
+  - Ordinary plaintiff-to-defendant and defendant-to-plaintiff offer availability.
+  - Joint-liability and contribution trigger and every plaintiff and defence exception.
+limits:
+  - >-
+    This room does not determine liability type, contribution or indemnity
+    rights, claim coverage, party joinder, costs protection, or offer validity.
+  - >-
+    It does not structure, serve, accept, compare, or enforce an offer or award costs.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK470

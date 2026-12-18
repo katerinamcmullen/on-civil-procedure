@@ -1,0 +1,56 @@
+issue_id: issue.discovery-proportionality-burden-and-volume-factors
+name: Discovery proportionality burden and volume factors
+scope: >-
+  The five mandatory answer-or-production burden considerations and the extra
+  document-volume factor under Rule 29.2.03.
+aliases:
+  - Rule 29.2 discovery burden factors
+  - unreasonable time unjustified expense undue prejudice
+  - interference with action progress and another source
+  - excessive volume of documents
+stages:
+  - deciding a discovery answer or production dispute
+postures:
+  - the burden or proportionality of requested discovery is raised
+  - a proposed production may involve many documents
+entry_cues:
+  - unreasonable time
+  - unjustified expense
+  - undue prejudice
+  - undue interference with orderly progress
+  - readily available from another source
+  - excessive document volume
+governing_tests:
+  - Would the time required be unreasonable?
+  - Would the expense be unjustified?
+  - Would compliance cause undue prejudice or interfere with orderly progress?
+  - Is the material readily available to the requesting party from another source?
+  - If documents are sought, would the order produce an excessive volume?
+factual_forks:
+  - The court must consider all five general burden factors.
+  - The excessive-volume factor applies additionally to document production.
+edges:
+  - relation: affects
+    target_kind: issue
+    target_id: issue.documentary-discovery-scope
+  - relation: affects
+    target_kind: issue
+    target_id: issue.document-inspection-after-disclosure
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-29.2.03
+completeness_items:
+  - Every mandatory general consideration in subrule 29.2.03 (1).
+  - The additional document-volume consideration in subrule 29.2.03 (2).
+limits:
+  - >-
+    This room does not measure time, expense, prejudice, interference,
+    availability, or volume, or decide how much weight a consideration receives.
+  - >-
+    It does not decide whether an answer or production is required, make an
+    order, impose costs or sanctions, perform discovery, or update a proceeding.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK293

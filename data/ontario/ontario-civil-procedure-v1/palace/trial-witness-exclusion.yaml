@@ -1,0 +1,58 @@
+issue_id: issue.trial-witness-exclusion
+name: Trial witness exclusion
+scope: >-
+  Exclusion of a witness until called, the protected party and instructing-
+  witness categories, communication of evidence to an excluded witness, and
+  exclusion of a person interfering with the trial under Rule 52.06.
+aliases:
+  - Rule 52.06 Exclusion of Witnesses
+stages:
+  - trial
+postures:
+  - a party asks that a witness be excluded until called
+  - the proposed excluded person is a party
+  - a witness is essential to instruct the calling party's lawyer
+  - evidence given in an excluded witness's absence may be communicated
+  - a person is interfering with the proper conduct of the trial
+entry_cues:
+  - Rule 52.06 witness exclusion order
+  - Rule 52.06 party or essential instructing witness
+  - Rule 52.06 communication with an excluded witness
+  - Rule 52.06 person interfering with trial
+governing_tests:
+  - Has a party requested a witness-exclusion order?
+  - Is the proposed excluded person a party or essential instructing witness?
+  - Has the excluded witness already been called and given evidence?
+  - Has the trial judge granted leave to communicate the absent evidence?
+  - Is a person interfering with the proper conduct of the trial?
+factual_forks:
+  - A requested exclusion order ordinarily lasts until the witness is called.
+  - A party and an essential instructing witness cannot be subject to that order.
+  - The trial judge may require a protected party or witness to testify first.
+  - Communication of absent evidence is barred unless the stated endpoint or leave route applies.
+  - Interference with the proper conduct of trial engages a separate exclusion power.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.trial-and-evidence
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-52.06
+completeness_items:
+  - The requested witness-exclusion power under subrule 52.06 (1).
+  - Protected categories and the testify-first power under subrule 52.06 (2).
+  - The communication rule and leave route under subrule 52.06 (3).
+  - Exclusion of a person interfering with trial under subrule 52.06 (4).
+limits:
+  - >-
+    This room does not decide whether a witness is essential to instruct a
+    lawyer, whether communication occurred, or whether a person is interfering
+    with the trial.
+  - >-
+    It does not predict an exclusion or leave decision, manage witnesses, or
+    determine the consequences of non-compliance.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK503

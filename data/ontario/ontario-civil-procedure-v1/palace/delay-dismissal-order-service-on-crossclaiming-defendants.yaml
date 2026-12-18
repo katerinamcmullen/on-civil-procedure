@@ -1,0 +1,48 @@
+issue_id: issue.delay-dismissal-order-service-on-crossclaiming-defendants
+name: Delay-dismissal order service on crossclaiming defendants
+scope: >-
+  The successful moving defendant's duty to serve the dismissal order on every
+  defendant who crossclaimed against that defendant under Rule 24.02.1.
+aliases:
+  - successful defendant delay dismissal order service
+  - every defendant crossclaimed against moving defendant
+stages:
+  - serving a successful delay-dismissal order
+postures:
+  - the defendant succeeded on the delay-dismissal motion
+  - another defendant crossclaimed against the successful defendant
+entry_cues:
+  - copy of dismissal order
+  - service by successful moving defendant
+  - crossclaiming defendant recipient
+governing_tests:
+  - Was the defendant successful on the motion to dismiss for delay?
+  - Which defendants crossclaimed against the successful defendant?
+  - Was a copy of the dismissal order served on every such defendant?
+factual_forks:
+  - The duty is triggered by the moving defendant's success.
+  - The recipient set is limited to defendants who crossclaimed against that defendant.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.action-delay-dismissal-availability-and-mandatory-threshold
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.crossclaim-and-third-party-effect-after-action-delay-dismissal
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-24.02.1
+completeness_items:
+  - Motion success, order copy, server, every recipient, and crossclaim direction.
+limits:
+  - >-
+    This room does not determine motion success, order validity, crossclaim
+    direction, recipient identity, service method, timing, or sufficiency.
+  - >-
+    It does not obtain an order, identify parties, serve a copy, update a
+    proceeding, enforce dismissal, or make an order.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK202

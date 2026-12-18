@@ -1,0 +1,397 @@
+rule_group_id: rule-group.scj-criminal-rules-23
+authority_id: authority.scj-criminal-rules
+number: '23'
+title: Applications to Procure
+order: 13
+status: in_force
+official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+provisions:
+- number: '23.01'
+  title: Application of the Rule
+  order: 63
+  status: in_force
+  text: |-
+    23.01 (1) This rule applies to applications under subsection 527(1) of the Criminal Code to procure the attendance of a person who is confined in a prison and under subsection 527(7) of the Criminal Code to transfer a prisoner to the custody of a peace officer to assist a peace officer acting in the execution of their duties.
+    (2) Where the person who is confined is the accused, the application shall be made by:
+    (a) counsel for the accused; or
+    (b) the prosecutor.
+    (3) Where the person who is confined is a witness, the application shall be made by counsel for the party who plans to call that witness.
+  text_sha256: a1d1921c06c30290c7437248451e8ec9fb2172a2553c679ab016959d98a4a124
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 23.01 (1)
+    text: 23.01 (1) This rule applies to applications under subsection 527(1) of the Criminal Code to
+      procure the attendance of a person who is confined in a prison and under subsection 527(7) of the
+      Criminal Code to transfer a prisoner to the custody of a peace officer to assist a peace officer
+      acting in the execution of their duties.
+    text_sha256: 306a5932f229345311811e7cd85e658c6a3764c8b53235da724d1feaf65f4269
+    source_lines:
+    - 1
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 23.01 (2)
+    text: '(2) Where the person who is confined is the accused, the application shall be made by:'
+    text_sha256: 94e8aa59021d3a252e63f03b8d5a885d6e3dd8112c8f883a1759ea4a7817193d
+    source_lines:
+    - 2
+  - key: subrule-2.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-2
+    pinpoint: rule 23.01 (2) (a)
+    text: (a) counsel for the accused; or
+    text_sha256: dd0ca56090bb32a56e6d8e0d760e727baf8ca9e3c8860d14a998b40f5b647d60
+    source_lines:
+    - 3
+  - key: subrule-2.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-2
+    pinpoint: rule 23.01 (2) (b)
+    text: (b) the prosecutor.
+    text_sha256: 6b2bf979a92ffa9ded66e59e094af86df3500de50bb539dceb3092363aa1035c
+    source_lines:
+    - 4
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 23.01 (3)
+    text: (3) Where the person who is confined is a witness, the application shall be made by counsel
+      for the party who plans to call that witness.
+    text_sha256: 25f4c68724cd5fe4be79290dd296ff968c7b73da20970dcacc58f4f14e9aed9f
+    source_lines:
+    - 5
+- number: '23.02'
+  title: To Whom Application Made
+  order: 64
+  status: in_force
+  text: |-
+    Applications for Attendance at Court Proceedings
+    23.02 (1) Applications under subsection 527(1) of the Criminal Code and rule 23.01 shall be made to a judge of the Court in the place where the proceedings are scheduled to take place, as soon as is reasonably practicable and sufficiently in advance of the required attendance to ensure that no adjournment of the proceedings will be required for such purpose.
+    (2) Applications under subsection 527(7) of the Criminal Code and rule 23.01 shall be made to a judge of the Court in the place where the prisoner is to be transferred or where the prisoner is incarcerated.
+  text_sha256: 9c2076517f967367c881d3d6ac3eb4f1be3df680d849659b10560f7e9c487537
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 23.02 (1)
+    heading: Applications for Attendance at Court Proceedings
+    heading_source_line: 1
+    text: 23.02 (1) Applications under subsection 527(1) of the Criminal Code and rule 23.01 shall be
+      made to a judge of the Court in the place where the proceedings are scheduled to take place, as
+      soon as is reasonably practicable and sufficiently in advance of the required attendance to ensure
+      that no adjournment of the proceedings will be required for such purpose.
+    text_sha256: b9ce15b3440e2a71a9d6d2633787d82b4ee6a7cb8a8149d60bb9fa4ca7691950
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 23.02 (2)
+    text: (2) Applications under subsection 527(7) of the Criminal Code and rule 23.01 shall be made to
+      a judge of the Court in the place where the prisoner is to be transferred or where the prisoner
+      is incarcerated.
+    text_sha256: f40413d03c48d8ece7dd9e6a8e88d32b07badb1c71017c09c35df2082738e6d8
+    source_lines:
+    - 3
+- number: '23.03'
+  title: Filing of Notice
+  order: 65
+  status: in_force
+  text: 23.03 The notice of application and supporting materials shall be filed with the court office
+    in the place where the application is to be heard, and uploaded, as soon as is reasonably practicable,
+    before the date on which the application is to be determined.
+  text_sha256: a5761f8712c68ad03f4ff14271c34cb143a56a0761a5ff474eaf616413ac575f
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+- number: '23.04'
+  title: Materials for Use on Application
+  order: 66
+  status: in_force
+  text: |-
+    Materials to be Filed
+    23.04 (1) The notice of application in Form 1 under this rule shall also be accompanied by:
+    (a) a copy of the warrant under which the prisoner is held, where it is reasonably practicable to do so;
+    (b) where the application is made under section 527(1) of the Criminal Code, a copy of the indictment to which the application relates;
+    (c) where the application is made under section 527(1) of the Criminal Code, an affidavit by or on behalf of the applicant deposing to the matters described in subrule 23.04(2);
+    (d) where the application is made under section 527(7) of the Criminal Code, an affidavit by or on behalf of the prosecutor setting out the matters described in subrule 23.04(3);
+    (e) where the application is made under section 527(7) of the Criminal Code, the written consent of the prisoner to the order proposed;
+    (f) a draft order in Form 12 or 13, as the case may be; and,
+    (g) a copy of any other material in the court file that is necessary for the determination of the application.
+    Affidavit of or on Behalf of the Applicant
+    (2) The affidavit of or on behalf of the applicant required by subrule 23.04(1)(c) for applications under subsection 527(1) of the Criminal Code shall contain:
+    (a) particulars of the charge in respect of which the application is made;
+    (b) particulars of the date(s) of the proceedings upon which the prisoner’s attendance is required
+    (c) particulars of the location(s) where the prisoner’s attendance will or may be required; and,
+    (d) a statement of the reasons why the prisoner’s attendance is required.
+    (3) The affidavit of or on behalf of the applicant required by subrule 23.04(1)(d) for applications under subsection 527(7) of the Criminal Code shall contain:
+    (a) a description of the status of the peace officer to whose custody it is sought to transfer the prisoner;
+    (b) a statement or description of the purpose for which the transfer of the prisoner is sought;
+    (c) a statement or description of the nature of the assistance which it is reasonably anticipated the prisoner will provide, if transferred;
+    (d) a statement as to whether the assistance reasonably anticipated from the prisoner is available from other sources;
+    (e) a statement as to whether notice of the application has been given to counsel of record of the prisoner;
+    (f) as an exhibit, the written consent of the prisoner to the proposed transfer;
+    (g) a description of the procedures to be followed to ensure the custody and security of the prisoner;
+    (h) a statement of particulars of the period for which the transfer is required; and,
+    (i) a general description of the locations at which the attendance of the prisoner will be required.
+    Application Record and Factum
+    (4) Unless otherwise directed or ordered by these rules, a practice direction, the Court or a judge, an application record and factum are not required for the purposes of applications under this rule.
+    Attendance Not Required
+    (5) Unless otherwise directed, in accordance with rule 2.01, by the judge before whom an application under this rule and section 527(1) or (7) of the Criminal Code is returnable, the order sought may be given ex parte and without the attendance of counsel of record for the applicant.
+  text_sha256: 6d8b2b35d3fd2e152944ca154699495a83402535c4e7114790a951e342a29450
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 23.04 (1)
+    heading: Materials to be Filed
+    heading_source_line: 1
+    text: '23.04 (1) The notice of application in Form 1 under this rule shall also be accompanied by:'
+    text_sha256: f1d94510b12549049efea618f62b05a4fba025cf09807aa84cfb36473c411135
+    source_lines:
+    - 2
+  - key: subrule-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1
+    pinpoint: rule 23.04 (1) (a)
+    text: (a) a copy of the warrant under which the prisoner is held, where it is reasonably practicable
+      to do so;
+    text_sha256: af73124a42e0ffa1c4105d14fc33bf3d1fbc53d301b493a2a24e695f87334cf6
+    source_lines:
+    - 3
+  - key: subrule-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1
+    pinpoint: rule 23.04 (1) (b)
+    text: (b) where the application is made under section 527(1) of the Criminal Code, a copy of the indictment
+      to which the application relates;
+    text_sha256: c3b49dfc5f2e7d6317565d977cab0fd6c9f3486ce034aa9b004516297908849d
+    source_lines:
+    - 4
+  - key: subrule-1.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-1
+    pinpoint: rule 23.04 (1) (c)
+    text: (c) where the application is made under section 527(1) of the Criminal Code, an affidavit by
+      or on behalf of the applicant deposing to the matters described in subrule 23.04(2);
+    text_sha256: aef0fef5a9769c3af9f51fbe5b6498374e3b9871f22e2af8f4763b9965f1c9f7
+    source_lines:
+    - 5
+  - key: subrule-1.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-1
+    pinpoint: rule 23.04 (1) (d)
+    text: (d) where the application is made under section 527(7) of the Criminal Code, an affidavit by
+      or on behalf of the prosecutor setting out the matters described in subrule 23.04(3);
+    text_sha256: 235d7cd26e7406816dc11a719f51b3570ae812c70d2d480e0ccf2663a7aef305
+    source_lines:
+    - 6
+  - key: subrule-1.clause-e
+    kind: clause
+    label: (e)
+    parent_key: subrule-1
+    pinpoint: rule 23.04 (1) (e)
+    text: (e) where the application is made under section 527(7) of the Criminal Code, the written consent
+      of the prisoner to the order proposed;
+    text_sha256: 31e9f18a2661df607cd33ed6fbd98e52c372e376741e13efd5cdc532a548f3fb
+    source_lines:
+    - 7
+  - key: subrule-1.clause-f
+    kind: clause
+    label: (f)
+    parent_key: subrule-1
+    pinpoint: rule 23.04 (1) (f)
+    text: (f) a draft order in Form 12 or 13, as the case may be; and,
+    text_sha256: 5fd3f692bf8a4aed4fc1d70da8ec550a67435da80a14a739696a8d2617b626af
+    source_lines:
+    - 8
+  - key: subrule-1.clause-g
+    kind: clause
+    label: (g)
+    parent_key: subrule-1
+    pinpoint: rule 23.04 (1) (g)
+    text: (g) a copy of any other material in the court file that is necessary for the determination of
+      the application.
+    text_sha256: 5bad1f21e0b3ca00e3371e6d278fd3e18ef11017968b12441262ae7a8866c91f
+    source_lines:
+    - 9
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 23.04 (2)
+    heading: Affidavit of or on Behalf of the Applicant
+    heading_source_line: 10
+    text: '(2) The affidavit of or on behalf of the applicant required by subrule 23.04(1)(c) for applications
+      under subsection 527(1) of the Criminal Code shall contain:'
+    text_sha256: 2da7ef8d17887c1e495753b6036f6ec6f2f927dc476ecb82f980ed71f73e58a6
+    source_lines:
+    - 11
+  - key: subrule-2.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-2
+    pinpoint: rule 23.04 (2) (a)
+    text: (a) particulars of the charge in respect of which the application is made;
+    text_sha256: 52c1d0777d70de24d21ee9950ebecdd8a6fd1ea0274f28f4b2907e82090fe249
+    source_lines:
+    - 12
+  - key: subrule-2.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-2
+    pinpoint: rule 23.04 (2) (b)
+    text: (b) particulars of the date(s) of the proceedings upon which the prisoner’s attendance is required
+    text_sha256: 39902b85f6b19dfa7f1060b16a919b5a46a850b22155f35faf959a0dec9a3958
+    source_lines:
+    - 13
+  - key: subrule-2.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-2
+    pinpoint: rule 23.04 (2) (c)
+    text: (c) particulars of the location(s) where the prisoner’s attendance will or may be required;
+      and,
+    text_sha256: fed046c956a14916cc01f08f380b2fba04adc23ba7f24ae3c6d1d9077de009b9
+    source_lines:
+    - 14
+  - key: subrule-2.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-2
+    pinpoint: rule 23.04 (2) (d)
+    text: (d) a statement of the reasons why the prisoner’s attendance is required.
+    text_sha256: 98dbfd7531066a1827c43a675ab8ff648b2da4a5b8d766ee6e7613d0618f2e1c
+    source_lines:
+    - 15
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 23.04 (3)
+    text: '(3) The affidavit of or on behalf of the applicant required by subrule 23.04(1)(d) for applications
+      under subsection 527(7) of the Criminal Code shall contain:'
+    text_sha256: 2afb7ce52bea8edf22fceb4ab460007cf41ab9c3b5c9f6f72d4a41882ffba9eb
+    source_lines:
+    - 16
+  - key: subrule-3.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-3
+    pinpoint: rule 23.04 (3) (a)
+    text: (a) a description of the status of the peace officer to whose custody it is sought to transfer
+      the prisoner;
+    text_sha256: 2415c63f41a0e9d08cc778f10a951f3971f0103598826134cca24d8bf92154ab
+    source_lines:
+    - 17
+  - key: subrule-3.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-3
+    pinpoint: rule 23.04 (3) (b)
+    text: (b) a statement or description of the purpose for which the transfer of the prisoner is sought;
+    text_sha256: 578e50c21a3bbdcf386ed36b4d416c92d4ca6f678a5fef10b5d8f018783c1659
+    source_lines:
+    - 18
+  - key: subrule-3.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-3
+    pinpoint: rule 23.04 (3) (c)
+    text: (c) a statement or description of the nature of the assistance which it is reasonably anticipated
+      the prisoner will provide, if transferred;
+    text_sha256: 0875879ad1977a79c79f0fe3a0a95852a6a8c25681ad4e8a167721fc52e9fa27
+    source_lines:
+    - 19
+  - key: subrule-3.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-3
+    pinpoint: rule 23.04 (3) (d)
+    text: (d) a statement as to whether the assistance reasonably anticipated from the prisoner is available
+      from other sources;
+    text_sha256: 6922a8e96d867cbe5695bcd087c5bea65a1d82d8a1011a60e35f096dc23f94c9
+    source_lines:
+    - 20
+  - key: subrule-3.clause-e
+    kind: clause
+    label: (e)
+    parent_key: subrule-3
+    pinpoint: rule 23.04 (3) (e)
+    text: (e) a statement as to whether notice of the application has been given to counsel of record
+      of the prisoner;
+    text_sha256: 12f716f875bf43367804a852896fe7e3815b2f2994f4bcbdfae61480f4d74dad
+    source_lines:
+    - 21
+  - key: subrule-3.clause-f
+    kind: clause
+    label: (f)
+    parent_key: subrule-3
+    pinpoint: rule 23.04 (3) (f)
+    text: (f) as an exhibit, the written consent of the prisoner to the proposed transfer;
+    text_sha256: f66efe1f07a89cca8c96418f7061b2cebd4dee5b95769f7f1f32d4952cd41b47
+    source_lines:
+    - 22
+  - key: subrule-3.clause-g
+    kind: clause
+    label: (g)
+    parent_key: subrule-3
+    pinpoint: rule 23.04 (3) (g)
+    text: (g) a description of the procedures to be followed to ensure the custody and security of the
+      prisoner;
+    text_sha256: 75ec80f6a3010fb063367f57442daf38274cdc864ca4774ff4f4ae4d8f94c21c
+    source_lines:
+    - 23
+  - key: subrule-3.clause-h
+    kind: clause
+    label: (h)
+    parent_key: subrule-3
+    pinpoint: rule 23.04 (3) (h)
+    text: (h) a statement of particulars of the period for which the transfer is required; and,
+    text_sha256: 50610ee2ef91f78a8d2fb89ced9266a28b574cdc68b909a95b18839ff74ccfac
+    source_lines:
+    - 24
+  - key: subrule-3.clause-i
+    kind: clause
+    label: (i)
+    parent_key: subrule-3
+    pinpoint: rule 23.04 (3) (i)
+    text: (i) a general description of the locations at which the attendance of the prisoner will be required.
+    text_sha256: 7046fa125d87acead777208237c8da318d6a334228f29b7df415c6480bd39e59
+    source_lines:
+    - 25
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 23.04 (4)
+    heading: Application Record and Factum
+    heading_source_line: 26
+    text: (4) Unless otherwise directed or ordered by these rules, a practice direction, the Court or
+      a judge, an application record and factum are not required for the purposes of applications under
+      this rule.
+    text_sha256: 1146b8defb32013f33b529e57b974b0a64d63ec59cd4bf86e02a9d5546994c99
+    source_lines:
+    - 27
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 23.04 (5)
+    heading: Attendance Not Required
+    heading_source_line: 28
+    text: (5) Unless otherwise directed, in accordance with rule 2.01, by the judge before whom an application
+      under this rule and section 527(1) or (7) of the Criminal Code is returnable, the order sought may
+      be given ex parte and without the attendance of counsel of record for the applicant.
+    text_sha256: ad51d053fb27658a8cc7f5c0cef6bcfa2512b9b8e18b07baa6f9ecfd5af8d9eb
+    source_lines:
+    - 29
+as_of_date: &id001 2026-09-01
+verified_on: *id001
+verification_status: verified
+official_source: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf

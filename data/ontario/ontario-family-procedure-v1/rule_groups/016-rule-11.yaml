@@ -1,0 +1,188 @@
+rule_group_id: rule-group.family-rules-11
+authority_id: authority.family-law-rules
+number: '11'
+title: AMENDING AN APPLICATION, ANSWER OR REPLY
+order: 16
+status: in_force
+official_locator: https://www.ontario.ca/laws/regulation/990114#BK30
+provisions:
+- number: '11'
+  title: Amending an application, answer or reply
+  order: 16
+  status: in_force
+  text: |-
+    Amending application without court’s permission
+    11. (1) An applicant may amend the application without the court’s permission as follows:
+    1. If no answer has been filed, by serving and filing an amended application in the manner set out in rule 8 (starting a case).
+    2. If an answer has been filed, by serving and filing an amended application in the manner set out in rule 8 and also filing the consent of all parties to the amendment. O. Reg. 114/99, r. 11 (1).
+    Amending answer without court’s permission
+    (2) A respondent may amend the answer without the court’s permission as follows:
+    1. If the application has been amended, by serving and filing an amended answer within 14 days after being served with the amended application.
+    2. If the application has not been amended, by serving and filing an amended answer and also filing the consent of all parties to the amendment. O. Reg. 114/99, r. 11 (2).
+    Child protection, amendments without court’s permission
+    (2.1) In a child protection case, if a significant change relating to the child happens after the original document is filed,
+    (a) the applicant may serve and file an amended application, an amended plan of care or both; and
+    (b) the respondent may serve and file an amended answer and plan of care, but no later than,
+    (i) 30 days after being served under clause (a), if service was within Canada or the United States of America, or
+    (ii) 60 days after being served under clause (a), if service was outside Canada or the United States of America. O. Reg. 91/03, s. 3; O. Reg. 42/21, s. 7 (1).
+    Amending application or answer with court’s permission
+    (3) On motion, the court shall give permission to a party to amend an application, answer or reply, unless the amendment would disadvantage another party in a way for which costs or an adjournment could not compensate. O. Reg. 114/99, r. 11 (3).
+    Claim relating to decision-making responsibility, parenting time or contact
+    (3.1) If an application or answer is amended to include a claim respecting decision-making responsibility, parenting time or contact with respect to a child that was not in the original application or answer, the amended application or amended answer shall be accompanied by the applicable documents referred to in rule 35.1. O. Reg. 42/21, s. 7 (2).
+    How amendment is shown
+    (4) An amendment shall be clearly shown by underlining all changes, and the rule or order permitting the amendment and the date of the amendment shall be noted in the margin of each amended page. O. Reg. 114/99, r. 11 (4).
+  text_sha256: 82326baa5806ba6dd49d1feedbee4076d21883785a87bb816c065d816d2a8cb3
+  official_locator: https://www.ontario.ca/laws/regulation/990114#BK31
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 11 (1)
+    heading: Amending application without court’s permission
+    heading_source_line: 1
+    text: '11. (1) An applicant may amend the application without the court’s permission as follows:'
+    text_sha256: 04a192553e64886091a4e6bdf1afcf0cb6d984115d1cdc14fe9bf3504bfd500f
+    source_lines:
+    - 2
+  - key: subrule-1.paragraph-1
+    kind: paragraph
+    label: '1.'
+    parent_key: subrule-1
+    pinpoint: rule 11 (1), paragraph 1
+    text: 1. If no answer has been filed, by serving and filing an amended application in the manner set
+      out in rule 8 (starting a case).
+    text_sha256: 92a652e105d686002bf1bcab7c395ed78c2214cca9985f38ce768d5663984280
+    source_lines:
+    - 3
+  - key: subrule-1.paragraph-2
+    kind: paragraph
+    label: '2.'
+    parent_key: subrule-1
+    pinpoint: rule 11 (1), paragraph 2
+    text: 2. If an answer has been filed, by serving and filing an amended application in the manner set
+      out in rule 8 and also filing the consent of all parties to the amendment. O. Reg. 114/99, r. 11
+      (1).
+    text_sha256: 0037e76d158ec030d363b28db95a94bc847c3feba9d120cf14b965d0ceed11d3
+    source_lines:
+    - 4
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 11 (2)
+    heading: Amending answer without court’s permission
+    heading_source_line: 5
+    text: '(2) A respondent may amend the answer without the court’s permission as follows:'
+    text_sha256: ef47fcf07f0466840478717edd0a151dede2bd5a67d508316592d630d5114819
+    source_lines:
+    - 6
+  - key: subrule-2.paragraph-1
+    kind: paragraph
+    label: '1.'
+    parent_key: subrule-2
+    pinpoint: rule 11 (2), paragraph 1
+    text: 1. If the application has been amended, by serving and filing an amended answer within 14 days
+      after being served with the amended application.
+    text_sha256: 1587e5b11ccdece0f97b3709aca02c0a69c16d3fae55c4967166b02f56b963ef
+    source_lines:
+    - 7
+  - key: subrule-2.paragraph-2
+    kind: paragraph
+    label: '2.'
+    parent_key: subrule-2
+    pinpoint: rule 11 (2), paragraph 2
+    text: 2. If the application has not been amended, by serving and filing an amended answer and also
+      filing the consent of all parties to the amendment. O. Reg. 114/99, r. 11 (2).
+    text_sha256: 691af630aab24c8f144e64efc311b8d01d5afff57bc861c68319e30525c31393
+    source_lines:
+    - 8
+  - key: subrule-2-1
+    kind: subrule
+    label: (2.1)
+    pinpoint: rule 11 (2.1)
+    heading: Child protection, amendments without court’s permission
+    heading_source_line: 9
+    text: (2.1) In a child protection case, if a significant change relating to the child happens after
+      the original document is filed,
+    text_sha256: d3e4fd557e8937da9ff5bb51555438a4c6f8bd23bd3492f330683f7ecc2c4875
+    source_lines:
+    - 10
+  - key: subrule-2-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-2-1
+    pinpoint: rule 11 (2.1) (a)
+    text: (a) the applicant may serve and file an amended application, an amended plan of care or both;
+      and
+    text_sha256: 7f16067096fbf71fae32a0b14ef9601a219287092df135d624fac08bcab0bd66
+    source_lines:
+    - 11
+  - key: subrule-2-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-2-1
+    pinpoint: rule 11 (2.1) (b)
+    text: (b) the respondent may serve and file an amended answer and plan of care, but no later than,
+    text_sha256: 5f3d753162ceda9ab8f503470d64bd7915b047accb2214df445fdf4179ab2a60
+    source_lines:
+    - 12
+  - key: subrule-2-1.clause-b.subclause-i
+    kind: subclause
+    label: (i)
+    parent_key: subrule-2-1.clause-b
+    pinpoint: rule 11 (2.1) (b) (i)
+    text: (i) 30 days after being served under clause (a), if service was within Canada or the United
+      States of America, or
+    text_sha256: 41996e5182e0266e542a28ae70caf4018e3cdb706871674b9732f3a3466b3c60
+    source_lines:
+    - 13
+  - key: subrule-2-1.clause-b.subclause-ii
+    kind: subclause
+    label: (ii)
+    parent_key: subrule-2-1.clause-b
+    pinpoint: rule 11 (2.1) (b) (ii)
+    text: (ii) 60 days after being served under clause (a), if service was outside Canada or the United
+      States of America. O. Reg. 91/03, s. 3; O. Reg. 42/21, s. 7 (1).
+    text_sha256: 39b51e4e81a9ce1f31c512fb894abc2e76658d0b8bdf7b932dd7230706fe5b52
+    source_lines:
+    - 14
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 11 (3)
+    heading: Amending application or answer with court’s permission
+    heading_source_line: 15
+    text: (3) On motion, the court shall give permission to a party to amend an application, answer or
+      reply, unless the amendment would disadvantage another party in a way for which costs or an adjournment
+      could not compensate. O. Reg. 114/99, r. 11 (3).
+    text_sha256: de1ab6563c3145a09ff3f7c865eae84f33159cfd5ebaae8e67bd00152be12979
+    source_lines:
+    - 16
+  - key: subrule-3-1
+    kind: subrule
+    label: (3.1)
+    pinpoint: rule 11 (3.1)
+    heading: Claim relating to decision-making responsibility, parenting time or contact
+    heading_source_line: 17
+    text: (3.1) If an application or answer is amended to include a claim respecting decision-making responsibility,
+      parenting time or contact with respect to a child that was not in the original application or answer,
+      the amended application or amended answer shall be accompanied by the applicable documents referred
+      to in rule 35.1. O. Reg. 42/21, s. 7 (2).
+    text_sha256: ab904f5ee67416c0732589d19e8c686d5b86a9ceb27d06c7ccec445c6c76c642
+    source_lines:
+    - 18
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 11 (4)
+    heading: How amendment is shown
+    heading_source_line: 19
+    text: (4) An amendment shall be clearly shown by underlining all changes, and the rule or order permitting
+      the amendment and the date of the amendment shall be noted in the margin of each amended page. O.
+      Reg. 114/99, r. 11 (4).
+    text_sha256: b2fe6677dd172241587727d1cb87a1268448e6474d363f881098180636aae338
+    source_lines:
+    - 20
+as_of_date: 2026-08-26
+verified_on: 2026-08-30
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/990114#BK30

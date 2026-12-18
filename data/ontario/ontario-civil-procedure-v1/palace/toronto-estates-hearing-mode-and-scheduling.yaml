@@ -1,0 +1,82 @@
+issue_id: issue.toronto-estates-hearing-mode-and-scheduling
+name: Toronto Estates List hearing mode and scheduling
+scope: >-
+  Estates Office routing, location, gowning, daily-list structure, Calendly and
+  portal scheduling, urgent notice, filing timing, and non-attendance powers.
+stages:
+  - arranging an Estates List scheduling appointment or hearing
+postures:
+  - a short, long, contested, unopposed, consent, or urgent matter is to be scheduled
+  - a notified party may not attend the scheduling appointment
+factual_forks:
+  - Short listed matters under 90 minutes are virtual; longer matters are in person subject to judicial direction.
+  - A 9:30 a.m. appointment is virtual, in chambers, ungowned, and limited to 15 minutes.
+  - Calendly is used for scheduling appointments after best efforts to agree.
+  - Other hearings use the portal, and urgency adds an Estates List email alert.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.toronto-estates-passing-accounts-intake-and-objection-route
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.toronto-estates-will-objection-directions
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.toronto-estates-guardianship-routing
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.toronto-estates-other-matters-and-case-conferences
+  - relation: affects
+    target_kind: issue
+    target_id: issue.provincial-civil-hearing-mode-framework
+  - relation: affects
+    target_kind: issue
+    target_id: issue.provincial-conference-and-scheduling-hearing-modes
+  - relation: affects
+    target_kind: issue
+    target_id: issue.provincial-motion-and-application-hearing-modes
+  - relation: affects
+    target_kind: issue
+    target_id: issue.method-of-attendance-and-objections
+  - relation: affects
+    target_kind: issue
+    target_id: issue.toronto-ocpp-and-case-center-routing
+  - relation: affects
+    target_kind: issue
+    target_id: issue.computation-and-extension-of-time
+  - relation: affects
+    target_kind: issue
+    target_id: issue.toronto-estates-adjournment-routing
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-estates-scope-office-and-principles
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-estates-7-to-8-mode-location-and-gowning
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-estates-10-to-14-scheduling-appointments
+completeness_items:
+  - Estates Office and ordinary hearing location.
+  - Short and long mode, judicial discretion, and gowning exceptions.
+  - Daily-list sequence and every scheduling channel.
+  - Appointment duration, lead time, material deadline, and non-attendance power.
+limits:
+  - >-
+    This room does not classify a matter, estimate duration, select a mode,
+    determine urgency, calculate timing, or decide a non-attendance response.
+  - >-
+    It does not schedule, notify, file, upload, attend, gown, or conduct an
+    appointment or hearing, and it does not link an official form.
+coverage: reviewed
+as_of_date: 2025-10-14
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-toronto-region/#F5_Scheduling_Matters_on_the_Estates_List

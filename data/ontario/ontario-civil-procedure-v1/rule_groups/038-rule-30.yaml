@@ -1,0 +1,788 @@
+rule_group_id: rule-group.rules-30
+authority_id: authority.rules-of-civil-procedure
+number: '30'
+title: DISCOVERY OF DOCUMENTS
+order: 38
+status: in_force
+official_locator: https://www.ontario.ca/laws/regulation/900194#BK294
+provisions:
+- number: '30.01'
+  title: Interpretation
+  order: 257
+  status: in_force
+  text: |-
+    30.01 (1) In rules 30.02 to 30.11,
+    (a) “document” includes a sound recording, videotape, film, photograph, chart, graph, map, plan, survey, book of account, and data and information in electronic form; and
+    (b) a document shall be deemed to be in a party’s power if that party is entitled to obtain the original document or a copy of it and the party seeking it is not so entitled. R.R.O. 1990, Reg. 194, r. 30.01 (1); O. Reg. 427/01, s. 12; O. Reg. 132/04, s. 6.
+    (2) In subrule 30.02 (4),
+    (a) a corporation is a subsidiary of another corporation where it is controlled directly or indirectly by the other corporation; and
+    (b) a corporation is affiliated with another corporation where,
+    (i) one corporation is the subsidiary of the other,
+    (ii) both corporations are subsidiaries of the same corporation, or
+    (iii) both corporations are controlled directly or indirectly by the same person or persons. R.R.O. 1990, Reg. 194, r. 30.01 (2).
+  text_sha256: 833b3cac8da9285db5384b5295195aa174e1fddec3bd4540d21d825afbd998fc
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK295
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 30.01 (1)
+    text: 30.01 (1) In rules 30.02 to 30.11,
+    text_sha256: 880011eee7b31d4b3d4fd04206ccb083d7508d9efdcb8747ed3677d587f7fdad
+    source_lines:
+    - 1
+  - key: subrule-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1
+    pinpoint: rule 30.01 (1) (a)
+    text: (a) “document” includes a sound recording, videotape, film, photograph, chart, graph, map, plan,
+      survey, book of account, and data and information in electronic form; and
+    text_sha256: 38044ef344c2998b6d0c9583b22ab30470c95385dc30a1f4be7dbbfa12af25a3
+    source_lines:
+    - 2
+  - key: subrule-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1
+    pinpoint: rule 30.01 (1) (b)
+    text: (b) a document shall be deemed to be in a party’s power if that party is entitled to obtain
+      the original document or a copy of it and the party seeking it is not so entitled. R.R.O. 1990,
+      Reg. 194, r. 30.01 (1); O. Reg. 427/01, s. 12; O. Reg. 132/04, s. 6.
+    text_sha256: 12261c8b15bbfdacae5e553f3972761598e9a942f0f4229528f888557a699da1
+    source_lines:
+    - 3
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 30.01 (2)
+    text: (2) In subrule 30.02 (4),
+    text_sha256: 172d0b614ab23da00e4ab747c0944a2d72096e1208cfcaa85e119efc6bb9c7dd
+    source_lines:
+    - 4
+  - key: subrule-2.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-2
+    pinpoint: rule 30.01 (2) (a)
+    text: (a) a corporation is a subsidiary of another corporation where it is controlled directly or
+      indirectly by the other corporation; and
+    text_sha256: 04608e8a6a524fcecbfa7f49e988142a78f9a71294356d8f0c3ede0eb9bccb9b
+    source_lines:
+    - 5
+  - key: subrule-2.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-2
+    pinpoint: rule 30.01 (2) (b)
+    text: (b) a corporation is affiliated with another corporation where,
+    text_sha256: 558387e1ba3f17c7d64933f3dbbb7f41afb18d8a610ad99b29692c7a7387787c
+    source_lines:
+    - 6
+  - key: subrule-2.clause-b.subclause-i
+    kind: subclause
+    label: (i)
+    parent_key: subrule-2.clause-b
+    pinpoint: rule 30.01 (2) (b) (i)
+    text: (i) one corporation is the subsidiary of the other,
+    text_sha256: 00391d7f805274ab5005afea9e092831bbef4d83bec8a2ddede091ddde2b0ba3
+    source_lines:
+    - 7
+  - key: subrule-2.clause-b.subclause-ii
+    kind: subclause
+    label: (ii)
+    parent_key: subrule-2.clause-b
+    pinpoint: rule 30.01 (2) (b) (ii)
+    text: (ii) both corporations are subsidiaries of the same corporation, or
+    text_sha256: fda222705ade2571e62a274e187ae43357f1ae8a61103c321233ec9e467a1f79
+    source_lines:
+    - 8
+  - key: subrule-2.clause-b.subclause-iii
+    kind: subclause
+    label: (iii)
+    parent_key: subrule-2.clause-b
+    pinpoint: rule 30.01 (2) (b) (iii)
+    text: (iii) both corporations are controlled directly or indirectly by the same person or persons.
+      R.R.O. 1990, Reg. 194, r. 30.01 (2).
+    text_sha256: 20177319a533e5c29f7f22d3e2bf54211e8cdfac7b57c39d4d79c03eb771f0a9
+    source_lines:
+    - 9
+- number: '30.02'
+  title: Scope of Documentary Discovery
+  order: 258
+  status: in_force
+  text: |-
+    Disclosure
+    30.02 (1) Every document relevant to any matter in issue in an action that is or has been in the possession, control or power of a party to the action shall be disclosed as provided in rules 30.03 to 30.10, whether or not privilege is claimed in respect of the document. R.R.O. 1990, Reg. 194, r. 30.02 (1); O. Reg. 438/08, s. 26.
+    Production for Inspection
+    (2) Every document relevant to any matter in issue in an action that is in the possession, control or power of a party to the action shall be produced for inspection if requested, as provided in rules 30.03 to 30.10, unless privilege is claimed in respect of the document. R.R.O. 1990, Reg. 194, r. 30.02 (2); O. Reg. 438/08, s. 26.
+    Insurance Policy
+    (3) A party shall disclose and, if requested, produce for inspection any insurance policy under which an insurer may be liable,
+    (a) to satisfy all or part of a judgment in the action; or
+    (b) to indemnify or reimburse a party for money paid in satisfaction of all or part of the judgment,
+    but no information concerning the insurance policy is admissible in evidence unless it is relevant to an issue in the action. R.R.O. 1990, Reg. 194, r. 30.02 (3).
+    Subsidiary and Affiliated Corporations and Corporations Controlled by Party
+    (4) The court may order a party to disclose all relevant documents in the possession, control or power of the party’s subsidiary or affiliated corporation or of a corporation controlled directly or indirectly by the party and to produce for inspection all such documents that are not privileged. R.R.O. 1990, Reg. 194, r. 30.02 (4).
+  text_sha256: 0be867546e8e7138f6e2d1b9b5a824b20a752b5edb58517c13aaa7bc325ae311
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK296
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 30.02 (1)
+    heading: Disclosure
+    heading_source_line: 1
+    text: 30.02 (1) Every document relevant to any matter in issue in an action that is or has been in
+      the possession, control or power of a party to the action shall be disclosed as provided in rules
+      30.03 to 30.10, whether or not privilege is claimed in respect of the document. R.R.O. 1990, Reg.
+      194, r. 30.02 (1); O. Reg. 438/08, s. 26.
+    text_sha256: 5f2d0df9fc437e34b6bfcfaaf16dcab00f3fd13a8e6932f8521c4f8b64a4a318
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 30.02 (2)
+    heading: Production for Inspection
+    heading_source_line: 3
+    text: (2) Every document relevant to any matter in issue in an action that is in the possession, control
+      or power of a party to the action shall be produced for inspection if requested, as provided in
+      rules 30.03 to 30.10, unless privilege is claimed in respect of the document. R.R.O. 1990, Reg.
+      194, r. 30.02 (2); O. Reg. 438/08, s. 26.
+    text_sha256: 46f37f04604961c7031b7e342df0fef7db35affcd9dfa63cda2e939dc0cae33c
+    source_lines:
+    - 4
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 30.02 (3)
+    heading: Insurance Policy
+    heading_source_line: 5
+    text: |-
+      (3) A party shall disclose and, if requested, produce for inspection any insurance policy under which an insurer may be liable,
+      but no information concerning the insurance policy is admissible in evidence unless it is relevant to an issue in the action. R.R.O. 1990, Reg. 194, r. 30.02 (3).
+    text_sha256: 515365648591632c140503db7ea696a9b701de503b093e1487d45ebadc95b63e
+    source_lines:
+    - 6
+    - 9
+  - key: subrule-3.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-3
+    pinpoint: rule 30.02 (3) (a)
+    text: (a) to satisfy all or part of a judgment in the action; or
+    text_sha256: 38218a2c744b45cede91861d761967d2c8d5e4a89a6769841df3ecff8a9775e4
+    source_lines:
+    - 7
+  - key: subrule-3.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-3
+    pinpoint: rule 30.02 (3) (b)
+    text: (b) to indemnify or reimburse a party for money paid in satisfaction of all or part of the judgment,
+    text_sha256: d6229d4f9ba40024f06416463e1650b6edba68996156aebb8ee5ec9fdbe4e641
+    source_lines:
+    - 8
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 30.02 (4)
+    heading: Subsidiary and Affiliated Corporations and Corporations Controlled by Party
+    heading_source_line: 10
+    text: (4) The court may order a party to disclose all relevant documents in the possession, control
+      or power of the party’s subsidiary or affiliated corporation or of a corporation controlled directly
+      or indirectly by the party and to produce for inspection all such documents that are not privileged.
+      R.R.O. 1990, Reg. 194, r. 30.02 (4).
+    text_sha256: 45a443b4f5de4f11bb1295c0b0f2386b1bc0ca95cea1985186b717a8dc3b4903
+    source_lines:
+    - 11
+- number: '30.03'
+  title: Affidavit of Documents
+  order: 259
+  status: in_force
+  text: |-
+    Party to Serve Affidavit
+    30.03 (1) A party to an action shall serve on every other party an affidavit of documents (Form 30A or 30B) disclosing to the full extent of the party’s knowledge, information and belief all documents relevant to any matter in issue in the action that are or have been in the party’s possession, control or power. O. Reg. 438/08, s. 27 (1).
+    Contents
+    (2) The affidavit shall list and describe, in separate schedules, all documents relevant to any matter in issue in the action,
+    (a) that are in the party’s possession, control or power and that the party does not object to producing;
+    (b) that are or were in the party’s possession, control or power and for which the party claims privilege, and the grounds for the claim; and
+    (c) that were formerly in the party’s possession, control or power, but are no longer in the party’s possession, control or power, whether or not privilege is claimed for them, together with a statement of when and how the party lost possession or control of or power over them and their present location. R.R.O. 1990, Reg. 194, r. 30.03 (2); O. Reg. 438/08, s. 27 (2).
+    (3) The affidavit shall also contain a statement that the party has never had in the party’s possession, control or power any document relevant to any matter in issue in the action other than those listed in the affidavit. R.R.O. 1990, Reg. 194, r. 30.03 (3); O. Reg. 438/08, s. 27 (3).
+    Lawyer's Certificate
+    (4) Where the party is represented by a lawyer, the lawyer shall certify on the affidavit that he or she has explained to the deponent,
+    (a) the necessity of making full disclosure of all documents relevant to any matter in issue in the action; and
+    (b) what kinds of documents are likely to be relevant to the allegations made in the pleadings. O. Reg. 653/00, s. 3; O. Reg. 438/08, s. 27 (4).
+    Affidavit not to be Filed
+    (5) An affidavit of documents shall not be filed unless it is relevant to an issue on a pending motion or at trial. R.R.O. 1990, Reg. 194, r. 30.03 (5).
+  text_sha256: 2c11ae18a60f751bef1328acb137e166d3c3ba2a6857fdce1620e93ed7cb8e4a
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK297
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 30.03 (1)
+    heading: Party to Serve Affidavit
+    heading_source_line: 1
+    text: 30.03 (1) A party to an action shall serve on every other party an affidavit of documents (Form
+      30A or 30B) disclosing to the full extent of the party’s knowledge, information and belief all documents
+      relevant to any matter in issue in the action that are or have been in the party’s possession, control
+      or power. O. Reg. 438/08, s. 27 (1).
+    text_sha256: 7ac1bef6681245491bc86f242e13ae8de82f583af1dd7066bef3aea816fe5482
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 30.03 (2)
+    heading: Contents
+    heading_source_line: 3
+    text: (2) The affidavit shall list and describe, in separate schedules, all documents relevant to
+      any matter in issue in the action,
+    text_sha256: 0865e2794d9b6505b297bb96fe77dcadb8ec9f84ecb1c2e975c588fa7019c407
+    source_lines:
+    - 4
+  - key: subrule-2.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-2
+    pinpoint: rule 30.03 (2) (a)
+    text: (a) that are in the party’s possession, control or power and that the party does not object
+      to producing;
+    text_sha256: 88c5babf6a41cf05ee194b82ff7fecb2e069084572f997ca01e8d486713dc2c9
+    source_lines:
+    - 5
+  - key: subrule-2.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-2
+    pinpoint: rule 30.03 (2) (b)
+    text: (b) that are or were in the party’s possession, control or power and for which the party claims
+      privilege, and the grounds for the claim; and
+    text_sha256: eb949f8587c21ef395e8ecf7862847bbefd11534744dd1e940ecaa349db12696
+    source_lines:
+    - 6
+  - key: subrule-2.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-2
+    pinpoint: rule 30.03 (2) (c)
+    text: (c) that were formerly in the party’s possession, control or power, but are no longer in the
+      party’s possession, control or power, whether or not privilege is claimed for them, together with
+      a statement of when and how the party lost possession or control of or power over them and their
+      present location. R.R.O. 1990, Reg. 194, r. 30.03 (2); O. Reg. 438/08, s. 27 (2).
+    text_sha256: 610d192dcdedd8a0a14af32eae787ce2d3828f9c1bc756d4b9b461b407a3eb60
+    source_lines:
+    - 7
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 30.03 (3)
+    text: (3) The affidavit shall also contain a statement that the party has never had in the party’s
+      possession, control or power any document relevant to any matter in issue in the action other than
+      those listed in the affidavit. R.R.O. 1990, Reg. 194, r. 30.03 (3); O. Reg. 438/08, s. 27 (3).
+    text_sha256: ce55fd15bd78b257b8666fa410702811e57e4ae0c60e313c10193eebb519b04f
+    source_lines:
+    - 8
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 30.03 (4)
+    heading: Lawyer's Certificate
+    heading_source_line: 9
+    text: (4) Where the party is represented by a lawyer, the lawyer shall certify on the affidavit that
+      he or she has explained to the deponent,
+    text_sha256: 96ba26937712ee923e6eee70245e3cf0e7760831ce05204ae200b17b66c2ed1d
+    source_lines:
+    - 10
+  - key: subrule-4.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-4
+    pinpoint: rule 30.03 (4) (a)
+    text: (a) the necessity of making full disclosure of all documents relevant to any matter in issue
+      in the action; and
+    text_sha256: 304cd70e6056c7e3252580bb9f2661091ced614bb664060478fe4535512c1b47
+    source_lines:
+    - 11
+  - key: subrule-4.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-4
+    pinpoint: rule 30.03 (4) (b)
+    text: (b) what kinds of documents are likely to be relevant to the allegations made in the pleadings.
+      O. Reg. 653/00, s. 3; O. Reg. 438/08, s. 27 (4).
+    text_sha256: 2231df86a4ca3599da3d40d0bc0ba8ff9666288024983538ac40e8b30fa97c41
+    source_lines:
+    - 12
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 30.03 (5)
+    heading: Affidavit not to be Filed
+    heading_source_line: 13
+    text: (5) An affidavit of documents shall not be filed unless it is relevant to an issue on a pending
+      motion or at trial. R.R.O. 1990, Reg. 194, r. 30.03 (5).
+    text_sha256: 6d86861ebfa9b8b81ac4d037e3038c720b221688effb7a1bf4816aba997a8403
+    source_lines:
+    - 14
+- number: '30.04'
+  title: Inspection of Documents
+  order: 260
+  status: in_force
+  text: |-
+    Request to Inspect
+    30.04 (1) A party who serves on another party a request to inspect documents (Form 30C) is entitled to inspect any document that is not privileged and that is referred to in the other party’s affidavit of documents as being in that party’s possession, control or power. R.R.O. 1990, Reg. 194, r. 30.04 (1).
+    (2) A request to inspect documents may also be used to obtain the inspection of any document in another party’s possession, control or power that is referred to in the originating process, pleadings or an affidavit served by the other party. R.R.O. 1990, Reg. 194, r. 30.04 (2).
+    (3) A party on whom a request to inspect documents is served shall forthwith inform the party making the request of a date within five days after the service of the request to inspect documents and of a time between 9:30 a.m. and 4:30 p.m. when the documents may be inspected at the office of the lawyer of the party served, or at some other convenient place, and shall at the time and place named make the documents available for inspection. R.R.O. 1990, Reg. 194, r. 30.04 (3); O. Reg. 575/07, s. 1.
+    Documents to be Taken to Examination and Trial
+    (4) Unless the parties agree otherwise, all documents listed in a party’s affidavit of documents that are not privileged and all documents previously produced for inspection by the party shall, without notice, summons or order, be produced at,
+    (a) the examination for discovery of the party or of a person on behalf or in place of or in addition to the party; and
+    (b) the trial of the action. R.R.O. 1990, Reg. 194, r. 30.04 (4); O. Reg. 248/21, s. 4.
+    Court may Order Production
+    (5) The court may at any time order production for inspection of documents that are not privileged and that are in the possession, control or power of a party. R.R.O. 1990, Reg. 194, r. 30.04 (5).
+    Court may Inspect to Determine Claim of Privilege
+    (6) Where privilege is claimed for a document, the court may inspect the document to determine the validity of the claim. R.R.O. 1990, Reg. 194, r. 30.04 (6).
+    Copying of Documents
+    (7) Where a document is produced for inspection, the party inspecting the document is entitled to make a copy of it at the party’s own expense, if it can be reproduced, unless the person having possession or control of or power over the document agrees to make a copy, in which case the person shall be reimbursed for the cost of making the copy. R.R.O. 1990, Reg. 194, r. 30.04 (7).
+    Divided Disclosure or Production
+    (8) Where a document may become relevant only after the determination of an issue in the action and disclosure or production for inspection of the document before the issue is determined would seriously prejudice a party, the court on the party’s motion may grant leave to withhold disclosure or production until after the issue has been determined. R.R.O. 1990, Reg. 194, r. 30.04 (8).
+  text_sha256: 5728be5855e184f6f9f8d35ae5d745c888f12e2713d2114159b4db1d72b7d9bc
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK298
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 30.04 (1)
+    heading: Request to Inspect
+    heading_source_line: 1
+    text: 30.04 (1) A party who serves on another party a request to inspect documents (Form 30C) is entitled
+      to inspect any document that is not privileged and that is referred to in the other party’s affidavit
+      of documents as being in that party’s possession, control or power. R.R.O. 1990, Reg. 194, r. 30.04
+      (1).
+    text_sha256: 4a1917cdb5b5d2fddbd06499d141ad8d6479f1d342d0eaa2a9ad8a14cb1a108e
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 30.04 (2)
+    text: (2) A request to inspect documents may also be used to obtain the inspection of any document
+      in another party’s possession, control or power that is referred to in the originating process,
+      pleadings or an affidavit served by the other party. R.R.O. 1990, Reg. 194, r. 30.04 (2).
+    text_sha256: 411dd34dd7dccf628eadd0a9b10d597cc1d5715b7482348bbada9d2cad35ff8d
+    source_lines:
+    - 3
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 30.04 (3)
+    text: (3) A party on whom a request to inspect documents is served shall forthwith inform the party
+      making the request of a date within five days after the service of the request to inspect documents
+      and of a time between 9:30 a.m. and 4:30 p.m. when the documents may be inspected at the office
+      of the lawyer of the party served, or at some other convenient place, and shall at the time and
+      place named make the documents available for inspection. R.R.O. 1990, Reg. 194, r. 30.04 (3); O.
+      Reg. 575/07, s. 1.
+    text_sha256: 156a8f51764a4ee76f6550f922d344fe7a28010a1e1e9596e1a28ff3c4da4e30
+    source_lines:
+    - 4
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 30.04 (4)
+    heading: Documents to be Taken to Examination and Trial
+    heading_source_line: 5
+    text: (4) Unless the parties agree otherwise, all documents listed in a party’s affidavit of documents
+      that are not privileged and all documents previously produced for inspection by the party shall,
+      without notice, summons or order, be produced at,
+    text_sha256: bd1591c37ac461f6556c242746d5d284c9a9879f060a5c14f9bcf8c64fc3e81d
+    source_lines:
+    - 6
+  - key: subrule-4.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-4
+    pinpoint: rule 30.04 (4) (a)
+    text: (a) the examination for discovery of the party or of a person on behalf or in place of or in
+      addition to the party; and
+    text_sha256: 9475b6ded2beba7eb2649992eddfe3d4d32bec7d9f29fede6edb67bafb14a80c
+    source_lines:
+    - 7
+  - key: subrule-4.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-4
+    pinpoint: rule 30.04 (4) (b)
+    text: (b) the trial of the action. R.R.O. 1990, Reg. 194, r. 30.04 (4); O. Reg. 248/21, s. 4.
+    text_sha256: 3e7f2378f4ec91db9b4a48840691fc5233c184db154fa470fb212b91e9a778f7
+    source_lines:
+    - 8
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 30.04 (5)
+    heading: Court may Order Production
+    heading_source_line: 9
+    text: (5) The court may at any time order production for inspection of documents that are not privileged
+      and that are in the possession, control or power of a party. R.R.O. 1990, Reg. 194, r. 30.04 (5).
+    text_sha256: a99ec23f38eb8fc14c3bb9a59b595fb8fc2b8c5d1da1a88baa9d4e21cf890362
+    source_lines:
+    - 10
+  - key: subrule-6
+    kind: subrule
+    label: (6)
+    pinpoint: rule 30.04 (6)
+    heading: Court may Inspect to Determine Claim of Privilege
+    heading_source_line: 11
+    text: (6) Where privilege is claimed for a document, the court may inspect the document to determine
+      the validity of the claim. R.R.O. 1990, Reg. 194, r. 30.04 (6).
+    text_sha256: cfa230da52af19bfbb7147af4517193c42b21845f92c8a334e1390fcb3eb7c43
+    source_lines:
+    - 12
+  - key: subrule-7
+    kind: subrule
+    label: (7)
+    pinpoint: rule 30.04 (7)
+    heading: Copying of Documents
+    heading_source_line: 13
+    text: (7) Where a document is produced for inspection, the party inspecting the document is entitled
+      to make a copy of it at the party’s own expense, if it can be reproduced, unless the person having
+      possession or control of or power over the document agrees to make a copy, in which case the person
+      shall be reimbursed for the cost of making the copy. R.R.O. 1990, Reg. 194, r. 30.04 (7).
+    text_sha256: cf896f452db0048a22e5332247c90ed55dffa5fad0d3c7cb0960a60caa489c2d
+    source_lines:
+    - 14
+  - key: subrule-8
+    kind: subrule
+    label: (8)
+    pinpoint: rule 30.04 (8)
+    heading: Divided Disclosure or Production
+    heading_source_line: 15
+    text: (8) Where a document may become relevant only after the determination of an issue in the action
+      and disclosure or production for inspection of the document before the issue is determined would
+      seriously prejudice a party, the court on the party’s motion may grant leave to withhold disclosure
+      or production until after the issue has been determined. R.R.O. 1990, Reg. 194, r. 30.04 (8).
+    text_sha256: caa8101a9ee91d3c2ca084aab1fe13f3bc0aee36c5f4a264f7c8e507549be9ac
+    source_lines:
+    - 16
+- number: '30.05'
+  title: Disclosure or Production not Admission of Relevance
+  order: 261
+  status: in_force
+  text: 30.05 The disclosure or production of a document for inspection shall not be taken as an admission
+    of its relevance or admissibility. R.R.O. 1990, Reg. 194, r. 30.05.
+  text_sha256: c151f6f948b87f2d7d97f27ea92f04517d4443e6db2a1b5f24d3debca1b7cd6c
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK299
+- number: '30.06'
+  title: Where Affidavit Incomplete or Privilege Improperly Claimed
+  order: 262
+  status: in_force
+  text: |-
+    30.06 Where the court is satisfied by any evidence that a relevant document in a party’s possession, control or power may have been omitted from the party’s affidavit of documents, or that a claim of privilege may have been improperly made, the court may,
+    (a) order cross-examination on the affidavit of documents;
+    (b) order service of a further and better affidavit of documents;
+    (c) order the disclosure or production for inspection of the document, or a part of the document, if it is not privileged; and
+    (d) inspect the document for the purpose of determining its relevance or the validity of a claim of privilege. R.R.O. 1990, Reg. 194, r. 30.06; O. Reg. 248/21, s. 5.
+  text_sha256: 9490508ab1ecb50c061cfdf7d3cfe750154817fa5052dd0b1583b963c8090a5f
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK300
+  root_source_lines:
+  - 1
+  passages:
+  - key: clause-a
+    kind: clause
+    label: (a)
+    pinpoint: rule 30.06 (a)
+    text: (a) order cross-examination on the affidavit of documents;
+    text_sha256: 512fd8c21d5e965064d8934fc0b3747f27a9d3e6d26cd9ca93a633340e13b87f
+    source_lines:
+    - 2
+  - key: clause-b
+    kind: clause
+    label: (b)
+    pinpoint: rule 30.06 (b)
+    text: (b) order service of a further and better affidavit of documents;
+    text_sha256: 0f977ae884a55c6fcf9f674d5daf6f1bb95cf0697ca1a30c27720f1cac6f8146
+    source_lines:
+    - 3
+  - key: clause-c
+    kind: clause
+    label: (c)
+    pinpoint: rule 30.06 (c)
+    text: (c) order the disclosure or production for inspection of the document, or a part of the document,
+      if it is not privileged; and
+    text_sha256: e9fb2e02f804f5c469916fe99a2adde5f4e33d9a175a589389bb80f8da24e3c9
+    source_lines:
+    - 4
+  - key: clause-d
+    kind: clause
+    label: (d)
+    pinpoint: rule 30.06 (d)
+    text: (d) inspect the document for the purpose of determining its relevance or the validity of a claim
+      of privilege. R.R.O. 1990, Reg. 194, r. 30.06; O. Reg. 248/21, s. 5.
+    text_sha256: cf156b3a4b894cfaeb97e0f62e30c5af8c8201451cb197366dd0fa0a863b813f
+    source_lines:
+    - 5
+- number: '30.07'
+  title: Documents or Errors Subsequently Discovered
+  order: 263
+  status: in_force
+  text: |-
+    30.07 Where a party, after serving an affidavit of documents,
+    (a) comes into possession or control of or obtains power over a document that relates to a matter in issue in the action and that is not privileged; or
+    (b) discovers that the affidavit is inaccurate or incomplete,
+    the party shall forthwith serve a supplementary affidavit specifying the extent to which the affidavit of documents requires modification and disclosing any additional documents. R.R.O. 1990, Reg. 194, r. 30.07.
+  text_sha256: eddfb6302982491d522df45e7621bdcead3de7f78427748efeba83ac5c445139
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK301
+  root_source_lines:
+  - 1
+  - 4
+  passages:
+  - key: clause-a
+    kind: clause
+    label: (a)
+    pinpoint: rule 30.07 (a)
+    text: (a) comes into possession or control of or obtains power over a document that relates to a matter
+      in issue in the action and that is not privileged; or
+    text_sha256: 647e56ff662b754c5fba43f62ea414a1cba1e5774f8f325f25c55b7827f9038c
+    source_lines:
+    - 2
+  - key: clause-b
+    kind: clause
+    label: (b)
+    pinpoint: rule 30.07 (b)
+    text: (b) discovers that the affidavit is inaccurate or incomplete,
+    text_sha256: 587234441f5c335ff09336d7409dd290a3a950618c3fd56d3d627ec918b67169
+    source_lines:
+    - 3
+- number: '30.08'
+  title: Effect of Failure to Disclose or Produce for Inspection
+  order: 264
+  status: in_force
+  text: |-
+    Failure to Disclose or Produce Document
+    30.08 (1) Where a party fails to disclose a document in an affidavit of documents or a supplementary affidavit, or fails to produce a document for inspection in compliance with these rules, an order of the court or an undertaking,
+    (a) if the document is favourable to the party’s case, the party may not use the document at the trial, except with leave of the trial judge; or
+    (b) if the document is not favourable to the party’s case, the court may make such order as is just. R.R.O. 1990, Reg. 194, r. 30.08 (1); O. Reg. 504/00, s. 3.
+    Failure to Serve Affidavit or Produce Document
+    (2) Where a party fails to serve an affidavit of documents or produce a document for inspection in compliance with these rules or fails to comply with an order of the court under rules 30.02 to 30.11, the court may,
+    (a) revoke or suspend the party’s right, if any, to initiate or continue an examination for discovery;
+    (b) dismiss the action, if the party is a plaintiff, or strike out the statement of defence, if the party is a defendant; and
+    (c) make such other order as is just. R.R.O. 1990, Reg. 194, r. 30.08 (2).
+  text_sha256: 5e78e629e101f607c4fa4ed537aa896b7adc7ef098ec5c428c7b969f4a0ee2c2
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK302
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 30.08 (1)
+    heading: Failure to Disclose or Produce Document
+    heading_source_line: 1
+    text: 30.08 (1) Where a party fails to disclose a document in an affidavit of documents or a supplementary
+      affidavit, or fails to produce a document for inspection in compliance with these rules, an order
+      of the court or an undertaking,
+    text_sha256: 8e0e0f8858ed2774d0d0bcdaf152ea50c728b164c6c163525d4c447f7ce49635
+    source_lines:
+    - 2
+  - key: subrule-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1
+    pinpoint: rule 30.08 (1) (a)
+    text: (a) if the document is favourable to the party’s case, the party may not use the document at
+      the trial, except with leave of the trial judge; or
+    text_sha256: 23d9cab2c4c587224ab375664069ae5866c43c511365bddb4ee7fe95d83ffd17
+    source_lines:
+    - 3
+  - key: subrule-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1
+    pinpoint: rule 30.08 (1) (b)
+    text: (b) if the document is not favourable to the party’s case, the court may make such order as
+      is just. R.R.O. 1990, Reg. 194, r. 30.08 (1); O. Reg. 504/00, s. 3.
+    text_sha256: 1073644cd3539252a3603fc35df68f9011e53de59c09a846f2b0ac7002bd34e4
+    source_lines:
+    - 4
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 30.08 (2)
+    heading: Failure to Serve Affidavit or Produce Document
+    heading_source_line: 5
+    text: (2) Where a party fails to serve an affidavit of documents or produce a document for inspection
+      in compliance with these rules or fails to comply with an order of the court under rules 30.02 to
+      30.11, the court may,
+    text_sha256: 9ec565b886818744cf4e89f760de1eaf2055291fd66f09626a43279c03d29e3c
+    source_lines:
+    - 6
+  - key: subrule-2.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-2
+    pinpoint: rule 30.08 (2) (a)
+    text: (a) revoke or suspend the party’s right, if any, to initiate or continue an examination for
+      discovery;
+    text_sha256: fbdc55d2b862e72cdc92e574935df2168847812ee46b3391e41e81c7205b13e8
+    source_lines:
+    - 7
+  - key: subrule-2.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-2
+    pinpoint: rule 30.08 (2) (b)
+    text: (b) dismiss the action, if the party is a plaintiff, or strike out the statement of defence,
+      if the party is a defendant; and
+    text_sha256: 0bdf299e3b727fc6b7223307a63bb8f50c8800f3ec08db1ac182fbed7908178b
+    source_lines:
+    - 8
+  - key: subrule-2.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-2
+    pinpoint: rule 30.08 (2) (c)
+    text: (c) make such other order as is just. R.R.O. 1990, Reg. 194, r. 30.08 (2).
+    text_sha256: 5600e293970cb2fac388399351b583445e96a69a02d679990698926a8e9b9993
+    source_lines:
+    - 9
+- number: '30.09'
+  title: Privileged Document not to be Used without Leave
+  order: 265
+  status: in_force
+  text: 30.09 Where a party has claimed privilege in respect of a document and does not abandon the claim
+    by giving notice in writing and providing a copy of the document or producing it for inspection at
+    least 90 days before the commencement of the trial, the party may not use the document at the trial,
+    except to impeach the testimony of a witness or with leave of the trial judge. R.R.O. 1990, Reg. 194,
+    r. 30.09; O. Reg. 19/03, s. 7.
+  text_sha256: afd6808d6ccda0aab4ecc5091dc34ea5464e039d13dbb6a5fd702d6762980b93
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK303
+- number: '30.10'
+  title: Production from Non-Parties with Leave
+  order: 266
+  status: in_force
+  text: |-
+    Order for Inspection
+    30.10 (1) The court may, on motion by a party, order production for inspection of a document that is in the possession, control or power of a person not a party and is not privileged where the court is satisfied that,
+    (a) the document is relevant to a material issue in the action; and
+    (b) it would be unfair to require the moving party to proceed to trial without having discovery of the document. R.R.O. 1990, Reg. 194, r. 30.10 (1).
+    Notice of Motion
+    (2) A motion for an order under subrule (1) shall be made on notice,
+    (a) to every other party; and
+    (b) to the person not a party, served personally or by an alternative to personal service under rule 16.03. R.R.O. 1990, Reg. 194, r. 30.10 (2).
+    Court may Inspect Document
+    (3) Where privilege is claimed for a document referred to in subrule (1), or where the court is uncertain of the relevance of or necessity for discovery of the document, the court may inspect the document to determine the issue. R.R.O. 1990, Reg. 194, r. 30.10 (3).
+    Preparation of Certified Copy
+    (4) The court may give directions respecting the preparation of a certified copy of a document referred to in subrule (1) and the certified copy may be used for all purposes in place of the original. R.R.O. 1990, Reg. 194, r. 30.10 (4).
+    Cost of Producing Document
+    (5) The moving party is responsible for the reasonable cost incurred or to be incurred by the person not a party to produce a document referred to in subrule (1), unless the court orders otherwise. O. Reg. 260/05, s. 5.
+  text_sha256: 644e50c303021d8b9bf6921f4e2fd84b817aa5ddfb21497a5921420436fe8cb8
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK304
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 30.10 (1)
+    heading: Order for Inspection
+    heading_source_line: 1
+    text: 30.10 (1) The court may, on motion by a party, order production for inspection of a document
+      that is in the possession, control or power of a person not a party and is not privileged where
+      the court is satisfied that,
+    text_sha256: f753569542b8bb27d59435843e3bf39dc2f318fc9cbf091afcf8de9e0b393da5
+    source_lines:
+    - 2
+  - key: subrule-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1
+    pinpoint: rule 30.10 (1) (a)
+    text: (a) the document is relevant to a material issue in the action; and
+    text_sha256: a315d1262247e097028baa83b7bfa33ca40fbb9cb1e35f324c26af4de765469a
+    source_lines:
+    - 3
+  - key: subrule-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1
+    pinpoint: rule 30.10 (1) (b)
+    text: (b) it would be unfair to require the moving party to proceed to trial without having discovery
+      of the document. R.R.O. 1990, Reg. 194, r. 30.10 (1).
+    text_sha256: ee9223078928ab06a3d8d585c97955729bd238eaadfd7807d6aaeac8d265e116
+    source_lines:
+    - 4
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 30.10 (2)
+    heading: Notice of Motion
+    heading_source_line: 5
+    text: (2) A motion for an order under subrule (1) shall be made on notice,
+    text_sha256: 50c8e7e9fdfce4b4b33f79834c7afd6289946e83c6b8659f3368ec804705d354
+    source_lines:
+    - 6
+  - key: subrule-2.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-2
+    pinpoint: rule 30.10 (2) (a)
+    text: (a) to every other party; and
+    text_sha256: b28051e3608fb8c5149161673e57d2358c548169139f0b01f54d1139b38d92aa
+    source_lines:
+    - 7
+  - key: subrule-2.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-2
+    pinpoint: rule 30.10 (2) (b)
+    text: (b) to the person not a party, served personally or by an alternative to personal service under
+      rule 16.03. R.R.O. 1990, Reg. 194, r. 30.10 (2).
+    text_sha256: 0f3f26451a8275596837c7fc2633b784f18ebf2dbc8d0a5ca28760882d4e0c96
+    source_lines:
+    - 8
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 30.10 (3)
+    heading: Court may Inspect Document
+    heading_source_line: 9
+    text: (3) Where privilege is claimed for a document referred to in subrule (1), or where the court
+      is uncertain of the relevance of or necessity for discovery of the document, the court may inspect
+      the document to determine the issue. R.R.O. 1990, Reg. 194, r. 30.10 (3).
+    text_sha256: 4bbcdc68dd17ddcd51cdf4aebf0ddac4814e8d43c75c2948d61cb8fee1721871
+    source_lines:
+    - 10
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 30.10 (4)
+    heading: Preparation of Certified Copy
+    heading_source_line: 11
+    text: (4) The court may give directions respecting the preparation of a certified copy of a document
+      referred to in subrule (1) and the certified copy may be used for all purposes in place of the original.
+      R.R.O. 1990, Reg. 194, r. 30.10 (4).
+    text_sha256: c1674fa4e920d3582a5746cb2e173caeb4148520e4993a6f4ea089fa79de2c0a
+    source_lines:
+    - 12
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 30.10 (5)
+    heading: Cost of Producing Document
+    heading_source_line: 13
+    text: (5) The moving party is responsible for the reasonable cost incurred or to be incurred by the
+      person not a party to produce a document referred to in subrule (1), unless the court orders otherwise.
+      O. Reg. 260/05, s. 5.
+    text_sha256: d7b30402bc9cb0d6aa5b2a255133d53239c981bbcffb5db298bd5f9f05b58300
+    source_lines:
+    - 14
+- number: '30.11'
+  title: Document Deposited for Safe Keeping
+  order: 267
+  status: in_force
+  text: 30.11 The court may order that a relevant document be deposited for safe keeping with the registrar
+    and thereafter the document shall not be inspected by any person except with leave of the court. R.R.O.
+    1990, Reg. 194, r. 30.11.
+  text_sha256: f9cf6066613633ef35e5e5f1cf9de0b4eb1fda4aa4f4fd85e5dba029092cbbcf
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK305
+as_of_date: 2026-09-01
+verified_on: 2026-09-03
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK294

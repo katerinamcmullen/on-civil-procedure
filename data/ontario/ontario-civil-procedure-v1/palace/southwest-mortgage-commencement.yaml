@@ -1,0 +1,46 @@
+issue_id: issue.southwest-mortgage-commencement
+name: Southwest mortgage commencement
+scope: >-
+  The eight Southwest court centres available for commencing a mortgage
+  proceeding concerning property anywhere in the region.
+stages:
+  - choosing a court centre for a Southwest mortgage proceeding
+postures:
+  - the proceeding concerns mortgaged property in the Southwest Region
+  - a permitted regional commencement centre must be identified
+factual_forks:
+  - The location rule applies to mortgage proceedings concerning regional property.
+  - London, Windsor, St. Thomas, Chatham, Sarnia, Woodstock, Stratford, and Goderich are permitted.
+  - Any one of the eight centres may be used for property anywhere in the region.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: affects
+    target_kind: issue
+    target_id: issue.place-of-commencement-and-mortgage-county
+  - relation: affects
+    target_kind: issue
+    target_id: issue.mortgage-action-scope-and-default-reference
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-southwest-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-southwest-pd-27-to-29-civil-part-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-southwest-pd-44-mortgage-commencement
+completeness_items:
+  - Regional property scope.
+  - All eight permitted court centres.
+  - Region-wide choice among those centres.
+limits:
+  - This room does not determine whether a proceeding is a mortgage proceeding or whether property is in the region.
+  - It does not select a centre, commence a proceeding, or decide territorial objections.
+coverage: reviewed
+as_of_date: 2026-05-01
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-for-the-southwest-region-2/#F_Designated_Counties_for_the_Commencement_of_Mortgage_Proceedings_under_Rule_131013

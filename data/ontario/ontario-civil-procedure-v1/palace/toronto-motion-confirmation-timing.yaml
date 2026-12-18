@@ -1,0 +1,59 @@
+issue_id: issue.toronto-motion-confirmation-timing
+name: Toronto motion confirmation timing
+scope: >-
+  The distinct Toronto confirmation routes for civil motions before judges and
+  associate judges, including the responding-party route when an abandoned
+  motion remains relevant to a costs request.
+stages:
+  - confirming a scheduled Toronto civil motion
+postures:
+  - a civil motion is scheduled before a judge in Toronto
+  - a civil motion is scheduled before an associate judge in Toronto
+  - the motion is abandoned and the responding party seeks costs
+factual_forks:
+  - >-
+    Judge motions use the Ontario Courts Public Portal and email to all parties
+    by 2:00pm 10 business days before the hearing.
+  - >-
+    Associate-judge motions use the portal five days before the hearing,
+    excluding weekends and holidays.
+  - >-
+    The abandoned-motion costs route is four business days for a judge motion
+    and four clear days for an associate-judge motion.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: affects
+    target_kind: issue
+    target_id: issue.noticed-motion-confirmation-and-consequences
+  - relation: affects
+    target_kind: issue
+    target_id: issue.computation-and-extension-of-time
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-civil-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-judge-motion-confirmation
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-associate-judge-motion-confirmation
+completeness_items:
+  - The ordinary judge-motion portal, email, time-of-day and business-day route.
+  - The ordinary associate-judge portal and excluded-day route.
+  - Both abandoned-motion responding-party costs routes.
+limits:
+  - >-
+    This room does not select a confirmation route, calculate a submission
+    date, decide whether a motion is abandoned, or determine entitlement to
+    costs.
+  - >-
+    It does not submit or reproduce a confirmation form, send email, operate
+    the portal, or supply a current hearing date.
+coverage: reviewed
+as_of_date: 2025-10-14
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-toronto-region/

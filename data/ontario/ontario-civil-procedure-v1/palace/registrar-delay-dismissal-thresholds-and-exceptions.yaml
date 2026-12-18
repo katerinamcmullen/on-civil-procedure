@@ -1,0 +1,60 @@
+issue_id: issue.registrar-delay-dismissal-thresholds-and-exceptions
+name: Registrar delay-dismissal thresholds and exceptions
+scope: >-
+  Rule 48.14's five-year unset-action and two-year post-strike thresholds,
+  categorical and disability exceptions, contrary order, and prescribed order.
+aliases:
+  - Rule 48.14 registrar dismissal for delay
+  - five years not set down or terminated
+  - two years after struck off trial list not restored
+  - delay dismissal Commercial List class proceeding disability exception
+stages:
+  - approaching automatic delay dismissal
+postures:
+  - an action approaches five years without set-down or termination
+  - an action approaches two years after trial-list strike-off
+  - a categorical or plaintiff-disability exception may apply
+entry_cues:
+  - fifth anniversary of commencement
+  - second anniversary after struck off list
+  - unrestored and unterminated action
+  - Commercial List or class-proceeding action
+  - plaintiff under disability at dismissal time
+governing_tests:
+  - Was the action neither set down nor terminated by its fifth anniversary?
+  - Was it neither restored nor terminated by the second anniversary after strike-off?
+  - Has the court ordered otherwise?
+  - Does a listed-action or plaintiff-disability exception apply?
+  - Does the dismissal order use the prescribed form?
+factual_forks:
+  - Either elapsed-period branch ordinarily requires registrar dismissal.
+  - A contrary court order may displace the default result.
+  - Commercial List, class-proceeding, and disability exceptions prevent dismissal.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.trial-and-evidence
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.registrar-delay-dismissal-service-effects-and-set-aside
+  - relation: affects
+    target_kind: issue
+    target_id: issue.action-delay-dismissal-availability-and-mandatory-threshold
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-48.14
+completeness_items:
+  - Both dismissal thresholds, contrary order, and subrule qualification.
+  - Both categorical exceptions, the disability exception, and prescribed order form.
+limits:
+  - >-
+    This room does not calculate an anniversary, determine set-down, restoration,
+    termination, list, class, or disability status, or interpret a contrary order.
+  - >-
+    It does not dismiss an action, prepare an order, update a trial list, or
+    supply or link an official form.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK457

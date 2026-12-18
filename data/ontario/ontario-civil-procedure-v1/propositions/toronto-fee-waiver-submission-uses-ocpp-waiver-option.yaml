@@ -1,0 +1,15 @@
+proposition_id: proposition.toronto-fee-waiver-submission-uses-ocpp-waiver-option
+statement: >-
+  A Toronto online civil submitter who has a fee-waiver certificate or is
+  requesting a fee waiver selects the fee-waiver option in the Ontario Courts
+  Public Portal instead of paying the fee through the portal.
+role: exception
+authority_refs:
+  - authority_id: authority.ontario-court-fee-waiver-guidance
+    provision_id: provision.ontario-court-fee-waiver-online-route
+issue_ids:
+  - issue.toronto-civil-electronic-filing-and-fees
+as_of_date: 2026-04-09
+verified_on: 2026-08-14
+verification_status: verified
+official_source: https://www.ontario.ca/page/have-your-court-fees-waived

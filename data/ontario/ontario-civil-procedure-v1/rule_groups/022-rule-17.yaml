@@ -1,0 +1,617 @@
+rule_group_id: rule-group.rules-17
+authority_id: authority.rules-of-civil-procedure
+number: '17'
+title: SERVICE OUTSIDE ONTARIO
+order: 22
+status: in_force
+official_locator: https://www.ontario.ca/laws/regulation/900194#BK150
+provisions:
+- number: '17.01'
+  title: Definition
+  order: 129
+  status: in_force
+  text: |-
+    17.01 In rules 17.02 to 17.06,
+    “originating process” includes a counterclaim against only parties to the main action, and a crossclaim. R.R.O. 1990, Reg. 194, r. 17.01.
+  text_sha256: 2400fe4cffa7018085ac50e718b0dd9984aa3c7014141de556da508e08f9b61e
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK151
+  root_source_lines:
+  - 1
+  passages:
+  - key: definition-originating-process
+    kind: definition
+    label: originating process
+    pinpoint: rule 17.01, definition “originating process”
+    text: “originating process” includes a counterclaim against only parties to the main action, and a
+      crossclaim. R.R.O. 1990, Reg. 194, r. 17.01.
+    text_sha256: 828711776423d6e28797ec939c0c974b3500a84ef172a27a40c6054628a1813a
+    source_lines:
+    - 2
+- number: '17.02'
+  title: Service outside Ontario without Leave
+  order: 130
+  status: in_force
+  text: |-
+    17.02 A party to a proceeding may, without a court order, be served outside Ontario with an originating process or notice of a reference where the proceeding against the party consists of a claim or claims,
+    Property in Ontario
+    (a) in respect of real or personal property in Ontario;
+    Administration of Estates
+    (b) in respect of the administration of the estate of a deceased person,
+    (i) in respect of real property in Ontario, or
+    (ii) in respect of personal property, where the deceased person, at the time of death, was resident in Ontario;
+    Interpretation of an Instrument
+    (c) for the interpretation, rectification, enforcement or setting aside of a deed, will, contract or other instrument in respect of,
+    (i) real or personal property in Ontario, or
+    (ii) the personal property of a deceased person who, at the time of death, was resident in Ontario;
+    Trustee Where Assets Include Property in Ontario
+    (d) against a trustee in respect of the execution of a trust contained in a written instrument where the assets of the trust include real or personal property in Ontario;
+    Mortgage on Property in Ontario
+    (e) for foreclosure, sale, payment, possession or redemption in respect of a mortgage, charge or lien on real or personal property in Ontario;
+    Contracts
+    (f) in respect of a contract where,
+    (i) the contract was made in Ontario,
+    (ii) the contract provides that it is to be governed by or interpreted in accordance with the law of Ontario,
+    (iii) the parties to the contract have agreed that the courts of Ontario are to have jurisdiction over legal proceedings in respect of the contract, or
+    (iv) a breach of the contract has been committed in Ontario, even though the breach was preceded or accompanied by a breach outside Ontario that rendered impossible the performance of the part of the contract that ought to have been performed in Ontario;
+    Tort Committed in Ontario
+    (g) in respect of a tort committed in Ontario;
+    (h) Revoked: O. Reg. 231/13, s. 5.
+    Injunctions
+    (i) for an injunction ordering a party to do, or refrain from doing, anything in Ontario or affecting real or personal property in Ontario;
+    (j)-(l) Revoked: O. Reg. 131/04, s. 9.
+    Judgment of Court Outside Ontario
+    (m) on a judgment of a court outside Ontario;
+    Authorized by Statute
+    (n) authorized by statute to be made against a person outside Ontario by a proceeding commenced in Ontario;
+    (o) Revoked: O. Reg. 43/14, s. 6.
+    Person Resident or Carrying on Business in Ontario
+    (p) against a person ordinarily resident or carrying on business in Ontario;
+    Counterclaim, Crossclaim or Third Party Claim
+    (q) properly the subject matter of a counterclaim, crossclaim or third or subsequent party claim under these rules; or
+    Taxes
+    (r) made by or on behalf of the Crown or a municipal corporation to recover money owing for taxes or other debts due to the Crown or the municipality. R.R.O. 1990, Reg. 194, r. 17.02; O. Reg. 171/98, s. 2; O. Reg. 131/04, s. 9; O. Reg. 231/13, s. 5; O. Reg. 43/14, s. 6.
+  text_sha256: d20bc1b3ae606c749e64d557d4d48c8c9d048f7c0c264582c1186b4b7bdcb1ed
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK152
+  root_source_lines:
+  - 1
+  passages:
+  - key: clause-a
+    kind: clause
+    label: (a)
+    pinpoint: rule 17.02 (a)
+    heading: Property in Ontario
+    heading_source_line: 2
+    text: (a) in respect of real or personal property in Ontario;
+    text_sha256: 031777416de9b3eb83e3f377de57d6524932ea02ba782f8f923adfa3104fa9c5
+    source_lines:
+    - 3
+  - key: clause-b
+    kind: clause
+    label: (b)
+    pinpoint: rule 17.02 (b)
+    heading: Administration of Estates
+    heading_source_line: 4
+    text: (b) in respect of the administration of the estate of a deceased person,
+    text_sha256: 93ea96bb142ab66ec06b26f57e325b9f2edaee82d01695cf76681cb73e04a743
+    source_lines:
+    - 5
+  - key: clause-b.subclause-i
+    kind: subclause
+    label: (i)
+    parent_key: clause-b
+    pinpoint: rule 17.02 (b) (i)
+    text: (i) in respect of real property in Ontario, or
+    text_sha256: 64bb31aebb09b1dc1a3a3cdd25607ba96a79c8166efdd708d491258c144e9ba4
+    source_lines:
+    - 6
+  - key: clause-b.subclause-ii
+    kind: subclause
+    label: (ii)
+    parent_key: clause-b
+    pinpoint: rule 17.02 (b) (ii)
+    text: (ii) in respect of personal property, where the deceased person, at the time of death, was resident
+      in Ontario;
+    text_sha256: 4c6e14a6beba0fc754b64b56b476a2cb22a0776bd70fe5ea8cb96eeefb88a03c
+    source_lines:
+    - 7
+  - key: clause-c
+    kind: clause
+    label: (c)
+    pinpoint: rule 17.02 (c)
+    heading: Interpretation of an Instrument
+    heading_source_line: 8
+    text: (c) for the interpretation, rectification, enforcement or setting aside of a deed, will, contract
+      or other instrument in respect of,
+    text_sha256: 8ca94e937c4caf87cb17980ed902de10ba1b75a5d43961b896d5e54bc651c432
+    source_lines:
+    - 9
+  - key: clause-c.subclause-i
+    kind: subclause
+    label: (i)
+    parent_key: clause-c
+    pinpoint: rule 17.02 (c) (i)
+    text: (i) real or personal property in Ontario, or
+    text_sha256: 129fe0f2470386921d131eec40a29cbb2cfa0c6e0ed687039d19b8eb1501e83a
+    source_lines:
+    - 10
+  - key: clause-c.subclause-ii
+    kind: subclause
+    label: (ii)
+    parent_key: clause-c
+    pinpoint: rule 17.02 (c) (ii)
+    text: (ii) the personal property of a deceased person who, at the time of death, was resident in Ontario;
+    text_sha256: 48d0a12d967497efcd07acebe6ee6f83e5e53dee122ea023cc0bfc0d14e09bd5
+    source_lines:
+    - 11
+  - key: clause-d
+    kind: clause
+    label: (d)
+    pinpoint: rule 17.02 (d)
+    heading: Trustee Where Assets Include Property in Ontario
+    heading_source_line: 12
+    text: (d) against a trustee in respect of the execution of a trust contained in a written instrument
+      where the assets of the trust include real or personal property in Ontario;
+    text_sha256: 4a4e2c40be594210781f342260f4776a519b50f53b0d3678d12192961f54c49c
+    source_lines:
+    - 13
+  - key: clause-e
+    kind: clause
+    label: (e)
+    pinpoint: rule 17.02 (e)
+    heading: Mortgage on Property in Ontario
+    heading_source_line: 14
+    text: (e) for foreclosure, sale, payment, possession or redemption in respect of a mortgage, charge
+      or lien on real or personal property in Ontario;
+    text_sha256: 3763f5ae7a8da85f2b585f04aa81731769a1b91d8e5b87919035b88aa8a15923
+    source_lines:
+    - 15
+  - key: clause-f
+    kind: clause
+    label: (f)
+    pinpoint: rule 17.02 (f)
+    heading: Contracts
+    heading_source_line: 16
+    text: (f) in respect of a contract where,
+    text_sha256: 6a69d3246c6bb82f08e1c3da7f52fca44f024b261e0291469a305511bc695d5c
+    source_lines:
+    - 17
+  - key: clause-f.subclause-i
+    kind: subclause
+    label: (i)
+    parent_key: clause-f
+    pinpoint: rule 17.02 (f) (i)
+    text: (i) the contract was made in Ontario,
+    text_sha256: f5dd50ebc5846db11ed53a48e8d63bc231affa3231f3488e05c347766ff33149
+    source_lines:
+    - 18
+  - key: clause-f.subclause-ii
+    kind: subclause
+    label: (ii)
+    parent_key: clause-f
+    pinpoint: rule 17.02 (f) (ii)
+    text: (ii) the contract provides that it is to be governed by or interpreted in accordance with the
+      law of Ontario,
+    text_sha256: 7907d682d50a245a4dfe542bc3990fd64a082911563492644084e72a20b7855d
+    source_lines:
+    - 19
+  - key: clause-f.subclause-iii
+    kind: subclause
+    label: (iii)
+    parent_key: clause-f
+    pinpoint: rule 17.02 (f) (iii)
+    text: (iii) the parties to the contract have agreed that the courts of Ontario are to have jurisdiction
+      over legal proceedings in respect of the contract, or
+    text_sha256: 765b32b3a10dd7ba439ef8cfc916ff85e920800c8e8870393005a891e5caf6f5
+    source_lines:
+    - 20
+  - key: clause-f.subclause-iv
+    kind: subclause
+    label: (iv)
+    parent_key: clause-f
+    pinpoint: rule 17.02 (f) (iv)
+    text: (iv) a breach of the contract has been committed in Ontario, even though the breach was preceded
+      or accompanied by a breach outside Ontario that rendered impossible the performance of the part
+      of the contract that ought to have been performed in Ontario;
+    text_sha256: 1b43cdface77b426a46c8983a21e3069314566b5bdf5f62ae3952c6c5d1670f9
+    source_lines:
+    - 21
+  - key: clause-g
+    kind: clause
+    label: (g)
+    pinpoint: rule 17.02 (g)
+    heading: Tort Committed in Ontario
+    heading_source_line: 22
+    text: (g) in respect of a tort committed in Ontario;
+    text_sha256: 77101292bc953f16332bdfc83c89566f4ac9f6b99fec1ce3d2693acca843c4d0
+    source_lines:
+    - 23
+  - key: clause-h
+    kind: clause
+    label: (h)
+    pinpoint: rule 17.02 (h)
+    text: '(h) Revoked: O. Reg. 231/13, s. 5.'
+    text_sha256: b45ec0c8c0105762b76b85d64714f5b2ee2bf7ac49d681191aa0e4b0120ff747
+    source_lines:
+    - 24
+  - key: clause-i
+    kind: clause
+    label: (i)
+    pinpoint: rule 17.02 (i)
+    heading: Injunctions
+    heading_source_line: 25
+    text: (i) for an injunction ordering a party to do, or refrain from doing, anything in Ontario or
+      affecting real or personal property in Ontario;
+    text_sha256: 1ba699294c0d39791f84f9489ee9a21c8f98d79bf735ab957eff4d44ad0c06f7
+    source_lines:
+    - 26
+  - key: clause-j-to-l
+    kind: clause
+    label: (j)-(l)
+    pinpoint: rule 17.02 (j)-(l)
+    text: '(j)-(l) Revoked: O. Reg. 131/04, s. 9.'
+    text_sha256: 42b6cc966d12487ef1582814c8c79d0f4c66a725ce45601ce0799139670454ec
+    source_lines:
+    - 27
+  - key: clause-m
+    kind: clause
+    label: (m)
+    pinpoint: rule 17.02 (m)
+    heading: Judgment of Court Outside Ontario
+    heading_source_line: 28
+    text: (m) on a judgment of a court outside Ontario;
+    text_sha256: ccaa972165d7daf954eaed6fb66cd1739a5d31ae5dd1b1089fde32c49bf0215d
+    source_lines:
+    - 29
+  - key: clause-n
+    kind: clause
+    label: (n)
+    pinpoint: rule 17.02 (n)
+    heading: Authorized by Statute
+    heading_source_line: 30
+    text: (n) authorized by statute to be made against a person outside Ontario by a proceeding commenced
+      in Ontario;
+    text_sha256: 77b1d19e9907105a2c55b1a012a4a2028dae712ce431137e4f0d45d818c5c123
+    source_lines:
+    - 31
+  - key: clause-o
+    kind: clause
+    label: (o)
+    pinpoint: rule 17.02 (o)
+    text: '(o) Revoked: O. Reg. 43/14, s. 6.'
+    text_sha256: e48321d5950e4c4cd21022a7fe4e4fd198022644e6e4cf439238bbcc6af282e0
+    source_lines:
+    - 32
+  - key: clause-p
+    kind: clause
+    label: (p)
+    pinpoint: rule 17.02 (p)
+    heading: Person Resident or Carrying on Business in Ontario
+    heading_source_line: 33
+    text: (p) against a person ordinarily resident or carrying on business in Ontario;
+    text_sha256: 05042bcc91d5144ef91af830dd13b4ca0bd6a469e770faf4b69d08b7dd52b479
+    source_lines:
+    - 34
+  - key: clause-q
+    kind: clause
+    label: (q)
+    pinpoint: rule 17.02 (q)
+    heading: Counterclaim, Crossclaim or Third Party Claim
+    heading_source_line: 35
+    text: (q) properly the subject matter of a counterclaim, crossclaim or third or subsequent party claim
+      under these rules; or
+    text_sha256: 171bdacd1eb9dd89aee488a459ef2366c7822f73cc120df405fd665e022daf36
+    source_lines:
+    - 36
+  - key: clause-r
+    kind: clause
+    label: (r)
+    pinpoint: rule 17.02 (r)
+    heading: Taxes
+    heading_source_line: 37
+    text: (r) made by or on behalf of the Crown or a municipal corporation to recover money owing for
+      taxes or other debts due to the Crown or the municipality. R.R.O. 1990, Reg. 194, r. 17.02; O. Reg.
+      171/98, s. 2; O. Reg. 131/04, s. 9; O. Reg. 231/13, s. 5; O. Reg. 43/14, s. 6.
+    text_sha256: f97cbe88fbbd4660852b5e247a170840495bcce7ff174dc4670bc5fdb77099f5
+    source_lines:
+    - 38
+- number: '17.03'
+  title: Service outside Ontario with Leave
+  order: 131
+  status: in_force
+  text: |-
+    17.03 (1) In any case to which rule 17.02 does not apply, the court may grant leave to serve an originating process or notice of a reference outside Ontario. R.R.O. 1990, Reg. 194, r. 17.03 (1).
+    (2) A motion for leave to serve a party outside Ontario may be made without notice, and shall be supported by an affidavit or other evidence showing in which place or country the person is or probably may be found, and the grounds on which the motion is made. R.R.O. 1990, Reg. 194, r. 17.03 (2).
+  text_sha256: b88660f62999f6e509c2ee0274f7c29f85db676cb8203faf54f399f193ac6912
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK153
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 17.03 (1)
+    text: 17.03 (1) In any case to which rule 17.02 does not apply, the court may grant leave to serve
+      an originating process or notice of a reference outside Ontario. R.R.O. 1990, Reg. 194, r. 17.03
+      (1).
+    text_sha256: 00bdb3647fec5764980bcde9ca156cfc2873e9abc8e9d3ab7e4c4f1d70338f7d
+    source_lines:
+    - 1
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 17.03 (2)
+    text: (2) A motion for leave to serve a party outside Ontario may be made without notice, and shall
+      be supported by an affidavit or other evidence showing in which place or country the person is or
+      probably may be found, and the grounds on which the motion is made. R.R.O. 1990, Reg. 194, r. 17.03
+      (2).
+    text_sha256: 6f0aa909ba251d6bd4e84b12f232bb0a3cab577c1431fd78a43d7bb59da44bf7
+    source_lines:
+    - 2
+- number: '17.04'
+  title: Additional Requirements for Service outside Ontario
+  order: 132
+  status: in_force
+  text: |-
+    17.04 (1) An originating process served outside Ontario without leave shall disclose the facts and specifically refer to the provision of rule 17.02 relied on in support of such service. R.R.O. 1990, Reg. 194, r. 17.04 (1).
+    (2) Where an originating process is served outside Ontario with leave of the court, the originating process shall be served together with the order granting leave and any affidavit or other evidence used to obtain the order. R.R.O. 1990, Reg. 194, r. 17.04 (2).
+  text_sha256: 6d12639d47174b0264deffe5ddb4020a3a264c756e7d4549f4f98eee386cd177
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK154
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 17.04 (1)
+    text: 17.04 (1) An originating process served outside Ontario without leave shall disclose the facts
+      and specifically refer to the provision of rule 17.02 relied on in support of such service. R.R.O.
+      1990, Reg. 194, r. 17.04 (1).
+    text_sha256: c125253d081c23caff8f21b8223561a2b7cbdbebb7e39d766b7ebfd560396659
+    source_lines:
+    - 1
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 17.04 (2)
+    text: (2) Where an originating process is served outside Ontario with leave of the court, the originating
+      process shall be served together with the order granting leave and any affidavit or other evidence
+      used to obtain the order. R.R.O. 1990, Reg. 194, r. 17.04 (2).
+    text_sha256: d70bf187b8079dc16801d67452ce1591f0a614b9984aa4c54b811665758ab1a1
+    source_lines:
+    - 2
+- number: '17.05'
+  title: Manner of Service outside Ontario
+  order: 133
+  status: in_force
+  text: |-
+    Definitions
+    17.05 (1) In this rule,
+    “contracting state” means a contracting state under the Convention; (“État contractant”)
+    “Convention” means the Convention on the Service Abroad of Judicial and Extrajudicial Documents in Civil or Commercial Matters signed at The Hague on November 15, 1965. (“Convention”) R.R.O. 1990, Reg. 194, r. 17.05 (1).
+    General Manner of Service
+    (2) An originating process or other document to be served outside Ontario in a jurisdiction that is not a contracting state may be served in the manner provided by these rules for service in Ontario, or in the manner provided by the law of the jurisdiction where service is made, if service made in that manner could reasonably be expected to come to the notice of the person to be served. R.R.O. 1990, Reg. 194, r. 17.05 (2).
+    Manner of Service in Convention States
+    (3) An originating process or other document to be served outside Ontario in a contracting state shall be served,
+    (a) through the central authority in the contracting state; or
+    (b) in a manner that is permitted by the Convention and that would be permitted by these rules if the document were being served in Ontario. O. Reg. 535/92, s. 7; O. Reg. 231/13, s. 6.
+    Proof of Service
+    (4) Service may be proved,
+    (a) in the manner provided by these rules for proof of service in Ontario;
+    (b) in the manner provided by the law of the jurisdiction where service is made; or
+    (c) in accordance with the Convention, if service is made in a contracting state (Forms 17A to 17C). R.R.O. 1990, Reg. 194, r. 17.05 (4).
+  text_sha256: 1de8b037ea1b03410cde70b87504e8d67bb3817376a65a35523f0a0e0324c904
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK155
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 17.05 (1)
+    heading: Definitions
+    heading_source_line: 1
+    text: 17.05 (1) In this rule,
+    text_sha256: a8af16dbc39ea1f0e4151b74afe9c3e8e5689b6e21e150ced32d3fa0a342b231
+    source_lines:
+    - 2
+  - key: subrule-1.definition-contracting-state
+    kind: definition
+    label: contracting state
+    parent_key: subrule-1
+    pinpoint: rule 17.05 (1), definition “contracting state”
+    text: “contracting state” means a contracting state under the Convention; (“État contractant”)
+    text_sha256: 1f1bd2cddaf93e3a58b19bc7966497174c088aeab85ed0a40ce7800d48d35079
+    source_lines:
+    - 3
+  - key: subrule-1.definition-convention
+    kind: definition
+    label: Convention
+    parent_key: subrule-1
+    pinpoint: rule 17.05 (1), definition “Convention”
+    text: “Convention” means the Convention on the Service Abroad of Judicial and Extrajudicial Documents
+      in Civil or Commercial Matters signed at The Hague on November 15, 1965. (“Convention”) R.R.O. 1990,
+      Reg. 194, r. 17.05 (1).
+    text_sha256: 1568c1541acfc2fb183a9a72210ff501572672bfeea5e18dcf398d59377f1a8d
+    source_lines:
+    - 4
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 17.05 (2)
+    heading: General Manner of Service
+    heading_source_line: 5
+    text: (2) An originating process or other document to be served outside Ontario in a jurisdiction
+      that is not a contracting state may be served in the manner provided by these rules for service
+      in Ontario, or in the manner provided by the law of the jurisdiction where service is made, if service
+      made in that manner could reasonably be expected to come to the notice of the person to be served.
+      R.R.O. 1990, Reg. 194, r. 17.05 (2).
+    text_sha256: 59c2befb6fa2ddb732a2e04feb3625d6ce7e2724054f398ec8b872c551199a39
+    source_lines:
+    - 6
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 17.05 (3)
+    heading: Manner of Service in Convention States
+    heading_source_line: 7
+    text: (3) An originating process or other document to be served outside Ontario in a contracting state
+      shall be served,
+    text_sha256: 9c1d47e858c39dc5054fb256d0b2d433c2068328996de599bcd080caf80dd4f6
+    source_lines:
+    - 8
+  - key: subrule-3.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-3
+    pinpoint: rule 17.05 (3) (a)
+    text: (a) through the central authority in the contracting state; or
+    text_sha256: 72dae6f8931d7aae0944eda1aa776892a055d304674c75a90eb9a45fa5834f1d
+    source_lines:
+    - 9
+  - key: subrule-3.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-3
+    pinpoint: rule 17.05 (3) (b)
+    text: (b) in a manner that is permitted by the Convention and that would be permitted by these rules
+      if the document were being served in Ontario. O. Reg. 535/92, s. 7; O. Reg. 231/13, s. 6.
+    text_sha256: f8ad23e6259e1254e26acd561795f5520af2e5160d3b2ed09068519bdd0127fc
+    source_lines:
+    - 10
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 17.05 (4)
+    heading: Proof of Service
+    heading_source_line: 11
+    text: (4) Service may be proved,
+    text_sha256: 1ba39c613f24c8864078d785027fe7296473514384b3e3d609510c41f9ecb643
+    source_lines:
+    - 12
+  - key: subrule-4.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-4
+    pinpoint: rule 17.05 (4) (a)
+    text: (a) in the manner provided by these rules for proof of service in Ontario;
+    text_sha256: 054375411b3387617bd9b5df0f4fe7f1523c04cfa8ef15056faaad47463acc8e
+    source_lines:
+    - 13
+  - key: subrule-4.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-4
+    pinpoint: rule 17.05 (4) (b)
+    text: (b) in the manner provided by the law of the jurisdiction where service is made; or
+    text_sha256: 833993211de2f7acda5b7fbd60469c0bab49de41b8826dab1b1242aa541aeb1c
+    source_lines:
+    - 14
+  - key: subrule-4.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-4
+    pinpoint: rule 17.05 (4) (c)
+    text: (c) in accordance with the Convention, if service is made in a contracting state (Forms 17A
+      to 17C). R.R.O. 1990, Reg. 194, r. 17.05 (4).
+    text_sha256: 920e84339eb850dbdbdfa4639f0aba79fa4a910e9096ce684012a0ea057b4d8a
+    source_lines:
+    - 15
+- number: '17.06'
+  title: Motion to Set Aside Service outside Ontario
+  order: 134
+  status: in_force
+  text: |-
+    17.06 (1) A party who has been served with an originating process outside Ontario may move, before delivering a defence, notice of intent to defend or notice of appearance,
+    (a) for an order setting aside the service and any order that authorized the service; or
+    (b) for an order staying the proceeding. R.R.O. 1990, Reg. 194, r. 17.06 (1).
+    (2) The court may make an order under subrule (1) or such other order as is just where it is satisfied that,
+    (a) service outside Ontario is not authorized by these rules;
+    (b) an order granting leave to serve outside Ontario should be set aside; or
+    (c) Ontario is not a convenient forum for the hearing of the proceeding. R.R.O. 1990, Reg. 194, r. 17.06 (2).
+    (3) Where on a motion under subrule (1) the court concludes that service outside Ontario is not authorized by these rules, but the case is one in which it would have been appropriate to grant leave to serve outside Ontario under rule 17.03, the court may make an order validating the service. R.R.O. 1990, Reg. 194, r. 17.06 (3).
+    (4) The making of a motion under subrule (1) is not in itself a submission to the jurisdiction of the court over the moving party. R.R.O. 1990, Reg. 194, r. 17.06 (4).
+  text_sha256: e4bb81bd136e5b1240a6abde3f4ca080e9f0b53278f9f86ff7ba79c3a1b50d3f
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK156
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 17.06 (1)
+    text: 17.06 (1) A party who has been served with an originating process outside Ontario may move,
+      before delivering a defence, notice of intent to defend or notice of appearance,
+    text_sha256: acb7613b07f6e2523f08ce1ce812bc13bd3b7619074b073254f49212aabddf25
+    source_lines:
+    - 1
+  - key: subrule-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1
+    pinpoint: rule 17.06 (1) (a)
+    text: (a) for an order setting aside the service and any order that authorized the service; or
+    text_sha256: a55b97a7f181c828f5eed7321c15713c5482b9cc233fb97c2fe4cde4ecb769df
+    source_lines:
+    - 2
+  - key: subrule-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1
+    pinpoint: rule 17.06 (1) (b)
+    text: (b) for an order staying the proceeding. R.R.O. 1990, Reg. 194, r. 17.06 (1).
+    text_sha256: 80ea9121a77d3a669264e13a6c40767b05343e238325af47471fe38e8013d388
+    source_lines:
+    - 3
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 17.06 (2)
+    text: (2) The court may make an order under subrule (1) or such other order as is just where it is
+      satisfied that,
+    text_sha256: 98f95913b99e8b83c1233d72cdbd07fbb368f9a4c9e46af3dac21c53508926b4
+    source_lines:
+    - 4
+  - key: subrule-2.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-2
+    pinpoint: rule 17.06 (2) (a)
+    text: (a) service outside Ontario is not authorized by these rules;
+    text_sha256: 0eebfe192f4c67d7d49cb4e08de0e9700623136ff0739b76d425472d25ceba14
+    source_lines:
+    - 5
+  - key: subrule-2.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-2
+    pinpoint: rule 17.06 (2) (b)
+    text: (b) an order granting leave to serve outside Ontario should be set aside; or
+    text_sha256: b4397bbe4fa48b3522ed64d4fa88922c9086cb27e8c2576abdbcb7ae5cd70ae9
+    source_lines:
+    - 6
+  - key: subrule-2.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-2
+    pinpoint: rule 17.06 (2) (c)
+    text: (c) Ontario is not a convenient forum for the hearing of the proceeding. R.R.O. 1990, Reg. 194,
+      r. 17.06 (2).
+    text_sha256: 0ac01e5e6adf100f85fae3f5a11798e94b5f098a45a1350aac4813aec985217d
+    source_lines:
+    - 7
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 17.06 (3)
+    text: (3) Where on a motion under subrule (1) the court concludes that service outside Ontario is
+      not authorized by these rules, but the case is one in which it would have been appropriate to grant
+      leave to serve outside Ontario under rule 17.03, the court may make an order validating the service.
+      R.R.O. 1990, Reg. 194, r. 17.06 (3).
+    text_sha256: dbc66be81009d4adcee5566cfd06cad517d432ea25c27da4467d4346dc1c0d78
+    source_lines:
+    - 8
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 17.06 (4)
+    text: (4) The making of a motion under subrule (1) is not in itself a submission to the jurisdiction
+      of the court over the moving party. R.R.O. 1990, Reg. 194, r. 17.06 (4).
+    text_sha256: da451051106dc37ea4a1e05df1e092cf83097d9f3ba7d32145070acbc46e2c98
+    source_lines:
+    - 9
+as_of_date: 2026-09-01
+verified_on: 2026-09-03
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK150

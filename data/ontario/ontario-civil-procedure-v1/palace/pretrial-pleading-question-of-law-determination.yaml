@@ -1,0 +1,52 @@
+issue_id: issue.pretrial-pleading-question-of-law-determination
+name: Pretrial pleading question-of-law determination
+scope: >-
+  Early judicial determination of a legal question raised by a pleading,
+  including its three efficiency gateways and limited evidence route, under
+  Rule 21.01 (1) (a) and (2) (a).
+aliases:
+  - Rule 21 question law raised pleading before trial
+  - dispose action shorten trial save costs
+  - evidence only judge leave or party consent
+stages:
+  - seeking determination of an issue before trial
+postures:
+  - a pleading raises a question of law
+  - early determination may materially narrow the action or its cost
+entry_cues:
+  - dispose all or part of action
+  - substantially shorten trial
+  - substantial costs saving
+  - judge leave or consent for evidence
+governing_tests:
+  - Does a pleading in the action raise the question of law?
+  - Could early determination produce any of the three stated results?
+  - Is evidence proposed with judge leave or party consent?
+factual_forks:
+  - Any of the three efficiency results can support the motion route.
+  - Evidence requires leave or consent; it is not ordinarily admissible.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.motions-and-applications
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.rule-21-promptness-and-costs
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-21.01
+completeness_items:
+  - Party, judge, pleading, law-question, timing, and every efficiency gateway.
+  - Evidence prohibition, leave and consent exceptions, order, and judgment powers.
+limits:
+  - >-
+    This room does not identify or answer a legal question, interpret a
+    pleading, predict efficiency, assess evidence, leave, consent, or entitlement.
+  - >-
+    It does not bring or decide a motion, admit evidence, dispose of an action,
+    shorten a trial, grant judgment, or make an order.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK182

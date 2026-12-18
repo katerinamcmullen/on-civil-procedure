@@ -1,0 +1,58 @@
+issue_id: issue.unauthorized-commencement-stay-dismissal-and-leave
+name: Unauthorized commencement, stay, dismissal, and leave
+scope: >-
+  Stay or dismissal when a lawyer or client did not authorize commencement,
+  lawyer-paid costs for lack of client authority, and the effect of a Rule 15.02
+  stay.
+aliases:
+  - lawyer did not authorize commencement stay dismiss without notice
+  - proceeding commenced without client authority lawyer costs
+  - no further step after authority stay
+  - leave court to continue stayed proceeding
+stages:
+  - responding to unauthorized commencement or an authority stay
+postures:
+  - the named lawyer denies commencing or authorizing the proceeding
+  - the lawyer commenced without client authority
+  - the proceeding has been stayed under Rule 15.02
+entry_cues:
+  - without-notice motion for lawyer-authority denial
+  - motion for client-authority failure
+  - stay or dismiss and lawyer costs
+  - no further step without leave
+governing_tests:
+  - Did the lawyer declare that they neither commenced nor authorized commencement?
+  - Is a without-notice motion brought on that declaration?
+  - Did the lawyer commence without the client's authority?
+  - Should the proceeding be stayed or dismissed and the lawyer ordered to pay costs?
+  - If stayed, has court leave been obtained before another step?
+factual_forks:
+  - Lawyer-authority denial permits a without-notice stay-or-dismissal motion.
+  - Lack of client authority permits stay or dismissal and lawyer-paid costs on motion.
+  - Any stay under the Rule bars further steps without court leave.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.lawyer-authority-to-commence-request-and-nonresponse
+  - relation: affects
+    target_kind: issue
+    target_id: issue.remedies-and-discretionary-relief
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-15.02
+completeness_items:
+  - Declaration, without-notice motion, stay, and dismissal under subrule 15.02 (3).
+  - Client-authority trigger, motion, stay, dismissal, and costs under subrule 15.02 (4).
+  - Further-step bar and leave condition under subrule 15.02 (5).
+limits:
+  - >-
+    This room does not determine authority, instructions, evidence, misconduct,
+    costs, stay or dismissal entitlement, leave, or validity of later steps.
+  - >-
+    It does not bring a motion, stay or dismiss a proceeding, award costs, grant
+    leave, take a step, or make an order.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK131

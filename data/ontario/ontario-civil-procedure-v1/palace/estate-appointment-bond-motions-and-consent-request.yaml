@@ -1,0 +1,62 @@
+issue_id: issue.estate-appointment-bond-motions-and-consent-request
+name: Estate appointment bond motions and consent request
+scope: >-
+  Interested-person and applicant bond motions, Rule 37 procedure, the
+  consent-based request alternative, protected-person conditions, and required
+  supporting material under Rule 74.11 (2) to (6).
+aliases:
+  - require increase reduce or dispense estate bond
+  - Rule 74.11 consent bond request
+  - estate security creditor protection affidavit
+stages:
+  - challenging or adjusting security
+  - seeking dispensation or reduction
+  - filing a consent request with the appointment application
+postures:
+  - an estate-interested person seeks filing or adjustment of a bond
+  - the appointment applicant seeks reduced, dispensed, or equivalent security
+  - all distribution beneficiaries consent
+  - a minor or incapable beneficiary may block the no-motion route
+entry_cues:
+  - contingent or vested interest motion on notice
+  - applicant motion under Estates Act
+  - Rule 37 applies
+  - consent request draft order consents and debts affidavit
+governing_tests:
+  - Does the moving person have a contingent or vested estate interest and give notice to the proper trustee or applicant?
+  - Which filing, increase, reduction, dispensation, or equivalent-security order is sought?
+  - If no motion is used, did every distribution beneficiary consent?
+  - Is any beneficiary a minor or an incapable person without an authorized guardian or attorney?
+  - Are the draft order, every consent, and the detailed persons, occupation, debts, business, asset, creditor-protection, consent, and capacity affidavit included?
+factual_forks:
+  - Any estate-interested person, including a creditor, may seek bond filing or adjustment at any time.
+  - The applicant may use a Rule 37 motion for statutory dispensation, reduction, or equivalent Ontario-assets security.
+  - The consent request avoids a motion only with universal beneficiary consent and no unrepresented protected beneficiary.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.estate-appointment-bond-form-and-security-basis
+  - relation: affects
+    target_kind: issue
+    target_id: issue.motions-and-applications
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-74.11
+completeness_items:
+  - Interested-person motion, notice, and three adjustment outcomes under subrule 74.11 (2).
+  - Applicant statutory bond-relief motion and Rule 37 procedure under subrules 74.11 (3) and (4).
+  - Universal consent and protected-beneficiary conditions for a no-motion request under subrule 74.11 (5).
+  - Draft order, individual consents, and six-part affidavit content under subrule 74.11 (6).
+limits:
+  - >-
+    This room does not determine estate interest, consent, capacity,
+    representative authority, debt or asset value, creditor risk, suitable
+    security, or entitlement to statutory relief.
+  - >-
+    It does not bring a motion, notify a person, obtain consents, prepare an
+    affidavit, make an order, or model forms or referenced statutes.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK680

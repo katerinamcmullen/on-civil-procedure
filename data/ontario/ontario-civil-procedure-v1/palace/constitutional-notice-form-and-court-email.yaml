@@ -1,0 +1,60 @@
+issue_id: issue.constitutional-notice-form-and-court-email
+name: Constitutional-notice form and court email
+scope: >-
+  The prescribed form for the externally referenced constitutional-question
+  notice and email delivery of court or registrar documents and communications
+  under Rules 4.11 and 4.12.
+aliases:
+  - constitutional question notice prescribed form
+  - court registrar email document communication
+  - latest email address court file
+  - lawyer email Law Society website
+stages:
+  - preparing the prescribed constitutional-question notice
+  - receiving a court or registrar document or communication
+postures:
+  - the external constitutional-notice provision has been engaged
+  - the court or registrar sends a document under the Rules
+  - the court or registrar communicates about a proceeding
+  - a lawyer's email is absent from the applicable court file
+entry_cues:
+  - prescribed constitutional-question notice form
+  - most recently indicated email in applicable court file
+  - lawyer address published by the Law Society
+  - email permission despite a contrary Rules provision
+governing_tests:
+  - Has the external provision engaged the prescribed notice form?
+  - What email address was most recently indicated for the person in the court file?
+  - If a lawyer has no file address, what address is published by the Law Society?
+  - Is the item a document or another proceeding communication?
+  - Does another Rules provision appear contrary to the email permission?
+factual_forks:
+  - Rule 4.11 supplies only the form for a notice whose trigger is external.
+  - Both documents and communications use the same court-file-first email sequence.
+  - The Rule 4.12 permission applies despite contrary language elsewhere in the Rules.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.forms-and-filing
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-4.11
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-4.12
+completeness_items:
+  - Prescribed-form requirement and external trigger boundary under Rule 4.11.
+  - Emailing of documents and address sequence under subrule 4.12 (1).
+  - Emailing of communications and address sequence under subrule 4.12 (2).
+  - Precedence over contrary Rules language under subrule 4.12 (3).
+limits:
+  - >-
+    This room does not interpret the external notice trigger, provide the form,
+    validate an email address, prove sending or receipt, or decide another rule.
+  - >-
+    It does not prepare a notice, send a document or communication, or update a court file.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK51

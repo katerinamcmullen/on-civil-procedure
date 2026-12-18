@@ -1,0 +1,74 @@
+issue_id: issue.interim-personal-property-motion-evidence-and-order
+name: Interim personal-property motion, evidence, and order
+scope: >-
+  Rules 44.01 and 44.02 procedure for a plaintiff's interim personal-property
+  recovery motion, its supporting affidavit and notice exception, and the
+  property description and value required in the order.
+aliases:
+  - Rule 44 interim recovery personal property
+  - plaintiff affidavit ownership unlawful taking detention
+  - property recovery motion without notice
+  - interim order property description and value
+stages:
+  - seeking interim recovery of personal property
+postures:
+  - a plaintiff claims ownership or lawful possession
+  - property was allegedly taken or detained unlawfully
+  - the defendant may try to prevent recovery
+  - an interim recovery order is being settled
+entry_cues:
+  - property description readily identifiable
+  - property value
+  - plaintiff owner or lawfully entitled to possession
+  - facts and circumstances of unlawful taking or detention
+  - notice unless prevention risk or other sufficient reason
+  - order states description and value
+governing_tests:
+  - Does the supporting affidavit contain every required property and entitlement fact?
+  - Was the notice served on the defendant?
+  - >-
+    If not, is there reason to believe recovery may be improperly prevented or
+    another sufficient reason?
+  - Does the interim order make the property readily identifiable and state its value?
+factual_forks:
+  - >-
+    The affidavit must address identity, value, entitlement, unlawful conduct,
+    and surrounding facts.
+  - Notice is the default, subject to prevention risk or another sufficient reason.
+  - The order independently requires a sufficient description and stated value.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.remedies-and-discretionary-relief
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.interim-personal-property-noticed-and-without-notice-disposition
+  - relation: affects
+    target_kind: issue
+    target_id: issue.without-notice-full-disclosure-and-order-relief
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-44.01
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-44.02
+completeness_items:
+  - >-
+    Plaintiff, motion, property description, value, ownership or possession,
+    unlawful taking or detention, and supporting-facts requirements in subrule 44.01 (1).
+  - >-
+    Defendant notice, improper-prevention belief, other sufficient reason, and
+    without-notice branches in subrule 44.01 (2).
+  - The readily-identifiable description and stated-value requirements in Rule 44.02.
+limits:
+  - >-
+    This room does not determine ownership, possessory entitlement, unlawful
+    conduct, value, prevention risk, notice sufficiency, or entitlement to relief.
+  - >-
+    It does not identify or recover property, prepare evidence, serve notice,
+    bring or decide a motion, issue an order, apply external law, or link forms.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK426

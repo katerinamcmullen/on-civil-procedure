@@ -1,0 +1,95 @@
+rule_group_id: rule-group.coa-criminal-appeal-rules-5
+authority_id: authority.coa-criminal-appeal-rules
+number: '5'
+title: COMPUTATION OF TIME
+order: 5
+status: in_force
+official_locator: https://www.ontariocourts.ca/coa/criminal-appeal-rules/#5_COMPUTATION_OF_TIME
+provisions:
+- number: '5'
+  title: COMPUTATION OF TIME
+  order: 5
+  status: in_force
+  text: |-
+    (1) In the computation of time under these rules or an order, except where a contrary intention appears:
+    (a) Where there is a reference to a number of clear days between two events, they shall be counted by excluding the days on which the events happen;
+    (b) Where there is a reference to a number of days, not expressed to be clear days, between two events, they shall be counted by excluding the day on which the first event happens and including the day on which the second event happens;
+    (c) Where a period of seven days or less is prescribed, holidays shall not be counted;
+    (d) Where the time for doing an act under these rules expires on a holiday, the act may be done on the next day that is not a holiday; and
+    (e) Service or filing of a document made after 4:00 p.m. or at any time on a holiday shall be deemed to have been made on the next day that is not a holiday.
+    (2) Where a time of day is mentioned in these rules or in any document in a proceeding, the time referred to shall be taken as the time observed locally.
+  text_sha256: 14991d5a133063e264ef3c808c1b0e8bb5bb511d7bbd18d9a93c5da2051b2961
+  official_locator: https://www.ontariocourts.ca/coa/criminal-appeal-rules/#5_COMPUTATION_OF_TIME
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 5 (1)
+    text: '(1) In the computation of time under these rules or an order, except where a contrary intention
+      appears:'
+    text_sha256: acddf33e9528f6b7da4c3ed2e086dd912f0dbbee1626d9a823c70d0f933b86b2
+    source_lines:
+    - 1
+  - key: subrule-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1
+    pinpoint: rule 5 (1) (a)
+    text: (a) Where there is a reference to a number of clear days between two events, they shall be counted
+      by excluding the days on which the events happen;
+    text_sha256: aedd1d6f75894ac40a6501fca3ec51766332cb0a8ff228f387b3f9754e3e7d68
+    source_lines:
+    - 2
+  - key: subrule-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1
+    pinpoint: rule 5 (1) (b)
+    text: (b) Where there is a reference to a number of days, not expressed to be clear days, between
+      two events, they shall be counted by excluding the day on which the first event happens and including
+      the day on which the second event happens;
+    text_sha256: a2750ee97a307baef769100d30fffc8b45246aa098334c2544f402ade59f3318
+    source_lines:
+    - 3
+  - key: subrule-1.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-1
+    pinpoint: rule 5 (1) (c)
+    text: (c) Where a period of seven days or less is prescribed, holidays shall not be counted;
+    text_sha256: 475959fd6bbe7f8783503bd6e6e796644a0c74684ab55ebb5809de6a3df511c5
+    source_lines:
+    - 4
+  - key: subrule-1.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-1
+    pinpoint: rule 5 (1) (d)
+    text: (d) Where the time for doing an act under these rules expires on a holiday, the act may be done
+      on the next day that is not a holiday; and
+    text_sha256: 7f103b5961216ae67f9092ae13572d1c57dd509837619db782d6cc21f3384ae3
+    source_lines:
+    - 5
+  - key: subrule-1.clause-e
+    kind: clause
+    label: (e)
+    parent_key: subrule-1
+    pinpoint: rule 5 (1) (e)
+    text: (e) Service or filing of a document made after 4:00 p.m. or at any time on a holiday shall be
+      deemed to have been made on the next day that is not a holiday.
+    text_sha256: cc9d46ec96b5593e586fc844905eb00f524e9f396479e9c815d2cd87c894687f
+    source_lines:
+    - 6
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 5 (2)
+    text: (2) Where a time of day is mentioned in these rules or in any document in a proceeding, the
+      time referred to shall be taken as the time observed locally.
+    text_sha256: c60286b704e003b512baca1ea51a747b4adfd28aacb3451414ca6c5867374367
+    source_lines:
+    - 7
+as_of_date: &id001 2026-09-01
+verified_on: *id001
+verification_status: verified
+official_source: https://www.ontariocourts.ca/coa/criminal-appeal-rules/#5_COMPUTATION_OF_TIME

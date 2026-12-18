@@ -1,0 +1,86 @@
+issue_id: issue.case-center-scope-uploads-and-deadlines
+name: Case Center scope, uploads, and deadlines
+scope: >-
+  Application of Case Center, required participant materials, Toronto registrar
+  uploads, compendium exceptions, upload deadlines, and trial transcripts under
+  Rule 4.05.3 (1) to (5).
+aliases:
+  - Case Center hearing pre-trial case conference
+  - Toronto registrar uploads court file documents
+  - Case Center two p.m. three days five days
+  - Case Center compendium exception trial transcript
+stages:
+  - preparing for a hearing or conference
+  - uploading materials to Case Center
+postures:
+  - a party participates in a Superior Court or Divisional Court event
+  - a Toronto proceeding shifts specified uploads to the registrar
+  - a conference or unopposed or consent motion may not require a compendium
+  - a trial transcript is referred to at trial
+entry_cues:
+  - hearing pre-trial conference or case conference
+  - filed and relied-on court-file documents
+  - confirmation of motion or application
+  - trial transcript reference and filing
+governing_tests:
+  - Does Case Center apply to the hearing or conference?
+  - Which filed, relied-on, and compendium materials must be provided?
+  - Does the Toronto registrar-upload modification apply?
+  - Is a compendium required for this event?
+  - Is the deadline 2 p.m. three days before or five days before?
+  - Has a trial transcript been referred to and filed as required?
+factual_forks:
+  - The court may direct that Case Center not apply or alter an upload deadline.
+  - Toronto shifts specified court-file uploads from each party to the registrar.
+  - Conferences and unopposed or consent motions ordinarily need no compendium.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.forms-and-filing
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.case-center-format-compendium-and-file-distinction
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.provincial-case-center-upload-controls
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.provincial-case-center-bundle-placement
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-4.05.3
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-civil-pd-2
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-civil-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-civil-pd-22
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-civil-pd-25
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-civil-pd-26
+completeness_items:
+  - Definition and application under subrules 4.05.3 (1) and (2).
+  - Participant, Toronto registrar, and compendium rules under subrules 4.05.3 (3) to (3.1).
+  - Upload deadlines and registrar exception under subrules 4.05.3 (4) and (4.1).
+  - Trial transcript restriction under subrule 4.05.3 (5).
+  - Provincial practice-direction prior-filing boundary and its exception gate.
+  - Provincial direction scope limits for Toronto and Divisional Court.
+  - Provincial hearing-mode coverage and post-acceptance or invitation upload timing.
+  - Non-form provincial bundle placement follows as a distinct route.
+limits:
+  - >-
+    This room does not determine whether the court varied Case Center use,
+    calculate a date, identify every relied-on document, or verify an upload.
+  - >-
+    It does not upload, file, serve, confirm, assemble, or submit materials.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK44

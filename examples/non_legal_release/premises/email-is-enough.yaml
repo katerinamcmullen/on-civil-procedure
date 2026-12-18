@@ -1,0 +1,15 @@
+premise_id: premise.email-is-enough
+practitioner_phrasings:
+  - email delivery satisfies the score-card requirement
+public_phrasings:
+  - an email is enough to submit my score
+determination: contradicted
+issue_ids:
+  - issue.submit-score
+governing_proposition_ids:
+  - proposition.score-card-required
+boundary: This check does not decide whether league staff waived the handbook rule.
+as_of_date: 2026-01-01
+verified_on: 2026-01-01
+verification_status: verified
+official_source: https://example.invalid/filing-league/handbook#section-2-1

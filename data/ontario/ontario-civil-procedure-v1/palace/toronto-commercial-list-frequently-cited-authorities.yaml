@@ -1,0 +1,47 @@
+issue_id: issue.toronto-commercial-list-frequently-cited-authorities
+name: Toronto Commercial List frequently cited authorities
+scope: >-
+  Approved-book status, periodic revision, topic organization, no-advice
+  qualification, and non-reproduction treatment for frequently relied-on
+  Commercial List cases.
+stages:
+  - assembling authorities for a Commercial List matter
+postures:
+  - a relied-on authority may appear in the approved Commercial List book
+factual_forks:
+  - The approved book is revised over time.
+  - Topic headings do not provide legal advice.
+  - A contained relied-on authority need not be reproduced in filed material.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: affects
+    target_kind: issue
+    target_id: issue.toronto-commercial-list-written-argument-and-authorities
+  - relation: affects
+    target_kind: issue
+    target_id: issue.provincial-authority-book-source-and-content
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-commercial-86-to-88-authorities-book
+completeness_items:
+  - Approved status and periodic revision.
+  - Topic organization and no-legal-advice qualifier.
+  - Non-reproduction effect for a contained relied-on authority.
+limits:
+  - >-
+    This room does not identify current book contents, determine reliance,
+    validate currency, interpret a topic, or provide legal advice.
+  - >-
+    It does not open the external book, research, cite, reproduce, file, or
+    argue an authority.
+coverage: reviewed
+as_of_date: 2025-10-14
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-toronto-region/#G25_Frequently_Cited_Cases_in_Commercial_Proceedings

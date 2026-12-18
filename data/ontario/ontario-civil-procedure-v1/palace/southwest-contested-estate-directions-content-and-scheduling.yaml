@@ -1,0 +1,71 @@
+issue_id: issue.southwest-contested-estate-directions-content-and-scheduling
+name: Southwest contested-estate directions content and scheduling
+scope: >-
+  Subjects for a tailored contested-estate directions order, the consent and
+  contested hearing estimates, competing proposed orders, and the prohibition
+  against treating an affidavit as a pleading.
+stages:
+  - preparing and scheduling Southwest contested-estate directions
+postures:
+  - the proposed directions must organize parties, evidence, steps, and hearing conduct
+  - the proposed terms are on consent or disputed
+  - parties rely on different proposed orders
+  - an affidavit is proposed as part of the pleadings
+factual_forks:
+  - Directions address only subjects applicable to the particular matter.
+  - Subjects include parties, representation, service, positions, disclosure, discovery, motions, experts, readiness, witnesses, timing, and hearing conduct.
+  - Through the Trial Coordinator, a consent directions motion should be scheduled for 15 minutes at 9:30 a.m.
+  - Through the Trial Coordinator, a contested directions motion should be scheduled for 30 minutes at 9:30 a.m.
+  - If the parties cannot agree on terms, each party files its proposed order with the motion material.
+  - A directions order never makes an affidavit part of the pleadings.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: affects
+    target_kind: issue
+    target_id: issue.contentious-estate-directions
+  - relation: affects
+    target_kind: issue
+    target_id: issue.estate-trustee-during-litigation-certificate
+  - relation: affects
+    target_kind: issue
+    target_id: issue.documentary-discovery-scope
+  - relation: affects
+    target_kind: issue
+    target_id: issue.oral-discovery-question-scope
+  - relation: affects
+    target_kind: issue
+    target_id: issue.pretrial-readiness-certificate-and-brief
+  - relation: affects
+    target_kind: issue
+    target_id: issue.expert-reports-and-testimony
+  - relation: affects
+    target_kind: issue
+    target_id: issue.trial-list-placement-readiness-and-progression
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-southwest-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-southwest-pd-27-to-29-civil-part-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-southwest-pd-54-estate-directions-subjects
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-southwest-pd-55-estate-directions-scheduling
+completeness_items:
+  - Applicable directions subjects from parties through hearing conduct.
+  - Consent and contested scheduling estimates.
+  - Competing proposed-order requirement.
+  - Affidavit-as-pleading prohibition.
+limits:
+  - This room does not decide which subjects apply, resolve disputed terms, or assess proposed orders.
+  - It does not draft, file, schedule, grant, or enforce directions.
+coverage: reviewed
+as_of_date: 2026-05-01
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-for-the-southwest-region-2/#Part_4_Additional_Provisions_Regarding_Contested_Estate_Matters_Including_a_Contested_Passing_of_Accounts

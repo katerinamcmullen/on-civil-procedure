@@ -1,0 +1,71 @@
+issue_id: issue.complicated-proceeding-motion-assignment
+name: Complicated-proceeding motion assignment
+scope: >-
+  The Rule 37.15 assignment, referral, procedural-direction, and later-merits
+  limits for motions in a complicated proceeding or multiple proceedings with
+  similar issues.
+aliases:
+  - Rule 37.15 one judge hears all motions complicated proceeding
+  - similar proceedings motion assignment
+  - Rule 37.03 does not apply assigned motions
+  - assigned judge refers motion to associate judge
+  - assigned motion judge cannot hear trial without written consent
+stages:
+  - assigning and managing related motions
+postures:
+  - one proceeding has complicated issues
+  - two or more proceedings involve similar issues
+  - an assigned judge considers referring a motion
+  - the assigned motion judge may later preside on the merits
+entry_cues:
+  - all motions directed to particular judge
+  - ordinary county rule displaced
+  - referral within associate-judge jurisdiction
+  - expeditious and least expensive directions or procedural orders
+  - written consent of all parties for later merits hearing
+governing_tests:
+  - Are the issues complicated or shared across two or more proceedings?
+  - Did an authorized senior judicial official direct one judge to hear all motions?
+  - Is a contemplated referral within associate-judge jurisdiction and permitted by the direction?
+  - Which directions or procedural orders promote the fastest least expensive determination?
+  - Did every party consent in writing to the assigned motion judge hearing the merits?
+factual_forks:
+  - An assignment displaces the ordinary Rule 37.03 place rule for those motions.
+  - The assigned judge may refer only motions within associate-judge jurisdiction.
+  - The directing judge may bar referral that would otherwise be permitted.
+  - Written all-party consent is required before the assigned judge hears the merits.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.motions-and-applications
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.motion-disposition-and-expedited-proceeding
+  - relation: exception_to
+    target_kind: issue
+    target_id: issue.motion-county-and-hearing-date
+  - relation: affects
+    target_kind: issue
+    target_id: issue.motion-adjudicator-jurisdiction
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-37.15
+completeness_items:
+  - >-
+    Every assignment trigger, authorized director, consequence, and place
+    exception in subrule 37.15 (1).
+  - Associate-judge referral jurisdiction and directing-judge exception in subrule 37.15 (1.1).
+  - Direction and procedural-order power and its stated objective in subrule 37.15 (1.2).
+  - The later-merits prohibition and written all-party-consent exception in subrule 37.15 (2).
+limits:
+  - >-
+    This room does not assess complexity, similarity, authority, jurisdiction,
+    efficiency, expense, consent, or judicial assignment.
+  - >-
+    It does not assign or refer a motion, direct procedure, make an order,
+    obtain consent, schedule a hearing, or decide the merits.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK381

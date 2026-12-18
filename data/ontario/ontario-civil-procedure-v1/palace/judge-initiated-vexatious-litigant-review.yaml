@@ -1,0 +1,52 @@
+issue_id: issue.judge-initiated-vexatious-litigant-review
+name: Judge-initiated vexatious litigant review
+scope: >-
+  Written direction, registrar notice, protected sending, filing, and receipt
+  rules for judicial initiation under Rule 2.2.04.
+aliases:
+  - judge own initiative vexatious litigant review
+  - registrar notice written direction cannot be varied
+  - mail email potential subject notice receipt Rule 16
+stages:
+  - initiating Rule 2.2 review judicially
+postures:
+  - a judge considers a party to an ongoing proceeding a potential subject
+  - the registrar prepares and distributes the directed notice
+entry_cues:
+  - written direction attached to notice
+  - specified standard or other information
+  - direction not set aside or varied
+  - notice recipients and filing list
+governing_tests:
+  - Did a judge of the court identify a party in an ongoing proceeding?
+  - What information did the written direction require and was it attached?
+  - To whom and how must the registrar send the notice?
+  - Was the notice copy and recipient list filed?
+  - Do Rule 16 receipt rules apply or did the direction provide otherwise?
+factual_forks:
+  - The initiating direction cannot be set aside or varied.
+  - Directions may change method or recipients but cannot omit the potential subject.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.vexatious-litigant-order-terms-and-initiation
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.vexatious-litigant-response-and-reply
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-2.2.04
+completeness_items:
+  - Judicial direction, required contents, attachment, and non-reviewability under subrules 2.2.04 (1) to (3).
+  - Sending, filing, protected subject notice, and receipt under subrules 2.2.04 (4) to (6).
+limits:
+  - >-
+    This room does not decide whether an order may be warranted, draft a
+    direction, determine receipt, or interpret the external order standard.
+  - >-
+    It does not prepare, send, file, set aside, or vary a notice or direction.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK22

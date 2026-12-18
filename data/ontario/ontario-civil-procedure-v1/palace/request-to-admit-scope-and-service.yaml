@@ -1,0 +1,61 @@
+issue_id: issue.request-to-admit-scope-and-service
+name: Request to admit scope and document service
+scope: >-
+  Rules 51.01 and 51.02 on document authenticity, the proceeding-only request
+  to admit, and service of a mentioned document copy where practicable.
+aliases:
+  - Rules 51.01 and 51.02 request to admit
+  - admit truth of fact authenticity of document
+  - original true copy letter email telecommunication authenticity
+  - serve mentioned document copy unless already possessed
+stages:
+  - narrowing facts and document issues
+postures:
+  - one party seeks an admission from another party
+  - the request mentions a document
+  - authenticity of an original, copy, or communication is in issue
+entry_cues:
+  - request at any time
+  - admission for purposes of the proceeding only
+  - truth of a fact or authenticity of a document
+  - practicable service of a mentioned document copy
+governing_tests:
+  - What kind of fact or document admission is requested?
+  - Is the requested admission limited to the proceeding?
+  - Which element of authenticity is engaged for the document?
+  - Is serving a copy of the mentioned document practicable?
+  - Does the other party already possess a copy?
+factual_forks:
+  - Authenticity has distinct original, copy, and communication branches.
+  - A party may serve a proceeding-only request on any other party at any time.
+  - A mentioned document copy ordinarily accompanies the request where practicable.
+  - Existing possession of a copy displaces that accompanying-copy requirement.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.trial-and-evidence
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.request-to-admit-response-deemed-admission-and-costs
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-51.01
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-51.02
+completeness_items:
+  - Every original, copy, and communication element in the authenticity definition.
+  - Every party, timing, service, purpose, fact, and document element of the request.
+  - Mentioned document, copy, practicability, accompaniment, and existing possession.
+limits:
+  - >-
+    This room does not determine truth, authenticity, practicability, possession,
+    sufficiency of a request, or whether seeking an admission is appropriate.
+  - >-
+    It does not prepare or serve a request or document, make an admission,
+    authenticate material, or decide evidentiary use.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK490

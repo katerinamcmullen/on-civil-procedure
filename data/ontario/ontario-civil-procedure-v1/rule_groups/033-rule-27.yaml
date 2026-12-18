@@ -1,0 +1,391 @@
+rule_group_id: rule-group.rules-27
+authority_id: authority.rules-of-civil-procedure
+number: '27'
+title: COUNTERCLAIM
+order: 33
+status: in_force
+official_locator: https://www.ontario.ca/laws/regulation/900194#BK245
+provisions:
+- number: '27.01'
+  title: Where Available
+  order: 214
+  status: in_force
+  text: |-
+    Against the Plaintiff
+    27.01 (1) A defendant may assert, by way of counterclaim in the main action, any right or claim against the plaintiff including a claim for contribution or indemnity under the Negligence Act in respect of another party’s claim against the defendant. R.R.O. 1990, Reg. 194, r. 27.01 (1); O. Reg. 396/91, s. 4.
+    Against the Plaintiff and Another Person
+    (2) A defendant who counterclaims against a plaintiff may join as a defendant to the counterclaim any other person, whether a party to the main action or not, who is a necessary or proper party to the counterclaim. R.R.O. 1990, Reg. 194, r. 27.01 (2).
+  text_sha256: 7b17416006062827c613b69ff6944bebf8515b3a0e85317edb4d5a9da78c403d
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK246
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 27.01 (1)
+    heading: Against the Plaintiff
+    heading_source_line: 1
+    text: 27.01 (1) A defendant may assert, by way of counterclaim in the main action, any right or claim
+      against the plaintiff including a claim for contribution or indemnity under the Negligence Act in
+      respect of another party’s claim against the defendant. R.R.O. 1990, Reg. 194, r. 27.01 (1); O.
+      Reg. 396/91, s. 4.
+    text_sha256: 41efdbcacfdbb113b3b7027839552314575b9f5a11d8058e2fc638d2c19be56d
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 27.01 (2)
+    heading: Against the Plaintiff and Another Person
+    heading_source_line: 3
+    text: (2) A defendant who counterclaims against a plaintiff may join as a defendant to the counterclaim
+      any other person, whether a party to the main action or not, who is a necessary or proper party
+      to the counterclaim. R.R.O. 1990, Reg. 194, r. 27.01 (2).
+    text_sha256: 4f818ff46f94cb0c7ef020c56a65b851aeb8f9df4cc5cfbedd93eb96805f39c5
+    source_lines:
+    - 4
+- number: '27.02'
+  title: Statement of Defence and Counterclaim
+  order: 215
+  status: in_force
+  text: 27.02 A counterclaim (Form 27A or 27B) shall be included in the same document as the statement
+    of defence and the document shall be entitled a statement of defence and counterclaim. R.R.O. 1990,
+    Reg. 194, r. 27.02.
+  text_sha256: 7a0b85fc954a1fcdc49ef05374ec03a224d97e11fbe0765a6b4e6407e6221b87
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK247
+- number: '27.03'
+  title: Counterclaim to be Issued Where Defendant to Counterclaim not already Party to Main Action
+  order: 216
+  status: in_force
+  text: |-
+    27.03 Where a person who is not already a party to the main action is made a defendant to the counterclaim, the statement of defence and counterclaim,
+    (a) shall be issued,
+    (i) within the time prescribed by rule 18.01 for delivery of the statement of defence in the main action or at any time before the defendant is noted in default, or
+    (ii) subsequently with leave of the court; and
+    (b) shall contain a second title of proceeding showing who is the plaintiff by counterclaim and who are defendants to the counterclaim. R.R.O. 1990, Reg. 194, r. 27.03; O. Reg. 12/24, s. 4.
+  text_sha256: d05a817c25edaf3cb50be6956f71cb5e3edbe0c3ca8336cae8ae200ec9906f85
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK248
+  root_source_lines:
+  - 1
+  passages:
+  - key: clause-a
+    kind: clause
+    label: (a)
+    pinpoint: rule 27.03 (a)
+    text: (a) shall be issued,
+    text_sha256: f108b79155e2808539a4969c0881d0fc68f881b62fbc76dc4b000a8cb164e635
+    source_lines:
+    - 2
+  - key: clause-a.subclause-i
+    kind: subclause
+    label: (i)
+    parent_key: clause-a
+    pinpoint: rule 27.03 (a) (i)
+    text: (i) within the time prescribed by rule 18.01 for delivery of the statement of defence in the
+      main action or at any time before the defendant is noted in default, or
+    text_sha256: 0887a278a081910b443b7c29330b61180a4d5eaa485e0844aff7d7dc81dd2fbf
+    source_lines:
+    - 3
+  - key: clause-a.subclause-ii
+    kind: subclause
+    label: (ii)
+    parent_key: clause-a
+    pinpoint: rule 27.03 (a) (ii)
+    text: (ii) subsequently with leave of the court; and
+    text_sha256: a180166adf04de7ea459f158b87424624681959b97bf8abdbfe418b906301fb4
+    source_lines:
+    - 4
+  - key: clause-b
+    kind: clause
+    label: (b)
+    pinpoint: rule 27.03 (b)
+    text: (b) shall contain a second title of proceeding showing who is the plaintiff by counterclaim
+      and who are defendants to the counterclaim. R.R.O. 1990, Reg. 194, r. 27.03; O. Reg. 12/24, s. 4.
+    text_sha256: 1e69fdda475a5aa842fcccb20cac159b8ac643196127b6c6a536754315d4c9ef
+    source_lines:
+    - 5
+- number: '27.04'
+  title: Time for Delivery or Service of Defence and Counterclaim
+  order: 217
+  status: in_force
+  text: |-
+    Where all Parties are Parties to Main Action
+    27.04 (1) Where a counterclaim is only against the plaintiff, or only against the plaintiff and another person who is already a party to the main action, the statement of defence and counterclaim shall be delivered within the time prescribed by rule 18.01 for the delivery of the statement of defence in the main action, or at any time before the defendant is noted in default. R.R.O. 1990, Reg. 194, r. 27.04 (1).
+    Where New Party is Brought in
+    (2) Where a counterclaim is against the plaintiff and a defendant to the counterclaim who is not already a party to the main action, the statement of defence and counterclaim shall be served, after it has been issued, on the parties to the main action and, together with all the pleadings previously delivered in the main action, on a defendant to the counterclaim who is not already a party to the main action, and shall be filed with proof of service,
+    (a) within thirty days after the statement of defence and counterclaim is issued or at any time before the defendant is noted in default; or
+    (b) subsequently with leave of the court. R.R.O. 1990, Reg. 194, r. 27.04 (2).
+    (3) A statement of defence and counterclaim need not be served personally on any person who is a party to the main action, except where a defendant to the counterclaim is also a defendant in the main action and has failed to deliver a notice of intent to defend or a statement of defence in the main action, in which case the defendant shall be served personally or by an alternative to personal service under rule 16.03 whether or not the defendant has been noted in default in the main action. R.R.O. 1990, Reg. 194, r. 27.04 (3).
+  text_sha256: fa90fd5f9ca67decfb41460bf92cb36170dbcdeaa54793edec2a351880be4ad0
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK249
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 27.04 (1)
+    heading: Where all Parties are Parties to Main Action
+    heading_source_line: 1
+    text: 27.04 (1) Where a counterclaim is only against the plaintiff, or only against the plaintiff
+      and another person who is already a party to the main action, the statement of defence and counterclaim
+      shall be delivered within the time prescribed by rule 18.01 for the delivery of the statement of
+      defence in the main action, or at any time before the defendant is noted in default. R.R.O. 1990,
+      Reg. 194, r. 27.04 (1).
+    text_sha256: 5b9dba6ef180ff0eca2bd3e7b9aed59ec87dfdd965111eb0f7eb91b871d3c6c0
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 27.04 (2)
+    heading: Where New Party is Brought in
+    heading_source_line: 3
+    text: (2) Where a counterclaim is against the plaintiff and a defendant to the counterclaim who is
+      not already a party to the main action, the statement of defence and counterclaim shall be served,
+      after it has been issued, on the parties to the main action and, together with all the pleadings
+      previously delivered in the main action, on a defendant to the counterclaim who is not already a
+      party to the main action, and shall be filed with proof of service,
+    text_sha256: 26e708ac57a6146cd54b9aa9c5fa5a3b6a63b08110a798d35d432a11821b8ed5
+    source_lines:
+    - 4
+  - key: subrule-2.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-2
+    pinpoint: rule 27.04 (2) (a)
+    text: (a) within thirty days after the statement of defence and counterclaim is issued or at any time
+      before the defendant is noted in default; or
+    text_sha256: 234fbbe7899bf14a772ad80db93e9c9949c1b11b37b15d392ba90283deddf2ae
+    source_lines:
+    - 5
+  - key: subrule-2.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-2
+    pinpoint: rule 27.04 (2) (b)
+    text: (b) subsequently with leave of the court. R.R.O. 1990, Reg. 194, r. 27.04 (2).
+    text_sha256: e5720cc3d9aa292ba947e7721b061003ca513aa8e94ebb984c074f1d5d2cb3e8
+    source_lines:
+    - 6
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 27.04 (3)
+    text: (3) A statement of defence and counterclaim need not be served personally on any person who
+      is a party to the main action, except where a defendant to the counterclaim is also a defendant
+      in the main action and has failed to deliver a notice of intent to defend or a statement of defence
+      in the main action, in which case the defendant shall be served personally or by an alternative
+      to personal service under rule 16.03 whether or not the defendant has been noted in default in the
+      main action. R.R.O. 1990, Reg. 194, r. 27.04 (3).
+    text_sha256: 23cd0173093a35ea7e50242c4f419e7cc71106624d620900b674df258243582f
+    source_lines:
+    - 7
+- number: '27.05'
+  title: Time for Delivery of Defence to Counterclaim
+  order: 218
+  status: in_force
+  text: |-
+    27.05 (1) The plaintiff and any other defendant to a counterclaim who is already a party to the main action shall deliver a defence to counterclaim (Form 27C) within twenty days after service of the statement of defence and counterclaim. R.R.O. 1990, Reg. 194, r. 27.05 (1).
+    (2) Where the plaintiff delivers a reply in the main action, the defence to counterclaim shall be included in the same document as the reply and the document shall be entitled a reply and defence to counterclaim. R.R.O. 1990, Reg. 194, r. 27.05 (2).
+    (3) Except as provided in subrule 18.02 (3) (notice of intent to defend) or 19.01 (5) (late delivery of defence), a defendant to a counterclaim who is not already a party to the main action shall deliver a defence to counterclaim,
+    (a) within twenty days after service of the statement of defence and counterclaim, where the defendant to the counterclaim is served in Ontario;
+    (b) within forty days after service of the statement of defence and counterclaim, where the defendant to the counterclaim is served elsewhere in Canada or in the United States of America; or
+    (c) within sixty days after service of the statement of defence and counterclaim, where the defendant to the counterclaim is served anywhere else. R.R.O. 1990, Reg. 194, r. 27.05 (3).
+  text_sha256: 01a5ff8aaaf986700d37a3836142aec73117e45d2c939d73307b440ad2aa04dd
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK250
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 27.05 (1)
+    text: 27.05 (1) The plaintiff and any other defendant to a counterclaim who is already a party to
+      the main action shall deliver a defence to counterclaim (Form 27C) within twenty days after service
+      of the statement of defence and counterclaim. R.R.O. 1990, Reg. 194, r. 27.05 (1).
+    text_sha256: 55b02ef11c0ef1a9ca7eefcca1e37a834cf98d13d0bc3892ba8e55b72b6a0f98
+    source_lines:
+    - 1
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 27.05 (2)
+    text: (2) Where the plaintiff delivers a reply in the main action, the defence to counterclaim shall
+      be included in the same document as the reply and the document shall be entitled a reply and defence
+      to counterclaim. R.R.O. 1990, Reg. 194, r. 27.05 (2).
+    text_sha256: 027ffc4eb0aa6ba8222eb84d23b49d4829b3d5719bddc518d5b5adbe0518c3e3
+    source_lines:
+    - 2
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 27.05 (3)
+    text: (3) Except as provided in subrule 18.02 (3) (notice of intent to defend) or 19.01 (5) (late
+      delivery of defence), a defendant to a counterclaim who is not already a party to the main action
+      shall deliver a defence to counterclaim,
+    text_sha256: 46557acb9c12ef0762ec589d09db8c832e9d8c30a14147f7ac0a8727596d513e
+    source_lines:
+    - 3
+  - key: subrule-3.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-3
+    pinpoint: rule 27.05 (3) (a)
+    text: (a) within twenty days after service of the statement of defence and counterclaim, where the
+      defendant to the counterclaim is served in Ontario;
+    text_sha256: 4eaf3e4c4961031929dca3cf0cd5d7e28fef0b4f0b67aa809549d39291b39a81
+    source_lines:
+    - 4
+  - key: subrule-3.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-3
+    pinpoint: rule 27.05 (3) (b)
+    text: (b) within forty days after service of the statement of defence and counterclaim, where the
+      defendant to the counterclaim is served elsewhere in Canada or in the United States of America;
+      or
+    text_sha256: 4bd761b7b33e845873a760e1670d0791af3fc0ff05dc7290d098f8eb2e3543ff
+    source_lines:
+    - 5
+  - key: subrule-3.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-3
+    pinpoint: rule 27.05 (3) (c)
+    text: (c) within sixty days after service of the statement of defence and counterclaim, where the
+      defendant to the counterclaim is served anywhere else. R.R.O. 1990, Reg. 194, r. 27.05 (3).
+    text_sha256: 03f20fe28bc6523cd164b86804257fa924408d0b29b2354e91d741ade6d78b7e
+    source_lines:
+    - 6
+- number: '27.06'
+  title: Time for Delivery of Reply to Defence to Counterclaim
+  order: 219
+  status: in_force
+  text: 27.06 A reply to defence to counterclaim (Form 27D), if any, shall be delivered within ten days
+    after service of the defence to counterclaim. R.R.O. 1990, Reg. 194, r. 27.06.
+  text_sha256: a605bd0b6efe10bb2805c5c20606f76464fc601c0a27568732950d0a5538aef2
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK251
+- number: '27.07'
+  title: Amending Defence to Add Counterclaim
+  order: 220
+  status: in_force
+  text: |-
+    27.07 (1) A defendant who has delivered a statement of defence that does not contain a counterclaim and who wishes to counterclaim only against the plaintiff or only against the plaintiff and another person who is already a party to the main action may amend the statement of defence in accordance with rules 26.02 and 26.03 in order to add the counterclaim, and rule 26.05 (responding to amended pleading) applies to the amended statement of defence and counterclaim. R.R.O. 1990, Reg. 194, r. 27.07 (1).
+    (2) A defendant who has delivered a statement of defence that does not contain a counterclaim and who wishes to counterclaim against the plaintiff and another person who is not already a party to the main action may, with leave of the court, have the registrar issue an amended statement of defence and counterclaim, and rule 26.05 (responding to amended pleading) applies to the amended statement of defence and counterclaim. R.R.O. 1990, Reg. 194, r. 27.07 (2).
+  text_sha256: 69b453a2c731bfa6279599770a024a5c32f0d3c1903aa44919d8f340871a5b4a
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK252
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 27.07 (1)
+    text: 27.07 (1) A defendant who has delivered a statement of defence that does not contain a counterclaim
+      and who wishes to counterclaim only against the plaintiff or only against the plaintiff and another
+      person who is already a party to the main action may amend the statement of defence in accordance
+      with rules 26.02 and 26.03 in order to add the counterclaim, and rule 26.05 (responding to amended
+      pleading) applies to the amended statement of defence and counterclaim. R.R.O. 1990, Reg. 194, r.
+      27.07 (1).
+    text_sha256: a7ecfe45b9d0329516820e7954275ec303d1fa8c541e2883d6f57297ba8e376f
+    source_lines:
+    - 1
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 27.07 (2)
+    text: (2) A defendant who has delivered a statement of defence that does not contain a counterclaim
+      and who wishes to counterclaim against the plaintiff and another person who is not already a party
+      to the main action may, with leave of the court, have the registrar issue an amended statement of
+      defence and counterclaim, and rule 26.05 (responding to amended pleading) applies to the amended
+      statement of defence and counterclaim. R.R.O. 1990, Reg. 194, r. 27.07 (2).
+    text_sha256: c47004d0b11eb30881291c84ac4ea4104894156f590ce36de88775b2e9c69039
+    source_lines:
+    - 2
+- number: '27.08'
+  title: Trial of Counterclaim
+  order: 221
+  status: in_force
+  text: |-
+    27.08 (1) A counterclaim shall be tried at the trial of the main action, unless the court orders otherwise. R.R.O. 1990, Reg. 194, r. 27.08 (1).
+    (2) Where it appears that a counterclaim may unduly complicate or delay the trial of the main action, or cause undue prejudice to a party, the court may order separate trials or order that the counterclaim proceed as a separate action. R.R.O. 1990, Reg. 194, r. 27.08 (2).
+  text_sha256: 8bbc9db49dee9ef6897e236c9720b4746a1813517f924080c5a792a285ef4f93
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK253
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 27.08 (1)
+    text: 27.08 (1) A counterclaim shall be tried at the trial of the main action, unless the court orders
+      otherwise. R.R.O. 1990, Reg. 194, r. 27.08 (1).
+    text_sha256: 68f188af6739d266329272474ef865242bb18dfc90541f3a2bf20cbd4b382978
+    source_lines:
+    - 1
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 27.08 (2)
+    text: (2) Where it appears that a counterclaim may unduly complicate or delay the trial of the main
+      action, or cause undue prejudice to a party, the court may order separate trials or order that the
+      counterclaim proceed as a separate action. R.R.O. 1990, Reg. 194, r. 27.08 (2).
+    text_sha256: ab987f18113d91b2427bf92bfc1ba3a8229d61e1051b35235c2d40f6abd29ec5
+    source_lines:
+    - 2
+- number: '27.09'
+  title: Disposition of Counterclaim
+  order: 222
+  status: in_force
+  text: |-
+    Where Claim in Main Action not Disputed
+    27.09 (1) Where a defendant does not dispute the claim of the plaintiff in the main action, but asserts a counterclaim, the court may stay the main action or grant judgment, with or without a stay of execution, until the counterclaim is disposed of. R.R.O. 1990, Reg. 194, r. 27.09 (1).
+    Where Counterclaim not Disputed
+    (2) Where the plaintiff does not dispute the counterclaim of a defendant, the court may stay the counterclaim or grant judgment, with or without a stay of execution, until the main action is disposed of. R.R.O. 1990, Reg. 194, r. 27.09 (2).
+    Where Both Claim and Counterclaim Succeed
+    (3) Where both the plaintiff in the main action and the plaintiff by counterclaim succeed, either in whole or in part, and there is a resulting balance in favour of one of them, the court may in a proper case give judgment for the balance and dismiss the smaller claim and may make such order for costs of the claim and counterclaim as is just. R.R.O. 1990, Reg. 194, r. 27.09 (3).
+  text_sha256: f4a3da54ad00c233b0888d238e627013184ff3f4fbddf1fa9c86632722cb39fe
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK254
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 27.09 (1)
+    heading: Where Claim in Main Action not Disputed
+    heading_source_line: 1
+    text: 27.09 (1) Where a defendant does not dispute the claim of the plaintiff in the main action,
+      but asserts a counterclaim, the court may stay the main action or grant judgment, with or without
+      a stay of execution, until the counterclaim is disposed of. R.R.O. 1990, Reg. 194, r. 27.09 (1).
+    text_sha256: 762554722e0f2a1c6edada1ea2bb157cd224cfb4a131ef772064f3df9e86661e
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 27.09 (2)
+    heading: Where Counterclaim not Disputed
+    heading_source_line: 3
+    text: (2) Where the plaintiff does not dispute the counterclaim of a defendant, the court may stay
+      the counterclaim or grant judgment, with or without a stay of execution, until the main action is
+      disposed of. R.R.O. 1990, Reg. 194, r. 27.09 (2).
+    text_sha256: ee4c9b6029c0b2fa0280c7904182d5eb62762b06a6acbef0675815675c98df07
+    source_lines:
+    - 4
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 27.09 (3)
+    heading: Where Both Claim and Counterclaim Succeed
+    heading_source_line: 5
+    text: (3) Where both the plaintiff in the main action and the plaintiff by counterclaim succeed, either
+      in whole or in part, and there is a resulting balance in favour of one of them, the court may in
+      a proper case give judgment for the balance and dismiss the smaller claim and may make such order
+      for costs of the claim and counterclaim as is just. R.R.O. 1990, Reg. 194, r. 27.09 (3).
+    text_sha256: 446ff5ffbb11f0ba739073138111d9c7dfe574005e6aaad8525764660d2854b1
+    source_lines:
+    - 6
+- number: '27.10'
+  title: Application to Counterclaims, Crossclaims and Third Party Claims
+  order: 223
+  status: in_force
+  text: 27.10 Rules 27.01 to 27.09 apply, with necessary modifications, to the assertion of a counterclaim
+    by a defendant to a counterclaim, by a defendant to a crossclaim and by a third party. R.R.O. 1990,
+    Reg. 194, r. 27.10.
+  text_sha256: 30933cfd249d6974de0229111cc4356de6094050b7dc0704726195ace5ccbae6
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK255
+as_of_date: 2026-09-01
+verified_on: 2026-09-03
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK245

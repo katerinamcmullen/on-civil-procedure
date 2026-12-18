@@ -1,0 +1,905 @@
+rule_group_id: rule-group.rules-50
+authority_id: authority.rules-of-civil-procedure
+number: '50'
+title: CONFERENCES
+order: 59
+status: in_force
+official_locator: https://www.ontario.ca/laws/regulation/900194#BK474
+provisions:
+- number: '50.01'
+  title: Purpose
+  order: 418
+  status: in_force
+  text: 50.01 The purpose of this Rule is to provide an opportunity for any or all of the issues in a
+    proceeding to be settled without a hearing and, with respect to any issues that are not settled, to
+    obtain from the court orders or directions to assist in the just, most expeditious and least expensive
+    disposition of the proceeding, including orders or directions to ensure that any hearing proceeds
+    in an orderly and efficient manner. O. Reg. 438/08, s. 47.
+  text_sha256: 560f82f939aaa65ecc8493b8bd4402e7717bc88b4d9e36519fc70d4eea1bcac9
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK475
+- number: '50.02'
+  title: Pre-Trial Conferences for Actions
+  order: 419
+  status: in_force
+  text: |-
+    50.02 (1) Unless the court orders otherwise, within 180 days after an action is set down for trial, the parties shall schedule with the registrar a date and time acceptable to all parties and consistent with the requirements of subrule (2.1) to appear before a judge or associate judge for a pre-trial conference. O. Reg. 394/09, s. 22; O. Reg. 170/14, s. 12 (1); O. Reg. 383/21, s. 15; O. Reg. 18/22, s. 3 (1).
+    (2) If the parties do not schedule a pre-trial conference within 180 days after the action is set down for trial, the registrar shall, subject to any previous order,
+    (a) schedule a date and time consistent with the requirements of subrule (2.1) for the parties to appear before a judge or associate judge for a pre-trial conference; and
+    (b) give notice to the parties to appear at the scheduled date and time. O. Reg. 394/09, s. 22; O. Reg. 170/14, s. 12 (2); O. Reg. 383/21, s. 15; O. Reg. 18/22, s. 3 (2).
+    (2.1) Unless otherwise provided by a court order or applicable practice direction, a pre-trial conference shall be scheduled for a date that is not more than 120 days and not less than 30 days before the later of the following dates:
+    1. The first day fixed for the trial.
+    2. The first day of the sitting during which the trial is expected to be held. O. Reg. 18/22, s. 3 (3).
+    (3) In addition to the pre-trial conference required to be held under this rule, a judge may at any time, on his or her own initiative or at a party’s request, direct that a pre-trial conference be held before a judge or associate judge. O. Reg. 170/14, s. 12 (3); O. Reg. 383/21, s. 15.
+    (4) This rule, as it read on March 30, 2022, continues to apply to an action that was set down for trial before March 31, 2022. O. Reg. 18/22, s. 3 (3).
+  text_sha256: 826dc5676aaa7972643d76c75a36951ee24db4fa60b6579a7074f58b37b9dd00
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK476
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 50.02 (1)
+    text: 50.02 (1) Unless the court orders otherwise, within 180 days after an action is set down for
+      trial, the parties shall schedule with the registrar a date and time acceptable to all parties and
+      consistent with the requirements of subrule (2.1) to appear before a judge or associate judge for
+      a pre-trial conference. O. Reg. 394/09, s. 22; O. Reg. 170/14, s. 12 (1); O. Reg. 383/21, s. 15;
+      O. Reg. 18/22, s. 3 (1).
+    text_sha256: 350c26da53a704cc7c8fe4523056becc28f2b66a7dee53484cc6d713abcdbacc
+    source_lines:
+    - 1
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 50.02 (2)
+    text: (2) If the parties do not schedule a pre-trial conference within 180 days after the action is
+      set down for trial, the registrar shall, subject to any previous order,
+    text_sha256: 75c7e5426a243dc72c0141165df4914946c461a9db9d26f96fe59b6f5d6dd0b8
+    source_lines:
+    - 2
+  - key: subrule-2.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-2
+    pinpoint: rule 50.02 (2) (a)
+    text: (a) schedule a date and time consistent with the requirements of subrule (2.1) for the parties
+      to appear before a judge or associate judge for a pre-trial conference; and
+    text_sha256: 24ef4f8f52df3ee57abfee0b8e8ca88e0417d5a2c016055b1fb10ae014be7f86
+    source_lines:
+    - 3
+  - key: subrule-2.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-2
+    pinpoint: rule 50.02 (2) (b)
+    text: (b) give notice to the parties to appear at the scheduled date and time. O. Reg. 394/09, s.
+      22; O. Reg. 170/14, s. 12 (2); O. Reg. 383/21, s. 15; O. Reg. 18/22, s. 3 (2).
+    text_sha256: 3391dc6107f1d011d6438aa3099973516f7d416f6230042add275029f2257755
+    source_lines:
+    - 4
+  - key: subrule-2-1
+    kind: subrule
+    label: (2.1)
+    pinpoint: rule 50.02 (2.1)
+    text: '(2.1) Unless otherwise provided by a court order or applicable practice direction, a pre-trial
+      conference shall be scheduled for a date that is not more than 120 days and not less than 30 days
+      before the later of the following dates:'
+    text_sha256: 7665342443352d230a95ed9c7ded8df9f4ac5fcd89919a3dd82717ec1696240a
+    source_lines:
+    - 5
+  - key: subrule-2-1.paragraph-1
+    kind: paragraph
+    label: '1.'
+    parent_key: subrule-2-1
+    pinpoint: rule 50.02 (2.1), paragraph 1
+    text: 1. The first day fixed for the trial.
+    text_sha256: af96be4c7d8aa9627caaee61b38c79024b5d1153c447757f10c0632db12a511c
+    source_lines:
+    - 6
+  - key: subrule-2-1.paragraph-2
+    kind: paragraph
+    label: '2.'
+    parent_key: subrule-2-1
+    pinpoint: rule 50.02 (2.1), paragraph 2
+    text: 2. The first day of the sitting during which the trial is expected to be held. O. Reg. 18/22,
+      s. 3 (3).
+    text_sha256: 10db57f0211642b996b493891d66abf9e428492936c85a14051ddf086e794761
+    source_lines:
+    - 7
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 50.02 (3)
+    text: (3) In addition to the pre-trial conference required to be held under this rule, a judge may
+      at any time, on his or her own initiative or at a party’s request, direct that a pre-trial conference
+      be held before a judge or associate judge. O. Reg. 170/14, s. 12 (3); O. Reg. 383/21, s. 15.
+    text_sha256: 01c4ce81e367c696d135e3f5578348260c6d69c1497ac4abcd72f945b5c3e28a
+    source_lines:
+    - 8
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 50.02 (4)
+    text: (4) This rule, as it read on March 30, 2022, continues to apply to an action that was set down
+      for trial before March 31, 2022. O. Reg. 18/22, s. 3 (3).
+    text_sha256: 41fee87b98e6fb1ae5a99fcd97052e4cfe07d01c29c8b50ad1ffd95197c6d5bb
+    source_lines:
+    - 9
+- number: '50.03'
+  title: Pre-Trial Conferences for Applications
+  order: 420
+  status: in_force
+  text: 50.03 In an application, a judge may at any time, on his or her own initiative or at a party’s
+    request, direct that a pre-trial conference be held before a judge or associate judge. O. Reg. 170/14,
+    s. 13; O. Reg. 383/21, s. 15.
+  text_sha256: c3490bd6bf8644a579a42a1fdbcdb8cb4fa01ea92f2ab6a1f6125d5104c8f872
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK477
+- number: 50.03.1
+  title: Certificate of Readiness to be Filed (Actions)
+  order: 421
+  status: in_force
+  text: |-
+    50.03.1 (1) At least 30 days before a pre-trial conference in an action, each party shall deliver a certificate of readiness (Form 50A) indicating whether the party intends to call any expert evidence at trial, and, if so, for each expert,
+    (a) whether the report of the expert required by subrule 53.03 (1) or (2), as the case may be, was served on the other parties within the time specified by that subrule; and
+    (b) if the expert’s report was not served on the other parties within the time specified by subrule 53.03 (1) or (2), the reason why. O. Reg. 18/22, s. 4.
+    Application
+    (2) Subrule (1) applies regardless of any extension of the time to file the report. O. Reg. 18/22, s. 4.
+    (3) For greater certainty, if a pre-trial conference is rescheduled, subrule (1) applies with respect to the rescheduled pre-trial conference date. O. Reg. 18/22, s. 4.
+  text_sha256: 1e4715666228dedb7d7c18196eb8024b7f24b9ad6085f020e8536c47a362221e
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK478
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 50.03.1 (1)
+    text: 50.03.1 (1) At least 30 days before a pre-trial conference in an action, each party shall deliver
+      a certificate of readiness (Form 50A) indicating whether the party intends to call any expert evidence
+      at trial, and, if so, for each expert,
+    text_sha256: 8c4b9d40c612f5036c3466fc3b7619f8efe420db40141b147132a3e3ebc6081d
+    source_lines:
+    - 1
+  - key: subrule-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1
+    pinpoint: rule 50.03.1 (1) (a)
+    text: (a) whether the report of the expert required by subrule 53.03 (1) or (2), as the case may be,
+      was served on the other parties within the time specified by that subrule; and
+    text_sha256: 07e3df1e31a74c8e2ca1d98df11bd777c03bf98984e8de5b982d47565459e3f8
+    source_lines:
+    - 2
+  - key: subrule-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1
+    pinpoint: rule 50.03.1 (1) (b)
+    text: (b) if the expert’s report was not served on the other parties within the time specified by
+      subrule 53.03 (1) or (2), the reason why. O. Reg. 18/22, s. 4.
+    text_sha256: 22c7d2cb4cd21408252209624b514623ecaa54260bba6067a0d1f194ace4765d
+    source_lines:
+    - 3
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 50.03.1 (2)
+    heading: Application
+    heading_source_line: 4
+    text: (2) Subrule (1) applies regardless of any extension of the time to file the report. O. Reg.
+      18/22, s. 4.
+    text_sha256: 37ac161289193468d799b3c67f8f7aa7ce61bf3e0a9df1a8eb2153799b8356e4
+    source_lines:
+    - 5
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 50.03.1 (3)
+    text: (3) For greater certainty, if a pre-trial conference is rescheduled, subrule (1) applies with
+      respect to the rescheduled pre-trial conference date. O. Reg. 18/22, s. 4.
+    text_sha256: a01d80acd6835cdc4f0c05a4c192ca9a045ad0829489bb49c6b562a453bdf489
+    source_lines:
+    - 6
+- number: '50.04'
+  title: Pre-trial Conference Brief
+  order: 422
+  status: in_force
+  text: |-
+    50.04 At least five days before a pre-trial conference, each party shall file with proof of service a pre-trial conference brief containing concise statements, without argument, of the following matters:
+    1. The nature of the proceeding.
+    2. The issues raised and the party’s position.
+    3. In the case of an action, the names of the witnesses that the party is likely to call at the trial and the length of time that the evidence of each of those witnesses is estimated to take.
+    4. The steps that need to be completed before the action is ready for trial or the application is ready to be heard, and the length of time that it is estimated that the completion of those steps will take.
+    5. If any of the parties intends to seek an order granting separate hearings under rule 6.1.01, the filing party’s position on proceeding by way of separate hearings. O. Reg. 438/08, s. 47; O. Reg. 175/24, s. 3.
+  text_sha256: dab25cd1ec709bb03898a643b9e353275589401812223dce37038b02f7a901b7
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK479
+  root_source_lines:
+  - 1
+  passages:
+  - key: paragraph-1
+    kind: paragraph
+    label: '1.'
+    pinpoint: rule 50.04, paragraph 1
+    text: 1. The nature of the proceeding.
+    text_sha256: a1544ea28be639fd97f63a380bb0671277a999509fe9605530ace6f56b841420
+    source_lines:
+    - 2
+  - key: paragraph-2
+    kind: paragraph
+    label: '2.'
+    pinpoint: rule 50.04, paragraph 2
+    text: 2. The issues raised and the party’s position.
+    text_sha256: 026074e1dad4c2f1dec0c2ba0e16f4afd5e44b7d9d7abcebd89aed5b30afe1f5
+    source_lines:
+    - 3
+  - key: paragraph-3
+    kind: paragraph
+    label: '3.'
+    pinpoint: rule 50.04, paragraph 3
+    text: 3. In the case of an action, the names of the witnesses that the party is likely to call at
+      the trial and the length of time that the evidence of each of those witnesses is estimated to take.
+    text_sha256: 1a95dc0ebbd05e72bd21116270fa1e5cb6830a1b5689b197b7ee4e8fabb50b6a
+    source_lines:
+    - 4
+  - key: paragraph-4
+    kind: paragraph
+    label: '4.'
+    pinpoint: rule 50.04, paragraph 4
+    text: 4. The steps that need to be completed before the action is ready for trial or the application
+      is ready to be heard, and the length of time that it is estimated that the completion of those steps
+      will take.
+    text_sha256: 679a3805c2029521fabe7570ac4a5daf7f351f634965ac619ea030793b2868f7
+    source_lines:
+    - 5
+  - key: paragraph-5
+    kind: paragraph
+    label: '5.'
+    pinpoint: rule 50.04, paragraph 5
+    text: 5. If any of the parties intends to seek an order granting separate hearings under rule 6.1.01,
+      the filing party’s position on proceeding by way of separate hearings. O. Reg. 438/08, s. 47; O.
+      Reg. 175/24, s. 3.
+    text_sha256: bed09b3b948fb3fc648de72b8340cf522f1f4202e74de175bb00145b98968441
+    source_lines:
+    - 6
+- number: '50.05'
+  title: Attendance
+  order: 423
+  status: in_force
+  text: |-
+    50.05 (1) The lawyers for the parties shall appear at the pre-trial conference and, unless the presiding judge or associate judge orders otherwise, the parties shall also participate. O. Reg. 689/20, s. 32; O. Reg. 383/21, s. 15.
+    Authority to Settle
+    (2) A party who requires another person’s approval before agreeing to a settlement shall, before the pre-trial conference, arrange to have ready telephone access to the other person throughout the conference, whether it takes place during or after regular business hours. O. Reg. 438/08, s. 47.
+    Duty of Lawyers
+    (3) Every lawyer attending the pre-trial conference shall ensure that he or she has the authority to deal with the matters referred to in rule 50.06 and that he or she is fully acquainted with the facts and legal issues in the proceeding. O. Reg. 170/14, s. 14.
+  text_sha256: ac726103f4a529d665199c952337795688059a8de26b26f30b0fb0b95f1196f9
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK480
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 50.05 (1)
+    text: 50.05 (1) The lawyers for the parties shall appear at the pre-trial conference and, unless the
+      presiding judge or associate judge orders otherwise, the parties shall also participate. O. Reg.
+      689/20, s. 32; O. Reg. 383/21, s. 15.
+    text_sha256: 616c4f0f6a323b4ad5af3c79804e3d98e118f3e0101e6a891bf0fb12a6c3f2c1
+    source_lines:
+    - 1
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 50.05 (2)
+    heading: Authority to Settle
+    heading_source_line: 2
+    text: (2) A party who requires another person’s approval before agreeing to a settlement shall, before
+      the pre-trial conference, arrange to have ready telephone access to the other person throughout
+      the conference, whether it takes place during or after regular business hours. O. Reg. 438/08, s.
+      47.
+    text_sha256: 43ebb0c3126e461406de209fb605ac3460caeef3c60590c40d98eb06b08a585d
+    source_lines:
+    - 3
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 50.05 (3)
+    heading: Duty of Lawyers
+    heading_source_line: 4
+    text: (3) Every lawyer attending the pre-trial conference shall ensure that he or she has the authority
+      to deal with the matters referred to in rule 50.06 and that he or she is fully acquainted with the
+      facts and legal issues in the proceeding. O. Reg. 170/14, s. 14.
+    text_sha256: 2066899ae8751a0d6697ba87729192cffd11fb8756d25e2ce851f5f240070246
+    source_lines:
+    - 5
+- number: '50.06'
+  title: Matters to be Considered
+  order: 424
+  status: in_force
+  text: |-
+    50.06 The following matters shall be considered at a pre-trial conference:
+    1. The possibility of settlement of any or all of the issues in the proceeding.
+    2. Simplification of the issues.
+    3. The possibility of obtaining admissions that may facilitate the hearing.
+    4. The question of liability.
+    5. The amount of damages, if damages are claimed.
+    6. The estimated duration of the trial or hearing.
+    7. The advisability of having the court appoint an expert.
+    8. In the case of an action, the number of expert witnesses and other witnesses that may be called by each party, and dates for the service of any outstanding or supplementary experts’ reports.
+    9. The intention, if any, of a party to seek an order granting separate hearings under rule 6.1.01.
+    10. The advisability of directing a reference.
+    11. Any other matter that may assist in the just, most expeditious and least expensive disposition of the proceeding. O. Reg. 438/08, s. 47; O. Reg. 18/22, s. 5; O. Reg. 175/24, s. 4.
+  text_sha256: 8a60fb41525f015ea6d269e2de8b2d2d395ca42a39f46aaa5b9893a856e787e3
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK481
+  root_source_lines:
+  - 1
+  passages:
+  - key: paragraph-1
+    kind: paragraph
+    label: '1.'
+    pinpoint: rule 50.06, paragraph 1
+    text: 1. The possibility of settlement of any or all of the issues in the proceeding.
+    text_sha256: febdde82af466fc4094b52aeca4b5c664fa02cdc596f6f7ba6a183e7b288ecd9
+    source_lines:
+    - 2
+  - key: paragraph-2
+    kind: paragraph
+    label: '2.'
+    pinpoint: rule 50.06, paragraph 2
+    text: 2. Simplification of the issues.
+    text_sha256: 64bbcb20a4abe2300f3343549fac4812e17986569358f01b6cc2d04ea7de619f
+    source_lines:
+    - 3
+  - key: paragraph-3
+    kind: paragraph
+    label: '3.'
+    pinpoint: rule 50.06, paragraph 3
+    text: 3. The possibility of obtaining admissions that may facilitate the hearing.
+    text_sha256: 12d583c67525b325a6d2c2176cd50611847f05898798eb81923459bfb1bf3d18
+    source_lines:
+    - 4
+  - key: paragraph-4
+    kind: paragraph
+    label: '4.'
+    pinpoint: rule 50.06, paragraph 4
+    text: 4. The question of liability.
+    text_sha256: ae9b07d0ac63468451c3ea912ee998346c1169892a54a23d3a05cea279ee943e
+    source_lines:
+    - 5
+  - key: paragraph-5
+    kind: paragraph
+    label: '5.'
+    pinpoint: rule 50.06, paragraph 5
+    text: 5. The amount of damages, if damages are claimed.
+    text_sha256: 845b2a8ba1cf9fb4fd44ce40175680d2b67219b6956fe9d6125fc96c4a3d145c
+    source_lines:
+    - 6
+  - key: paragraph-6
+    kind: paragraph
+    label: '6.'
+    pinpoint: rule 50.06, paragraph 6
+    text: 6. The estimated duration of the trial or hearing.
+    text_sha256: df8734096a7791c2a6ae708743d4c9fd9056cfe8dbc6e4b8d00eb30f903824a4
+    source_lines:
+    - 7
+  - key: paragraph-7
+    kind: paragraph
+    label: '7.'
+    pinpoint: rule 50.06, paragraph 7
+    text: 7. The advisability of having the court appoint an expert.
+    text_sha256: 994f5c3c7e141c0330da96907befb91b2d3d4c57385bef45babdbd9850553f72
+    source_lines:
+    - 8
+  - key: paragraph-8
+    kind: paragraph
+    label: '8.'
+    pinpoint: rule 50.06, paragraph 8
+    text: 8. In the case of an action, the number of expert witnesses and other witnesses that may be
+      called by each party, and dates for the service of any outstanding or supplementary experts’ reports.
+    text_sha256: 7892a5f0e2bbd15d33a689dabbb3d1d53f3b69946f123870cb2e5f57b5d97e54
+    source_lines:
+    - 9
+  - key: paragraph-9
+    kind: paragraph
+    label: '9.'
+    pinpoint: rule 50.06, paragraph 9
+    text: 9. The intention, if any, of a party to seek an order granting separate hearings under rule
+      6.1.01.
+    text_sha256: e2ea31add6235cc2263b2a5fa2fa3edc40956e50ed264d0c23b6e9d616405511
+    source_lines:
+    - 10
+  - key: paragraph-10
+    kind: paragraph
+    label: '10.'
+    pinpoint: rule 50.06, paragraph 10
+    text: 10. The advisability of directing a reference.
+    text_sha256: 6a37dd4e21aa386fe8fa39b4217024786de60dcb965aaa994f90d75d1f55088e
+    source_lines:
+    - 11
+  - key: paragraph-11
+    kind: paragraph
+    label: '11.'
+    pinpoint: rule 50.06, paragraph 11
+    text: 11. Any other matter that may assist in the just, most expeditious and least expensive disposition
+      of the proceeding. O. Reg. 438/08, s. 47; O. Reg. 18/22, s. 5; O. Reg. 175/24, s. 4.
+    text_sha256: 7add6860a92c67bf35ae6848df53695b496b059934c6d2d5a80202773236cbc2
+    source_lines:
+    - 12
+- number: '50.07'
+  title: Powers
+  order: 425
+  status: in_force
+  text: |-
+    50.07 (1) If the proceeding is not settled at the pre-trial conference, the presiding judge or associate judge may,
+    (a) establish a timetable;
+    (a.1) if necessary, and subject to the direction of the regional senior judge or a judge designated by the regional senior judge, adjourn the date for the trial or hearing;
+    (b) order a case conference under rule 50.13 if it is impractical to establish a timetable; and
+    (c) make such order as the judge or associate judge considers necessary or advisable with respect to the conduct of the proceeding, including any order under subrule 20.05 (1) or (2). O. Reg. 438/08, s. 47; O. Reg. 170/14, s. 15; O. Reg. 383/21, s. 15; O. Reg. 18/22, s. 6.
+    Order Binds Parties
+    (2) An order made under this rule binds the parties unless the judge or officer presiding at the hearing of the proceeding orders otherwise to prevent injustice. O. Reg. 438/08, s. 47.
+    Copy of Order
+    (3) A copy of any order made under this rule shall be placed with the trial or application record. O. Reg. 438/08, s. 47.
+  text_sha256: e0f3356d7af3f8c528c7ba726844710469d183d1c9686beeaa6d3fb9bb6a1ce2
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK482
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 50.07 (1)
+    text: 50.07 (1) If the proceeding is not settled at the pre-trial conference, the presiding judge
+      or associate judge may,
+    text_sha256: e471e9e2ce08db0b419dd8206b507e049dd46a22f66a3a5385781e9016ec5cfd
+    source_lines:
+    - 1
+  - key: subrule-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1
+    pinpoint: rule 50.07 (1) (a)
+    text: (a) establish a timetable;
+    text_sha256: 8b25c2ae077deed7fcf20dbd972ef5a3abbb9d6bb3ecfed960f8e86240b3496a
+    source_lines:
+    - 2
+  - key: subrule-1.clause-a-1
+    kind: clause
+    label: (a.1)
+    parent_key: subrule-1
+    pinpoint: rule 50.07 (1) (a.1)
+    text: (a.1) if necessary, and subject to the direction of the regional senior judge or a judge designated
+      by the regional senior judge, adjourn the date for the trial or hearing;
+    text_sha256: 78c2b07f2a382def2061a72504d054079f52375b819dbdf74c0bd24a638aa44b
+    source_lines:
+    - 3
+  - key: subrule-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1
+    pinpoint: rule 50.07 (1) (b)
+    text: (b) order a case conference under rule 50.13 if it is impractical to establish a timetable;
+      and
+    text_sha256: fc970b24e9c5bcf3c0b149738dc449f5f361c0d5cfa92d5fbfe20d5b0f46bb7d
+    source_lines:
+    - 4
+  - key: subrule-1.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-1
+    pinpoint: rule 50.07 (1) (c)
+    text: (c) make such order as the judge or associate judge considers necessary or advisable with respect
+      to the conduct of the proceeding, including any order under subrule 20.05 (1) or (2). O. Reg. 438/08,
+      s. 47; O. Reg. 170/14, s. 15; O. Reg. 383/21, s. 15; O. Reg. 18/22, s. 6.
+    text_sha256: bab02eac11d0e775fc709a57f20bdacc550f45a916784f71107b9f68c4816f51
+    source_lines:
+    - 5
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 50.07 (2)
+    heading: Order Binds Parties
+    heading_source_line: 6
+    text: (2) An order made under this rule binds the parties unless the judge or officer presiding at
+      the hearing of the proceeding orders otherwise to prevent injustice. O. Reg. 438/08, s. 47.
+    text_sha256: 2974263fcdcd2b1bff646d0c6a0bfa2e4e3f7b2e687a97e1c7d2ac8f644720d7
+    source_lines:
+    - 7
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 50.07 (3)
+    heading: Copy of Order
+    heading_source_line: 8
+    text: (3) A copy of any order made under this rule shall be placed with the trial or application record.
+      O. Reg. 438/08, s. 47.
+    text_sha256: 305e5275bb831033a7db958db2a995905b18c8355fca5f55b6137cfaf762dfd1
+    source_lines:
+    - 9
+- number: '50.08'
+  title: Pre-Trial Conference Report
+  order: 426
+  status: in_force
+  text: |-
+    Requirement
+    50.08 (1) Following the pre-trial conference, the presiding judge or associate judge shall complete a pre-trial conference report,
+    (a) stating what steps need to be completed before the action is ready for the trial or hearing, and how much time is needed to complete those steps;
+    (b) stating the anticipated length of the trial or hearing; and
+    (c) setting out any other matter relevant to the trial or hearing. O. Reg. 438/08, s. 47; O. Reg. 383/21, s. 15; O. Reg. 18/22, s. 7.
+    Copy of Report
+    (2) A copy of the pre-trial conference report shall be placed with the trial or application record. O. Reg. 438/08, s. 47.
+    Certificate
+    (3) Each party or the party’s lawyer shall certify on the copy of the pre-trial conference report that is to be placed with the trial or application record that he or she understands the contents of the report and acknowledges the obligation to be ready to proceed on the date fixed for the trial or hearing. O. Reg. 438/08, s. 47.
+    Duty of Lawyer
+    (4) Each lawyer who represents a party shall, in addition to giving the certificate described in subrule (3), undertake to the court to advise the party of,
+    (a) the contents of the pre-trial conference report; and
+    (b) the obligation to be ready to proceed on the date fixed for the trial or hearing. O. Reg. 438/08, s. 47.
+  text_sha256: 9b0cea3793a045c57bec519f35950e693096ff21c21910a952ad56f43827e44c
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK483
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 50.08 (1)
+    heading: Requirement
+    heading_source_line: 1
+    text: 50.08 (1) Following the pre-trial conference, the presiding judge or associate judge shall complete
+      a pre-trial conference report,
+    text_sha256: 25313c748872f0fa1fb53fc2c3597bf5a365aa6049e35388358d7972e8c3a2df
+    source_lines:
+    - 2
+  - key: subrule-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1
+    pinpoint: rule 50.08 (1) (a)
+    text: (a) stating what steps need to be completed before the action is ready for the trial or hearing,
+      and how much time is needed to complete those steps;
+    text_sha256: 3434d141cd3f2c99335d3b8e40d01ab105a4af91ef78b641ec4354992a9b7eb3
+    source_lines:
+    - 3
+  - key: subrule-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1
+    pinpoint: rule 50.08 (1) (b)
+    text: (b) stating the anticipated length of the trial or hearing; and
+    text_sha256: 4601f44cfad8239b4e2bbe9ca2b1cb0f37b4e04389e994662eca344b7bcce5a7
+    source_lines:
+    - 4
+  - key: subrule-1.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-1
+    pinpoint: rule 50.08 (1) (c)
+    text: (c) setting out any other matter relevant to the trial or hearing. O. Reg. 438/08, s. 47; O.
+      Reg. 383/21, s. 15; O. Reg. 18/22, s. 7.
+    text_sha256: c36fc545786403bc5a837ddabc1f86d17173589ad5fbaf450a30e2881777d36d
+    source_lines:
+    - 5
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 50.08 (2)
+    heading: Copy of Report
+    heading_source_line: 6
+    text: (2) A copy of the pre-trial conference report shall be placed with the trial or application
+      record. O. Reg. 438/08, s. 47.
+    text_sha256: f2739da10970981068850d1d404570d37dd4db689feb36c81f2cf962bb36852b
+    source_lines:
+    - 7
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 50.08 (3)
+    heading: Certificate
+    heading_source_line: 8
+    text: (3) Each party or the party’s lawyer shall certify on the copy of the pre-trial conference report
+      that is to be placed with the trial or application record that he or she understands the contents
+      of the report and acknowledges the obligation to be ready to proceed on the date fixed for the trial
+      or hearing. O. Reg. 438/08, s. 47.
+    text_sha256: abf030f89d26a0c13cc9553c5b5755bdc8c98377f483fcf18e3defe139fa3d0d
+    source_lines:
+    - 9
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 50.08 (4)
+    heading: Duty of Lawyer
+    heading_source_line: 10
+    text: (4) Each lawyer who represents a party shall, in addition to giving the certificate described
+      in subrule (3), undertake to the court to advise the party of,
+    text_sha256: 2bbb19523358c8a5ff3fd3e312e11cfaea65615444039577382f1ce33e3be77f
+    source_lines:
+    - 11
+  - key: subrule-4.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-4
+    pinpoint: rule 50.08 (4) (a)
+    text: (a) the contents of the pre-trial conference report; and
+    text_sha256: 4e2a8fa2a0f27ac4c2ae1ec13b2c54290ffe8897653722508adcecded64ed31f
+    source_lines:
+    - 12
+  - key: subrule-4.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-4
+    pinpoint: rule 50.08 (4) (b)
+    text: (b) the obligation to be ready to proceed on the date fixed for the trial or hearing. O. Reg.
+      438/08, s. 47.
+    text_sha256: e3e44a54b005905838bdb0ea79ab00beab888f8e43314a5b382f8718419f1c93
+    source_lines:
+    - 13
+- number: '50.09'
+  title: No Disclosure
+  order: 427
+  status: in_force
+  text: 50.09 No communication shall be made to the judge or officer presiding at the hearing of the proceeding
+    or a motion or reference in the proceeding with respect to any statement made at a pre-trial conference,
+    except as disclosed in an order under rule 50.07 or in a pre-trial conference report under rule 50.08.
+    O. Reg. 438/08, s. 47.
+  text_sha256: 5f2d85ffd754fabd627d6d215844492ecf80001a98671cbbbba125847e864d0b
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK484
+- number: '50.10'
+  title: Pre-Trial Judge not to Preside at Hearing
+  order: 428
+  status: in_force
+  text: |-
+    50.10 (1) A judge who conducts a pre-trial conference shall not preside at the trial of the action or the hearing of the application, except with the written consent of all parties. O. Reg. 438/08, s. 47.
+    Conference Before Trial Judge
+    (2) Subrule (1) does not prevent a judge before whom a proceeding has been called for hearing from holding a conference either before or during the hearing to consider any matter that may assist in the just, most expeditious and least expensive disposition of the proceeding without disqualifying himself or herself from presiding at the hearing. O. Reg. 438/08, s. 47.
+  text_sha256: c8af3e840d1a0e38933b8bae76c002312be4cd8ca28f0437bcb5e7b52c534e98
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK485
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 50.10 (1)
+    text: 50.10 (1) A judge who conducts a pre-trial conference shall not preside at the trial of the
+      action or the hearing of the application, except with the written consent of all parties. O. Reg.
+      438/08, s. 47.
+    text_sha256: cdf80997f9f7f8e850d1c5882e3d9cd423ea4515f715ff0237e76a1500396b7b
+    source_lines:
+    - 1
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 50.10 (2)
+    heading: Conference Before Trial Judge
+    heading_source_line: 2
+    text: (2) Subrule (1) does not prevent a judge before whom a proceeding has been called for hearing
+      from holding a conference either before or during the hearing to consider any matter that may assist
+      in the just, most expeditious and least expensive disposition of the proceeding without disqualifying
+      himself or herself from presiding at the hearing. O. Reg. 438/08, s. 47.
+    text_sha256: 13cd007a00b752047e892ca4b06cfbf75ab553d7d169819cac9c77a215dbb625
+    source_lines:
+    - 3
+- number: '50.11'
+  title: Documents to be Made Available
+  order: 429
+  status: in_force
+  text: 50.11 All documents intended to be used at the trial or hearing that may be of assistance in achieving
+    the purposes of a pre-trial conference, such as any medical reports and reports of experts, shall
+    be provided to the presiding judge or associate judge at the conference. O. Reg. 438/08, s. 47; O.
+    Reg. 383/21, s. 15.
+  text_sha256: add80a4169c99a3d93a681594d57dc64bc5d1edb2b6967903b5eac4803cffef1
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK486
+- number: '50.12'
+  title: Costs of Pre-Trial Conference
+  order: 430
+  status: in_force
+  text: |-
+    50.12 (1) At the pre-trial conference, the presiding judge or associate judge may make an order for costs of the conference, but in the absence of such an order the costs shall be assessed as part of the costs of the proceeding. O. Reg. 438/08, s. 47; O. Reg. 383/21, s. 15.
+    Unproductive Pre-Trial Conference
+    (2) If the judge or associate judge determines that a pre-trial conference over which the judge or associate judge presided was unproductive for reasons relating to a party’s conduct, an order made under subrule (1) may require that the costs be paid immediately. O. Reg. 18/22, s. 8.
+  text_sha256: 96e68881e484bc28e4f308701be86848b9aca35ec95a2c665d57cc8ea402b4d6
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK487
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 50.12 (1)
+    text: 50.12 (1) At the pre-trial conference, the presiding judge or associate judge may make an order
+      for costs of the conference, but in the absence of such an order the costs shall be assessed as
+      part of the costs of the proceeding. O. Reg. 438/08, s. 47; O. Reg. 383/21, s. 15.
+    text_sha256: 92e1bd63000af326263916f49aea5df77b5a49bad12b8c633b3c6a7772eef16b
+    source_lines:
+    - 1
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 50.12 (2)
+    heading: Unproductive Pre-Trial Conference
+    heading_source_line: 2
+    text: (2) If the judge or associate judge determines that a pre-trial conference over which the judge
+      or associate judge presided was unproductive for reasons relating to a party’s conduct, an order
+      made under subrule (1) may require that the costs be paid immediately. O. Reg. 18/22, s. 8.
+    text_sha256: ba82f93c1976ae8f6739b3ad7cc1739021b373bbad6154364827049f2ef4feb7
+    source_lines:
+    - 3
+- number: '50.13'
+  title: Case Conferences
+  order: 431
+  status: in_force
+  text: |-
+    50.13 (1) A judge may at any time, on his or her own initiative or at a party’s request, direct that a case conference be held before a judge or associate judge. O. Reg. 170/14, s. 16; O. Reg. 383/21, s. 15.
+    Attendance
+    (2) The lawyers for the parties shall appear at the case conference and, unless the judge or associate judge orders otherwise, the parties shall also participate. O. Reg. 689/20, s. 33; O. Reg. 383/21, s. 15.
+    (3) A party who requires another person’s approval before agreeing to a settlement shall, before the case conference, arrange to have ready telephone access to the other person throughout the case conference, whether it takes place during or after regular business hours. O. Reg. 170/14, s. 16.
+    (4) Every lawyer attending the case conference shall ensure that he or she has the authority to deal with the matters referred to in subrule (5) and that he or she is fully acquainted with the facts and legal issues in the proceeding. O. Reg. 170/14, s. 16.
+    Matters to be Dealt With
+    (5) At the case conference, the judge or associate judge may,
+    (a) identify the issues and note those that are contested and those that are not;
+    (b) explore methods to resolve the contested issues;
+    (c) if possible, secure the parties’ agreement on a specific schedule of events in the proceeding;
+    (d) establish a timetable for the proceeding; and
+    (e) review and, if necessary, amend an existing timetable. O. Reg. 170/14, s. 16; O. Reg. 383/21, s. 15.
+    Powers
+    (6) At the case conference, the judge or associate judge may, if notice has been given and it is appropriate to do so or on consent of the parties,
+    (a) make a procedural order;
+    (b) convene a pre-trial conference;
+    (c) give directions; and
+    (d) in the case of a judge,
+    (i) make an order for interlocutory relief, or
+    (ii) convene a hearing. O. Reg. 170/14, s. 16; O. Reg. 383/21, s. 15.
+  text_sha256: 2b65a48783bcc900594a6cacf7d2f13380b85b15f0f891c75985ddeb77447086
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK488
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 50.13 (1)
+    text: 50.13 (1) A judge may at any time, on his or her own initiative or at a party’s request, direct
+      that a case conference be held before a judge or associate judge. O. Reg. 170/14, s. 16; O. Reg.
+      383/21, s. 15.
+    text_sha256: f028d37abeab588f7d294bb1a22dfc139c658d1cde580ea2ccc6bfdab212361e
+    source_lines:
+    - 1
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 50.13 (2)
+    heading: Attendance
+    heading_source_line: 2
+    text: (2) The lawyers for the parties shall appear at the case conference and, unless the judge or
+      associate judge orders otherwise, the parties shall also participate. O. Reg. 689/20, s. 33; O.
+      Reg. 383/21, s. 15.
+    text_sha256: dd25e04c3c6a2407a8a658e4ac4ffa2a932db4a78b7777d63cb185e4f217bbed
+    source_lines:
+    - 3
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 50.13 (3)
+    text: (3) A party who requires another person’s approval before agreeing to a settlement shall, before
+      the case conference, arrange to have ready telephone access to the other person throughout the case
+      conference, whether it takes place during or after regular business hours. O. Reg. 170/14, s. 16.
+    text_sha256: 6b5203a85d093cd4060db469e22f5b8f89a0ffea4a31f04eb2996d058e234573
+    source_lines:
+    - 4
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 50.13 (4)
+    text: (4) Every lawyer attending the case conference shall ensure that he or she has the authority
+      to deal with the matters referred to in subrule (5) and that he or she is fully acquainted with
+      the facts and legal issues in the proceeding. O. Reg. 170/14, s. 16.
+    text_sha256: 7eea6fb978c9ec5c3f72650d0bb7be842b8a49f54382c582ea061e45bbb28a8e
+    source_lines:
+    - 5
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 50.13 (5)
+    heading: Matters to be Dealt With
+    heading_source_line: 6
+    text: (5) At the case conference, the judge or associate judge may,
+    text_sha256: a7dc1ce97aef726b6e91e73c16ce1f70950b3a0f4715f991e53231957b789620
+    source_lines:
+    - 7
+  - key: subrule-5.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-5
+    pinpoint: rule 50.13 (5) (a)
+    text: (a) identify the issues and note those that are contested and those that are not;
+    text_sha256: 2dab278c420d840116dbf47cd994684febe1e5388f69ac70140df4700a21bafb
+    source_lines:
+    - 8
+  - key: subrule-5.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-5
+    pinpoint: rule 50.13 (5) (b)
+    text: (b) explore methods to resolve the contested issues;
+    text_sha256: 99eaa1a3c7363c8bd6fe67abec15e3522125ac09a4c0861d828e1eedd54c8bf5
+    source_lines:
+    - 9
+  - key: subrule-5.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-5
+    pinpoint: rule 50.13 (5) (c)
+    text: (c) if possible, secure the parties’ agreement on a specific schedule of events in the proceeding;
+    text_sha256: 4e2f6666f7572af215c8b46ef559806b3209869912331d2b1afa78c349c24871
+    source_lines:
+    - 10
+  - key: subrule-5.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-5
+    pinpoint: rule 50.13 (5) (d)
+    text: (d) establish a timetable for the proceeding; and
+    text_sha256: b127950b24075980ea908753eea16a89a17389d038f4ba19b23cb9c97a0925c3
+    source_lines:
+    - 11
+  - key: subrule-5.clause-e
+    kind: clause
+    label: (e)
+    parent_key: subrule-5
+    pinpoint: rule 50.13 (5) (e)
+    text: (e) review and, if necessary, amend an existing timetable. O. Reg. 170/14, s. 16; O. Reg. 383/21,
+      s. 15.
+    text_sha256: cabf0667a14ccf0d586bf58f7afa17c6a7015baf5a3e40531b5d98e5464e529d
+    source_lines:
+    - 12
+  - key: subrule-6
+    kind: subrule
+    label: (6)
+    pinpoint: rule 50.13 (6)
+    heading: Powers
+    heading_source_line: 13
+    text: (6) At the case conference, the judge or associate judge may, if notice has been given and it
+      is appropriate to do so or on consent of the parties,
+    text_sha256: 62ab4d0910ffc252779ce6a91135f3fa850e4827b907b0a64898f84beb4088c3
+    source_lines:
+    - 14
+  - key: subrule-6.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-6
+    pinpoint: rule 50.13 (6) (a)
+    text: (a) make a procedural order;
+    text_sha256: 0826c5d623e79cba7d5218ed29618b352be2f373f6ea058a46efa72b7d02e02d
+    source_lines:
+    - 15
+  - key: subrule-6.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-6
+    pinpoint: rule 50.13 (6) (b)
+    text: (b) convene a pre-trial conference;
+    text_sha256: 7643370e485fdedc70b63e63cdf5f7bf6428aa5801e48b2b797fe723252a438e
+    source_lines:
+    - 16
+  - key: subrule-6.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-6
+    pinpoint: rule 50.13 (6) (c)
+    text: (c) give directions; and
+    text_sha256: 389be353680f8bd6ec46e7893834261c92a61da73b80214013d04ecdf9550a5f
+    source_lines:
+    - 17
+  - key: subrule-6.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-6
+    pinpoint: rule 50.13 (6) (d)
+    text: (d) in the case of a judge,
+    text_sha256: 1e6ced62f0011713f060969b24d68722833ee947ab7e1f13b67a9526ddea6392
+    source_lines:
+    - 18
+  - key: subrule-6.clause-d.subclause-i
+    kind: subclause
+    label: (i)
+    parent_key: subrule-6.clause-d
+    pinpoint: rule 50.13 (6) (d) (i)
+    text: (i) make an order for interlocutory relief, or
+    text_sha256: a8dea27d256d31da423e9bfda206af8dd4eee6fd79b05ffb6d0605725c153e53
+    source_lines:
+    - 19
+  - key: subrule-6.clause-d.subclause-ii
+    kind: subclause
+    label: (ii)
+    parent_key: subrule-6.clause-d
+    pinpoint: rule 50.13 (6) (d) (ii)
+    text: (ii) convene a hearing. O. Reg. 170/14, s. 16; O. Reg. 383/21, s. 15.
+    text_sha256: 93956fb20901b4a2ed40eb5bab31f950bf0e8cbc8af90fddd3b0782c4eb0adbe
+    source_lines:
+    - 20
+as_of_date: 2026-09-01
+verified_on: 2026-09-03
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK474

@@ -1,0 +1,50 @@
+issue_id: issue.northeast-long-motion-timetable-and-date
+name: Northeast long-motion timetable and date
+scope: >-
+  The over-one-hour special-date protocol from initial return through
+  timetable, material completion, date confirmation, and later date change.
+stages:
+  - timetabling and obtaining a Northeast long-motion or application date
+postures:
+  - the estimate exceeds one hour
+  - the parties seek a timetable at or before the first return
+  - all material and factums are complete before the second return
+  - the parties agree on the canvassed hearing date
+  - a scheduled date must be vacated or adjourned
+factual_forks:
+  - The matter begins on a regular motions list.
+  - A consent timetable may avoid the first attendance.
+  - In the week before the next return date on a short-motion list, once all material including factums has been served and filed, counsel must contact the trial coordinator to canvass hearing dates.
+  - Complete material and consent may avoid the second attendance.
+  - A scheduled date changes only by order.
+  - Exceptional circumstances may justify protocol waiver.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.northeast-motion-factum-authorities-and-page-limits
+  - relation: affects
+    target_kind: issue
+    target_id: issue.motion-record-contents-and-supplemental-materials
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-northeast-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-northeast-pd-10-long-motion-protocol
+completeness_items:
+  - Over-one-hour classification and special-date requirement.
+  - First-return timetable and second-return filing and date sequence.
+  - Two consent no-attendance routes.
+  - Date-change order and exceptional-waiver branches.
+limits:
+  - This room does not estimate time, determine completeness, consent, or exceptional circumstances.
+  - It does not serve, file, timetable, canvass, schedule, vacate, or adjourn.
+coverage: reviewed
+as_of_date: 2026-05-01
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-for-the-northeast-region/#Motions

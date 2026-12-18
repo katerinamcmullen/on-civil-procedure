@@ -1,0 +1,593 @@
+rule_group_id: rule-group.scj-criminal-rules-6
+authority_id: authority.scj-criminal-rules
+number: '6'
+title: Applications
+order: 6
+status: in_force
+official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+provisions:
+- number: '6.01'
+  title: Application of the Rule
+  order: 29
+  status: in_force
+  text: |-
+    6.01 (1) Where the Criminal Code or other federal enactment to which the procedural provisions of the Criminal Code apply, authorizes, permits or requires that an application or motion be made to or an order or determination made by a judge of or presiding in the superior court of criminal jurisdiction, or a judge as defined in section 552 of the Criminal Code, other than a judge presiding at trial upon an indictment, the application shall be commenced by a notice of application in Form 1.
+    (2) Rules 6.01 to 6.11 apply to all proceedings commenced by a notice of application, except where these rules expressly provide otherwise, or a judge of the Court orders otherwise.
+  text_sha256: 9f661bd2bff5d061c6c0751eb66fd9d591ba8552311223fcd521bcd98bc70b18
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 6.01 (1)
+    text: 6.01 (1) Where the Criminal Code or other federal enactment to which the procedural provisions
+      of the Criminal Code apply, authorizes, permits or requires that an application or motion be made
+      to or an order or determination made by a judge of or presiding in the superior court of criminal
+      jurisdiction, or a judge as defined in section 552 of the Criminal Code, other than a judge presiding
+      at trial upon an indictment, the application shall be commenced by a notice of application in Form
+      1.
+    text_sha256: a6f1401018b35ef8aeb9c1619aad80e865d634688b57f1c6ac14fd1f252fe972
+    source_lines:
+    - 1
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 6.01 (2)
+    text: (2) Rules 6.01 to 6.11 apply to all proceedings commenced by a notice of application, except
+      where these rules expressly provide otherwise, or a judge of the Court orders otherwise.
+    text_sha256: b5d0413387edf79b25c7e47b3d08e20b9ab6c159eb419daaa7b649726978425d
+    source_lines:
+    - 2
+- number: '6.02'
+  title: To Whom Application Made
+  order: 30
+  status: in_force
+  text: 6.02 Applications shall be made to a judge of the Court in the place where the criminal proceedings
+    to which the application relates are being or are to be heard.
+  text_sha256: d2c05b2b9981abb8ae93cfc4e1b0d9ccce3bbfe82fd54d124f94e53ebea54301
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+- number: '6.03'
+  title: Content of Notice
+  order: 31
+  status: in_force
+  text: |-
+    6.03 Every notice of application in Form 1 shall state:
+    (a) the place and date of hearing in accordance with rule 6.02 and any other applicable rule;
+    (b) the precise relief sought;
+    (c) the grounds to be argued, including a reference to any statutory provision or rule to be relied upon;
+    (d) the documentary, affidavit and other evidence to be used at the hearing of the application;
+    (e) whether any order is required abridging or extending the time for service or filing of the notice of application or supporting materials required under these rules; and,
+    (f) the email address of the applicant and, if there is counsel of record, the email address of counsel.
+  text_sha256: 34a6dc005445ad1a629431b9a37a7223f6cd57f38b7d16bb869ceeeb513f746f
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+  root_source_lines:
+  - 1
+  passages:
+  - key: clause-a
+    kind: clause
+    label: (a)
+    pinpoint: rule 6.03 (a)
+    text: (a) the place and date of hearing in accordance with rule 6.02 and any other applicable rule;
+    text_sha256: ff639bb2cdd580b929ce310ff5d0ef396410f8ac01c6a88d452246c0ee02ca53
+    source_lines:
+    - 2
+  - key: clause-b
+    kind: clause
+    label: (b)
+    pinpoint: rule 6.03 (b)
+    text: (b) the precise relief sought;
+    text_sha256: 6b4822feb4a43ed96b7ea2005b3f7c2ec6489dd2b60e4729a24632ef165426a2
+    source_lines:
+    - 3
+  - key: clause-c
+    kind: clause
+    label: (c)
+    pinpoint: rule 6.03 (c)
+    text: (c) the grounds to be argued, including a reference to any statutory provision or rule to be
+      relied upon;
+    text_sha256: e13bd61f74573f69180a3e437412520c0e316dbf9895e0b93373263c810a05a4
+    source_lines:
+    - 4
+  - key: clause-d
+    kind: clause
+    label: (d)
+    pinpoint: rule 6.03 (d)
+    text: (d) the documentary, affidavit and other evidence to be used at the hearing of the application;
+    text_sha256: 176fd9f9da29ba4a45989b05f651c47cc9f6ea8264125d607a823cd79df7234e
+    source_lines:
+    - 5
+  - key: clause-e
+    kind: clause
+    label: (e)
+    pinpoint: rule 6.03 (e)
+    text: (e) whether any order is required abridging or extending the time for service or filing of the
+      notice of application or supporting materials required under these rules; and,
+    text_sha256: 15201a4655074930e571ff15575f0d441a87b928ab4792e6aee21665be9ec247
+    source_lines:
+    - 6
+  - key: clause-f
+    kind: clause
+    label: (f)
+    pinpoint: rule 6.03 (f)
+    text: (f) the email address of the applicant and, if there is counsel of record, the email address
+      of counsel.
+    text_sha256: e7f358fa9f07b31867d5567d889f012daa84fac057c9bfa8eb83e46e497a6fdc
+    source_lines:
+    - 7
+- number: '6.04'
+  title: Filing and Service of Notice
+  order: 32
+  status: in_force
+  text: |-
+    General Rule for Service
+    6.04 (1) The notice of application shall be served on all parties in accordance with rule 5 and, where there is uncertainty whether anyone else should be served, the applicant may make a motion without notice to a judge for an order for directions.
+    Filing Proof of Service
+    (2) The notice of application in Form 1 and any other supporting materials required by the Criminal Code, other statutes or these rules, or ordered by a judge of the Court, together with proof of service, shall be filed with the court office in the place where the application is to be heard, and uploaded, not later than 30 days before the date of the hearing of the application, unless otherwise ordered by a judge of the Court, or unless subrule 20.04(1) applies.
+  text_sha256: fa4ce94014dff028b2bbaae71b35ad9b7667df1cce47bbf03d1ae2dfb13cf4e2
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 6.04 (1)
+    heading: General Rule for Service
+    heading_source_line: 1
+    text: 6.04 (1) The notice of application shall be served on all parties in accordance with rule 5
+      and, where there is uncertainty whether anyone else should be served, the applicant may make a motion
+      without notice to a judge for an order for directions.
+    text_sha256: 917f24e8ab640c4fd4ff4b0582efa2d722cafa07382bcfe7466eaf637517f60b
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 6.04 (2)
+    heading: Filing Proof of Service
+    heading_source_line: 3
+    text: (2) The notice of application in Form 1 and any other supporting materials required by the Criminal
+      Code, other statutes or these rules, or ordered by a judge of the Court, together with proof of
+      service, shall be filed with the court office in the place where the application is to be heard,
+      and uploaded, not later than 30 days before the date of the hearing of the application, unless otherwise
+      ordered by a judge of the Court, or unless subrule 20.04(1) applies.
+    text_sha256: 9cc5357ccc256258621c3328e3c4d843e529fa11470f1466b3707ca04d2c2709
+    source_lines:
+    - 4
+- number: '6.05'
+  title: Material for Use on Applications
+  order: 33
+  status: in_force
+  text: |-
+    Applicant’s Application Record
+    6.05 (1) Unless otherwise ordered by a judge of the Court or otherwise provided by these rules, an applicant shall serve on every other party, file an application record in accordance with subrule 6.05(2), and upload, not later than 30 days before the date of the hearing of the application.
+    (2) The applicant’s application record shall contain, in consecutively numbered pages arranged in the following order:
+    (a) a table of contents describing each document, including each exhibit, by its nature and date and, in the case of an exhibit, by exhibit number or letter;
+    (b) a copy of the notice of application;
+    (c) a copy of the indictment to which the application relates;
+    (d) a copy of all affidavits and other material served by the applicant and any party other than the respondent for use on the application;
+    (e) a list of all relevant transcripts of evidence in chronological order, but not necessarily the transcripts themselves; and,
+    (f) a copy of any other material in the court file that is necessary for the hearing of the application.
+    Respondent’s Application Record
+    (3) Where the respondent seeks to rely on material other than that filed by the applicant, the respondent shall serve on every other party and file a respondent’s application record in accordance with subrule 6.05(4), and upload, not later than 10 days before the date of the hearing of the application.
+    (4) The respondent’s application record shall contain, in consecutively numbered pages arranged in the following order:
+    (a) a table of contents describing each document, including each exhibit, by its nature and date and in the case of an exhibit, by exhibit number or letter; and
+    (b) a copy of any material to be used by the respondent on the application and not included in the application record,
+    and the respondent’s application record shall be filed and uploaded, with proof of service, in the court office in the place where the application is to be heard, not later than 10 days before the date of the hearing of the application.
+    Documents May be Filed as Part of Record
+    (5) Any documents served by a party for use on an application may be filed, together with proof of service, as part of the party’s application record and need not be filed separately if the record is filed within the time prescribed for filing the notice or other material.
+    Transcript of Evidence
+    (6) A party who intends to refer to a transcript of evidence at the hearing of an application shall file and upload a copy of the transcript as provided by rule 4.07.
+    Books of Authorities
+    (7) Unless otherwise ordered by a judge of the Court, where a book of authorities is required in accordance with rule 32, it shall be served, filed within the time limits described in subrules 6.05(1) and 6.05(3), and uploaded.
+    Factums
+    (8) Unless otherwise ordered by a judge of the Court, or permitted by these rules, factums are required for all applications, including, but not limited to:
+    (a) change of venue applications (Rule 22);
+    (b) applications to take evidence on commission (Rule 24);
+    (c) applications regarding constitutional issues, including section 11(b) of the Charter (Rule 27);
+    (d) applications to admit evidence (Rule 30); and
+    (e) applications to exclude evidence (Rule 31).
+    (9) Where a judge orders or these rules require that factums be served, filed, and uploaded on an application, the factums shall comply with rule 33 and be served, filed, and uploaded within the time limits described in subrules 6.05(1) and 6.05(3) unless otherwise ordered by a judge of the Court.
+  text_sha256: 48215232753f7af91c526fe5a62ec7ef80ba6aa3a931d7065cc2f9413cf15f73
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 6.05 (1)
+    heading: Applicant’s Application Record
+    heading_source_line: 1
+    text: 6.05 (1) Unless otherwise ordered by a judge of the Court or otherwise provided by these rules,
+      an applicant shall serve on every other party, file an application record in accordance with subrule
+      6.05(2), and upload, not later than 30 days before the date of the hearing of the application.
+    text_sha256: 1f4529e316cc54fca44997bade58b0baaecb40e7965059fc987e727ccb2b8e85
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 6.05 (2)
+    text: '(2) The applicant’s application record shall contain, in consecutively numbered pages arranged
+      in the following order:'
+    text_sha256: 4f234686b7dc5a2127b2c7e2dc81a228a1b093267c2acb4b222a98c3d9fd899b
+    source_lines:
+    - 3
+  - key: subrule-2.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-2
+    pinpoint: rule 6.05 (2) (a)
+    text: (a) a table of contents describing each document, including each exhibit, by its nature and
+      date and, in the case of an exhibit, by exhibit number or letter;
+    text_sha256: 45f892c1fc377f3dab3869d28167ff5d5264780d32bcc5d26c72106f10240c12
+    source_lines:
+    - 4
+  - key: subrule-2.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-2
+    pinpoint: rule 6.05 (2) (b)
+    text: (b) a copy of the notice of application;
+    text_sha256: 7b1ae20e038378104d427a2746653d104b409fcf5ce4e6cf0b917e64d0286339
+    source_lines:
+    - 5
+  - key: subrule-2.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-2
+    pinpoint: rule 6.05 (2) (c)
+    text: (c) a copy of the indictment to which the application relates;
+    text_sha256: e7283c8c14e54702fdd7c5abfa0265e7d7328f2194defa9455c3b95008931d15
+    source_lines:
+    - 6
+  - key: subrule-2.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-2
+    pinpoint: rule 6.05 (2) (d)
+    text: (d) a copy of all affidavits and other material served by the applicant and any party other
+      than the respondent for use on the application;
+    text_sha256: 8a39ac162794145a3ded969ba43c1b465e459de7b7190d44f5ce20bd6b85ce1d
+    source_lines:
+    - 7
+  - key: subrule-2.clause-e
+    kind: clause
+    label: (e)
+    parent_key: subrule-2
+    pinpoint: rule 6.05 (2) (e)
+    text: (e) a list of all relevant transcripts of evidence in chronological order, but not necessarily
+      the transcripts themselves; and,
+    text_sha256: dd2e6f418014e58da7ae89364f04310bdb6795192cc512435da6545173d55b46
+    source_lines:
+    - 8
+  - key: subrule-2.clause-f
+    kind: clause
+    label: (f)
+    parent_key: subrule-2
+    pinpoint: rule 6.05 (2) (f)
+    text: (f) a copy of any other material in the court file that is necessary for the hearing of the
+      application.
+    text_sha256: 6ae5cf6fcc84efe1d3a2759cb5bd1da4728b006e6c68b1fd6a695e5f22279e0e
+    source_lines:
+    - 9
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 6.05 (3)
+    heading: Respondent’s Application Record
+    heading_source_line: 10
+    text: (3) Where the respondent seeks to rely on material other than that filed by the applicant, the
+      respondent shall serve on every other party and file a respondent’s application record in accordance
+      with subrule 6.05(4), and upload, not later than 10 days before the date of the hearing of the application.
+    text_sha256: 698e389f2950150742250683075138a9f4bb0dc6257d63c8c3e2d6ef0f4184e6
+    source_lines:
+    - 11
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 6.05 (4)
+    text: |-
+      (4) The respondent’s application record shall contain, in consecutively numbered pages arranged in the following order:
+      and the respondent’s application record shall be filed and uploaded, with proof of service, in the court office in the place where the application is to be heard, not later than 10 days before the date of the hearing of the application.
+    text_sha256: 0e89fb912e36c902e98398a719f8ffdf8db5bf0f689490cd0ebf8a3cb33937d4
+    source_lines:
+    - 12
+    - 15
+  - key: subrule-4.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-4
+    pinpoint: rule 6.05 (4) (a)
+    text: (a) a table of contents describing each document, including each exhibit, by its nature and
+      date and in the case of an exhibit, by exhibit number or letter; and
+    text_sha256: 80a0d90b4d98cbf34c1cd8c5861ab58cf54f5c598d5414421100119ce4f434e9
+    source_lines:
+    - 13
+  - key: subrule-4.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-4
+    pinpoint: rule 6.05 (4) (b)
+    text: (b) a copy of any material to be used by the respondent on the application and not included
+      in the application record,
+    text_sha256: 79c70eb11e3352b27fabfe7b17945ddd663e17d9420cfa4a7f5b802d625e585e
+    source_lines:
+    - 14
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 6.05 (5)
+    heading: Documents May be Filed as Part of Record
+    heading_source_line: 16
+    text: (5) Any documents served by a party for use on an application may be filed, together with proof
+      of service, as part of the party’s application record and need not be filed separately if the record
+      is filed within the time prescribed for filing the notice or other material.
+    text_sha256: 720a95889ab8a2a0ed99c3d470ac30a3b56167825892b5c4de0126906de52818
+    source_lines:
+    - 17
+  - key: subrule-6
+    kind: subrule
+    label: (6)
+    pinpoint: rule 6.05 (6)
+    heading: Transcript of Evidence
+    heading_source_line: 18
+    text: (6) A party who intends to refer to a transcript of evidence at the hearing of an application
+      shall file and upload a copy of the transcript as provided by rule 4.07.
+    text_sha256: 6109b8e6097ea9fc2c21be1979bb00e1ed957914930285a60a5266dc299883c6
+    source_lines:
+    - 19
+  - key: subrule-7
+    kind: subrule
+    label: (7)
+    pinpoint: rule 6.05 (7)
+    heading: Books of Authorities
+    heading_source_line: 20
+    text: (7) Unless otherwise ordered by a judge of the Court, where a book of authorities is required
+      in accordance with rule 32, it shall be served, filed within the time limits described in subrules
+      6.05(1) and 6.05(3), and uploaded.
+    text_sha256: 7377d51e4d2b5ae0b16db10881cb031ee8ffab862ad073f7a7d29f15fcbc4a47
+    source_lines:
+    - 21
+  - key: subrule-8
+    kind: subrule
+    label: (8)
+    pinpoint: rule 6.05 (8)
+    heading: Factums
+    heading_source_line: 22
+    text: '(8) Unless otherwise ordered by a judge of the Court, or permitted by these rules, factums
+      are required for all applications, including, but not limited to:'
+    text_sha256: 96e11cb6026658519ce8bf09529a81e3a42f61aeaba6036493064fa1be8d22ac
+    source_lines:
+    - 23
+  - key: subrule-8.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-8
+    pinpoint: rule 6.05 (8) (a)
+    text: (a) change of venue applications (Rule 22);
+    text_sha256: 091f8626ec21e908eb802f6d957be3e554b9782a825d2aa4e6963826a46ed04f
+    source_lines:
+    - 24
+  - key: subrule-8.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-8
+    pinpoint: rule 6.05 (8) (b)
+    text: (b) applications to take evidence on commission (Rule 24);
+    text_sha256: 761518f77bb45891af1d59cdd8196cf8e551b01ff4024f8de6099124413e1fc9
+    source_lines:
+    - 25
+  - key: subrule-8.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-8
+    pinpoint: rule 6.05 (8) (c)
+    text: (c) applications regarding constitutional issues, including section 11(b) of the Charter (Rule
+      27);
+    text_sha256: 092adc26a407caf2ff722b4ccb58f66501b61a5e58569654645d01794dd5c0cc
+    source_lines:
+    - 26
+  - key: subrule-8.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-8
+    pinpoint: rule 6.05 (8) (d)
+    text: (d) applications to admit evidence (Rule 30); and
+    text_sha256: 8f84f7bed6b19af2e7de2eda03935b3ec0d4ddfd32110261c2c7625dfa6ea0b5
+    source_lines:
+    - 27
+  - key: subrule-8.clause-e
+    kind: clause
+    label: (e)
+    parent_key: subrule-8
+    pinpoint: rule 6.05 (8) (e)
+    text: (e) applications to exclude evidence (Rule 31).
+    text_sha256: 81b25941faae4b32a4045e6da72379a453dd6c31370809304a505dfd82f4f7fd
+    source_lines:
+    - 28
+  - key: subrule-9
+    kind: subrule
+    label: (9)
+    pinpoint: rule 6.05 (9)
+    text: (9) Where a judge orders or these rules require that factums be served, filed, and uploaded
+      on an application, the factums shall comply with rule 33 and be served, filed, and uploaded within
+      the time limits described in subrules 6.05(1) and 6.05(3) unless otherwise ordered by a judge of
+      the Court.
+    text_sha256: 5bc905bf06a9a6da7e7fa98c7dbcab0ccc058b94670e31c65eeead147b4cbd73
+    source_lines:
+    - 29
+- number: '6.06'
+  title: The Hearing of Applications
+  order: 34
+  status: in_force
+  text: |-
+    Place of Hearing
+    6.06 (1) Unless otherwise ordered by a judge of the Court, an application to which this rule applies shall be heard and determined by a judge of the Court in the place in which the trial or other proceedings to which the application relates are being or are to be held.
+    Date of Hearing
+    (2) Unless otherwise ordered by a judge of the Court, applications shall be heard on a date and at a time fixed by or on behalf of the clerk of the court on notice to all parties or counsel of record.
+  text_sha256: e4a1403fd4fb97882d1a67bacf992f59bdb58b8aa34c06599af6410caba78ca7
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 6.06 (1)
+    heading: Place of Hearing
+    heading_source_line: 1
+    text: 6.06 (1) Unless otherwise ordered by a judge of the Court, an application to which this rule
+      applies shall be heard and determined by a judge of the Court in the place in which the trial or
+      other proceedings to which the application relates are being or are to be held.
+    text_sha256: 6d6f2acc12c95abc7c9b740833a5e23f8718bc7f637fd08e81d76259d04e1455
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 6.06 (2)
+    heading: Date of Hearing
+    heading_source_line: 3
+    text: (2) Unless otherwise ordered by a judge of the Court, applications shall be heard on a date
+      and at a time fixed by or on behalf of the clerk of the court on notice to all parties or counsel
+      of record.
+    text_sha256: 05f1838d381573461a871279ace3bcc1bfd52ab1fac68ccf5ee5d6f318e5e69d
+    source_lines:
+    - 4
+- number: '6.07'
+  title: Evidence on Applications
+  order: 35
+  status: in_force
+  text: |-
+    General Rule: Evidence by Affidavit
+    6.07 (1) Evidence on an application may be given by affidavit in Form 4 and in accordance with rule 4.06, unless the Criminal Code or other applicable statute provides, or a judge of the Court orders otherwise in accordance with rule 2.01.
+    Service and Filing of Affidavit
+    (2) Where an application is made on notice, the affidavits on which the application is founded shall be served with the notice of application, filed with proof of service with the court office in the place where the motion or application is to be heard in accordance with subrule 6.05(1), and uploaded.
+    (3) All affidavits to be used at the hearing in opposition to an application or in reply shall be served, filed with proof of service with the court office in the place where the application is to be heard in accordance with subrule 6.05(3), and uploaded.
+    Cross-Examination on Affidavit
+    (4) Subject to the Criminal Code or any other applicable statute or rule of law, an affiant may be cross-examined on their affidavit at the office of a special examiner in sufficient time in advance of the return date of the application to permit a transcript of the cross-examination to be served on all parties, filed within the time limits described in subrules 6.05(1) and 6.05(3), and uploaded, unless otherwise ordered by a judge of the Court.
+  text_sha256: 152e45c3f4c22fe15d00d786870d35d8c72f815b20662b3c02c9af85b987d169
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 6.07 (1)
+    heading: 'General Rule: Evidence by Affidavit'
+    heading_source_line: 1
+    text: 6.07 (1) Evidence on an application may be given by affidavit in Form 4 and in accordance with
+      rule 4.06, unless the Criminal Code or other applicable statute provides, or a judge of the Court
+      orders otherwise in accordance with rule 2.01.
+    text_sha256: e63e7fd518bc1aef03dc04b627cbe8088c7aacda38af6d9abae7f35b355720c5
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 6.07 (2)
+    heading: Service and Filing of Affidavit
+    heading_source_line: 3
+    text: (2) Where an application is made on notice, the affidavits on which the application is founded
+      shall be served with the notice of application, filed with proof of service with the court office
+      in the place where the motion or application is to be heard in accordance with subrule 6.05(1),
+      and uploaded.
+    text_sha256: b51d35542d49ca68c000e9e443e20c8da1d9e5353b5e7164a3660cf2cdd4b4a9
+    source_lines:
+    - 4
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 6.07 (3)
+    text: (3) All affidavits to be used at the hearing in opposition to an application or in reply shall
+      be served, filed with proof of service with the court office in the place where the application
+      is to be heard in accordance with subrule 6.05(3), and uploaded.
+    text_sha256: 74c9d142b195f5d00a4bafdb3449918b3be0e7b08fc47273a5f407ee83b62524
+    source_lines:
+    - 5
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 6.07 (4)
+    heading: Cross-Examination on Affidavit
+    heading_source_line: 6
+    text: (4) Subject to the Criminal Code or any other applicable statute or rule of law, an affiant
+      may be cross-examined on their affidavit at the office of a special examiner in sufficient time
+      in advance of the return date of the application to permit a transcript of the cross-examination
+      to be served on all parties, filed within the time limits described in subrules 6.05(1) and 6.05(3),
+      and uploaded, unless otherwise ordered by a judge of the Court.
+    text_sha256: 93ba1e0c356053244123be520b7b86b59b48b3017b314eeb0ea3d2fafb60c752
+    source_lines:
+    - 7
+- number: '6.08'
+  title: Evidence by Examination of Witnesses
+  order: 36
+  status: in_force
+  text: 6.08 Subject to the Criminal Code or any other applicable statute or rule of law, a witness may
+    be examined or cross-examined upon the hearing of an application with leave of the presiding judge,
+    and nothing in these rules shall be construed to affect the authority of a judge hearing an application
+    to receive evidence through the examination of witnesses.
+  text_sha256: aeebbbf8ee3be75e59a3e3c470cbc5e620e7a77993217760444a1312c2229ef3
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+- number: '6.09'
+  title: Use of Agreed Statement of Facts
+  order: 37
+  status: in_force
+  text: 6.09 A judge, before or upon the hearing of the application, may dispense with the filing of any
+    transcript(s) or affidavit(s) required in these rules and act upon a statement of fact agreed upon
+    by the prosecutor and the accused person or counsel of record.
+  text_sha256: 3aa310d4243be8a55a96f9ac36bb359c6a6bab8cd0ddf9a5751f8fc80f5751b9
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+- number: '6.10'
+  title: Abandonment of Applications
+  order: 38
+  status: in_force
+  text: |-
+    Notice of Abandonment
+    6.10 (1) Where an applicant desires to abandon an application, the applicant shall serve, in any manner provided by rule 5, a notice of abandonment in Form 9, signed by counsel of record in the application, or by the applicant.
+    Dismissal as Abandoned
+    (2) A judge of the Court in chambers may thereupon dismiss the application as an abandoned application, without the attendance of counsel of record or the applicant.
+    (3) An applicant who fails to appear at the hearing of an application shall be deemed to have wholly abandoned the application, unless the Court orders otherwise in accordance with rule 2.01.
+  text_sha256: 96806e2e615eb9662b0b4969be5cae881662a59e39aff95a79d17ddff67b6a4d
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 6.10 (1)
+    heading: Notice of Abandonment
+    heading_source_line: 1
+    text: 6.10 (1) Where an applicant desires to abandon an application, the applicant shall serve, in
+      any manner provided by rule 5, a notice of abandonment in Form 9, signed by counsel of record in
+      the application, or by the applicant.
+    text_sha256: be6a915a2abe2e56e895eacaa397a8e5ae705ead67eb19ac2bcfe7296f34a1c7
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 6.10 (2)
+    heading: Dismissal as Abandoned
+    heading_source_line: 3
+    text: (2) A judge of the Court in chambers may thereupon dismiss the application as an abandoned application,
+      without the attendance of counsel of record or the applicant.
+    text_sha256: 00c6e20a0b991fb9d2e3be4f17865e3d5c2af23d1c3b02e277b4c7cc863e108c
+    source_lines:
+    - 4
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 6.10 (3)
+    text: (3) An applicant who fails to appear at the hearing of an application shall be deemed to have
+      wholly abandoned the application, unless the Court orders otherwise in accordance with rule 2.01.
+    text_sha256: 972dd0a46ee5a2e327bd70017eec2c2979f688889b5ace668580f807ee7ff7f8
+    source_lines:
+    - 5
+- number: '6.11'
+  title: Dismissal on Application
+  order: 39
+  status: in_force
+  text: |-
+    Summary Dismissal
+    6.11 A judge of the Court may dismiss the application summarily and cause the applicant to be advised accordingly, if it can be determined without a full hearing that the application is manifestly frivolous.
+  text_sha256: 3542bd4fd537feb9f7ee624dcc5691d43a65278fc67d18bb548f10c543e222e4
+  official_locator: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf
+as_of_date: &id001 2026-09-01
+verified_on: *id001
+verification_status: verified
+official_source: https://www.ontariocourts.ca/scj/wp-content/uploads/2025/05/English-Criminal-Proceeding-Rules-with-Title-Page.pdf

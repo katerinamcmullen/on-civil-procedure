@@ -1,0 +1,75 @@
+rule_group_id: rule-group.rules-4.1
+authority_id: authority.rules-of-civil-procedure
+number: '4.1'
+title: DUTY OF EXPERT
+order: 7
+status: in_force
+official_locator: https://www.ontario.ca/laws/regulation/900194#BK53
+provisions:
+- number: 4.1.01
+  title: Duty of Expert
+  order: 48
+  status: in_force
+  text: |-
+    4.1.01 (1) It is the duty of every expert engaged by or on behalf of a party to provide evidence in relation to a proceeding under these rules,
+    (a) to provide opinion evidence that is fair, objective and non-partisan;
+    (b) to provide opinion evidence that is related only to matters that are within the expert’s area of expertise; and
+    (c) to provide such additional assistance as the court may reasonably require to determine a matter in issue. O. Reg. 438/08, s. 8.
+    Duty Prevails
+    (2) The duty in subrule (1) prevails over any obligation owed by the expert to the party by whom or on whose behalf he or she is engaged. O. Reg. 438/08, s. 8.
+  text_sha256: f37876b8e973f5ea0b9f5c76fe5b4c2c4e644097c19722ee35fe85da371fca24
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK54
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 4.1.01 (1)
+    text: 4.1.01 (1) It is the duty of every expert engaged by or on behalf of a party to provide evidence
+      in relation to a proceeding under these rules,
+    text_sha256: 50724004d64fd84881e88aebe86fca63e7b7701ba077a4524ded41511c6a0ce9
+    source_lines:
+    - 1
+  - key: subrule-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1
+    pinpoint: rule 4.1.01 (1) (a)
+    text: (a) to provide opinion evidence that is fair, objective and non-partisan;
+    text_sha256: 183c187c758e9e112cec32f92f1cdd3c127c2f74f00bc6cf2ecb836b97ffe845
+    source_lines:
+    - 2
+  - key: subrule-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1
+    pinpoint: rule 4.1.01 (1) (b)
+    text: (b) to provide opinion evidence that is related only to matters that are within the expert’s
+      area of expertise; and
+    text_sha256: b01b70c3c7f5148764eceaea618e53abcbacd99656d0fcda5e4980db5f4d0719
+    source_lines:
+    - 3
+  - key: subrule-1.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-1
+    pinpoint: rule 4.1.01 (1) (c)
+    text: (c) to provide such additional assistance as the court may reasonably require to determine a
+      matter in issue. O. Reg. 438/08, s. 8.
+    text_sha256: 8be97fefe04ff80c4fe0717ff34607b5be8aa11fe9f856ca071b92589ba021ad
+    source_lines:
+    - 4
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 4.1.01 (2)
+    heading: Duty Prevails
+    heading_source_line: 5
+    text: (2) The duty in subrule (1) prevails over any obligation owed by the expert to the party by
+      whom or on whose behalf he or she is engaged. O. Reg. 438/08, s. 8.
+    text_sha256: eda685e6d79a275db6ebc7e66d95a2625987bb791651a48762564e2305e4ba19
+    source_lines:
+    - 6
+as_of_date: 2026-09-01
+verified_on: 2026-09-03
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK53

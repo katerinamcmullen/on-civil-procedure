@@ -1,0 +1,60 @@
+issue_id: issue.estate-trustee-status-confirmation
+name: Estate trustee status confirmation
+scope: >-
+  Court status certificates after no change, devolution, death with surviving
+  trustees, or court-ordered appointment, removal, or replacement under Rule
+  74.14.2.
+aliases:
+  - Rule 74.14.2 estate trustee status certificate
+  - confirm surviving estate trustee
+  - executorship devolution status confirmation
+stages:
+  - after appointment
+  - after trustee continuity or change
+  - requesting a court status certificate
+postures:
+  - there has been no trustee change
+  - executorship devolved after a with-will trustee's death
+  - one trustee died and survivors remain authorized
+  - a court ordered appointment, removal, or replacement
+entry_cues:
+  - written request to issuing registrar
+  - devolution certified appointment chains and proof of death
+  - surviving trustee affidavit
+  - appointment removal or replacement order
+governing_tests:
+  - Does the request concern no change or one of the three specified change routes?
+  - Was it made to the registrar of the court that issued the applicable appointment certificate?
+  - For devolution, are both certified certificate chains, the circumstances affidavit, and exhibited proof of death included?
+  - For a surviving trustee, does the affidavit prove death and continued authority?
+  - For a court-ordered change, is a copy of the order included?
+factual_forks:
+  - Status may be confirmed whether trustees changed or not.
+  - Devolution requires appointment-certificate records for both the original will and the deceased trustee's will.
+  - Surviving-trustee and court-order changes use different supporting material.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.estate-certificate-issuance-refusal-and-referral
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-74.14.2
+completeness_items:
+  - No-change and three change categories under subrule 74.14.2 (1).
+  - Written request and registrar-signed court status certificate under subrule 74.14.2 (2).
+  - Two certified appointment chains, circumstances affidavit, and proof of death for devolution under subrule 74.14.2 (3).
+  - Death and continuing-authority affidavit for a surviving trustee under subrule 74.14.2 (4).
+  - Court-order copy for an ordered appointment, removal, or replacement under subrule 74.14.2 (5).
+limits:
+  - >-
+    This room does not determine devolution, survival, continuing authority,
+    certificate revocation, order effect, proof sufficiency, or whether status
+    confirmation is accepted for a purpose.
+  - >-
+    It does not obtain certified copies, prepare affidavits, issue a status
+    certificate, or adjudicate trustee authority.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK685

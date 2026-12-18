@@ -1,0 +1,72 @@
+issue_id: issue.toronto-commercial-list-case-management-and-discovery-plan
+name: Toronto Commercial List case management and discovery plan
+scope: >-
+  Informal and specific case management, first-conference timing and subjects,
+  Rule 29.1 discovery planning, case timetable, settlement, and later-conference
+  initiation for a substantive ongoing Commercial List matter.
+stages:
+  - assigning and beginning Commercial List case management
+  - preparing for a case-management conference
+  - convening a later conference for efficient or orderly conduct
+postures:
+  - a substantive ongoing matter is on or transferred to the List
+  - pleadings have closed or a specific case-management judge was appointed
+  - a later procedural need requires a case conference
+factual_forks:
+  - Most substantive ongoing matters receive informal case management.
+  - Listed events permit appointment of a specific case-management judge.
+  - The first specific-case-management conference has a one-month outside limit.
+  - Counsel confer beforehand on a processing, discovery, and timetable plan.
+  - A later conference may be judicially or party initiated.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.toronto-commercial-list-summary-judgment-and-application-management
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.toronto-commercial-list-adr-pretrial-and-trial-management
+  - relation: affects
+    target_kind: issue
+    target_id: issue.discovery-plan-requirements
+  - relation: affects
+    target_kind: issue
+    target_id: issue.discovery-plan-written-contents-and-updates
+  - relation: affects
+    target_kind: issue
+    target_id: issue.rule-50-case-conference-route-agenda-and-powers
+  - relation: affects
+    target_kind: issue
+    target_id: issue.toronto-commercial-list-associate-judge-referral-and-scheduling
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-commercial-44-to-47-case-management
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-29.1.03
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-50.13
+completeness_items:
+  - Informal management expectation and specific-judge appointment routes.
+  - One-month first-conference timing triggers.
+  - Processing, early-procedure, settlement, discovery-plan, and timetable subjects.
+  - Later-conference need and both initiation routes.
+limits:
+  - >-
+    This room does not determine substance, ongoing status, appointment, timing,
+    plan sufficiency, settlement prospects, or conference need.
+  - >-
+    It does not assign a judge, confer, prepare a discovery plan or timetable,
+    convene a conference, manage, settle, or decide a matter.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-toronto-region/#G13_Case_Management

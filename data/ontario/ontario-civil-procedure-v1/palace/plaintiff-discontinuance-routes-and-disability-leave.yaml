@@ -1,0 +1,70 @@
+issue_id: issue.plaintiff-discontinuance-routes-and-disability-leave
+name: Plaintiff discontinuance routes and disability leave
+scope: >-
+  The plaintiff's three routes to discontinue all or part of an action and the
+  judge-leave requirement for discontinuance by or against a party under
+  disability under Rule 23.01.
+aliases:
+  - plaintiff discontinue all part action
+  - before close pleadings serve prescribed notice file proof
+  - after close pleadings court leave
+  - any time consent all parties
+  - party disability discontinuance judge leave
+stages:
+  - ending all or part of an action against a defendant
+postures:
+  - pleadings remain open or have closed
+  - all parties consent to discontinuance
+  - a party under disability is affected
+entry_cues:
+  - prescribed notice before close of pleadings
+  - court leave after close of pleadings
+  - filed consent of all parties
+  - judge leave for disability
+governing_tests:
+  - What portion of the action and which defendant are affected?
+  - Have pleadings closed, and which notice, leave, or consent route applies?
+  - Was every party served with the claim served with the prescribed notice?
+  - Is discontinuance by or against a party under disability?
+factual_forks:
+  - Before pleadings close, service and filing with proof provide the route.
+  - After pleadings close, court leave is required.
+  - Every party's filed consent permits discontinuance at any time.
+  - Disability adds a separate judge-leave requirement under Rule 7.07.1.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.pleadings-and-default
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.counterclaim-election-after-action-discontinuance
+  - relation: affects
+    target_kind: issue
+    target_id: issue.crossclaim-and-third-party-effect-after-action-discontinuance
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.discontinuance-subsequent-action-and-unpaid-costs-stay
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.costs-motion-after-discontinuance-or-deemed-dismissal
+  - relation: affects
+    target_kind: issue
+    target_id: issue.judge-leave-for-default-or-discontinuance-under-disability
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-23.01
+completeness_items:
+  - Scope, defendant, timing, notice, service, filing, proof, leave, and consent.
+  - Disability, direction of discontinuance, judge leave, motion, and Rule 7.07.1.
+limits:
+  - >-
+    This room does not determine pleading closure, service, consent, disability,
+    leave, entitlement, claim scope, costs, or litigation strategy.
+  - >-
+    It does not prepare, serve, or file a notice or consent, bring a motion,
+    discontinue an action, grant leave, update a proceeding, or make an order.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK192

@@ -1,0 +1,55 @@
+issue_id: issue.disability-settlement-written-hearing-and-public-office-report
+name: Disability settlement written hearing and public-office report
+scope: >-
+  Default written-hearing procedure and optional Children's Lawyer or Public
+  Guardian and Trustee review of a proposed settlement under Rule 7.08.
+aliases:
+  - disability settlement approval heard in writing without attendance
+  - settlement approval no factum unless judge
+  - serve unredacted settlement materials Children's Lawyer
+  - Public Guardian Trustee written report objections recommendations reasons
+stages:
+  - hearing a disability-settlement approval request
+postures:
+  - the approval request is ready for determination
+  - a judge considers changing the default written procedure
+  - a judge seeks review by the applicable public office
+entry_cues:
+  - heard in writing without attendance unless judge orders otherwise
+  - factum need not be served or filed
+  - complete unredacted material may go to a public office
+  - written objections and recommendations with reasons
+governing_tests:
+  - Did a judge order a procedure other than a written hearing without attendance?
+  - Did a judge require a factum despite the default rule?
+  - Did the judge direct service of complete unredacted material on a public office?
+  - Did the judge direct a written report with objections and reasoned recommendations?
+factual_forks:
+  - A judge may displace the default written, no-attendance procedure.
+  - A judge may require a factum despite the default dispensation.
+  - Public-office service and a written report occur only if the judge directs them.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.settlement-approval-for-party-under-disability
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.money-payable-to-person-under-disability
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-7.08
+completeness_items:
+  - Default written hearing and factum dispensation under subrule 7.08 (4.4).
+  - Public-office service and report directions under subrule 7.08 (5).
+limits:
+  - >-
+    This room does not decide procedure, require attendance or a factum, select
+    a public office, assess objections, or approve a settlement.
+  - >-
+    It does not schedule or conduct a hearing, serve material, prepare a report,
+    make recommendations, or issue an order.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK77

@@ -1,0 +1,76 @@
+issue_id: issue.partial-settlement-disclosure-record-and-remedies
+name: Partial-settlement disclosure, record, and remedies
+scope: >-
+  Rule 49.14's ordinary timing, recipients, nonmonetary terms, prescribed record,
+  confidentiality override, and motion remedies for plaintiff noncompliance.
+aliases:
+  - Rule 49.14 partial settlement disclosure
+  - immediately disclose after hearing starts
+  - earlier of seven days or next step before hearing
+  - record nonmonetary terms serve file proof before court date
+  - confidentiality cannot override disclosure
+  - costs discovery evidence adjournment stay remedies
+stages:
+  - immediately after partial settlement
+  - before the next court appearance
+  - responding to disclosure noncompliance
+postures:
+  - a plaintiff has joined a partial settlement
+  - the hearing has or has not commenced
+  - another settling party is about to take a proceeding step
+  - another party seeks a remedy for missed disclosure
+entry_cues:
+  - disclose nonmonetary terms to every nonsettling plaintiff and defendant
+  - immediate post-hearing-start disclosure
+  - earlier of seven days or further step before hearing
+  - as soon as possible and seven days before next court date
+  - prescribed record served on every other party and filed with proof
+  - confidentiality agreement displaced
+governing_tests:
+  - Is the disclosing person a plaintiff party to the partial settlement?
+  - Has the hearing begun, and has another settling party taken a further step?
+  - Were all nonmonetary terms disclosed to every nonsettling plaintiff and defendant?
+  - Was the prescribed record timely served on every other party and filed with proof?
+  - Does a confidentiality term purport to restrict the required disclosure?
+  - Which listed remedy does another party seek on motion for noncompliance?
+factual_forks:
+  - Hearing commencement changes disclosure from an earlier-of rule to immediate disclosure.
+  - Monetary value is excluded from these two ordinary disclosures.
+  - The record deadline uses both earliest-possible and next-court-date limits.
+  - Confidentiality cannot displace the duties.
+  - Noncompliance permits seven categories of discretionary order.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.partial-settlement-definition-and-application
+  - relation: affects
+    target_kind: issue
+    target_id: issue.discovery-and-documentary-production
+  - relation: affects
+    target_kind: issue
+    target_id: issue.motions-and-applications
+  - relation: affects
+    target_kind: issue
+    target_id: issue.stay-effect-and-enforcement
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-49.14
+completeness_items:
+  - Every plaintiff, recipient, term, hearing-status, earlier-of, and immediate timing element.
+  - Every record, service, filing, proof, earliest-possible, and court-date requirement.
+  - Confidentiality priority and every motion remedy for noncompliance.
+limits:
+  - >-
+    This room does not identify terms, monetary value, recipients, hearing
+    commencement, a further step, compliance, confidentiality effect, prejudice, or remedy.
+  - >-
+    Rule 49.14 (8)'s approval branch may modify these ordinary disclosure and
+    record duties and is grounded in the linked disability-approval room.
+  - >-
+    It does not calculate dates, complete, serve, or file Form 49E, disclose
+    terms, move, order discovery, strike evidence, adjourn, or stay.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK473

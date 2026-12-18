@@ -1,0 +1,55 @@
+issue_id: issue.limited-scope-order-responsibility
+name: Limited-scope responsibility for orders
+scope: >-
+  When a lawyer appearing under a limited scope retainer acts in the party's
+  place for the Rule 59 order process and the two-part exception under Rule
+  59.08.
+aliases:
+  - Rule 59.08 limited scope retainer
+  - limited scope lawyer order responsibility
+stages:
+  - after a limited-scope hearing appearance
+  - preparation and settlement of the resulting order
+postures:
+  - a lawyer who is not lawyer of record appeared for a party under a limited scope retainer
+  - the retainer agreement allocates order responsibility differently
+  - written notice of the different allocation is considered
+entry_cues:
+  - Rule 59.08 limited scope lawyer
+  - acts in place of party for Rule 59
+  - agreement and written-notice exception
+governing_tests:
+  - Did a non-record lawyer appear for the party at the hearing under a limited scope retainer?
+  - Does the retainer agreement provide that the ordinary Rule 59 responsibility does not apply?
+  - Did the lawyer give written notice of that fact to both the other parties and the registrar?
+factual_forks:
+  - Appearance under a qualifying limited scope retainer ordinarily shifts Rule 59 responsibility to that lawyer.
+  - The exception applies only when both the agreement and written-notice conditions are met.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.judgment-orders-and-costs
+  - relation: affects
+    target_kind: issue
+    target_id: issue.draft-order-preparation-and-content
+  - relation: affects
+    target_kind: issue
+    target_id: issue.order-settlement-and-signing
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-59.08
+completeness_items:
+  - Default Rule 59 responsibility under subrule 59.08 (1).
+  - Agreement and written-notice conditions for the exception under subrule 59.08 (2).
+limits:
+  - >-
+    This room does not interpret the retainer, determine whether an appearance
+    was within scope, give notice, or decide professional obligations outside
+    Rule 59.
+  - >-
+    It does not prepare, approve, settle, issue, or enter the resulting order.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK581

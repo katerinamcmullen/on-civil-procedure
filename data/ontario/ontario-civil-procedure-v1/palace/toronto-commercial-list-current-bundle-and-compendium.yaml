@@ -1,0 +1,64 @@
+issue_id: issue.toronto-commercial-list-current-bundle-and-compendium
+name: Toronto Commercial List current bundle and compendium
+scope: >-
+  Portal timing, urgent notice, invitation and link circulation, current-bundle
+  completeness, prior-hearing material, and joint essential compendium
+  requirements for a Commercial List hearing.
+stages:
+  - filing and assembling Commercial List hearing material
+  - reusing prior-hearing material in a current bundle
+  - preparing a focused compendium
+postures:
+  - the moving party or appointed court officer is distributing hearing access
+  - filed material is missing from the current Case Center bundle
+  - previously used material or endorsements will be relied on again
+factual_forks:
+  - Filing follows the Rules or applicable timetable, with early filing recommended.
+  - Urgent material adds a portal flag and trial-office email.
+  - The moving party ensures every filed and required item is in the current bundle.
+  - Prior material is uploaded again when relied on for the current hearing.
+  - The compendium is joint where possible and contains only essential pinpoint-linked material.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.toronto-commercial-list-written-argument-and-authorities
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.toronto-commercial-list-written-record-and-oral-evidence
+  - relation: affects
+    target_kind: issue
+    target_id: issue.case-center-scope-uploads-and-deadlines
+  - relation: affects
+    target_kind: issue
+    target_id: issue.case-center-format-compendium-and-file-distinction
+  - relation: affects
+    target_kind: issue
+    target_id: issue.provincial-case-center-bundle-placement
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-commercial-59-to-61-current-bundle-and-compendium
+completeness_items:
+  - Portal and timetable filing, early filing, and urgent notice.
+  - Invitation and remote-link circulation.
+  - Current-bundle checking, correction, and assistance route.
+  - Prior-hearing material and endorsement responsibility.
+  - Formal-record supplementation, joint consultation, essential contents, and pinpoint index.
+limits:
+  - >-
+    This room does not calculate timing, determine urgency, select recipients or
+    material, assess completeness, reliance, essentiality, or joint feasibility.
+  - >-
+    It does not file, email, invite, upload, contact the court, compile, index,
+    or present hearing material.
+coverage: reviewed
+as_of_date: 2025-10-14
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-toronto-region/#G18_Materials_for_use_of_Court

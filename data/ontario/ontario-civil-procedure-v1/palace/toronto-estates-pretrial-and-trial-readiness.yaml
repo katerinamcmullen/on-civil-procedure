@@ -1,0 +1,61 @@
+issue_id: issue.toronto-estates-pretrial-and-trial-readiness
+name: Toronto Estates pre-trial and trial readiness
+scope: >-
+  Mandatory pre-trial, Team Lead date assignment, longer-settlement-conference,
+  and five-day material requirements for an Estates List matter going to trial.
+stages:
+  - setting down and preparing an Estates List matter for pre-trial and trial
+postures:
+  - the matter will proceed to trial
+  - more pre-trial settlement time is requested
+factual_forks:
+  - Every Estates List trial matter has a pre-trial.
+  - The Team Lead Judge or designate sets both dates at set-down.
+  - A longer pre-trial is sought at a scheduling appointment.
+  - Each party serves and files the prescribed material at least five days before.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.toronto-estates-hearing-materials-and-compendia
+  - relation: affects
+    target_kind: issue
+    target_id: issue.trial-set-down-eligibility
+  - relation: affects
+    target_kind: issue
+    target_id: issue.action-pretrial-conference-scheduling
+  - relation: affects
+    target_kind: issue
+    target_id: issue.pretrial-attendance-authority-and-agenda
+  - relation: affects
+    target_kind: issue
+    target_id: issue.pretrial-documents-and-costs
+  - relation: affects
+    target_kind: issue
+    target_id: issue.computation-and-extension-of-time
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-toronto-pd-estates-56-to-58-pretrial-and-trial
+completeness_items:
+  - Mandatory pre-trial and set-down stage.
+  - Team Lead or designate assignment of both dates.
+  - Longer pre-trial scheduling route.
+  - Each-party five-day service and filing requirement.
+limits:
+  - >-
+    This room does not determine trial readiness, set-down eligibility, needed
+    settlement time, material sufficiency, service, or deadline compliance.
+  - >-
+    It does not set down, schedule, serve, file, pre-try, try, or decide a
+    matter, and it does not link an official form.
+coverage: reviewed
+as_of_date: 2025-10-14
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-toronto-region/#I_Pretrial_Conference_and_Trial_Dates

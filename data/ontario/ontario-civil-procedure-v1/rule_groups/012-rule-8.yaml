@@ -1,0 +1,267 @@
+rule_group_id: rule-group.rules-8
+authority_id: authority.rules-of-civil-procedure
+number: '8'
+title: PARTNERSHIPS AND SOLE PROPRIETORSHIPS
+order: 12
+status: in_force
+official_locator: https://www.ontario.ca/laws/regulation/900194#BK79
+provisions:
+- number: '8.01'
+  title: Partnerships
+  order: 69
+  status: in_force
+  text: |-
+    8.01 (1) A proceeding by or against two or more persons as partners may be commenced using the firm name of the partnership. R.R.O. 1990, Reg. 194, r. 8.01 (1).
+    (2) Subrule (1) extends to a proceeding between partnerships having one or more partners in common. O. Reg. 535/92, s. 4.
+  text_sha256: 664f1ab2e64fce13dff6a7c35cfdedc334202f4d3dae1052e1f8313c83e2bab9
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK80
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 8.01 (1)
+    text: 8.01 (1) A proceeding by or against two or more persons as partners may be commenced using the
+      firm name of the partnership. R.R.O. 1990, Reg. 194, r. 8.01 (1).
+    text_sha256: bafc7ad19f6e506eb9c616ecb2d37255390ebd832ece94cf4c635a6559d6b162
+    source_lines:
+    - 1
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 8.01 (2)
+    text: (2) Subrule (1) extends to a proceeding between partnerships having one or more partners in
+      common. O. Reg. 535/92, s. 4.
+    text_sha256: 0e31e8fd099785937592422e1bb7ac77b9821250f9252860ad2c0d287556471a
+    source_lines:
+    - 2
+- number: '8.02'
+  title: Defence
+  order: 70
+  status: in_force
+  text: 8.02 Where a proceeding is commenced against a partnership using the firm name, the partnership’s
+    defence shall be delivered in the firm name and no person who admits having been a partner at any
+    material time may defend the proceeding separately, except with leave of the court. R.R.O. 1990, Reg.
+    194, r. 8.02.
+  text_sha256: 1c1967882406ae51e88da3ca0dbce403b9286e6b365f30e71aa60585ea6a28dc
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK81
+- number: '8.03'
+  title: Notice to Alleged Partner Where Enforcement Sought against Partner
+  order: 71
+  status: in_force
+  text: |-
+    8.03 (1) In a proceeding against a partnership using the firm name, where a plaintiff or applicant seeks an order that will be enforceable personally against a person as a partner, the plaintiff or applicant may serve the person with the originating process, together with a notice to alleged partner (Form 8A) stating that the person was a partner at a material time specified in the notice. R.R.O. 1990, Reg. 194, r. 8.03 (1).
+    (2) A person served as provided in subrule (1) shall be deemed to have been a partner at the material time, unless the person defends the proceeding separately denying that he or she was a partner at the material time. R.R.O. 1990, Reg. 194, r. 8.03 (2).
+  text_sha256: 653d8163b354c45d5cf227f03fe767837ee12cbe1e73a434e9ab70441bf5e64e
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK82
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 8.03 (1)
+    text: 8.03 (1) In a proceeding against a partnership using the firm name, where a plaintiff or applicant
+      seeks an order that will be enforceable personally against a person as a partner, the plaintiff
+      or applicant may serve the person with the originating process, together with a notice to alleged
+      partner (Form 8A) stating that the person was a partner at a material time specified in the notice.
+      R.R.O. 1990, Reg. 194, r. 8.03 (1).
+    text_sha256: 35568665f0ba988f1b25cb2baeae09c978163517a4cd1a390a952f95d584fd08
+    source_lines:
+    - 1
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 8.03 (2)
+    text: (2) A person served as provided in subrule (1) shall be deemed to have been a partner at the
+      material time, unless the person defends the proceeding separately denying that he or she was a
+      partner at the material time. R.R.O. 1990, Reg. 194, r. 8.03 (2).
+    text_sha256: 11c2bc6adf06b0e884f67ea7c9d59b6f15e79adf48474383fa34b2292291c060
+    source_lines:
+    - 2
+- number: '8.04'
+  title: Person Defending Separately
+  order: 72
+  status: in_force
+  text: |-
+    8.04 A person becomes a party to a proceeding as a defendant or respondent, and the title of the proceeding shall be amended accordingly, if the person defends a proceeding separately,
+    (a) denying having been a partner at the material time; or
+    (b) with leave of the court under rule 8.02. R.R.O. 1990, Reg. 194, r. 8.04.
+  text_sha256: 78b515451d399c0a5e4c43903d5ae5123a788c98b0dd19b5ed265f39f45c7e08
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK83
+  root_source_lines:
+  - 1
+  passages:
+  - key: clause-a
+    kind: clause
+    label: (a)
+    pinpoint: rule 8.04 (a)
+    text: (a) denying having been a partner at the material time; or
+    text_sha256: 74abe2d39c6f06d511580da45365b275a1563c0412199b3dd449725a5379f72f
+    source_lines:
+    - 2
+  - key: clause-b
+    kind: clause
+    label: (b)
+    pinpoint: rule 8.04 (b)
+    text: (b) with leave of the court under rule 8.02. R.R.O. 1990, Reg. 194, r. 8.04.
+    text_sha256: 17118999afbd04f3514164e2598e7dca232aed1fa46231c415628662f81e583a
+    source_lines:
+    - 3
+- number: '8.05'
+  title: Disclosure of Partners
+  order: 73
+  status: in_force
+  text: |-
+    8.05 (1) Where a proceeding is commenced by or against a partnership using the firm name, any other party may serve a notice requiring the partnership to disclose forthwith in writing the names and addresses of all the partners constituting the partnership at a time specified in the notice and, where the present address of a partner is unknown, the partnership shall disclose the last known address of that partner. R.R.O. 1990, Reg. 194, r. 8.05 (1).
+    (2) Where a partnership fails to comply with a notice under subrule (1), its claim may be dismissed or the proceeding stayed or its defence may be struck out. R.R.O. 1990, Reg. 194, r. 8.05 (2).
+    (3) Where the name of a partner is disclosed pursuant to a notice under subrule (1) and the partner has not been served as provided in rule 8.03, the partner may be so served within fifteen days after the name is disclosed. R.R.O. 1990, Reg. 194, r. 8.05 (3).
+  text_sha256: 19541897b6b0843f7ae1836660d56d4cd7dd449227e9a30541e5bf99508125c1
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK84
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 8.05 (1)
+    text: 8.05 (1) Where a proceeding is commenced by or against a partnership using the firm name, any
+      other party may serve a notice requiring the partnership to disclose forthwith in writing the names
+      and addresses of all the partners constituting the partnership at a time specified in the notice
+      and, where the present address of a partner is unknown, the partnership shall disclose the last
+      known address of that partner. R.R.O. 1990, Reg. 194, r. 8.05 (1).
+    text_sha256: 19fcb4c4c785a632e883ddd907cba9773eeb14dd6ecadcfe93310233f42754ed
+    source_lines:
+    - 1
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 8.05 (2)
+    text: (2) Where a partnership fails to comply with a notice under subrule (1), its claim may be dismissed
+      or the proceeding stayed or its defence may be struck out. R.R.O. 1990, Reg. 194, r. 8.05 (2).
+    text_sha256: 04aa714dd6baf5ba5655cada1dda8d036d063df2de5fec70a1d6bc0e7fea9d5f
+    source_lines:
+    - 2
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 8.05 (3)
+    text: (3) Where the name of a partner is disclosed pursuant to a notice under subrule (1) and the
+      partner has not been served as provided in rule 8.03, the partner may be so served within fifteen
+      days after the name is disclosed. R.R.O. 1990, Reg. 194, r. 8.05 (3).
+    text_sha256: 91cc54d194ba3c5b08efa6f33e1d60cdc1d506073642f2fcd4fdc394e34c172c
+    source_lines:
+    - 3
+- number: '8.06'
+  title: Enforcement of Order
+  order: 74
+  status: in_force
+  text: |-
+    Against Partnership Property
+    8.06 (1) An order against a partnership using the firm name may be enforced against the property of the partnership. R.R.O. 1990, Reg. 194, r. 8.06 (1).
+    Against Person Served as Alleged Partner
+    (2) An order against a partnership using the firm name may also be enforced, where the order or a subsequent order so provides, against any person who was served as provided in rule 8.03 and who,
+    (a) under that rule, is deemed to have been a partner;
+    (b) has admitted having been a partner; or
+    (c) has been adjudged to have been a partner,
+    at the material time. R.R.O. 1990, Reg. 194, r. 8.06 (2).
+    Against Person not Served as Alleged Partner
+    (3) Where, after an order has been made against a partnership using the firm name, the party obtaining it claims to be entitled to enforce it against any person alleged to be a partner other than a person who was served as provided in rule 8.03, the party may move before a judge for leave to do so, and the judge may grant leave if the liability of the person as a partner is not disputed or, if disputed, after the liability has been determined in such manner as the judge directs. R.R.O. 1990, Reg. 194, r. 8.06 (3).
+  text_sha256: cb61e41792807521ea828ef1f94dc54cf03987115590a71d997a019bf55cf8a3
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK85
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 8.06 (1)
+    heading: Against Partnership Property
+    heading_source_line: 1
+    text: 8.06 (1) An order against a partnership using the firm name may be enforced against the property
+      of the partnership. R.R.O. 1990, Reg. 194, r. 8.06 (1).
+    text_sha256: 9d2468e625e0063490ace2afcf8ddf43994e3ee2108cf477926abacfb65fb22a
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 8.06 (2)
+    heading: Against Person Served as Alleged Partner
+    heading_source_line: 3
+    text: |-
+      (2) An order against a partnership using the firm name may also be enforced, where the order or a subsequent order so provides, against any person who was served as provided in rule 8.03 and who,
+      at the material time. R.R.O. 1990, Reg. 194, r. 8.06 (2).
+    text_sha256: 52b10447881a1c180ccd9fdbacde62db46cb4a824444cb8cc5246fb91fff9d1d
+    source_lines:
+    - 4
+    - 8
+  - key: subrule-2.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-2
+    pinpoint: rule 8.06 (2) (a)
+    text: (a) under that rule, is deemed to have been a partner;
+    text_sha256: 5b245a214af54fbe6f409084bbd5696edf57c738f68e5f9f337ce5f3468dd33f
+    source_lines:
+    - 5
+  - key: subrule-2.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-2
+    pinpoint: rule 8.06 (2) (b)
+    text: (b) has admitted having been a partner; or
+    text_sha256: d1af94bf6cbcc4abf9acafd90d42f025c200d305022a265be29c51f38c27d261
+    source_lines:
+    - 6
+  - key: subrule-2.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-2
+    pinpoint: rule 8.06 (2) (c)
+    text: (c) has been adjudged to have been a partner,
+    text_sha256: c33985fd983931a2eca0eee89d940f1cfd3c726c5efa8453cead32ea01bd22e7
+    source_lines:
+    - 7
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 8.06 (3)
+    heading: Against Person not Served as Alleged Partner
+    heading_source_line: 9
+    text: (3) Where, after an order has been made against a partnership using the firm name, the party
+      obtaining it claims to be entitled to enforce it against any person alleged to be a partner other
+      than a person who was served as provided in rule 8.03, the party may move before a judge for leave
+      to do so, and the judge may grant leave if the liability of the person as a partner is not disputed
+      or, if disputed, after the liability has been determined in such manner as the judge directs. R.R.O.
+      1990, Reg. 194, r. 8.06 (3).
+    text_sha256: 5282e06ba8042ef7c15ea537dd01923f0d0a75a7dba529917a78ef6d9394adbc
+    source_lines:
+    - 10
+- number: '8.07'
+  title: Sole Proprietorships
+  order: 75
+  status: in_force
+  text: |-
+    8.07 (1) Where a person carries on business in a business name other than his or her own name, a proceeding may be commenced by or against the person using the business name. R.R.O. 1990, Reg. 194, r. 8.07 (1).
+    (2) Rules 8.01 to 8.06 apply, with necessary modifications, to a proceeding by or against a sole proprietor using a business name, as though the sole proprietor were a partner and the business name were the firm name of a partnership. R.R.O. 1990, Reg. 194, r. 8.07 (2).
+  text_sha256: c13b23b0750a45462b3bf6ce20b3da13cc7eab18ed4585635496496181d97200
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK86
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 8.07 (1)
+    text: 8.07 (1) Where a person carries on business in a business name other than his or her own name,
+      a proceeding may be commenced by or against the person using the business name. R.R.O. 1990, Reg.
+      194, r. 8.07 (1).
+    text_sha256: 17343c1ad533891cc1c31ae9d03d47579cd49be7ddd953f53f49b378df060d5e
+    source_lines:
+    - 1
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 8.07 (2)
+    text: (2) Rules 8.01 to 8.06 apply, with necessary modifications, to a proceeding by or against a
+      sole proprietor using a business name, as though the sole proprietor were a partner and the business
+      name were the firm name of a partnership. R.R.O. 1990, Reg. 194, r. 8.07 (2).
+    text_sha256: a0985badf61fbb6ccb2a30dfc8cb80c607e805453ed52050f24747a89a5515c8
+    source_lines:
+    - 2
+as_of_date: 2026-09-01
+verified_on: 2026-09-03
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK79

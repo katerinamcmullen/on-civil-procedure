@@ -1,0 +1,58 @@
+issue_id: issue.east-region-electronic-filing-and-compendium
+name: East Region electronic filing and compendium
+scope: >-
+  The East Region electronic-filing expectation, infeasibility route,
+  document-compliance consequence, and over-30-page civil compendium.
+stages:
+  - filing and preparing civil hearing materials in the East Region
+postures:
+  - a party can or cannot file electronically
+  - a document may miss a timeline, standard, or maximum length
+  - counsel files more than 30 pages of documentary evidence
+factual_forks:
+  - Electronic filing is required subject to an explained infeasibility route.
+  - A non-compliant document is neither accepted nor uploaded.
+  - More than 30 pages of evidence triggers a focused compendium.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: affects
+    target_kind: issue
+    target_id: issue.provincial-civil-practice-direction-filing-boundary
+  - relation: affects
+    target_kind: issue
+    target_id: issue.provincial-electronic-document-naming
+  - relation: affects
+    target_kind: issue
+    target_id: issue.provincial-email-and-in-person-filing
+  - relation: affects
+    target_kind: issue
+    target_id: issue.case-center-format-compendium-and-file-distinction
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-east-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-east-pd-11-to-12-electronic-filing
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-east-pd-13-compendium
+completeness_items:
+  - Electronic filing and the explained in-person exception.
+  - Provincial naming, filing, and fee-payment context.
+  - Timeline, standard, and maximum-length consequences.
+  - Rule 4.05.3 qualification and the over-30-page compendium threshold.
+limits:
+  - >-
+    This room does not determine feasibility, compliance, page count,
+    compendium relevance, filing acceptance, or hearing consequences.
+  - >-
+    It does not name, prepare, file, accept, pay for, compile, reject, or upload
+    a document.
+coverage: reviewed
+as_of_date: 2025-06-30
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/practice-direction-for-the-east-region/#B_Filing_Court_Documents

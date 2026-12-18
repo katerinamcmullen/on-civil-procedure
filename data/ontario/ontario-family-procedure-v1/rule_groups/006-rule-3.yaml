@@ -1,0 +1,330 @@
+rule_group_id: rule-group.family-rules-3
+authority_id: authority.family-law-rules
+number: '3'
+title: TIME
+order: 6
+status: in_force
+official_locator: https://www.ontario.ca/laws/regulation/990114#BK10
+provisions:
+- number: '3'
+  title: Time
+  order: 6
+  status: in_force
+  text: |-
+    Counting days
+    3. (1) In these rules or an order, the number of days between two events is counted as follows:
+    1. The first day is the day after the first event.
+    2. The last day is the day of the second event. O. Reg. 114/99, r. 3 (1).
+    Counting days — short periods
+    (2) If a rule or order provides a period of less than seven days for something to be done, Saturdays, Sundays and other days when all court offices are closed do not count as part of the period. O. Reg. 114/99, r. 3 (2).
+    Day when court offices closed
+    (3) If the last day of a period of time under these rules or an order falls on a day when court offices are closed, the period ends on the next day they are open. O. Reg. 114/99, r. 3 (3).
+    Counting days — examples
+    (4) The following are examples of how time is counted under these rules:
+    1. Notice of a motion must be served not later than six days before the motion date (see subrule 14 (11)). Saturday and Sunday are not counted, because the notice period is less than seven days (see subrule (2)). Service on the day set out in the left column below is in time for the motion to be heard on the day set out in the right column below.
+    Service on
+    Motion may be heard on
+    Monday
+    The second following Tuesday
+    Tuesday
+    The second following Wednesday
+    Wednesday
+    The second following Thursday
+    Thursday
+    The second following Friday
+    Friday
+    The second following Monday
+    Saturday
+    The second following Tuesday
+    Sunday
+    The second following Tuesday
+    2. A respondent who is served with an application in Canada has 30 days to serve an answer (see subrule 10 (1)). A respondent who is served with an application on October 1 is in time if the answer is served on or before October 31. A respondent served on November 1 is in time if the answer is served on or before December 1.
+    3. If the last day for doing something under these rules or an order is New Year’s Day, January 1, which is a day when court offices are closed, the time expires on January 2. If January 2 is a Saturday, Sunday or other day when court offices are closed, the time expires on January 3. If January 3 is a day when court offices are closed, the time expires on January 4. O. Reg. 114/99, r. 3 (4); O. Reg. 544/99, s. 3 (1); O. Reg. 298/18, s. 4 (1).
+    Order to lengthen or shorten time
+    (5) The court may make an order to lengthen or shorten any time set out in these rules or in an order, subject to any limitations provided for by these rules. O. Reg. 349/23, s. 2 (1).
+    Written consent to change time
+    (6) The parties may, by consent in writing, change any time set out in these rules, except that they may not change a time set out in,
+    (a) clause 14 (11) (e) (confirmation of motion);
+    (b) clause 17 (14) (c) (confirmation of conference);
+    (b.1) rule 20.2 (expert opinion evidence);
+    (c) subrule 33 (1) (timetable for child protection cases);
+    (c.1) rule 37.2 (international child abduction);
+    (d) rule 39 (case management in Family Court of Superior Court of Justice);
+    (e) rule 40 (case management in Ontario Court of Justice);
+    (f) rule 41 (case management in the Superior Court of Justice (other than the Family Court of the Superior Court of Justice)); or
+    (g) subrule 43 (18) (confirmation of binding judicial dispute resolution hearing). O. Reg. 202/01, s. 2; O. Reg. 76/06, s. 3; O. Reg. 298/18, s. 4 (2, 3); O. Reg. 320/22, s. 3; O. Reg. 349/23, s. 2 (2); O. Reg. 9/25, s. 2.
+    Late documents refused by court office
+    (7) The staff at a court office shall refuse to accept a document that a person asks to file after,
+    (a) the time specified in these rules; or
+    (b) the later time specified in a consent under subrule (6), a statute that applies to the case, or a court order. O. Reg. 544/99, s. 3 (2).
+  text_sha256: 66b835dba0714ae661f0351d556e0420c48806562361b7429f0b7e771647670a
+  official_locator: https://www.ontario.ca/laws/regulation/990114#BK11
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 3 (1)
+    heading: Counting days
+    heading_source_line: 1
+    text: '3. (1) In these rules or an order, the number of days between two events is counted as follows:'
+    text_sha256: 9420a2114664f0c8dd31f0bd9c5618ec476356a112950121b20878ed901548f6
+    source_lines:
+    - 2
+  - key: subrule-1.paragraph-1
+    kind: paragraph
+    label: '1.'
+    parent_key: subrule-1
+    pinpoint: rule 3 (1), paragraph 1
+    text: 1. The first day is the day after the first event.
+    text_sha256: 6eef34000386fd6883f48e1ad0d283206d9d7fba57e975d0f89caf7bba5f5614
+    source_lines:
+    - 3
+  - key: subrule-1.paragraph-2
+    kind: paragraph
+    label: '2.'
+    parent_key: subrule-1
+    pinpoint: rule 3 (1), paragraph 2
+    text: 2. The last day is the day of the second event. O. Reg. 114/99, r. 3 (1).
+    text_sha256: 0081fbddd665744fa49a9a4b710027f9a851dc5fc8d32e520cdad5820c7e8278
+    source_lines:
+    - 4
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 3 (2)
+    heading: Counting days — short periods
+    heading_source_line: 5
+    text: (2) If a rule or order provides a period of less than seven days for something to be done, Saturdays,
+      Sundays and other days when all court offices are closed do not count as part of the period. O.
+      Reg. 114/99, r. 3 (2).
+    text_sha256: 94767fb4bd60e1704a2b8d9892dab2b0393bcf2ce3c3c6d716a8a3c1152e1589
+    source_lines:
+    - 6
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 3 (3)
+    heading: Day when court offices closed
+    heading_source_line: 7
+    text: (3) If the last day of a period of time under these rules or an order falls on a day when court
+      offices are closed, the period ends on the next day they are open. O. Reg. 114/99, r. 3 (3).
+    text_sha256: 639223a8f6190114b1a161e0190eb16c689374f9fce2994e2cf8a6b520c958ab
+    source_lines:
+    - 8
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 3 (4)
+    heading: Counting days — examples
+    heading_source_line: 9
+    text: '(4) The following are examples of how time is counted under these rules:'
+    text_sha256: 9615894cb88cfa5fd64c3aadc21f818ab3ae0441ce18ae1f73a5efefccef059c
+    source_lines:
+    - 10
+  - key: subrule-4.paragraph-1
+    kind: paragraph
+    label: '1.'
+    parent_key: subrule-4
+    pinpoint: rule 3 (4), paragraph 1
+    text: |-
+      1. Notice of a motion must be served not later than six days before the motion date (see subrule 14 (11)). Saturday and Sunday are not counted, because the notice period is less than seven days (see subrule (2)). Service on the day set out in the left column below is in time for the motion to be heard on the day set out in the right column below.
+      Service on
+      Motion may be heard on
+      Monday
+      The second following Tuesday
+      Tuesday
+      The second following Wednesday
+      Wednesday
+      The second following Thursday
+      Thursday
+      The second following Friday
+      Friday
+      The second following Monday
+      Saturday
+      The second following Tuesday
+      Sunday
+      The second following Tuesday
+    text_sha256: c98e345d57ea452d6f014c4f4ab46b5a0151099b68263fc5fbc7aedcffb96507
+    source_lines:
+    - 11
+    - 12
+    - 13
+    - 14
+    - 15
+    - 16
+    - 17
+    - 18
+    - 19
+    - 20
+    - 21
+    - 22
+    - 23
+    - 24
+    - 25
+    - 26
+    - 27
+  - key: subrule-4.paragraph-2
+    kind: paragraph
+    label: '2.'
+    parent_key: subrule-4
+    pinpoint: rule 3 (4), paragraph 2
+    text: 2. A respondent who is served with an application in Canada has 30 days to serve an answer (see
+      subrule 10 (1)). A respondent who is served with an application on October 1 is in time if the answer
+      is served on or before October 31. A respondent served on November 1 is in time if the answer is
+      served on or before December 1.
+    text_sha256: 38a0a94cdc769446da5905b6cc939c2e30c15c09c3a1330a667858e0dc11db5b
+    source_lines:
+    - 28
+  - key: subrule-4.paragraph-3
+    kind: paragraph
+    label: '3.'
+    parent_key: subrule-4
+    pinpoint: rule 3 (4), paragraph 3
+    text: 3. If the last day for doing something under these rules or an order is New Year’s Day, January
+      1, which is a day when court offices are closed, the time expires on January 2. If January 2 is
+      a Saturday, Sunday or other day when court offices are closed, the time expires on January 3. If
+      January 3 is a day when court offices are closed, the time expires on January 4. O. Reg. 114/99,
+      r. 3 (4); O. Reg. 544/99, s. 3 (1); O. Reg. 298/18, s. 4 (1).
+    text_sha256: 4c42054c3846c1bda78c511b591cf680a095ee35efc1a41fac1a0c846c51aa4d
+    source_lines:
+    - 29
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 3 (5)
+    heading: Order to lengthen or shorten time
+    heading_source_line: 30
+    text: (5) The court may make an order to lengthen or shorten any time set out in these rules or in
+      an order, subject to any limitations provided for by these rules. O. Reg. 349/23, s. 2 (1).
+    text_sha256: 1540d4a60be570069b6d9d80a5f062f6bfa8dea88adc2339b4df28188f991758
+    source_lines:
+    - 31
+  - key: subrule-6
+    kind: subrule
+    label: (6)
+    pinpoint: rule 3 (6)
+    heading: Written consent to change time
+    heading_source_line: 32
+    text: (6) The parties may, by consent in writing, change any time set out in these rules, except that
+      they may not change a time set out in,
+    text_sha256: b9a890720078f0255d723f168e1e917ffaa8371f5571cf35a16e2d83ad254b59
+    source_lines:
+    - 33
+  - key: subrule-6.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-6
+    pinpoint: rule 3 (6) (a)
+    text: (a) clause 14 (11) (e) (confirmation of motion);
+    text_sha256: 15c3817104ccba764b18464dbe3a838bfe227fdc39c747b17523384f79af1618
+    source_lines:
+    - 34
+  - key: subrule-6.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-6
+    pinpoint: rule 3 (6) (b)
+    text: (b) clause 17 (14) (c) (confirmation of conference);
+    text_sha256: f1b7131fc6847b3c0b9431150b2c2b4ec86f8d91e4c12dd14726cee462076cc8
+    source_lines:
+    - 35
+  - key: subrule-6.clause-b-1
+    kind: clause
+    label: (b.1)
+    parent_key: subrule-6
+    pinpoint: rule 3 (6) (b.1)
+    text: (b.1) rule 20.2 (expert opinion evidence);
+    text_sha256: e0cdec6a676da0f1ddb9d300692e07d5c0f1f8acf2f9d9f2fc7848e74f4f563c
+    source_lines:
+    - 36
+  - key: subrule-6.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-6
+    pinpoint: rule 3 (6) (c)
+    text: (c) subrule 33 (1) (timetable for child protection cases);
+    text_sha256: f560235aa2051d9ecec7949b87c6855d132e8439aca508a1ad8b134de0a56a03
+    source_lines:
+    - 37
+  - key: subrule-6.clause-c-1
+    kind: clause
+    label: (c.1)
+    parent_key: subrule-6
+    pinpoint: rule 3 (6) (c.1)
+    text: (c.1) rule 37.2 (international child abduction);
+    text_sha256: 4e40f9bd99aa205b0b7ad949d284d49e53b5a9a70b2a106a5a3b6f8a7b6fc4e6
+    source_lines:
+    - 38
+  - key: subrule-6.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-6
+    pinpoint: rule 3 (6) (d)
+    text: (d) rule 39 (case management in Family Court of Superior Court of Justice);
+    text_sha256: d831f1ea829185e38cc9095527104c5200fd24758b204e098a9c2533aca3aaa0
+    source_lines:
+    - 39
+  - key: subrule-6.clause-e
+    kind: clause
+    label: (e)
+    parent_key: subrule-6
+    pinpoint: rule 3 (6) (e)
+    text: (e) rule 40 (case management in Ontario Court of Justice);
+    text_sha256: 9d6e0ecdd37aefead6d264cd7c5bbad2f2f619c36d162337c49dacb454480e69
+    source_lines:
+    - 40
+  - key: subrule-6.clause-f
+    kind: clause
+    label: (f)
+    parent_key: subrule-6
+    pinpoint: rule 3 (6) (f)
+    text: (f) rule 41 (case management in the Superior Court of Justice (other than the Family Court of
+      the Superior Court of Justice)); or
+    text_sha256: 813239edf91e60dec78db409f5237e5e8ce2d27ace9518da96631587e611ed4b
+    source_lines:
+    - 41
+  - key: subrule-6.clause-g
+    kind: clause
+    label: (g)
+    parent_key: subrule-6
+    pinpoint: rule 3 (6) (g)
+    text: (g) subrule 43 (18) (confirmation of binding judicial dispute resolution hearing). O. Reg. 202/01,
+      s. 2; O. Reg. 76/06, s. 3; O. Reg. 298/18, s. 4 (2, 3); O. Reg. 320/22, s. 3; O. Reg. 349/23, s.
+      2 (2); O. Reg. 9/25, s. 2.
+    text_sha256: 6413e7e2713fe6eebe28801276eba110226acc5a104afc9eb6828d195a57e1e8
+    source_lines:
+    - 42
+  - key: subrule-7
+    kind: subrule
+    label: (7)
+    pinpoint: rule 3 (7)
+    heading: Late documents refused by court office
+    heading_source_line: 43
+    text: (7) The staff at a court office shall refuse to accept a document that a person asks to file
+      after,
+    text_sha256: f75391dec5d2058f85b9c0ec2eab08bcce61966e3eb3df3687806eb3378c55a0
+    source_lines:
+    - 44
+  - key: subrule-7.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-7
+    pinpoint: rule 3 (7) (a)
+    text: (a) the time specified in these rules; or
+    text_sha256: b15f940b20b4fbe2753f5fbb5d662a230265399d2a0bf9d4e90468607d5df2eb
+    source_lines:
+    - 45
+  - key: subrule-7.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-7
+    pinpoint: rule 3 (7) (b)
+    text: (b) the later time specified in a consent under subrule (6), a statute that applies to the case,
+      or a court order. O. Reg. 544/99, s. 3 (2).
+    text_sha256: 5944e40d0ee8baaf51a17e1b1dfc27289dd4b83e9cf52c137eb246ef8d6239e4
+    source_lines:
+    - 46
+as_of_date: 2026-08-26
+verified_on: 2026-08-30
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/990114#BK10

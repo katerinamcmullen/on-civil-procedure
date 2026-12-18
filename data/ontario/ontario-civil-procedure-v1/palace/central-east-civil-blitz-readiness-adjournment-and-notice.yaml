@@ -1,0 +1,59 @@
+issue_id: issue.central-east-civil-blitz-readiness-adjournment-and-notice
+name: Central East Civil Blitz readiness, adjournment, and notice
+scope: >-
+  Readiness when called, the exceptional adjournment standard and first,
+  repeated, consent, and opposed routes, public list notice, and Trial
+  Coordinator inquiry route for January and September Civil Blitz sittings.
+stages:
+  - preparing to attend or adjourn a Central East Civil Blitz trial
+postures:
+  - a listed trial may be called
+  - a first adjournment request is on consent
+  - an adjournment request is repeated or opposed
+  - counsel checks the public list or has a special inquiry
+factual_forks:
+  - Listing deems the matter ready and parties must be ready when called.
+  - A first consent request goes in writing to the Regional Senior Judge.
+  - A second or opposed request goes to Tuesday Triage Court.
+  - The public list replaces direct Trial Coordinator notice.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.central-east-civil-blitz-calendar-priority-and-location
+  - relation: affects
+    target_kind: issue
+    target_id: issue.trial-attendance-and-adjournment
+  - relation: affects
+    target_kind: issue
+    target_id: issue.trial-list-placement-readiness-and-progression
+  - relation: affects
+    target_kind: issue
+    target_id: issue.central-east-triage-court-scope-and-location
+  - relation: affects
+    target_kind: issue
+    target_id: issue.central-east-calendly-civil-scheduling
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-east-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-east-pd-158-to-160
+completeness_items:
+  - Readiness when called and deemed readiness from list placement.
+  - Exceptional-circumstances adjournment threshold.
+  - First-consent, second-request, opposed, and contested routes.
+  - Public list, no-direct-notice warning, and Bar Association circulation.
+  - Local Trial Coordinator route for inquiries or special circumstances.
+limits:
+  - >-
+    This room does not determine readiness, consent, request count,
+    exceptional circumstances, list accuracy, or whether an inquiry is special.
+  - >-
+    It does not request or grant an adjournment, post or check a list, contact
+    court staff, notify counsel, call a matter, or conduct a trial.
+coverage: reviewed
+as_of_date: 2026-07-07
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-for-the-central-east-region/#H_Regional_MayNovember_Family_Trial_Sittings_and_JanuarySeptember_Civil_Blitz

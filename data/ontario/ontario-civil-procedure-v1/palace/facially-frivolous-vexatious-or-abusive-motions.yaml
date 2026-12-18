@@ -1,0 +1,46 @@
+issue_id: issue.facially-frivolous-vexatious-or-abusive-motions
+name: Facially frivolous, vexatious, or abusive motions
+scope: >-
+  Summary stay or dismissal of a facially abusive motion, adapted proceeding
+  procedure, and possible further-motion restriction under Rule 2.1.02.
+aliases:
+  - motion frivolous vexatious abuse on its face
+  - summary motion dismissal adapted Rule 2.1 procedure
+  - prohibit moving party further motions without leave
+stages:
+  - screening a motion for facial abuse of process
+postures:
+  - a motion appears facially frivolous vexatious or abusive
+  - a further-motion restriction may accompany disposition
+entry_cues:
+  - moving party substituted for plaintiff or applicant
+  - automatic-stay subrule excluded
+  - Rule 37.16 leave restriction
+governing_tests:
+  - Does the motion appear on its face frivolous, vexatious, or abusive?
+  - Which Rule 2.1.01 procedures apply with modification?
+  - Should the moving party be prohibited from further motions without leave?
+factual_forks:
+  - The proceeding-screening procedure applies except its automatic-stay provision.
+  - A stay or dismissal order may be paired with a rule 37.16 restriction.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.motions-and-applications
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-2.1.02
+completeness_items:
+  - Motion screening power and every procedural modification under subrules 2.1.02 (1) and (2).
+  - Further-motion restriction under subrule 2.1.02 (3).
+limits:
+  - >-
+    This room does not assess abuse, adapt procedure to particular facts,
+    decide jurisdiction, or determine whether a restriction is warranted.
+  - >-
+    It does not stay, dismiss, prohibit, or seek leave for a motion.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK17

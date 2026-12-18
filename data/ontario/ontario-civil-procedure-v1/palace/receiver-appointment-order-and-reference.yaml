@@ -1,0 +1,72 @@
+issue_id: issue.receiver-appointment-order-and-reference
+name: Receiver appointment order and reference
+scope: >-
+  Rules 41.03 and 41.04 governing the required appointment-order contents and
+  the optional Rule 54 references of appointment issues or receivership conduct.
+aliases:
+  - Rule 41.03 receiver appointment order
+  - receiver name security manager powers and terms
+  - refer receiver appointment issue under Rule 54
+  - Rule 41.04 conduct of receivership reference
+stages:
+  - settling a receiver appointment order
+  - directing a receivership reference
+postures:
+  - a receiver is being appointed
+  - identity or security may be referred
+  - appointment also includes manager status
+  - all or part of receivership conduct may be referred
+entry_cues:
+  - name receiver or refer identity issue
+  - amount and terms of security or reference
+  - receiver also appointed manager
+  - define managerial powers if necessary
+  - just directions and terms
+  - conduct of all or part of receivership referred
+governing_tests:
+  - Does the order name the receiver or refer that issue under Rule 54?
+  - Does it specify receiver security or refer that issue under Rule 54?
+  - Does it state manager status and define necessary managerial powers?
+  - What just directions and terms does it contain?
+  - Does it refer all or part of the receivership's conduct under Rule 54?
+factual_forks:
+  - Identity and security may be fixed in the order or referred under Rule 54.
+  - Manager status is mandatory order content, while powers are defined if necessary.
+  - Receivership-conduct reference may cover all or only part of the conduct.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.receiver-definition-and-appointment-route
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.receiver-directions-and-discharge
+  - relation: affects
+    target_kind: issue
+    target_id: issue.directing-a-reference
+  - relation: affects
+    target_kind: issue
+    target_id: issue.reference-guardian-or-receiver
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-41.03
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-41.04
+completeness_items:
+  - Every identity, reference, security, amount, and terms branch in clauses 41.03 (a) and (b).
+  - >-
+    Manager status, necessary managerial powers, just directions, and just
+    terms in clauses 41.03 (c) and (d).
+  - The all-or-part receivership-conduct reference route in Rule 41.04.
+limits:
+  - >-
+    This room does not select a receiver, settle security, determine manager
+    status or powers, formulate terms, or decide whether a reference is appropriate.
+  - >-
+    It does not draft or issue an order, direct or conduct a reference, manage
+    a receivership, apply external law, or predict an outcome.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK413

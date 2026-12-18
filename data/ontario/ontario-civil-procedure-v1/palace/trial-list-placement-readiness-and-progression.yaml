@@ -1,0 +1,62 @@
+issue_id: issue.trial-list-placement-readiness-and-progression
+name: Trial-list placement, readiness, and progression
+scope: >-
+  Rules 48.05 and 48.07 on registrar placement on the appropriate trial list,
+  pre-trial scheduling requirements, deemed readiness, and trial when reached.
+aliases:
+  - Rules 48.05 and 48.07 trial list placement
+  - registrar appropriate trial list
+  - pre-trial conference scheduling requirements
+  - parties deemed ready trial proceeds when reached
+stages:
+  - placing an action on a trial list
+  - awaiting trial
+postures:
+  - an action has been set down for trial
+  - the registrar is selecting the appropriate trial list
+  - the action has reached its position on the trial list
+entry_cues:
+  - registrar at place of trial
+  - applicable pre-trial scheduling requirements
+  - all parties deemed ready
+  - trial proceeds unless judge orders otherwise
+governing_tests:
+  - Has the action been set down for trial?
+  - Which trial list is appropriate at the place of trial?
+  - What applicable pre-trial scheduling requirements must the registrar consider?
+  - Has the action been reached on the list, and has a judge ordered otherwise?
+factual_forks:
+  - Set-down triggers registrar placement on the appropriate list.
+  - Placement deems all parties ready for trial.
+  - The trial ordinarily proceeds when reached unless a judge orders otherwise.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.trial-and-evidence
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.jury-nonjury-and-speedy-trial-lists
+  - relation: affects
+    target_kind: issue
+    target_id: issue.settlement-notification-to-registrar
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-48.05
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-48.07
+completeness_items:
+  - Both registrar placement and scheduling considerations in Rule 48.05.
+  - Deemed readiness, reached-list progression, and judge-order exception in Rule 48.07.
+limits:
+  - >-
+    This room does not select a list, apply scheduling requirements, determine
+    actual readiness, predict when the action will be reached, or interpret an order.
+  - >-
+    It does not place or schedule an action, convene a conference, adjourn or
+    conduct a trial, or apply regional listing directions.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK449

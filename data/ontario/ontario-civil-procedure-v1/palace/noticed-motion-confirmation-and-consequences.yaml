@@ -1,0 +1,62 @@
+issue_id: issue.noticed-motion-confirmation-and-consequences
+name: Noticed-motion confirmation and consequences
+scope: >-
+  The Rule 37.10.1 conference, delivery, copy, correction, abandonment, and
+  costs rules for confirming a motion made on notice to another party.
+aliases:
+  - Rule 37.10.1 confirmation of motion
+  - confer before confirming noticed motion
+  - 2 p.m. five days and 10 a.m. four days confirmation
+  - correct motion confirmation immediately
+  - unconfirmed motion deemed abandoned costs hearing date
+stages:
+  - confirming a noticed motion
+postures:
+  - the moving party made a motion on notice to another party
+  - the moving party omitted the emailed confirmation copy
+  - a submitted confirmation is no longer correct
+  - no moving-party confirmation was given
+entry_cues:
+  - confer or attempt to confer
+  - registrar confirmation by email or court-office delivery
+  - responding-party fallback confirmation
+  - immediate corrected confirmation
+  - motion not heard and deemed abandoned
+governing_tests:
+  - Did the moving party confer or attempt to confer with the other party?
+  - Was confirmation given to the registrar and copied by the moving-party deadline?
+  - Did an omitted copy permit the responding party's fallback confirmation?
+  - Was an incorrect confirmation corrected immediately and copied?
+  - Did the court displace the no-hearing and deemed-abandonment consequence?
+  - Did a confirming responding party seek costs on the scheduled date?
+factual_forks:
+  - The responding-party fallback depends on the moving party omitting the emailed copy.
+  - A confirmation that becomes incorrect creates an immediate correction duty.
+  - The court may displace the ordinary consequence of no moving-party confirmation.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.motions-and-applications
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.motion-public-access-and-private-hearing-routes
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-37.10.1
+completeness_items:
+  - Moving-party conference, delivery, copy method, and deadline in subrule 37.10.1 (1).
+  - Responding-party fallback delivery, copy method, and deadline in subrule 37.10.1 (2).
+  - Immediate correction and copy duty in subrule 37.10.1 (3).
+  - No-hearing, deemed-abandonment, court-order, and costs branches in subrules 37.10.1 (4) and (5).
+limits:
+  - >-
+    This room does not decide whether a conference attempt, confirmation,
+    correction, delivery, email, abandonment, or costs claim is effective.
+  - >-
+    It does not calculate time, confer, send or correct confirmation, restore
+    a motion, award costs, apply court-office instructions, or reproduce a form.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK376

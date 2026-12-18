@@ -1,0 +1,58 @@
+issue_id: issue.default-notice-service-rule-and-pleading-exceptions
+name: Default notice and service rule with pleading exceptions
+scope: >-
+  The ordinary absence of notice and document service for a default defendant,
+  general court-order and personal-attendance exceptions, and four amended or
+  related-claim exceptions under Rule 19.02 (3) (a) to (d).
+aliases:
+  - default defendant no notice step no document service
+  - court orders otherwise personal attendance required
+  - amended pleading counterclaim crossclaim service default
+  - fourth subsequent party claim default notice exception
+stages:
+  - deciding whether a default defendant receives later notice or service
+postures:
+  - a later step or document arises after noting default
+  - the court may order notice or service
+  - personal attendance of the default defendant is required
+  - an amended or related-claim exception applies
+entry_cues:
+  - no entitlement to notice
+  - no need for document service
+  - contrary court order
+  - required personal attendance
+  - amended pleading or related claim
+governing_tests:
+  - Has the defendant been noted in default?
+  - Is notice of a later step or document service proposed?
+  - Has the court ordered otherwise?
+  - Does a party require the defendant's personal attendance?
+  - Does one of the four amended or related-claim Rules apply?
+factual_forks:
+  - The default position removes notice entitlement and service obligations.
+  - A court order or personal-attendance requirement displaces that default.
+  - Four specified pleading and party-claim provisions also displace it.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.default-admissions-step-bar-and-consent
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-19.02
+completeness_items:
+  - >-
+    Every override, notice, service, court-order, and personal-attendance
+    element in the opening words of subrule 19.02 (3).
+  - Every amended pleading and related-claim exception under clauses 19.02 (3) (a) to (d).
+limits:
+  - >-
+    This room does not determine default status, notice entitlement, service,
+    attendance, court-order scope, or applicability of a listed exception.
+  - >-
+    It does not serve a document, give or withhold notice, compel attendance,
+    apply a later Rule, amend a pleading, add a claim, or make an order.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK163

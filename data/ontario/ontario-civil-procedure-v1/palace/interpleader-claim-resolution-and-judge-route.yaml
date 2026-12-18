@@ -1,0 +1,81 @@
+issue_id: issue.interpleader-claim-resolution-and-judge-route
+name: Interpleader claim resolution and judge route
+scope: >-
+  Rule 43.04 (2) and (3) powers for structuring and resolving claimant disputes,
+  barring an absent or noncompliant claimant, staying proceedings, granting
+  other just relief, and transferring a genuine issue from an associate judge to a judge.
+aliases:
+  - Rule 43.04 resolve interpleader claims
+  - substitute or add claimant as party
+  - trial of issue between claimants
+  - decide law or determine rights summarily
+  - absent claimant forever barred
+  - genuine issue adjourned from associate judge to judge
+stages:
+  - resolving competing interpleader claims
+postures:
+  - a claimant may be substituted or added to an existing proceeding
+  - a trial issue between claimants may be required
+  - facts are undisputed and only law remains
+  - summary determination is requested
+  - a claimant fails to attend or obey an order
+  - an associate judge encounters a genuine issue of fact or law
+entry_cues:
+  - claimant made party in substitution or addition
+  - define trial issue and claimant plaintiff and defendant roles
+  - decide question of law without issue trial
+  - summary rights determination considering value and issue nature
+  - bar absent or noncompliant claimant without affecting inter-claimant rights
+  - stay property proceeding or make other just order
+  - adjourn genuine issue to judge
+governing_tests:
+  - Should a claimant be substituted for or added alongside the moving party?
+  - Should an issue be tried, and how should the issue and party roles be defined?
+  - Are facts undisputed so a legal question may be decided without an issue trial?
+  - Is summary determination desirable considering property value and issue nature?
+  - Did a claimant fail to attend or comply with an order?
+  - Should a property proceeding be stayed or another just order made?
+  - Does a motion before an associate judge raise a genuine fact or law issue?
+factual_forks:
+  - The court may structure an existing proceeding through substitution or addition.
+  - Trial, pure-law decision, and requested summary determination are distinct routes.
+  - A claimant bar leaves rights among claimants unaffected.
+  - A genuine issue before an associate judge must be adjourned to a judge.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.interpleader-property-claimants-and-availability
+  - relation: affects
+    target_kind: issue
+    target_id: issue.parties-and-joinder
+  - relation: affects
+    target_kind: issue
+    target_id: issue.trial-and-evidence
+  - relation: affects
+    target_kind: issue
+    target_id: issue.stay-effect-and-enforcement
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-43.04
+completeness_items:
+  - Party substitution and addition under clause 43.04 (2) (a).
+  - >-
+    Issue trial, issue definition, and claimant plaintiff and defendant roles
+    under clause 43.04 (2) (b).
+  - Pure-law and requested summary-determination routes under clauses 43.04 (2) (c) and (d).
+  - >-
+    Attendance, compliance, claimant and derivative-claim bar, protected
+    inter-claimant rights, stay, and other-just-order branches in clauses 43.04 (2) (e) to (g).
+  - Associate-judge, genuine-issue, adjournment, and judge route in subrule 43.04 (3).
+limits:
+  - >-
+    This room does not decide party status, claimant rights, disputed facts or
+    law, trial or summary suitability, noncompliance, a bar, stay, or genuine issue.
+  - >-
+    It does not add parties, conduct a trial, decide rights, bar a claimant,
+    stay a proceeding, make an order, apply external law, or predict an outcome.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK424

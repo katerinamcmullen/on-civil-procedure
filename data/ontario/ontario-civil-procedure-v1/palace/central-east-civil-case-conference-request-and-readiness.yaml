@@ -1,0 +1,67 @@
+issue_id: issue.central-east-civil-case-conference-request-and-readiness
+name: Central East civil case-conference request and readiness
+scope: >-
+  The Central East request, subject-matter, duration, hearing-mode, exclusion,
+  and motion-material readiness directions for a Rule 50.13 civil conference.
+stages:
+  - requesting a Central East civil case conference
+  - preparing a matter for a running-list or fixed-date decision
+postures:
+  - counsel seeks a procedural conference before a judge
+  - the completed regional request is ready to be sent
+  - a matter may be governed by the Construction Act
+  - a running-list placement or fixed date is sought
+factual_forks:
+  - The request must be complete and comply with the regional request document.
+  - The conference is confined to procedural matters and thirty minutes.
+  - The judge chooses between telephone and virtual attendance.
+  - The regional route excludes actions governed by the Construction Act.
+  - All listed motion materials must be filed before a running-list or fixed date.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: affects
+    target_kind: issue
+    target_id: issue.rule-50-case-conference-route-agenda-and-powers
+  - relation: affects
+    target_kind: issue
+    target_id: issue.provincial-conference-and-scheduling-hearing-modes
+  - relation: affects
+    target_kind: issue
+    target_id: issue.motion-material-service-filing-and-deadlines
+  - relation: affects
+    target_kind: issue
+    target_id: issue.application-material-service-filing-and-dispensation
+  - relation: affects
+    target_kind: issue
+    target_id: issue.central-east-long-motion-confirmation-and-materials
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-east-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-east-pd-104-to-107
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-east-pd-108
+completeness_items:
+  - Rule 50.13 request route and complete, compliant regional submission.
+  - Procedural-only scope, strict thirty-minute limit, and judge-selected remote mode.
+  - Express Construction Act exclusion.
+  - Complete filed-material gate for a running-list placement or fixed date.
+limits:
+  - >-
+    This room does not decide whether a conference is warranted, whether a
+    matter is procedural, or whether an action is governed by the Construction
+    Act.
+  - >-
+    It does not complete or provide the request form, send email, schedule or
+    conduct a conference, choose a hearing mode, file materials, or assign a
+    running-list position or fixed date.
+coverage: reviewed
+as_of_date: 2026-07-07
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-for-the-central-east-region/#C_Civil_Case_Conferences

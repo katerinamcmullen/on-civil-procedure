@@ -1,0 +1,80 @@
+issue_id: issue.interim-personal-property-noticed-and-without-notice-disposition
+name: Interim personal-property noticed and without-notice disposition
+scope: >-
+  Rule 44.03 disposition routes for an interim personal-property recovery
+  motion, distinguishing noticed security and possession orders from the
+  without-notice security, detention, service, and delayed-delivery route.
+aliases:
+  - Rule 44.03 interim property motion disposition
+  - plaintiff security sheriff takes property
+  - defendant security property remains
+  - without notice sheriff detains ten days after service
+stages:
+  - disposing of an interim personal-property motion
+postures:
+  - the motion was made on notice to the defendant
+  - the motion was made without notice
+  - plaintiff or defendant security is considered
+  - sheriff recovery detention or delivery is considered
+entry_cues:
+  - twice stated property value or other amount
+  - payment into court or approved security
+  - sheriff takes property and gives it to plaintiff
+  - property remains with defendant
+  - sheriff detains for ten days after service before delivery
+  - other just order
+governing_tests:
+  - Was the motion made on notice or without notice?
+  - Which party must provide security and in what approved form and amount?
+  - Should the property move to the plaintiff or remain with the defendant?
+  - On a without-notice order, when was the order served and did ten days pass?
+  - Should another just order be made?
+factual_forks:
+  - On notice, either party may be secured while possession moves or remains.
+  - Without notice, the plaintiff supplies security and the sheriff first detains the property.
+  - Delivery after a without-notice order waits ten days after service on the defendant.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.interim-personal-property-motion-evidence-and-order
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.interim-personal-property-security-conditions-and-release
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.interim-personal-property-order-challenge
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.interim-recovery-sheriff-enforcement-and-reporting
+  - relation: affects
+    target_kind: issue
+    target_id: issue.payment-into-court-documents-direction-and-receipt
+  - relation: affects
+    target_kind: issue
+    target_id: issue.computation-and-extension-of-time
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-44.03
+completeness_items:
+  - >-
+    Every plaintiff-security, amount, form, approval, sheriff recovery, and
+    plaintiff-delivery branch in clause 44.03 (1) (a).
+  - >-
+    Every defendant-security, amount, form, approval, and retained-possession
+    branch in clause 44.03 (1) (b).
+  - >-
+    Without-notice plaintiff security, sheriff recovery, detention, service,
+    ten-day period, and plaintiff-delivery branches in clause 44.03 (2) (a).
+  - The other-just-order power in clauses 44.03 (1) (c) and 44.03 (2) (b).
+limits:
+  - >-
+    This room does not determine security amount or form, property value,
+    entitlement to possession, service timing, compliance, or a just order.
+  - >-
+    It does not provide security, recover, detain, or deliver property, calculate
+    time, decide a motion, make an order, apply external law, or link forms.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK428

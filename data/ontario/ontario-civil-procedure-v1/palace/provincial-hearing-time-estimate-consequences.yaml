@@ -1,0 +1,73 @@
+issue_id: issue.provincial-hearing-time-estimate-consequences
+name: Provincial hearing-time estimate consequences
+scope: >-
+  The adjournment, realistic rescheduling without expedition, and possible cost
+  consequences of an inaccurate hearing-time estimate under paragraph 85 of
+  the Consolidated Civil Provincial Practice Direction.
+aliases:
+  - inaccurate hearing duration estimate adjournment
+  - realistic time estimate rescheduled without expedited date
+  - wrong oral argument time estimate cost consequences
+  - hearing length underestimated before or during hearing
+stages:
+  - estimating the length of a hearing
+  - before or during a hearing
+postures:
+  - the time estimate supplied for a hearing may be inaccurate
+  - the scheduled time is insufficient before the hearing begins
+  - the hearing cannot be completed within the estimated time
+entry_cues:
+  - inaccurate hearing-time estimate
+  - adjournment before or during the hearing
+  - realistic estimate on rescheduling
+  - no expedition of the new date
+  - possible cost consequences
+governing_tests:
+  - Is the estimate of the time required for the hearing inaccurate?
+  - Is the insufficiency identified before or during the hearing?
+  - Has the court adjourned and required a realistic estimate for rescheduling?
+  - Are cost consequences in issue?
+factual_forks:
+  - The court may adjourn before the hearing begins or while it is underway.
+  - Rescheduling may use a realistic estimate without expediting the new date.
+  - An inaccurate estimate may also carry cost consequences.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: affects
+    target_kind: issue
+    target_id: issue.motion-county-and-hearing-date
+  - relation: affects
+    target_kind: issue
+    target_id: issue.application-place-date-and-counterapplication
+  - relation: affects
+    target_kind: issue
+    target_id: issue.trial-attendance-and-adjournment
+  - relation: affects
+    target_kind: issue
+    target_id: issue.costs-discretion-and-factors
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-civil-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-civil-pd-85
+completeness_items:
+  - Adjournment before or during the hearing for an inaccurate time estimate.
+  - Rescheduling with a realistic estimate and no expedition of the new date.
+  - Possible cost consequences.
+  - Provincial civil scope excluding Divisional and Small Claims proceedings.
+limits:
+  - >-
+    This room does not decide whether an estimate is accurate, whether the
+    court will adjourn, the length or date of a rescheduled hearing, or costs.
+  - >-
+    It does not schedule, adjourn, expedite, or reschedule a hearing, and does
+    not provide current regional booking instructions.
+coverage: reviewed
+as_of_date: 2026-03-17
+verified_on: 2026-08-12
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/filing-procedures/provincial/consolidated-civil-provincial-practice-direction/#1_Ensuring_the_Integrity_of_Scheduled_Hearings

@@ -1,0 +1,77 @@
+issue_id: issue.costs-assessment-initiation
+name: Initiating a costs assessment
+scope: >-
+  When costs must be assessed, who may assess and where, and the initiation
+  routes for the party entitled or the party liable under Rules 58.01 to 58.04.
+aliases:
+  - Rules 58.01 to 58.04 costs assessment initiation
+  - notice of appointment for assessment
+  - notice to deliver bill of costs
+stages:
+  - after costs entitlement
+  - starting an assessment
+  - delivery of the bill of costs
+postures:
+  - a rule or order gives costs entitlement but the court did not fix them
+  - the entitled party seeks an assessment appointment
+  - the liable party acts after the entitled party fails or refuses to proceed
+  - a required bill was not delivered and another party is prejudiced
+entry_cues:
+  - Rule 58.01 assessment trigger
+  - Rule 58.02 assessment officer, place, and reference costs
+  - Rule 58.03 entitled-party initiation and seven-day service
+  - Rule 58.04 liable-party initiation, twenty-one-day notice, and bill delivery
+governing_tests:
+  - Is there a rule or order giving costs entitlement and did the court leave the amount unfixed?
+  - Which assessment officer, place, or agreed county applies?
+  - Is the assessment of reference costs being conducted by the referee?
+  - Which party is initiating and what documents and service period apply?
+  - Did failure to deliver a bill within the notice prejudice another party?
+factual_forks:
+  - Entitled-party and liable-party initiation use different documents and notice periods.
+  - A referee assessing reference costs is treated as the assessment officer for the later procedures.
+  - Default permits the officer to fix an appropriate sum only where the failure caused prejudice.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.judgment-orders-and-costs
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.costs-assessment-allowances-and-factors
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.assessment-certificate-objections-and-appeal
+  - relation: affects
+    target_kind: issue
+    target_id: issue.reference-evidence-and-reporting
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-58.01
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-58.02
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-58.03
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-58.04
+completeness_items:
+  - Unfixed-entitlement trigger and Rules 58.02 to 58.12 route under Rule 58.01.
+  - Assessment officer, place, agreed-county, and referee alternatives under Rule 58.02.
+  - Entitled-party filing and seven-day service route under Rule 58.03.
+  - Liable-party initiation, twenty-one- and seven-day periods, and prejudicial default under Rule 58.04.
+limits:
+  - >-
+    This room does not decide costs entitlement, whether the court fixed costs,
+    which office or county is appropriate, or whether delay was unreasonable
+    or another party was prejudiced.
+  - >-
+    It does not obtain or serve assessment notices, prepare or deliver a bill,
+    calculate the seven- or twenty-one-day periods, or fix a defaulting party's
+    costs.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK559

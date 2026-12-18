@@ -1,0 +1,58 @@
+issue_id: issue.summary-judgment-trial-discovery-and-motion-directions
+name: Summary-judgment trial discovery and motion directions
+scope: >-
+  Document, motion, fact-statement, discovery-plan, motion-evidence reuse, and
+  pretrial-examination directions under Rule 20.05 (2) (a) to (g).
+aliases:
+  - summary judgment trial affidavit documents motion deadline
+  - undisputed facts statement discovery plan schedule limits
+  - amend agreed discovery plan Rule 29.1
+  - use motion evidence at trial Rule 36 time limit
+stages:
+  - managing documents, motions, and discovery before trial
+postures:
+  - an action is ordered to proceed to trial
+  - the court is tailoring pretrial procedure
+entry_cues:
+  - directed affidavit of documents
+  - specified time for motions or fact statement
+  - court-established or amended discovery plan
+  - motion evidence used at trial
+  - time-limited Rule 36 examination
+governing_tests:
+  - What document, motion, or undisputed-fact direction is required?
+  - Is discovery to be scheduled or limited to matters beyond motion evidence?
+  - Is amendment of the parties' Rule 29.1 plan required?
+  - Are motion-evidence reuse or Rule 36 time limits appropriate?
+factual_forks:
+  - The court may create a discovery plan or alter the parties' existing plan.
+  - Discovery may be confined to gaps left by the summary-judgment record.
+  - Motion evidence and cross-examinations may carry into trial.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.summary-judgment-trial-order-facts-and-expedited-route
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.summary-judgment-trial-witness-and-expert-directions
+  - relation: affects
+    target_kind: issue
+    target_id: issue.discovery-and-documentary-production
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-20.05
+completeness_items:
+  - Every direction in clauses 20.05 (2) (a) to (g).
+  - Time, schedule, scope-limit, evidence-reuse, and agreed-plan details.
+limits:
+  - >-
+    This room does not determine discoverable material, create a discovery plan,
+    determine just limits, assess evidence use, or calculate directed times.
+  - >-
+    It does not deliver documents, bring a motion, conduct discovery or a Rule
+    36 examination, file a statement, admit evidence, or make an order.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK176

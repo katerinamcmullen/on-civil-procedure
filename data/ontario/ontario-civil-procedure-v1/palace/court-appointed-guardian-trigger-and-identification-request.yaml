@@ -1,0 +1,59 @@
+issue_id: issue.court-appointed-guardian-trigger-and-identification-request
+name: Court-appointed guardian trigger and identification request
+scope: >-
+  Appointment-motion trigger, permitted movers, the other-party identification
+  request and service, and the mandatory motion conditions under Rule 7.03.1
+  (1) to (5).
+aliases:
+  - appoint litigation guardian no authorized person
+  - request identification litigation guardian personal service
+  - ten days after guardian identification request
+  - party proposed guardian or lawyer brings appointment motion
+stages:
+  - initiating a court appointment of litigation guardian
+postures:
+  - a party is known or believed to be under disability
+  - no person appears authorized under the without-order rules
+  - another party must request identification before moving
+  - a proposed guardian or the party's lawyer moves directly
+entry_cues:
+  - request served on every party and filed with proof
+  - personal or alternative-to-personal service on affected party
+  - request served separately or with originating process at commencement
+  - ten elapsed days and no authorized filing or competing motion
+governing_tests:
+  - Is the party known or believed to be under disability with no authorized guardian?
+  - Is the mover another party, a proposed guardian, or the affected party's lawyer?
+  - If another party moves, was the prescribed request served and filed with proof?
+  - Was the affected party served personally or by the permitted alternative?
+  - Was the request properly separate, or within the commencement exception?
+  - Have 10 days elapsed without an authorized filing or another appointment motion?
+factual_forks:
+  - Another party has pre-motion request duties that the proposed guardian and lawyer do not.
+  - A claimant at commencement may serve the request with the originating process.
+  - The requesting party must move only when all three post-request conditions hold.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.litigation-guardian-selection-framework
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.guardian-appointment-motion-service-and-confidentiality
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-7.03.1
+completeness_items:
+  - Appointment trigger and every permitted mover under subrule 7.03.1 (1).
+  - Request, proof, service method, and separate-service rule under subrules 7.03.1 (2) to (4).
+  - Every condition requiring the requesting party to move under subrule 7.03.1 (5).
+limits:
+  - >-
+    This room does not determine disability, guardian authorization, valid
+    service, elapsed time, filing status, competing motions, or who should move.
+  - >-
+    It does not prepare, serve, file, prove service, bring a motion, or appoint a guardian.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK72

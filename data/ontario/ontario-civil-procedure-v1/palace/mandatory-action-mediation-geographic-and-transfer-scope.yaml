@@ -1,0 +1,66 @@
+issue_id: issue.mandatory-action-mediation-geographic-and-transfer-scope
+name: Mandatory action-mediation geographic and transfer scope
+scope: >-
+  The continuing, commencement, and transfer routes that place an action
+  within Rule 24.1, including the contrary-order transfer branch, under
+  Rule 24.1.04 (1).
+aliases:
+  - Rule 24.1 Toronto Ottawa Essex actions
+  - commenced January 1 2010 mandatory mediation
+  - transferred listed county January 1 2014 court orders otherwise
+  - governed immediately before 2010
+stages:
+  - determining whether mandatory action mediation applies
+postures:
+  - the action was already governed immediately before 2010
+  - the action was commenced in a listed county from 2010 onward
+  - the action was transferred into a listed county from 2014 onward
+entry_cues:
+  - City of Ottawa City of Toronto County of Essex
+  - commencement date
+  - transfer date and contrary court order
+governing_tests:
+  - Was the action governed by Rule 24.1 immediately before January 1, 2010?
+  - Was it commenced in Ottawa, Toronto, or Essex on or after that date?
+  - Was it transferred to one of those counties on or after January 1, 2014?
+  - For the transfer route, has the court ordered otherwise?
+factual_forks:
+  - Pre-2010 governed actions remain within the Rule.
+  - New actions use the listed-county and 2010 commencement threshold.
+  - Transferred actions use the listed-county and 2014 threshold unless ordered otherwise.
+  - The geographic and date routes remain subject to Rule 24.1.04 exclusions and the Rule 24.1.05 exemption power.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.mandatory-action-mediation-purpose-nature-and-definitions
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.mandatory-action-mediation-exclusions-and-special-participation
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.mandatory-action-mediation-exemption-order
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.mandatory-action-mediation-county-administration
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-24.1.04
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-24.1.05
+completeness_items:
+  - Continuing coverage and commencement threshold for every listed county.
+  - Transfer county, transfer date, and contrary-order exception.
+  - Categorical and class-action exclusions and the court's exemption power.
+limits:
+  - >-
+    This room does not determine historic coverage, place or date of
+    commencement or transfer, validity of an order, or current applicability.
+  - >-
+    It does not transfer an action, make or interpret an order, schedule
+    mediation, calculate a date, or update a proceeding.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK212

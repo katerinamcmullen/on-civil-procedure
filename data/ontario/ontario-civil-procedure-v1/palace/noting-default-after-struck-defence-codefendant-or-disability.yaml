@@ -1,0 +1,67 @@
+issue_id: issue.noting-default-after-struck-defence-codefendant-or-disability
+name: Noting default after struck defence, by co-defendant, or under disability
+scope: >-
+  Noting default after a defence is struck, on a defending co-defendant's
+  motion when the plaintiff has not acted, or against a party under disability
+  only with judge leave, under Rule 19.01 (2) to (4).
+aliases:
+  - defence struck note defendant default file order
+  - replacement defence not delivered in time default
+  - codefendant motion notice plaintiff note other defendant
+  - party disability default only judge leave Rule 7.07
+stages:
+  - entering default through a non-ordinary route
+postures:
+  - a defence was struck without replacement leave
+  - replacement leave expired without a new defence
+  - the plaintiff did not pursue default against another defendant
+  - the target party is under disability
+entry_cues:
+  - file striking order with registrar
+  - defending co-defendant seeks court order
+  - motion on notice to plaintiff
+  - judge leave for disability default
+governing_tests:
+  - Was the defence struck without leave to replace it?
+  - Was replacement leave given but no defence delivered in time?
+  - Has the striking order been filed?
+  - Did the plaintiff fail to require default against another defendant?
+  - Did the moving co-defendant deliver a defence and notify the plaintiff?
+  - Is judge leave required because the target party is under disability?
+factual_forks:
+  - A struck defence supports registrar default through either of two branches.
+  - A defending co-defendant uses a noticed court motion if the plaintiff does not act.
+  - Disability displaces ordinary noting unless judge leave is obtained under Rule 7.07.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.pleadings-and-default
+  - relation: alternative_to
+    target_kind: issue
+    target_id: issue.statement-of-defence-after-service
+  - relation: affects
+    target_kind: issue
+    target_id: issue.judge-leave-for-default-or-discontinuance-under-disability
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-19.01
+completeness_items:
+  - >-
+    Every striking, replacement-leave, filing, registrar, and plaintiff
+    element under subrule 19.01 (2).
+  - >-
+    Every plaintiff, co-defendant, defence, motion, notice, court, and
+    registrar element under subrule (3).
+  - Disability, judge-leave, and Rule 7.07 conditions under subrule (4).
+limits:
+  - >-
+    This room does not determine whether an order struck a defence, replacement
+    time expired, disability exists, notice suffices, leave applies, or default is proper.
+  - >-
+    It does not file an order, bring a motion, serve notice, obtain leave, note
+    default, direct the registrar, or make an order.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK162

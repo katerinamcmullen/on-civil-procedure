@@ -1,0 +1,56 @@
+issue_id: issue.arbitration-stay-and-interim-court-relief
+name: Arbitration stay and interim court relief
+scope: >-
+  The Arbitration Act, 1991 application boundary and the limited court route
+  under sections 6 to 8 for a proceeding covered by an arbitration agreement
+  and interim protection while the arbitration continues.
+aliases:
+  - domestic arbitration court stay
+  - proceeding despite arbitration agreement
+  - interim injunction or preservation during arbitration
+stages:
+  - after a court proceeding is commenced despite an arbitration agreement
+  - during an arbitration governed by the Act
+postures:
+  - another party to the arbitration agreement moves for a stay
+  - interim court relief is sought while an arbitration is pending
+entry_cues:
+  - whether the Arbitration Act 1991 applies
+  - stay motion and listed refusal grounds
+  - partial stay and interim court powers
+governing_tests:
+  - Does section 2 make the Act applicable to the arbitration?
+  - Has another party to the arbitration agreement moved for a section 7 stay?
+  - Is a section 8 court power available while the arbitration continues?
+factual_forks:
+  - The Act does not apply where its application is excluded by law or the International Commercial Arbitration Act applies.
+  - A stay requires the motion specified in section 7 and remains subject to its refusal and partial-stay rules.
+  - Section 8 preserves only the stated court powers while the arbitration continues.
+edges:
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.arbitration-act-1991-2
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.arbitration-act-1991-6
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.arbitration-act-1991-7
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.arbitration-act-1991-8
+completeness_items:
+  - Application of the Act and statutory limits on court intervention.
+  - Stay motion, refusal and partial-stay rules, and interim court powers.
+limits:
+  - >-
+    This room does not apply where the International Commercial Arbitration Act
+    governs and does not decide the scope or validity of an agreement.
+  - >-
+    It does not decide a stay ground, separate matters, grant interim relief,
+    commence an arbitration, or calculate a deadline.
+coverage: reviewed
+as_of_date: 2026-08-25
+verified_on: 2026-08-29
+verification_status: verified
+official_source: https://www.ontario.ca/laws/statute/91a17#BK2

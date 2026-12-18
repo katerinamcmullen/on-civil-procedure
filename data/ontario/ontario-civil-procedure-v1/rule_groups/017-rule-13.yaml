@@ -1,0 +1,116 @@
+rule_group_id: rule-group.rules-13
+authority_id: authority.rules-of-civil-procedure
+number: '13'
+title: INTERVENTION
+order: 17
+status: in_force
+official_locator: https://www.ontario.ca/laws/regulation/900194#BK108
+provisions:
+- number: '13.01'
+  title: Leave to Intervene as Added Party
+  order: 93
+  status: in_force
+  text: |-
+    13.01 (1) A person who is not a party to a proceeding may move for leave to intervene as an added party if the person claims,
+    (a) an interest in the subject matter of the proceeding;
+    (b) that the person may be adversely affected by a judgment in the proceeding; or
+    (c) that there exists between the person and one or more of the parties to the proceeding a question of law or fact in common with one or more of the questions in issue in the proceeding. R.R.O. 1990, Reg. 194, r. 13.01 (1).
+    (2) On the motion, the court shall consider whether the intervention will unduly delay or prejudice the determination of the rights of the parties to the proceeding and the court may add the person as a party to the proceeding and may make such order as is just. R.R.O. 1990, Reg. 194, r. 13.01 (2).
+  text_sha256: fb2928a86ed4e04bcba3c647c3c2cd77adfe7c11a421ff316df0fee117362b73
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK109
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 13.01 (1)
+    text: 13.01 (1) A person who is not a party to a proceeding may move for leave to intervene as an
+      added party if the person claims,
+    text_sha256: f3a543fc29915670e2d7a461c0e9b998b2ff1b8c549eb1e974491f80c9c53c5e
+    source_lines:
+    - 1
+  - key: subrule-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1
+    pinpoint: rule 13.01 (1) (a)
+    text: (a) an interest in the subject matter of the proceeding;
+    text_sha256: 759e077911b558224227311d199acab97f9a35691370a577cd813af672100f12
+    source_lines:
+    - 2
+  - key: subrule-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1
+    pinpoint: rule 13.01 (1) (b)
+    text: (b) that the person may be adversely affected by a judgment in the proceeding; or
+    text_sha256: 72a5fbfcfe718ff1f21ce1c0a57ee06683679e09416051885d156804afcd5a8c
+    source_lines:
+    - 3
+  - key: subrule-1.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-1
+    pinpoint: rule 13.01 (1) (c)
+    text: (c) that there exists between the person and one or more of the parties to the proceeding a
+      question of law or fact in common with one or more of the questions in issue in the proceeding.
+      R.R.O. 1990, Reg. 194, r. 13.01 (1).
+    text_sha256: 7c82e41966abe7ffd7fda03b9bbca7cfa72be1387e7c3086dbc2898529ce0628
+    source_lines:
+    - 4
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 13.01 (2)
+    text: (2) On the motion, the court shall consider whether the intervention will unduly delay or prejudice
+      the determination of the rights of the parties to the proceeding and the court may add the person
+      as a party to the proceeding and may make such order as is just. R.R.O. 1990, Reg. 194, r. 13.01
+      (2).
+    text_sha256: fe5a38335976aac71a4dcf5891cff28ea362a2137a93e0f7ee44179eb1fea14a
+    source_lines:
+    - 5
+- number: '13.02'
+  title: Leave to Intervene as Friend of the Court
+  order: 94
+  status: in_force
+  text: 13.02 Any person may, with leave of a judge or at the invitation of the presiding judge or associate
+    judge, and without becoming a party to the proceeding, intervene as a friend of the court for the
+    purpose of rendering assistance to the court by way of argument. R.R.O. 1990, Reg. 194, r. 13.02;
+    O. Reg. 186/10, s. 1; O. Reg. 711/20, s. 7; O. Reg. 383/21, s. 15.
+  text_sha256: a3067300c009ba2c6845228c70cb5189b5f834b729bb272ad515277111654628
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK110
+- number: '13.03'
+  title: Leave to Intervene in Divisional Court or Court of Appeal
+  order: 95
+  status: in_force
+  text: |-
+    13.03 (1) Leave to intervene in the Divisional Court as an added party or as a friend of the court may be granted by a panel of the court, the Chief Justice or Associate Chief Justice of the Superior Court of Justice or a judge designated by either of them. R.R.O. 1990, Reg. 194, r. 13.03 (1); O. Reg. 292/99, s. 4; O. Reg. 186/10, s. 2; O. Reg. 82/17, s. 16.
+    (2) Leave to intervene as an added party or as a friend of the court in the Court of Appeal may be granted by a panel of the court, the Chief Justice or Associate Chief Justice of Ontario or a judge designated by either of them. R.R.O. 1990, Reg. 194, r. 13.03 (2); O. Reg. 186/10, s. 2; O. Reg. 55/12, s. 1; O. Reg. 82/17, s. 16.
+  text_sha256: 64a92307c4b6b4cc27032ccdd05cdbe0bb53c785628e6d5257de898c1b25fb5a
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK111
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 13.03 (1)
+    text: 13.03 (1) Leave to intervene in the Divisional Court as an added party or as a friend of the
+      court may be granted by a panel of the court, the Chief Justice or Associate Chief Justice of the
+      Superior Court of Justice or a judge designated by either of them. R.R.O. 1990, Reg. 194, r. 13.03
+      (1); O. Reg. 292/99, s. 4; O. Reg. 186/10, s. 2; O. Reg. 82/17, s. 16.
+    text_sha256: f77148c23d303d7501c29f6804d2ee5c8baf9edf7d9e28af0d88495d22042b21
+    source_lines:
+    - 1
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 13.03 (2)
+    text: (2) Leave to intervene as an added party or as a friend of the court in the Court of Appeal
+      may be granted by a panel of the court, the Chief Justice or Associate Chief Justice of Ontario
+      or a judge designated by either of them. R.R.O. 1990, Reg. 194, r. 13.03 (2); O. Reg. 186/10, s.
+      2; O. Reg. 55/12, s. 1; O. Reg. 82/17, s. 16.
+    text_sha256: 31408901f4732d2402e65034684faa75096ff0466aebf88716ccd28e18312347
+    source_lines:
+    - 2
+as_of_date: 2026-09-01
+verified_on: 2026-09-03
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK108

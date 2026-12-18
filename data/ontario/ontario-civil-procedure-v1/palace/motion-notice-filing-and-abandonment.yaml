@@ -1,0 +1,69 @@
+issue_id: issue.motion-notice-filing-and-abandonment
+name: Motion-notice filing and abandonment
+scope: >-
+  The Rules 37.08 and 37.09 requirements for filing noticed and without-notice
+  motions, express or deemed abandonment, and the responding party's ordinary
+  immediate costs entitlement.
+aliases:
+  - Rule 37.08 filing motion notice and proof of service
+  - motion notice filed seven days before hearing
+  - Rule 37.09 abandoned motion
+  - motion not filed and no appearance deemed abandoned
+  - responding party costs forthwith after abandonment
+stages:
+  - filing a motion
+  - motion hearing
+  - abandoning a motion
+postures:
+  - a noticed motion must be filed with proof of service
+  - service of the notice is not required
+  - a moving party intends to abandon the motion
+  - a served notice was neither filed nor followed by attendance
+entry_cues:
+  - noticed motion filed in hearing court office
+  - seven days before hearing
+  - without-notice filing at or before hearing
+  - abandonment notice delivered
+  - deemed abandonment for no filing and no appearance
+  - responding party immediate motion costs
+governing_tests:
+  - Is the motion on notice or is service not required?
+  - Was the notice and proof filed at the required time and court office?
+  - Was an abandonment notice delivered?
+  - Were both filing and hearing attendance absent after service?
+  - Did the court order against deemed abandonment or ordinary costs?
+factual_forks:
+  - Noticed and without-notice motions have different filing times.
+  - Express abandonment uses a delivered notice.
+  - Deemed abandonment requires both non-filing and nonappearance.
+  - The court may displace deemed abandonment or the responding party's costs.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.motions-and-applications
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.motion-record-contents-and-supplemental-materials
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-37.08
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-37.09
+completeness_items:
+  - The noticed and without-notice filing branches in Rule 37.08.
+  - Express and deemed abandonment in subrules 37.09 (1) and (2).
+  - The responding party's costs entitlement and court-order exception in subrule 37.09 (3).
+limits:
+  - >-
+    This room does not decide whether service is required, filing or proof is
+    valid, abandonment occurred, a responding party was served, or costs are due.
+  - >-
+    It does not calculate the seven-day period, file or abandon a motion,
+    calculate or recover costs, predict an order, or cover filing systems,
+    external law, court rules, or official forms.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK373

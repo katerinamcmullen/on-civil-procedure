@@ -1,0 +1,65 @@
+issue_id: issue.central-east-electronic-filing-and-civil-compendium
+name: Central East electronic filing and civil compendium
+scope: >-
+  The Central East electronic-filing expectation, infeasibility route,
+  document-compliance consequence, over-25-page civil compendium, and shared
+  provincial filing and Case Center requirements.
+stages:
+  - filing and preparing hearing materials in Central East
+postures:
+  - a party can or cannot file electronically
+  - court documents may miss a timeline, format, or maximum length
+  - counsel files more than 25 pages of documentary evidence
+  - accepted material is being prepared for Case Center
+factual_forks:
+  - Electronic filing is expected unless it is infeasible.
+  - In-person filing requires an explanation of infeasibility.
+  - Non-compliant documents are not accepted or uploaded.
+  - More than 25 pages of documentary evidence triggers a focused compendium.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: affects
+    target_kind: issue
+    target_id: issue.provincial-civil-practice-direction-filing-boundary
+  - relation: affects
+    target_kind: issue
+    target_id: issue.provincial-electronic-document-naming
+  - relation: affects
+    target_kind: issue
+    target_id: issue.provincial-email-and-in-person-filing
+  - relation: affects
+    target_kind: issue
+    target_id: issue.case-center-scope-uploads-and-deadlines
+  - relation: affects
+    target_kind: issue
+    target_id: issue.case-center-format-compendium-and-file-distinction
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-east-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-east-pd-11-to-14
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-east-pd-20
+completeness_items:
+  - Electronic-filing expectation and explained in-person exception.
+  - Provincial naming, filing, and fee-payment context.
+  - Timeline, document-standard, and maximum-length consequences.
+  - Over-25-page evidence threshold, focused compendium, and hearing consequence.
+  - Provincial Case Center deadlines, included materials, and excluded materials.
+limits:
+  - >-
+    This room does not determine feasibility, document compliance, page count,
+    compendium relevance, filing acceptance, or whether a matter will be heard.
+  - >-
+    It does not name, prepare, file, accept, pay for, compile, upload, reject,
+    or hear material.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-for-the-central-east-region/#C_Filing_Court_Documents

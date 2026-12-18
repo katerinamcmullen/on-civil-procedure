@@ -1,0 +1,1679 @@
+rule_group_id: rule-group.rules-37
+authority_id: authority.rules-of-civil-procedure
+number: '37'
+title: MOTIONS — JURISDICTION AND PROCEDURE
+order: 46
+status: in_force
+official_locator: https://www.ontario.ca/laws/regulation/900194#BK365
+provisions:
+- number: '37.01'
+  title: Notice of Motion
+  order: 320
+  status: in_force
+  text: 37.01 A motion shall be made by a notice of motion (in Form 37A) unless the nature of the motion
+    or the circumstances make a notice of motion unnecessary or these rules provide otherwise. R.R.O.
+    1990, Reg. 194, r. 37.01; O. Reg. 322/24, s. 4; O. Reg. 3/26, s. 2.
+  text_sha256: d11dd959789580c2fefc16503e449b62fca61b7a64750638cd607db39d9a0c04
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK366
+- number: '37.02'
+  title: Jurisdiction to Hear a Motion
+  order: 321
+  status: in_force
+  text: |-
+    Jurisdiction of Judge
+    37.02 (1) A judge has jurisdiction to hear any motion in a proceeding. R.R.O. 1990, Reg. 194, r. 37.02 (1).
+    Jurisdiction of an Associate Judge
+    (2) An associate judge has jurisdiction to hear any motion in a proceeding, and has all the jurisdiction of a judge in respect of a motion, except a motion,
+    (a) where the power to grant the relief sought is conferred expressly on a judge by a statute or rule;
+    (b) to set aside, vary or amend an order of a judge;
+    (c) to abridge or extend a time prescribed by an order that an associate judge could not have made;
+    (d) for judgment on consent in favour of or against a party under disability;
+    (e) relating to the liberty of the subject;
+    (f) under section 4 or 5 of the Judicial Review Procedure Act; or
+    (g) in an appeal. R.R.O. 1990, Reg. 194, r. 37.02 (2); O. Reg. 711/20, s. 7; O. Reg. 383/21, s. 15.
+    Jurisdiction of Registrar
+    (3) The registrar shall make an order granting the relief sought on a motion for an order on consent, if,
+    (a) the consent of all parties (including the consent of any party to be added, deleted or substituted) is filed;
+    (b) the consent states that no party affected by the order is under disability; and
+    (c) the order sought is for,
+    (i) amendment of a pleading, notice of application or notice of motion,
+    (ii) addition, deletion or substitution of a party,
+    (iii) removal of a lawyer as lawyer of record;
+    (iv) setting aside the noting of a party in default,
+    (v) setting aside a default judgment,
+    (vi) discharge of a certificate of pending litigation,
+    (vii) security for costs in a specified amount,
+    (viii) re-attendance of a witness to answer questions on an examination,
+    (ix) fulfilment of undertakings given on an examination, or
+    (x) dismissal of a proceeding, with or without costs. O. Reg. 19/03, s. 8; O. Reg. 575/07, s. 21.
+  text_sha256: 928dbd7d1b7133043605d3d259a51442664d1af1dc7ba4da73548f810a4b8c2b
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK367
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 37.02 (1)
+    heading: Jurisdiction of Judge
+    heading_source_line: 1
+    text: 37.02 (1) A judge has jurisdiction to hear any motion in a proceeding. R.R.O. 1990, Reg. 194,
+      r. 37.02 (1).
+    text_sha256: ad2ec825a5a18aad0051920620ac3f13609130e8c8598ed444c493b659ea9a0f
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 37.02 (2)
+    heading: Jurisdiction of an Associate Judge
+    heading_source_line: 3
+    text: (2) An associate judge has jurisdiction to hear any motion in a proceeding, and has all the
+      jurisdiction of a judge in respect of a motion, except a motion,
+    text_sha256: 7f8973f1b747cd89f76c445a8ebfe3906e9e8857cb389ed266bb3927893db325
+    source_lines:
+    - 4
+  - key: subrule-2.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-2
+    pinpoint: rule 37.02 (2) (a)
+    text: (a) where the power to grant the relief sought is conferred expressly on a judge by a statute
+      or rule;
+    text_sha256: 904f73f2906cc92ec524f91807be2b5ca167197f75fd79c7d317a4fcd1b3fb9c
+    source_lines:
+    - 5
+  - key: subrule-2.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-2
+    pinpoint: rule 37.02 (2) (b)
+    text: (b) to set aside, vary or amend an order of a judge;
+    text_sha256: 2710b8d2973d30e510a299940584d73a4d195307d26042820f2c3309a96260f8
+    source_lines:
+    - 6
+  - key: subrule-2.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-2
+    pinpoint: rule 37.02 (2) (c)
+    text: (c) to abridge or extend a time prescribed by an order that an associate judge could not have
+      made;
+    text_sha256: 3be5d7085c14f3296d4dbd72e2a7a1ffe13fc625a9f5b6eb00defe6bc9388a9a
+    source_lines:
+    - 7
+  - key: subrule-2.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-2
+    pinpoint: rule 37.02 (2) (d)
+    text: (d) for judgment on consent in favour of or against a party under disability;
+    text_sha256: 8c506c095706507156db991178f5ab2dca2214f0ea479096c1502e4e84133685
+    source_lines:
+    - 8
+  - key: subrule-2.clause-e
+    kind: clause
+    label: (e)
+    parent_key: subrule-2
+    pinpoint: rule 37.02 (2) (e)
+    text: (e) relating to the liberty of the subject;
+    text_sha256: d7aa399cbb3ee372e7f1c2fe2e28544195f917f2aa83bfe17ca50eb7c031aa9c
+    source_lines:
+    - 9
+  - key: subrule-2.clause-f
+    kind: clause
+    label: (f)
+    parent_key: subrule-2
+    pinpoint: rule 37.02 (2) (f)
+    text: (f) under section 4 or 5 of the Judicial Review Procedure Act; or
+    text_sha256: 1486b0e24e5def7455794aee78e7a1b13a989eac833f960404ed177af6a1da8e
+    source_lines:
+    - 10
+  - key: subrule-2.clause-g
+    kind: clause
+    label: (g)
+    parent_key: subrule-2
+    pinpoint: rule 37.02 (2) (g)
+    text: (g) in an appeal. R.R.O. 1990, Reg. 194, r. 37.02 (2); O. Reg. 711/20, s. 7; O. Reg. 383/21,
+      s. 15.
+    text_sha256: 0ec664b77abd9ab4c8c0687b1915bcbb87b4d5dec38a7403108e01151aa49a76
+    source_lines:
+    - 11
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 37.02 (3)
+    heading: Jurisdiction of Registrar
+    heading_source_line: 12
+    text: (3) The registrar shall make an order granting the relief sought on a motion for an order on
+      consent, if,
+    text_sha256: 322205ce2785f533bfc0ddfb4fcc7b6fff56e9f80ed3f4807ac4c571dfefdd11
+    source_lines:
+    - 13
+  - key: subrule-3.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-3
+    pinpoint: rule 37.02 (3) (a)
+    text: (a) the consent of all parties (including the consent of any party to be added, deleted or substituted)
+      is filed;
+    text_sha256: f7833d26d36fa5bda2aa8048641119611874bb1a0c21a53530137c7a486edc4b
+    source_lines:
+    - 14
+  - key: subrule-3.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-3
+    pinpoint: rule 37.02 (3) (b)
+    text: (b) the consent states that no party affected by the order is under disability; and
+    text_sha256: a90c313ab7db7947149eac0cd5d3ccb246a04e404e5732963521fac18d90fab7
+    source_lines:
+    - 15
+  - key: subrule-3.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-3
+    pinpoint: rule 37.02 (3) (c)
+    text: (c) the order sought is for,
+    text_sha256: 088fa35a58684849db21c950833305709109b730474e734fef430d711146cfb6
+    source_lines:
+    - 16
+  - key: subrule-3.clause-c.subclause-i
+    kind: subclause
+    label: (i)
+    parent_key: subrule-3.clause-c
+    pinpoint: rule 37.02 (3) (c) (i)
+    text: (i) amendment of a pleading, notice of application or notice of motion,
+    text_sha256: e5bfd51c6e0abdf6a851af95d589010826440320c289203fa258673086033a80
+    source_lines:
+    - 17
+  - key: subrule-3.clause-c.subclause-ii
+    kind: subclause
+    label: (ii)
+    parent_key: subrule-3.clause-c
+    pinpoint: rule 37.02 (3) (c) (ii)
+    text: (ii) addition, deletion or substitution of a party,
+    text_sha256: 2a3690c40893f06883597e30494b1b2d789f0b0481c4ec19ffe9ab78d9bf2426
+    source_lines:
+    - 18
+  - key: subrule-3.clause-c.subclause-iii
+    kind: subclause
+    label: (iii)
+    parent_key: subrule-3.clause-c
+    pinpoint: rule 37.02 (3) (c) (iii)
+    text: (iii) removal of a lawyer as lawyer of record;
+    text_sha256: 78cf03f66f341ee13699d91fdb48418d8f5b02bf4cb6216ab4968ffc3ae43418
+    source_lines:
+    - 19
+  - key: subrule-3.clause-c.subclause-iv
+    kind: subclause
+    label: (iv)
+    parent_key: subrule-3.clause-c
+    pinpoint: rule 37.02 (3) (c) (iv)
+    text: (iv) setting aside the noting of a party in default,
+    text_sha256: 77258a2076ca8acf1822d38e5b73901415ca60e897014133b88f39c022f1daa0
+    source_lines:
+    - 20
+  - key: subrule-3.clause-c.subclause-v
+    kind: subclause
+    label: (v)
+    parent_key: subrule-3.clause-c
+    pinpoint: rule 37.02 (3) (c) (v)
+    text: (v) setting aside a default judgment,
+    text_sha256: 9eb73f2c74db31c435277fa40f2770b404270a211551601df9acfb7ca020c2f7
+    source_lines:
+    - 21
+  - key: subrule-3.clause-c.subclause-vi
+    kind: subclause
+    label: (vi)
+    parent_key: subrule-3.clause-c
+    pinpoint: rule 37.02 (3) (c) (vi)
+    text: (vi) discharge of a certificate of pending litigation,
+    text_sha256: a9d82ae7fc435ece954870ec8341bfaf12ca7898dd462a145281dd57ea42ebd6
+    source_lines:
+    - 22
+  - key: subrule-3.clause-c.subclause-vii
+    kind: subclause
+    label: (vii)
+    parent_key: subrule-3.clause-c
+    pinpoint: rule 37.02 (3) (c) (vii)
+    text: (vii) security for costs in a specified amount,
+    text_sha256: 239af164763e6b64f7f8f07ca4aa983db1383ee7fce79cc727e3b980a5be943b
+    source_lines:
+    - 23
+  - key: subrule-3.clause-c.subclause-viii
+    kind: subclause
+    label: (viii)
+    parent_key: subrule-3.clause-c
+    pinpoint: rule 37.02 (3) (c) (viii)
+    text: (viii) re-attendance of a witness to answer questions on an examination,
+    text_sha256: 3431ced85fb7afbddd0451005e936d837d45b1f3b1b760c7726d943adbe6e337
+    source_lines:
+    - 24
+  - key: subrule-3.clause-c.subclause-ix
+    kind: subclause
+    label: (ix)
+    parent_key: subrule-3.clause-c
+    pinpoint: rule 37.02 (3) (c) (ix)
+    text: (ix) fulfilment of undertakings given on an examination, or
+    text_sha256: bab2c5064b4afb5bc6884d417bc7c78eec44f03c75b3625eb5fb443839e31fc7
+    source_lines:
+    - 25
+  - key: subrule-3.clause-c.subclause-x
+    kind: subclause
+    label: (x)
+    parent_key: subrule-3.clause-c
+    pinpoint: rule 37.02 (3) (c) (x)
+    text: (x) dismissal of a proceeding, with or without costs. O. Reg. 19/03, s. 8; O. Reg. 575/07, s.
+      21.
+    text_sha256: e2db7f23c80a7c61f351ef65c6a67e151628fcbb7b0a882eb05529aefad7dd21
+    source_lines:
+    - 26
+- number: '37.03'
+  title: Where Motions to be Brought
+  order: 322
+  status: in_force
+  text: 37.03 Unless the court orders otherwise, all motions shall be brought in the county where the
+    proceeding was commenced or to which it has been transferred under rule 13.1.02 and, if a motion is
+    to be heard in person, it shall be heard in that county. O. Reg. 689/20, s. 22.
+  text_sha256: e1584f9317f9bd77a0024ef12c16dd81476661c96d0505f19a5915972cadda4d
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK368
+- number: '37.04'
+  title: Motions — To Whom to be Made
+  order: 323
+  status: in_force
+  text: 37.04 A motion shall be made to the court if it is within the jurisdiction of an associate judge
+    or registrar and otherwise shall be made to a judge. R.R.O. 1990, Reg. 194, r. 37.04; O. Reg. 19/03,
+    s. 9; O. Reg. 711/20, s. 7; O. Reg. 383/21, s. 15.
+  text_sha256: 70f88dbd741dfd4d45edfa711b5bf29ddfd15727c55de89d50b1c8b648849cfa
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK369
+- number: '37.05'
+  title: Hearing Date for Motions
+  order: 324
+  status: in_force
+  text: |-
+    Where no practice direction
+    37.05 (1) At any place where no practice direction concerning the scheduling of motions is in effect, a motion may be set down for hearing on any day on which a judge or associate judge is scheduled to hear motions. O. Reg. 770/92, s. 10; O. Reg. 711/20, s. 7; O. Reg. 383/21, s. 15.
+    Exception, lengthy hearing
+    (2) If a lawyer estimates that the hearing of the motion will be more than two hours long, a hearing date shall be obtained from the registrar before the notice of motion is served. O. Reg. 770/92, s. 10; O. Reg. 575/07, s. 3.
+    Urgent motion
+    (3) An urgent motion may be set down for hearing on any day on which a judge or associate judge is scheduled to hear motions, even if a lawyer estimates that the hearing is likely to be more than two hours long. O. Reg. 770/92, s. 10; O. Reg. 575/07, s. 3; O. Reg. 711/20, s. 7; O. Reg. 383/21, s. 15.
+  text_sha256: c3399b3c71c0e43cce84c5d0310d40c870082e91727d69957604c283c9eaf1b7
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK370
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 37.05 (1)
+    heading: Where no practice direction
+    heading_source_line: 1
+    text: 37.05 (1) At any place where no practice direction concerning the scheduling of motions is in
+      effect, a motion may be set down for hearing on any day on which a judge or associate judge is scheduled
+      to hear motions. O. Reg. 770/92, s. 10; O. Reg. 711/20, s. 7; O. Reg. 383/21, s. 15.
+    text_sha256: 4a760c492dc16984445941e0e47f37697c7b0c3afcf11073da68b98a0b019db6
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 37.05 (2)
+    heading: Exception, lengthy hearing
+    heading_source_line: 3
+    text: (2) If a lawyer estimates that the hearing of the motion will be more than two hours long, a
+      hearing date shall be obtained from the registrar before the notice of motion is served. O. Reg.
+      770/92, s. 10; O. Reg. 575/07, s. 3.
+    text_sha256: 8eba5136d733f1365bf7dc80a7876c72b6eb578bc74031b1b566dee46772f761
+    source_lines:
+    - 4
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 37.05 (3)
+    heading: Urgent motion
+    heading_source_line: 5
+    text: (3) An urgent motion may be set down for hearing on any day on which a judge or associate judge
+      is scheduled to hear motions, even if a lawyer estimates that the hearing is likely to be more than
+      two hours long. O. Reg. 770/92, s. 10; O. Reg. 575/07, s. 3; O. Reg. 711/20, s. 7; O. Reg. 383/21,
+      s. 15.
+    text_sha256: 6c152b11a72e66ca84f76087cfaa509bb1d4a6b3ff7ee43038ec33d21ace9779
+    source_lines:
+    - 6
+- number: '37.06'
+  title: Content of Notice
+  order: 325
+  status: in_force
+  text: |-
+    37.06 Every notice of motion shall,
+    (a) state the precise relief sought;
+    (b) state the grounds to be argued, including a reference to any statutory provision or rule to be relied on; and
+    (c) list the documentary evidence to be used at the hearing of the motion. R.R.O. 1990, Reg. 194, r. 37.06; O. Reg. 3/26, s. 3.
+  text_sha256: 355b9e5d58100eca965d73b7bdf8fbbc485254e356c3d204a734582a20d3c394
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK371
+  root_source_lines:
+  - 1
+  passages:
+  - key: clause-a
+    kind: clause
+    label: (a)
+    pinpoint: rule 37.06 (a)
+    text: (a) state the precise relief sought;
+    text_sha256: 1029827ac057e5b16cd2c94de68c3397f12e2ea8b82c941c36a0e853827344ef
+    source_lines:
+    - 2
+  - key: clause-b
+    kind: clause
+    label: (b)
+    pinpoint: rule 37.06 (b)
+    text: (b) state the grounds to be argued, including a reference to any statutory provision or rule
+      to be relied on; and
+    text_sha256: 5e0cf7b2ff3f56a8cfacd58d07145db139b6d16031ba9a4130f6d767ef636144
+    source_lines:
+    - 3
+  - key: clause-c
+    kind: clause
+    label: (c)
+    pinpoint: rule 37.06 (c)
+    text: (c) list the documentary evidence to be used at the hearing of the motion. R.R.O. 1990, Reg.
+      194, r. 37.06; O. Reg. 3/26, s. 3.
+    text_sha256: f579303dcd4a95047b0f4d4ab6008bc812856dccfac3aa918e4afbe50e21c4d0
+    source_lines:
+    - 4
+- number: '37.07'
+  title: Service of Notice
+  order: 326
+  status: in_force
+  text: |-
+    Required as General Rule
+    37.07 (1) The notice of motion shall be served on any party or other person who will be affected by the order sought, unless these rules provide otherwise. R.R.O. 1990, Reg. 194, r. 37.07 (1); O. Reg. 260/05, s. 9 (1).
+    Where Not Required
+    (2) Where the nature of the motion or the circumstances render service of the notice of motion impracticable or unnecessary, the court may make an order without notice. R.R.O. 1990, Reg. 194, r. 37.07 (2).
+    (3) Where the delay necessary to effect service might entail serious consequences, the court may make an interim order without notice. R.R.O. 1990, Reg. 194, r. 37.07 (3).
+    (4) Unless the court orders or these rules provide otherwise, an order made without notice to a party or other person affected by the order shall be served on the party or other person, together with a copy of the notice of motion and all affidavits and other documents used at the hearing of the motion. O. Reg. 219/91, s. 3; O. Reg. 260/05, s. 9 (2).
+    Where Notice Ought to Have Been Served
+    (5) Where it appears to the court that the notice of motion ought to have been served on a person who has not been served, the court may,
+    (a) dismiss the motion or dismiss it only against the person who was not served;
+    (b) adjourn the motion and direct that the notice of motion be served on the person; or
+    (c) direct that any order made on the motion be served on the person. R.R.O. 1990, Reg. 194, r. 37.07 (5).
+    Minimum Notice Period
+    (6) Where a motion is made on notice, the notice of motion shall be served at least seven days before the date on which the motion is to be heard. R.R.O. 1990, Reg. 194, r. 37.07 (6); O. Reg. 171/98, s. 12; O. Reg. 438/08, s. 33.
+  text_sha256: 9337751de59245ecf0c8b86ac0b94aea45e5b5f60429a5f28f3755b12919931b
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK372
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 37.07 (1)
+    heading: Required as General Rule
+    heading_source_line: 1
+    text: 37.07 (1) The notice of motion shall be served on any party or other person who will be affected
+      by the order sought, unless these rules provide otherwise. R.R.O. 1990, Reg. 194, r. 37.07 (1);
+      O. Reg. 260/05, s. 9 (1).
+    text_sha256: b0b2e4e7adad184d1244b926779ac7621571cd7de126024558033abd0c4d73f4
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 37.07 (2)
+    heading: Where Not Required
+    heading_source_line: 3
+    text: (2) Where the nature of the motion or the circumstances render service of the notice of motion
+      impracticable or unnecessary, the court may make an order without notice. R.R.O. 1990, Reg. 194,
+      r. 37.07 (2).
+    text_sha256: 8914cf3b5ba7418e91cd17743a032b348526c9ab2bdd2aae8299dc1ea3d03848
+    source_lines:
+    - 4
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 37.07 (3)
+    text: (3) Where the delay necessary to effect service might entail serious consequences, the court
+      may make an interim order without notice. R.R.O. 1990, Reg. 194, r. 37.07 (3).
+    text_sha256: 66d4a79212870b5620b16acf25b4217e9e2f331a8cf147764edc3fe037337a0e
+    source_lines:
+    - 5
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 37.07 (4)
+    text: (4) Unless the court orders or these rules provide otherwise, an order made without notice to
+      a party or other person affected by the order shall be served on the party or other person, together
+      with a copy of the notice of motion and all affidavits and other documents used at the hearing of
+      the motion. O. Reg. 219/91, s. 3; O. Reg. 260/05, s. 9 (2).
+    text_sha256: 52b46f18aa78ae168bc855f19b6f807e88e665e22d222540a029d1a1e735422d
+    source_lines:
+    - 6
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 37.07 (5)
+    heading: Where Notice Ought to Have Been Served
+    heading_source_line: 7
+    text: (5) Where it appears to the court that the notice of motion ought to have been served on a person
+      who has not been served, the court may,
+    text_sha256: 7ba6228d5ce43c58a9fd4a088c2bc22b287c5d0f679dcb66715336b3f8ec1364
+    source_lines:
+    - 8
+  - key: subrule-5.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-5
+    pinpoint: rule 37.07 (5) (a)
+    text: (a) dismiss the motion or dismiss it only against the person who was not served;
+    text_sha256: 3760d1368190936907b06e3e5362e395643e943487848aab9a8a81111218c701
+    source_lines:
+    - 9
+  - key: subrule-5.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-5
+    pinpoint: rule 37.07 (5) (b)
+    text: (b) adjourn the motion and direct that the notice of motion be served on the person; or
+    text_sha256: 2cc2f2d4171d9e152315869de2b0a4ba3104ad9c826e7d7adf0598c0a8c23c99
+    source_lines:
+    - 10
+  - key: subrule-5.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-5
+    pinpoint: rule 37.07 (5) (c)
+    text: (c) direct that any order made on the motion be served on the person. R.R.O. 1990, Reg. 194,
+      r. 37.07 (5).
+    text_sha256: 29d6b8754224ca63b2c38fba02d81342492dcb251daf4d21cb3a067c42ddb598
+    source_lines:
+    - 11
+  - key: subrule-6
+    kind: subrule
+    label: (6)
+    pinpoint: rule 37.07 (6)
+    heading: Minimum Notice Period
+    heading_source_line: 12
+    text: (6) Where a motion is made on notice, the notice of motion shall be served at least seven days
+      before the date on which the motion is to be heard. R.R.O. 1990, Reg. 194, r. 37.07 (6); O. Reg.
+      171/98, s. 12; O. Reg. 438/08, s. 33.
+    text_sha256: 2ac7370485d5216fd7672c496399d837b9bdee6c1ef4bf25ce58ce9e14970b99
+    source_lines:
+    - 13
+- number: '37.08'
+  title: Filing of Notice of Motion
+  order: 327
+  status: in_force
+  text: |-
+    37.08 (1) Where a motion is made on notice, the notice of motion shall be filed with proof of service at least seven days before the hearing date in the court office where the motion is to be heard. R.R.O. 1990, Reg. 194, r. 37.08 (1); O. Reg. 171/98, s. 13; O. Reg. 438/08, s. 34.
+    (2) Where service of the notice of motion is not required, it shall be filed at or before the hearing. R.R.O. 1990, Reg. 194, r. 37.08 (2).
+  text_sha256: dfeeeae329621c6eaa9d1ed05eb74a6f6b7903d2a045ec2fe377792e8d29c07e
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK373
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 37.08 (1)
+    text: 37.08 (1) Where a motion is made on notice, the notice of motion shall be filed with proof of
+      service at least seven days before the hearing date in the court office where the motion is to be
+      heard. R.R.O. 1990, Reg. 194, r. 37.08 (1); O. Reg. 171/98, s. 13; O. Reg. 438/08, s. 34.
+    text_sha256: 6e80836b3892fee3b053699c7899e2934894979964b9c69a3cd3fd162e34074d
+    source_lines:
+    - 1
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 37.08 (2)
+    text: (2) Where service of the notice of motion is not required, it shall be filed at or before the
+      hearing. R.R.O. 1990, Reg. 194, r. 37.08 (2).
+    text_sha256: f41496fe50f62d8c78cc245fbf9a3fef0d33e52b4995253fff5da139d26a4df0
+    source_lines:
+    - 2
+- number: '37.09'
+  title: Abandoned Motions
+  order: 328
+  status: in_force
+  text: |-
+    37.09 (1) A party who makes a motion may abandon it by delivering a notice of abandonment. R.R.O. 1990, Reg. 194, r. 37.09 (1).
+    (2) A party who serves a notice of motion and does not file it or appear at the hearing shall be deemed to have abandoned the motion unless the court orders otherwise. R.R.O. 1990, Reg. 194, r. 37.09 (2).
+    (3) Where a motion is abandoned or is deemed to have been abandoned, a responding party on whom the notice of motion was served is entitled to the costs of the motion forthwith, unless the court orders otherwise. R.R.O. 1990, Reg. 194, r. 37.09 (3).
+  text_sha256: 863bdca2ee3f35228f9f5143559d054218a3f2e6021f8bd188d9c7c036bf610a
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK374
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 37.09 (1)
+    text: 37.09 (1) A party who makes a motion may abandon it by delivering a notice of abandonment. R.R.O.
+      1990, Reg. 194, r. 37.09 (1).
+    text_sha256: 9e213e03384d4ea1d2779559da23636ec079b4520ddfc8e51c45694d335dfeee
+    source_lines:
+    - 1
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 37.09 (2)
+    text: (2) A party who serves a notice of motion and does not file it or appear at the hearing shall
+      be deemed to have abandoned the motion unless the court orders otherwise. R.R.O. 1990, Reg. 194,
+      r. 37.09 (2).
+    text_sha256: 35d55a5debbf5af98812cb23bf6d9b658ae2f5fc5623c8a52d653ab5760e5870
+    source_lines:
+    - 2
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 37.09 (3)
+    text: (3) Where a motion is abandoned or is deemed to have been abandoned, a responding party on whom
+      the notice of motion was served is entitled to the costs of the motion forthwith, unless the court
+      orders otherwise. R.R.O. 1990, Reg. 194, r. 37.09 (3).
+    text_sha256: 89643151112e5d7d4511eb7d10ec3912421b5311d85a9d4aee3f1659eef9691d
+    source_lines:
+    - 3
+- number: '37.10'
+  title: Material for Use on Motions
+  order: 329
+  status: in_force
+  text: |-
+    Where Motion Record Required
+    37.10 (1) Where a motion is made on notice, the moving party shall, unless the court orders otherwise before or at the hearing of the motion, serve a motion record on every other party to the motion and file it, with proof of service, in the court office where the motion is to be heard, at least seven days before the hearing, and the court file shall not be placed before the judge or associate judge hearing the motion unless he or she requests it or a party requisitions it. R.R.O. 1990, Reg. 194, r. 37.10 (1); O. Reg. 171/98, s. 14 (1); O. Reg. 438/08, s. 35 (1); O. Reg. 711/20, s. 7; O. Reg. 383/21, s. 15.
+    Contents of Motion Record
+    (2) The motion record shall contain, in consecutively numbered pages arranged in the following order,
+    (a) a table of contents describing each document, including each exhibit, by its nature and date and, in the case of an exhibit, by exhibit number or letter;
+    (b) a copy of the notice of motion;
+    (c) a copy of all affidavits and other material served by any party for use on the motion;
+    (d) a list of all relevant transcripts of evidence in chronological order, but not necessarily the transcripts themselves; and
+    (e) a copy of any other material in the court file that is necessary for the hearing of the motion. R.R.O. 1990, Reg. 194, r. 37.10 (2).
+    Responding Party’s Motion Record
+    (3) Where a motion record is served a responding party who is of the opinion that it is incomplete may serve on every other party, and file, with proof of service, in the court office where the motion is to be heard, at least four days before the hearing, a responding party’s motion record containing, in consecutively numbered pages arranged in the following order,
+    (a) a table of contents describing each document, including each exhibit, by its nature and date and, in the case of an exhibit, by exhibit number or letter; and
+    (b) a copy of any material to be used by the responding party on the motion and not included in the motion record. R.R.O. 1990, Reg. 194, r. 37.10 (3); O. Reg. 171/98, s. 14 (2); O. Reg. 438/08, s. 35 (2).
+    Material may be Filed as Part of Record
+    (4) A notice of motion and any other material served by a party for use on a motion may be filed, together with proof of service, as part of the party’s motion record and need not be filed separately. R.R.O. 1990, Reg. 194, r. 37.10 (4).
+    Transcript of Evidence
+    (5) A party who intends to refer to a transcript of evidence at the hearing of a motion shall file a copy of the transcript as provided by rule 34.18. R.R.O. 1990, Reg. 194, r. 37.10 (5).
+    Factum
+    (6) A party may serve on every other party a factum that meets the requirements of rule 4.06.1. O. Reg. 14/04, s. 18; O. Reg. 300/24, s. 8.
+    (7) The moving party’s factum, if any, shall be served and filed with proof of service in the court office where the motion is to be heard at least seven days before the hearing. O. Reg. 394/09, s. 15 (1).
+    (8) The responding party’s factum, if any, shall be served and filed with proof of service in the court office where the motion is to be heard at least four days before the hearing. O. Reg. 394/09, s. 15 (2).
+    (9) Revoked: O. Reg. 394/09, s. 15 (3).
+    Refusals and Undertakings Chart
+    (10) On a motion to compel answers or to have undertakings given on an examination or cross-examination satisfied,
+    (a) the moving party shall serve on every other party to the motion and file with proof of service, in the court office where the motion is to be heard, at least seven days before the hearing, a refusals and undertakings chart (Form 37C) that sets out,
+    (i) the issue that is the subject of the refusal or undertaking and its connection to the pleadings or affidavit,
+    (ii) the question number and a reference to the page of the transcript where the question appears, and
+    (iii) the exact words of the question; and
+    (b) the responding party shall serve on the moving party and every other party to the motion and file with proof of service, in the court office where the motion is to be heard, at least four days before the hearing, a copy of the undertakings and refusals chart that was served by the moving party completed so as to show,
+    (i) the answer provided, or
+    (ii) the basis for the refusal to answer the question or satisfy the undertaking. O. Reg. 132/04, s. 8; O. Reg. 438/08, s. 35 (5, 6); O. Reg. 3/26, s. 4.
+  text_sha256: bb70d6cc6946d4f691685578108eb38754dbc524b5d3b6fc772655d4b5563a4a
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK375
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 37.10 (1)
+    heading: Where Motion Record Required
+    heading_source_line: 1
+    text: 37.10 (1) Where a motion is made on notice, the moving party shall, unless the court orders
+      otherwise before or at the hearing of the motion, serve a motion record on every other party to
+      the motion and file it, with proof of service, in the court office where the motion is to be heard,
+      at least seven days before the hearing, and the court file shall not be placed before the judge
+      or associate judge hearing the motion unless he or she requests it or a party requisitions it. R.R.O.
+      1990, Reg. 194, r. 37.10 (1); O. Reg. 171/98, s. 14 (1); O. Reg. 438/08, s. 35 (1); O. Reg. 711/20,
+      s. 7; O. Reg. 383/21, s. 15.
+    text_sha256: 0227753f5082b9fad5735f279786adf0b1f08b2d0b3ac55450d82fbda83b06fa
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 37.10 (2)
+    heading: Contents of Motion Record
+    heading_source_line: 3
+    text: (2) The motion record shall contain, in consecutively numbered pages arranged in the following
+      order,
+    text_sha256: 97696f3e52394c10442aecc44d38c458240576447453a7b7182707486e044b1f
+    source_lines:
+    - 4
+  - key: subrule-2.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-2
+    pinpoint: rule 37.10 (2) (a)
+    text: (a) a table of contents describing each document, including each exhibit, by its nature and
+      date and, in the case of an exhibit, by exhibit number or letter;
+    text_sha256: 45f892c1fc377f3dab3869d28167ff5d5264780d32bcc5d26c72106f10240c12
+    source_lines:
+    - 5
+  - key: subrule-2.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-2
+    pinpoint: rule 37.10 (2) (b)
+    text: (b) a copy of the notice of motion;
+    text_sha256: 2ec5dfdfeb25c960701f8eb4cb64a59212033c6378a962be1efe8984a9a6bc2f
+    source_lines:
+    - 6
+  - key: subrule-2.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-2
+    pinpoint: rule 37.10 (2) (c)
+    text: (c) a copy of all affidavits and other material served by any party for use on the motion;
+    text_sha256: c385ef79d0f8f4b5b5f36e71ef7138a61cb48b74c1b36e187d2649159556ce35
+    source_lines:
+    - 7
+  - key: subrule-2.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-2
+    pinpoint: rule 37.10 (2) (d)
+    text: (d) a list of all relevant transcripts of evidence in chronological order, but not necessarily
+      the transcripts themselves; and
+    text_sha256: d41d7460a73494e635e40a962ea86ca2931bc5fcd379f6b3ede2038b11a16328
+    source_lines:
+    - 8
+  - key: subrule-2.clause-e
+    kind: clause
+    label: (e)
+    parent_key: subrule-2
+    pinpoint: rule 37.10 (2) (e)
+    text: (e) a copy of any other material in the court file that is necessary for the hearing of the
+      motion. R.R.O. 1990, Reg. 194, r. 37.10 (2).
+    text_sha256: 71284ce9bfebafc7d065e436884449165191862aa3a4f07c391fd41eccbb4f2b
+    source_lines:
+    - 9
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 37.10 (3)
+    heading: Responding Party’s Motion Record
+    heading_source_line: 10
+    text: (3) Where a motion record is served a responding party who is of the opinion that it is incomplete
+      may serve on every other party, and file, with proof of service, in the court office where the motion
+      is to be heard, at least four days before the hearing, a responding party’s motion record containing,
+      in consecutively numbered pages arranged in the following order,
+    text_sha256: 2a39e6a76a902d21a74dd0f93ce7e9d26ce6b24b2da2e39cd0bbc760c9f2709a
+    source_lines:
+    - 11
+  - key: subrule-3.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-3
+    pinpoint: rule 37.10 (3) (a)
+    text: (a) a table of contents describing each document, including each exhibit, by its nature and
+      date and, in the case of an exhibit, by exhibit number or letter; and
+    text_sha256: 19ca88a89b3ebecb6f57aaf579e65df6290e3bd81c5e0987c447274dee0d523c
+    source_lines:
+    - 12
+  - key: subrule-3.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-3
+    pinpoint: rule 37.10 (3) (b)
+    text: (b) a copy of any material to be used by the responding party on the motion and not included
+      in the motion record. R.R.O. 1990, Reg. 194, r. 37.10 (3); O. Reg. 171/98, s. 14 (2); O. Reg. 438/08,
+      s. 35 (2).
+    text_sha256: 31934d6a28ddc295662341c1eb548b2a8859a64cbe5fdbacda3d3bd4e6d02206
+    source_lines:
+    - 13
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 37.10 (4)
+    heading: Material may be Filed as Part of Record
+    heading_source_line: 14
+    text: (4) A notice of motion and any other material served by a party for use on a motion may be filed,
+      together with proof of service, as part of the party’s motion record and need not be filed separately.
+      R.R.O. 1990, Reg. 194, r. 37.10 (4).
+    text_sha256: 71d2e6d4f63d916a01432ce2e1784b449c7f4c9952806b9bbfcd1d0440c5f088
+    source_lines:
+    - 15
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 37.10 (5)
+    heading: Transcript of Evidence
+    heading_source_line: 16
+    text: (5) A party who intends to refer to a transcript of evidence at the hearing of a motion shall
+      file a copy of the transcript as provided by rule 34.18. R.R.O. 1990, Reg. 194, r. 37.10 (5).
+    text_sha256: 2cfbb04d0851adeb13bc9cdf91760a95234b136571d3415ec174d5d2af7e3fb7
+    source_lines:
+    - 17
+  - key: subrule-6
+    kind: subrule
+    label: (6)
+    pinpoint: rule 37.10 (6)
+    heading: Factum
+    heading_source_line: 18
+    text: (6) A party may serve on every other party a factum that meets the requirements of rule 4.06.1.
+      O. Reg. 14/04, s. 18; O. Reg. 300/24, s. 8.
+    text_sha256: cbc3a15d2fde7d86d5de002a1fda78d883ef874c6aefd485dc72b5ce5769ced4
+    source_lines:
+    - 19
+  - key: subrule-7
+    kind: subrule
+    label: (7)
+    pinpoint: rule 37.10 (7)
+    text: (7) The moving party’s factum, if any, shall be served and filed with proof of service in the
+      court office where the motion is to be heard at least seven days before the hearing. O. Reg. 394/09,
+      s. 15 (1).
+    text_sha256: 180dac005a34acaa3f874d7eccb9ddc2450fddecfe8a1993f57dadd851c38255
+    source_lines:
+    - 20
+  - key: subrule-8
+    kind: subrule
+    label: (8)
+    pinpoint: rule 37.10 (8)
+    text: (8) The responding party’s factum, if any, shall be served and filed with proof of service in
+      the court office where the motion is to be heard at least four days before the hearing. O. Reg.
+      394/09, s. 15 (2).
+    text_sha256: 6d1c2af8ed9a62d227e274fde85519b2e65ac080d3004c46d81cbb91ec365d70
+    source_lines:
+    - 21
+  - key: subrule-9
+    kind: subrule
+    label: (9)
+    pinpoint: rule 37.10 (9)
+    text: '(9) Revoked: O. Reg. 394/09, s. 15 (3).'
+    text_sha256: e374d80de558e2686572a1e7b3d78fdd4ac729e4fbf59781d3a861690f7835ef
+    source_lines:
+    - 22
+  - key: subrule-10
+    kind: subrule
+    label: (10)
+    pinpoint: rule 37.10 (10)
+    heading: Refusals and Undertakings Chart
+    heading_source_line: 23
+    text: (10) On a motion to compel answers or to have undertakings given on an examination or cross-examination
+      satisfied,
+    text_sha256: 22535bbf277af2df1e0c7c23045e66eeb77a09052d0bacbf61000662eeabddf3
+    source_lines:
+    - 24
+  - key: subrule-10.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-10
+    pinpoint: rule 37.10 (10) (a)
+    text: (a) the moving party shall serve on every other party to the motion and file with proof of service,
+      in the court office where the motion is to be heard, at least seven days before the hearing, a refusals
+      and undertakings chart (Form 37C) that sets out,
+    text_sha256: bc0b66149e5f96795b8383ab86ba04aa5ca3f5efc7e2620bf57ff1a415d68cb8
+    source_lines:
+    - 25
+  - key: subrule-10.clause-a.subclause-i
+    kind: subclause
+    label: (i)
+    parent_key: subrule-10.clause-a
+    pinpoint: rule 37.10 (10) (a) (i)
+    text: (i) the issue that is the subject of the refusal or undertaking and its connection to the pleadings
+      or affidavit,
+    text_sha256: ae094ec51f2b465d185d156296e68ddda0283ff2f043aec1c265098f3b0b7994
+    source_lines:
+    - 26
+  - key: subrule-10.clause-a.subclause-ii
+    kind: subclause
+    label: (ii)
+    parent_key: subrule-10.clause-a
+    pinpoint: rule 37.10 (10) (a) (ii)
+    text: (ii) the question number and a reference to the page of the transcript where the question appears,
+      and
+    text_sha256: 9d2d60a869fa0e6a99612564552aafd64fe0539f04eb8ef06f1a3526a86cd22c
+    source_lines:
+    - 27
+  - key: subrule-10.clause-a.subclause-iii
+    kind: subclause
+    label: (iii)
+    parent_key: subrule-10.clause-a
+    pinpoint: rule 37.10 (10) (a) (iii)
+    text: (iii) the exact words of the question; and
+    text_sha256: 8d21b6208d1e579ce4ed861b9d3bec55511d684d951d0d8cfe49d09111e5d46d
+    source_lines:
+    - 28
+  - key: subrule-10.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-10
+    pinpoint: rule 37.10 (10) (b)
+    text: (b) the responding party shall serve on the moving party and every other party to the motion
+      and file with proof of service, in the court office where the motion is to be heard, at least four
+      days before the hearing, a copy of the undertakings and refusals chart that was served by the moving
+      party completed so as to show,
+    text_sha256: 5e091ee5141a5e0c7b99063b5b0d73132d8e167bc334ed8fe0fbab7f43a9f860
+    source_lines:
+    - 29
+  - key: subrule-10.clause-b.subclause-i
+    kind: subclause
+    label: (i)
+    parent_key: subrule-10.clause-b
+    pinpoint: rule 37.10 (10) (b) (i)
+    text: (i) the answer provided, or
+    text_sha256: 65bc1b390b1d986a706ae498bbf300f5c6d59987b75b51bc4c33004cd16f1279
+    source_lines:
+    - 30
+  - key: subrule-10.clause-b.subclause-ii
+    kind: subclause
+    label: (ii)
+    parent_key: subrule-10.clause-b
+    pinpoint: rule 37.10 (10) (b) (ii)
+    text: (ii) the basis for the refusal to answer the question or satisfy the undertaking. O. Reg. 132/04,
+      s. 8; O. Reg. 438/08, s. 35 (5, 6); O. Reg. 3/26, s. 4.
+    text_sha256: 0ac5e439f185278c0a3fdbe778960d13d9d74b7d7cc79aaf85bb7bbb49289b60
+    source_lines:
+    - 31
+- number: 37.10.1
+  title: Confirmation of Motion
+  order: 330
+  status: in_force
+  text: |-
+    37.10.1 (1) A party who makes a motion on notice to another party shall confer or attempt to confer with the other party and shall, not later than 2 p.m. five days before the hearing date,
+    (a) give the registrar a confirmation of motion (Form 37B) by,
+    (i) sending it by email to the court office, or
+    (ii) leaving it at the court office; and
+    (b) send a copy of the confirmation of motion to the other party by email. O. Reg. 537/18, s. 7 (1); O. Reg. 689/20, s. 23 (1); O. Reg. 383/21, s. 4; O. Reg. 224/22, s. 2 (1, 3).
+    Failure to Send Copy of Confirmation
+    (2) If a party fails to send a copy of the confirmation of motion to a responding party in accordance with clause (1) (b), the responding party may, not later than 10 a.m. four days before the hearing date,
+    (a) give the registrar a confirmation of motion (Form 37B) by,
+    (i) sending it by email to the court office, or
+    (ii) leaving it at the court office; and
+    (b) send a copy of the confirmation of motion to the moving party by email. O. Reg. 537/18, s. 7 (1); O. Reg. 689/20, s. 23 (2); O. Reg. 383/21, s. 4; O. Reg. 224/22, s. 2 (2, 3).
+    Duty to Update
+    (3) A party who has given a confirmation of motion and later determines that the confirmation is no longer correct shall immediately,
+    (a) give the registrar a corrected confirmation of motion (Form 37B) by,
+    (i) sending it by email to the court office, or
+    (ii) leaving it at the court office; and
+    (b) send a copy of the corrected confirmation of motion to the other party by email. O. Reg. 14/04, s. 19; O. Reg. 689/20, s. 23 (3); O. Reg. 383/21, s. 4; O. Reg. 224/22, s. 2 (3).
+    Effect of Failure to Confirm
+    (4) If no confirmation is given under subrule (1), the motion shall not be heard and is deemed to have been abandoned, unless the court orders otherwise. O. Reg. 537/18, s. 7 (2).
+    Costs
+    (5) If a motion is deemed to have been abandoned under subrule (4) and the responding party gave a confirmation of motion in accordance with subrule (2), the responding party may be heard on the costs of the abandoned motion on the hearing date scheduled for the abandoned motion. O. Reg. 537/18, s. 7 (2).
+  text_sha256: 53af5068ba3f3c1e97b9fba02ab94f902725104e9abe1fe578c2dde356327d5f
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK376
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 37.10.1 (1)
+    text: 37.10.1 (1) A party who makes a motion on notice to another party shall confer or attempt to
+      confer with the other party and shall, not later than 2 p.m. five days before the hearing date,
+    text_sha256: 1bd002e3907b6b6d99cbc66890ece70070ed5a5eb8436a1d6f99616fdf8a04ca
+    source_lines:
+    - 1
+  - key: subrule-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1
+    pinpoint: rule 37.10.1 (1) (a)
+    text: (a) give the registrar a confirmation of motion (Form 37B) by,
+    text_sha256: 9ea3e23e38a3db1ddadd918846a59687434b8432dbce723aa9b062a6b6761724
+    source_lines:
+    - 2
+  - key: subrule-1.clause-a.subclause-i
+    kind: subclause
+    label: (i)
+    parent_key: subrule-1.clause-a
+    pinpoint: rule 37.10.1 (1) (a) (i)
+    text: (i) sending it by email to the court office, or
+    text_sha256: dc4eec1cf6d8c5d39301fcaf2de5fd631612f37e83365fc76210404a45747f31
+    source_lines:
+    - 3
+  - key: subrule-1.clause-a.subclause-ii
+    kind: subclause
+    label: (ii)
+    parent_key: subrule-1.clause-a
+    pinpoint: rule 37.10.1 (1) (a) (ii)
+    text: (ii) leaving it at the court office; and
+    text_sha256: 73a8dd9e143fc0e484adcea90410e0335936579302e36bfe0bd0d4007d5b7d4f
+    source_lines:
+    - 4
+  - key: subrule-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1
+    pinpoint: rule 37.10.1 (1) (b)
+    text: (b) send a copy of the confirmation of motion to the other party by email. O. Reg. 537/18, s.
+      7 (1); O. Reg. 689/20, s. 23 (1); O. Reg. 383/21, s. 4; O. Reg. 224/22, s. 2 (1, 3).
+    text_sha256: cc65aed489a60657c390b3a657f583b882ad6dd3c1423dc52c20e5366729ed23
+    source_lines:
+    - 5
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 37.10.1 (2)
+    heading: Failure to Send Copy of Confirmation
+    heading_source_line: 6
+    text: (2) If a party fails to send a copy of the confirmation of motion to a responding party in accordance
+      with clause (1) (b), the responding party may, not later than 10 a.m. four days before the hearing
+      date,
+    text_sha256: 3a0171651755976b6e894c5a289612bf21db6e4920492e91230bcb51b2b6f62d
+    source_lines:
+    - 7
+  - key: subrule-2.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-2
+    pinpoint: rule 37.10.1 (2) (a)
+    text: (a) give the registrar a confirmation of motion (Form 37B) by,
+    text_sha256: 9ea3e23e38a3db1ddadd918846a59687434b8432dbce723aa9b062a6b6761724
+    source_lines:
+    - 8
+  - key: subrule-2.clause-a.subclause-i
+    kind: subclause
+    label: (i)
+    parent_key: subrule-2.clause-a
+    pinpoint: rule 37.10.1 (2) (a) (i)
+    text: (i) sending it by email to the court office, or
+    text_sha256: dc4eec1cf6d8c5d39301fcaf2de5fd631612f37e83365fc76210404a45747f31
+    source_lines:
+    - 9
+  - key: subrule-2.clause-a.subclause-ii
+    kind: subclause
+    label: (ii)
+    parent_key: subrule-2.clause-a
+    pinpoint: rule 37.10.1 (2) (a) (ii)
+    text: (ii) leaving it at the court office; and
+    text_sha256: 73a8dd9e143fc0e484adcea90410e0335936579302e36bfe0bd0d4007d5b7d4f
+    source_lines:
+    - 10
+  - key: subrule-2.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-2
+    pinpoint: rule 37.10.1 (2) (b)
+    text: (b) send a copy of the confirmation of motion to the moving party by email. O. Reg. 537/18,
+      s. 7 (1); O. Reg. 689/20, s. 23 (2); O. Reg. 383/21, s. 4; O. Reg. 224/22, s. 2 (2, 3).
+    text_sha256: 4accd3d21d5d0c40d7b709d775f1c5b5a00cb0eefdb85962af683a836475b0cc
+    source_lines:
+    - 11
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 37.10.1 (3)
+    heading: Duty to Update
+    heading_source_line: 12
+    text: (3) A party who has given a confirmation of motion and later determines that the confirmation
+      is no longer correct shall immediately,
+    text_sha256: aa8383825a7da0f276a74003c537f6ef5350615c77a6ed9a99dc4a6683fde13d
+    source_lines:
+    - 13
+  - key: subrule-3.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-3
+    pinpoint: rule 37.10.1 (3) (a)
+    text: (a) give the registrar a corrected confirmation of motion (Form 37B) by,
+    text_sha256: 0628e8c113d0c17a4197103d40980ff2b575c1d41c27c103393b81fafef20a01
+    source_lines:
+    - 14
+  - key: subrule-3.clause-a.subclause-i
+    kind: subclause
+    label: (i)
+    parent_key: subrule-3.clause-a
+    pinpoint: rule 37.10.1 (3) (a) (i)
+    text: (i) sending it by email to the court office, or
+    text_sha256: dc4eec1cf6d8c5d39301fcaf2de5fd631612f37e83365fc76210404a45747f31
+    source_lines:
+    - 15
+  - key: subrule-3.clause-a.subclause-ii
+    kind: subclause
+    label: (ii)
+    parent_key: subrule-3.clause-a
+    pinpoint: rule 37.10.1 (3) (a) (ii)
+    text: (ii) leaving it at the court office; and
+    text_sha256: 73a8dd9e143fc0e484adcea90410e0335936579302e36bfe0bd0d4007d5b7d4f
+    source_lines:
+    - 16
+  - key: subrule-3.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-3
+    pinpoint: rule 37.10.1 (3) (b)
+    text: (b) send a copy of the corrected confirmation of motion to the other party by email. O. Reg.
+      14/04, s. 19; O. Reg. 689/20, s. 23 (3); O. Reg. 383/21, s. 4; O. Reg. 224/22, s. 2 (3).
+    text_sha256: 3b5b1ec092c7fd82c7b02388185f0da09b7d42b6650ed9ae45087623cb4a1ac2
+    source_lines:
+    - 17
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 37.10.1 (4)
+    heading: Effect of Failure to Confirm
+    heading_source_line: 18
+    text: (4) If no confirmation is given under subrule (1), the motion shall not be heard and is deemed
+      to have been abandoned, unless the court orders otherwise. O. Reg. 537/18, s. 7 (2).
+    text_sha256: 6b7628485ee4462dc8729259977d8626f48ef5bebb194888978ae7b631cdcdf9
+    source_lines:
+    - 19
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 37.10.1 (5)
+    heading: Costs
+    heading_source_line: 20
+    text: (5) If a motion is deemed to have been abandoned under subrule (4) and the responding party
+      gave a confirmation of motion in accordance with subrule (2), the responding party may be heard
+      on the costs of the abandoned motion on the hearing date scheduled for the abandoned motion. O.
+      Reg. 537/18, s. 7 (2).
+    text_sha256: 7e2c27feec03a72a85acb0ec7ddfb2da866010cdb6f5b364807206a326fbdc99
+    source_lines:
+    - 21
+- number: '37.11'
+  title: Hearing in Absence of Public
+  order: 331
+  status: in_force
+  text: |-
+    37.11 (1) A motion may be heard in the absence of the public where,
+    (a) the motion is to be heard and determined without oral argument;
+    (b) because of urgency, it is impractical to have the motion heard in public;
+    (c) the motion is to be heard by telephone conference or video conference;
+    (d) the motion is made in the course of a pre-trial conference or case conference; or
+    (e) the motion is before a single judge of an appellate court. R.R.O. 1990, Reg. 194, r. 37.11 (1); O. Reg. 465/93, s. 4 (1); O. Reg. 24/00, s. 7; O. Reg. 170/14, s. 9.
+    (2) The hearing of all other motions shall be open to the public, except as provided in section 135 of the Courts of Justice Act, in which case the presiding judge, associate judge or officer shall endorse,
+    (a) on the notice of motion leave for a hearing in the absence of the public; or
+    (b) on a separate document in accordance with subrule 59.02 (2), with necessary modifications. O. Reg. 689/20, s. 24; O. Reg. 383/21, s. 15.
+  text_sha256: bf7453fccee976378781792e8b1ddf2998856d6f7f54857cc1f482c2e4fc4c6c
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK377
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 37.11 (1)
+    text: 37.11 (1) A motion may be heard in the absence of the public where,
+    text_sha256: 8db1d664e8a4f4534b1fb174370dbac85ba87afff1ab28b1a5c836d13d8ae2de
+    source_lines:
+    - 1
+  - key: subrule-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1
+    pinpoint: rule 37.11 (1) (a)
+    text: (a) the motion is to be heard and determined without oral argument;
+    text_sha256: 8a51c085a5abd78ea97f4ace332df55bf580cc2e515059dc1f56f8a91af45695
+    source_lines:
+    - 2
+  - key: subrule-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1
+    pinpoint: rule 37.11 (1) (b)
+    text: (b) because of urgency, it is impractical to have the motion heard in public;
+    text_sha256: 11407b1f69054bea1c28c4367eaca54fc7f61121b1bd647dd45e6670bb7eefed
+    source_lines:
+    - 3
+  - key: subrule-1.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-1
+    pinpoint: rule 37.11 (1) (c)
+    text: (c) the motion is to be heard by telephone conference or video conference;
+    text_sha256: 52f16d839967e179da7aac62788b11a12e6ba51f0711ff71a29979923685a7aa
+    source_lines:
+    - 4
+  - key: subrule-1.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-1
+    pinpoint: rule 37.11 (1) (d)
+    text: (d) the motion is made in the course of a pre-trial conference or case conference; or
+    text_sha256: 55ebcaba71c1da6525c82c958980f230c8744fde0ea819475259c1620e6352ec
+    source_lines:
+    - 5
+  - key: subrule-1.clause-e
+    kind: clause
+    label: (e)
+    parent_key: subrule-1
+    pinpoint: rule 37.11 (1) (e)
+    text: (e) the motion is before a single judge of an appellate court. R.R.O. 1990, Reg. 194, r. 37.11
+      (1); O. Reg. 465/93, s. 4 (1); O. Reg. 24/00, s. 7; O. Reg. 170/14, s. 9.
+    text_sha256: e5c8e9fc2fb53c6efd6a9dc659b677c0fde0b7d80b3337467f8cad11501257d1
+    source_lines:
+    - 6
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 37.11 (2)
+    text: (2) The hearing of all other motions shall be open to the public, except as provided in section
+      135 of the Courts of Justice Act, in which case the presiding judge, associate judge or officer
+      shall endorse,
+    text_sha256: 2b53c8c6cc0d595c39c3446d1c217d5c499055b1bdab5efb5808c67e7213702e
+    source_lines:
+    - 7
+  - key: subrule-2.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-2
+    pinpoint: rule 37.11 (2) (a)
+    text: (a) on the notice of motion leave for a hearing in the absence of the public; or
+    text_sha256: 4853400ca0082ab05a75cfd5b3eada19b159caf1802b53b377dd3518c433a6f1
+    source_lines:
+    - 8
+  - key: subrule-2.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-2
+    pinpoint: rule 37.11 (2) (b)
+    text: (b) on a separate document in accordance with subrule 59.02 (2), with necessary modifications.
+      O. Reg. 689/20, s. 24; O. Reg. 383/21, s. 15.
+    text_sha256: 35884e7e3361032d164f5e4f80b70ed4e8a04ded32bbf22bc061d1e76c945cc0
+    source_lines:
+    - 9
+- number: '37.12'
+  title: Revoked
+  order: 332
+  status: revoked
+  text: '37.12 Revoked: O. Reg. 288/99, s. 15.'
+  text_sha256: 097fd6882cebb6f94dd000be6585563318bfdbb73795cc065ddf3aad6a0ce114
+  official_locator: https://www.ontario.ca/laws/regulation/900194
+- number: 37.12.1
+  title: Hearing without Oral Argument
+  order: 333
+  status: in_force
+  text: |-
+    Consent motions, unopposed motions and motions without notice
+    37.12.1 (1) Where a motion is on consent, unopposed or without notice under subrule 37.07 (2), the motion may be heard in writing without the attendance of the parties, unless the court orders otherwise. O. Reg. 465/93, s. 4 (2).
+    (2) Where the motion is on consent, the consent and a draft order shall be filed with the notice of motion. O. Reg. 766/93, s. 1 (1).
+    (2.1) In the case of a motion on consent in the Court of Appeal, an affidavit or other document setting out the reasons why it is appropriate to make the order sought on the motion shall also be filed with the notice of motion. O. Reg. 82/17, s. 3.
+    (3) Where the motion is unopposed, a notice from the responding party stating that the party does not oppose the motion and a draft order shall be filed with the notice of motion. O. Reg. 766/93, s. 1 (1).
+    Opposed Motions in Writing
+    (4) The moving party may propose in the notice of motion that the motion be heard in writing without the attendance of the parties, in which case,
+    (a) the motion shall be made on at least fourteen days notice;
+    (b) the moving party shall serve with the notice of motion and immediately file, with proof of service in the court office where the motion is to be heard, a motion record, a draft order and a factum entitled factum for a motion in writing, setting out the moving party’s argument;
+    (c) the motion may be heard in writing without the attendance of the parties, unless the court orders otherwise. O. Reg. 465/93, s. 4 (2); O. Reg. 766/93, s. 1 (2); O. Reg. 689/20, s. 25.
+    (5) Within ten days after being served with the moving party’s material, the responding party shall serve and file, with proof of service, in the court office where the motion is to be heard,
+    (a) a consent to the motion;
+    (b) a notice that the responding party does not oppose the motion;
+    (c) a motion record, a notice that the responding party agrees to have the motion heard and determined in writing under this rule and a factum entitled factum for a motion in writing, setting out the party’s argument; or
+    (d) a notice that the responding party intends to make oral argument, along with any material intended to be relied upon by the party. O. Reg. 465/93, s. 4 (2).
+    (6) Where the responding party delivers a notice under subrule (5) that the party intends to make oral argument, the moving party may either attend the hearing and make oral argument or not attend and rely on the party’s motion record and factum. O. Reg. 465/93, s. 4 (2).
+  text_sha256: c12eed71feb69b15de8b7ce34a08a281fe482c6e01607cc0663e58fcd2fbc66d
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK378
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 37.12.1 (1)
+    heading: Consent motions, unopposed motions and motions without notice
+    heading_source_line: 1
+    text: 37.12.1 (1) Where a motion is on consent, unopposed or without notice under subrule 37.07 (2),
+      the motion may be heard in writing without the attendance of the parties, unless the court orders
+      otherwise. O. Reg. 465/93, s. 4 (2).
+    text_sha256: 98e2931c0180a3de6e1d205982569b0db306ce99d9bcbf247ecfd92965b451e1
+    source_lines:
+    - 2
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 37.12.1 (2)
+    text: (2) Where the motion is on consent, the consent and a draft order shall be filed with the notice
+      of motion. O. Reg. 766/93, s. 1 (1).
+    text_sha256: b89f569cdd9e7e1456df2a3edf84d9767bfd529b0e1e51f02476fa867703d229
+    source_lines:
+    - 3
+  - key: subrule-2-1
+    kind: subrule
+    label: (2.1)
+    pinpoint: rule 37.12.1 (2.1)
+    text: (2.1) In the case of a motion on consent in the Court of Appeal, an affidavit or other document
+      setting out the reasons why it is appropriate to make the order sought on the motion shall also
+      be filed with the notice of motion. O. Reg. 82/17, s. 3.
+    text_sha256: 97bcda3e2aa74548bf8ee783726328f762a26a3f89631bd0fd9ae6c30280946c
+    source_lines:
+    - 4
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 37.12.1 (3)
+    text: (3) Where the motion is unopposed, a notice from the responding party stating that the party
+      does not oppose the motion and a draft order shall be filed with the notice of motion. O. Reg. 766/93,
+      s. 1 (1).
+    text_sha256: 2266774340e965ee387310d36ec895c69f93d31130febfd6f17c356d0610e81f
+    source_lines:
+    - 5
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 37.12.1 (4)
+    heading: Opposed Motions in Writing
+    heading_source_line: 6
+    text: (4) The moving party may propose in the notice of motion that the motion be heard in writing
+      without the attendance of the parties, in which case,
+    text_sha256: 83a727509eac82b688ca0927c03f0ec642cc3bc4c33584dd99077010af1762d2
+    source_lines:
+    - 7
+  - key: subrule-4.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-4
+    pinpoint: rule 37.12.1 (4) (a)
+    text: (a) the motion shall be made on at least fourteen days notice;
+    text_sha256: 59fe5e30887ee24596c90f3f8b900e6e94da505912843f4db605df13cd468c03
+    source_lines:
+    - 8
+  - key: subrule-4.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-4
+    pinpoint: rule 37.12.1 (4) (b)
+    text: (b) the moving party shall serve with the notice of motion and immediately file, with proof
+      of service in the court office where the motion is to be heard, a motion record, a draft order and
+      a factum entitled factum for a motion in writing, setting out the moving party’s argument;
+    text_sha256: 687eee3f387cbf59b77cf650477518cf9e7745dea524afc3820a06cd4cefed74
+    source_lines:
+    - 9
+  - key: subrule-4.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-4
+    pinpoint: rule 37.12.1 (4) (c)
+    text: (c) the motion may be heard in writing without the attendance of the parties, unless the court
+      orders otherwise. O. Reg. 465/93, s. 4 (2); O. Reg. 766/93, s. 1 (2); O. Reg. 689/20, s. 25.
+    text_sha256: d1781c731d221dad6c64ead50dc6990eb25cca43adf0cf4bddfc35271ccdcb24
+    source_lines:
+    - 10
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 37.12.1 (5)
+    text: (5) Within ten days after being served with the moving party’s material, the responding party
+      shall serve and file, with proof of service, in the court office where the motion is to be heard,
+    text_sha256: 7f76900bdecebea97ee3ddca18ae35a087071688ee9d6ff6d532cec2fc42e703
+    source_lines:
+    - 11
+  - key: subrule-5.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-5
+    pinpoint: rule 37.12.1 (5) (a)
+    text: (a) a consent to the motion;
+    text_sha256: 7372fb06fbeff03ff90acb4a1b9c766f62da71d054d612430765d55373171fcc
+    source_lines:
+    - 12
+  - key: subrule-5.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-5
+    pinpoint: rule 37.12.1 (5) (b)
+    text: (b) a notice that the responding party does not oppose the motion;
+    text_sha256: 3aa47c9ee9813775f833094ccad04376cc4683e0f4e63fc289840cfa55d9d3e6
+    source_lines:
+    - 13
+  - key: subrule-5.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-5
+    pinpoint: rule 37.12.1 (5) (c)
+    text: (c) a motion record, a notice that the responding party agrees to have the motion heard and
+      determined in writing under this rule and a factum entitled factum for a motion in writing, setting
+      out the party’s argument; or
+    text_sha256: d33ade4c2c8ed5cc7cb55120572357bebd6b2dcbbe197c5fd0bd0372dc53ce2b
+    source_lines:
+    - 14
+  - key: subrule-5.clause-d
+    kind: clause
+    label: (d)
+    parent_key: subrule-5
+    pinpoint: rule 37.12.1 (5) (d)
+    text: (d) a notice that the responding party intends to make oral argument, along with any material
+      intended to be relied upon by the party. O. Reg. 465/93, s. 4 (2).
+    text_sha256: e973588b54638445dcc5c9b7d94bf18102ac4593a3740fbe87edc7eec646a35e
+    source_lines:
+    - 15
+  - key: subrule-6
+    kind: subrule
+    label: (6)
+    pinpoint: rule 37.12.1 (6)
+    text: (6) Where the responding party delivers a notice under subrule (5) that the party intends to
+      make oral argument, the moving party may either attend the hearing and make oral argument or not
+      attend and rely on the party’s motion record and factum. O. Reg. 465/93, s. 4 (2).
+    text_sha256: ab7d8e33ac7b88381c8a9d7967c614b78474bb14f8c2f271cd32a661c0067f25
+    source_lines:
+    - 16
+- number: '37.13'
+  title: Disposition of Motion
+  order: 334
+  status: in_force
+  text: |-
+    37.13 (1) On the hearing of a motion, the presiding judge or officer may grant the relief sought or dismiss or adjourn the motion, in whole or in part and with or without terms, and may,
+    (a) where the proceeding is an action, order that it be placed forthwith, or within a specified time, on a list of cases requiring speedy trial; or
+    (b) where the proceeding is an application, order that it be heard at such time and place as are just. R.R.O. 1990, Reg. 194, r. 37.13 (1).
+    (2) A judge who hears a motion may,
+    (a) in proper case, order that the motion be converted into a motion for judgment; or
+    (b) order the trial of an issue, with such directions as are just, and adjourn the motion to be disposed of by the trial judge. R.R.O. 1990, Reg. 194, r. 37.13 (2).
+    (3) Where on a motion a judge directs the trial of an issue, subrules 38.10 (2) and (3) (issue treated as action) apply with necessary modifications. R.R.O. 1990, Reg. 194, r. 37.13 (3).
+    Exception, motions in estate matters
+    (4) Clause (2) (b) and subrule (3) do not apply to a motion under Rule 74, 74.1 or 75. O. Reg. 484/94, s. 7; O. Reg. 111/21, s. 4.
+  text_sha256: 5ef63eebf09d1911a79327dcff3bed4ca023f0096e0f9986e2498540e73ccda4
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK379
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 37.13 (1)
+    text: 37.13 (1) On the hearing of a motion, the presiding judge or officer may grant the relief sought
+      or dismiss or adjourn the motion, in whole or in part and with or without terms, and may,
+    text_sha256: 3d2b36fb0d58b001ec6d7669420e2e35fac2b1e3b123f6ec71cbe10afd4ad6c8
+    source_lines:
+    - 1
+  - key: subrule-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1
+    pinpoint: rule 37.13 (1) (a)
+    text: (a) where the proceeding is an action, order that it be placed forthwith, or within a specified
+      time, on a list of cases requiring speedy trial; or
+    text_sha256: b0b2aff2c7bcd87135e3177c33de12d46f29a7706c192dfaa80c6e01afb6c28b
+    source_lines:
+    - 2
+  - key: subrule-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1
+    pinpoint: rule 37.13 (1) (b)
+    text: (b) where the proceeding is an application, order that it be heard at such time and place as
+      are just. R.R.O. 1990, Reg. 194, r. 37.13 (1).
+    text_sha256: eeb276b906cb490a4b041a7e35e435f4cbb605342693631a151fa0db3c85ffb5
+    source_lines:
+    - 3
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 37.13 (2)
+    text: (2) A judge who hears a motion may,
+    text_sha256: c2c0429cbc68e8b18f17aa73424f99faafde9d48350577b5aef7da5317b686d2
+    source_lines:
+    - 4
+  - key: subrule-2.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-2
+    pinpoint: rule 37.13 (2) (a)
+    text: (a) in proper case, order that the motion be converted into a motion for judgment; or
+    text_sha256: 14898a3f8c7e717d0b7d5bf99f048718fc2d4419141e9009b9a0f6ff44e4df58
+    source_lines:
+    - 5
+  - key: subrule-2.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-2
+    pinpoint: rule 37.13 (2) (b)
+    text: (b) order the trial of an issue, with such directions as are just, and adjourn the motion to
+      be disposed of by the trial judge. R.R.O. 1990, Reg. 194, r. 37.13 (2).
+    text_sha256: 4cb4bbb51872a69db1f98391686726e55c738651fe95384cb363769c6f332f46
+    source_lines:
+    - 6
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 37.13 (3)
+    text: (3) Where on a motion a judge directs the trial of an issue, subrules 38.10 (2) and (3) (issue
+      treated as action) apply with necessary modifications. R.R.O. 1990, Reg. 194, r. 37.13 (3).
+    text_sha256: b869a66cb5ac2d25229240d58760960f774d166e72389b9051ed9996d47072bf
+    source_lines:
+    - 7
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 37.13 (4)
+    heading: Exception, motions in estate matters
+    heading_source_line: 8
+    text: (4) Clause (2) (b) and subrule (3) do not apply to a motion under Rule 74, 74.1 or 75. O. Reg.
+      484/94, s. 7; O. Reg. 111/21, s. 4.
+    text_sha256: 8a96696717a2b0f45b6eb895b2cc2d49bf03d732e15ae4142ac0deb72eb2cad9
+    source_lines:
+    - 9
+- number: '37.14'
+  title: Setting Aside, Varying or Amending Orders
+  order: 335
+  status: in_force
+  text: |-
+    Motion to Set Aside or Vary
+    37.14 (1) A party or other person who,
+    (a) is affected by an order obtained on motion without notice;
+    (b) fails to appear on a motion through accident, mistake or insufficient notice; or
+    (c) is affected by an order of a registrar,
+    may move to set aside or vary the order, by a notice of motion that is served forthwith after the order comes to the person’s attention and names the first available hearing date that is at least three days after service of the notice of motion. R.R.O. 1990, Reg. 194, r. 37.14 (1); O. Reg. 132/04, s. 9.
+    (2) On a motion under subrule (1), the court may set aside or vary the order on such terms as are just. R.R.O. 1990, Reg. 194, r. 37.14 (2).
+    Order Made by Registrar
+    (3) A motion under subrule (1) or any other rule to set aside, vary or amend an order of a registrar may be made to a judge or associate judge, at a place determined in accordance with rule 37.03 (where motions to be brought). R.R.O. 1990, Reg. 194, r. 37.14 (3); O. Reg. 689/20, s. 26; O. Reg. 711/20, s. 7; O. Reg. 383/21, s. 15
+    Order Made by Judge
+    (4) A motion under subrule (1) or any other rule to set aside, vary or amend an order of a judge may be made,
+    (a) to the judge who made it, at any place; or
+    (b) to any other judge, at a place determined in accordance with rule 37.03 (where motions to be brought). R.R.O. 1990, Reg. 194, r. 37.14 (4); O. Reg. 689/20, s. 26.
+    Order Made by Associate Judge
+    (5) A motion under subrule (1) or any other rule to set aside, vary or amend an order of an associate judge may be made,
+    (a) to the associate judge who made it, at any place; or
+    (b) to any other associate judge or to a judge, at a place determined in accordance with rule 37.03 (where motions to be brought). R.R.O. 1990, Reg. 194, r. 37.14 (5); O. Reg. 689/20, s. 26; O. Reg. 711/20, s. 7; O. Reg. 383/21, s. 15.
+    Order Made in Court of Appeal or Divisional Court
+    (6) A motion under subrule (1) or any other rule to set aside, vary or amend an order made by a judge or panel of the Court of Appeal or Divisional Court may be made,
+    (a) where the order was made by a judge, to the judge who made it or any other judge of the court; or
+    (b) where the order was made by a panel of the court, to the panel that made it or any other panel of the court. R.R.O. 1990, Reg. 194, r. 37.14 (6); O. Reg. 82/17, s. 4, 17.
+  text_sha256: 21b417f274dc4be52f31208c9636d9628a014336050a0759f6f884b6a8def2aa
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK380
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 37.14 (1)
+    heading: Motion to Set Aside or Vary
+    heading_source_line: 1
+    text: |-
+      37.14 (1) A party or other person who,
+      may move to set aside or vary the order, by a notice of motion that is served forthwith after the order comes to the person’s attention and names the first available hearing date that is at least three days after service of the notice of motion. R.R.O. 1990, Reg. 194, r. 37.14 (1); O. Reg. 132/04, s. 9.
+    text_sha256: ec5cab18b140288dade220fd13059608256c6091decb0193a5ce7d4fa1e57a7c
+    source_lines:
+    - 2
+    - 6
+  - key: subrule-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1
+    pinpoint: rule 37.14 (1) (a)
+    text: (a) is affected by an order obtained on motion without notice;
+    text_sha256: bb660031f2c9ca626cd70c07488bb35846247bbf3b690fb96641d5c834d0cfeb
+    source_lines:
+    - 3
+  - key: subrule-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1
+    pinpoint: rule 37.14 (1) (b)
+    text: (b) fails to appear on a motion through accident, mistake or insufficient notice; or
+    text_sha256: 6aa9fb57fb233840fd43a6656aeacd2151c5d34e54f1e003c1e2c28fda74d51a
+    source_lines:
+    - 4
+  - key: subrule-1.clause-c
+    kind: clause
+    label: (c)
+    parent_key: subrule-1
+    pinpoint: rule 37.14 (1) (c)
+    text: (c) is affected by an order of a registrar,
+    text_sha256: 8e0fc6932fb8418c63a25fb71607364041623a441c6358b70e7122736444b3ba
+    source_lines:
+    - 5
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 37.14 (2)
+    text: (2) On a motion under subrule (1), the court may set aside or vary the order on such terms as
+      are just. R.R.O. 1990, Reg. 194, r. 37.14 (2).
+    text_sha256: 476e6a0a78b1359c0540fee57f14d2eb93a163e7e962a62f458fde1184b285ce
+    source_lines:
+    - 7
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 37.14 (3)
+    heading: Order Made by Registrar
+    heading_source_line: 8
+    text: (3) A motion under subrule (1) or any other rule to set aside, vary or amend an order of a registrar
+      may be made to a judge or associate judge, at a place determined in accordance with rule 37.03 (where
+      motions to be brought). R.R.O. 1990, Reg. 194, r. 37.14 (3); O. Reg. 689/20, s. 26; O. Reg. 711/20,
+      s. 7; O. Reg. 383/21, s. 15
+    text_sha256: 5ec279e82f4f5d2a13d48eeecc1ae4531c235b38b59cff3bc68ecf42f7ac0ddf
+    source_lines:
+    - 9
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 37.14 (4)
+    heading: Order Made by Judge
+    heading_source_line: 10
+    text: (4) A motion under subrule (1) or any other rule to set aside, vary or amend an order of a judge
+      may be made,
+    text_sha256: f6fa72be4cfc5289ee5a960ab90e773d256f565297b73b799ebcf59d0fa34cbf
+    source_lines:
+    - 11
+  - key: subrule-4.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-4
+    pinpoint: rule 37.14 (4) (a)
+    text: (a) to the judge who made it, at any place; or
+    text_sha256: 92b503f06a1b6fccd5c0a5e2a8392f0ce3b5fff4eb08874f714c98c0dd5d1c1d
+    source_lines:
+    - 12
+  - key: subrule-4.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-4
+    pinpoint: rule 37.14 (4) (b)
+    text: (b) to any other judge, at a place determined in accordance with rule 37.03 (where motions to
+      be brought). R.R.O. 1990, Reg. 194, r. 37.14 (4); O. Reg. 689/20, s. 26.
+    text_sha256: 56050ba2bce92ef4614f22ea034ae1b03b3d856301e77fb8157eb3d965dd3b22
+    source_lines:
+    - 13
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 37.14 (5)
+    heading: Order Made by Associate Judge
+    heading_source_line: 14
+    text: (5) A motion under subrule (1) or any other rule to set aside, vary or amend an order of an
+      associate judge may be made,
+    text_sha256: 714335fae2ea9da21617a348b29b77cad6ebe8c09783758c6c9f40be79765d16
+    source_lines:
+    - 15
+  - key: subrule-5.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-5
+    pinpoint: rule 37.14 (5) (a)
+    text: (a) to the associate judge who made it, at any place; or
+    text_sha256: 21069dcf5bd980e7c155707e0a5ac90439be57b22cabcedadee457294307bd29
+    source_lines:
+    - 16
+  - key: subrule-5.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-5
+    pinpoint: rule 37.14 (5) (b)
+    text: (b) to any other associate judge or to a judge, at a place determined in accordance with rule
+      37.03 (where motions to be brought). R.R.O. 1990, Reg. 194, r. 37.14 (5); O. Reg. 689/20, s. 26;
+      O. Reg. 711/20, s. 7; O. Reg. 383/21, s. 15.
+    text_sha256: 0d14e700f6457973b875732ce078d83ff7fe155090223fec4a8b5fe224225efd
+    source_lines:
+    - 17
+  - key: subrule-6
+    kind: subrule
+    label: (6)
+    pinpoint: rule 37.14 (6)
+    heading: Order Made in Court of Appeal or Divisional Court
+    heading_source_line: 18
+    text: (6) A motion under subrule (1) or any other rule to set aside, vary or amend an order made by
+      a judge or panel of the Court of Appeal or Divisional Court may be made,
+    text_sha256: 7fbeb05515af3b24fd894d3aaf349f3b7177f63131b4a782ae1f8d840135ab7e
+    source_lines:
+    - 19
+  - key: subrule-6.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-6
+    pinpoint: rule 37.14 (6) (a)
+    text: (a) where the order was made by a judge, to the judge who made it or any other judge of the
+      court; or
+    text_sha256: ea4723ded74fa4a6aa8fc31e6206c07d0e5efa8e572e739162ab650621cb6184
+    source_lines:
+    - 20
+  - key: subrule-6.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-6
+    pinpoint: rule 37.14 (6) (b)
+    text: (b) where the order was made by a panel of the court, to the panel that made it or any other
+      panel of the court. R.R.O. 1990, Reg. 194, r. 37.14 (6); O. Reg. 82/17, s. 4, 17.
+    text_sha256: 0087848cc9291758261ce2a2a1f5a074c840bcce53cee1e21ccbb0ababed5065
+    source_lines:
+    - 21
+- number: '37.15'
+  title: Motions in a Complicated Proceeding or Series of Proceedings
+  order: 336
+  status: in_force
+  text: |-
+    37.15 (1) Where a proceeding involves complicated issues or where there are two or more proceedings that involve similar issues, the Chief Justice or Associate Chief Justice of the Superior Court of Justice, a regional senior judge of the Superior Court of Justice or a judge designated by any of them may direct that all motions in the proceeding or proceedings be heard by a particular judge, and rule 37.03 (where motions to be brought) does not apply to those motions. R.R.O. 1990, Reg. 194, r. 37.15 (1); O. Reg. 292/99, ss. 2 (3), 4; O. Reg. 689/20, s. 27.
+    (1.1) A judge who is directed to hear all motions under subrule (1) may refer to an associate judge any motion within the jurisdiction of an associate judge under subrule 37.02 (2) unless the judge who made the direction under subrule (1) directs otherwise. O. Reg. 348/97, s. 2; O. Reg. 711/20, s. 7; O. Reg. 383/21, s. 15.
+    (1.2) A judge who is directed to hear all motions under subrule (1) and an associate judge to whom a motion is referred under subrule (1.1) may give such directions and make such procedural orders as are necessary to promote the most expeditious and least expensive determination of the proceeding. O. Reg. 438/08, s. 37 (1); O. Reg. 394/09, s. 16; O. Reg. 711/20, s. 7; O. Reg. 383/21, s. 15.
+    (2) A judge who hears motions pursuant to a direction under subrule (1) shall not preside at the trial of the actions or the hearing of the applications except with the written consent of all parties. R.R.O. 1990, Reg. 194, r. 37.15 (2); O. Reg. 438/08, s. 37 (2).
+  text_sha256: fd92c8bec2ecf0f5d4b6ef1d5618b15f70b2d9d3f7b82c869c75bd677d9d7a3c
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK381
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 37.15 (1)
+    text: 37.15 (1) Where a proceeding involves complicated issues or where there are two or more proceedings
+      that involve similar issues, the Chief Justice or Associate Chief Justice of the Superior Court
+      of Justice, a regional senior judge of the Superior Court of Justice or a judge designated by any
+      of them may direct that all motions in the proceeding or proceedings be heard by a particular judge,
+      and rule 37.03 (where motions to be brought) does not apply to those motions. R.R.O. 1990, Reg.
+      194, r. 37.15 (1); O. Reg. 292/99, ss. 2 (3), 4; O. Reg. 689/20, s. 27.
+    text_sha256: dbeb5372927ba77927364a12cbc7bd33135eed11f448e7909fcfbf3a8f1dc37a
+    source_lines:
+    - 1
+  - key: subrule-1-1
+    kind: subrule
+    label: (1.1)
+    pinpoint: rule 37.15 (1.1)
+    text: (1.1) A judge who is directed to hear all motions under subrule (1) may refer to an associate
+      judge any motion within the jurisdiction of an associate judge under subrule 37.02 (2) unless the
+      judge who made the direction under subrule (1) directs otherwise. O. Reg. 348/97, s. 2; O. Reg.
+      711/20, s. 7; O. Reg. 383/21, s. 15.
+    text_sha256: 369468e2e3455178bb3c0e05af6ec5c7fca71159c0809fe48017ca108e96fc6a
+    source_lines:
+    - 2
+  - key: subrule-1-2
+    kind: subrule
+    label: (1.2)
+    pinpoint: rule 37.15 (1.2)
+    text: (1.2) A judge who is directed to hear all motions under subrule (1) and an associate judge to
+      whom a motion is referred under subrule (1.1) may give such directions and make such procedural
+      orders as are necessary to promote the most expeditious and least expensive determination of the
+      proceeding. O. Reg. 438/08, s. 37 (1); O. Reg. 394/09, s. 16; O. Reg. 711/20, s. 7; O. Reg. 383/21,
+      s. 15.
+    text_sha256: f123ba3f59d5edc1c0b9df9706e5cd3640001174f5870328a7a41e7d214f3b0f
+    source_lines:
+    - 3
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 37.15 (2)
+    text: (2) A judge who hears motions pursuant to a direction under subrule (1) shall not preside at
+      the trial of the actions or the hearing of the applications except with the written consent of all
+      parties. R.R.O. 1990, Reg. 194, r. 37.15 (2); O. Reg. 438/08, s. 37 (2).
+    text_sha256: b5a92e406121a504748266b9e486294f688124f15bbc120b3eed987ebb8e815a
+    source_lines:
+    - 4
+- number: '37.16'
+  title: Prohibiting Motions without Leave
+  order: 337
+  status: in_force
+  text: 37.16 On motion by any party, a judge or associate judge may by order prohibit another party from
+    making further motions in the proceeding without leave, where the judge or associate judge on the
+    hearing of the motion is satisfied that the other party is attempting to delay or add to the costs
+    of the proceeding or otherwise abuse the process of the court by a multiplicity of frivolous or vexatious
+    motions. R.R.O. 1990, Reg. 194, r. 37.16; O. Reg. 711/20, s. 7; O. Reg. 383/21, s. 15.
+  text_sha256: 8e2902f279ebe08beebecdeb4363ff9e7aee66059ecc474cacaf1763e494a3b7
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK382
+- number: '37.17'
+  title: Motion before Commencement of Proceeding
+  order: 338
+  status: in_force
+  text: 37.17 In an urgent case, a motion may be made before the commencement of a proceeding on the moving
+    party’s undertaking to commence the proceeding forthwith. R.R.O. 1990, Reg. 194, r. 37.17.
+  text_sha256: 137ed9ed68fca761ca107685e9b3511d22b36337d6d654f7a7830b72705ac3dd
+  official_locator: https://www.ontario.ca/laws/regulation/900194#BK383
+as_of_date: 2026-09-01
+verified_on: 2026-09-03
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK365

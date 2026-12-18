@@ -1,0 +1,63 @@
+issue_id: issue.central-east-administrative-dismissal-motion-routing
+name: Central East administrative-dismissal motion routing
+scope: >-
+  The Central East basket route for consent or confirmed-unopposed Rule 48.14
+  matters and the triage route for contested status-hearing motions.
+stages:
+  - choosing a Central East Rule 48.14 motion route
+postures:
+  - a consent or confirmed-unopposed motion addresses a dismissal timeline
+  - all parties provide a consent timetable
+  - a status-hearing motion is contested
+factual_forks:
+  - Consent and confirmed-unopposed matters use the basket route.
+  - A contested status-hearing motion first goes to weekly Triage Court.
+  - Counsel consult before triage about a complete motion timetable.
+  - The triage judge selects a written, short, or long-motion route.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.regional-practice
+  - relation: prerequisite_for
+    target_kind: issue
+    target_id: issue.central-east-administrative-dismissal-triage-readiness
+  - relation: affects
+    target_kind: issue
+    target_id: issue.delay-dismissal-consent-timetable-and-status-hearing
+  - relation: affects
+    target_kind: issue
+    target_id: issue.central-east-basket-motion-eligibility-and-filing
+  - relation: affects
+    target_kind: issue
+    target_id: issue.written-motion-routes-and-response
+  - relation: affects
+    target_kind: issue
+    target_id: issue.central-east-short-motion-and-application
+  - relation: affects
+    target_kind: issue
+    target_id: issue.central-east-long-motion-triage-and-readiness
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-east-pd-scope
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.scj-central-east-pd-136
+completeness_items:
+  - Consent and confirmed-unopposed dismissal-timeline motions.
+  - Consent timetables under Rule 48.14.
+  - Contested status-hearing motion and prior-consultation route.
+  - Triage-judge selection among written, short, and long hearing modes.
+  - Shared Rule 48.14, basket-motion, and oral-motion standards.
+limits:
+  - >-
+    This room does not determine consent, opposition, timetable adequacy,
+    hearing length, or which route the triage judge should select.
+  - >-
+    It does not consult, prepare or file a motion or timetable, book triage,
+    classify or hear a motion, dismiss an action, or make an order.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: >-
+  https://www.ontariocourts.ca/scj/practice_directions/consolidated-practice-direction-for-the-central-east-region/#F_Administrative_Dismissals

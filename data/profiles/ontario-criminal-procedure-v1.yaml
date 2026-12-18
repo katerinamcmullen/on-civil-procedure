@@ -1,0 +1,30 @@
+schema_version: '1'
+profile_id: profile.ontario-criminal-procedure-v1
+release_id: release.ontario-criminal-procedure-v1
+packages:
+- package_id: package.ontario-criminal-procedure-v1
+  source: ../ontario/ontario-criminal-procedure-v1
+- package_id: package.ontario-shared-court-v1
+  source: ../ontario/packages/shared-court-v1
+- package_id: package.ontario-courts-of-justice-act-v1
+  source: ../ontario/ontario-civil-procedure-v1
+  files:
+  - authorities/courts-of-justice-act.yaml
+- package_id: package.ontario-criminal-ocj-v1
+  source: ../ontario/packages/criminal-ocj-v1
+- package_id: package.ontario-criminal-scj-v1
+  source: ../ontario/packages/criminal-scj-v1
+- package_id: package.ontario-criminal-forms-v1
+  source: ../ontario/packages/criminal-forms-v1
+- package_id: package.ontario-criminal-guidance-v1
+  source: ../ontario/packages/criminal-guidance-v1
+- package_id: package.ontario-criminal-operations-v1
+  source: ../ontario/packages/criminal-operations-v1
+- package_id: package.ontario-criminal-regional-v1
+  source: ../ontario/packages/criminal-regional-v1
+- package_id: package.ontario-criminal-appeals-v1
+  source: ../ontario/packages/criminal-appeals-v1
+- package_id: package.canada-criminal-procedure-v1
+  source: ../canada/packages/criminal-procedure-v1
+- package_id: package.canada-shared-federal-v1
+  source: ../canada/packages/shared-federal-v1

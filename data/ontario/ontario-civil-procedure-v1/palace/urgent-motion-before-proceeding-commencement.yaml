@@ -1,0 +1,48 @@
+issue_id: issue.urgent-motion-before-proceeding-commencement
+name: Urgent motion before proceeding commencement
+scope: >-
+  The Rule 37.17 route for making an urgent motion before a proceeding begins
+  on the moving party's undertaking to commence the proceeding forthwith.
+aliases:
+  - Rule 37.17 motion before commencement
+  - urgent pre-commencement motion
+  - undertaking to commence proceeding forthwith
+stages:
+  - seeking relief before commencement
+postures:
+  - relief is needed before a proceeding has been commenced
+  - the moving party offers an immediate-commencement undertaking
+entry_cues:
+  - urgent case before proceeding begins
+  - moving-party undertaking
+  - commence proceeding forthwith
+governing_tests:
+  - Is the case urgent?
+  - Has the proceeding not yet commenced?
+  - Does the moving party undertake to commence it forthwith?
+factual_forks:
+  - The route depends jointly on urgency and the commencement undertaking.
+edges:
+  - relation: part_of
+    target_kind: issue
+    target_id: issue.motions-and-applications
+  - relation: affects
+    target_kind: issue
+    target_id: issue.originating-process-commencement-exceptions-and-later-facts
+  - relation: governed_by
+    target_kind: provision
+    target_id: provision.rules-37.17
+completeness_items:
+  - Urgency, pre-commencement timing, moving-party undertaking, and forthwith commencement.
+limits:
+  - >-
+    This room does not determine urgency, undertaking sufficiency, the proper
+    originating process, commencement validity, or entitlement to relief.
+  - >-
+    It does not make a motion, give or enforce an undertaking, commence or
+    issue a proceeding, decide relief, or apply court filing rules.
+coverage: reviewed
+as_of_date: '2026-09-01'
+verified_on: '2026-09-03'
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/900194#BK383

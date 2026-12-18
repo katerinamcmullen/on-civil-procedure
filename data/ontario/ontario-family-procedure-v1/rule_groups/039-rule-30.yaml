@@ -1,0 +1,204 @@
+rule_group_id: rule-group.family-rules-30
+authority_id: authority.family-law-rules
+number: '30'
+title: DEFAULT HEARING
+order: 39
+status: in_force
+official_locator: https://www.ontario.ca/laws/regulation/990114#BK76
+provisions:
+- number: '30'
+  title: Default hearing
+  order: 39
+  status: in_force
+  text: |-
+    Issuing notice of default hearing
+    30. (1) The clerk shall issue a notice of default hearing (Form 30),
+    (a) if the support order is being enforced by the recipient, when the recipient files a request for a default hearing (Form 30A) and a statement of money owed (subrule 26 (5));
+    (b) if it is being enforced by the Director, when the Director files a statement of money owed. O. Reg. 114/99, r. 30 (1).
+    Serving notice of default hearing
+    (2) The notice of default hearing shall be served on the payor by special service in accordance with subrule 6 (4) and filed. O. Reg. 114/99, r. 30 (2); O. Reg. 322/13, s. 18 (1).
+    Payor’s dispute
+    (3) Within 10 days after being served with the notice, the payor shall serve on the recipient and file,
+    (a) a financial statement (Form 13); and
+    (b) a default dispute (Form 30B). O. Reg. 114/99, r. 30 (3).
+    Updating statement of money owed
+    (4) The recipient shall serve and file a new statement of money owed (subrule 26 (5)) not more than seven days before the default hearing. O. Reg. 114/99, r. 30 (4).
+    When director to update statement
+    (5) Despite subrule 26 (10), subrule (4) applies to the Director only if,
+    (a) the amount the Director is asking the court to enforce is greater than the amount shown in the notice of default hearing; or
+    (b) the court directs it. O. Reg. 114/99, r. 30 (5).
+    Statement of money owed presumed correct
+    (6) The payor is presumed to admit that the recipient’s statement of money owed is correct, unless the payor has filed a default dispute stating that the statement of money owed is not correct and giving detailed reasons. O. Reg. 114/99, r. 30 (6).
+    Arrears enforceable to date of hearing
+    (7) At the default hearing, the court may decide and enforce the amount owing as of the date of the hearing. O. Reg. 114/99, r. 30 (7).
+    Conditional imprisonment
+    (8) The court may make an order under clause 41 (10) (h) or (i) of the Family Responsibility and Support Arrears Enforcement Act, 1996, suspending the payor’s imprisonment on appropriate conditions. O. Reg. 114/99, r. 30 (8); O. Reg. 76/06, s. 8 (1).
+    Issuing warrant of committal
+    (9) If the recipient, on a motion with special service in accordance with subrule 6 (4) on the payor, states by affidavit (or by oral evidence, with the court’s permission) that the payor has not obeyed a condition that was imposed under subrule (8), the court may issue a warrant of committal against the payor, subject to subsection 41 (15) (power to change order) of the Family Responsibility and Support Arrears Enforcement Act, 1996. O. Reg. 114/99, r. 30 (9); O. Reg. 76/06, s. 8 (2); O. Reg. 322/13, s. 18 (2).
+  text_sha256: d6ff53bf785b814d5d6b84d64a804b8ab2ae4b2c533b06bcd957265540def13e
+  official_locator: https://www.ontario.ca/laws/regulation/990114#BK77
+  passages:
+  - key: subrule-1
+    kind: subrule
+    label: (1)
+    pinpoint: rule 30 (1)
+    heading: Issuing notice of default hearing
+    heading_source_line: 1
+    text: 30. (1) The clerk shall issue a notice of default hearing (Form 30),
+    text_sha256: f8771ea8e01263329e0ee7081583b047633e7d9ed763f1e2435c1e566194a646
+    source_lines:
+    - 2
+  - key: subrule-1.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-1
+    pinpoint: rule 30 (1) (a)
+    text: (a) if the support order is being enforced by the recipient, when the recipient files a request
+      for a default hearing (Form 30A) and a statement of money owed (subrule 26 (5));
+    text_sha256: cbb8d6a04f5e5d9227fba7cd84f6d5850d462bde4545375f1d85a982c5fa298b
+    source_lines:
+    - 3
+  - key: subrule-1.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-1
+    pinpoint: rule 30 (1) (b)
+    text: (b) if it is being enforced by the Director, when the Director files a statement of money owed.
+      O. Reg. 114/99, r. 30 (1).
+    text_sha256: db7f78f97cf2fc3854585446713eaf6d95808a111fbc15f92b9347564c3533a5
+    source_lines:
+    - 4
+  - key: subrule-2
+    kind: subrule
+    label: (2)
+    pinpoint: rule 30 (2)
+    heading: Serving notice of default hearing
+    heading_source_line: 5
+    text: (2) The notice of default hearing shall be served on the payor by special service in accordance
+      with subrule 6 (4) and filed. O. Reg. 114/99, r. 30 (2); O. Reg. 322/13, s. 18 (1).
+    text_sha256: e66152ce5ea0291123fef7305513efaad40d520b4fae06ea314399e296559258
+    source_lines:
+    - 6
+  - key: subrule-3
+    kind: subrule
+    label: (3)
+    pinpoint: rule 30 (3)
+    heading: Payor’s dispute
+    heading_source_line: 7
+    text: (3) Within 10 days after being served with the notice, the payor shall serve on the recipient
+      and file,
+    text_sha256: ce322acc9c4b5545839c3ef1c11ccbd0a771fa5eb553afbc82a69dabffa68fe1
+    source_lines:
+    - 8
+  - key: subrule-3.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-3
+    pinpoint: rule 30 (3) (a)
+    text: (a) a financial statement (Form 13); and
+    text_sha256: ac45142c4f2a4169fa713cb7821c738f368bb7d0adec1db773a81eea0efb4f4f
+    source_lines:
+    - 9
+  - key: subrule-3.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-3
+    pinpoint: rule 30 (3) (b)
+    text: (b) a default dispute (Form 30B). O. Reg. 114/99, r. 30 (3).
+    text_sha256: 8b42506cf870091233f78f5677ca8ece947fd4439c893c32077da49b26b5c66e
+    source_lines:
+    - 10
+  - key: subrule-4
+    kind: subrule
+    label: (4)
+    pinpoint: rule 30 (4)
+    heading: Updating statement of money owed
+    heading_source_line: 11
+    text: (4) The recipient shall serve and file a new statement of money owed (subrule 26 (5)) not more
+      than seven days before the default hearing. O. Reg. 114/99, r. 30 (4).
+    text_sha256: d3d83aeabdac4cbf6f05922f4aeb62777065a174654deb2b4ed98baeca2b5e93
+    source_lines:
+    - 12
+  - key: subrule-5
+    kind: subrule
+    label: (5)
+    pinpoint: rule 30 (5)
+    heading: When director to update statement
+    heading_source_line: 13
+    text: (5) Despite subrule 26 (10), subrule (4) applies to the Director only if,
+    text_sha256: 8c831fd20c0c452ea23880c36298a9e01ff975ede7346543ffe8615a1da3a775
+    source_lines:
+    - 14
+  - key: subrule-5.clause-a
+    kind: clause
+    label: (a)
+    parent_key: subrule-5
+    pinpoint: rule 30 (5) (a)
+    text: (a) the amount the Director is asking the court to enforce is greater than the amount shown
+      in the notice of default hearing; or
+    text_sha256: fb777dd2917a5552d165e7f211f2c5b3df126095077a009b73e9e7611aa91864
+    source_lines:
+    - 15
+  - key: subrule-5.clause-b
+    kind: clause
+    label: (b)
+    parent_key: subrule-5
+    pinpoint: rule 30 (5) (b)
+    text: (b) the court directs it. O. Reg. 114/99, r. 30 (5).
+    text_sha256: fe43763ffae79aeece57384f19d33360bf5148a79a65fb81128a3c512e10daaf
+    source_lines:
+    - 16
+  - key: subrule-6
+    kind: subrule
+    label: (6)
+    pinpoint: rule 30 (6)
+    heading: Statement of money owed presumed correct
+    heading_source_line: 17
+    text: (6) The payor is presumed to admit that the recipient’s statement of money owed is correct,
+      unless the payor has filed a default dispute stating that the statement of money owed is not correct
+      and giving detailed reasons. O. Reg. 114/99, r. 30 (6).
+    text_sha256: 33a6af5c0cfa86febcc1ef1e62c59539b052fa065bfd63484a15b2b5de25b24c
+    source_lines:
+    - 18
+  - key: subrule-7
+    kind: subrule
+    label: (7)
+    pinpoint: rule 30 (7)
+    heading: Arrears enforceable to date of hearing
+    heading_source_line: 19
+    text: (7) At the default hearing, the court may decide and enforce the amount owing as of the date
+      of the hearing. O. Reg. 114/99, r. 30 (7).
+    text_sha256: fbcd40d88ebe1ae96e5ea81e0fe71ce1de803d7e629adbd0bd98f60e9da53022
+    source_lines:
+    - 20
+  - key: subrule-8
+    kind: subrule
+    label: (8)
+    pinpoint: rule 30 (8)
+    heading: Conditional imprisonment
+    heading_source_line: 21
+    text: (8) The court may make an order under clause 41 (10) (h) or (i) of the Family Responsibility
+      and Support Arrears Enforcement Act, 1996, suspending the payor’s imprisonment on appropriate conditions.
+      O. Reg. 114/99, r. 30 (8); O. Reg. 76/06, s. 8 (1).
+    text_sha256: d9773e40360df7a7db9df3decf8bc17a35c0049e5dc3d95c9174a4d209bd8904
+    source_lines:
+    - 22
+  - key: subrule-9
+    kind: subrule
+    label: (9)
+    pinpoint: rule 30 (9)
+    heading: Issuing warrant of committal
+    heading_source_line: 23
+    text: (9) If the recipient, on a motion with special service in accordance with subrule 6 (4) on the
+      payor, states by affidavit (or by oral evidence, with the court’s permission) that the payor has
+      not obeyed a condition that was imposed under subrule (8), the court may issue a warrant of committal
+      against the payor, subject to subsection 41 (15) (power to change order) of the Family Responsibility
+      and Support Arrears Enforcement Act, 1996. O. Reg. 114/99, r. 30 (9); O. Reg. 76/06, s. 8 (2); O.
+      Reg. 322/13, s. 18 (2).
+    text_sha256: e2c25a66722e54ca5b5dfd160859b2d965c21756abae0fd2c80e4961febc8dc9
+    source_lines:
+    - 24
+as_of_date: 2026-08-26
+verified_on: 2026-08-30
+verification_status: verified
+official_source: https://www.ontario.ca/laws/regulation/990114#BK76
