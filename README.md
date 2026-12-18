@@ -144,6 +144,13 @@ separately. The source-resolved
 [family bank](agent_checks/family_question_bank.yaml) adds 96 multi-record
 development questions without embedding generated provision ids in the data.
 
+## Acknowledgements
+
+This is part of a suite of tools I built and started testing during my summer
+program with LSSEP and Statera. Thank you to the Future of Law Lab, Josh
+Morrison, U of T Law and LSSEP for the opportunity, and to Josh Lokko and
+Statera for his mentorship along the way.
+
 ## Licence
 
 The project's own code, documentation and editorial structure are under
